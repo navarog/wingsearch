@@ -6957,6 +6957,108 @@ test('a name the plate prints that is not the card\'s is in the credit, and the 
     }
 })
 
+// A licence that the page states in its licence box and that the review of the upload confirms (answered on
+// 14 December 2026). A file that came from an account at another site can be under a licence that its page states
+// in its licence box, in no holder's own words, while the review of the upload says that this licence was confirmed
+// at the place the file came from; the page states nothing else of rights. Where the plate itself stands on a ground
+// that rests on years that were read, the record holds the ground and the licence together and says so
+// ("licence.confirmed": "review"): it quotes the box's words and the review's words under "read.licence", each with
+// its field, both name the record's licence with its version, and the licence's author is the name the page's
+// author field gives. The credit shows the licence as every credit under a licence does; the plate stands on its
+// ground, never on the licence. The box's words alone let no licence stand beside a ground, a record has this form
+// or the form for an account and never both, and without a ground the form is refused: a plate on a licence alone
+// is another rule. Built on the made-up record of a holder's page, changed into such a page.
+test('a plate on its own ground passes beside a licence that its page\'s box states and the review of the upload confirms, and the box\'s words alone are refused', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const REVIEW = 'was confirmed to be licensed under the terms of the cc-by-2.0'
+    const confirmed = { ...structuredClone(SPEAKS_AS_HOLDER_RECORD), picture: pinned(flat) }
+    confirmed.scan.by = 'Example Scans'
+    confirmed.licence = { name: 'CC BY', version: '2.0', url: LICENCES['CC BY 2.0'].url, author: 'Example Scans', confirmed: 'review' }
+    confirmed.read.scanBy = [{ field: 'Author', words: 'Example Scans' }]
+    confirmed.read.licence = [{ field: 'Licensing', words: sentenceOf('CC BY', '2.0') }, { field: 'Flickr review', words: REVIEW }]
+    confirmed.read.licenceAuthor = [{ field: 'Author', words: 'Example Scans' }]
+    // The page states the licence and nothing else of rights: no statement of the public domain.
+    confirmed.pageSays.licence = 'CC-BY-2.0'
+    const tried = change => { const plate = structuredClone(confirmed); change(plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    try {
+        const run = await runImport({ [LICENSED_ID]: confirmed }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        // The credit of such a plate: the ground and its year, the scan's source, and the licence with the address of
+        // its text and the name the page's author field gives. Nothing of the form itself is in the credit.
+        const credit = run.written.credits[LICENSED_ID]
+        assert.deepEqual(credit, { ...SPEAKS_AS_HOLDER_CREDIT, scan: 'Example Scans',
+            licence: { name: 'CC BY', version: '2.0', url: LICENCES['CC BY 2.0'].url, author: 'Example Scans' } })
+        assert.deepEqual(creditOf(confirmed), credit)
+        assert.equal(credit.ground, 'artist')
+        const listed = await runImport({ [LICENSED_ID]: confirmed }, { pictures })
+        assert.match(listed.stdout, /artist: Ann Example died in 1890 \(names: one\) \| CC BY 2\.0, credit to Example Scans, adapted$/m)
+
+        const passes = [
+            ['on the ground of a painter who died by 1955 and a plate of before 1929', plate => {
+                plate.ground = 'died-by-1955'
+                plate.evidence = { last: 'Ann Example', died: 1941, names: 'one', latest: 1912, read: 'the page\'s artist and date fields' }
+                plate.read.artist = [{ field: 'Artist', words: 'Ann Example (1868–1941)' }]
+                plate.read.died = [{ who: 'Ann Example', died: 1941, field: 'Artist', words: 'Ann Example (1868–1941)' }]
+                plate.date = '1912'
+                plate.pageSays.date = '1912'
+                plate.read.date = [{ field: 'Date', words: '1912' }]
+            }],
+            // What the page says of the public domain beside the licence does not unmake the form.
+            ['the page also states the public domain', plate => { plate.pageSays.licence = 'CC-BY-2.0 | PD-old-100' }],
+        ]
+        const taken = await Promise.all(passes.map(([, change]) => tried(change)))
+        passes.forEach(([what], at) => assert.equal(taken[at].code, 0, `${what}: ${taken[at].stderr}`))
+
+        const TODAY = /"pageSays\.licence": the source's own statement that the plate is in the public domain \(or "pageSays\.rights": "none" where its record states no rights at all/
+        const refused = [
+            // And the rule can fail.
+            // The box's words alone: any licence box beside a ground is not the rule.
+            ['without the review\'s words', plate => { plate.read.licence.pop() },
+                /"read\.licence": the words of the review of the upload that say that the licence was confirmed at the place the file came from, with their field[^]*The box's words alone do not let a licence stand beside a ground/],
+            ['a review that names another version', plate => { plate.read.licence[1].words = REVIEW.replace('2.0', '4.0') },
+                /"read\.licence": the review's words name CC BY 4\.0, and the record says CC BY 2\.0\. The review confirms the licence that the box states and the record has, with its version/],
+            ['a review that names another licence', plate => { plate.read.licence[1].words = REVIEW.replace('cc-by-2.0', 'cc-by-sa-2.0') },
+                /"read\.licence": the review's words name CC BY-SA 2\.0, and the record says CC BY 2\.0/],
+            ['a review that does not say that the licence was confirmed', plate => { plate.read.licence[1].words = 'This image was originally posted to Flickr under the cc-by-2.0' },
+                /"read\.licence": the review's quoted words do not say that the licence was confirmed/],
+            ['without the box\'s words', plate => { plate.read.licence.shift() },
+                /"read\.licence": the words of the page's licence box that state CC BY 2\.0, with their field/],
+            ['the form on a ground that asks for the source\'s own word', plate => { plate.ground = 'old-publication' },
+                /"ground": the ground old-publication rests on the source's own word, and this page states a licence and nothing else of rights\. A licence that the review confirms stands beside a ground that rests on years that were read/],
+            ['the form with no ground', plate => { delete plate.ground; delete plate.evidence; delete plate.read.died },
+                /"ground": a licence that the page's box states and the review confirms stands in a record beside the plate's own ground\. A plate on a licence alone is another rule/],
+            ['a box that states CC BY-NC', plate => { plate.read.licence[0].words = 'This file is licensed under the Creative Commons Attribution-NonCommercial 2.0 Generic license.' },
+                /"read\.licence": the box or the review names CC BY-NC 2\.0\. A licence that keeps commercial use back \(NC\) or allows no changed picture \(ND\) stays out of the pack/],
+            ['a page whose tag states CC BY-NC', plate => { plate.pageSays.licence = 'CC-BY-NC-2.0' },
+                /"pageSays\.licence": the page states CC BY-NC 2\.0\. A licence that keeps commercial use back \(NC\) or allows no changed picture \(ND\) stays out of the pack/],
+            ['the form beside the form for an account', plate => { plate.licence.holder = 'account' },
+                /"licence\.confirmed": the record also says that the page names the holder only as the account \("licence\.holder"\), whose licence stands in the holder's own words\. A record has one of the two forms/],
+            ['a page with a holder\'s own words', plate => {
+                plate.read.licence[0].words = 'I, the copyright holder of this work, hereby publish it under the following license: Creative Commons Attribution 2.0 Generic'
+            }, /"licence\.confirmed": the words quoted are "I, the copyright holder of this work": a page with a holder's own words has the form for those words, and not this one/],
+            ['an author that the page\'s author field does not give', plate => { plate.read.licenceAuthor = [{ field: 'File history', words: 'Uploaded a work by Example Scans' }] },
+                /"read\.licenceAuthor": the words of the page's author field that name Example Scans \(with "field": "Author", or whatever the page calls that field\): the licence's author is the name that field gives/],
+            ['another word for who confirmed it', plate => { plate.licence.confirmed = 'uploader' },
+                /"licence\.confirmed": "review", where the page states the licence in its licence box and the review of the upload says that this licence was confirmed at the place the file came from; left out otherwise/],
+            ['the form on a person\'s own picture', plate => { plate.licence.of = 'picture' },
+                /"licence\.confirmed": the form is for a scan whose page states the licence in its box/],
+            // The record with the form taken out: what the import said of such a record before the rule, word for word.
+            ['the record with the form taken out', plate => { delete plate.licence.confirmed }, TODAY],
+            // The wrong change: the word for an account in the form's place. The page has no holder's own words, and that form asks for them.
+            ['the word for an account in the form\'s place', plate => { delete plate.licence.confirmed; plate.licence.holder = 'account' },
+                /"read\.licence": the page's words "I, the copyright holder of this work", in which the licence stands where the page names the holder only as the account/],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
 // A page that speaks as the holder of the file (answered on 10 December 2026). The licence stands in the words "I,
 // the copyright holder of this work", the page names that holder only as the account that put the file there, and
 // the plate itself is in the public domain on a ground the record shows, by years or words that were read. The
@@ -8324,6 +8426,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // its credit names the library under CC BY 2.0.
     const fromFlickr = Object.keys(plates).filter(id => plates[id].licence && titleOf(plates[id].licence) === 'CC BY 2.0'
         && plates[id].licence.author === 'Biodiversity Heritage Library' && plates[id].read.licence.some(entry => entry.field === 'Flickr review'))
+    // The plates whose licence their page's box states and the review of the upload confirms, beside the plate's own ground.
+    const confirmedByReview = Object.keys(plates).filter(id => plates[id].licence?.confirmed === 'review')
     // The plates that are held back until the cut that leaves their painted scene out is brought in, and the painted
     // scenes that were skipped, by the reason their row begins with.
     const sceneWaits = heldFor(SCENE_WAITS)
@@ -8719,6 +8823,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
             [fromFlickr.length]],
         ['for how many plates under a licence the records hold no other scan', /For the (\d+) under CC BY 2\.0 the records hold no other scan of the same plate,/, [under('CC BY 2.0')]],
+        ['how many plates stand on their own ground beside a licence that the review of the upload confirms',
+            /(\w+) plates? of the pack (?:has|have) the form for a licence that the review of the upload confirms\./, [confirmedByReview.length]],
         ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today, and (\w+) plates? (?:is|are) held back for such a licence\./,
             [underShareAlike, shareAlike.length]],
         // The search's own rows, by what became of each: the rows that were listed later are counted in a sentence of their own (below).
@@ -8807,10 +8913,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.match(tried(plate => { delete plate.read.date }), NOT_QUOTED)
     }
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].evidence?.painter), [])
-    // "The plates that came in this way": they are every plate of the pack whose credit names CC BY 2.0, and every
-    // other plate whose credit names a licence is under a ShareAlike licence, which the sentence on CC BY-SA counts.
-    assert.equal(fromFlickr.length, under('CC BY 2.0'))
-    assert.equal(fromFlickr.length + underShareAlike, licensed.length)
+    // "The plates that came in this way": with the plates whose licence the page's box states and the review of the
+    // upload confirms, beside the plate's own ground ("licence.confirmed"), they are every plate of the pack whose
+    // credit names CC BY 2.0, and every other plate whose credit names a licence is under a ShareAlike licence, which
+    // the sentence on CC BY-SA counts. A plate with that form is under no ShareAlike licence and stands on a ground.
+    assert.deepEqual(confirmedByReview.filter(id => plates[id].licence.name === 'CC BY-SA' || plates[id].ground === undefined), [])
+    assert.equal(fromFlickr.length + confirmedByReview.filter(id => titleOf(plates[id].licence) === 'CC BY 2.0').length, under('CC BY 2.0'))
+    assert.equal(fromFlickr.length + confirmedByReview.length + underShareAlike, licensed.length)
     // "The plates from Wikimedia Commons that have a record": the survey's, those found later and the one wider scan are all of them.
     assert.equal(FIRST_IMPORT.length + foundByName.length, Object.values(everything).filter(plate => plate.source.name === COMMONS).length)
     // "On a third": the library's other name is on one plate.

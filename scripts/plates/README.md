@@ -412,7 +412,7 @@ alone. A year that was read goes under `read.died` like anyone's, and one later 
 the plate out. The firm that printed a plate ("imp.") is no artist of it and is not named.
 
 On the six other grounds the source itself has to say that the plate is in the public domain
-(`pageSays.licence`), with two exceptions. One is a book whose record gives no statement of rights
+(`pageSays.licence`), with three exceptions. One is a book whose record gives no statement of rights
 (`pageSays.rights`). The grounds that rest on years that were read allow that (`artist`,
 `us-before-1929`, `printed-by-1849`, `died-by-1955`), and the two that rest on the source's word
 about its author do not. The other is a page that speaks as the holder of the file and states a
@@ -421,6 +421,9 @@ record holds the ground and the licence together, and the same four grounds allo
 only and only for a year before 1929: there the notice cannot matter, because a copyright of such
 a year has run out in the United States, and it is one more word that the book was published
 there. Beside another ground a notice is for the site owner to rule on, and the import says so.
+The third exception is a page that states a licence in its licence box, which the review of the
+upload confirms, and nothing else of rights ("A licence that the page's box states and the review confirms", below): its record holds the ground and the
+licence together as well, and the same four grounds allow it.
 The years are fixed numbers, not "100 years before today": a rule that loosens by itself every
 January is one nobody decided.
 
@@ -816,6 +819,33 @@ and `old-publication` still ask for the source's own word that the author died l
 refusal stands where the record has no ground**: an account's own work that rests on its licence
 alone is held to the four things above, as before. A ShareAlike licence of the account makes this
 site's picture a file of `share-alike.txt`, by the rule below.
+`test/plates.test.mjs` shows the shape on a made-up record, with the refusals.
+
+**A licence that the page's box states and the review confirms.** A file can come to Wikimedia Commons from an account at another site, Flickr
+for one. Its page then states the licence in its licence box, in no holder's own words, and the
+review of the upload says that this licence was confirmed at the place the file came from. Where
+the plate itself stands on a ground, such a file may be in the pack since 14 December 2026, when
+that was answered: the record holds **the ground and the licence together** and says so
+(`"confirmed": "review"` under `licence`). It quotes under `read.licence` the words of the licence
+box and the words of the review, each with its field ("Licensing", "Flickr review"), and both name
+the record's licence with its version; the licence's author is the name the page's author field
+gives, quoted under `read.licenceAuthor` with that field. The ground is one that rests on years
+that were read (`artist`, `us-before-1929`, `printed-by-1849`, `died-by-1955`): such a page states
+nothing else of rights, so a ground that asks for the source's own word has nothing to rest on.
+The plate stands on its ground and never on the licence. The credit shows the licence as every
+credit under a licence does: the line that says what this site changed and names the scan's
+author, as the page's author field gives the name, and the licence, whose name is the link to its
+text; and the ground in its own line.
+The import refuses the form without the review's words (**the box's words alone let no licence
+stand beside a ground**), where the review names another licence or another version than the
+box's and the record's, on a ground that asks for the source's own word and on `cc0`, without a
+ground (a plate on a licence alone is the rule above, which did not change), where the box or the
+review names a licence with NC or ND, together with `"holder": "account"` (a record has one of
+the two forms), and where the quoted words are a holder's own ("I, the copyright holder of this
+work": the form above is then the record's). A record with a ground and a licence that has
+neither form is refused as before, with the sentence that asks for the source's own statement of
+the public domain. What the import says of every record that had a licence before is what it
+said. No plate of the pack has the form for a licence that the review of the upload confirms.
 `test/plates.test.mjs` shows the shape on a made-up record, with the refusals.
 
 **A page with more than one offer.** Wikimedia Commons writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for

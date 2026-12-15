@@ -1995,6 +1995,24 @@ the account and the licence in its credit,
 and is refused without the ground,
 without the library its page names,
 without the account's name and under a version or a port that is not listed,
+on a made-up plate whose licence its page's box states and the review of the upload confirms,
+which passes with its ground and its licence together,
+with the licence and the name its page's author field gives in its credit,
+also on the ground of the two years and beside a public-domain mark of the page,
+and is refused without the review's words,
+with a review that names another version or another licence or does not say that the licence was confirmed,
+without the box's words,
+on a ground that asks for the source's own word,
+without a ground,
+with a box or a tag that states CC BY-NC,
+beside the form for an account,
+with a holder's own words,
+with an author that the page's author field does not give,
+with another word for who confirmed the licence,
+on a person's own picture,
+with the form taken out,
+which is refused in the words the import had for such a record before,
+and with the word for an account in the form's place,
 on a made-up plate whose painter died by 1955 and that was published before 1929,
 which passes with both years in its credit and is refused with a year of death that is missing,
 that is 1956 or that no quoted words give,
@@ -16623,6 +16641,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Without a ground such a record is refused as before, and so is one without the library its page names, without the account's name or under a version or a port that is not listed.
   The import reads the record and no page, so that the page's author field names nobody else is for whoever writes the record.
   That the holder's words are quoted wherever the page has them is held where the fetched files are: `check-fetched.py` refuses a record with a licence whose fetched page has them unquoted.
+  **A licence that the page's box states and the review of the upload confirms stands beside the plate's own ground** (answered on 14 December 2026).
+  A file can come from an account at another site:
+  its page states the licence in its licence box,
+  in no holder's own words,
+  the review of the upload says that this licence was confirmed at the place the file came from,
+  and the page states nothing else of rights.
+  The record of such a plate holds the ground and the licence together and says so (`"confirmed": "review"` under `licence`):
+  it quotes under `read.licence` the words of the licence box and the words of the review,
+  each with its field,
+  both name the record's licence with its version,
+  and the licence's author is the name the page's author field gives.
+  The ground is one that rests on years that were read; the plate stands on it and never on the licence.
+  The credit shows the licence as every credit under a licence does, with the name the page's author field gives, and the ground in its own line.
+  The import refuses the form without the review's words,
+  because the box's words alone let no licence stand beside a ground,
+  where the review names another licence or version than the box's and the record's,
+  on a ground that asks for the source's own word and on `cc0`,
+  without a ground,
+  where the box or the review names a licence with NC or ND,
+  together with the form for an account,
+  and where the quoted words are a holder's own.
+  A record with a ground and a licence that has neither form is refused as before.
+  No plate of the pack has the form for a licence that the review of the upload confirms.
   `licence.title` and `licence.notice` hold the title the page gives the picture and the copyright notice it carries,
   each quoted (`read.licenceTitle`, `read.licenceNotice`) and left out where the page has none.
   **ShareAlike: under which licence this site's picture goes out.**

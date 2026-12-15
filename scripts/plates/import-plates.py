@@ -333,6 +333,18 @@ AUTHOR_FIELD = re.compile(r'\b(?:Author|Artist|Creator|Photographer)\b', re.I)
 HOLDERS = ('account',)
 THE_HOLDER_SPEAKS = re.compile(r'I,\s+the\s+copyright\s+holder\s+of\s+this\s+work', re.I)
 OWN_WORK = re.compile(r'\bown\s+work\b', re.I)
+# A licence that the page states in its licence box and that the review of the upload confirms (answered on
+# 14 December 2026). A file that came from an account at another site can be under a licence that its page
+# states in its licence box, in no holder's own words, while the review of the upload at Wikimedia Commons
+# says that this licence was confirmed at the place the file came from. Where the plate itself stands on a
+# ground that rests on years that were read, the record says so ("licence.confirmed": "review") and quotes
+# under "read.licence" the box's words and the review's words, each with its field: both name the record's
+# licence with its version. The credit shows the licence, and the plate stands on its ground, never on the
+# licence. A record has this form or the form for an account ("licence.holder"), never both.
+CONFIRMED = ('review',)
+LICENCE_BOX_FIELD = re.compile(r'\bLicen[cs](?:e|ing)\b', re.I)
+REVIEW_FIELD = re.compile(r'\breview\b', re.I)
+WAS_CONFIRMED = re.compile(r'\bconfirmed\b', re.I)
 # A Creative Commons licence that asks for credit, as a page names it: with a tag or a short name
 # (CC-BY-2.0, cc-by-sa-4.0, CC BY 2.0), in words (Creative Commons Attribution-Share Alike 4.0
 # International) or by the address of its text (https://creativecommons.org/licenses/by/2.0/). The
@@ -380,9 +392,10 @@ LICENCE_FIELDS = (('name', 'the licence\'s short name, as ALLOWED_LICENCES lists
                   ('url', 'the address of the licence\'s text'),
                   ('author', 'whom the licence asks to be named, in the words of the scan\'s page'))
 # What a licence's entry may hold besides: whose work the licence is of, how the page names the
-# holder, the title and the copyright notice the page gives, and for a ShareAlike licence under
-# which licence this site's picture is offered and which freer pictures were looked at first.
-LICENCE_BESIDES = ('of', 'holder', 'title', 'notice', 'offered', 'freer')
+# holder, who confirmed the licence that the page's box states, the title and the copyright notice
+# the page gives, and for a ShareAlike licence under which licence this site's picture is offered
+# and which freer pictures were looked at first.
+LICENCE_BESIDES = ('of', 'holder', 'confirmed', 'title', 'notice', 'offered', 'freer')
 
 # What a source's own statement has to say, in the words sources use. Commons says it with a tag
 # (PD-old-100, PD-old-70); a library says it in a sentence, or in the status field of its record
@@ -840,6 +853,66 @@ def held_words(quotes, value):
     return any(re.search(wanted, words) for words in quotes)
 
 
+def confirmed_problems(record, mine, speaks, by_field):
+    """What a licence that the page's box states and the review of the upload confirms still needs, beside the
+    plate's own ground ("licence.confirmed": "review", answered on 14 December 2026).
+
+    The page states the licence in its licence box and in no holder's own words, and the review of the upload says
+    that this licence was confirmed at the place the file came from. The record quotes both under "read.licence",
+    each with its field, and both name the record's licence with its version; the licence's author is the name
+    the page's author field gives. The plate stands on a ground that rests on years that were read: not on a
+    ground that asks for the source's own word, not on a maker's waiver, and never on the licence alone, which is
+    another rule. A record has this form or the form for an account, never both."""
+    licence, found = record['licence'], []
+    if licence['confirmed'] not in CONFIRMED:
+        return ['"licence.confirmed": "review", where the page states the licence in its licence box and the review of the '
+                'upload says that this licence was confirmed at the place the file came from; left out otherwise']
+    if licence.get('holder') is not None:
+        found.append('"licence.confirmed": the record also says that the page names the holder only as the account '
+                     '("licence.holder"), whose licence stands in the holder\'s own words. A record has one of the two forms')
+    elif speaks:
+        found.append('"licence.confirmed": the words quoted are "I, the copyright holder of this work": a page with a holder\'s '
+                     'own words has the form for those words, and not this one')
+    if licence.get('of') is not None:
+        found.append('"licence.confirmed": the form is for a scan whose page states the licence in its box; a person\'s own '
+                     'picture ("licence.of": "picture") rests on its licence alone')
+    ground = record.get('ground')
+    if ground is None:
+        found.append('"ground": a licence that the page\'s box states and the review confirms stands in a record beside the '
+                     'plate\'s own ground. A plate on a licence alone is another rule, and its record has no "licence.confirmed"')
+    elif ground in NEED_THE_SOURCES_WORD + (CC0,):
+        found.append(f'"ground": the ground {ground} rests on the source\'s own word, and this page states a licence and '
+                     f'nothing else of rights. A licence that the review confirms stands beside a ground that rests on years '
+                     f'that were read')
+    entries = [entry for entry in (record.get('read') or {}).get('licence') or [] if isinstance(entry, dict)]
+    review = [text(entry.get('words')) for entry in entries if REVIEW_FIELD.search(text(entry.get('field')))]
+    box = [text(entry.get('words')) for entry in entries
+           if LICENCE_BOX_FIELD.search(text(entry.get('field'))) and not REVIEW_FIELD.search(text(entry.get('field')))]
+    barred = [title(named) for words in box + review for named in licences_in(words) if kept_out(named)]
+    if barred:
+        found.append(f'"read.licence": the box or the review names {", ".join(barred)}. A licence that keeps commercial use '
+                     f'back (NC) or allows no changed picture (ND) stays out of the pack')
+    if not any(licences_in(words) == [mine] for words in box):
+        found.append(f'"read.licence": the words of the page\'s licence box that state {title(mine)}, with their field ("field": '
+                     f'"Licensing", or whatever the page calls its licence box)')
+    if not review:
+        found.append('"read.licence": the words of the review of the upload that say that the licence was confirmed at the place '
+                     'the file came from, with their field ("field": "Flickr review", or whatever the page calls the review). '
+                     'The box\'s words alone do not let a licence stand beside a ground')
+    for words in review:
+        named = licences_in(words)
+        if not WAS_CONFIRMED.search(words):
+            found.append('"read.licence": the review\'s quoted words do not say that the licence was confirmed')
+        elif named != [mine]:
+            found.append(f'"read.licence": the review\'s words name {", ".join(map(title, named)) or "no licence with its version"}, '
+                         f'and the record says {title(mine)}. The review confirms the licence that the box states and the '
+                         f'record has, with its version')
+    if not by_field:
+        found.append(f'"read.licenceAuthor": the words of the page\'s author field that name {licence["author"].strip()} (with '
+                     f'"field": "Author", or whatever the page calls that field): the licence\'s author is the name that field gives')
+    return found
+
+
 def licence_problems(record, held=False):
     """What the plate's licence still needs, each naming the field, and what keeps a licence out.
 
@@ -974,6 +1047,10 @@ def licence_problems(record, held=False):
         elif not grounded and not own_work:
             found.append('"read.ownWork": the words of the page\'s source field that say that the file is the '
                          'uploader\'s own work')
+    # The page states the licence in its licence box, and the review of the upload confirms it: the record
+    # holds the plate's own ground and the licence together ("licence.confirmed": "review").
+    if 'confirmed' in licence:
+        found += confirmed_problems(record, mine, speaks, by_field)
     # What speaks against it, as on the page of the Black Vulture's plate (README): a public-domain
     # statement beside the licence, somebody else the file comes from. Both fall where the plate itself
     # stands on a ground (answered on 10 December 2026): the ground carries the plate, and the credit
@@ -3733,6 +3810,18 @@ def account_on_years_read(record):
             and record.get('ground') in GROUNDS and record.get('ground') not in NEED_THE_SOURCES_WORD + (CC0,))
 
 
+def confirmed_on_years_read(record):
+    """Whether the page states the licence in its licence box, the review of the upload confirms it, and the plate
+    itself stands on a ground that rests on years that were read (answered on 14 December 2026).
+
+    Such a page need not state the public domain: what it states of rights is the licence, which the record holds
+    beside the ground and the credit names. What the form asks for is held by confirmed_problems()."""
+    licence = record.get('licence')
+    return (isinstance(licence, dict) and licence.get('confirmed') in CONFIRMED and licence.get('holder') is None
+            and licence.get('of') is None
+            and record.get('ground') in GROUNDS and record.get('ground') not in NEED_THE_SOURCES_WORD + (CC0,))
+
+
 def record_problems(key, record, cards, picture, held=False, scene=None):
     """Everything that keeps this plate out, as sentences that name the field. `picture` is the file's bytes or None.
 
@@ -3789,7 +3878,7 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
                          f'public domain, and no ground rests on it: the ground {record["ground"]} rests on what the source says')
     elif (not PUBLIC_DOMAIN.search(statement) and record.get('ground') != CC0
           and (record.get('ground') is not None or record.get('licence') is None)
-          and not account_on_years_read(record)):
+          and not account_on_years_read(record) and not confirmed_on_years_read(record)):
         found.append('"pageSays.licence": the source\'s own statement that the plate is in the public domain '
                      '(or "pageSays.rights": "none" where its record states no rights at all, "notice" where it holds a '
                      'copyright notice and nothing else about rights)')
