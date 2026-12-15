@@ -1,0 +1,212 @@
+{
+ "bird": "Corvus cornix",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "On the mainland of Scotland it is only too abundant, predominating in the north and west, and becoming the representative form in the Outer Hebrides, Orkneys and Shetlands",
+   "fact": "map3"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland also it is common",
+   "fact": "map4"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "Finland, Northern Russia",
+   "fact": "map7"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Finland, Northern Russia",
+   "fact": "map7"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "In Scandinavia",
+   "fact": "map13",
+   "why": "the book has the bird common in Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "why_fact": "map13w"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "In Scandinavia",
+   "fact": "map13",
+   "why": "the book has the bird common in Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "why_fact": "map13w"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "In Wales it is rare",
+   "fact": "map14",
+   "why": "the book calls the bird rare in Wales; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler",
+   "why_fact": "map14w"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "Colonies of the Hooded Crow are dotted about Central Germany, are frequent in Galizia, and extend to Slavonia",
+   "fact": "map8"
+  },
+  {
+   "area": "su-FXC",
+   "kind": "lives",
+   "words": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident",
+   "fact": "map10"
+  },
+  {
+   "area": "su-ITD",
+   "kind": "lives",
+   "words": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident",
+   "fact": "map10"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident",
+   "fact": "map10"
+  },
+  {
+   "area": "su-ITY",
+   "kind": "lives",
+   "words": "It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident",
+   "fact": "map10"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf",
+   "fact": "map11"
+  },
+  {
+   "area": "SYR",
+   "kind": "lives",
+   "words": "To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf",
+   "fact": "map11"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "inhabits Afghanistan",
+   "fact": "map12",
+   "why": "Wikipedia names the book’s race, sharpii, where it tells of the subspecies of the hooded crow, and has migrating birds get as far as Afghanistan",
+   "why_fact": "map12w"
+  },
+  {
+   "area": "IMN",
+   "kind": "breeds",
+   "words": "in the Isle of Man it nests annually",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "a regular and numerous visitor to England, especially the eastern districts, from October onwards; but as a rule it departs in spring",
+   "fact": "map1"
+  },
+  {
+   "area": "CHE",
+   "kind": "winters",
+   "words": "in Switzerland, France and Spain, the bird is only a winter-visitor",
+   "fact": "map9"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "winters",
+   "words": "in Switzerland, France and Spain, the bird is only a winter-visitor",
+   "fact": "map9"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "winters",
+   "words": "in Switzerland, France and Spain, the bird is only a winter-visitor",
+   "fact": "map9"
+  },
+  {
+   "area": "FRO",
+   "kind": "all-year",
+   "words": "In the Færoes the Hooded Crow is resident, and it occasionally visits Iceland",
+   "fact": "map5"
+  },
+  {
+   "area": "CYP",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRC",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISR",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JOR",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "breeds",
+   "words": "Ireland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "East Prussia it is common, migrating from the higher latitudes in autumn, at which season large flocks pass over Heligoland",
+   "why": "East Prussia and Heligoland are no areas of the map’s set, and over Heligoland the flocks only pass",
+   "fact": "nd1"
+  },
+  {
+   "words": "visits North-west India in winter",
+   "why": "the book names only the north-west of that land, a small part beside the whole, and only for the winter visits of one race; the land is left unfilled",
+   "fact": "nd3"
+  },
+  {
+   "words": "Turkestan, and Siberia as far as Tomsk",
+   "why": "no area of the map’s set has the name Turkestan, an old region. A ruling of 7 Dec 2026 draws a book’s Siberia as Russia in Asia; here the book gives Tomsk as how far this race goes (“as far as”), so only a part of Siberia is meant, and Russia in Asia is left unfilled",
+   "fact": "nd4"
+  }
+ ]
+}

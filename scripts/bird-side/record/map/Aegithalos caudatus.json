@@ -1,0 +1,110 @@
+{
+ "bird": "Aegithalos caudatus",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "all-year",
+   "words": "resident and tolerably abundant throughout England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "all-year",
+   "words": "resident and tolerably abundant throughout England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "somewhat more partial in its distribution in Scotland, it is by no means uncommon there",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "In Ireland it is resident and common",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "all-year",
+   "words": "In Ireland it is resident and common",
+   "fact": "map3"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "Northern Germany, Austria and Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "AUT",
+   "kind": "lives",
+   "words": "Northern Germany, Austria and Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "lives",
+   "words": "Northern Germany, Austria and Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "extending across Siberia",
+   "fact": "map5",
+   "why": "Wikipedia has the bird all through Eurasia, and calls it the only member of its family found in the north of Eurasia",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Scandinavia",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Scandinavia",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "lives",
+   "words": "southern and western Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-europe",
+   "kind": "lives",
+   "words": "southern and western Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-northeast-china",
+   "kind": "lives",
+   "words": "north-east China, and Japan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "north-east China, and Japan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "ranging as far west as Skye, and wandering to the Shetlands",
+   "why": "Skye stands after “as far west as”: a limit of the range in Scotland. To the Shetlands the book has the bird only wandering",
+   "fact": "nd1"
+  }
+ ]
+}

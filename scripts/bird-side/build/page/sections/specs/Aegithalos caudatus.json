@@ -1,0 +1,875 @@
+{
+ "bird": "Aegithalos caudatus",
+ "slug": "long-tailed-tit",
+ "name": "Long-Tailed Tit",
+ "sources": {
+  "wikipedia": "Long-tailed_tit",
+  "wikidata": "Q170831"
+ },
+ "why": [
+  "The lead is the nest. The article gives it a section of its own, with the count of its pieces and of its feathers and the way moss and spider silk hold together; the 1899 book describes it closely and says that two of the bird’s country names come from it.",
+  "Where the sources give numbers they are drawn: the length against the tail and the spread wings, the clutch, the days on the eggs, the share of nests that succeed, the share of nests with helpers, the losses in a long cold spell. The map is the 1899 book’s, by its two forms (the British one and the white-headed one of the continent), with places added from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf239",
+  "alt": "An old black-and-white engraving of one small bird perched on a rough branch, facing left. The top of its head is white with a dark band above the eye, its back and wings are dark, and it has a very long, straight, dark tail; behind it are bushes, a tree and a low fence.",
+  "credit": "From Saunders, 1899, p. 101, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The nest of moss, silk and feathers",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The long-tailed tit’s nest is a bendy bag with a small round way in at the top. It is built of moss, lichen, feathers, spider silk and spiders’ egg cocoons: more than 6,000 pieces in a typical nest.",
+      "on": [
+       "wp:Nest/p1/s1",
+       "wp:Nest/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Moss and spider silk make it strong: the tiny moss leaves work as hooks and the silk threads as loops, like velcro.",
+      "on": [
+       "wp:Nest/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Outside, hundreds of pale lichen flakes hide the nest. Inside, over 2,000 downy feathers keep it warm.",
+      "on": [
+       "wp:Nest/p1/s4",
+       "wp:Nest/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book calls the nest oval, felted together from silvery lichens, green moss, wool and spiders’ webs, with a small hole in the upper part of its side.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–15",
+        "unit": "cm",
+        "as": "13–15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Of that, the tail",
+       "stat": {
+        "id": "tail",
+        "fig": "7–9",
+        "unit": "cm",
+        "as": "7–9 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "tail",
+        "label": "The tail alone"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Roughly half of the bird’s length is tail."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is tiny and round-bodied, with a stubby bill and a narrow, very long tail. Its main colours are black and white, with more or less grey and pink. A male and a female look the same.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Northern kinds are paler, with all-white heads and none of the big dark eyebrows of southern birds. An 1899 book finds the white head in grown birds of Scandinavia, northern Germany, Austria and Russia, whitest in the far north.",
+      "on": [
+       "wp:lead/p1/s4",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "An 1899 book describes the grown male of the British form: a white crown with a black line on each side, from the bill over the eye to the nape; dull rose lower back, belly and flanks.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is deciduous woodland or mixed woodland where plenty of shrubs grow under the trees. It likes the edges best.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Parks and gardens can hold it too, and so can farmland, hedges and bushes, scrub, woods beside rivers and heath dotted with trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1899 book’s word. “Seeds” is Wikipedia’s word: the bird takes them only now and then, in autumn and winter."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects the whole year round.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1q",
+      "quote": "food1"
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mostly it feeds on arthropods, the group of small animals that insects belong to. What it likes best are the eggs of butterflies and moths, and their larvae.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch (first clutches, Ireland and Britain)",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–8",
+        "unit": "eggs",
+        "as": "typically contains six to eight eggs",
+        "on": [
+         "wp:Nest/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "usually from 7 to 10",
+         "to": "usually from 7 to 10"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "15–18",
+        "unit": "days",
+        "as": "15–18 days",
+        "on": [
+         "wp:Nest/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Nests that succeed",
+       "stat": {
+        "id": "success",
+        "fig": "17",
+        "unit": "%",
+        "as": "only 17% success",
+        "on": [
+         "wp:Nest/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The bird often picks a thorny bush and builds lower than 3 metres up. Some nests hang high in a forked tree branch, others low in a bramble or gorse bush.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Nest/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book finds the nest often in the middle of a thick whitethorn, holly or furze-bush, sometimes in ivy or high in a lichen-covered tree.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs as white, mostly with some specks and streaks of light red, and usually laid about the middle of April.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Only the female sits on the eggs. The young usually stay about 16 days in the nest before they fly out.",
+      "on": [
+       "wp:Nest/p2/s2",
+       "wp:Nest/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Flocks, helpers and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "flock1",
+      "say": "Outside breeding time they keep in tight flocks, six to seventeen birds in each. A flock is a family, parents and last season’s young, with any other adults that helped to raise a brood.",
+      "on": [
+       "wp:Social_behaviour/p1/s1",
+       "wp:Social_behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "flock2",
+      "say": "They suffer in the cold, and huddling at the winter roost helps them through cold nights; that is thought to be why they flock.",
+      "on": [
+       "wp:Social_behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "help1",
+      "say": "A pair that loses its nest after the start of May builds no new one. The two may become helpers instead at some other pair’s nest, usually that of relatives.",
+      "on": [
+       "wp:Helpers/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests that had helpers, in one study",
+       "stat": {
+        "id": "helpers",
+        "fig": "50",
+        "unit": "%",
+        "as": "around 50%",
+        "on": [
+         "wp:Helpers/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has three main calls: one high note, a triple trill and a rattle. A flock calls all the time, so people often hear the birds before seeing them.",
+      "on": [
+       "wp:Voice/p1/s3",
+       "wp:Voice/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1q",
+      "quote": "voice2"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "resident and tolerably abundant throughout England and Wales",
+       "to": "resident and tolerably abundant throughout England and Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "somewhat more partial in its distribution in Scotland",
+       "to": "by no means uncommon there"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map3",
+       "word": "range3",
+       "from": "In Ireland it is resident and common",
+       "to": "In Ireland it is resident and common"
+      }
+     },
+     {
+      "area": [
+       "DEU",
+       "AUT",
+       "su-RUE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range1",
+       "from": "Northern Germany, Austria and Russia",
+       "to": "Northern Germany, Austria and Russia"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "ruled": "Siberia",
+      "word": {
+       "id": "map5",
+       "word": "range1",
+       "from": "extending across Siberia",
+       "to": "extending across Siberia"
+      },
+      "why": {
+       "id": "map5w",
+       "say": "Wikipedia has the bird all through Eurasia, and calls it the only member of its family found in the north of Eurasia",
+       "on": [
+        "wp:lead/p1/s1",
+        "wp:Taxonomy_and_systematics/p2/s3"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "ranging as far west as Skye",
+       "to": "wandering to the Shetlands"
+      },
+      "why": "Skye stands after “as far west as”: a limit of the range in Scotland. To the Shetlands the book has the bird only wandering"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "From the book the map takes two forms of the bird: the British one (England and Wales, Scotland, the whole island of Ireland) and the white-headed one (Germany for “Northern Germany”, Austria, and Russia in Europe and in Asia for “Russia” and “Siberia”), each land filled whole. The book’s “Scandinavia” has no fill of the book’s: Norway’s main part and Sweden are marked for a sentence of Wikipedia’s that names Scandinavia too. The book’s “to Japan” is the end of that range; Japan too is marked for Wikipedia’s words.",
+    "on": [
+     "habits1",
+     "range3",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw0",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Scandinavia"
+     }
+    },
+    {
+     "area": [
+      "sub-southern-europe",
+      "sub-western-europe"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy_and_systematics/p2/s4",
+      "from": "southern and western Europe"
+     }
+    },
+    {
+     "area": [
+      "CN-region-northeast-china",
+      "JPN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Taxonomy_and_systematics/p2/s4",
+      "from": "north-east China",
+      "to": "Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a book of 1899: England, Wales, Scotland, the island of Ireland, Germany, Austria, and Russia in Europe and in Asia, without Kaliningrad, which the map’s set has as an area of its own. For words of Wikipedia’s: Norway’s main part and Sweden, Southern Europe, Western Europe, Northeast China and Japan. Each of these areas is filled whole. The first line below has the bird all across Eurasia, and the map fills less: Northern Europe and Eastern Europe are not filled as wholes, and of Asia only Russia’s part, Northeast China and Japan are.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw0",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all across Eurasia, the land mass of Europe and Asia: widespread in the temperate north of Europe, up into boreal Scandinavia and down to the Mediterranean zone.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most stay near home all year. The white-headed birds of the north move about far more: some travel a long way south or west, away from the hard winters where they breed.",
+      "on": [
+       "wp:Migration_and_dispersal/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book calls the British form resident and fairly plentiful throughout England and Wales, wherever the country suits it; resident and common in Ireland; and somewhat more patchy in Scotland, though by no means uncommon there.",
+      "on": [
+       "habits1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Around the world it is common wherever it lives, and gets scarce only at the edges of its range.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of birds lost in long cold spells",
+       "stat": {
+        "id": "cold",
+        "fig": "80",
+        "unit": "%",
+        "as": "up to 80%",
+        "on": [
+         "wp:Status_and_conservation/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Being so small, they suffer in extreme cold. Numbers are thought to climb back fast afterwards, as the birds can breed so well.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book says that a bird sitting in the nest turns its long tail over its back, and that the tail often sticks out through the entrance hole, above the bird’s head.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The same book tells of 16 young found in one nest, with nothing to show that more than one female had laid the eggs.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Long-tailed tits appear to tell their close relatives from other birds by the sound of their calls.",
+      "on": [
+       "wp:Social_behaviour/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1758 and called it Parus caudatus. Caudatus is the Latin for “tailed”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Francis Willughby, an English ornithologist who used the Latin name in 1676, listed its English name as “long tail’d titmouse”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book heads its account “The Long-tailed Titmouse”, with the scientific name Acredula caudata.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book says the shape of the nest earned its builder the name “Bottle-Tit”, and that the feather lining makes people often call the bird the “Feather-poke”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book gives the wing as 2·45 inches, which is 6.2 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing, which the book does not explain; beside the spread wings on the ruler it would puzzle a child"
+  },
+  {
+   "say": "In winter it typically keeps to deciduous woods under oak and ash, in places sycamore; its insect food all year and its feeding in flocks shape that choice.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the woods and the open places"
+  },
+  {
+   "say": "A nest with helpers does better: the young get more food and the nest is better guarded.",
+   "on": [
+    "wp:Social_behaviour/p3/s3"
+   ],
+   "why": "the page ran long; the helper line and the share of nests with helpers stay"
+  },
+  {
+   "say": "Linnaeus did not make the Latin name up: writers before him had used it, Conrad Gessner as early as 1555.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "the page ran long; the next line names Willughby, one of those earlier writers"
+  },
+  {
+   "say": "For nesting it strongly prefers scrub.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; the nest line names the thorny bush"
+  },
+  {
+   "say": "Now and then, in autumn and winter, it takes plant food such as seeds.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "said in the note under the food pictures, where “seeds” stands as Wikipedia’s word"
+  },
+  {
+   "say": "First clutches of Ireland and Britain are generally begun from late March on, and by late in April.",
+   "on": [
+    "wp:Nest/p2/s1"
+   ],
+   "why": "the page ran long; the book’s middle of April lies inside that span and stands in the egg line"
+  },
+  {
+   "say": "An 1899 book says two broods are often reared in a season, and that the family is then seen flitting in single file from hedge to hedge with a dipping flight.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the page ran long; the article says a pair whose nest fails after the start of May does not build again, and does not speak of second broods"
+  },
+  {
+   "say": "A flock holds a territory and defends it against the flocks next to it.",
+   "on": [
+    "wp:Social_behaviour/p1/s3"
+   ],
+   "why": "the page ran long; the flock line keeps who is in a flock and why they huddle"
+  },
+  {
+   "say": "At the start of breeding each flock splits and its birds pair off; the males stay on the winter ground, the females tend to stray to the grounds next door.",
+   "on": [
+    "wp:Social_behaviour/p1/s5",
+    "wp:Social_behaviour/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A pair whose nest failed tends to part, and each bird then helps at the nest of a male relative.",
+   "on": [
+    "wp:Social_behaviour/p3/s2"
+   ],
+   "why": "the helper line says as much in fewer words, from the sentence that gives the date"
+  },
+  {
+   "say": "Young raised with helpers survive better, and so do failed breeders that turn helper; yet the ones that gave no help breed with more success in later years.",
+   "on": [
+    "wp:Helpers/p2/s4",
+    "wp:Helpers/p2/s5",
+    "wp:Helpers/p2/s8"
+   ],
+   "why": "a weighing of costs and gains that needs more room than a line for a child of ten"
+  },
+  {
+   "say": "Crossing open ground makes the calls quicker and louder, and so does being parted from the group.",
+   "on": [
+    "wp:Voice/p1/s4"
+   ],
+   "why": "the page ran long; the voice line keeps the three calls and the book’s note"
+  },
+  {
+   "say": "The young move further than the grown: 95% of birds ringed when adult were found again inside 20 km, 95% of those ringed when young inside 60 km.",
+   "on": [
+    "wp:Migration_and_dispersal/p1/s3"
+   ],
+   "why": "three figures in one sentence; the median of 2 km says it more simply"
+  },
+  {
+   "say": "It is also called the long-tailed bushtit; first classed with the true tits, it now stands with its relatives in a family of their own.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "the page ran long; Its names keeps the old names, which the book has too"
+  },
+  {
+   "say": "Aegithalos, the genus name of today, is a word Aristotle used for some European tits, this one among them.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "There are 17 subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "needs “subspecies” explained; the look line says what a child can see, the white heads of the north"
+  },
+  {
+   "say": "An 1899 book gives the size of the egg as ·53 by ·42 in.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a bare measure in inches; the packet gives no metric figure for it"
+  },
+  {
+   "say": "Wikidata says the bird is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and the statement tells a child nothing new"
+  },
+  {
+   "say": "Ringed birds found again in Great Britain had moved a median of only 2 km.",
+   "on": [
+    "wp:Migration_and_dispersal/p1/s2"
+   ],
+   "why": "the page stood at 59 statements; “median” is a hard word for a child of ten, and the line above it says that most birds stay near home"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Long-tailed tit”, the revision of 19 November 2026: no sentence gives one, nor any list, table or caption. Wikidata, item Q170831, as it stood on 14 November 2026: no mass. Saunders, 1899, pp. 101–102: none."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 13–15 cm, the 1899 book 5·5 inches, which is 14.0 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 18 cm (its reference is a page of the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 18 too. The book’s “wing 2·45 in.” is the folded wing and is not shown.",
+  "The clutch: Wikipedia has six to eight for first clutches of Ireland and Britain; the 1899 book has “usually from 7 to 10”. Both are shown. Wikidata’s “litter size” of 9.8 has a fraction and is not shown.",
+  "The nest’s way in: the article has the way in round, small and at the top; the 1899 book a small hole in the upper part of the side. The lead tells each as its source has it.",
+  "Second broods: the 1899 book says two broods are often reared; the article says that a pair whose nest fails after the start of May does not nest again and says nothing of a second brood. The page shows the article’s line and keeps the book’s among the candidates.",
+  "Whose form: the 1899 book treats the white-headed bird of the continent and the British bird as two forms. The page keeps them apart: the white head is told of Scandinavia, northern Germany, Austria and Russia, the described male and the lines on Britain and Ireland of the British form. The article counts both as one species, the white-headed one as its northern subspecies. The book’s scientific name in the heading is given and not explained.",
+  "The word “arthropods” is glossed as the group of small animals that insects belong to; the article calls the bird an insect-eater and its food arthropods in two sentences that stand together.",
+  "The map, the book’s fills: “Russia”, named beside Germany and Austria, is drawn as Russia in Europe (a European land where the book speaks of the bird in Europe; of the kind of the row “Southern Russia” in the table of 7 Dec 2026); “extending across Siberia” as Russia in Asia (the row “Siberia”); “Northern Germany” fills Germany whole. “To Japan” is read as the end of the range and is no fill of the book’s. Scotland is “Lives”, not “All year”: the book’s “resident” stands with England and Wales. “Ireland” of 1899 is the whole island, so Ireland and Northern Ireland are both filled.",
+  "The map, Scandinavia: the book’s “Scandinavia” was first filled as Norway’s main part and Sweden (the table of 7 Dec 2026). The second reader of round 601 answered false for both: by the rule of names a wider region is no name of Norway or of Sweden, and the reader is not told of the table. The two lands are now filled for the article’s sentence on where the bird lives, which names Scandinavia too, and are marked “Wikipedia”. Round 602 doubted the clause “part” (the sentence names the boreal part); round 603 read the place true under the clause “end” (the range reaches into Scandinavia, and the two lands join Russia in Europe). The line under the legend says that the book names Scandinavia as well.",
+  "The map, Wikipedia’s places: no sentence of the article says “Europe” alone; one names the south and west of Europe, the north-east of China, and Japan as the lands of a group of subspecies. Southern Europe and Western Europe are filled whole for it (the rule of 6 Dec 2026: a land a sentence names is filled whole), which paints the Canaries, Madeira and the Azores, parts of the set’s Southern Europe that no source names. The line under the map said so at first; the second reader could not check it against the map in words, so the line now says only that each area is filled whole. Germany and Austria lie inside Western Europe and stay the book’s. Northern Europe, which two sentences name, is not filled from Wikipedia: the generator lets no fill of Wikipedia’s paint over the whole of a book’s fill, and the book’s British lands stand there; so Denmark, Finland and the Baltic lands stay plain; the line under the map says that Northern Europe is not filled as a whole. Asia is not filled as a continent: its sentence names it with northern Europe for the northern group, and the bird does not live in all of it. “South-west Asia” and “Mediterranean Europe” are names no area has. Japan is filled whole from Wikipedia; the book has it only as an end.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same status and names no year.",
+  "The picture: the cut shows a bird with a dark band over the eye; the book does not say which form it shows, and the page does not either.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the litter size (a fraction) and the diel cycle.",
+  "Length: 59 statements and about 1,380 words on the face; the map with its legend and its three lines takes about 410 of them. A 60th statement, the median distance of 2 km that ringed birds had moved in Great Britain, was cut and is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}
