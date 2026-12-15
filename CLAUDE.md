@@ -667,11 +667,16 @@ handed to the list once,
 and never at an entry that Back or Forward reaches.
 `src/app/list-place.spec.ts` holds what the service and the list hand each other of the place,
 and `src/app/display/display.component.spec.ts` the list to saying where it stands and to standing there again:
-exactly the cards that were drawn,
+exactly what was drawn,
+its rulings among it where the list shows them,
 the page at its place once it is that long,
+and once,
+so that a scroll that no wheel,
+touch,
+pointer or key began stays where it went,
 the filters as they were left,
 the view's language asked for where the page shows another,
-the place held until the visitor touches the page,
+a list that begins anew brought there once more until the visitor touches the page,
 and nothing where no place was handed over.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
@@ -4076,8 +4081,10 @@ and the place:
 a list that was scrolled far and left from the band,
 with every card that was drawn,
 a list left from far down by a click that moves nothing,
-which a wheel moves on from once it has come back,
+which a script's scroll and then a wheel move on from once it has come back,
 after a reload on the puzzle too,
+a list that shows its rulings among the cards,
+left among the rulings and among the cards after them,
 the filters shown or hidden as they were left,
 and the top wherever nothing was left.
 `e2e/new-version.spec.ts` holds the same list after the page's own load for a new version on the puzzle.
@@ -10158,11 +10165,13 @@ Nothing is added for it on screen.
   So it is what a reload of the list at that address would show this visitor, a reload there keeps it, and the address copied there shows the same list.
   **The place comes back with the view**, at the list's own address: the cards that were drawn, the place on the page, and the filters shown or hidden.
   The list says where it stands while it is on the page and stands there again, once, when it is drawn anew (`ListPlaceService` in `src/app/list-place.ts`, and `DisplayComponent`).
-  It asks the store for exactly the cards that were drawn, and brings the page to its place once the page is that long.
+  It asks the store for exactly what was drawn, and brings the page to its place once the page is that long.
+  **What was drawn is the list's cards and, where the list shows its rulings, the rulings before them.**
+  The first page of such a list is rulings alone, and the store takes what a row of cards lacks: so the list takes whole pages until a card is drawn, and then what it lacks.
   Where the page shows another language than the view's, as after a reload on the puzzle, the list asks for the view's.
-  It is held at its place until the visitor touches the page or presses a key,
-  eight seconds at the most (`PLACE_HELD_FOR`):
-  a list that begins anew when a language's file arrives is brought there again.
+  **The page is brought to its place once each time the list has become as whole as it was left, and at no other pass.**
+  What scrolls the page afterwards is the visitor's, also where no wheel, touch, pointer or key began it: a screen reader that moves on down the list, a find in the page.
+  A list that begins anew when a language's file arrives is made whole and brought there once more, until the visitor touches the page or presses a key, eight seconds at the most (`PLACE_HELD_FOR`).
   **A press on a door brings the page to the door first, and the doors are in the band at the page's top.**
   So a visitor leaves the list from there, with every card that was drawn, and the place far down the page is kept for whatever leaves the list from down there.
   **Back and Forward are as they were**: every entry shows its own view, and the list they reach is drawn anew, at its top, with its first cards.

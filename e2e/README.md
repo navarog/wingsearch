@@ -4733,13 +4733,31 @@ read before the press,
 a list that was scrolled down would be noted at a place it was not left at.
 So one story scrolls far, comes back up to the band and presses Birdle's door where it stands, 24px down the page, with every card that was drawn.
 And one leaves the list from far down by a click that a script hands the door, which moves nothing: no control of the site leaves the list from there, and the story holds the place for whatever will.
-Once that list has come back, the story scrolls on with a wheel and holds the page to staying where the wheel left it: the place is held only until the visitor's first touch.
+Once that list has come back,
+the story scrolls it to the page's end by a script,
+which sends no wheel,
+touch,
+pointer or key,
+and holds the page to standing there when the list has taken its next cards.
+The list brings the page to its place once, and a scroll after that is the visitor's, whatever began it.
+Then the story scrolls on with a wheel and holds the page to staying where the wheel left it.
 **A story scrolls its list a page of cards at a time, by a script, and waits for the cards each scroll brings** (`scrollDownTo`).
 Cards that are on their way when the list is left are in the list's count and not yet on the page,
 so the list comes back a page longer than the test read;
 and a wheel's scroll arrives after the wheel's event,
 on a page that the test has gone on with.
-The story then leaves the list from two windows' heights above its end, out of the reach in which a list takes cards.
+The story then leaves the list from a place where a list rests (`farDown`): the window's foot six tenths of the way down the list.
+A list takes its next cards at a scroll that leaves less than three tenths of its length under the window's foot,
+so two windows' heights above the end are inside that reach for a long list,
+which then takes cards as it is left and as it comes back.
+**One story is a list that shows its rulings among the cards** (`./?rulings=on`).
+Its rulings stand before the cards and its first page is rulings alone.
+It is left once among the rulings,
+with three pages of them drawn and no card,
+and once among the cards after them,
+and has to come back with every ruling and every card that was drawn,
+where it stood.
+The stories count the rulings a list has drawn beside its cards, which is none in every other story.
 The other stories:
 a link's view with its own sets and language,
 with no cookie written,

@@ -739,13 +739,23 @@ test('a list that shows its rulings among the cards comes back with every ruling
   await asLeft(page, left, 'left among its rulings, after "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
 
-  // On down the list, past the last ruling, until cards of a later page are drawn.
-  await scrollDownTo(page, 2 * firstPage(page))
+  // On down the list, past the last ruling, until the place far down it lies among the cards.
+  const amongCards = () => page.evaluate(() => {
+    const end = document.querySelector('app-display .list-edge').getBoundingClientRect().top + scrollY
+    const card = document.querySelector('.card-grid .card-tile')
+    return !!card && 0.6 * end - innerHeight > card.getBoundingClientRect().bottom + scrollY
+  })
+  while (!await amongCards()) {
+    const drawn = await drawnOf(page).count()
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+    await expect(drawnOf(page), 'a scroll to the page\'s end brings what the list draws next').not.toHaveCount(drawn)
+  }
+  await farDown(page)
   left = await leaveBy(page, noted, birdleDoor(page), 'a script')
-  expect(left.rulings, 'every ruling was drawn when the list was left').toBeGreaterThan(36)
+  expect(left.rulings, 'every ruling was drawn when the list was left').toBeGreaterThan(54)
   expect(left.drawn, 'cards drawn when the list was left').toBeGreaterThanOrEqual(2 * firstPage(page))
-  expect(left.first, 'a card stands first in the window').not.toBeNull()
-  expect(left.cards, 'a card of a later page').not.toContain(left.first)
+  expect(left.top, 'a card stands first in the window, past the list\'s first row').toBeLessThan(page.viewportSize().height)
+  expect(left.first, 'and it is not the list\'s first card').not.toBe(left.cards[0])
   await backBy(page, cardsDoor(page))
   await asLeft(page, left, 'with its rulings and its cards, after "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
