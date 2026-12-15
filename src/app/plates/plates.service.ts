@@ -100,7 +100,9 @@ export interface PlateLicence {
  * and whom the credit does not name, because no page that was read names that one; `did` is what
  * the line's word says that one did.
  * `race-not-told`: this card's bird is a race, the print letters the species alone, `name`, and
- * nothing that was read says which race the painted bird is.
+ * nothing that was read says which race the painted bird is; in the kind's second form (answered
+ * on 14 December 2026) the print letters the species under an older name, `older`, which
+ * Wikispecies lists for the species.
  * `name-tie-book-other-file` (answered on 14 December 2026) is for a leaf of a book: the print
  * letters `name`, which is no name of this card; its own book names the bird `book`; and the page
  * of one other file of Wikimedia Commons gives the book's name as an older name of the bird it
@@ -157,7 +159,7 @@ export type PlateNote =
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
-  | { kind: 'race-not-told', name: string }
+  | { kind: 'race-not-told', name: string, older?: string }
   | { kind: 'name-tie-book-other-file', book: string, older?: string } & ({ name: string } | { number: string })
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string }
@@ -495,6 +497,14 @@ export const NOTE_MAKER_LETTERED_NOT_NAMED = phrase('The print letters "{line}" 
 // eslint-disable-next-line max-len
 export const NOTE_RACE_NOT_TOLD = phrase('The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.')
 /**
+ * The second wording of that kind (answered on 14 December 2026), for a print that letters the
+ * species alone under an older name of it. The older name goes where `{older}` is and the name
+ * the species has today where `{name}` is. What ties the two is the list of names that
+ * Wikispecies has for the species, and the sentence says so; the race is still not known.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RACE_NOT_TOLD_OLDER = phrase('The print letters the species alone, under an older name, {older}, which Wikispecies, which volunteers write, lists for {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.')
+/**
  * An older name on a print from a book that only the page of another file ties (answered on
  * 14 December 2026). The name the print letters goes where the first braces are and the name its
  * own book gives the bird where the second are. The page of one other file of Wikimedia Commons
@@ -661,6 +671,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
   if (note.kind === 'name-tie-page-name' && note.by === 'categories')
     return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
+  if (note.kind === 'race-not-told' && note.older !== undefined)
+    return { text: NOTE_RACE_NOT_TOLD_OLDER, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
   if (note.kind === 'name-tie-list' && note.listed !== undefined)
     return { text: NOTE_NAME_TIE_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{listed}', fill: note.listed } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {

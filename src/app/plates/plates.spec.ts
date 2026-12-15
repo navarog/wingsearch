@@ -26,7 +26,7 @@ import {
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND, NOTE_YEAR_OF_THE_WORK_LETTERED,
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
-  NOTE_RACE_NOT_TOLD,
+  NOTE_RACE_NOT_TOLD, NOTE_RACE_NOT_TOLD_OLDER,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
@@ -1004,6 +1004,27 @@ describe('historical plates', () => {
 
           expect(into('Nur die Art, {name}, steht auf dem Druck.')).toEqual(['Nur die Art, Sternula nereis, steht auf dem Druck.'])
           expect(into('Nur die Art steht auf dem Druck.')).toEqual([told])
+        })
+
+        // The kind's second form (answered on 14 December 2026): the print letters the species under an older name,
+        // which Wikispecies lists for the species.
+        it('says under which older name the print letters the species, and that Wikispecies lists it for the species', () => {
+          const older: PlateNote = { kind: 'race-not-told', name: 'Anser caerulescens', older: 'Anser hyperboreus' }
+          const toldSo = 'The print letters the species alone, under an older name, Anser hyperboreus, which Wikispecies, '
+            + 'which volunteers write, lists for Anser caerulescens, and shows that species. '
+            + 'This card is one race of it, and nothing that was read says which race the painted bird is.'
+          expect(groundFacts(noted(older), english)).toEqual([toldSo])
+          expect(NOTE_RACE_NOT_TOLD_OLDER.match(/\{\w+\}/g)).toEqual(['{older}', '{name}'])
+          const into = (translated: string) =>
+            groundFacts(noted(older), words => words === NOTE_RACE_NOT_TOLD_OLDER ? translated : words)
+          expect(into('Der Druck nennt die Art {name} unter dem älteren Namen {older}.'))
+            .toEqual(['Der Druck nennt die Art Anser caerulescens unter dem älteren Namen Anser hyperboreus.'])
+          // A translation that has lost one of the two places is not used.
+          expect(into('Der Druck nennt die Art unter dem älteren Namen {older}.')).toEqual([toldSo])
+          expect(into('Der Druck nennt die Art {name} unter einem älteren Namen.')).toEqual([toldSo])
+          // The first wording's translation is not used for this one: each is a row of its own.
+          const first = (words: string) => words === NOTE_RACE_NOT_TOLD ? 'Nur die Art, {name}, steht auf dem Druck.' : words
+          expect(groundFacts(noted(older), first)).toEqual([toldSo])
         })
       })
 

@@ -3053,6 +3053,44 @@ anything else in it. **What ties the plate to the card is not this note's:** a p
 whose print gives neither name of its card whole has its line under `species` in
 `decisions.json`, as before, and that line says what is known of the race. No plate came in with
 the kind itself.
+**`race-not-told` has a second form, for a print that letters the species under an older name**
+(answered on 14 December 2026). A print can letter the species alone and under a name the species
+no longer has. The first form refuses it: its lettering does not begin with the first two words
+of the card's scientific name. And no note on how a name is tied fits: each ties a name to the
+card's bird, and the card's bird is a race that no page gives. So the note says both things
+itself: which name the print letters, with the list that has it for the species, and that the
+race is not known.
+
+```json
+"scientific": "Anser caerulescens atlanticus",
+"read": { "name": [{ "on": "plate", "words": "SNOW GOOSE. / Anser hyperboreus" },
+                   { "in": "https://species.wikimedia.org/wiki/Anser_caerulescens", "words": "Anser hyperboreus Pallas, 1769",
+                     "note": "<how the words are read>" }] },
+"notes": [{ "kind": "race-not-told", "readings": ["Anser hyperboreus", "Anser hyperboreus"], "older": "Anser hyperboreus",
+            "quotes": [{ "in": "https://species.wikimedia.org/wiki/Anser_caerulescens", "words": "Anser hyperboreus Pallas, 1769" }] }]
+```
+
+`older` is the name the print letters for the species, a name of two words, which both readings
+and the record's quote of the plate's lettering hold. `quotes` are words of the page Wikispecies
+has for the SPECIES, the first two words of the card's scientific name, and of no other page,
+and they hold the older name as a whole name: a name that is only the beginning of a longer word
+of the list is not in the list. The page is a `species` row of the fetch table, where
+`check-fetched.py` finds the words.
+The credit says: "The print letters the species alone, under an older name, Anser hyperboreus, which Wikispecies, which volunteers write, lists for Anser caerulescens, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is."
+The import refuses the form on a card whose scientific name has another number of words than
+three; where the words quoted are of another page than the species' page of Wikispecies; where
+they do not hold the older name as a whole name; where the older name is the species' own name
+(the first form is for that) or holds the word of the card's race; where the readings or the
+record's quote of the plate's lettering do not hold it; beside a note on how a name is tied; and
+with anything else in it. **The wrong change, named:** a row of the fetch table for a page of the
+race, or the race's three-word name in a quote of the record: no fetched page gives the race.
+For a record that carries the note in this form, two tests of `test/plates.test.mjs` read the
+species where they read the card: the test of a file found by the bird's name asks its page for
+no name, as for a name that a list ties, and the test of the fetch table holds a quote of
+Wikispecies to the species' page. Such a record keeps its line under `species` in
+`decisions.json`, which says that the tie rests on Wikispecies. What the import does not hold:
+that the older name is a name of the species; that is the list's word, and the credit says whose
+list it is. No plate came in with the form itself.
 
 **`maker-unsure`: the print's own line on its maker could not be read for certain.** A credit
 names the one the plate prints as its maker (the hand review's line for card 603, under `credit`

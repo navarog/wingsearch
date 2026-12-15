@@ -2447,6 +2447,32 @@ without a place,
 beside the note for a line of which a piece was read,
 with a sentence typed into it,
 and on the ground of the artist's year.
+It runs the import on that kind's second form,
+for a print that letters the species alone under an older name of the species (answered on 14 December 2026),
+on the same made-up plate:
+which passes with the species' name of today and the older name in its credit,
+also where the readings hold the whole lettering and the list has the name in capitals,
+and is refused where the words of the species' page of Wikispecies lack the lettered name or have it only as the beginning of a longer word,
+on a card that is no race,
+with a page of the race or words of the plate's own page,
+with nothing quoted,
+with a lettered name that holds the word of the card's race,
+with the species' own name as the older name,
+with an older name of three words,
+with an older name that the readings do not hold,
+with a name that the record does not quote as read on the plate,
+with two readings that differ,
+with one reading,
+with quoted words in the first form,
+with a sentence typed into it,
+and beside a note on how a name is tied.
+For a record that carries the note in that form two tests read the species where they read the card:
+a file found by the bird's name whose page gives neither name is taken with the note and refused without it and with the note in its first form,
+with the race's three-word name in the message,
+and a quote of Wikispecies,
+in the record and in the note,
+is held to the page of the species,
+which is a row of the fetch table.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17834,6 +17860,33 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and on a ground that rests on who made the plate (`artist`, `died-by-1955`):
   a maker whose name was not read cannot be counted there.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_UNREAD_BESIDE` in `plates.service.ts`).
+  No plate came in with the form itself.
+  **The kind for the card of a race has a second form** (answered on 14 December 2026), for a print that letters the species alone under an older name of the species.
+  The note then holds that name (`older`),
+  of two words,
+  beside the two readings,
+  and quotes the words of the page Wikispecies has for the species,
+  the first two words of the card's scientific name,
+  that list it as a whole name;
+  the import writes `older` into the credit beside the species' name of today,
+  and the sentence,
+  in a second wording,
+  says that the print letters the species alone under that older name,
+  that Wikispecies,
+  which volunteers write,
+  lists the name for the species,
+  and that nothing that was read says which race the painted bird is.
+  No page of the race is quoted and none is a row of the fetch table: no fetched page gives the race.
+  The import refuses the form on a card that is no race,
+  where the quoted words are of another page than the species' or do not hold the older name as a whole name,
+  where the older name is the species' own or holds the word of the card's race,
+  where the readings or the record's quote of the plate's lettering do not hold it,
+  and beside a note on how a name is tied.
+  For a record that carries the note in this form,
+  `test/plates.test.mjs` reads the species' two-word name where it asks for the card's scientific name and the species' page where it asks for the page of the card's bird,
+  and for every other record it asks what it asked before;
+  such a record keeps a line under `species` that says that the tie rests on Wikispecies.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RACE_NOT_TOLD_OLDER` in `plates.service.ts`).
   No plate came in with the form itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

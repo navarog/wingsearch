@@ -1590,6 +1590,12 @@ MAKER_LETTERED_NOT_NAMED = 'maker-lettered-not-named'
 # nor its book says which race was drawn. The note holds the name the print letters, as each of two readings gives
 # it, and nothing else: the credit says what is known, that the print shows the species and letters the species
 # alone, and what is not, which race the painted bird is.
+# The kind's second form (answered on 14 December 2026): the print letters the species alone under an older name of
+# the species, which is no name of the card. The note then holds that name ("older") beside the two readings, and
+# quotes the words of the page Wikispecies has for the SPECIES that list it, as a whole name: the page of the first
+# two words of the card's scientific name, never a page of the race, which no fetched page gives. The credit says
+# that the print letters the species alone under that name, that Wikispecies lists the name for the species, and
+# that which race the painted bird is was read nowhere.
 RACE_NOT_TOLD = 'race-not-told'
 # An older name on a print from a book that only the page of another file ties (answered on 14 December 2026). The
 # print letters a name that is no name of the card; the plate's own book gives the bird another name in its text,
@@ -3599,7 +3605,13 @@ def race_problems(record, note, kinds):
     two are alike, and the lettered name is the name of the card's species: the first two words of the card's
     scientific name, which has three. The record quotes that lettering as read on the plate ("read.name"). A print
     that letters the race itself needs no note, and a print that letters another name has a note on how that name is
-    tied, which this note does not stand beside."""
+    tied, which this note does not stand beside.
+
+    The second form (answered on 14 December 2026) is for a print that letters the species alone under an older name
+    of the species: "older" is that name, of two words, which both readings and the record's quote of the plate's
+    lettering hold and which holds no word of the card's race; "quotes" are words of the page Wikispecies has for the
+    card's SPECIES (the first two words of the card's scientific name), and of no other page, that hold the older
+    name as a whole name. A page of the race is quoted nowhere: no fetched page gives it."""
     kind, found = note['kind'], []
     scientific, species = text(record.get('scientific')), species_of(record)
     if species is None:
@@ -3612,6 +3624,38 @@ def race_problems(record, note, kinds):
     elif text(readings[0]) != text(readings[1]):
         found.append(f'"notes" ({kind}): the two readings differ ({readings[0]!r} and {readings[1]!r}): the note is for a name that two '
                      f'readers read alike')
+    elif species is not None and 'older' in note:
+        # The second form: an older name of the species, which the list of the species' own page has.
+        race, older = lettered(scientific).split()[2], text(note.get('older'))
+        page = WIKISPECIES + species.replace(' ', '_')
+        on_the_plate = [text(entry.get('words')) for entry in (record.get('read') or {}).get('name') or []
+                        if isinstance(entry, dict) and entry.get('on') == 'plate']
+        unquoted = quotes_problems(kind, note)
+        if not re.fullmatch(r'[^\W\d_]+ [^\W\d_]+', older):
+            found.append(f'"notes" ({kind}): "older", the older name of the species that the print letters, a name of two words, which '
+                         f'the credit gives')
+        elif lettered(older) == lettered(species):
+            found.append(f'"notes" ({kind}): "older" ({older!r}) is the name of the card\'s own species, {species}: a print that letters '
+                         f'that name has the note in its first form, the kind and "readings", and "older" and "quotes" are left out')
+        elif race in words(older) or race in words(readings[0]):
+            found.append(f'"notes" ({kind}): the print letters {text(readings[0])!r}, which holds {race}, the word of the card\'s race: the '
+                         f'note is for a print that letters the species alone, and is left out')
+        elif lettered(older) not in lettered(readings[0]):
+            found.append(f'"notes" ({kind}): the two readings of the print\'s lettering do not hold {older!r}: the credit gives the name '
+                         f'as both readers read it')
+        elif not any(lettered(older) in lettered(printed) for printed in on_the_plate):
+            found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {older!r}: the name '
+                         f'the credit gives is a name the record quotes as read on the plate')
+        found += unquoted
+        if unquoted:
+            pass
+        elif not all(text(quote.get('in')) == page and 'field' not in quote for quote in note_quotes(note)):
+            found.append(f'"notes" ({kind}): the words quoted are of the page Wikispecies has for the card\'s species, {species} ("in": '
+                         f'{page}), and of no other page: no fetched page gives the race, and the list of the species ties the name the '
+                         f'print letters to the species')
+        elif re.fullmatch(r'[^\W\d_]+ [^\W\d_]+', older) and not any(holds_name(quote['words'], older) for quote in note_quotes(note)):
+            found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {species} do not hold {older!r}, the name '
+                         f'the print letters, as a whole name: the list of the species ties no other name')
     elif species is not None:
         race = lettered(scientific).split()[2]
         if words(readings[0])[:2] != lettered(species).split():
@@ -3626,10 +3670,16 @@ def race_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {text(readings[0])!r}: '
                          f'the name the note gives is a name the record quotes as read on the plate')
     beside = [other for other in NAME_TIES + (NAME_TIE_OLDER,) + NAME_TIES_BY_ANOTHER_PAGE if other in kinds]
-    if beside:
+    if beside and 'older' in note:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says how another name than the card\'s is '
+                     f'tied to the card\'s bird: this note ties the name the print letters to the card\'s species and says that the race '
+                     f'is not known, and the two do not stand together')
+    elif beside:
         found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says how another name than the card\'s is '
                      f'tied: this note is for a print that letters the name of the card\'s own species, and the two do not stand together')
-    if set(note) - {'kind', 'readings'}:
+    if 'older' in note and set(note) - {'kind', 'readings', 'older', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "older" and "quotes", and nothing else')
+    elif 'older' not in note and set(note) - {'kind', 'readings'}:
         found.append(f'"notes" ({kind}): the kind and "readings", and nothing else')
     return found
 
@@ -4099,6 +4149,8 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the name of the species, which the print letters alone, on the card of a race
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
+              # the older name of the species that the print letters (the kind's form of 14 December 2026)
+              **({'older': note['older']} if note['kind'] == RACE_NOT_TOLD and 'older' in note else {}),
               # the other bird that the same structured data names under the lettered name, where the note has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_INFERRED and text(note.get('another')) else {}),
               # the earlier name that the plate's own book gives the bird, which the list of names has for the card's bird
