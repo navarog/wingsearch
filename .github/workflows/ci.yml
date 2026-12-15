@@ -18,7 +18,7 @@ concurrency:
 #
 #   build          6 to 7m expected (9m 28s on 8 Dec 2026 with the bird pages' checks in it and
 #                  before the tests of the maps of recorded sightings were in its data step)
-#   bird-pages     about 12m expected with 392 birds (see the job)
+#   bird-pages     four parts side by side, which no run has timed yet (see the job)
 #   browser-tests  11 to 18m expected for the slowest shard (see the job)
 #   visual-diff    4m 7s on 3 Dec 2026
 #   deploy         54s on 3 Dec 2026
@@ -140,28 +140,52 @@ jobs:
 
   # The checks of the part about the bird that run Python: every page against its record, the
   # faults planted for that check, the way in and the measure of a map's pixels (CLAUDE.md,
-  # "The bird side of a bird's page"). They read every page of the part, so they take longer
-  # with every bird that gets one: on one machine about 4 and a half minutes with 193 birds and
-  # 11 and a half with 392, which no run of the workflow has timed. They were part of the build
-  # job's data step until 8 Dec 2026, when that job, which every browser shard waits for,
-  # took 9m 28s with 193 birds. Here they start with the build and hold nothing up but the
-  # deploy, which needs this job. On a push to master, which runs no browser test, the deploy
-  # waits for this job and the build job alone, and this one is the longer: on the push of
-  # 11 Dec 2026 it took 10m 21s with 568 birds and the build job 6m 47s.
-  # The step below runs their file whole and sets no variable:
-  # the build job's data step runs the rest of the file and leaves these checks here, and
-  # test/ci-bird-pages.test.mjs holds the two to each other. They are plain Python and Node
-  # with no package, so nothing is installed. When this job takes longer than the slowest
-  # browser shard does, the check is what to cut, by bird.
+  # "The bird side of a bird's page"). They were part of the build job's data step until
+  # 8 Dec 2026, when that job, which every browser shard waits for, took 9m 28s with 193 birds.
+  # Here they start with the build and hold nothing up but the deploy, which needs this job. On
+  # a push to master, which runs no browser test, the deploy waits for this job and the build
+  # job alone.
+  #
+  # They were one job at first, which ran their file whole, and that job was the longer of the
+  # two: on the runs of six pull requests of 15 Dec 2026 it took 17m 29s to 27m 50s, where the
+  # build job took 9m 1s to 12m 22s. That time is not in the number of pages. One machine's
+  # times of the four scripts on 15 Dec 2026, each alone and the four side by side: the pages
+  # against their record with the build's own tests of the map 3m 2s, the way in 4m 49s, the
+  # measure of a map's pixels 10s, and the planted faults 23m 59s, three quarters of the sum:
+  # each of the 231 faults runs the check anew, about 6 seconds a fault there. The list of
+  # faults had grown, more than the birds.
+  #
+  # So the job is cut along the file's own tests and along the list of faults, not along the
+  # birds, and runs as the parts of the matrix below, side by side. The part `others` runs
+  # every test of the file that runs a script but the test of the planted faults. Each part
+  # `faults-k-of-n` runs that test on share k of n of the script's list: fault number i of the
+  # list, from 0, is of share i mod n + 1, and every share tries all the script's measures.
+  # The tests that run no script run in every part. No check is cut: each runs once a run, as
+  # before. The step hands the file its part (BIRD_SIDE_PART), and a part the file does not
+  # know is red. test/ci-bird-pages-parts.test.mjs holds the list, the variable, the file's
+  # kinds of part and the script's shares to each other. The build job's data step runs the
+  # rest of the file and leaves these checks here (BIRD_SIDE_RECORD), and
+  # test/ci-bird-pages.test.mjs holds those two to each other. They are plain Python and Node
+  # with no package, so nothing is installed.
+  #
+  # When a part of the faults takes longer than the build job does, add a share: the number of
+  # shares is the list below and nothing else (for four, faults-1-of-4 to faults-4-of-4).
   bird-pages:
     runs-on: ubuntu-latest
     # The limit is for a stuck or a very slow run, which is cancelled when it reaches it. It is
-    # 60 since 15 Dec 2026 and was 40: the slowest run read that day took 27m 50s with 713 birds.
+    # 60 since 15 Dec 2026 and was 40: the slowest run read that day took 27m 50s with 713 birds,
+    # as one job. It is the limit of each part now, and the number was left as it is: no run of
+    # the workflow has timed a part.
     # CLAUDE.md gives the number too, and test/ci-bird-pages.test.mjs holds the two to each other.
     timeout-minutes: 60
     # It runs the PR's own checks, and only needs to read the repository.
     permissions:
       contents: read
+    strategy:
+      # A red part does not stop the others: one run shows every failing check.
+      fail-fast: false
+      matrix:
+        part: [others, faults-1-of-3, faults-2-of-3, faults-3-of-3]
 
     steps:
       - uses: actions/checkout@v4
@@ -173,6 +197,8 @@ jobs:
 
       - name: Check the bird pages against their record
         run: node --test test/bird-side.test.mjs
+        env:
+          BIRD_SIDE_PART: ${{ matrix.part }}
 
   # The Karma specs never render the page; these load the build the build job made, the way
   # Pages serves it, in Chromium. A blank page or a console error fails its shard, and with
@@ -309,10 +335,11 @@ jobs:
   # takes over 8 minutes, add shards.
   #
   # Every time above is of a shard that has a machine as soon as the build job has passed. The
-  # run of a pull request then has 142 jobs that want one at once (these shards, bird-pages and
-  # the visual comparison), where it had 40 with thirty-eight shards and 20 with nineteen; a
-  # manual run has 141 (these shards and bird-pages); and a push to master has one, bird-pages,
-  # where it had 141 while it ran the shards. On the two runs of 11 Dec 2026 named above, of
+  # run of a pull request then has 145 jobs that want one at once (these shards, the four parts
+  # of bird-pages and the visual comparison), where it had 142 while bird-pages was one job, 40
+  # with thirty-eight shards and 20 with nineteen; a manual run has 144 (these shards and the
+  # parts of bird-pages); and a push to master has four, the parts of bird-pages, where it had
+  # one while bird-pages was one job and 141 while it ran the shards. On the two runs of 11 Dec 2026 named above, of
   # 143 jobs each, at most 40 jobs were at work at once: shards wait for a machine, and the
   # last of them ends that much later. By the reckoned times above and a minute's set-up a
   # shard, the shards take about 560 minutes of machines by that most as a hundred and forty
@@ -489,7 +516,8 @@ jobs:
 
   deploy:
     # Runs as soon as the build job and the checks of the bird pages have passed on master, on
-    # a push and on a manual run. It needs no job of the browser tests: on a push they do not
+    # a push and on a manual run: bird-pages is a matrix, and a job that needs it waits for every
+    # part of it. It needs no job of the browser tests: on a push they do not
     # run, and on a manual run they run beside it and hold nothing (see their job, above). It
     # deploys to the `github-pages` environment; nothing in this file waits for an approval.
     if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
