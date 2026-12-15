@@ -1229,6 +1229,125 @@ def f_machine_path_in_a_working_list():
     return BIRDS[0], {rel: REPO.text(rel).replace('{', '{"kept at": "%s", ' % path, 1)}, rel
 
 
+# ---- the search for a path of a machine, from one run of the check to the next ----
+# This test runs the check once for each fault, in one process, and a fault changes one or two of the texts that were
+# taken in. The check keeps what its search for a path of a machine found in a text for as long as its process runs,
+# under the SHA-256 of the text's bytes, so that a text is searched once and a text with other bytes again. The six
+# measures below hold that from both sides, over one sequence of runs of the check on one bird, made once: a text that
+# was searched is not searched again, and what was kept is never the answer for other bytes, for another name or for
+# a text that was not read. The searches are counted where they are made: while the sequence runs, a stand-in that
+# counts and passes on takes the place of the check's pattern.
+class CountedSearch:
+    """Stands in for the check's pattern of a machine's path: counts the searches of a run, keeps the first few texts
+    that were searched, and passes each search on to the pattern."""
+
+    def __init__(self, pattern):
+        self.pattern, self.count, self.texts = pattern, 0, []
+
+    def search(self, text):
+        self.count += 1
+        if len(self.texts) < 8:
+            self.texts.append(text)
+        return self.pattern.search(text)
+
+
+def the_runs_of_the_search():
+    """The sequence of runs, and what each of the six statements asks of it: {'a': whether it is so, …}."""
+    slug, _, rel = f_machine_path_in_a_working_list()
+    readme = pieces.BUILD + '/README.md'
+    others = [r for r in sorted(MANIFEST['files']) if r.startswith(pieces.BUILD + '/tools/') and r.endswith('.json') and r != rel]
+    # The path is put together here, as in the faults above, and written over as many letters of the working list:
+    # the text has as many bytes as before, and a memory that knew a text by its name and its length would not see it.
+    path = '/' + 'home' + '/reader/scans'
+    text = REPO.text(rel)
+    room = re.search(r'[A-Za-z ]{%d,}' % len(path), text)
+    if not others or not REPO.has(readme) or not room:
+        raise CannotPlant('no second working list of the build, no README of the build, or no run of letters in %s to write a path over' % rel)
+    other, planted = others[0], text[:room.start()] + path + text[room.start() + len(path):]
+    # The build's README holds no path. The bytes that hold one are its text and a line more: one line for the run
+    # that gives them to both names, another for the two runs that give them to one name each.
+    in_one_run, in_two_runs = (REPO.text(readme) + 'Kept at %s, %s.\n' % (path, where) for where in ('in one run', 'in two runs'))
+    d = doc(slug)
+    own = [d['part'] + d['boxes'], REPO.text(facts(slug)), REPO.text(texts(slug))]      # what the check searches of the bird itself, in its order
+    counted = CountedSearch(check.MACHINE)
+
+    def run(changed):
+        """One run of the check on the bird: (its findings of a path, how many searches it made, the first texts it searched)."""
+        counted.count, counted.texts = 0, []
+        said = check.problems(REPO.with_(changed), only=[slug])
+        return [w for k, w in said if k == 'path'], counted.count, counted.texts
+
+    def stops(changed):
+        try:
+            run(changed)
+        except UnicodeDecodeError:
+            return True
+        return False
+
+    def names(paths, name):
+        """The one finding of a path names this file, at its beginning."""
+        return len(paths) == 1 and paths[0].startswith(name + ' holds ')
+
+    check.MACHINE = counted
+    try:
+        run({})
+        second, third = run({}), run({})
+        with_the_path = run({rel: planted})
+        as_it_is_again = run({})
+        under_another_name = run({other: planted})
+        both = run({readme: in_one_run, other: in_one_run})
+        other_first, readme_alone = run({other: in_two_runs}), run({readme: in_two_runs})
+        unread = [stops({rel: text.encode('utf-8') + b'\xff'}) for _ in range(2)]
+    finally:
+        check.MACHINE = counted.pattern
+    return {
+        'a': second[1:] == (len(own), own) and third[1:] == (len(own), own),
+        'b': (len(planted.encode('utf-8')) == len(text.encode('utf-8')) and with_the_path[1] == second[1] + 1 and with_the_path[2][len(own):] == [planted]
+              and names(with_the_path[0], rel) and path in with_the_path[0][0]),
+        'c': as_it_is_again == ([],) + second[1:],
+        'd': names(under_another_name[0], other),
+        'e': names(both[0], other) and names(other_first[0], other) and not readme_alone[0],
+        'f': unread == [True, True],
+    }
+
+
+SEARCH_RUNS = {}
+
+
+def of_the_search(statement):
+    """Whether a statement of the sequence is so. The sequence is run at the first asking, and once."""
+    if not SEARCH_RUNS:
+        try:
+            SEARCH_RUNS.update(the_runs_of_the_search())
+        except CannotPlant:
+            SEARCH_RUNS.update(dict.fromkeys('abcdef', False))
+    return SEARCH_RUNS[statement]
+
+
+def a_text_is_searched_once_a_process():
+    return of_the_search('a')
+
+
+def a_text_changed_at_the_same_length_is_searched():
+    return of_the_search('b')
+
+
+def the_text_as_it_was_is_not_judged_by_the_changed_one():
+    return of_the_search('c')
+
+
+def a_path_is_named_under_the_name_whose_bytes_hold_it():
+    return of_the_search('d')
+
+
+def a_name_that_is_let_off_lets_off_no_other():
+    return of_the_search('e')
+
+
+def a_text_that_cannot_be_read_stops_every_run():
+    return of_the_search('f')
+
+
 def f_file_changed_by_hand():
     rel = sorted(r for r in MANIFEST['files'] if r.startswith(pieces.BUILD + '/page/sections/specs/'))[0]
     return BIRDS[0], {rel: REPO.text(rel).replace('"', '“', 1)}, rel
@@ -1400,6 +1519,19 @@ MEASURES = (
     ('a page whose map no book fills, and whose box “About this map” lists what the bird’s book names and the map does not draw, is named for '
      'nothing but its hashes', a_map_no_book_fills_may_list_what_its_book_names),
     ('the check reads that list by the pattern of the build’s own checker', the_list_is_read_as_the_builds_checker_reads_it),
+)
+# What the check keeps of its search for a path of a machine from one run to the next of one process (the sequence of
+# runs above, made once for the six of them).
+MEASURES += (
+    ('a text that was searched for a path of a machine is not searched again in the same process: after one run of the repository as it is, a second run '
+     'and a third search the bird’s own three texts and no other', a_text_is_searched_once_a_process),
+    ('a text changed to hold a path of a machine, with as many bytes as before, is searched: one search more, and one finding of a path, which names that '
+     'file and holds the path', a_text_changed_at_the_same_length_is_searched),
+    ('the repository as it is, run after that, is searched as before the change and is named for no path', the_text_as_it_was_is_not_judged_by_the_changed_one),
+    ('the changed text’s bytes under another text’s name, the first text as it is, are named once: under the other name', a_path_is_named_under_the_name_whose_bytes_hold_it),
+    ('a name that is let off lets off no other: the build’s README and another text with the same bytes, which hold a path, are named once in one run, '
+     'under the other name; and the other text first, then the README alone, are named once and then not at all', a_name_that_is_let_off_lets_off_no_other),
+    ('a text that cannot be read as UTF-8 stops the run, the second time as the first', a_text_that_cannot_be_read_stops_every_run),
 )
 
 
