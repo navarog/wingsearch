@@ -289,6 +289,8 @@ export const familyNames = (family: Family): string[] => [...membersOf(family).v
 export type CardKind = 'bird' | 'hummingbird' | 'bonus'
 
 let cards: Map<number, { kind: CardKind, part: boolean, plate: boolean }> | null = null
+/** What a spec says of some cards in the place of the two lists (`tryCards`). Null on the site: nothing is said there. */
+let tried: Map<number, { part?: boolean, plate?: boolean }> | null = null
 /**
  * The card with this number: its kind, whether its page ends with the part about the bird (the
  * list in the bundle says which birds have one, by scientific name) and whether its page has a
@@ -306,7 +308,21 @@ export const cardOf = (number: number): { kind: CardKind, part: boolean, plate: 
     for (const card of BonusCards)
       cards.set(card.id, { kind: 'bonus', part: false, plate: false })
   }
-  return cards.get(number)
+  const card = cards.get(number)
+  const spec = card && card.kind !== 'bonus' ? tried?.get(number) : undefined
+  return spec ? { kind: card.kind, part: spec.part ?? card.part, plate: spec.plate ?? card.plate } : card
+}
+
+/**
+ * For specs only: of the bird and hummingbird cards with these numbers, whether the card's page
+ * ends with the part about the bird and whether it has a historical plate are what is said here,
+ * until this is called again; what is not said of a card stays as the two lists have it. Without
+ * an argument every card is as the lists have it. A card's kind is the data's whatever is said, a
+ * bonus card has neither, and a number no card has stays no card. Nothing in the app calls this,
+ * so nothing a visitor does can (test/count.test.mjs).
+ */
+export const tryCards = (known?: Iterable<readonly [number, { part?: boolean, plate?: boolean }]>): void => {
+  tried = known ? new Map(known) : null
 }
 
 /**
