@@ -3,8 +3,8 @@ import HummingbirdCards from '../assets/data/hummingbirds.json'
 import Sides from '../assets/data/bird-side/index.json'
 import ExtraAssets from '../assets/data/extra-assets.json'
 import {
-  CARD_KINDS, FAMILIES, FILE_KINDS, JUMP_SECTIONS, MAP_VIEWS, MET, PART_SECTIONS, SEARCH_KINDS, SHOWN_IN, cardNumber, cardOf, familyNames,
-  fileKind, isFamily, memberName, pageMaps, said, sectionAt, sectionOf, speciesSite,
+  CARD_KINDS, CardKind, FAMILIES, FILE_KINDS, JUMP_SECTIONS, MAP_VIEWS, MET, PART_SECTIONS, SEARCH_KINDS, SHOWN_IN, cardNumber, cardOf,
+  familyNames, fileKind, isFamily, memberName, pageMaps, said, sectionAt, sectionOf, speciesSite, tryCards,
 } from './count-families'
 import { birdCards } from './store/card-data'
 import { LANGUAGES } from './store/languages'
@@ -132,6 +132,73 @@ describe('the families of the count without cookies', () => {
     expect(new Set(numbers).size).toBe(numbers.length)
     for (const none of [0, 1, -182, 182.5, 99999, NaN, undefined, null, '182'])
       expect(cardOf(none as number)).withContext(String(none)).toBeUndefined()
+  })
+
+  // The door for specs (`tryCards`): a spec of the count says which of its cards has the part and
+  // which a plate, so that it has a card of each kind whatever the data holds.
+  it('take what a spec says of a card\'s part and plate in the place of the two lists, with the data\'s kind, '
+    + 'leave every other card and a number no card has as they are, and know every card by the lists again once they are put back', () => {
+    /** What the two lists of the bundle say of a card, read here once more. */
+    const listed = (card: { id: number, 'Scientific name': string }, kind: CardKind) =>
+      ({ kind, part: Object.hasOwn(Sides.birds, card['Scientific name']), plate: Object.hasOwn(ExtraAssets.plates, String(card.id)) })
+    const byTheLists = () => {
+      for (const card of birdCards)
+        expect(cardOf(card.id)).withContext(String(card.id)).toEqual(listed(card, 'bird'))
+      for (const card of HummingbirdCards)
+        expect(cardOf(card.id)).withContext(String(card.id)).toEqual(listed(card, 'hummingbird'))
+      for (const card of BonusCards)
+        expect(cardOf(card.id)).withContext(String(card.id)).toEqual({ kind: 'bonus', part: false, plate: false })
+    }
+    const [bird, second, third] = birdCards
+    const [hummingbird] = HummingbirdCards
+    const [bonus] = BonusCards
+    const NONE = [0, 1, 99999, -bird.id]
+    byTheLists()
+
+    try {
+      // Each card is said to be what the lists say it is not, and the bonus card and a number no card has to have both.
+      const is = { bird: listed(bird, 'bird'), second: listed(second, 'bird'), hummingbird: listed(hummingbird, 'hummingbird') }
+      tryCards([
+        [bird.id, { part: !is.bird.part, plate: !is.bird.plate }],
+        [hummingbird.id, { part: !is.hummingbird.part, plate: !is.hummingbird.plate }],
+        [bonus.id, { part: true, plate: true }],
+        ...NONE.map(none => [none, { part: true, plate: true }] as const),
+      ])
+      expect(cardOf(bird.id)).toEqual({ kind: 'bird', part: !is.bird.part, plate: !is.bird.plate })
+      expect(cardOf(hummingbird.id)).toEqual({ kind: 'hummingbird', part: !is.hummingbird.part, plate: !is.hummingbird.plate })
+      // A bonus card has neither, whatever is said of it, and a number no card has is no card.
+      expect(cardOf(bonus.id)).toEqual({ kind: 'bonus', part: false, plate: false })
+      for (const none of NONE)
+        expect(cardOf(none)).withContext(String(none)).toBeUndefined()
+      // Every other card is as the lists have it.
+      for (const card of birdCards.slice(1))
+        expect(cardOf(card.id)).withContext(String(card.id)).toEqual(listed(card, 'bird'))
+      for (const card of HummingbirdCards.slice(1))
+        expect(cardOf(card.id)).withContext(String(card.id)).toEqual(listed(card, 'hummingbird'))
+      for (const card of BonusCards)
+        expect(cardOf(card.id)).withContext(String(card.id)).toEqual({ kind: 'bonus', part: false, plate: false })
+
+      // What is not said of a card stays the lists': the part alone, the plate alone, and nothing.
+      tryCards([[bird.id, { part: !is.bird.part }], [second.id, { plate: !is.second.plate }], [third.id, {}]])
+      expect(cardOf(bird.id)).toEqual({ ...is.bird, part: !is.bird.part })
+      expect(cardOf(second.id)).toEqual({ ...is.second, plate: !is.second.plate })
+      expect(cardOf(third.id)).toEqual(listed(third, 'bird'))
+      // And what was said before that call is said no more.
+      expect(cardOf(hummingbird.id)).toEqual(is.hummingbird)
+
+      // Said as the lists have it, a card is as the lists have it; with no card said, every card is.
+      tryCards([[bird.id, { part: is.bird.part, plate: is.bird.plate }]])
+      byTheLists()
+      tryCards([])
+      byTheLists()
+
+      tryCards([[bird.id, { part: !is.bird.part, plate: !is.bird.plate }]])
+      expect(cardOf(bird.id)).not.toEqual(is.bird)
+    } finally {
+      tryCards()
+    }
+    // Put back: every card by the two lists, as the app has it.
+    byTheLists()
   })
 
   it('read a card\'s number from an address as the router writes it, and nothing else of the address', () => {
