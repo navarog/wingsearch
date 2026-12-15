@@ -15,6 +15,9 @@ const BONUS = { id: 1000, name: 'Anatomist' }
 
 const dialog = (page: Page) => page.getByRole('dialog')
 const isFocused = (tile: Locator) => tile.evaluate(el => el === document.activeElement)
+/** The page's next pass has drawn what a key changed: two frames in the page, which that pass comes before. */
+const drawn = (page: Page) =>
+  page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
 
 /**
  * Types the card's name into the search box, then presses Tab until its tile has the focus. In a
@@ -26,6 +29,13 @@ const isFocused = (tile: Locator) => tile.evaluate(el => el === document.activeE
 async function tabToTile(page: Page, name: string) {
   await searchBox(page).focus()
   await page.keyboard.type(name)
+  // The list of this search, before a key goes to a tile of it. A tile is in sight as soon as the
+  // list of the name's first letters is drawn, and the list of its last letters makes a bonus card's
+  // tile anew: drawn after Tab and Enter, it took the tile that had the keyboard out of the page, and
+  // the card gave the keyboard back to no tile. Measured on 15 Dec 2026 on a page 300 ms late: red
+  // in 1 of 48 runs, and in 8 of 24 with the name typed 60 ms a key. No text of the page tells the
+  // list of the last letter from the list before it, so the wait is for the pass that draws it.
+  await drawn(page)
   const tile = tiles(page).filter({ has: page.locator('.title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
     .locator('mat-card')
   await expect(tile).toBeVisible()
