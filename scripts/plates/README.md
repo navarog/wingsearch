@@ -321,11 +321,11 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 508 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 507 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 24 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 42 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 50 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 18 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
+| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 19 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 | `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 7 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
 
@@ -334,11 +334,11 @@ read nowhere.** Someone whose plate was in print in 1849 was by then no younger 
 is known to have lived past 122: 1849 − 16 + 122 = 1955. So the artist died in 1955 at the latest,
 more than 70 years ago, whoever the artist was. The import has the three numbers (`PRINTED_BY`,
 `PAINTER_DEAD_BY`), and the credit prints the two years. The ground asks for one year that was
-read, not "c. 1840" and not a span: sixteen of the eighteen plates are from Temminck's *Nouveau recueil* (1838),
+read, not "c. 1840" and not a span: sixteen of the nineteen plates are from Temminck's *Nouveau recueil* (1838),
 Des Murs' *Iconographie ornithologique* (1849), Spix's *Avium species novae* (its second volume,
 1825, and the first in the edition of 1838) and the *Magasin de Zoologie* (1841), and Gould's *The Birds of Australia* (1848), for the two plates of it on whose scans no line that names an artist can be read (the Lesser Frigatebird's, card 304, whose lettering lies in the book's gutter, and the Royal Spoonbill's, card 335, whose scan shows no line at the picture's lower left),
 and Catesby's *The Natural History of Carolina, Florida, and the Bahama Islands* (the edition of 1771), for the one plate of it, which bears no lettering and names nobody;
-the other two are files of Wikimedia Commons. The Bananaquit's (card 606) is a plate of *Zoological
+the other three are files of Wikimedia Commons. The Bananaquit's (card 606) is a plate of *Zoological
 Illustrations* whose page gives its date as "March 1822" and names William Swainson as its author,
 without his years; that page states the public domain by a box of Project Gutenberg, which no ground
 of the pack rests on, so the plate stands on the year alone, as the sixteen from books do. The
@@ -348,7 +348,9 @@ description, which names the edition the plate is of, "seconde édition de 1828"
 note says that the date is the edition's and that the ground rests on it (`year-of-the-work`; the
 row of the table above names both ways for a file of Wikimedia Commons). Its print letters an
 engraver whom no fetched page names, so the plate does not stand on `artist`, and its scan is
-under a licence as well ("A licence that asks for credit", below). The volume of
+under a licence as well ("A licence that asks for credit", below).
+The Horned Guan's (card 637) is a plate of *The Genera of Birds* whose page gives its year in its date field, "1849", and the record's note says that the date is the volume's and that the ground rests on it (`year-of-the-work`). The plate came into the pack on the ground `artist`, on the year of death of the one its page names as its author; no signature and no maker's line was found on its scan, and the page does not say who drew the plate (`maker-not-lettered`). It was answered on 14 December 2026 that its record moves to the ground that rests on the volume's year and names nobody; the credit's name, work and year are as they were.
+The volume of
 the *Magasin* binds the journal's numbers of several years, so that neither its record, which
 gives "1839 - 1844", nor its title page has the plate's year: the year is quoted from the plate's
 own line, "Mag. de Zoologie. 1841.", and from the foot of the first page of the plate's text,
@@ -3039,7 +3041,7 @@ its page (the table of "The seven grounds"): a page's date field can hold the da
 put there. The import refuses the note without `of`, with words quoted from another page than the
 plate's own, with quoted words that do not hold the record's date, beside `year-not-known` and
 with anything else in it. No plate came in with the kind itself, and the rule is shown on the two
-made-up records and on the pack's one file of Wikimedia Commons on that ground.
+made-up records and on one of the pack's files of Wikimedia Commons on that ground.
 
 **`two-years-on-page`: the plate's page gives two years.** Answered on 14 December 2026. The page
 has one year in its date field, which the credit shows, and another elsewhere, and nothing that
@@ -5007,7 +5009,7 @@ The White-Bellied Woodstar's plate: The plain cut kept the whole plant the bird 
 - the Grassland Sparrow's (628), the Horned Guan's (637) and the Red-Billed Scythebill's (661) have the note `maker-not-lettered` without a role: no signature and no maker's line was found on the scan, the credit names the one the page names (a category of the page for the Grassland Sparrow's, "The Zoology of the Voyage of H.M.S. Beagle. Part 3. Birds. 1838–1841 (John Gould)"; the Author field for the two others, "David William Mitchell (1813–1859)" and "in Alcide Dessalines d'Orbigny"), and the page does not say who drew the plate
 - the Squirrel Cuckoo's (686) has `maker-not-lettered` with the role author, because the page's Author field names the painter, and `picture-of-a-painting`: the file is taken from an article of 2009, which the page names as its source
 - the Limpkin's (643) has `maker-line-unread`, for the two small lines under the picture's lower corners, which neither of the two readings read letter for letter, and `year-of-the-work`: the credit's date, 1827–1838, is the span of the whole work
-- the Horned Guan's (637) has `year-of-the-work` too: its year, 1849, is the volume's
+- the Horned Guan's (637) has `year-of-the-work` too: its year, 1849, is the volume's; since its record moved to the ground `printed-by-1849` ("The seven grounds", above), the plate's public-domain ground rests on that year, and the note's sentence in the credit says so
 - the Bee Hummingbird's (2001) and the White-Bellied Woodstar's (2007) have `maker-unsure`, whose two readings hold the one word of the maker's line that both readers read alike, "d.", and `two-years-on-page`: the page's Date field has 1877, and its Source field ends with another year, 1861
 - the Screaming Piha's (676) has `maker-unsure`, as its record came with it, for the two small lines under the picture's corners, of which the two readings give "delt" or "del" at the left and "sc" at the right and no name, and `name-tie-other-file`: the name written by hand on the mount, Lathria cinerea, which the page of another file of Wikimedia Commons sets equal to Lipaugus vociferans
 - the White-Throated Magpie-Jay's (705) has `name-tie-page-name`: its page names the bird Calocitta formosa, and two pages of categories of Wikimedia Commons tie that name to Cyanocorax formosus

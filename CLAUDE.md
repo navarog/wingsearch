@@ -15822,9 +15822,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; eighteen plates have it.
+  It asks for one year that was read, not a span and not "c."; nineteen plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
-  Two of the eighteen are files of Wikimedia Commons.
+  Three of the nineteen are files of Wikimedia Commons.
   The Bananaquit's (card 606) quotes its year from the date field of the file's page,
   which names its author without his years and states the public domain by a box of Project Gutenberg,
   on which no ground rests.
@@ -15832,6 +15832,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which names the edition the plate is of,
   with the note that says that the date is the edition's and that the ground rests on it (`year-of-the-work`):
   the date field of that page holds the day the file was put there.
+  The Horned Guan's (card 637) quotes its year from the date field of the file's page, with the note that says that the date is the volume's and that the ground rests on it (`year-of-the-work`).
+  It came into the pack on the ground `artist`, and it was answered on 14 December 2026 that its record moves to the ground that rests on the volume's year and names nobody.
   (The pack has the year of Swainson's death, 1855, from the page of the Crested Oropendola's plate, card 623, and does not count it for this one.)
   (For the five from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
   "Schmidt, Matthias, 1749-1823",
