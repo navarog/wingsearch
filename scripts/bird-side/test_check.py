@@ -1251,6 +1251,20 @@ class CountedSearch:
         return self.pattern.search(text)
 
 
+class ChangedUnderTheCheck(pieces.Repo):
+    """The repository with one file that is another at its second read than at its first, and from then on: what a
+    file is to the check when it is changed on the disk while the check runs."""
+
+    def __init__(self, rel, first, then):
+        pieces.Repo.__init__(self)
+        self.rel, self.reads = rel, [first.encode('utf-8'), then.encode('utf-8')]
+
+    def bytes(self, rel):
+        if rel != self.rel:
+            return pieces.Repo.bytes(self, rel)
+        return self.reads.pop(0) if len(self.reads) > 1 else self.reads[0]
+
+
 def the_runs_of_the_search():
     """The sequence of runs, and what each of the six statements asks of it: {'a': whether it is so, …}."""
     slug, _, rel = f_machine_path_in_a_working_list()
@@ -1264,17 +1278,16 @@ def the_runs_of_the_search():
     if not others or not REPO.has(readme) or not room:
         raise CannotPlant('no second working list of the build, no README of the build, or no run of letters in %s to write a path over' % rel)
     other, planted = others[0], text[:room.start()] + path + text[room.start() + len(path):]
-    # The build's README holds no path. The bytes that hold one are its text and a line more: one line for the run
-    # that gives them to both names, another for the two runs that give them to one name each.
-    in_one_run, in_two_runs = (REPO.text(readme) + 'Kept at %s, %s.\n' % (path, where) for where in ('in one run', 'in two runs'))
+    # The build's README holds no path. The bytes that hold one, for it and another name in one run, are its text and a line more.
+    with_a_line = REPO.text(readme) + 'Kept at %s.\n' % path
     d = doc(slug)
     own = [d['part'] + d['boxes'], REPO.text(facts(slug)), REPO.text(texts(slug))]      # what the check searches of the bird itself, in its order
     counted = CountedSearch(check.MACHINE)
 
-    def run(changed):
+    def run(changed, repo=None):
         """One run of the check on the bird: (its findings of a path, how many searches it made, the first texts it searched)."""
         counted.count, counted.texts = 0, []
-        said = check.problems(REPO.with_(changed), only=[slug])
+        said = check.problems(repo or REPO.with_(changed), only=[slug])
         return [w for k, w in said if k == 'path'], counted.count, counted.texts
 
     def stops(changed):
@@ -1292,21 +1305,25 @@ def the_runs_of_the_search():
     try:
         run({})
         second, third = run({}), run({})
+        # Before the changed text is run: a run in which the file has the changed bytes when the check first reads it
+        # and is as it is from then on. What that run searched, if it searched, is the text as it is; an answer kept
+        # from it under the sum of the changed bytes would be the answer for a text that was not searched.
+        changed_while_it_ran = run(None, ChangedUnderTheCheck(rel, planted, text))
         with_the_path = run({rel: planted})
         as_it_is_again = run({})
         under_another_name = run({other: planted})
-        both = run({readme: in_one_run, other: in_one_run})
-        other_first, readme_alone = run({other: in_two_runs}), run({readme: in_two_runs})
+        readme_alone = run({readme: planted})
+        both = run({readme: with_a_line, other: with_a_line})
         unread = [stops({rel: text.encode('utf-8') + b'\xff'}) for _ in range(2)]
     finally:
         check.MACHINE = counted.pattern
     return {
         'a': second[1:] == (len(own), own) and third[1:] == (len(own), own),
-        'b': (len(planted.encode('utf-8')) == len(text.encode('utf-8')) and with_the_path[1] == second[1] + 1 and with_the_path[2][len(own):] == [planted]
-              and names(with_the_path[0], rel) and path in with_the_path[0][0]),
+        'b': (len(planted.encode('utf-8')) == len(text.encode('utf-8')) and not changed_while_it_ran[0]
+              and with_the_path[1] == second[1] + 1 and with_the_path[2][len(own):] == [planted] and names(with_the_path[0], rel) and path in with_the_path[0][0]),
         'c': as_it_is_again == ([],) + second[1:],
         'd': names(under_another_name[0], other),
-        'e': names(both[0], other) and names(other_first[0], other) and not readme_alone[0],
+        'e': names(both[0], other) and names(under_another_name[0], other) and not readme_alone[0],
         'f': unread == [True, True],
     }
 
@@ -1526,11 +1543,13 @@ MEASURES += (
     ('a text that was searched for a path of a machine is not searched again in the same process: after one run of the repository as it is, a second run '
      'and a third search the bird’s own three texts and no other', a_text_is_searched_once_a_process),
     ('a text changed to hold a path of a machine, with as many bytes as before, is searched: one search more, and one finding of a path, which names that '
-     'file and holds the path', a_text_changed_at_the_same_length_is_searched),
+     'file and holds the path; and so it is after a run in which the file had those bytes when it was first read and was as it is when it was searched',
+     a_text_changed_at_the_same_length_is_searched),
     ('the repository as it is, run after that, is searched as before the change and is named for no path', the_text_as_it_was_is_not_judged_by_the_changed_one),
     ('the changed text’s bytes under another text’s name, the first text as it is, are named once: under the other name', a_path_is_named_under_the_name_whose_bytes_hold_it),
     ('a name that is let off lets off no other: the build’s README and another text with the same bytes, which hold a path, are named once in one run, '
-     'under the other name; and the other text first, then the README alone, are named once and then not at all', a_name_that_is_let_off_lets_off_no_other),
+     'under the other name; and the other text in one run, then the README alone with the same bytes in the next, are named once and then not at all',
+     a_name_that_is_let_off_lets_off_no_other),
     ('a text that cannot be read as UTF-8 stops the run, the second time as the first', a_text_that_cannot_be_read_stops_every_run),
 )
 
