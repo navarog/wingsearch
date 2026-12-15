@@ -6825,6 +6825,8 @@ test('a credit says that the print\'s two small lines were not read for certain 
             say('the two readings do not give the same of the two lines: the note rests on what both readers read alike')],
         ['nothing read of either line', note => { note.readings = [[null, null], [null, null]] },
             say('neither reading has a word of either line: lettering of which nothing was read has the note "maker-line-unread"')],
+        ['a word read of both lines', note => { note.readings = [['del', 'sc'], ['del', 'sc']] },
+            say('the readings have a word for both lines: the note is for a print of which no letter of one line was read and of the other only its word for who did what')],
         ['one reading', note => { note.readings.pop() }, say('"readings", what each of two readers read of the print\'s two small lines: two lists of two')],
         ['a record that quotes a line of the print for its maker', (note, plate) => { plate.read.artist.push({ on: 'plate', words: 'A. v. Example del.' }) },
             say('the record quotes a line of the print that says who made it \\("read\\.artist", "on": "plate"\\), so the line was read: the credit names that one, and the note is left out')],

@@ -3416,6 +3416,10 @@ def maker_by_page_problems(record, note, kinds):
         elif not pieces:
             found.append(f'"notes" ({kind}): neither reading has a word of either line: lettering of which nothing was read has the '
                          f'note "{MAKER_LINE_UNREAD}"')
+        elif not any(unread(piece) for piece in readings[0]):
+            found.append(f'"notes" ({kind}): the readings have a word for both lines: the note is for a print of which no letter '
+                         f'of one line was read and of the other only its word for who did what, and its sentence says whose '
+                         f'that one line is')
     if lettered_makers(record):
         found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), '
                      f'so the line was read: the credit names that one, and the note is left out')
