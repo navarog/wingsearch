@@ -1045,6 +1045,33 @@
    "rests_on": [
     "frange"
    ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "18003",
+   "verdict": "true",
+   "line": "Six states are filled for a 1903 book’s words. Mexico, Manitoba, Ontario, Quebec, Maine, Florida and Oklahoma are filled for sentences of Wikipedia’s; of all but Ontario and Oklahoma those sentences name only a part, or name the state as an end of a range. The map shows less than the range. One of those sentences has a subspecies from Maine down to the north of Florida, and west into Missouri. For that sentence Maine is filled; Florida and Missouri are filled for other words, and Minnesota and Illinois, which the sentence names for how far west the range goes, are not drawn. Wikipedia’s sentences name more states than are drawn here, Oregon, Utah and California among them. The Maritime Provinces, New Zealand and Hawaii, named in the lines below, are not drawn either.",
+   "key_sha256": "e474d85a2e1daa858da085be9ebd3d1d913f295a953eb1f208f99ae3f31f98e2",
+   "note": "The six book-filled states are Texas, Colorado, New Mexico, Arizona, Kansas and Missouri (Coues 1903, pp. 727–728), and the seven Wikipedia-filled lands match their sentences: northwestern Mexico, southeastern Manitoba, southwestern Quebec and the Florida peninsula are parts, and Maine is an end of the range, while Ontario and Oklahoma are named whole. The Maine-to-northern-Florida sentence, the unfilled Minnesota and Illinois, the undrawn Oregon, Utah and California, and the undrawn Maritime Provinces, New Zealand and Hawaii all match the map's Lives list; T9 lets the map show less than the range, and the note claims nothing about the 'Eastern U. S.' entry (T2).",
+   "rests_on": [
+    "srange",
+    "frange",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s2",
+    "wp:Osceola_wild_turkey_or_Florida_wild_turkey_(Meleagris_gallopavo_osceola)/p1/s1",
+    "wp:Rio_Grande_wild_turkey_(Meleagris_gallopavo_intermedia)/p1/s1",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s2",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4",
+    "wp:Range_and_population/p3/s3",
+    "wp:Range_and_population/p3/s4",
+    "wp:Range_and_population/p4/s5"
+   ]
   }
  ]
 }

@@ -1,0 +1,1130 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus cornix",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "This crow is ash-grey, except for its head and throat, its wings, its tail and the feathers of its thighs: those are black. So are its legs and its bill.",
+   "key_sha256": "c7022a5a0cf362f9481a70844ee242c826b956d44bb344bbe4eae12b6cab3853",
+   "note": "Grounds give an ash-grey plumage except for the black head, throat […], and say 'The bill and […]'. Leaving out 'mostly glossy' and the streaks is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book says that in its plumage the grey colour is the only thing that sets it apart from the carrion crow.",
+   "key_sha256": "1ed1bb829c8ad68cca9eb000b69cec0b7628f37773ac1fb1f92202aca544ba76",
+   "note": "Saunders, 1899: 'the remainder as in the Carrion-Crow, the grey colour forming the sole distinction.' The kind of source and the year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Researchers read almost the whole genome of both crows and found the two nearly the same in their genes. One small part of the genome, under 0.28%, is not put to use in the hooded crow, and that gives its body the lighter feathers.",
+   "key_sha256": "a654fb4247065754688146252b6e5edbe8cf4b9b433d63b86301eeea121d5377",
+   "note": "Matches 'sequenced almost the […]', 'nearly genetically identical' and 'lack of expression […]'. 'Not put to use' renders lack of expression, and 'body' renders torso.",
+   "rests_on": [
+    "wp:Genetic_difference_from_carrion_crows/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Where the two crows meet they regularly pair, and their young can breed in turn. Yet on each side of that meeting line the all-black crows mate almost only with all-black ones, and the hooded crows with hooded ones.",
+   "key_sha256": "fbdb325f51d6462dfad576a68681635c17b3ba55508ea534a9873f6fa63955a2",
+   "note": "Grounds say they 'hybridise viably, and […]' and that 'Fertile hybrids are produced'. They also say each side mates 'almost exclusively' with its own kind, and the hedge is kept as 'almost only'.",
+   "rests_on": [
+    "wp:Genetic_difference_from_carrion_crows/p1/s4",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: 48–52 cm",
+   "key_sha256": "f26285f72fcaffc0a2482350b7ce4cee1b25d0e163d6a884807a51982b8d3af5",
+   "note": "'Their length varies […]' gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "span",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wings spread: 105 cm",
+   "key_sha256": "88c69bc9313cc0267e3ce9a3b65652f30d5bd82989c00517789108e506da492d",
+   "note": "'The wingspan is […]' gives the same number and unit, and it is said of the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How heavy, on average: 510 g",
+   "key_sha256": "cf4c96c7f851368ed102897ed6810f55dfbf8f216c18eb5035ca40b7661feac0",
+   "note": "'weight is on […]' gives the same figure, and the hedge 'on average' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Males tend to be the bigger birds; apart from that, male and female look much the same.",
+   "key_sha256": "e761cdbeacc42da2b619ded7d1b3def97d082648359a85068289fdff6e909088",
+   "note": "'Male hooded crows […].' The hedge 'tend to' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A chick just out of the egg is much blacker than its parents. A young bird is duller in colour, has eyes that are greyish or bluish, and at first a red mouth.",
+   "key_sha256": "b419d4ad572f80558bd9d66ee6b0b04ba13297aac094c7ff1ec16e7bb20d4855",
+   "note": "'When first hatched […]' and 'Juveniles have duller […].'",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is omnivorous and a constant scavenger, with a diet much like the carrion crow’s: scraps, carrion (animals found dead), small mammals and smaller birds, among other things.",
+   "key_sha256": "720014dc11623af848f90bb9611e0606cc79c85e16bc717281763f61d6cd040c",
+   "note": "Grounds say it is 'omnivorous, with […] 'a constant scavenger', and that it 'will also […]'. 'Among other things' fits 'also', and the gloss of carrion is plain wording.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is an egg thief on sea cliffs: it takes the eggs of cormorants, gulls and other birds while the owners are away, and will go into puffins’ burrows for eggs as well.",
+   "key_sha256": "80f024aec974575045904e01fee2ab824351e74bcdaeda97f37490b7699f9a6c",
+   "note": "The grounds say the eggs of […] on coastal cliffs when their owners […] that the crows enter puffins' burrows to steal eggs. The line says the same.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "d227ef4dd9ff1b21f485ef6eb0547e6a8f0dcd2674c57ed69a9286ec112c88cd",
+   "note": "\"The four to […]\" matches 4–6 eggs. The number and the span are the sentence's.",
+   "rests_on": [
+    "wp:Nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–19 days",
+   "key_sha256": "48c915490694787360d5de7f96f6289b1272b8f0b53ecae6bec05dd44715887b",
+   "note": "\"incubated for 17 […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days until the young fledge: 32–36 days",
+   "key_sha256": "3297a7830e9a9e5468fe6956d774de72cb9fa695a0889b6ebeb130016c0e9362",
+   "note": "\"They fledge after […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Nesting/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The nest is a bulky heap of sticks, normally in a tall tree. Old buildings, pylons and ledges of cliffs may serve too, and now and then a nest is on the ground or near it.",
+   "key_sha256": "1591ea5a835f5ad4be19db4fc341d081729488655e33f8a7b2ba62d30c27f9dd",
+   "note": "The grounds give a bulky stick nest \"normally placed in […]\", say that cliff ledges, old […]\", and that nests are \"occasionally […]\". The line keeps these hedges.",
+   "rests_on": [
+    "wp:Nesting/p1/s3",
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book names more places: inland rocks, low bushes, clumps of papyrus, the ground among heather, and even the roofs of huts.",
+   "key_sha256": "30365403a8882a9c2b933eee327fead2d7a5983e4e32f3a14b6ca7dddc3f395a",
+   "note": "Saunders, Manual of British Birds, 1899, lists inland rocks, low bushes, clumps of papyrus, the ground among heather \"or even on the roofs of huts\". The line names only places beyond those already given, and the source kind and year are right.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The eggs are blue with brown speckles and measure 4.3 cm by 3.0 cm. Only the female sits on them, and the male feeds her.",
+   "key_sha256": "de05180217b5fb8489e80a38f062b93c956d5c407f013cc27f5b43c40a4e0708",
+   "note": "The grounds give \"brown-speckled blue eggs\" of \"4.3 cm × 3.0 cm\", and say they are incubated \"by the female […]\". The line says only this.",
+   "rests_on": [
+    "wp:Nesting/p1/s6",
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It often hides food to eat later, meat and nuts above all, in places like a rain gutter, a flower pot or the earth under a bush.",
+   "key_sha256": "4b9e42292592deb848c50b002ecd618270c28fb5a728d5a8e2d23f5d8b085de9",
+   "note": "\"often hides food […]\". The hedge \"often\" is kept and leaving out insects is an omission.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Hooded crows can get themselves tools, such as a stick to reach food stuck in a crack or a tiny hole.",
+   "key_sha256": "d5008476961f9e6639d90d15a593e3e9434f323b46e85f86751c8b9b29e6bee1",
+   "note": "\"capable of tool […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "voiceb",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book on this crow and the carrion crow: practised ears are said to tell their call-notes apart quite well.",
+   "key_sha256": "881b5faa7b080f2ebc8814e2d781c87f37343ca9b13351f929c4b09079608ec6",
+   "note": "Saunders 1899 compares the two crows and says \"The call-notes are said to be quite distinguishable by practised ears\". The line keeps the hedge \"are said\".",
+   "rests_on": [
+    "food1",
+    "nest5",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map13w",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "the book has the bird common in Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "key_sha256": "7903b8753f2d4a5b2efc527cfd1af0b637752975907c9503ed16a354b119fa8b",
+   "note": "The book says \"In Scandinavia ... it is common\". The ruling of 7 Dec 2026 drawing \"Scandinavia\" as Norway (main part) and Sweden stands in T2. This item was not told T2, but T2 is among the pieces given.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map14w",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "the book calls the bird rare in Wales; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler",
+   "key_sha256": "78218e22a76b4aca26db7314fa22a31467237e966ff523370edf567bc773ca82",
+   "note": "The book says \"In Wales it is rare\". T4 (row 7, 7 Dec 2026) rules that a land called rare is filled because \"rare is not a straggler\", as the line says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book often names a part: the mainland of Scotland, the north of Russia (its part in Europe is drawn), the centre of Germany, which stands under “Lives” for its colonies though flocks also winter in northern Germany west of the Elbe. France, Spain and Italy are drawn as their main parts. For the book’s “Scandinavia” Norway (its main part) and Sweden are filled, and Wales is filled though the book calls the bird rare there: both by rulings of the map’s owner. Iceland and North-west Africa (only visited), Majorca, the Cyclades, Galizia and Slavonia (no area of the map has those names) and the Persian Gulf (a limit) stand in the legend’s words and are not drawn.",
+   "key_sha256": "31b5e536acd35f0d27fd912b6defd8c423385ec44ae558f7d60720451de5cc97",
+   "note": "The legend fills Scotland, Russia (in Europe) and Germany whole for the parts the book names (T6, T8). It draws France, Spain and Italy as main parts and fills Scandinavia and Wales by T2 and T4. Iceland (\"occasionally visits\"), North-west Africa (\"merely a visitor\"), Majorca, the Cyclades, Galizia, Slavonia and the Persian Gulf (\"as far as\") all stand in the legend's words and are not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range4",
+    "habits1",
+    "range5",
+    "nest2",
+    "nest3",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is found across the north, the east and the south-east of Europe and, in parts, the Middle East. Egypt, Israel, Jordan, Iraq, Iran, Turkey, Cyprus and Greece are named as lands where it can be found, and migrating birds get as far as Afghanistan.",
+   "key_sha256": "87178a95867a85faf99543a50d9472a24f31c2ca306f45b54107fbba50d117dc",
+   "note": "The grounds say \"found across Northern […]\" and \"can be found […]\". The line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In the British Isles it breeds all over Ireland, and regularly in Scotland’s north and west, on its islands and on the Isle of Man. In autumn some migrants reach Britain’s east coast; in the past it was a commoner visitor.",
+   "key_sha256": "2fd97eb457243e4d1f621463d977f34dde5b4896145e86989f43cf5145ec0b27",
+   "note": "The grounds say \"breeds regularly in […]\". They add \"some migratory birds […]\" and \"In the past […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "status",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q25405, as it stood on 13 November 2026: it has no statement “IUCN conservation status”.",
+   "key_sha256": "6c4fce4ffd59aa4e5eaccedf224b41693aed938dc41c844df997d24bd1a3a79d",
+   "note": "The Wikidata file for revision 2568917352 (last changed 13 November 2026) lists no P141 statement, though P141 is among the properties the tool reads."
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Europe alone, hooded and carrion crows together are estimated at 14 to 34 million birds. Their joint range is an estimated 10 million square kilometres.",
+   "key_sha256": "6e05356bd7c2d1de84c6c927e33a8e4b6285517f2c352b359de66068f707db73",
+   "note": "The line keeps the grounds' hedges and figures: \"estimated at 10 […]\" and \"an estimated 14 […]\", for the two species together.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Farmers regularly kill this crow, and so do people on grouse estates. Since 1981 it has been protected by a law, called Wildlife and Countryside Act: to kill, injure or capture one knowingly is illegal.",
+   "key_sha256": "72885be617c93b829a3f54cb41b6b179734d80028860498de04510cd6bf1a0d5",
+   "note": "The grounds say \"regularly killed by […]\" and \"Since 1981 ... protected under the […]\".",
+   "rests_on": [
+    "wp:Nesting/p4/s1",
+    "wp:Nesting/p4/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "life",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The oldest hooded crow on record was 16 years, 9 months old. How long one usually lives is not known; for the carrion crow it is four years.",
+   "key_sha256": "9fa72512e7cdc9c0b3a47993b78977fac63a25e595ec199501c328ed9f403b86",
+   "note": "The grounds say \"maximum recorded age ... 16 years, and […]\" and \"typical lifespan is […]\".",
+   "rests_on": [
+    "wp:Nesting/p2/s2",
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It drops crabs and molluscs to break them, as the carrion crow does. In Scotland, empty sea-urchin shells used to be called “crow’s cups”.",
+   "key_sha256": "42b732cf4a5fdbe580d1e46967ef8cdda9331b74d2698cb5be708220cee6e5d0",
+   "note": "The grounds say \"drops molluscs and […]'\". The line says no more than this.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A hooded crow can copy human language, as parrots can. Like all crows it is remarkably intelligent.",
+   "key_sha256": "246a8b7ee31a87cb2fd669430e98f38f26074f521425fe3e2bb6c99cf7cbc150",
+   "note": "The grounds say 'Like all crows […]'. The line says the same.",
+   "rests_on": [
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The Royston Crow is a local newspaper, started in 1855, in the town of Royston in Hertfordshire. The hooded crow is on that town’s coat of arms as well.",
+   "key_sha256": "ecf7e74bcdaa1e877d1b920466ac93611ec7a30068cc33e38cfd2755dab54480",
+   "note": "The grounds say 'The local newspaper […]', with Royston, Hertfordshire named. The line matches.",
+   "rests_on": [
+    "wp:Cultural_significance/p2/s2",
+    "wp:Cultural_significance/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Scotland is where the name “hooded crow” is first known, early in the 16th century. People there know it locally as the “hoodie”; in Northern Ireland, as a grey crow.",
+   "key_sha256": "c7d2d5d81cb2d1fc4fde51fd785f2841806a1a6126f34f9104f66c9665f9ec03",
+   "note": "The grounds say 'first known from […]'. The line adds nothing.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "“Grey crow” is also what its name means in Irish and Welsh, and in Spanish, Italian, Swedish, Danish and several Slavic languages. In Dutch it is the “pied crow”, in German the “fog crow”, in Hungarian the “dolman crow”.",
+   "key_sha256": "fe4a929db971ca1d7bf01abec38c10970a2d3d6abfb4c7c9e41db8eb04525215",
+   "note": "The grounds name Irish, Welsh, Danish, Swedish, Italian […]' for 'grey crow', and give 'pied crow' (Dutch), 'fog crow' (German) and 'dolman crow' (Hungarian). All of these match.",
+   "rests_on": [
+    "wp:Etymology/p1/s4",
+    "wp:Etymology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "namold",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In eastern England, where it was a scarce visitor that came from Scandinavia for the winter, it has had old local names such as Danish crow, winter crow and Royston crow.",
+   "key_sha256": "76c847bd8641d793d3a889c10726c0e7c0531b5ab7f64a5bb06fa0b9b7e68f0e",
+   "note": "The grounds say 'scarce winter visitor […] Royston crow, Danish crow and […]. The line names only three of them and adds nothing.",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In 2002 the British Ornithologists’ Union split it from the carrion crow as a species of its own. The new global AviBase, in 2025, counted the hooded and the carrion crow as one species again.",
+   "key_sha256": "397867e048163565cdfc2a6314645fab997639b4c9925114fa290f31e77af464",
+   "note": "The grounds say 'In 2002 ... classified as its […]' and 'in 2025, the […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 and gave it the name Corvus cornix. In Latin, Corvus means “raven” and cornix means “crow”.",
+   "key_sha256": "18360bea3cd3375778574b99d4df6646152af01f6b7303dfeed024651ea740e0",
+   "note": "The grounds say 'described by Carl […] ... 1758 10th edition', 'binomial name Corvus cornix', that Corvus is 'Latin […]' and that cornix is 'Latin for crow'. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”.",
+   "key_sha256": "d3742821bfb5301a5fc14b5a7cdeef4f6e63fc7cffc0e81a16c8fe0cf6c1e642",
+   "note": "The picture under 'small mammals' is a rodent, 'It could be a mouse or a rat', and it is held against the word as a stand-in. A line saying a rat stands for small mammals is fair.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “East Prussia it is common, migrating from the higher latitudes in autumn, at which season large flocks pass over Heligoland”, and the map does not draw it: East Prussia and Heligoland are no areas of the map’s set, and over Heligoland the flocks only pass.",
+   "key_sha256": "71bde88945540282f40ad080e464d64720066d206dc0d62074755fa0312867d8",
+   "note": "The book says 'East Prussia it is common ... large flocks pass over Heligoland'. Neither East Prussia nor Heligoland is a land the told pieces list, and 'pass over' is only passage, not a place where the bird stays. No ruling given (T1–T25) is broken.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “visits North-west India in winter”, and the map does not draw it: the book names only the north-west of that land, a small part beside the whole, and only for the winter visits of one race; the land is left unfilled.",
+   "key_sha256": "2c77fb5b9e2711506b1364bfb7c4eeecca5df223d572679f0df99854e017ff6e",
+   "note": "The book says 'A third race ... (C. sharpii), visits North-west India in winter', which is a part of India, for one race only. T12 allows a small part to be left unfilled when the line under the map says which part, and this line does so.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “Turkestan, and Siberia as far as Tomsk”, and the map does not draw it: no area of the map’s set has the name Turkestan, an old region. A ruling of 7 Dec 2026 draws a book’s Siberia as Russia in Asia; here the book gives Tomsk as how far this race goes (“as far as”), so only a part of Siberia is meant, and Russia in Asia is left unfilled.",
+   "key_sha256": "9efabe4592ef8532169e0cbada4483b8b783d867394d90bc13ea421329dbf347",
+   "note": "The book says the race 'inhabits Afghanistan, Turkestan, and Siberia as far as Tomsk'. No area of the set is named Turkestan, and 'as far as Tomsk' gives a limit. Words that are only a limit are not drawn under T2, so leaving Russia in Asia unfilled goes against no entry.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899. Greece, Turkey, Cyprus, Israel, Jordan, Iran and Iraq are added for a sentence of Wikipedia’s, which names Egypt too, and Northern Ireland for another, which has the bird breed all over Ireland. The winter lands are the book’s: the lines below do not name France, Spain or Switzerland, and the second says that such visitors to Britain were commoner in the past. Norway and Sweden are filled for the book’s “Scandinavia”, and Wales though the book calls the bird rare there. The book’s North-west India and Turkestan fill nothing, nor does its Siberia, where it has the bird only as far as Tomsk. Denmark and the lands of Europe’s east and south-east that lie between Germany, Russia and Greece, which the first line below takes in, are left plain too.",
+   "key_sha256": "8e20be2fd105e825f99bc45d53e45a536655433ee345984c02923424c25b0008",
+   "note": "The map list bears out each claim: the Wikipedia countries, Northern Ireland under Breeds for 'breeds throughout Ireland', winter lands from the book's 'only a winter-visitor', 'In the past […]', Scandinavia (T26), Wales rare (T3), and India, Turkestan and Siberia not drawn. Denmark and the lands between Germany, Russia and Greece are unfilled; the phrase 'names Egypt too' is loose but not false.",
+   "rests_on": [
+    "voice1",
+    "range5",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p2/s1",
+    "name1",
+    "name1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s3",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “On the mainland of Scotland it is only too abundant, predominating in the north and west, and becoming the representative form in the Outer Hebrides, Orkneys and Shetlands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d2666e0e5a7338c06a6feec0e9d9478f9f90e3af61cb1f16be23872fde808c98",
+   "note": "'On the mainland of Scotland it is only too abundant' says the bird is found in Scotland. The area is filled whole under Lives, as the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland also it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "607be20e4907c56a20685f6b438914ada433b4ce0d420b53c23c99b7f72045da",
+   "note": "'In Ireland also it is common' says the bird is found in Ireland, so the Lives fill is carried.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Finland, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bccf2bea1038d92a4c0e73fa47217482e9a3c2bd4d25f418b63a5580c2a18980",
+   "note": "'In Scandinavia, Finland, Northern Russia, and East Prussia it is common' names Finland as a place where the bird is found.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Finland, Northern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "02645fd8c89b83eedc94a9dba4592d8795e1bd6f186b889e072bd0d7aa02f567",
+   "note": "'Northern Russia ... it is common' names part of Russia in Europe as a place of the bird. Under the rule the whole area is filled though the book means only its north.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scandinavia”. The legend’s word rests on: the book has the bird common in Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "434a3a5ea7576b61ef6ed3848a088ec7cf95c1b1633cb8eae7e1094b9a9d2750",
+   "note": "'In Scandinavia ... it is common' is drawn as Norway (main part) and Sweden by the owner's ruling (T26), so the Lives fill is carried.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scandinavia”. The legend’s word rests on: the book has the bird common in Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "add123c1b7182cd1aa9ca64c1ea33068e5fd5886a4a9559a5abf22932ddea15f",
+   "note": "'In Scandinavia ... it is common' is drawn as Norway (main part) and Sweden by the owner's ruling (T26), so Sweden is rightly filled under Lives.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Wales it is rare”. The legend’s word rests on: the book calls the bird rare in Wales; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f8f702b344fc0523e5962b4672aa779bed0baca3cef9eca57719009d370e5336",
+   "note": "'In Wales it is rare': rare is not a straggler, and by row 7 (T3) such a land is filled, so the Lives fill follows the ruling.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Colonies of the Hooded Crow are dotted about Central Germany, are frequent in Galizia, and extend to Slavonia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc601f35ddcffb79695e76116342756e5830eade468771848a58f02d600ea637",
+   "note": "'Colonies ... are dotted about Central Germany' says the bird is found in part of Germany. Under the rule the whole area is filled though the book means only a part of it.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Corsica” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "edd0c23b30f775ce9eefaf07a3cb1436a52511597a7cd6a6df7c8d446e0d292e",
+   "note": "The book says \"It nests, however, in the islands of ... Corsica\", so the bird is found there, which carries \"Lives\". Filling Corsica as its own area of France fits T5 and T11.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Sardinia” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cea7632aa997d4801d5ade8362819c2abd504e136a5db90711a273c2045b74f4",
+   "note": "The book says \"It nests ... in the islands of ... Sardinia\", which carries \"Lives\" for the area Sardinia (T12).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "16706cf4bfc9bec479e4998380852436c94eb105d872f4831dfeda3a08043c49",
+   "note": "The book says \"on the mainland of Italy ... it is resident\". The mainland matches the area \"Italy (main part)\" (T6, T13), and being resident carries \"Lives\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It nests, however, in the islands of Majorca, Corsica and Sardinia; while on the mainland of Italy, Sicily and in the Cyclades, it is resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5daa175c0068b048dd786b583f2afa05fc0529f4fcd509b4a1567fd80f9db164",
+   "note": "The book says \"Sicily ... it is resident\", which carries \"Lives\" for the area Sicily (T14).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "29b5f1a966ba84a3666e7ab812b2835ec7739b7e788f26b7af35a5766778b24a",
+   "note": "The book says \"in Egypt it is very abundant where trees exist, breeding in February and March\", so the bird is found there. It means only part of Egypt, which is no fault under the rule. I was not given the article, so I could not check T7 or T8 against it.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Syria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “To North-west Africa it is merely a visitor, but in Egypt it is very abundant where trees exist, breeding in February and March; it is also found in Syria; while eastward it can be traced as far as the Persian Gulf”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "620b23d2b24a9d7b859d83225793792ec6adfcd31944c9c1bd3365b4b7cf17ad",
+   "note": "The book says \"it is also found in Syria\", which carries \"Lives\". The words \"as far as the Persian Gulf\" are a limit and are not used for this area.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits Afghanistan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7cc6485fee4de5ba89633afdc70dac065ac57d3fc79663202e8cb3c18f7a56de",
+   "note": "The words \"inhabits Afghanistan\" are said of \"a third race ... C. sharpii\", a far land the book names for a race. T7 leaves a far land named only by an old book unfilled, and T8 bears on races counted apart today. Without the article I cannot tell whether either applies, so the fill is in doubt.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in the Isle of Man it nests annually”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "238e077864f9fb0b50b9de18a62e366afb0bbb609e65617d7dbd5df267beeb67",
+   "note": "The book says \"in the Isle of Man it nests annually\", which carries \"Breeds\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “a regular and numerous visitor to England, especially the eastern districts, from October onwards; but as a rule it departs in spring”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "65a221447e791409d865d1ad4b610ec8ebafa3e4c137d674471ff594310a8370",
+   "note": "The book says the bird is \"a regular and numerous visitor to England ... from October onwards; but as a rule it departs in spring\", which carries \"Winters\". It means mainly the eastern districts, and the whole fill follows T4, T5 and T15.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in Switzerland, France and Spain, the bird is only a winter-visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "02a9c7b7114dee2165fd6a5fb40bc741a3bfb25d7d7e785a08bb11fe6a12c563",
+   "note": "The book says \"in Switzerland ... the bird is only a winter-visitor\", which carries \"Winters\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-19",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in Switzerland, France and Spain, the bird is only a winter-visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "89fb8016fd6832e05700eb9ba6c96de8ff4713e03b3ca751ae3403c121681fd6",
+   "note": "The book says that \"in Switzerland, France and Spain, the bird is only a winter-visitor\", which fits \"Winters\". The book speaks of the bird in Europe, so T6 has France drawn as its main part (T11).",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-20",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in Switzerland, France and Spain, the bird is only a winter-visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "91e6e362af509ebb6ea90f8ea62bcab238f471d66ab173640a76aa57ac5fd6c6",
+   "note": "The same words, \"in ... Spain, the bird is only a winter-visitor\", carry \"Winters\". By T6 Spain is drawn as its main part, and T12 leaves the Balearic and Canary Islands unfilled.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-21",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In the Færoes the Hooded Crow is resident, and it occasionally visits Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e60d0a6f356a362865fd1d87faf4a7b90b1c853aa084bcff3cc5a10e8da35c9d",
+   "note": "\"In the Færoes the Hooded Crow is resident\": the Færoes are the Faroe Islands, and \"resident\" carries \"All year\". Iceland, which it only \"occasionally visits\", is not part of this item.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-22",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Cyprus”, “Greece”, “Iran”, “Iraq”, “Israel”, “Jordan” and “Turkey” are filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c173febd8a04189c5cfee13c67a1b0b628a6bba38e986bf5d8b6fd3829758e29",
+   "note": "\"The bird can […] ... and Israel\" names each of these lands as a place of the bird, which carries \"Lives\". Leaving Egypt off the item is no fault, and Afghanistan is only a limit (\"migrates as far as\").",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-23",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b1b465e4533c09a8f5a58b27c00386544922bd896d4ea5e15c2d7773510f6afc",
+   "note": "\"It also breeds […]\", said in speaking of the British Isles, means the whole island, so Northern Ireland is covered. By the 6 Dec ruling a name that holds two areas fills both, so \"Breeds\" is right (T13).",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "8a94460aa1e9a308acf746148cfca743903ef150439efeb042e8210e82c73638",
+   "note": "The sentence speaks of the Red List: \"The IUCN Red […]\". The page states no status from it.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "9bbb42174c13a6e38c3e01c14d54b6075014cf3aaf560abf8de8dd9abc8a57a1",
+   "note": "The sentence speaks of a status: \"so are evaluated […]\" under the IUCN Red List criteria. The page does not state it.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "21f37f30594aa974ca86f6f44744b306cfeae1d8fb8f8b969a955ea6000718ea",
+   "note": "The sentence speaks of a listing: \"the hooded crow […]\". That is a national list, not the IUCN Red List, but this kind of item only asks whether a status or listing is mentioned.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A crow in grey and black",
+   "key_sha256": "15716ddc906409e9247ea767062eda2c55f5affef58ae73e0e411dc7a5229cb5",
+   "note": "The grounds call it \"an ashy-grey […]\". The title claims nothing more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Genetic_difference_from_carrion_crows/p1/s3",
+    "wp:Genetic_difference_from_carrion_crows/p1/s4",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "6791ea0715f274883ca62366207add972118cb3c8e9ac9f63622fc2f8d5a06a7",
+   "note": "The 98 cm that follows the title is Wikidata's: \"wingspan: 98 centimetre\" in item Q25405, sourced to the BTO.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "365ef9b7445a48d70f342d23e18e9f9e3c03e361f62ab8405bf3197b4f3a70d5",
+   "note": "The row's figure is 48–52 cm, and the sentence says 'Their length varies […]'. 'Its length' names it correctly.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "cf1a3c06d14bc6df01985e97a34f61a80c5dc1437a21eb770fe2527ef29b6030",
+   "note": "The row's figure is 105 cm, and the sentence says 'The wingspan is […]'. 'Its wings, spread' is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings, as Wikidata has them",
+   "key_sha256": "b067ac9a9d6350d041dfe391e50a989080ef8866f9f46fd296099caf9ce623a0",
+   "note": "Wikidata's item says 'wingspan: 98 centimetre', which is the row's figure. The label rightly gives Wikidata as the source.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f8fbd225dbae504e12253eac34bbbb98c8b417fc97a5ba5196a93151cb192f07",
+   "note": "Everything under the title is about size or look: length, wingspan, weight, the difference between the sexes, and the colour of chicks and juveniles. The title claims nothing beyond this.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wd:P2050",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "9d3806bc45f1490571f997053c644902b7489c266651925588b8b5fd24ee881f",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899. That is a book of 1899, and it gives 'eggs, 4–5 in number'.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "f3da6534766d000fd86465a26434f9b58d4bfabfb5a2500a7e95836a7ecdc27e",
+   "note": "The row's figure is 17–19 days, and 'incubated for 17 […]' is time on the eggs. The label fits.",
+   "rests_on": [
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Until the young fledge",
+   "key_sha256": "f698563ba21b5321222b175ca411ae8bef67ec42d74cceee09cae6a39389aace",
+   "note": "The row's figure is 32–36 days, and the sentence says 'They fledge after […]'. The label fits.",
+   "rests_on": [
+    "wp:Nesting/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform'. The label names the game card and the nest correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4c272ed7c5dd18bd7e75cacae115a8d95c1fb42793276ddac28e25c413d44ae2",
+   "note": "Under the title stand food-hiding, tool acquisition and the 1899 book's 'call-notes are said to be quite distinguishable by practised ears'. These are behaviour and voice, and the title claims no more.",
+   "rests_on": [
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s8",
+    "food1",
+    "nest5",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "78ba6d25e149b3a686b28bc84b9d5f3b315910df4cca9f85e3adb56a34e3a573",
+   "note": "Under the title stand the lack of a Wikidata status, the estimated population and range, killing by farmers and protection under the Wildlife […], and the maximum recorded age with the unknown typical lifespan. These are conservation and life span.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Nesting/p4/s1",
+    "wp:Nesting/p4/s3",
+    "wp:Nesting/p2/s2",
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map12w",
+   "kind": "say",
+   "round": "18002",
+   "verdict": "true",
+   "line": "Wikipedia names the book’s race, sharpii, where it tells of the subspecies of the hooded crow, and has migrating birds get as far as Afghanistan",
+   "key_sha256": "1969908dd8bf644203c369f94423a28585307549152bd572e32f915979827b03",
+   "note": "The article's subspecies passage names C. c. sharpii (\"treated by others […]\"). Its range sentence says the bird \"migrates as far […]\". The line says no more than these.",
+   "rests_on": [
+    "name1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cornix",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "18002",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits Afghanistan”. The legend’s word rests on: Wikipedia names the book’s race, sharpii, where it tells of the subspecies of the hooded crow, and has migrating birds get as far as Afghanistan. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54a7df678a0e6c3d2c7944257b0c8945af52d4087832f11b46d8b5a87be25017",
+   "note": "The book says the race \"inhabits Afghanistan\": it names the area and says the bird is found there, which fits \"Lives\", and the whole land is filled per T4/T5. T7 does not bar the fill because the article also names Afghanistan (\"migrates as far […]\"), though only as a limit. T8 does not apply because the article keeps sharpii as a race of this bird, not counted apart.",
+   "rests_on": [
+    "name1"
+   ]
+  }
+ ]
+}
