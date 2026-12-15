@@ -1,12 +1,13 @@
 import { Location } from '@angular/common'
 import { Injectable, InjectionToken, inject, signal } from '@angular/core'
-import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, Router } from '@angular/router'
+import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, NavigationStart, Router } from '@angular/router'
 import { Observable, Subject } from 'rxjs'
 import { filter } from 'rxjs/operators'
-import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
+import { ListLeft, onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
 import { pageKind } from './count.service'
 import { isDailyUrl } from './daily/daily-route'
+import { ListPlace, ListPlaceService } from './list-place'
 import { Visitor, hasLine, heldBack, visitorOf } from './store/language-choice'
 import { DEFAULT_LANGUAGE, LANGUAGES, Language, languageCode } from './store/languages'
 import { isRulingsUrl } from './store/router'
@@ -48,6 +49,10 @@ export interface AddressBar {
   onBack(listener: () => void): void
   /** Calls `listener` when the browser shows the page again as the visitor left it, having kept it. */
   onShownAgain(listener: () => void): void
+  /** The list that was left for the entry the address bar is at, as the entry keeps it: nothing on every entry but the daily puzzle's. */
+  left(): ListLeft | null
+  /** Keeps `left` on the entry the address bar is at, with the entry. The address stays as it is. */
+  keep(left: ListLeft): void
 }
 
 export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
@@ -69,6 +74,8 @@ export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
       },
       onBack: listener => onBackOrForward(window, listener),
       onShownAgain: listener => onShownAgain(window, listener),
+      left: () => ownHistory.listLeft(),
+      keep: left => ownHistory.keepList(left),
     }
   },
 })
@@ -100,6 +107,11 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   site would follow the browser to is held back, and the plain address is English, until the
  *   list is seen in that page view (`seeList`). A choice that is kept and a language the address
  *   names are followed on every page.
+ * - **The daily puzzle** has a plain address: it is the one people share, and carries nothing of
+ *   the list. The view that was left for it, and where the list stood, are kept on the puzzle's own
+ *   entry of the history (browser-history.ts), and a door of the band that leads from the puzzle
+ *   back to the list shows the list as it was left (since December 2026; before, the plain list).
+ *   Back and Forward show every entry's own view, and a page that an address opens shows that address.
  * - **The rules question** (`/rulings?ask=…`) is written here too, though it is not part of the view:
  *   in place, on that page's entry only. The router does not know it any more than it knows the view.
  *   It goes the view's way: written in place, and read again at Back and Forward.
@@ -111,6 +123,7 @@ export class ViewAddressService {
   private bar = inject(ADDRESS_BAR)
   private cookies = inject(CookiesService)
   private router = inject(Router)
+  private places = inject(ListPlaceService)
   /** The languages the browser asks for. */
   readonly browser = inject(BROWSER_LANGUAGES)
 
@@ -177,6 +190,12 @@ export class ViewAddressService {
   private asked = questionIn(this.bar.search())
   /** Back or Forward reached an entry with another question; said once the router has settled. */
   private otherQuestion = false
+  /** Back or Forward is what moves the router: the entry it reaches shows its own view. */
+  private byHistory = false
+  /** Where the list stood when the router last set out from a page that has the list. */
+  private stood: ListPlace | null = null
+  /** What the puzzle's entry kept of the list that was left for it, read as the router set out from that entry. */
+  private kept: ListLeft | null = null
   private questionMovedTo = new Subject<string>()
 
   /**
@@ -204,6 +223,17 @@ export class ViewAddressService {
     // The visitor went to another site and came Back, and the browser had kept the page: what they
     // type from here on is a new step, as it is on a page that was loaded again.
     this.bar.onShownAgain(() => this.lastControl = null)
+    // The router sets out: the page still stands as the visitor left it, and the history is still
+    // at the entry they leave. From the list, where the list stands is noted; from the daily
+    // puzzle, what its entry keeps of the list that was left for it.
+    this.router.events.pipe(filter(event => event instanceof NavigationStart)).subscribe((event: NavigationStart) => {
+      if (event.navigationTrigger === 'imperative')
+        this.byHistory = false
+      if (isDailyUrl(this.routerUrl))
+        this.kept = this.byHistory ? null : this.bar.left()
+      else
+        this.stood = this.places.now()
+    })
     // However a navigation ended, the router may have written its own address over the entry.
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd || event instanceof NavigationCancel
@@ -215,17 +245,15 @@ export class ViewAddressService {
           // open goes nowhere: neither ends a run.)
           if (this.routerUrl !== null && event.urlAfterRedirects !== this.routerUrl)
             this.lastControl = null
+          const from = this.routerUrl
           this.routerUrl = event.urlAfterRedirects
           // A question belongs to the rules question page: an entry of any other page holds none.
           if (!this.onRulesPage())
             this.asked = ''
-          // The daily puzzle is not a view of the list, and its address is the one people share:
-          // it carries nothing of the list's search or filters. The list's own entry in the
-          // history keeps them, so Back shows the list as it was left.
-          if (isDailyUrl(this.routerUrl))
-            this.view = fromParams('', this.home)
+          this.acrossThePuzzle(from)
           this.seeList()
         }
+        this.byHistory = false
         this.write('replace')
         if (this.otherQuestion && this.onRulesPage())
           this.questionMovedTo.next(this.asked)
@@ -295,8 +323,51 @@ export class ViewAddressService {
     this.lastControl = null
   }
 
+  /**
+   * The router has arrived at the daily puzzle, or come away from it.
+   *
+   * The puzzle is not a view of the list, and its address is the one people share: it carries
+   * nothing of the list's search or filters. The list's own entry in the history keeps them, so
+   * Back shows the list as it was left. A door of the band adds an entry, and the list it leads to
+   * would be the plain one: so what was left is kept on the puzzle's own entry, the list's query
+   * as the address had it and where the list stood, and when the router comes away from that entry
+   * by a door, it is what the list shows again. It is read as an address is: what a reload of the
+   * list at that query would show this visitor. The place is handed to the list that is drawn at
+   * the list's own address, once (ListPlaceService).
+   *
+   * Not by Back or Forward: the entry they reach has its own view, which `read` has taken. And a
+   * puzzle's entry that no list was left for keeps nothing: a page that opened on the puzzle, a
+   * card that lies over it.
+   */
+  private acrossThePuzzle(from: string | null) {
+    const kept = this.kept
+    const stood = this.stood
+    this.kept = this.stood = null
+    this.places.comesBack(null)
+    if (isDailyUrl(this.routerUrl)) {
+      // By a door, from the list or from a card over it: the entry is new, and is given what was left.
+      if (from !== null && !isDailyUrl(from) && !this.byHistory)
+        this.keep({ search: searchWithView('', toParams(this.view, this.home)), place: stood })
+      this.view = fromParams('', this.home)
+    } else if (isDailyUrl(from) && !this.byHistory && kept) {
+      this.view = fromParams(kept.search, this.home)
+      if (kept.place && hasLine(pageKind(this.routerUrl)))
+        this.places.comesBack({ ...kept.place, language: this.view.language })
+    }
+  }
+
+  /** Keeps what was left on the entry the address bar is at. A browser that refuses the write keeps nothing: the door then leads to the plain list. */
+  private keep(left: ListLeft) {
+    try {
+      this.bar.keep(left)
+    } catch {
+      // As a write of the address that is refused (`write`).
+    }
+  }
+
   private read() {
     const before = this.view
+    this.byHistory = true
     this.view = fromParams(this.bar.search(), this.home)
     this.lastControl = null
     // Read here, before the router has moved: by the time it says which page this is, the question

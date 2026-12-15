@@ -127,6 +127,8 @@ export class AppComponent implements OnInit {
     // tab follows the page the same way.
     this.tabTitle.setTitle(daily ? this.dailyTitle() : HOME_TITLE)
     // Either page starts at its top: the list is drawn anew, and the link to the puzzle is there.
+    // A list that was left for the puzzle and that a door of the band leads back to is then
+    // brought to where it stood, once it is drawn (DisplayComponent).
     window.scrollTo(0, 0)
   }
 
