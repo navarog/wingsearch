@@ -122,7 +122,8 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.',
     'The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.',
     'The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit\'s artist and the year of that artist\'s death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.',
-    'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.'],
+    'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.',
+    'The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate\'s book says that the two are one person.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).

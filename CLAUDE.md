@@ -2313,6 +2313,29 @@ beside the name the plate prints,
 with a sentence typed into it,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on the kind for a maker's years that rest on a name,
+on the made-up leaf of a book:
+which passes with the lettered name and what the line's word says that one did in its credit,
+also with more words quoted of the person's page,
+of the record of the plate's book and of a text of that book,
+and is refused where the other names quoted lack the lettered name,
+where no other names are quoted,
+where the two readings differ in a letter,
+where the heading lacks the year of death the ground counts or the credit's name,
+where the line holds no word for who made it,
+where the line does not hold the lettered name,
+with what the line's word does not say,
+with a word for what that one did in the name,
+with words of two persons' pages,
+with the page of another file,
+with a quote of the person's page without its field,
+with nothing quoted,
+with one reading,
+beside the note for a maker's line that was not read for certain,
+with a sentence typed into it,
+twice in a record,
+and on the made-up plate that stands on its year and its place.
+It holds the page that such a note quotes for its years to being a person's row of the fetch table.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17502,6 +17525,33 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test of the fetch table holds each of the two texts to being a row, and takes a quote of Wikispecies by a note of this kind as it takes one by `name-tie-list`.
   That the earlier name is the card's bird stays a judgement of the list quoted.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker's years that rest on a name.**
+  `maker-years-by-name`:
+  the print of a leaf of a book letters its maker in a short form,
+  in a line that two readings give alike but for a space;
+  the credit names a person in full,
+  and the year of death the ground counts is that of one person's page at Wikimedia Commons,
+  whose heading has the credit's name with the years and whose other names hold the lettered form;
+  the note has the two readings,
+  the lettered name,
+  what the line's word says that one did (`did`),
+  and that page's heading and other names,
+  each with its field;
+  the credit's sentence says whom the plate letters and as what,
+  that the years are those the page gives for the person the credit names,
+  that the page lists the lettered name as another name of that person,
+  and that no page of the plate's book says that the two are one person.
+  The note `maker-unsure` is not the kind: the line was read alike, and what is not known is whether the lettered one is the person of the page.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a ground that does not rest on the makers,
+  where the two readings differ in a letter,
+  where the heading lacks the credit's name or the year of death the ground counts,
+  where the other names lack the lettered name,
+  with words of two persons' pages or of the page of another file,
+  and beside another note on the maker's line.
+  More may be quoted of the person's page and of the plate's own book, and is not in the sentence.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_YEARS_BY_NAME` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

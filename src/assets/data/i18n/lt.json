@@ -15905,6 +15905,9 @@
     },
     "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name.": {
       "Translated": null
+    },
+    "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person.": {
+      "Translated": null
     }
   },
   "parameters": {

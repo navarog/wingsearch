@@ -33,6 +33,7 @@ import {
   NOTE_NAME_TIE_PIECES,
   NOTE_MAKER_FROM_OTHER_FILE,
   NOTE_NAME_TIE_BOOK_LIST,
+  NOTE_MAKER_YEARS_BY_NAME,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1253,6 +1254,32 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a maker's years that rest on a name (answered on 14 December 2026).
+      describe('a maker\'s years that rest on a name', () => {
+        const noteOfIt: PlateNote = { kind: 'maker-years-by-name', name: 'J. Smit', did: 'lithographer' }
+        const told = 'The plate letters J. Smit as its lithographer. The years in the credit are those that Wikimedia Commons, '
+          + 'which volunteers write, gives for the person the credit names, whose page there lists the lettered name '
+          + 'as another name of that person; no page of the plate\'s book says that the two are one person.'
+
+        it('says whom the plate letters and as what, and where the years are from', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_MAKER_YEARS_BY_NAME.match(/\{\w+\}/g)).toEqual(['{name}', '{did}'])
+          // It does not say that the lettered one is the person of the page, or that the line could not be read.
+          expect(told).not.toMatch(/could not be read|is the same person|are one person, as/)
+        })
+
+        it('puts the name and what that one did where a language\'s own sentence has their places', () => {
+          const german = 'Als {did} nennt die Tafel {name}; die Jahre stammen von einer Seite, die diesen Namen führt.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_MAKER_YEARS_BY_NAME ? german : words))
+            .toEqual(['Als lithographer nennt die Tafel J. Smit; die Jahre stammen von einer Seite, die diesen Namen führt.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the two places', () => {
+          const lost = 'Die Tafel nennt {name}.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_MAKER_YEARS_BY_NAME ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1453,7 +1480,8 @@ describe('historical plates', () => {
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces',
           'maker-from-other-file',
-          'name-tie-book-list']
+          'name-tie-book-list',
+          'maker-years-by-name']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

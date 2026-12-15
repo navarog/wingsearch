@@ -2797,6 +2797,11 @@ letters a name which is no name of the card, whose account in its own book gives
 earlier name, where the page Wikispecies has for the card's scientific name lists that earlier
 name: the credit gives both names and says what the book gives and what the list has
 (`name-tie-book-list`).
+*A maker's years that rest on a name.* A leaf of a book whose print letters its maker in a short
+form, where the credit names a person in full and the years are those of a person's page at
+Wikimedia Commons that lists the lettered form as another name: the credit says whom the plate
+letters and as what, where the years are from, and that no page of the plate's book says that
+the two are one person (`maker-years-by-name`).
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2837,6 +2842,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-pieces` | a file of Wikimedia Commons whose own page names no bird; the title under the picture spells the card's scientific name, two readings doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in full | the title as each of two readers read it, each doubted letter in square brackets; the pieces that both give letter for letter, in their order, which stand in the card's scientific name and hold more than half of its letters; and words of the other file's page, each with its field, that give the card's scientific name, with that page's words for its source | "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 | `maker-from-other-file` | a file of Wikimedia Commons whose own page names no artist; the line under the picture where such a print names who drew it could be read in neither of two readings; and the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons | what each of two readers made of the line, with what could not be read in square brackets and no letter outside them; the words of the file's own page for its author, where it has such a field; and the other page's words for its author, which hold the credit's maker and the year of death the ground counts, and for its source, each with its field | "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 | `name-tie-book-list` | a leaf of a book letters a name that is no name of the card; the plate's account in its own book gives the bird an earlier name; and the page of Wikispecies for the card's scientific name lists that earlier name, letter for letter, capitals aside | the lettered name, as two readings give it alike; the earlier name; words of a text of the plate's own book, as a machine read them, that hold the lettered name (the heading of the plate's account) and that hold the earlier name; and words of that page of Wikispecies that hold the earlier name | "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name." |
+| `maker-years-by-name` | a leaf of a book, on a ground that rests on its makers, letters its maker in a short form; the credit names a person in full; and the year of death the ground counts is that of one person's page at Wikimedia Commons, which lists the lettered form as another name | the print's line as each of two readers read it, alike but for a space; the lettered name; what the line's word says that one did; the heading of the person's page, with the credit's name and the year of death; and that page's other names, which hold the lettered name | "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3823,6 +3829,36 @@ row, the page of Wikispecies a `species` row. That the earlier name is the card'
 judgement of the list quoted, which volunteers write, and the sentence says so. What the import
 does not hold: that the words quoted from the book are the heading of this plate's account and
 words of that account, and not of another's; `check-fetched.py` finds them in the fetched text.
+**`maker-years-by-name`: a maker's years that rest on a name** (answered on 14 December 2026). A
+print can letter its maker as "J. Smit lith.", and two readers can read that alike, so
+`maker-unsure` is not the kind. What is not known is another thing: the credit names a person in
+full and counts the year of that person's death, and what ties the lettered name to that person is
+a person's page at Wikimedia Commons, which volunteers write, that lists the lettered form among
+the person's other names. The credit says exactly that:
+
+```json
+"read": { "artist": [{ "on": "plate", "words": "<the print's line>" }],
+          "died": [{ "who": "<the person the credit names>", "died": 1929, "in": "<the address of the person's page>", "words": "<its heading>" }] },
+"notes": [{ "kind": "maker-years-by-name",
+            "readings": ["<the line as the first reader read it>", "<the same, of the second: alike but for a space>"],
+            "name": "<the lettered name, as the person's page lists it>", "did": "<lithographer, engraver, illustrator, artist or creator, by the line's word>",
+            "quotes": [{ "in": "<the address of the person's page>", "field": "heading", "words": "<the heading, with the credit's name and the years>" },
+                       { "in": "<the same address>", "field": "Alternative names", "words": "<the other names, with the lettered name>" }] }]
+```
+
+The credit says: "The plate letters J. Smit as its lithographer. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person."
+The import takes the note for a leaf of a book on a ground that rests on its makers (`artist`,
+`died-by-1955`), and refuses it on another ground; where the two readings differ in a letter;
+where the line holds none of the print's words for who made it; where the line does not hold the
+lettered name, spaces aside; where the heading quoted from the person's page lacks the credit's
+name or the year of death the ground counts; where no other names are quoted or they do not hold
+the lettered name as a whole name; with words of two persons' pages or of the page of another
+file; and beside the notes for a maker's line that was not read, for a print without one, for a
+lettered maker whom the credit does not name and for a maker whom the page of another file
+names. More may be quoted of the person's page, of the record of the plate's own book and of a
+text of that book, for what speaks for and against; none of it is in the sentence. The test of
+the fetch table holds the person's page to being a `person` row. What the import does not hold:
+that the lettered one is the person of the page, which is what the sentence says is not known.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

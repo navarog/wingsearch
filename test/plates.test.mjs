@@ -219,7 +219,7 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // gives as its source; the note holds what two readers made of the print's line, of which neither read a letter).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -227,7 +227,8 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'name-tie-other-book': 'name',
     'name-tie-pieces': 'pieces',
     'maker-from-other-file': 'source',
-    'name-tie-book-list': 'name' }
+    'name-tie-book-list': 'name',
+    'maker-years-by-name': 'name' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -270,7 +271,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the source that the page of the other file gives, where that page names the credit's maker
     ...(note.kind === 'maker-from-other-file' ? { source: note.quotes.find(quote => quote.in !== undefined && quote.field === 'Source').words } : {}),
     // the earlier name that the plate's own book gives the bird, beside the lettered name
-    ...(note.kind === 'name-tie-book-list' ? { earlier: note.earlier } : {}) })
+    ...(note.kind === 'name-tie-book-list' ? { earlier: note.earlier } : {}),
+    // what the line's word says the lettered one did, beside the lettered name
+    ...(note.kind === 'maker-years-by-name' ? { did: note.did } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -1253,6 +1256,12 @@ function tableProblems(rows, records, review) {
         for (const address of new Set((noteOf(plate, 'name-tie-other-book')?.quotes ?? []).map(quote => quote.in)))
             if (rows.some(row => row.address === address) && !rows.some(row => row.address === address && row.card_id === '-' && row.what === 'book'))
                 problems.push(`${id}: its note "name-tie-other-book" quotes ${address}, which is no row of a book in the table: the note quotes a text of a second book`)
+    // A maker's years that rest on a name (answered on 14 December 2026): the page its note quotes for the heading and
+    // the other names is a person's page, which is a row of a person in the table. The import reads no table.
+    for (const [id, plate] of Object.entries(records))
+        for (const address of new Set((noteOf(plate, 'maker-years-by-name')?.quotes ?? []).filter(quote => /^(?:heading|Alternative names)$/.test(quote.field ?? '')).map(quote => quote.in)))
+            if (rows.some(row => row.address === address) && !rows.some(row => row.address === address && row.card_id === '-' && row.what === 'person'))
+                problems.push(`${id}: its note "maker-years-by-name" quotes ${address}, which is no row of a person in the table: the note quotes the page of one person`)
     return problems
 }
 
@@ -4070,6 +4079,8 @@ const MADE_UP_BOOK_TEXT = `${MADE_UP_RECORD.source.page.replace('/details/', '/s
 const MADE_UP_OTHER_FILE = 'https://commons.wikimedia.org/wiki/File:A_made-up_print_of_another_collection.tif'
 // The text of the scan of a second book, which lists the made-up plate's work (a name that a second book ties).
 const MADE_UP_OTHER_BOOK = 'https://archive.org/stream/asecondmadeupbookofbirds/asecondmadeupbookofbirds_djvu.txt'
+// The page of a person at Wikimedia Commons, for the notes that quote one.
+const MADE_UP_PERSON = 'https://commons.wikimedia.org/wiki/Creator:Ann_Example'
 const MADE_UP_NOTES = {
     'another-bird': { kind: 'another-bird', bird: 'the Least Bittern (Ixobrychus exilis)',
         quotes: [{ field: 'description', words: 'Plate 12 shows the Least Bittern (Ixobrychus exilis), not the bird its caption names' }] },
@@ -4127,6 +4138,10 @@ const MADE_UP_NOTES = {
     'name-tie-book-list': { kind: 'name-tie-book-list', name: 'Ardea minor', readings: ['ARDEA MINOR.', 'ARDEA MINOR.'], earlier: 'Ardea mokoho',
         quotes: [{ in: MADE_UP_BOOK_TEXT, words: 'PLATE 12. ARDEA MINOR. (THE LESSER BITTERN).' }, { in: MADE_UP_BOOK_TEXT, words: 'Ardea mokoho, Vieill. Nouv. Dict. xiv. p. 440.' },
             { in: MADE_UP_SPECIES_PAGE, words: 'Ardea mokoho (protonym)' }] },
+    // A maker's years that rest on a name (answered on 14 December 2026): the print's line as two readings give it, alike but
+    // for a space, the lettered name, and the heading and the other names of the one person's page whose years the credit has.
+    'maker-years-by-name': { kind: 'maker-years-by-name', readings: ['A. Example lith.', 'A.Example lith.'], name: 'A. Example', did: 'lithographer',
+        quotes: [{ in: MADE_UP_PERSON, field: 'heading', words: 'Ann Example (1815–1890)' }, { in: MADE_UP_PERSON, field: 'Alternative names', words: 'A. Example; Example, A.' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4175,6 +4190,11 @@ const MADE_UP_NOTE_RECORD = {
     'name-tie-other-book': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
     // A name tied in two steps: the record quotes the lettered name as read on the plate.
     'name-tie-book-list': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
+    // A maker's years that rest on a name: the print letters the short form, and the year of death is quoted from the person's page.
+    'maker-years-by-name': plate => {
+        plate.read.artist = [{ on: 'plate', words: 'A. Example lith.' }]
+        plate.read.died = [{ who: 'Ann Example', died: 1890, in: MADE_UP_PERSON, words: 'Ann Example (1815–1890)' }]
+    },
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4229,6 +4249,7 @@ const NOTE_SENTENCES = {
     'name-tie-pieces': ['NOTE_NAME_TIE_PIECES', 'The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.'],
     'maker-from-other-file': ['NOTE_MAKER_FROM_OTHER_FILE', 'The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit\'s artist and the year of that artist\'s death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.'],
     'name-tie-book-list': ['NOTE_NAME_TIE_BOOK_LIST', 'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.'],
+    'maker-years-by-name': ['NOTE_MAKER_YEARS_BY_NAME', 'The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate\'s book says that the two are one person.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4253,7 +4274,8 @@ const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = 'The plate letters no name of a bird.
 const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'], 'maker-lettered-not-named': ['did', 'note.did'], 'name-tie-book-other-file': ['book', 'note.book'],
     'name-tie-other-book': ['older', 'note.older'],
     'name-tie-pieces': ['source', 'note.source'],
-    'name-tie-book-list': ['earlier', 'note.earlier'] }
+    'name-tie-book-list': ['earlier', 'note.earlier'],
+    'maker-years-by-name': ['did', 'note.did'] }
 // An older name that the page of another file ties has a second wording, with a third place: for a page that spells
 // the book's name with a last "i" against "ii", whose spelling the site puts in.
 const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'
@@ -5354,6 +5376,77 @@ test('a note says how a name is tied in two steps, through the plate\'s own book
     const onAFile = await runImport(changed(id, plate => { plate.notes = [structuredClone(MADE_UP_NOTES[KIND])] }), { mode: [] })
     assert.notEqual(onAFile.code, 0, 'the kind on a file of Wikimedia Commons: the import took it')
     assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive, whose own book gives the bird an earlier name; a file of Wikimedia Commons is tied by its own page \\("name-tie-page", "name-tie-category"\\) or by one other page \\("name-tie-page-name", "name-tie-other-file"\\)'))
+})
+
+// A maker's years that rest on a name (answered on 14 December 2026). The print of a leaf of a book letters its maker
+// in a short form, in a line that two readings give alike but for a space. The credit names a person in full, and the
+// year of death the ground counts is that of ONE person's page at Wikimedia Commons, whose heading has the credit's
+// name with the years and whose other names hold the lettered form. The line was read alike, so the note for a
+// line that was not read for certain is not the kind: what is not known is whether the lettered one is the person of
+// the page, and the credit says that no page of the plate's book says so. Shown on the made-up leaf of a book; on
+// the made-up plate that stands on its year and its place the kind is refused.
+test('a note says that a maker\'s years are those of a person\'s page that lists the lettered name', needsPython, async () => {
+    const KIND = 'maker-years-by-name'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const [heading, otherNames] = [0, 1]
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the lettered name and what the line's word says that one did.
+        const taken = await tried(withNote(KIND))
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'A. Example', did: 'lithographer' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), taken.written.credits[MADE_UP_ID].notes[0])
+        // What speaks for and against may be quoted beside the two: of the person's page, of the book's record and of the book's text.
+        assert.equal((await tried(withNote(KIND, note => { note.quotes.push({ in: MADE_UP_PERSON, field: 'Description', words: 'English artist and lithographer' },
+            { field: 'description', words: 'Plates are signed: A. Example lith.' }, { in: MADE_UP_BOOK_TEXT, words: 'our artist, Miss Example, made a coloured drawing' }) }))).code, 0)
+        // A line that engraves: what that one did follows the line's word.
+        assert.equal((await tried(withNote(KIND, (note, plate) => { note.readings = ['A. Example sc.', 'A. Example sc.']; note.did = 'engraver'; plate.read.artist = [{ on: 'plate', words: 'A. Example sc.' }] }))).code, 0)
+        await refused([
+            // The person's page lists the lettered name among the person's other names.
+            ['other names without the lettered form', withNote(KIND, note => { note.quotes[otherNames].words = 'Example, Ann; Mrs Example' }),
+                say('the other names quoted from the person\'s page do not hold \'A\\. Example\', the name the print letters: a page that does not list the lettered name ties it to nobody')],
+            ['no other names quoted', withNote(KIND, note => { note.quotes.pop() }),
+                say('no words are quoted from the other names of the person\'s page \\("field": "Alternative names"\\): the note rests on that page listing the lettered name')],
+            // The line was read alike, a space aside.
+            ['two readings that differ in a letter', withNote(KIND, note => { note.readings[1] = 'A. Exemple lith.' }),
+                say('the two readings differ in a letter \\(\'A\\. Example lith\\.\' and \'A\\. Exemple lith\\.\'\\): the note is for a line that two readers read alike, a space aside; a line that was not read for certain has the note "maker-unsure", and no name from it is given')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the print\'s line on its maker as each of two readers read it: two readings')],
+            ['a line without a word for who made it', withNote(KIND, note => { note.readings = ['A. Example', 'A. Example'] }), say('\'A\\. Example\' holds none of the print\'s words for who made it')],
+            ['a line that does not hold the lettered name', withNote(KIND, note => { note.name = 'B. Example' }), say('the line \'A\\. Example lith\\.\' does not hold \'B\\. Example\', spaces aside: the credit gives the name as the print letters it')],
+            ['what the line\'s word does not say', withNote(KIND, note => { note.did = 'illustrator' }), say('"did", what the line\'s word says the lettered one did: lithographer, by \'A\\. Example lith\\.\'')],
+            ['a word for what that one did in the name', withNote(KIND, note => { note.name = 'A. Example lith.' }), say('"name" is \'A\\. Example lith\\.\': the lettered name alone, without the line\'s word for what that one did')],
+            // The heading of the person's page holds the credit's name and the year of death the ground counts.
+            ['a heading without the ground\'s year', withNote(KIND, note => { note.quotes[heading].words = 'Ann Example (1815–1891)' }),
+                say('no words quoted from the heading of the person\'s page hold 1890, the year of death the ground counts \\("evidence.died"\\): the note says where that year is from')],
+            ['a heading without the credit\'s name', withNote(KIND, note => { note.quotes[heading].words = 'Arthur Sample (1815–1890)' }),
+                say('no words quoted from the heading of the person\'s page \\("field": "heading"\\) name Ann Example, whom the credit names: the years are those of the person the credit names')],
+            // ONE person's page, and no page of another file.
+            ['words of two persons\' pages', withNote(KIND, note => { note.quotes[otherNames].in = 'https://commons.wikimedia.org/wiki/Category:Ann_Example' }),
+                say('the words quoted are of 2 pages of persons: the note is for the years of ONE person\'s page, which lists the lettered name')],
+            ['the page of another file', withNote(KIND, note => { note.quotes.push({ in: MADE_UP_OTHER_FILE, field: 'Author', words: 'Ann Example (1815–1890)' }) }),
+                say('the words quoted are of one person\'s page at Wikimedia Commons .* and of no other page: the page of another file is not what this note rests on')],
+            ['a quote of the person\'s page without its field', withNote(KIND, note => { delete note.quotes[otherNames].field }), say('each of the words quoted from the person\'s page names the field of that page it stands in \\("field"\\)')],
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            // The line was read: the notes for a line that was not are not beside it. And nothing is typed into it.
+            ['the kind beside the note for a maker\'s line that was not read for certain', plate => { withNote(KIND)(plate); plate.notes.push({ ...structuredClone(MADE_UP_NOTES['maker-unsure']) }) },
+                say('the record also has the note "maker-unsure": this note is for a line that two readers read alike and whose maker the credit names, and the two do not stand together')],
+            ['a sentence typed into the note', withNote(KIND, note => { note.sentence = 'They are one man.' }), say('the kind, "readings", "name", "did" and "quotes", and nothing else')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+    // On a ground that rests on the year and the place, the years of a maker are not what the plate stands on.
+    await onTheMadeUpPlate(async ({ refused }) => {
+        await refused([['the kind on a ground that rests on the year alone', withNote(KIND),
+            say('the ground "us-before-1929" does not rest on who made the plate and on when they died: the note says where a maker\'s years are from, and is for a ground that counts them \\(artist, died-by-1955\\)')]])
+    }, MADE_UP_FACTS_RECORD)
+    // The page the note quotes is a person's row of the fetch table.
+    const anyone = Object.keys(plates)[0]
+    const person = { ...table.find(row => row.what === 'person'), address: MADE_UP_PERSON }
+    const withTheNote = structuredClone(everything)
+    withTheNote[anyone].notes = [...(withTheNote[anyone].notes ?? []), structuredClone(MADE_UP_NOTES[KIND])]
+    assert.deepEqual(tableProblems([...table, person], withTheNote, decisions), [], 'the page of a person, quoted by a note on the years it gives')
+    assert.match(tableProblems(table, withTheNote, decisions).join('\n'), /Creator:Ann_Example: quoted, and not in the table/)
+    assert.match(tableProblems([...table, { ...person, what: 'file' }], withTheNote, decisions).join('\n'),
+        /its note "maker-years-by-name" quotes https:\/\/commons\.wikimedia\.org\/wiki\/Creator:Ann_Example, which is no row of a person in the table/)
 })
 
 // A lettered name of which one word was not read for certain (answered on 14 December 2026). The print letters a name
@@ -7271,7 +7364,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

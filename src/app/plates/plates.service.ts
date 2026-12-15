@@ -118,6 +118,9 @@ export interface PlateLicence {
  * `name-tie-book-list` (answered on 14 December 2026) is for a leaf of a book whose name is tied in
  * two steps: `name` is the name the plate letters, and `earlier` the earlier name that the plate's
  * own book gives the bird, which Wikispecies lists for the card's bird.
+ * `maker-years-by-name` (answered on 14 December 2026) is for a print that letters its maker in a
+ * short form, where the years in the credit are those of a person's page that lists that form as
+ * another name: `name` is the lettered name and `did` what the line's word says that one did.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -148,6 +151,7 @@ export type PlateNote =
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
   | { kind: 'name-tie-book-list', name: string, earlier: string }
+  | { kind: 'maker-years-by-name', name: string, did: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -543,6 +547,14 @@ export const NOTE_MAKER_FROM_OTHER_FILE = phrase('The page of this scan names no
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_BOOK_LIST = phrase('The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.')
+/**
+ * A maker's years that rest on a name (answered on 14 December 2026), for a leaf of a book. The
+ * name the print letters goes where the first braces are and what the line's word says that one
+ * did where the second are. The sentence says where the years are from and that no page of the
+ * plate's book says that the lettered one and the person of that page are one person.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_YEARS_BY_NAME = phrase('The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate\'s book says that the two are one person.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -618,6 +630,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'maker-from-other-file': return { text: NOTE_MAKER_FROM_OTHER_FILE, place: '{source}', fill: note.source }
     // eslint-disable-next-line max-len
     case 'name-tie-book-list': return { text: NOTE_NAME_TIE_BOOK_LIST, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier } }
+    // eslint-disable-next-line max-len
+    case 'maker-years-by-name': return { text: NOTE_MAKER_YEARS_BY_NAME, place: '{name}', fill: note.name, second: { place: '{did}', fill: note.did } }
     default: return null
   }
 }
