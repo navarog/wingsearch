@@ -3616,7 +3616,21 @@ and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
 The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
-One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
+Three of the nine are plates this site edited so that an edge fades to nothing:
+by the pixels such a plate ends where the fade is too faint to tell from the frame's white,
+which the spec says for that plate and that side.
+Three of them say it of the bottom alone, where a perch or a mound was cut, and none of the left or the right, where a scene that stays inside an oval fades all round.
+A line of the spec's fixture may say it of each of the four sides, and the test then looks for that edge so many columns or rows of the plate's box further in.
+A side it says nothing of is a hard edge: it may end three and a half pixels short of where it is looked for or one and a half over, as before, and one that ends further short is refused.
+The test tries that rule on the picture it has just taken,
+which costs no second page:
+the plate's line with a hard edge said to be faint,
+with a faint edge's number taken away and with twice that number has to be refused at the side that was changed.
+It tries only a change that moves the edge by five pixels of the screen or more,
+which is what the two bounds together cannot hide:
+six or seven columns or rows for the wide plates,
+four for the tall ones where the card's picture is drawn,
+and ten where the phone draws a tall plate's larger picture.
 A screenshot of an element begins at the whole pixel at or before the element's corner,
 and the frame's corner lies on whatever part of a pixel the text above it puts it,
 so the test counts that part of a pixel into where it looks for the bird;

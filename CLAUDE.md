@@ -3325,6 +3325,10 @@ that the bird fills its frame up to the margin at 1280x800,
 1000x800 and 390x844,
 for the three widest and the three narrowest birds of the pack and three between,
 by where the picture lies and by the pixels of a screenshot,
+where an edge that this site's edit lets fade to nothing ends where the spec says that it is too faint to see,
+at any of its four sides,
+which three of the nine plates say,
+and where the plate's line with one such number changed is refused,
 with nothing scrolling sideways;
 that nothing in the page moves when the boxes and the credit arrive after the page is drawn,
 in either order;
