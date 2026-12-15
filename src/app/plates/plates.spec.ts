@@ -38,6 +38,7 @@ import {
   NOTE_DEDICATION_BESIDE_GROUND,
   NOTE_LICENCE_VERSION_DESCRIBED,
   NOTE_MAKER_LINES_IN_DOUBT,
+  NOTE_MAKER_BY_PAGE_LINES_UNREAD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1352,6 +1353,27 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a maker named by the page where the print's own small lines were not read (answered on 14 December 2026).
+      describe('a maker named by the page where the print\'s two small lines were not read for certain', () => {
+        const byPage: PlateNote = { kind: 'maker-by-page-lines-unread', did: 'engraver' }
+        const told = 'The print has two small lines under its picture, and neither was read for certain; one of them is its engraver\'s. '
+          + 'The credit names the one whom the page of this plate names as having drawn it.'
+
+        it('says that neither line was read for certain, whose one of them is, and whom the credit names', () => {
+          expect(groundFacts(noted(byPage), english)).toEqual([told])
+          expect(NOTE_MAKER_BY_PAGE_LINES_UNREAD.match(/\{\w+\}/g)).toEqual(['{did}'])
+          expect(told).toMatch(/whom the page of this plate names as having drawn it/)
+        })
+
+        it('puts whose line it is where a language wants it, and does not use a translation that has lost it', () => {
+          const into = (translated: string) =>
+            groundFacts(noted(byPage), words => words === NOTE_MAKER_BY_PAGE_LINES_UNREAD ? translated : words)
+
+          expect(into('Zwei kleine Zeilen, eine davon: {did}.')).toEqual(['Zwei kleine Zeilen, eine davon: engraver.'])
+          expect(into('Zwei kleine Zeilen.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1552,7 +1574,7 @@ describe('historical plates', () => {
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
           'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature',
-          'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt']
+          'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -139,6 +139,7 @@ export type PlateNote =
   | { kind: 'dedication-beside-ground', holder: string }
   | { kind: 'licence-version-described', stated: string, described: string }
   | { kind: 'maker-lines-in-doubt', did: string }
+  | { kind: 'maker-by-page-lines-unread', did: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -591,6 +592,17 @@ export const NOTE_LICENCE_VERSION_DESCRIBED = phrase('The page of this plate sta
 export const NOTE_MAKER_LINES_IN_DOUBT = phrase('Beside the line of the one this credit names, the print letters its {did} in small lines that were each read with a letter in doubt. The credit names nobody from those lines.')
 
 /**
+ * A maker named by the page where the print's own small lines were not read (answered on
+ * 14 December 2026). The print has two small lines under its picture, where such a print names
+ * who drew it and who engraved it. No letter of one was read, and of the other only its word for
+ * who did what ({did}, in the import's words), with letters of its name in doubt. Who drew the
+ * plate is said by the plate's own page and by nothing read on the print: the credit names that
+ * one, and the sentence says so; it gives no name from the print.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_BY_PAGE_LINES_UNREAD = phrase('The print has two small lines under its picture, and neither was read for certain; one of them is its {did}\'s. The credit names the one whom the page of this plate names as having drawn it.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -667,6 +679,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'licence-version-described': return { text: NOTE_LICENCE_VERSION_DESCRIBED, place: '{stated}', fill: note.stated, second: { place: '{described}', fill: note.described } }
     case 'maker-lines-in-doubt': return { text: NOTE_MAKER_LINES_IN_DOUBT, place: '{did}', fill: note.did }
+    case 'maker-by-page-lines-unread': return { text: NOTE_MAKER_BY_PAGE_LINES_UNREAD, place: '{did}', fill: note.did }
     default: return null
   }
 }

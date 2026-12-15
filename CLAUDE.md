@@ -2433,6 +2433,24 @@ with words of another page,
 beside the kind for a picture that bears no signature,
 with a sentence typed into it,
 and with nothing quoted.
+It runs the import on the kind for a maker whom the page names where the print's two small lines were not read for certain,
+on a file of the pack that was found by the bird's name,
+changed:
+which passes with what the word that was read says its maker did in its credit,
+and is refused with a reading that gives a name,
+with words of the page that name nobody whom the credit names,
+with readings that do not give the same of the two lines,
+with nothing read of either line,
+with one reading,
+on a record that quotes a line of the print for its maker,
+with a page that is not named after the one the credit names,
+without a page of that one,
+with a page that is no person's,
+beside the kind for a picture that bears no signature,
+with a sentence typed into it,
+with nothing quoted,
+and on a leaf of a book.
+It holds the pack's records with that note to a `person` row of the fetch table for the other page they quote, and tries that rule on a page that is no row and on a page of another kind.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17810,6 +17828,34 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `maker-not-lettered` or `maker-by-signature`,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINES_IN_DOUBT` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker whom the page names where the print's own small lines were not read.**
+  `maker-by-page-lines-unread`:
+  the print of a file of Wikimedia Commons has two small lines under its picture,
+  where such a print names who drew it and who engraved it;
+  no letter of one was read,
+  and of the other only its word for who did what,
+  with letters of its name in doubt;
+  the plate's own page says in its own words who drew the plate;
+  the note has what each of two readers read of each of the two lines,
+  the print's word for who did what or nothing,
+  and no name,
+  the words of the plate's own page that name the one the credit names,
+  each with its field,
+  and words of the page that Wikimedia Commons has for that one,
+  a `person` row of the fetch table;
+  the credit's sentence says that neither line was read for certain,
+  whose one of them is,
+  and that the credit names the one whom the page names as having drawn the plate.
+  The import refuses the note on a plate from a book,
+  where a reading gives a name,
+  where the two readings differ or neither has a word,
+  where the record quotes a line of the print for its maker,
+  where the page's quoted words name nobody whom the credit names,
+  where the other page is not that one's,
+  beside another note on who made the picture,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_PAGE_LINES_UNREAD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

@@ -2881,6 +2881,12 @@ the credit names that one, and beside it an engraver or a printer in small lines
 was read with one letter of its name in doubt: the credit names nobody from those lines and says
 so (`maker-lines-in-doubt`).
 
+*A maker named by the page where the print's own small lines were not read* (answered on
+14 December 2026). A file of Wikimedia Commons whose print has two small lines under its picture,
+where such a print names who drew it and who engraved it, of which neither was read for certain,
+while the plate's own page says in its own words who drew the plate: the credit names that one
+and says so (`maker-by-page-lines-unread`).
+
 *A year that the page gives only as a span* (answered on 14 December 2026). A plate whose page
 dates the print only between two years, the bracket of a collection for one, where nothing that
 was read gives the one year: the credit shows "before" the year that the page gives for the death
@@ -2937,6 +2943,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `dedication-beside-ground` | its page states a dedication to the public domain (CC0) by the institution the file comes from, and the plate stands on a ground of its own and not on that dedication | the institution, and the words of the plate's own page that state the dedication and name whose it is, each quoted with its field; and, where the page has them, its words on what its tag does not say | "The page of this plate states a dedication to the public domain (CC0) by Naturalis Biodiversity Center, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives." |
 | `licence-version-described` | its page states a licence in its licence box, the review of the upload says that this licence was confirmed at the place the file came from, and the description that came with the file names another version of the same licence | the licence the description names, with its version; and four passages of the plate's own page, each with its field: the words of the licence box, the words of the review, the words of the description that name the other version, and the name the author field gives | "The page of this plate states CC BY 2.0 in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, CC BY 4.0. This credit gives the licence of the box and of the review." |
 | `maker-lines-in-doubt` | the print letters who painted or drew it in a line that both readings give, from which the credit names that one; beside it the print letters others, an engraver or a printer, in small lines of which each was read with one letter of its name in doubt, and no page names them | the print's words for who did what in those lines ("sc.", "imp."), as each of two readers gives them, with no letter of a name; and what the plate's own page says of who made the work, with its field | "Beside the line of the one this credit names, the print letters its engraver and printer in small lines that were each read with a letter in doubt. The credit names nobody from those lines." |
+| `maker-by-page-lines-unread` | a file of Wikimedia Commons whose print has two small lines under its picture; no letter of one was read, and of the other only its word for who did what, with letters of its name in doubt; the plate's own page says who drew the plate | what each of two readers read of each of the two lines, the print's word for who did what or nothing, with no name; the words of the plate's own page that name the one the credit names, each with its field; and words of the page that Wikimedia Commons has for that one | "The print has two small lines under its picture, and neither was read for certain; one of them is its engraver's. The credit names the one whom the page of this plate names as having drawn it." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3533,6 +3540,49 @@ speak of an engraver or a printer; with words of another page; beside `maker-uns
 that does not name its maker by a line that was read on the print; and with anything else in it.
 The sentence is a row of the translators' sheets that no language has translated. No plate came
 in with the kind itself.
+
+**`maker-by-page-lines-unread`: the page names who drew the plate, and the print's two small
+lines were not read** (answered on 14 December 2026). A print can have two small lines under the
+corners of its picture, where such a print names who drew it and who engraved it. On a scan the
+one can lie in a blurred edge, so that no letter of it is read, and the other can be read only as
+far as its word for who did what, with letters of its name in doubt. Who drew the plate is then
+said by the plate's own page, in its own words, and by nothing read on the print:
+
+```json
+"notes": [{ "kind": "maker-by-page-lines-unread",
+            "readings": [[null, "sc"], [null, "sc"]],
+            "quotes": [{ "field": "Description", "words": "<the page's words that say who drew the plate>" },
+                       { "field": "category", "words": "<a category of the page that is that one's>" },
+                       { "in": "<the address of that one's page at Wikimedia Commons>", "words": "<words of that page>" }] }]
+```
+
+`readings` has, for each of the two readers, what that reader read of each of the two lines: the
+print's word for who did what in it, or nothing (`null`) where no letter of the line was read.
+**No name stands in the note**, and both readers give the same. At least one word was read:
+lettering of which nothing was read has the note `maker-line-unread`. The record quotes no line
+of the print for its maker. The quotes are of two places and no other: the plate's own page,
+each with its field, of which one field that is no category names everyone the credit names; and
+the page that Wikimedia Commons has for that one, a category's or a creator's, which is a
+`person` row of the fetch table and is named after the one the credit names. The credit's
+sentence says that the print has two small lines of which neither was read for certain, whose one
+of them is, by what its word says that one did, and that the credit names the one whom the page
+names as having drawn the plate.
+
+The pack's two kinds for a maker's line that was not read (`maker-unsure`, `maker-line-unread`)
+say that the credit names whom the page gives, with what the page says that one is in one of the
+credit's own words for it ("illustrator", "artist"). A page that says in its own language who
+drew the plate has no such word, and this kind quotes it as it is.
+
+The import refuses the note on a record that is no file of Wikimedia Commons; where a reading
+holds more than one of the print's words for who did what, a name among them; where the two
+readings do not give the same of the two lines; where neither has a word; with one reading;
+where the record quotes a line of the print that says who made it; where the words quoted from
+the plate's own page name nobody whom the credit names in a field that is no category; without
+words of a person's page, with words of two such pages or of a page that is none, or of a page
+that is not named after the one the credit names; beside another note on who made the picture;
+and with anything else in it. `test/plates.test.mjs` fails on such a note whose other page is
+no `person` row of the fetch table. The sentence is a row of the translators' sheets that no
+language has translated. No plate came in with the kind itself.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the
