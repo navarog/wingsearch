@@ -1028,6 +1028,68 @@
     "wp:Distribution_and_movements/p2/s1",
     "wp:Feeding/p1/s1"
    ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "17001",
+   "verdict": "true",
+   "line": "Nine more call notes are on record. Several belong to the female alone, among them a whining call that solicits and a call of defence.",
+   "key_sha256": "939bf4f5fa751053293070982107090ebc7030c0d45e298c799ca01da263c0ae",
+   "note": "The grounds say \"Nine additional call […]\". The line restates this faithfully in plainer words.",
+   "rests_on": [
+    "wp:Calls/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "17001",
+   "verdict": "true",
+   "line": "Journey and calls",
+   "key_sha256": "fcc06801056c70be2843adcd73feb820525bc3d33c62d2775d315449662fd98f",
+   "note": "The title \"Journey and calls\" stands over lines on long-distance migration, the tracked bird's flights and night migration, plus the nine call notes. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s3",
+    "wp:Distribution_and_movements/p1/s3",
+    "wp:Distribution_and_movements/p1/s2",
+    "wp:Distribution_and_movements/p1/s3",
+    "night",
+    "wp:Calls/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "17002",
+   "verdict": "true",
+   "line": "Besides the songs, nine call notes are on record. Several belong to the female alone, among them a whining call that solicits and a call of defence.",
+   "key_sha256": "559d206d329cf13c041fdd9f42ef7f0b3e6a1a6e7ce6817d963e4592ac164f52",
+   "note": "The grounds say 'Nine additional call […].' The line keeps the number and the female-only claim, and it gives both examples as among those female calls.",
+   "rests_on": [
+    "wp:Calls/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "17002",
+   "verdict": "true",
+   "line": "Journey and calls",
+   "key_sha256": "c43a6ec0769c03d460669bda2c2f47a8428caad37fe02d551ba5322b82becaa5",
+   "note": "The part holds the migration figures and lines, the 1903 lines on night migration and the nine call notes. 'Journey and calls' names what stands under it and claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s3",
+    "wp:Distribution_and_movements/p1/s3",
+    "wp:Distribution_and_movements/p1/s2",
+    "wp:Distribution_and_movements/p1/s3",
+    "night",
+    "wp:Calls/p3/s1"
+   ]
   }
  ]
 }
