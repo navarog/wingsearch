@@ -2372,6 +2372,18 @@ with a sentence typed into it,
 with nothing quoted,
 and on a leaf of a book.
 It holds the pack's records with that note to a `person` row of the fetch table for the page they quote, and tries that rule on a page that is no row and on a page of another kind.
+It runs the import on the kind for a dedication by the holder beside the plate's own ground,
+on the made-up leaf of a book:
+which passes with the holder in its credit,
+also without the page's words on what its tag does not say,
+and is refused on a record whose ground is the dedication itself,
+with words that hold no dedication,
+on a record with a licence,
+with words that do not name the holder or with no holder,
+with words of another page,
+with a sentence typed into it,
+with nothing quoted,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17649,6 +17661,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a sentence typed into it.
   `check-fetched.py` reads the fetched page of the person for the name the credit gives, and `test/plates.test.mjs` holds that page to a `person` row of the fetch table.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_SIGNATURE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a dedication by the holder beside the plate's own ground.**
+  `dedication-beside-ground`:
+  the page of the plate states that the institution the file comes from has dedicated it to the public domain (CC0),
+  and the plate stands on a ground of its own;
+  the note has the institution (`holder`) and the words of the plate's own page that state the dedication and name whose it is,
+  each with its field;
+  the credit's sentence says whose dedication the page states,
+  and that the plate does not stand on it but on its own ground,
+  which the credit gives.
+  The import refuses the note on a record whose ground is the dedication itself (`cc0`),
+  on a record that claims no ground,
+  on a record with a licence,
+  where the quoted words hold no dedication or do not name the holder,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DEDICATION_BESIDE_GROUND` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

@@ -2818,6 +2818,11 @@ author") while the drawing itself is signed: the credit names the one whose name
 has, by the page of that person at Wikimedia Commons, and says so (`maker-by-signature`). It is the
 reverse of the kind for a picture that bears no signature.
 
+*A dedication by the holder beside the plate's own ground* (answered on 14 December 2026). A
+plate whose page states that the institution the file comes from has dedicated it to the public
+domain (CC0), where the plate stands on a ground of its own: the credit says whose dedication the
+page states and that the plate does not stand on it (`dedication-beside-ground`).
+
 *A year that the page gives only as a span* (answered on 14 December 2026). A plate whose page
 dates the print only between two years, the bracket of a collection for one, where nothing that
 was read gives the one year: the credit shows "before" the year that the page gives for the death
@@ -2871,6 +2876,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-catalogue` | a file of Wikimedia Commons whose print letters a name that is no name of its card; one printed catalogue has a name of the print in one list of names with a second name, which Wikispecies gives as the name the card's species was first described under; and the page of the scan names another species for the print | the name the print letters, as each of two readers read it, alike; the second name of the catalogue's list; the other species that the page of the scan names; the heading of the list and the heading that follows it; and the words of the catalogue's scan, of the page of Wikispecies and of the plate's own page, each quoted | "The plate letters this bird Le Butor de Wilson. A printed catalogue of bird names has a name of this print in one list of names with Ardea minor, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, Ixobrychus exilis. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
 | `year-in-a-span` | its page dates the print only between two years, nothing that was read gives the one year, and the credit shows "before" the year that the page gives for the death of one it names as an artist | the words of the page's date field, as the record quotes them, the page's words for that year of death, as the record quotes them under `read.died`, and whose year it is, a name of the credit's first line | "The page of this plate dates the print only between 1700 and 1880, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of George Edwards, whom it names as an artist." |
 | `maker-by-signature` | a file of Wikimedia Commons whose page names no one who drew the picture, while the drawing itself is signed; the page of one person at Wikimedia Commons is the page of the one of that name whom the credit names | the words of the page's artist field, which name nobody; the one word of the signature that names the maker, as each of two readers read it; and the words of that person's page for who the person was and for the year of death, as the record quotes them under `read.died` | "The page of this plate names no one who drew it. The drawing is signed Raalten, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death." |
+| `dedication-beside-ground` | its page states a dedication to the public domain (CC0) by the institution the file comes from, and the plate stands on a ground of its own and not on that dedication | the institution, and the words of the plate's own page that state the dedication and name whose it is, each quoted with its field; and, where the page has them, its words on what its tag does not say | "The page of this plate states a dedication to the public domain (CC0) by Naturalis Biodiversity Center, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3363,6 +3369,33 @@ else in it. `check-fetched.py` finds the quoted words on their fetched pages and
 page of the person for the name the credit gives. `test/plates.test.mjs` fails on such a note
 whose page is no `person` row of the fetch table. The sentence is a row of the translators' sheets
 that no language has translated. No plate came in with the kind itself.
+
+**`dedication-beside-ground`: the page states a dedication by the holder, and the plate stands on
+its own ground** (answered on 14 December 2026). The page of a file that an institution gave to
+Wikimedia Commons can state that the file is dedicated to the public domain (CC0), in a tag that
+says of itself that it does not indicate the copyright status of the work. Such a dedication is
+the institution's word on its file. A plate of such a page that has a ground of its own, the year
+of its maker's death for one, stands on that ground, and its credit says so:
+
+```json
+"notes": [{ "kind": "dedication-beside-ground", "holder": "<the institution the file comes from>",
+            "quotes": [{ "field": "Permission", "words": "<the page's words that name the institution>" },
+                       { "field": "Permission", "words": "<its words that state the dedication>" },
+                       { "field": "Permission", "words": "<its words on what the tag does not say, where it has them>" }] }]
+```
+
+Every quote is of the plate's own page, with its field. Among the quoted words are words that
+state a dedication to the public domain ("CC0", "Public Domain Dedication") and words that name
+`holder`, which the import writes into the plate's credit. The credit's sentence says that the
+page states a dedication to the public domain by that institution, and that the plate does not
+stand on it but on its own ground, which the credit gives in its own line.
+
+The import refuses the note on a record whose ground is the dedication itself (`cc0`, which is
+for a picture whose maker gave up their rights in it); on a record that claims no ground; on a
+record with a licence; where the quoted words hold no dedication or do not name the holder; with
+a quote of another page; and with anything else in it. `check-fetched.py` finds the quoted words
+on the fetched page. The sentence is a row of the translators' sheets that no language has
+translated. No plate came in with the kind itself.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the

@@ -132,7 +132,10 @@ where the page names nobody (answered on 14 December 2026): the artist field of 
 names no one, the drawing is signed, and the page of one person at Wikimedia Commons gives the
 one of that name the credit names ("maker-by-signature": the field's words, the word of the
 signature that both of two readers read, and that page's words for who the person was and for
-the year of death). The
+the year of death). And one kind is for a dedication to the public domain that the page
+states for the institution the file comes from, beside the plate's own ground (answered on
+14 December 2026): the plate does not stand on that dedication, and its credit says so
+("dedication-beside-ground": the page's words that state the dedication and by whom). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1696,7 +1699,18 @@ MAKER_FIELDS = ('artist', 'author', 'creator')
 NOBODY_NAMED = re.compile(r'(?:unknown|anonymous|unidentified)(?: (?:author|artist|maker|creator|painter|illustrator|draughtsman))?\.?', re.I)
 # The page of a person at Wikimedia Commons: the page of a category or of a creator, named after the person.
 PERSON_PAGE = re.compile(r'https://commons\.wikimedia\.org/wiki/(?:Category|Creator):([^\s?#]+)')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE)
+# A dedication by the holder beside the plate's own ground (answered on 14 December 2026). The page of a file can state
+# that the institution the file comes from has dedicated it to the public domain (CC0), in a tag that says of itself
+# that it does not indicate the copyright status of the work. A plate of such a page that stands on a ground of its
+# own, the year of its maker's death for one, does not stand on that dedication, and its credit says so. The note
+# quotes the page's own words, each with its field: words that state the dedication, words that name whose it is
+# ("holder"), and, where the page has them, its words on what the tag does not say. The credit is given the holder.
+# The note is not for a plate whose ground is the dedication itself ("cc0": its maker's own waiver), and not for a
+# plate under a licence.
+DEDICATION_BESIDE_GROUND = 'dedication-beside-ground'
+# The words by which a page states a dedication to the public domain.
+DEDICATION = re.compile(r'\bCC0\b|public domain dedication|dedicated (?:the|this) work to the public domain', re.I)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND)
 # The kinds of note on a year: a record has the first alone, and the last two stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -3028,6 +3042,47 @@ def maker_by_signature_problems(record, note, kinds):
     return found
 
 
+def dedication_problems(record, note, kinds):
+    """A note on a dedication by the holder beside the plate's own ground (DEDICATION_BESIDE_GROUND, answered on
+    14 December 2026).
+
+    "holder" is the institution that the page says the file comes from and whose dedication it states. The words
+    quoted are of the plate's own page, each with its field: among them words that state a dedication to the public
+    domain (DEDICATION) and words that name the holder. The credit's sentence says that the page states a dedication
+    by that institution and that the plate does not stand on it but on its own ground, which the credit gives. So the
+    record has a ground, and the ground is not the dedication; and it has no licence."""
+    kind, found = note['kind'], []
+    holder = text(note.get('holder'))
+    if not holder:
+        found.append(f'"notes" ({kind}): "holder", the institution that the page says the file comes from, whose dedication it states')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if unquoted:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are those of the plate\'s own page, each with its field ("field"): the note '
+                     f'says what that page states')
+    elif not any(DEDICATION.search(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted hold no dedication to the public domain ("CC0", "Public Domain Dedication"): '
+                     f'the note quotes the page\'s words that state it')
+    elif holder and not any(plain(holder) in plain(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted do not name {holder}: the note quotes the page\'s words for whose '
+                     f'dedication it is')
+    if record.get('ground') == CC0:
+        found.append(f'"ground": the plate stands on the dedication itself ("{CC0}"), and the note says that it does not: the note is for '
+                     f'a plate that stands on a ground of its own beside a dedication by the institution the file comes from')
+    elif record.get('ground') is None:
+        found.append(f'"notes" ({kind}): the record claims no ground, and the note says that the plate stands on its own ground beside '
+                     f'the dedication')
+    if record.get('licence') is not None:
+        found.append(f'"notes" ({kind}): the record has a licence ("licence"), and the note is for a page that states a dedication to '
+                     f'the public domain and no licence that asks for credit: one or the other')
+    if set(note) - {'kind', 'holder', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "holder" and "quotes", and nothing else')
+    return found
+
+
 def embedded_quotes(note):
     """The quotes of a note that are rows of the table of the file's embedded data on the plate's own page: each
     with the field EMBEDDED_FIELD, the row's name ("row") and the row's value as its words."""
@@ -3540,6 +3595,9 @@ def notes_problems(record):
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
+        elif kind == DEDICATION_BESIDE_GROUND:
+            # The page's words that state a dedication to the public domain and whose it is, on a plate that stands on a ground of its own.
+            found += dedication_problems(record, note, kinds)
         elif kind == MAKER_BY_SIGNATURE:
             # The page's artist field, which names nobody, the word of the signature that both readings give, and the page of the one of that name.
             found += maker_by_signature_problems(record, note, kinds)
@@ -3623,12 +3681,13 @@ def notes_credit(record):
     the note quotes of those data, each by its name and its value. A name that a printed catalogue's list ties gives
     the lettered name, the second name of that list and the other species that the page of the scan names. A year
     that the page gives only as a span gives the span's two years and the one whose year of death the credit shows.
-    A maker whom the drawing's own signature names gives the word of the signature that both readings give."""
+    A maker whom the drawing's own signature names gives the word of the signature that both readings give. A
+    dedication by the holder beside the plate's own ground gives the holder."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
              NAME_WORD_UNSURE: 'word', NAME_TIE_OTHER_BOOK: 'name', NAME_TIE_CATALOGUE: 'name',
-             MAKER_BY_SIGNATURE: 'name'}
+             MAKER_BY_SIGNATURE: 'name', DEDICATION_BESIDE_GROUND: 'holder'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

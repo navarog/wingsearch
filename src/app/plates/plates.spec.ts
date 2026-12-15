@@ -35,6 +35,7 @@ import {
   NOTE_NAME_TIE_CATALOGUE,
   NOTE_YEAR_IN_A_SPAN,
   NOTE_MAKER_BY_SIGNATURE,
+  NOTE_DEDICATION_BESIDE_GROUND,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1278,6 +1279,28 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a dedication by the holder beside the plate's own ground (answered on 14 December 2026).
+      describe('a dedication by the holder beside the plate\'s own ground', () => {
+        const dedicated: PlateNote = { kind: 'dedication-beside-ground', holder: 'Example Town Museum' }
+        const told = 'The page of this plate states a dedication to the public domain (CC0) by Example Town Museum, the institution the '
+          + 'file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives.'
+
+        it('says whose dedication the page states, and that the plate stands on its own ground', () => {
+          expect(groundFacts(noted(dedicated), english)).toEqual([told])
+          expect(NOTE_DEDICATION_BESIDE_GROUND.match(/\{\w+\}/g)).toEqual(['{holder}'])
+          expect(told).toMatch(/does not stand on that dedication/)
+        })
+
+        it('puts the holder where a language wants it, and does not use a translation that has lost it', () => {
+          const into = (translated: string) =>
+            groundFacts(noted(dedicated), words => words === NOTE_DEDICATION_BESIDE_GROUND ? translated : words)
+
+          expect(into('Widmung von {holder}; die Tafel steht auf eigenem Grund.'))
+            .toEqual(['Widmung von Example Town Museum; die Tafel steht auf eigenem Grund.'])
+          expect(into('Die Tafel steht auf eigenem Grund.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1477,7 +1500,8 @@ describe('historical plates', () => {
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
-          'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature']
+          'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature',
+          'dedication-beside-ground']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

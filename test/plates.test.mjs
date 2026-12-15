@@ -214,12 +214,12 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
     'maker-lettered-not-named': 'line', 'race-not-told': 'name', 'name-tie-book-other-file': 'name', 'name-word-unsure': 'word',
-    'name-tie-other-book': 'name', 'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name' }
+    'name-tie-other-book': 'name', 'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -4095,6 +4095,12 @@ const MADE_UP_NOTES = {
     // page's words for the year of death that the credit shows after "before", and whose year that is.
     'year-in-a-span': { kind: 'year-in-a-span', who: 'Ann Example',
         quotes: [{ field: 'date', words: 'between 1800 and 1899' }, { field: 'creator', words: 'Example, Ann, 1815-1890' }] },
+    // A dedication by the holder beside the plate's own ground: the page's words that state the dedication, its words
+    // that name whose it is, and its words on what its tag does not say.
+    'dedication-beside-ground': { kind: 'dedication-beside-ground', holder: 'Example Town Library',
+        quotes: [{ field: 'rights', words: 'This media file is from Example Town Library, donated in the context of a partnership program.' },
+            { field: 'rights', words: 'This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication' },
+            { field: 'rights', words: 'This tag does not indicate the copyright status of the attached work.' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4152,6 +4158,8 @@ const MADE_UP_NOTE_RECORD = {
         plate.read.date = [{ field: 'date', words: 'between 1800 and 1899' }, { field: 'creator', words: 'Example, Ann, 1815-1890' }]
         plate.pageSays.date = 'between 1800 and 1899'
     },
+    // The record stands on a ground of its own and has no licence.
+    'dedication-beside-ground': () => {},
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4208,6 +4216,7 @@ const NOTE_SENTENCES = {
     'name-tie-catalogue': ['NOTE_NAME_TIE_CATALOGUE', 'The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card\'s species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.'],
     'year-in-a-span': ['NOTE_YEAR_IN_A_SPAN', 'The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.'],
     'maker-by-signature': ['NOTE_MAKER_BY_SIGNATURE', 'The page of this plate names no one who drew it. The drawing is signed {name}, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death.'],
+    'dedication-beside-ground': ['NOTE_DEDICATION_BESIDE_GROUND', 'The page of this plate states a dedication to the public domain (CC0) by {holder}, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -6633,6 +6642,45 @@ test('a note says that the drawing\'s own signature names its maker where the pa
         [`${id} ${everything[id].bird}: the note "maker-by-signature" quotes ${person}, which the fetch table has as "category": such a note quotes a "person" row`])
 })
 
+// A dedication by the holder beside the plate's own ground (answered on 14 December 2026). The page of a file can state
+// that the institution the file comes from has dedicated it to the public domain (CC0), in a tag that says of itself
+// that it does not indicate the copyright status of the work. A plate of such a page that stands on a ground of its
+// own does not stand on that dedication, and its credit says so: the note quotes the page's own words that state the
+// dedication and name whose it is ("holder", which the credit is given). It is refused on a record whose ground is
+// the dedication itself, on a record without a ground and on a record with a licence.
+test('a credit says that its page states a dedication by the institution the file comes from, and that the plate stands on its own ground', needsPython, async () => {
+    const KIND = 'dedication-beside-ground'
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        const taken = await tried(withNote(KIND))
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.equal(taken.written.credits[MADE_UP_ID].ground, 'artist')
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, holder: 'Example Town Library' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), taken.written.credits[MADE_UP_ID].notes[0])
+        // The page's words on what its tag does not say are quoted where the page has them, and are not asked for.
+        const without = await tried(withNote(KIND, note => { note.quotes.pop() }))
+        assert.equal(without.code, 0, without.stderr)
+        const say = words => new RegExp(`"notes" \\(dedication-beside-ground\\): ${words}`)
+        await refused([
+            // And the rule can fail.
+            ['the kind on a record whose ground is the dedication itself', withNote(KIND, (note, plate) => { plate.ground = 'cc0' }),
+                /"ground": the plate stands on the dedication itself \("cc0"\), and the note says that it does not: the note is for a plate that stands on a ground of its own beside a dedication by the institution the file comes from/],
+            ['words without a dedication', withNote(KIND, note => { note.quotes.splice(1, 1) }),
+                say('the words quoted hold no dedication to the public domain \\("CC0", "Public Domain Dedication"\\): the note quotes the page\'s words that state it')],
+            ['the kind on a record with a licence', withNote(KIND, (note, plate) => {
+                plate.licence = { name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Example Town Library' }
+            }), say('the record has a licence \\("licence"\\), and the note is for a page that states a dedication to the public domain and no licence that asks for credit: one or the other')],
+            ['words that do not name the holder', withNote(KIND, note => { note.holder = 'Example City Museum' }),
+                say('the words quoted do not name Example City Museum: the note quotes the page\'s words for whose dedication it is')],
+            ['no holder', withNote(KIND, note => { delete note.holder }), say('"holder", the institution that the page says the file comes from, whose dedication it states')],
+            ['words of another page', withNote(KIND, note => { note.quotes[1] = { in: MADE_UP_OTHER_FILE, words: note.quotes[1].words } }),
+                say('the words quoted are those of the plate\'s own page, each with its field \\("field"\\): the note says what that page states')],
+            ['a sentence typed into the note', withNote(KIND, note => { note.sentence = 'The dedication is the museum\'s to make.' }), say('the kind, "holder" and "quotes", and nothing else')],
+            ['nothing quoted', withNote(KIND, note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+})
+
 // "year-not-known": no fetched page and no lettering gives the plate's year. The record then says "year not known"
 // where the year stands, quotes no year, and has this note with what was read for the year, named; it stands on a
 // ground that does not rest on the plate's year, or on a licence alone. The credit says "year not known" in the
@@ -7438,7 +7486,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
