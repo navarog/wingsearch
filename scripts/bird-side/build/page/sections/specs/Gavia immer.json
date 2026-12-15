@@ -1,0 +1,883 @@
+{
+ "bird": "Gavia immer",
+ "slug": "common-loon",
+ "name": "Common Loon",
+ "sources": {
+  "wikipedia": "Common_loon",
+  "wikidata": "Q190342"
+ },
+ "why": [
+  "The lead is the dive: Europe calls the bird a diver, the book of 1840–44 heads its account “Great Northern Diver or Loon”, and the article gives depths and times under water. The page has no picture, so it opens with a ruler of the depths.",
+  "The voice, which the article treats at length, stands under Behaviour, in lines of the page’s own; no call is written out in letters. Habitat was thin and stands with Range under “Where it lives”. The map takes the United States, Maine and Europe from the book, and five more places from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The deep dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This loon fishes like an expert: it dives after its prey and catches it under water.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A normal dive",
+        "stat": {
+         "id": "dive-usual",
+         "fig": "4–10",
+         "unit": "m",
+         "as": "4 to 10 m",
+         "on": [
+          "wp:Feeding/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Dives as deep as",
+        "stat": {
+         "id": "dive-60",
+         "fig": "60",
+         "unit": "m",
+         "as": "as deep as 60 m",
+         "on": [
+          "wp:Behaviour/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Dives on record",
+        "other": true,
+        "stat": {
+         "id": "dive-deep",
+         "fig": "70",
+         "unit": "m",
+         "as": "up to 70 m",
+         "on": [
+          "wp:Feeding/p2/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "The two greatest depths come from two different sentences of the article."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Most flying birds have hollow, air-filled bones that keep them light. A number of the loon’s bones are solid, which adds weight and helps it dive.",
+      "on": [
+       "wp:Description/p3/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A dive lasts 42 seconds on average. The longest time under water is about one minute.",
+      "on": [
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "66–91",
+        "unit": "cm",
+        "as": "66 to 91 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "127–147",
+        "unit": "cm",
+        "as": "127 to 147 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.2–7.6",
+        "unit": "kg",
+        "as": "2.2 to 7.6 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding adult’s head and neck are black, with a sheen of green, purple or blue; the eyes are red. The upper side is blackish with small white spots, the underside pure white but for some black under the tail.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s13",
+       "wp:Description/p1/s15"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s1",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "word": "food12",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fish in its diet",
+       "stat": {
+        "id": "fish",
+        "fig": "80",
+        "unit": "%",
+        "as": "about 80%",
+        "on": [
+         "wp:Feeding/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts fish up to 26 cm long. In fresh water these are mainly bass, perch, pike, sunfish and trout.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In a book of 1840–44, Audubon says the loon usually swallows its food under water; when it brings up a shell-fish or “a crustaceous animal”, it munches that for a while before swallowing it.",
+      "on": [
+       "food11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p4/s2",
+        "from": "two (occasionally one)"
+       },
+       "also": {
+        "label": "A book of 1840–44 found:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest10",
+         "from": "more containing three than two eggs",
+         "to": "more containing three than two eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are olive-brown with dark brown spots, about 88 mm long and 55 mm wide. Both parents sit on them, for about 28 days.",
+      "on": [
+       "wp:Breeding/p4/s2",
+       "wp:Breeding/p4/s5",
+       "wp:Breeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both parents build the nest: a mound of dead marsh grass and other plants, about 56 cm wide, on a lake’s plant-grown shore.",
+      "on": [
+       "wp:Breeding/p3/s7",
+       "wp:Breeding/p3/s8"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In a book of 1840–44, Audubon calls the nest bulky; in Maine, he says, some loons place it on hillocks of weeds and mud made by the musk-rat.",
+      "on": [
+       "nest9",
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "Within hours of hatching, chicks start leaving the nest with their parents. They swim close by and sometimes ride on a parent’s back.",
+      "on": [
+       "wp:Breeding/p5/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "On land the loon is clumsy, because its legs sit far back on the body; the strong muscles of its pelvis are made for swimming, not for walking. It slides on its belly and pushes itself along with its legs.",
+      "on": [
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In a book of 1840–44, Audubon tells of a female that left her eggs and made for the water “in a scrambling and sliding manner, pushing herself along the ground”.",
+      "on": [
+       "nest12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its most common calls are the hoot, the tremolo, the wail and the yodel, each with a message of its own. The short, wavering tremolo often signals alarm or distress.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p2/s1",
+       "wp:Vocalizations/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "The wail is long, with as many as three notes; people often liken it to a wolf’s howl. With it a loon tells others where it is.",
+      "on": [
+       "wp:Vocalizations/p4/s1",
+       "wp:Vocalizations/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice3",
+      "say": "The wail is loud.",
+      "on": [
+       "wp:Vocalizations/p4/s1",
+       "wp:Vocalizations/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "in winter, on all the water-courses of the United States",
+       "to": "in winter, on all the water-courses of the United States"
+      }
+     },
+     {
+      "area": "US-ME",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat3",
+       "from": "those which breed in the State of Maine",
+       "to": "those which breed in the State of Maine"
+      }
+     },
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range8",
+       "from": "It is found equally in Europe",
+       "to": "It is found equally in Europe"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "from Maryland to Maine",
+       "to": "from Maryland to Maine"
+      },
+      "why": "a limit (“from … to”): the two ends of where the book has it breeding in the United States"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "along the whole of our Atlantic coast",
+       "to": "about Galveston Island"
+      },
+      "why": "a coast, traced by its ends (“from … to”, “from thence to”); the shores of Texas, the last of them, are named for one district"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range7",
+       "from": "In the Fur Countries it is plentiful",
+       "to": "In the Fur Countries it is plentiful"
+      },
+      "why": "a name for a region; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range8",
+       "from": "the northern parts of Asia",
+       "to": "the northern parts of Asia"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (main part) is drawn as a winter land; the book also has the loon breeding in parts of it, “from Maryland to Maine”, and of these only Maine is marked. Europe is filled whole. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range1",
+     "range4",
+     "habitat3",
+     "range8"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s6",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status_and_conservation/p1/s9",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "GRL",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Greenland"
+     }
+    },
+    {
+     "area": [
+      "ISL",
+      "su-NSV",
+      "su-NJM"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Iceland",
+      "to": "Jan Mayen"
+     }
+    },
+    {
+     "area": "GBR",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Status_and_conservation/p1/s13",
+      "from": "United Kingdom"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1840–44: the United States, Maine and Europe; the rest for sentences of Wikipedia’s. Europe is painted whole, though the second line below names only its Atlantic coast; Greenland whole for its south. Mexico is not filled: the second line below has the winter coasts run south to Mexico, and a land that is named only as the end of a winter range is left plain. The north of the United States, where the first line below has loons in the breeding season, keeps the winter colour but for Maine and Alaska. Nothing is drawn for the book’s “Fur Countries”, a name for a region, or for its “northern parts of Asia”, a part of a continent: no area of the map’s set has either name.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most loons spend the breeding season on lakes and on other waterways: in Iceland, in the south of Greenland, in Canada, and in the north of the United States, Alaska included. Svalbard has small numbers of breeding loons.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:lead/p1/s7",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A lake must be big enough for taking off, and must hold plenty of small fish.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter loons are found on both of North America’s coasts, south to Mexico, and on Europe’s Atlantic coast.",
+      "on": [
+       "wp:lead/p1/s8"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Least concern, a rating it has held since 1998.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its population",
+       "stat": {
+        "id": "pop",
+        "fig": "612,000–640,000",
+        "unit": "birds",
+        "as": "612,000 to 640,000 individuals",
+        "on": [
+         "wp:Status_and_conservation/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Acid rain and pollution harm the loon. So do mercury from industrial waste and lead from fishing sinkers, above all sinkers about as big as the grit stones loons swallow.",
+      "on": [
+       "wp:Breeding_range_decline/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "On some lakes people have set out floating platforms for loons to nest on, to lessen the harm of changing water levels.",
+      "on": [
+       "wp:Breeding_range_decline/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "“Call-up-a-storm” is an old New England name for the loon: its noisy cries were supposed to foretell stormy weather.",
+      "on": [
+       "wp:Folklore/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In a book of 1840–44, Audubon calls it an absurd notion that the bird’s plaintive cries are a sure sign of violent storms.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The loon is on Canada’s one-dollar coin, which is known as the “loonie”.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "By one estimate, a pair of loons with two chicks eats 423 kilograms of fish in the five months and a half it spends on its breeding territory.",
+      "on": [
+       "wp:Breeding/p5/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Eurasia the bird’s other name is the great northern diver.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1840–44 heads its account “Great Northern Diver or Loon”; Loon, Audubon says there, is what the bird is generally called in the United States.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Diver”, the European name, is for the way it dives to catch fish. “Loon”, the North American name, may come from lómr, an Old Norse word that refers to the bird’s call.",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2",
+       "wp:Taxonomy/p4/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male that takes over a new territory seems to change his yodel, so that it differs clearly from what the owner before him called.",
+   "on": [
+    "wp:Vocalizations/p3/s4"
+   ],
+   "why": "the page ran long; the voice has three tiles, and the yodel itself is not told"
+  },
+  {
+   "say": "Only the male yodels; the long call marks his territory.",
+   "on": [
+    "wp:Vocalizations/p3/s1",
+    "wp:Vocalizations/p3/s2"
+   ],
+   "why": "the page ran long; the wail and the tremolo are the calls shown"
+  },
+  {
+   "say": "Film and television makers use the wail widely, to call up wilderness and suspense.",
+   "on": [
+    "wp:Films/p1/s1"
+   ],
+   "why": "about people more than about the bird; the wail has its lines"
+  },
+  {
+   "say": "On its first day a chick can already make shallow dives.",
+   "on": [
+    "wp:Breeding/p5/s5"
+   ],
+   "why": "the page ran long; the chicks have one line"
+  },
+  {
+   "say": "Audubon, 1840–44: the young swim and dive extremely well early on, and are fed by regurgitation for about a fortnight.",
+   "on": [
+    "food5"
+   ],
+   "why": "the page ran long; the chicks have one line"
+  },
+  {
+   "say": "Breeding loons weighed in Maine came to 4.65 kg for females and 5.97 kg for males, on average.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a ruler of the two sexes was weighed against the length of the page; the span of weights is shown"
+  },
+  {
+   "say": "It migrates by day, setting out some two hours past sunrise, and flies between 1500 and 2700 m up.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On migration it flies at up to 120 km/h; Audubon calls its flight strong and rapid though its wings are rather small.",
+   "on": [
+    "wp:Behaviour/p1/s8",
+    "habits3"
+   ],
+   "why": "the page ran long; Behaviour keeps the walk on land and the voice"
+  },
+  {
+   "say": "Audubon, 1840–44: a loon that alights on water during a long journey dives almost at once, as if to taste the water.",
+   "on": [
+    "food4"
+   ],
+   "why": "the old writer’s guess at a reason; the lead keeps to the figures"
+  },
+  {
+   "say": "Audubon gives the eggs as three inches and three quarters long and two inches and a quarter broad, on average.",
+   "on": [
+    "size3"
+   ],
+   "why": "a measure in inches, written in words: the page converts nothing, and the article’s 88 by 55 mm stands in the line on the eggs"
+  },
+  {
+   "say": "Audubon: the inner nest is rarely under a foot across and sometimes fifteen inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure in inches, written in words; the article’s 56 cm stands in the line on the nest"
+  },
+  {
+   "say": "Audubon: once the young fly well, the mother leads them to the nearest sea and leaves them there.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "the page ran long, and the article has the young leaving weeks after their parents"
+  },
+  {
+   "say": "Audubon found fishes of many kinds, water insects, frogs and leeches in its stomach, and generally much coarse gravel.",
+   "on": [
+    "food12"
+   ],
+   "why": "the word “frogs” stands under a food picture; the rest ran long"
+  },
+  {
+   "say": "Most prey is swallowed under water; some larger prey is first brought up.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the book’s line says nearly the same, and the book goes first"
+  },
+  {
+   "say": "When fish are scarce it turns to crayfish, snails, leeches and frogs, and now and then to water plants.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the page ran long; two of these foods stand under pictures"
+  },
+  {
+   "say": "A pair holds a whole small lake, or a sheltered bay of a large one, and the two may nest together year after year.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It is Ontario’s provincial bird, and Minnesota’s state bird since 1961.",
+   "on": [
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "about people; the coin is the fun fact"
+  },
+  {
+   "say": "Raccoons, which take eggs, are behind nearly 40% of nests that fail.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A hundred years ago it bred down to Iowa; since then the breeding range has shifted north.",
+   "on": [
+    "wp:Breeding_range_decline/p1/s1"
+   ],
+   "why": "the page ran long; the book’s “from Maryland to Maine” stands under the map"
+  },
+  {
+   "say": "The first to describe it was a Dane, Morten Thrane Brünnich, in 1764.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "Its names keeps to the English names"
+  },
+  {
+   "say": "Folk names include hell-diver, ember-goose, greenhead and walloon.",
+   "on": [
+    "wp:Folklore/p2/s1"
+   ],
+   "why": "the page ran long; one folk name is a fun fact"
+  },
+  {
+   "say": "Of dead loons surveyed in New England in 2003, about half had died of lead from fishing weights.",
+   "on": [
+    "wp:Lead_poisoning/p1/s1"
+   ],
+   "why": "the sentence gives two shares that are hard to read together"
+  },
+  {
+   "say": "In northern Wisconsin the number of adults fell by 22%; murkier water is likely one cause of more chicks dying.",
+   "on": [
+    "wp:Effects_of_water_clarity_decline_on_chick_mass/p1/s6",
+    "wp:Effects_of_water_clarity_decline_on_chick_mass/p1/s8"
+   ],
+   "why": "a study of one region, and hard for a child of ten"
+  },
+  {
+   "say": "Audubon has seen it along the whole Atlantic coast, from Maine to the end of Florida, and on to the shores of Texas.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a coast and its ends; the box of the map lists it as not drawn"
+  },
+  {
+   "say": "Audubon, 1840–44: he met it in winter on all the water-courses of the United States, until extreme cold turned their surface to ice.",
+   "on": [
+    "range1"
+   ],
+   "why": "the line under the legend tells the book’s winter land and its breeding from Maryland to Maine; fewer lines under the map"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The dive: one sentence of the article (Behaviour) gives 60 m as the depth it can reach, another (Feeding) has dives recorded up to 70 m. Both stand on the ruler of the lead, each under its own name, and the note under it says they come from two sentences.",
+  "The clutch: the article has two eggs, occasionally one (its opening says one or two). Audubon, 1840–44, found more nests with three eggs than with two and was confident that three is the commoner number. Both are shown; the article’s stands on top as the newer source.",
+  "The egg’s size: the article gives about 88 by 55 mm. Audubon gives three inches and three quarters by two and a quarter, in words; that is larger, the page converts nothing, and the book’s measure is among the candidates only.",
+  "The weight: the article’s span of 2.2 to 7.6 kg is shown. Wikidata’s two masses (5.46 kg for a male, 4.5 kg for a female) are the same figures as the article’s averages for Ontario and are not shown again.",
+  "The wingspan: the article’s 127 to 147 cm is shown. The game card prints 117 cm, which lies under that span; the card’s figure is not shown on a page.",
+  "The population: the sentence shown gives 612,000 to 640,000 birds. Another sentence of the same paragraph counts adults and juveniles along the two coasts, and those counts add up to more; the page shows the first figure only and does not settle it.",
+  "The status: Wikidata has Least Concern from the Red List’s edition 2021.3. One sentence of the article gives the same status with the year since when (1998); it is shown under Wikidata’s as the article’s. The opening’s sentence says the same without a year.",
+  "The lead: the dive was chosen over the voice. The article gives the voice more room, and many know the bird by its wail; but the bird’s European name and the book’s heading are “diver”, the dive has the figures a ruler needs, and the page has no picture. The voice has three tiles under Behaviour.",
+  "The book’s scientific name, Colymbus glacialis, is an older one. The page does not show or explain it: no ground in hand ties that name to this bird beyond the heading itself.",
+  "The line on the nest in Maine: the passage says the birds “place it” on the musk-rat’s hillocks; “it” is read as the nest, which the passage before it in the book speaks of.",
+  "The map, the United States: the book has the bird in winter on all the water-courses of the United States, and breeding in various parts of it, from Maryland to Maine. The land is drawn once, as a winter land (the ruled row on a visitor of a season: filled, with the season as the legend’s word), as the main part without Alaska and Hawaii, which the book does not name. Maine is marked “Breeds” for the passage that names it as a breeding State; Maryland is only an end of a range and is not marked.",
+  "The map, the article’s breeding in the north of the United States: not marked, because a fill for it would paint over the whole of the book’s winter fill. Single states that sentences name with counts of pairs or in studies (Washington, Idaho, Montana, Wyoming, New York, Minnesota, Wisconsin, New Hampshire) are not marked either: the map is kept to the lands of the range sentences, and the line under the map says that the north keeps the winter colour.",
+  "The map, Europe: the book names the continent (“found equally in Europe”), so the continent is filled whole as “Lives” by the rule of names and the ruled row on Europe named as a whole. That is far more land than the article gives the bird, which has it on Europe’s Atlantic coast in winter; the line under the map says so. Iceland, Svalbard and Jan Mayen lie inside that fill and are marked “Breeds” for a sentence of the article; the United Kingdom is marked “Winters” for another.",
+  "The map, “the Fur Countries”: an old name of a region of North America that no area of the set carries and no ground in hand explains. It was not taken as a word of the same kind as the ruled rows that name North America itself (“Eastern N. Am.”); it is listed as not drawn. Canada is filled for a sentence of the article.",
+  "The map, “the northern parts of Asia”: not drawn (the ruled row on Asia named with a limit, and the ruling on a far land that only an old book names). The article names no land of Asia for the bird except with a hedge: Arctic Eurasia now and then, Japan’s north and the Commander Islands by accident.",
+  "The map, the coast from Maine to Texas: the book traces a coast by its ends; Florida and the mouths of the Mississippi are ends, and the shores of Texas are named for one district about Galveston Island, where some birds were seen in one April. Nothing is filled for it; all of it lies inside the filled United States.",
+  "The map, Canada: filled whole for the sentence of the opening that names the land. Other sentences count pairs province by province (Ontario, Quebec, Nova Scotia, New Brunswick, British Columbia, the three prairie provinces, the far north); they do not confine the bird to parts of the land, and together they cover nearly all of it, so the land was not cut into nine fills.",
+  "The map, Greenland: its sentence names the southern parts; the land is filled whole by the clause “part”, and the line under the map says so. Mexico: one sentence names it as the southern end of the winter coasts; another names Baja California, Sonora and the north of Sinaloa as how far south loons are seen in winter. No state of Mexico is filled: the end of a range in a season is a limit and no place of the bird, and the line under the map says so. Tamaulipas, named with “rarely”, is not filled either.",
+  "The map, lands left plain or unmarked for a hedge or for a passing mention: Scotland (breeds there very rarely), Japan, the Commander Islands and Cuba (accidental), four inland states of Mexico (vagrants), Finland, Portugal and Spain (ends of the range inside the filled Europe, where the book’s fill already has the kind “Lives”), Morocco (the sea off it), Bear Island (the set has no area for it), and the lands named for protected areas, fossils, tales, a novel or a sports team.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 55 statements; the words on the face are above the guide’s aim of 800, and the map with its legend of eight places and its two lines takes about a third of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

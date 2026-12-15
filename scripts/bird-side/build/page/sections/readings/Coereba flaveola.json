@@ -1,0 +1,747 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coereba flaveola",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "This small, lively bird feeds on nectar, and its nickname is the sugar bird.",
+   "key_sha256": "647f61a05ed9b2535521e9df88fd0912a7c4525f61ff2aa3e90cb55a997568ed",
+   "note": "'small, active nectarivore' supports 'small, lively bird feeds on nectar', and 'Its nickname, the […]' supports the nickname.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It got that name because it is so fond of bowls and bird feeders with sugar in them.",
+   "key_sha256": "8e90fc1d1a736223d839b92450dc31f059bb5f364af57007f74f40a91b0f6b02",
+   "note": "'comes from its […]' is said plainly as 'so fond of'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Putting out sugar like this is a common way to attract these birds.",
+   "key_sha256": "480460d347a689abc4fd424aaa03979263a302f4ce859ce169d3f731876d8caa",
+   "note": "'a common method […]' matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A garden is a place it comes to often, and it may turn very tame.",
+   "key_sha256": "9064dcccd625726f096aa6b86a4f529c68d3aa78ad395e733234e6366e7fd3da",
+   "note": "'often visits gardens […]' keeps both the 'often' and the 'may'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "len",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "How long: 10–13 cm",
+   "key_sha256": "8cb24828b462e3180a0f0a6302e3c0ed3747aef410f72bb7028eafa1fa160b41",
+   "note": "'Length can range […]' matches the name, number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "How heavy: 5.5–19 g",
+   "key_sha256": "a3f4c6dc33fbb1c0e3c29e1e59e5827527f9d2851411b75e9d094d71e96f663d",
+   "note": "'Weight ranges from […]' matches the name, number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "look0",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Today 41 subspecies are recognised. They are not all quite the same size.",
+   "key_sha256": "2beac0305a74d3ba669448aca319e0767487a074b021eb5cbed6276b64387bc7",
+   "note": "'41 currently recognized subspecies' and 'size varies somewhat […]' carry the line, and the mild wording keeps the 'somewhat'.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "look0b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "They do not all look alike either. On Cozumel and in the Bahamas, the upper chest and the throat are very pale grey or white.",
+   "key_sha256": "325cc033dc00627a3e5a0531b9a8abbe2cbf7599ab94442392f58eb6197d0db1",
+   "note": "'bahamensis and caboti […]' carries the line, which speaks of the birds of those places.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "look1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Most subspecies are dark grey above, almost black, with a black crown, black sides to the head and a bold white eye stripe. Their throat is grey; chest, belly and rump are yellow.",
+   "key_sha256": "9644efc48f5a00eed3482fd68916cfc8a017357d285992c1809d21a76877db01",
+   "note": "'Most subspecies ... dark grey (almost […]'. Leaving out the white vent is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "look2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A male and a female look alike. Young birds are duller, and often their eyebrows and throat are partly yellow.",
+   "key_sha256": "365a2ff04f1817cc79474cc48960f23916c33631a8be0a962b430e0a945b136c",
+   "note": "'The sexes are […]' carries the line, with 'often' kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It lives in many kinds of open and half-open country. Gardens and parks are among them.",
+   "key_sha256": "bfb9f9be6fe60aa44d422c74e13c4292bbe6cc61a0fbead0f8b575cbe0e2f151",
+   "note": "The line matches \"occurs in a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It is rare or missing in deserts and in thick forests, such as big stretches of the Amazon rainforest.",
+   "key_sha256": "18028a9190760b1e9c982bfbb85f86bd4d0ede06278c6caa8af3e873d27f8fbe",
+   "note": "The line matches \"rare or absent […] the hedge \"rare or absent\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Rare or missing above: 2,000 m",
+   "key_sha256": "150bb3cc1c6881d1fb49feb0ece4394b7fb0bf535061a3700bc8f4f674915c60",
+   "note": "The figure matches \"rare or absent ... at altitudes above […]\": same number, same unit, and the hedge is kept in the name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "food1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It feeds on nectar from flowers, mistletoe flowers among them. Its bill is slender and curved, which suits that work.",
+   "key_sha256": "6075d897700af3f0be58d2cd26bc457673a1553854fc6c5257b47dd761eff080",
+   "note": "The line matches \"slender, curved bill […]\". The source implies it takes this nectar, and \"suits that work\" is a plain rendering of \"adapted to\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its tongue is like a paddle in shape, and the paddle part is extremely long.",
+   "key_sha256": "5938ffe0b3b5c028b99bdc352900a3fd8c4f89224a0e23f0477cd91dec5c6618",
+   "note": "The line matches \"The tongue is […].\"",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "food2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It eats fruit too: ripe bananas, the fruits of mistletoe and other berries.",
+   "key_sha256": "cec7560ac58752f4bf374e3b095b119b49952bdc8fcc6bbed95a0bc0ba8a13bf",
+   "note": "The line matches \"also feeds on […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It has been watched making a hole in a fruit with its beak, to get at the sweet juice.",
+   "key_sha256": "36664f06c2ad52ab2964f5e13aad64c9712c0dcf1d7e996b8efb98a4e40bc9c5",
+   "note": "The line matches \"has been observed […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "food3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Sometimes it eats small insects as well, with their larvae, and spiders and other little arthropods.",
+   "key_sha256": "b4f377c6c41c12ca3ef01c62a27f6a91e58594a2ed5cd65845726fb09219d17f",
+   "note": "The line matches \"also sometimes eats […])\", and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 3 eggs",
+   "key_sha256": "a1745e0ca470e8f69d6add7c99ff2c22ba0b100bd8c0374a26b909ad8fc490cc",
+   "note": "The figure matches \"laying up to […]\", and the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The nest is shaped like a ball and has a lining. The way in is a hole in the side.",
+   "key_sha256": "fad8419fbe4239497920a5f7775358864215df5a88a95fabe1324e2caef3429f",
+   "note": "The line matches \"builds a spherical […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs.",
+   "key_sha256": "212e79c5da1be9cca317cb3db054837e165ed8e153ef006260566a375705770b",
+   "note": "\"incubated solely by […]\" carries \"Only the female sits on the eggs\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "They breed all year round and go on building new nests the whole year.",
+   "key_sha256": "c0bdfe81b4bb84a3603db54d487226c4a775f5e80021d0a24ead9e42e077ae2e",
+   "note": "\"breed all year […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It cannot hover the way a hummingbird does, so it has to perch while it feeds.",
+   "key_sha256": "fdf594fe635ba9b511a12294d1084046df00036ade1b1d715ae3170e118ad44c",
+   "note": "\"must perch, as […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Sometimes it pierces a flower from the side and takes the nectar, but does not pollinate the plant. This is called nectar robbing.",
+   "key_sha256": "cb5d5ba674f473327ec7471bc7f994163ea3298900617d681a4963d547e4d4a5",
+   "note": "\"sometimes pierces flowers […])\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It is known for how well it can get used to the places where people live.",
+   "key_sha256": "59bf3c5895b5509ff4da6287ae26584b5f3ad18031cb03270a7010e4582aac7d",
+   "note": "\"known for its […]\" is plainly restated as getting used to places where people live.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "which",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "South America is filled whole, though its sentence names only the tropical part. Mexico is filled whole too, though one sentence lets the range reach north only as far as Mexico’s south. The West Indies are drawn as island lands one by one, and Cuba is not among them.",
+   "key_sha256": "66735c7ae292efe564b294984b845983eca234d9b70db151cfc53a652c982276",
+   "note": "T13 shows South America filled whole against \"tropical South America\", and the map lists Mexico although \"north to southern Mexico\" stops at its south. The legend's West Indies list is of single islands and has no Cuba, matching \"except for Cuba\". The line says nothing of the map or the rulings that is not so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It stays all year. Its home is tropical South America; northwards it reaches the Caribbean and the south of Mexico.",
+   "key_sha256": "f472d2b7836e6e5a3f1dec70c16b096c1e9b26379be82be0ab348654606bc5a2",
+   "note": "\"resident in tropical […]\" carries both \"stays all year\" and the stated reach.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "In the West Indies it lives everywhere except on Cuba.",
+   "key_sha256": "603243ce2ad10bdf591d0b8fe168cc51c8fc5305a2e22fb8a8cc3ce08a6359fc",
+   "note": "\"found throughout the […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Florida gets a rare visit from birds of the Bahamas.",
+   "key_sha256": "073fb45e46dec1c410989e17059bbc69a986311b7a7012f09969b166497f195c",
+   "note": "\"Birds from the […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "con1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "As a rule it is a common bird.",
+   "key_sha256": "c49fbac520850d14ffab2606b91c8521c7a9a346ecc49a7000e8e0b2cf63d11e",
+   "note": "\"generally common\" is kept as \"As a rule it is a common bird\", and the hedge is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Frogs are known to use its nests. The common coquí is one such frog.",
+   "key_sha256": "f5b93e5e9b85f558571cbd4d8b9fef72387ff75c0d61150cafab6981b06c2cae",
+   "note": "The grounds say 'Bananaquit nests are […]'. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It may build its nest in something people have made: a garden trellis, say, or a lampshade.",
+   "key_sha256": "94eb64d04340d7ca1eb97c755e1facb12c9c19ce7796bf34e6fe82a45a6cb7e8",
+   "note": "The line keeps the hedge 'may' and the examples 'lampshades and garden trellises' from the grounds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On some little islands near Venezuela’s north coast the birds are blackish all over. On Grenada and Saint Vincent there are two kinds: birds with the usual colours, and blackish ones.",
+   "key_sha256": "39fea9fccefd6d0097dd46ac6ee55e74c3b35b2982bcf0dc1bfa4dd95c772c7c",
+   "note": "The grounds say subspecies 'from small islands […]' and those 'from Grenada and […]'. The line says this in plainer words.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The name comes from its yellow colour and from quit, an English word for small perching birds (passerines) of tropical America. Grassquit and orangequit have it too.",
+   "key_sha256": "cf1ade4ad5cd30fafae3f871d51773a6888300fc2180ab656483cbe938202207",
+   "note": "The grounds say the name 'derives from […]'. The line matches this.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Elsewhere the article ties the name to the ripe bananas that it eats.",
+   "key_sha256": "9f0b5a004f7f97428196c1bb84f9f5bcc5fcecb80a2b2ee940cb446a3af543b5",
+   "note": "The grounds say 'ripe bananas (hence […] ...)'. That sentence is apart from the etymology sentence, so 'elsewhere' holds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it for science in 1758 and called it Certhia flaveola.",
+   "key_sha256": "518a414ec4423ad66c033743dc39205733d9b251a813809ef4747683242986ab",
+   "note": "The grounds say 'Carl Linnaeus formally […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The second word of its scientific name goes back to flavus, which in Latin means yellow or golden.",
+   "key_sha256": "1c7f87a879ce3d49c09e71740affac52e7f67af179d1d16d146c0e00494c8c11",
+   "note": "The grounds say 'flaveolus is a […]\"'. 'Goes back to' fairly renders 'diminutive of'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "In 1809 Louis Pierre Vieillot gave it a genus of its own, Coereba.",
+   "key_sha256": "bacb6d2a424bb56cd4b066c6021a1d8ba2e245bafc3ed163e167d80e05114d90",
+   "note": "The grounds say it was 'reclassified as […]'. 'A genus of its own' renders 'only member'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Where that name comes from is uncertain. It may be from Güirá, a Tupi name of a little bird that is black and yellow.",
+   "key_sha256": "bf215b172b363ddc25691e8a0cb2b5b5448303d05340002a85b0364112103ad7",
+   "note": "The line keeps both hedges, 'of uncertain origin' and 'may be from […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It now belongs to the tanagers, and shares a subfamily of that family with Darwin’s finches.",
+   "key_sha256": "faf0243361707c33bedd96afdc6a85df4fd8ea72947d73d983e773b8432702e2",
+   "note": "The grounds say it 'is now placed […]'. Leaving out the molecular basis is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Before DNA could be read, it was unclear which birds were its relatives. It was put with the warblers of the New World, or with the buntings and that region’s sparrows, or in a family of its own.",
+   "key_sha256": "262d8fb47cd2810f23d33fe51d3f63c98a1d660b337de73916f9590f0751f34f",
+   "note": "\"Before the development […] ... was uncertain\" and \"variously placed with […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Bananaquit”, the revision of 18 November 2026: it gives a length and a weight and no wingspan. Wikidata, item Q228125: no wingspan among its statements.",
+   "key_sha256": "80542b348c1e56aac1029aa3eb62b54ce0a3bea1084ef95a6eb8540610f9820d",
+   "note": "The article has a length (10–13 cm) and a weight (5.5–19 g) and no wingspan in any sentence, list, caption or box. The Wikidata statements read have no P2050."
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Berries are among the fruits it eats. Ants and flies are two of the small insects it sometimes eats.",
+   "key_sha256": "b8213593e342fed1c20bc942f9c35827d28aad8eff9c4704803f029ff9d36ab3",
+   "note": "\"fruits, including mistletoe […])\" carry the line, and the hedge \"sometimes\" is kept. All three pictures fit their words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. South America is filled whole, though the first line below names only its tropical part; Mexico is filled whole, though that line names only its south. The islands of the West Indies are filled without Cuba, where the bird is missing. Florida, which gets only rare visits, is not filled.",
+   "key_sha256": "df1c1dac80a247e80c71b470f74e85879f24873c17f05e82907a21d60420a49a",
+   "note": "South America is filled whole (T12), Mexico is filled whole and the West Indies are filled without Cuba, as the map shows. But the source says only \"Birds from the […]\": the line's \"only rare visits\" adds \"only\", and it reads as if rarity were why Florida is not filled, though T3 rules that a land where the bird is rare is filled. Florida could only be left out as a part the map cannot draw (T11), and the line does not say that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “tropical South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7fe55f7a40042130ae2897f21c89fc133154cb01fc84e2b26101bdaac8dba6e8",
+   "note": "\"It is resident […]\" makes it a place where the bird lives. By T12 a writer may fill the land whole for a named part, so the fill stands, though the area also holds non-tropical lands (Uruguay, the Falklands).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "doubt",
+   "line": "On the map the areas “Central America” and “Mexico” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America, Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7a250e1c76a39169c8f1bf0b67b8fbbbbe617a762901433c05dec2471a1e903e",
+   "note": "\"the bartholemica group […])\" names both as places of the bird, and Mexico is rightly filled for its own name. But the area \"Central America\" as drawn holds Mexico (T14), against the T2 entry, which fills only the seven lands from Belize to Panama without Mexico. T2 is not the owner's ruling; I judged by it all the same.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the areas “Aruba”, “Anguilla”, “Antigua and Barbuda”, “The Bahamas”, “Saint Barthélemy”, “Barbados”, “Curaçao”, “Cayman Islands”, “Dominica”, “Dominican Republic”, “Martinique”, “Guadeloupe”, “Grenada”, “Haiti”, “Jamaica”, “Saint Kitts and Nevis”, “Saint Lucia”, “Saint Martin”, “Montserrat”, “Caribbean Netherlands”, “Puerto Rico”, “Sint Maarten”, “Turks and Caicos Islands”, “Trinidad and Tobago”, “Saint Vincent and the Grenadines”, “British Virgin Islands” and “United States Virgin Islands” are filled and listed under “Lives”, for these words of Wikipedia’s: “the West Indies, except for Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0d908f4a4524d8a95a3bef065930a39997f64543d964a7f7253fd6cff8219546",
+   "note": "\"It is found […]\" names the region as a place where the bird lives, with no hedge. The listed islands are lands of the West Indies, Cuba is left out, and the French and Dutch parts are drawn as their own areas (T16–T18).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The sugar bird",
+   "key_sha256": "4e698caf6bdcbf53a5e14bdc410dfb47193acad338f050bfbfa0b6e6fdf56cb8",
+   "note": "\"Its nickname, the […]\". The title claims no more than the lines under it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "10a8cf22d662cfe579124f64cfdd5691f88a7476e306f8bba6299239b9edf70f",
+   "note": "The row's figure is \"Weight ranges from […]\", so \"Its weight\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "72e214a60439280e6ddb8a6fb4fd42f053beeeb487fac2cb41f4fe03bf274433",
+   "note": "Under the title stand the length, the weight, the size varying across subspecies and the plumage (\"Most subspecies ... dark grey ... upperparts\", \"The sexes are alike\"). \"Size and look\" covers these and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Subspecies/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The label introduces what the game card prints, and the card's words 'nest: bowl' match the page's 'bowl'; the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "which",
+   "kind": "say",
+   "round": "15005",
+   "verdict": "true",
+   "line": "South America is filled whole, though its sentence names only the tropical part. Mexico is filled whole too, though one sentence lets the range reach north only as far as Mexico’s south. The West Indies are drawn as island lands one by one, and Cuba is not among them.",
+   "key_sha256": "8a3148fc3ababb4a93d9f00bded102566903dc9da0fad972522a116429537f86",
+   "note": "The map fills South America and Mexico whole, as the line says, while \"tropical South America […]\" names only parts. The legend lists the West Indian islands one by one without Cuba, matching \"throughout the West […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "15005",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. South America is filled whole, though the first line below names only its tropical part; Mexico is filled whole, though that line names only its south. The islands of the West Indies are filled without Cuba, where the bird is missing. Florida, where the last line below has birds of the Bahamas as rare visitors, is not filled.",
+   "key_sha256": "1a6757f64a4b8f70551f74ce4880bddc944f951b3fce08dee6f6dd5c63c61498",
+   "note": "The map's list shows South America and Mexico filled whole, the islands filled without Cuba, and Florida not filled, as the note says. It matches \"tropical South America […]\", \"except for Cuba\" and \"rare visitors to Florida\"; the note states only what the map does, so T1 leaves it without fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "15005",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "94bbcba0df4200717d7c8404995e84275d96f63aad7fe04e76c23b47201e5eac",
+   "note": "\"the bartholemica group […]\" names Central America as a place of the bird, with no hedge. The seven lands are filled as the T2 entry says; I judged by that entry, though it is not the owner's ruling.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Coereba flaveola",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "15005",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d307857b4a92fab4148897ca6ea47a3ea9cbf1ca2e522643d0920354bc1fb653",
+   "note": "\"Mexico (except Quintana Roo)\" names Mexico as a place of the bird. The same sentence places the bahamensis group in Quintana Roo, so the bird is in all of Mexico and filling it whole goes against no ruling (T5, T6).",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1050 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "This wild bird is the ancestor of the domestic turkey. The tame kind was first bred from one of its subspecies, the wild turkey of southern Mexico.",
+   "key_sha256": "aab55734b56b82e1e081572bc0579fe77e89dfc3d4b43fe5ebd24db3d32ca427",
+   "note": "The grounds say it 'is the […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Native peoples in Mexico were the first to tame turkeys. In colonial times tame ones were taken to Europe, and in the 1600s European settlers carried tame turkeys to the north of North America.",
+   "key_sha256": "a2a33ed82c7a56993ef49ec830606ef46a136b00b442b20f1a239f66058d70c3",
+   "note": "The grounds say 'first domesticated by […]' and 'brought domesticated turkeys […]'. The line matches.",
+   "rests_on": [
+    "wp:Range_and_population/p1/s3",
+    "wp:Range_and_population/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "It is the heaviest bird of its order, the Galliformes, and one of the heaviest birds in the world that can fly.",
+   "key_sha256": "c31a4d2bd70009a957ecb9402ed17085c0f26f26860d6bcf03b54a67fc0159e2",
+   "note": "The grounds say 'the heaviest member […]' and 'among the heaviest […]'. 'One of the heaviest' keeps the 'among' hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A 1903 book calls the Mexican bird the original of the tame race, and says it was this form, taken to Europe, that Linnaeus named gallopavo.",
+   "key_sha256": "1a4abf26fd44c14753463ea8d7147a1440e9d3ae127a9e5e182a5069500b6f12",
+   "note": "The source is a book (Coues, Key to North American Birds, 1903). It says 'The Mexican bird is the original of the domestic race ... upon this form, imported into Europe, that Linnæus imposed the name gallopavo'.",
+   "rests_on": [
+    "tame"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A grown male’s length, normally: 100–125 cm",
+   "key_sha256": "f01985284b1812d41a87af7ba2dbab189a3283e80d4f7a9ec18ac6ef0713f7bf",
+   "note": "The grounds say 'An adult male ... normally ... measures 100–125 cm ... in length'. Number, unit and the hedge 'normally' match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A grown female’s length, typically: 76–95 cm",
+   "key_sha256": "92bbc11e258da3343b00e5affc882799b11ad57add30eb5d9ddcba3e846cff61",
+   "note": "The grounds say 'The adult female […] ... 76 to 95 cm ... long'. Number, unit and the hedge 'typically' match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "span",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Wings spread: 1.25–1.44 m",
+   "key_sha256": "50818aa1602c05e54bc56540fe6e5c9d81f53e05cb97b9dfad66950f6b01b797",
+   "note": "The grounds say 'the wingspan ranges […]'. 'Wings spread' names the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A grown male’s weight, normally: 5–11 kg",
+   "key_sha256": "56996ca679c2cf006648ed264ce038dbd9377a42ab8242f662f51686e39e1801",
+   "note": "The grounds say 'An adult male ... normally weighs from […]'. Figure and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A grown female’s weight, typically: 2.5–5.4 kg",
+   "key_sha256": "e409c633a1728db1b9fd6fde89b82b91616e918c1fe3b70a6349af35d4b73372",
+   "note": "The grounds say 'The adult female ... is typically ... 2.5–5.4 kg'. Figure and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "w-rec",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The record male, by a turkey federation’s report: 17.06 kg",
+   "key_sha256": "092c0e79030d9cbee5604630e99bdf69dc862552cfd858e208d356a330e95725",
+   "note": "The grounds say 'The record-sized […]'. Calling this the federation's 'report' is a plain rewording of 'according to'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "look1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Its body feathers are dark, generally blackish, and shine like copper. Hens are duller all over, brown and grey.",
+   "key_sha256": "283f3143bd6c5fa5a3c67743c5b16df7f305d8a5af9f796836f2bd452d049ad4",
+   "note": "\"generally blackish and dark ... with a coppery sheen\" and \"duller overall, in […]\" carry the line. Leaving out \"sometimes gray-brown\" and the note on older males is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A grown male’s head is big, bare of feathers and reddish; his throat is red, with red wattles there and on the neck.",
+   "key_sha256": "4fbecfdfca57f11b0c27f032106ce1f8c105e5b9bbae7f165a72e2798e434d81",
+   "note": "\"Mature males have […]\" says exactly this.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "look2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A male typically has one “beard” or more: coarse filaments like hair, in a tuft that grows from the middle of his breast. About one hen in ten has a beard too, usually thinner and shorter.",
+   "key_sha256": "ee0c43b93ae45298ba3a5b5d3df2bbe3b9de2c01a88ecedb0380250dee08856e",
+   "note": "\"typically have at […]'\" and \"Approximately 10% of females ... usually shorter and thinner\" keep their hedges as \"typically\", \"about one hen in ten\" and \"usually\".",
+   "rests_on": [
+    "wp:Description/p5/s6",
+    "wp:Description/p5/s8"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "It prefers hardwood forest, or hardwoods mixed with conifers, broken by scattered openings like orchards, fields, pastures and seasonal marshes.",
+   "key_sha256": "82cd7427d5ff45314b9fc6133e8f3c634cd02c31dc1c17523159208c7f114aea",
+   "note": "\"prefer hardwood and […]\" is matched item for item.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "At twilight most turkeys go to roost in trees, well above the ground, for safety: they see very well by day but very poorly at night.",
+   "key_sha256": "6a075224f9a56834c77ea355502229cd92260e0283e8f5aac7b2d49c7de1fb6a",
+   "note": "\"very good eyesight […]\" and \"vision is very […]\" carry it, with \"most\" kept.",
+   "rests_on": [
+    "wp:Flight/p2/s1",
+    "wp:Flight/p2/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A 1903 book says of the wild turkey of the east, the form it calls fera, that it lives in woodland and stays all year wherever it is found. Turkeys do not migrate: where winters are snowy, conifer trees give them shelter during blizzards.",
+   "key_sha256": "0cf585db77f19edccef87c97ffecb88847717bcbfc07d8ce218d18ca4abecd50",
+   "note": "Coues 1903 says of fera, the \"Common Wild Turkey of Eastern North America\", that it \"inhabits woodland, and is resident wherever found\". Wikipedia says \"Because wild turkeys […]\".",
+   "rests_on": [
+    "woodland",
+    "H:f",
+    "wp:Flight/p2/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "food1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "It eats plants and animals alike. It finds its food on the ground, or climbs into small trees and shrubs for it.",
+   "key_sha256": "fc6b18f3b0c8665d1a87c77a3dccf552dba698c29615445f4f912d095492e44e",
+   "note": "\"omnivorous, foraging on […]\" is plainly restated.",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "food2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Best liked are acorns, nuts and the other hard fruits of trees, and with them seeds, berries, buds, leaves, roots, fern fronds and insects.",
+   "key_sha256": "015ab1d75cd6a99ddb486e1e670ffcb9cea28ef5b3227d8096aba7b13230435e",
+   "note": "\"prefer eating acorns […]\" carries the line. Leaving out the named trees and berries is an omission.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 10–14 eggs",
+   "key_sha256": "3dfea95400a7f54cd2fbdf6b69f66d76b87708d6f205798d7515eb00a03b23ed",
+   "note": "\"Hens lay a […]\" gives the same number, unit and span, and it is the clutch.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p3/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Days on the eggs, at least: 28 days",
+   "key_sha256": "9ba17055c4828506a4f422fa74224f640e6e386dbce04e3f3ff0450a7bced60c",
+   "note": "\"incubated for at […]\" is matched, with \"at least\" kept in the name.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p3/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The young leave the nest in […]",
+   "key_sha256": "96f266556afd4b697d9f74389eb7022085734eae9a2e2e902c135a803840b0d6",
+   "note": "The source says \"leaving the nest […]\". The figure, the span and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p3/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The nest is a shallow dip in the dirt, with woody plants growing thickly all round it.",
+   "key_sha256": "a80e234b0e5ee6b93073815d8db41919b95f1d93078489325b32b56b39e3d601",
+   "note": "\"Shallow dirt depressions […]\" is fairly put in plainer words as a shallow dip with woody plants thickly all round.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p3/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A hen usually lays one egg a day. A 1903 book calls the eggs creamy or buff, finely speckled or spotted with chocolate and reddish-brown.",
+   "key_sha256": "81a8c6b7e3a8693fcdb963e3e0d4cd0bfa7931ab720d801eb4bff131c3cce60a",
+   "note": "\"Usually one per day\" keeps its hedge. Coues's Key, 1903, p. 728 says \"creamy or buff… spotted or speckled in fine pattern with chocolate and reddish-brown\", and the line names that book and year rightly.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p3/s3",
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "To show off to females, a male puffs his feathers out, spreads his tail and drags his wings. This is most often called strutting.",
+   "key_sha256": "18cfdda0bb30445b21aed97cb5cc16a95a892c1ebab9d43297f0b155104c7de2",
+   "note": "The puffing, the spread tail and the dragged wings are all in the source, and \"most commonly referred […]\" is kept as \"most often called\".",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p1/s2",
+    "wp:Social_structure_and_mating/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A turkey’s head and neck are red, white and blue. The colours can change with its mood: solid white means the most excited.",
+   "key_sha256": "e7693dbd42b58d0b774dd3ac64a9bb9195bb0303ee1589056c055560da85acc7",
+   "note": "The source says \"colored with red […]\" and \"can change with […]\". The line matches both.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p1/s4",
+    "wp:Social_structure_and_mating/p1/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "In early spring males gobble to let females and rival males know that they are there. A gobble can be heard as far as a mile away.",
+   "key_sha256": "3b122338b072ec5dc12e4ebaadc6119e57b18efd67d2dd100b5562007f9b8fcf",
+   "note": "The line leaves out the age detail (\"males older than […]\"), which is no fault, and keeps \"early spring\" and the purpose. \"Up to a […]\" is kept as \"as far as a mile away\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "doubt",
+   "line": "For all their weight, wild turkeys are fast, agile fliers, unlike tame ones. A flight usually stays low over the ground and covers 400 m at most.",
+   "key_sha256": "11961c33b81645546dfac815f6b6cf40e966d6f75b91d65adfc78dd725a70f74",
+   "note": "In the source, \"usually\" covers both the low flight and the \"no more than […]\". The line's \"covers 400 m at most\" can be read as a firm limit on every flight, which weakens the hedge.",
+   "rests_on": [
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Now and then a tom attacks a parked car or a shiny surface: he thinks he sees another turkey there and must defend his territory.",
+   "key_sha256": "2710cc87123a3dbfa3eb311097b54bbf1a6db356fd90839c57a965fa2cb38fff",
+   "note": "The source says \"Male toms occasionally […]\". \"Now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Predators/p5/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "which",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Texas, Colorado, New Mexico, Arizona, Kansas and Missouri are filled whole for the book. Of Texas it names only parts, and in Kansas and Missouri it calls the bird rare. The book’s “Eastern U. S.” is not drawn: “About this map” lists it with the other things the book names that are not drawn.",
+   "key_sha256": "9ed6fd19085b738fdd62c13eccb579c407235cc32f8571531bc925a85bfca134",
+   "note": "The legend fills the six lands for the book's words. The book names only \"western Texas\" and \"some parts of Texas\", and filling whole for a named part is allowed under T12/T5. The book says \"become rare in Kansas and Missouri\", which is filled under T3. The map's \"Named in the book, not drawn\" list does hold \"Eastern U. S.…\", so the line states the map truly; T2, which I judged by although the owner has not ruled it, would allow a fill, but per T1 the line is not at fault for that.",
+   "rests_on": [
+    "srange",
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "North America is its native land. When Europeans reached the New World, wild turkeys were found from the south-east of the United States to Mexico.",
+   "key_sha256": "70f77386ba4a3bd15fe7d729918eb196fd3fea653e0319db368eadfee28e05be",
+   "note": "The source has \"native to North America\" and \"When Europeans arrived […]\". The line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Range_and_population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "In Canada the range reaches into south-eastern Manitoba, Ontario, south-western Quebec and the Maritime Provinces. In Mexico, Gould’s wild turkeys are abundant in parts of the north-west.",
+   "key_sha256": "8d12c7b17336fca2b162a69e1cd30b702134925a27dad5353b36156fd514f41f",
+   "note": "The Canada list matches 'its range extends […] ... and the Maritime Provinces'. 'Abundant in parts of the north-west' matches 'abundant in northwestern […]'.",
+   "rests_on": [
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s2",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Game officials moved wild-caught birds to new ground, some of it in western states outside the native range. After introductions, New Zealand and Hawaii also have populations of some size living wild.",
+   "key_sha256": "36cdd8efb64770c0577c5ea6e09627052c9a5e3d0df73aa6af7fda468fbfc2fc",
+   "note": "Matches 'move it to […]'. Also matches 'wild populations of […]'.",
+   "rests_on": [
+    "wp:Range_and_population/p3/s3",
+    "wp:Range_and_population/p3/s4",
+    "wp:Range_and_population/p4/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "con1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "By the start of the 1900s, overhunting and the loss of habitat had made the wild turkey’s numbers and range plummet.",
+   "key_sha256": "d6a252837f566069a1854748dd3c1f3ed11a690532ff97d155e099f10df1d6ea",
+   "note": "Matches 'At the beginning […].'",
+   "rests_on": [
+    "wp:Range_and_population/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Game managers estimate that as few as 30,000 wild turkeys were left in the whole United States by the later 1930s. Before people began to bring them back, they had died out in 18 states.",
+   "key_sha256": "95867835d2ff19c52d4f7c521810325bdb365a786c2ff8118774516ebcf3cf50",
+   "note": "Keeps the hedge: 'Game managers estimate ... as low as […]'. Matches 'Prior to reintroduction […].'",
+   "rests_on": [
+    "wp:Range_and_population/p2/s1",
+    "wp:Range_and_population/p2/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "con2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Hand-reared birds, set free at first, could not survive in the wild. Later, game officials protected the wild birds that were left, let their numbers grow, caught the surplus with a device that shot a net over them, and moved it to land without turkeys, again and again.",
+   "key_sha256": "d3f5d5c89516e456737ae355ba98a813fc733f8855d4c725a40a82ac204b88c9",
+   "note": "Rests on 'Early attempts at […]' and 'protect and encourage […]'. Also on 'projectile net', 'another unoccupied territory […]'. The line drops the stated cause (human influence), which is an allowed omission.",
+   "rests_on": [
+    "wp:Range_and_population/p3/s1",
+    "wp:Range_and_population/p3/s2",
+    "wp:Range_and_population/p3/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "con3",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Numbers rebounded. In 1973 the United States had an estimated 1.3 million wild turkeys; today’s estimates put the whole population of wild turkeys at 7 million.",
+   "key_sha256": "dccda8f041fe9ad97841ff79a368ad9ef86b1bd4d910d84ca06cb62060bd75c3",
+   "note": "Matches 'As wild turkey […]' and 'In 1973, the […]'. Also matches 'current estimates place […]'.",
+   "rests_on": [
+    "wp:Range_and_population/p3/s6",
+    "wp:Range_and_population/p3/s7"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Males may court hens in pairs. Genetic tests show the two are close relatives, and in one study the dominant male of such a pair fathered six more eggs, on average, than a male that courted alone.",
+   "key_sha256": "d2fe6568077cd2b8a03dd3e6cde2407e58bf1d817435b53bb1e959cf514dfe76",
+   "note": "Matches 'Males may be […] ... are close relatives' and 'the average dominant […]'.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p2/s1",
+    "wp:Social_structure_and_mating/p2/s2",
+    "wp:Social_structure_and_mating/p2/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Did Benjamin Franklin want the turkey for America’s national bird? A myth, that story has been called: in public he never proposed the turkey as a symbol of the nation.",
+   "key_sha256": "cd0156e92c3abc0f14cc5c724fb9145b2897c7cf5f33de96c6f95e53746aab37",
+   "note": "Matches 'The story has […]' and 'nor did he […]'.",
+   "rests_on": [
+    "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p1/s1",
+    "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p3/s1",
+    "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p3/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Meleagris gallopavo in 1758. Meleagris is Ancient Greek for a guineafowl; gallopavo joins the Latin gallus, a fowl, and pavo, a peacock.",
+   "key_sha256": "d00a1342b2200ad37d531aed9a46f5647131b5f52c369cc80bf66c1526c89ec5",
+   "note": "Matches 'formally described in 1758 ... Carl Linnaeus ... Meleagris gallopavo' and 'Meleagris ... meaning \"guineafowl\"'. Also matches 'combines Latin gallus […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "6002",
+   "verdict": "doubt",
+   "line": "A grown male is a tom or gobbler, a grown female a hen, and a young male a jake. A jake’s beard is very short, and the middle feathers of his tail fan are the longest.",
+   "key_sha256": "1a734913363587a2889a0d8bb7ac8947d1ba02fd238f456cc8ffb6a0382adfc4",
+   "note": "The names tom, gobbler, hen and jake and the 'very short beards' are in the grounds. But 'the middle feathers ... are the longest' turns the source's 'tail fans with […]' into a superlative. The source may only mean longer than a tom's.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p6/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The record is the one reported by a body called National Wild Turkey Federation.",
+   "key_sha256": "04f29977ccadd8b9d8d7abcb9bcd8c3c1163f664dc68610680aba974c79228c7",
+   "note": "The sentence says the record male weighed 17.06 kg \"according to the […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "93fe522e03956268d10f8f6db516a78e14572963b4ea5b4b1ecbf5ad1a0283cf",
+   "note": "\"acorns\", \"berries\" and \"insects\" all stand in the Wikipedia food sentence. The beetle picture is held against \"insects\" as a stand-in.",
+   "rests_on": [
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The book names “and southward”, and the map does not draw it: a direction; it names no land.",
+   "key_sha256": "8291fc0612ff5e1fbe23de8173f8d9c12bb55d6e9a84e1bcae23542cd41fae47",
+   "note": "\"and southward\" is only a direction and names no land, so leaving it undrawn goes against no ruling.",
+   "rests_on": [
+    "srange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "doubt",
+   "line": "The book names “Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas … formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska”, and the map does not draw it: a part of a country told by a direction (“Eastern”) and by limits (“from …”, “S. to …”, “W. to …”, “S. W. to …”), not by the name of an area; Ontario is named only as an end the range starts from; then comes a range the book calls former, and three states it says the bird was lately gone from.",
+   "key_sha256": "2240db3a372ac3ae2674db7ed49ed5029f04a1f2f0d26b531a0dafa8d852a433",
+   "note": "The details hold: \"from southern Ontario\" is an end, \"formerly N. W.\" is a former range, and \"lately extirpated from that state, South Dakota and Nebraska\" names three states. But entry T12 (not the owner's ruling, judged by all the same) draws \"Eastern U. S.\" as the United States (main part) where the book gives it as a place of the bird. Here it opens the book's range statement, so the line's reason that it is \"told by a direction\" and is no area runs against that entry.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The book names “still abundant in the Indian Territory”, and the map does not draw it: a name of the book’s time; no area of the map’s set is called so.",
+   "key_sha256": "bd3c38a8baf9bdeec7cc0fc2f759400c06edae03751963d1d828d41acc858b52",
+   "note": "\"still abundant in the Indian Territory\": the line says only that this is a name of the book's time and that no area of the map's set bears it, which the grounds bear out.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The book names “The present northern limits of distribution include some portions of Pennsylvania, Ohio, Indiana, Illinois, probably southern Ontario, Michigan, Wisconsin, and Minnesota”, and the map does not draw it: the book gives these as the northern limits of the range, some portions of each: they tell how far north the range reaches and are no places of their own; southern Ontario comes with a “probably”.",
+   "key_sha256": "bfd182830e100a0f72989860b2af5a784f25f61f34d622b01c3720944a90fd4c",
+   "note": "The book gives these as \"The present northern limits of distribution include some portions of …\", which is a limit of the range. \"probably southern Ontario\" carries the hedge the line names.",
+   "rests_on": [
+    "limits"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Six states are filled for a 1903 book’s words. Mexico, Manitoba, Ontario, Quebec, Maine, Florida and Oklahoma are filled for sentences of Wikipedia’s; of all but Ontario and Oklahoma those sentences name only a part, or name the state as an end of a range. The map shows less than the range: Wikipedia has one subspecies over the whole eastern half of the country, and of that half the map fills only Maine, Florida and Missouri. Minnesota and Illinois, which that sentence names for how far west the range goes, are not drawn. Wikipedia’s sentences name more states than are drawn here, Oregon, Utah and California among them. The Maritime Provinces, New Zealand and Hawaii, named in the lines below, are not drawn either.",
+   "key_sha256": "afe9514fc4d1e07b90a284b0b3471b8715c23705658cdb7bd82f64be1270ab86",
+   "note": "The Lives list holds the six book states (Texas, Colorado, New Mexico, Arizona, Kansas, Missouri) and the seven Wikipedia lands. Of the latter, Mexico, Manitoba and Quebec are named as parts, and Maine and Florida as ends of a range. Minnesota, Illinois, Oregon, Utah, California, the Maritime Provinces, New Zealand and Hawaii are named in the sentences but are not in the Lives list.",
+   "rests_on": [
+    "srange",
+    "frange",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s2",
+    "wp:Osceola_wild_turkey_or_Florida_wild_turkey_(Meleagris_gallopavo_osceola)/p1/s1",
+    "wp:Rio_Grande_wild_turkey_(Meleagris_gallopavo_intermedia)/p1/s1",
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s2",
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4",
+    "wp:Range_and_population/p3/s3",
+    "wp:Range_and_population/p3/s4",
+    "wp:Range_and_population/p4/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Wild in western Texas, Colorado, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8356f3a967c2380f4e740a925e301f67ba13670c112da6b9a109237ec3917963",
+   "note": "\"Wild in western Texas\" says the bird is found in Texas, though in a part only. The page's rule and rulings T4 and T11 allow filling the whole land for a named part.",
+   "rests_on": [
+    "srange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Wild in western Texas, Colorado, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "86291bf9de6ca2f1c0d5a6d9a1d8a999e613e38583bd4a181d537a46d6199b66",
+   "note": "\"Wild in … Colorado\" names the state as a place where the bird is found, and Lives fits that word.",
+   "rests_on": [
+    "srange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Wild in western Texas, Colorado, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1ad28910a9b09fbed1d01343cbeaac1d508d92b953afd66a7362ebfb4cbf6674",
+   "note": "\"Wild in … New Mexico\" names the state as a place where the bird is found, and Lives fits that word.",
+   "rests_on": [
+    "srange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Wild in western Texas, Colorado, New Mexico, Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "553d439227d03c3074ec4f8c2c73053a1c5e1d66c36e00f5dee6879bd05b45ca",
+   "note": "The book says \"Wild in ... Arizona\", which names Arizona as a land where the bird is found, so a fill under Lives fits. The book's form is the Mexican bird, which it takes for M. gallopavo proper, so it is still this species and T8 does not apply.",
+   "rests_on": [
+    "srange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Kansas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “become rare in Kansas and Missouri”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82ebeb4572d749352a60b2103853b06cab074b6a7d421f2b7e1e06ccd2a98370",
+   "note": "The book says the bird has \"become rare in Kansas\". Under T2 (row 7) rare is not a straggler, so Kansas is filled under Lives.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Missouri” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “become rare in Kansas and Missouri”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "544dee54cdbf2538638214a15311c287439ea320fc724281616a18381b3b37e0",
+   "note": "The words \"become rare in Kansas and Missouri\" name the state of Missouri, not only the \"Missouri region\" named earlier. Under T2 (row 7) a land where the bird is rare is filled.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwestern portions of Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6ec7f7abe00aacabb7bdbacf547aa85e6ded90dbba77fb014e3b7623823250bd",
+   "note": "The sentence says the bird is \"abundant in northwestern […]\", a part of the land. Under T10 a named part may fill the land whole, and the line under the map says which.",
+   "rests_on": [
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ontario”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a993232fcf7e99d7506f99dd42c0f0ec6ac79ca3bb6122f44e19da99015fa324",
+   "note": "The sentence says \"its range extends into ... Ontario\", naming the whole land as a place of the bird with no hedge.",
+   "rests_on": [
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Manitoba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeastern Manitoba”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "20ec50b9c5904a67a358c9a3ca52759ab5e3f7eea9bde203dbe547fa48ff285f",
+   "note": "The sentence names \"Southeastern Manitoba\" as within the range. Under T10 a writer may fill the whole land for a named part, with the line under the map saying so.",
+   "rests_on": [
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Québec” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southwestern Quebec”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6c161578c780522f3b75d199f55a5593b4ef0fbe09c5411b250db8a91cecc311",
+   "note": "The sentence names \"Southwestern Quebec\" as within the range. Under T10 a named part may fill the land whole, with the line under the map saying so.",
+   "rests_on": [
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Maine” is filled and listed under “Lives”, for these words of Wikipedia’s: “Maine”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8d46c69f697b196f805a211ed6765ee454f5022f1eb8a8bf395cd40f4ee1bec1",
+   "note": "The range is said to be \"covering the entire […]\". That covers Maine as part of the range rather than giving it only as a limit beyond the range, so the fill is carried.",
+   "rests_on": [
+    "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Lives”, for these words of Wikipedia’s: “Florida peninsula”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7c118965b5221b58382c11e0b9e313d671497c1be3b1e762ceb1b1d5d7985d9f",
+   "note": "The sentence says the bird is \"Most common in […]\", a part of Florida where it lives. Under T10 the land may be filled whole.",
+   "rests_on": [
+    "wp:Osceola_wild_turkey_or_Florida_wild_turkey_(Meleagris_gallopavo_osceola)/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the map the area “Oklahoma” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oklahoma”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "26fdbe09905840700094bbe47b7b7229675a8c9eaafc89ffa7d8256d62ed5e3c",
+   "note": "The words \"ranges through Texas […]\" list the states the bird ranges in, Oklahoma among them, with no hedge.",
+   "rests_on": [
+    "wp:Rio_Grande_wild_turkey_(Meleagris_gallopavo_intermedia)/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c06ec27073d017156c222a84df7f8e8c148923b7ee76b18e7634a030ed23901c",
+   "note": "The sentence speaks of the bird being extirpated from Canada and localized in the United States by the 1940 […] states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Range_and_population/p2/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b6475a6258fce21c2d501a4008112dcb456fd9ec1ce45846f99a71bc08245cd7",
+   "note": "\"This wild turkey […]\" is said of a subspecies alone, not of the bird. It is therefore no other Red List status of the bird.",
+   "rests_on": [
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s9"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "df19bad9a4ae9bf74e94b7f37fcee080e5810aa73b9ace17c8cda27144aeea4b",
+   "note": "\"This subspecies is […] … threatened status\" speaks of a subspecies alone. It names no Red List status or year for the bird.",
+   "rests_on": [
+    "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s9"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "6002",
+   "verdict": "true",
+   "line": "The tame turkey’s wild ancestor",
+   "key_sha256": "d0ac81aac1dac0c349cbd71cfe9d2d1cdd8b4d535c57fcf13a97e274ca71d526",
+   "note": "\"It is the […])\" carries the title. The part's other lines (domestication, the heaviest of the Galliformes, the 1903 book) are what the bird is known for, and the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_and_population/p1/s3",
+    "wp:Range_and_population/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5",
+    "tame",
+    "cap491"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "57211198b9c096a33a3f89c3461521091256b78e8d0ee55029e92442673a8633",
+   "note": "What stands under the title is lengths, wingspan, weights, plumage, head and wattles, and beards. All of it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p4/s1",
+    "wp:Description/p6/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p5/s6",
+    "wp:Description/p5/s8"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "6002",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "dcc48256e3d9d08921b12f94d41d795179d6ce82366d70dc5e4bb523ea4f9c6b",
+   "note": "The quotation is from Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 728, which is a book of 1903.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "6002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "6002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "30d8fbb286f19f60358c231f7594757975141b8beac87110e758d7ae93b73dc5",
+   "note": "Under the title stand strutting, head colour with mood, gobbling, flight, and attacks on reflective surfaces. These are behaviour, and the gobble is voice, so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p1/s2",
+    "wp:Social_structure_and_mating/p1/s3",
+    "wp:Social_structure_and_mating/p1/s4",
+    "wp:Social_structure_and_mating/p1/s5",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3",
+    "wp:Predators/p5/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "14009",
+   "verdict": "true",
+   "line": "For all their weight, wild turkeys are fast, agile fliers, unlike tame ones. Usually a flight stays low over the ground and is no longer than 400 m.",
+   "key_sha256": "d3353bf80b7cd4391e9ec13961d5ae39929a019b411a04934582b1a9f744ede8",
+   "note": "The grounds say \"agile, fast fliers\", \"unlike their domesticated counterparts\" and \"usually fly close […]\". The line keeps the hedge \"usually\" and the figure.",
+   "rests_on": [
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "14009",
+   "verdict": "true",
+   "line": "A grown male is a tom or gobbler, a grown female a hen, and a young male a jake. A jake differs from a tom in his very short beard and in a tail fan whose middle feathers are longer.",
+   "key_sha256": "ff41d6115dac73b6e93314a2c21bdf06c431d5387152621f016d8a56bdb5959e",
+   "note": "The grounds give the names \"tom or gobbler\", \"hen\" and \"jakes\". The difference is given as \"very short 'beards […]\", which the line follows faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p6/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "14009",
+   "verdict": "doubt",
+   "line": "The book names “Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas … formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska”, and the map does not draw it: the book gives the east of the United States as the bird’s range and narrows it at once by limits (“from …”, “S. to …”, “W. to …”, “S. W. to …”). Where a source gives “Eastern U. S.” by itself as a place of a bird, the whole main part of the United States is filled; with these limits such a fill would show the bird farther west than the book says, so nothing is filled for these words, and the map shows less here than the book says. Ontario is named only as an end the range starts from; then comes a range the book calls former, and three states it says the bird was lately gone from.",
+   "key_sha256": "1ce1eb35d16da02fa5787de77f4687426ab55bfcb15a6826f32d75dadf95f286",
+   "note": "The book gives \"Eastern U. S.\" as the range itself and only narrows it by limits. Entry T2 (not the owner's ruling, but judged by as told) says such words given as a place fill the main part of the United States, while T11/T12 let a part the map cannot draw stay unfilled with the words under the map. Whether leaving it unfilled for these reasons goes against T2 is left open, though the line's account of the quoted words (Ontario as a starting end, a former range, three states lately extirpated) matches the book.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "14009",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8a80b99baee310653aea052ae6a9cdc3c32b9fafdbb672e9fe80bafd48dd08d3",
+   "note": "The title stands over display (\"strutting\"), mood-linked head colour, gobbling (voice), flight, and toms attacking reflective surfaces. All of these are behaviour or voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Social_structure_and_mating/p1/s2",
+    "wp:Social_structure_and_mating/p1/s3",
+    "wp:Social_structure_and_mating/p1/s4",
+    "wp:Social_structure_and_mating/p1/s5",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3",
+    "wp:Predators/p5/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "14010",
+   "verdict": "doubt",
+   "line": "The book names “Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas … formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska”, and the map does not draw it: the book gives the east of the United States as the bird’s range and narrows it by limits (“from …”, “S. to …”, “W. to …”, “S. W. to …”). The map shows less here than the book says: where a source gives “Eastern U. S.” as a place of a bird, the main part of the United States is filled whole, and on this page it is not; of the United States the map fills only states that the book names one by one. Ontario is named only as an end the range starts from; then comes a range the book calls former, and three states it says the bird was lately gone from.",
+   "key_sha256": "19e0c0806f45146011aaac71fffe9c8fd248399ac43f0a2b42d4256b8aca3165",
+   "note": "The book's words carry the line's account of the text: “Eastern U. S.” heads the range with “from … S. to … W. to …” limits, southern Ontario appears only after “from”, the range to North Dakota is “formerly”, and the bird was “lately extirpated” from North Dakota, South Dakota and Nebraska. But the line itself treats “Eastern U. S.” as a place of the bird, and entry T2 (judged by although it is not the owner's ruling) has such words fill the United States main part, which the map does not do; since that entry is not the owner's ruling, the ruling leaves it open, and the claim that the map fills only states the book names one by one cannot be checked from the grounds.",
+   "rests_on": [
+    "frange"
+   ]
+  },
+  {
+   "bird": "Meleagris gallopavo",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "14011",
+   "verdict": "true",
+   "line": "The book names “Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas … formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska”, and the map does not draw it: the book gives the east of the United States as the bird’s range, under the words “Eastern U. S.”, and narrows it by limits (“from …”, “S. to …”, “W. to …”, “S. W. to …”). Where a source gives “Eastern U. S.” as a place of a bird, the main part of the United States is filled whole. This page does not fill it for these words, so its map shows less here than the book says. Ontario is named only as an end the range starts from; then comes a range the book calls former, and three states it says the bird was lately gone from.",
+   "key_sha256": "60c135be86cbecf8afa27670f46245d1a77b2f49550315f9e149a5e40e1ee160",
+   "note": "The book's words “Eastern U. S. … S. to the Gulf coast, W. to … S. W. to …”, “from southern Ontario”, “formerly N. W. … to North Dakota” and “lately extirpated from that state, South Dakota and Nebraska” carry every part of the line. The line restates entry T2 correctly and openly says the map shows less than the book, which T1 allows. I judged by T2 although it is not the owner's ruling. The book speaks of the form fera, which the line calls simply the bird.",
+   "rests_on": [
+    "frange"
+   ]
+  }
+ ]
+}
