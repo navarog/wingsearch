@@ -21,7 +21,11 @@ describe('AssetPackDialogComponent', () => {
   let dialog: jasmine.SpyObj<MatDialog>
 
   const OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
-  const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
+  // The cards with a plate are the first the card data holds. The card without one is the spec's
+  // own: a card of the data that has no plate today can get one tomorrow. It is a whole row of the
+  // card data under an id and a name that no card has, so the pack does not list it.
+  const plated: BirdCard[] = initialState.birdCards.filter(bird => ExtraAssets.plates[bird.id])
+  const BARE: BirdCard = { ...initialState.birdCards[0], id: 900001, 'Common name': 'A bird that no pack has' }
   const text = () => (fixture.nativeElement.textContent as string).replace(/\s+/g, ' ').trim()
   const paragraphs = () => Array.from(fixture.nativeElement.querySelectorAll('p') as NodeListOf<HTMLElement>)
     .map(p => p.textContent.replace(/\s+/g, ' ').trim())
@@ -70,9 +74,11 @@ describe('AssetPackDialogComponent', () => {
     })
 
     it('counts again for other cards: the numbers are not written into the sentence', () => {
-      const withPlate = [card('American Robin'), card('Barn Owl')]
-      const without = card('Abbott\'s Booby')
+      const withPlate = plated.slice(0, 2)
+      const without = BARE
+      expect(withPlate.map(bird => ExtraAssets.plates[bird.id])).toEqual([true, true])
       expect(ExtraAssets.plates[without.id]).toBeUndefined()
+      expect(initialState.birdCards.some(bird => bird.id === without.id)).toBe(false)
       open('plates', { birdCards: [...withPlate, without] })
 
       expect(paragraphs()[1]).toBe('2 of the 3 birds have a plate. The others keep their silhouette.')
@@ -80,7 +86,7 @@ describe('AssetPackDialogComponent', () => {
 
     it('puts the numbers where a translation wants them', () => {
       open('plates', {
-        birdCards: [card('American Robin'), card('Abbott\'s Booby')],
+        birdCards: [plated[0], BARE],
         translatedContent: { [PLATE_COVERAGE]: { Translated: 'Von {birds} Vögeln haben {plates} eine Tafel.' } },
       })
 
