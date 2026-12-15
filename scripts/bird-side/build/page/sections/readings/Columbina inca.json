@@ -1,0 +1,687 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Columbina inca",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The Inca dove is a small, slender dove of the New World. Its grey-brown body is covered in feathers that look like a pattern of scales.",
+   "key_sha256": "c365b702fa388ad5de5d28ec1db2e57027ce196fb278865becda244e6d7226f8",
+   "note": "The grounds say \"a small New […]\" and \"a slender species […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1869 book says of the male: his head is light grey, and each feather there has a dark brown edge. The whole upper part is reddish brown, and every feather has a black edge.",
+   "key_sha256": "efcbefb96360135dcf5930e12f4ca9bebddea540262c8de0c4466d5f0551bd28",
+   "note": "Elliot's 1869 book says \"head light gray, each feather edged with dark brown. Entire upper part, rufous brown, all the feathers edged with black\". Calling rufous \"reddish\" is plainer wording, not a change.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The female is like the male, the 1869 book says, but without the red on the breast.",
+   "key_sha256": "c3887a11738d634485d8ea8c4d62709d3bc55f749d44ce2d794c7c478c8b253e",
+   "note": "The 1869 book says \"Female like the male, wanting the red of the breast\", and the line follows it.",
+   "rests_on": [
+    "look4"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its long, square tail is edged with white feathers. They may flare out when the bird flies.",
+   "key_sha256": "0d06f790991fe6b1853403c08946430c230a79c1814788e411e5c2e8e96034dd",
+   "note": "The grounds say \"long and square […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1869 book lists the tail feathers: the middle ones like the back, the next three black, then two with white tips, and the outer one white with black at its base.",
+   "key_sha256": "cd65af9dcbdae534b80e448556154a4023e9666a1f35a3e6647a1e1968dcd062",
+   "note": "The 1869 book says \"Middle tail feathers like the back, the next three black, two following tipped with white, outer one white, black at the base\", and the line follows it faithfully.",
+   "rests_on": [
+    "look3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Under the wings it is reddish, as other ground doves are.",
+   "key_sha256": "fb8ab6257ba0d104d2b4c40fb3df4ec7cd4fe56c1449804b12bbabbc98546e4a",
+   "note": "The grounds say \"The underwings are […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1869 book gives it a blackish-brown bill and red feet.",
+   "key_sha256": "004bf698dd46271b113ba091fb5750e66c3ac50cd24efbdb5e9e129a7133f33a",
+   "note": "The 1869 book says \"Bill, blackish brown. Feet, red.\" The line matches.",
+   "rests_on": [
+    "look3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: 16.5–23 cm",
+   "key_sha256": "b278de36147b06c94995de203a89d4bc4ab37f237fdf2a430195ada0e9d3b08b",
+   "note": "The sentence says \"reaches a length […]\". The number, unit, span and label all match.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How heavy: 30–58 g",
+   "key_sha256": "6c3f38b361096bee6c7e466a3a8ea6842f2c8872c8161a1f0ba5a51334ecde28",
+   "note": "The sentence says \"weighs 30–58 g\". The figure and label match.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "span",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wings spread, on average: 28.5 cm",
+   "key_sha256": "dafe9ea5744be320e0def206fc1a74b60e3b75ff68faa0cff77b8c1c479b7295",
+   "note": "The sentence gives \"an average wingspan […]\". The line labels this as the average wingspan and keeps the same figure.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "spanmax",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings spread, at the most: 32 cm",
+   "key_sha256": "09425f373e358e3a8031eb5e951d2097448483193aff4aa697a3854a72673877",
+   "note": "The grounds say \"a max wingspan […]\", which is the same figure, unit and name.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is a bird of the ground. It forms flocks in deserts, in scrubland and on farmed land.",
+   "key_sha256": "0815484a906fc99c00359baf9d5e10e49e8e230e4eab34953de4318d26b3e1f8",
+   "note": "\"This terrestrial species […]\" carries the line in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It may be found in towns too, where it feeds on the seeds of grasses.",
+   "key_sha256": "c0c109da739d0e532aff9ae28a571513b71ef031befcab7c45ec84d86a262437",
+   "note": "The line keeps the hedge of \"may also be […]\". \"Towns\" is a plainer word for urban settings.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "There it also makes use of water that is easy to come by, where farmland and suburbs are watered.",
+   "key_sha256": "82b9b8c3ba3a02c8768e65ff7e9f1604ad2924a4ad87131b3566b9abc2663501",
+   "note": "\"take advantage of […]\" says this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The nest is mostly built in a tree or a shrub.",
+   "key_sha256": "2d9589667adaf652914f8673dc439fbc269f416f392ab50d8adba8e8e40e7f36",
+   "note": "\"build their nests […]\": \"mostly\" keeps the hedge of \"primarily\".",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The article gives an average diameter of about 5 centimetres, without naming what is measured.",
+   "key_sha256": "6c599a210653449cc11fd20df96acac1974477befa28937f7c62a8b7b165353a",
+   "note": "\"The average diameter […].\" The sentence as given names no object, and the line keeps \"about\".",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The male collects material for the nest and offers it to the female. She collects some herself as well.",
+   "key_sha256": "849965096b9632912a3f3b9612a225af868c36f4e3ea432a8f141af6213f983b",
+   "note": "\"The male gathers […]\" says the same.",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A nest is made of twigs, leaves, grass and the stalks of weeds. The droppings of the brood make it stronger.",
+   "key_sha256": "077903bd9116e8bf44e43978ee50b129aeace6a53876c6d8f9a4361e2c1bc7df",
+   "note": "\"composed of twigs […]\" says the same.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nest3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Often one nest is used many times over.",
+   "key_sha256": "35d098d9cbec9784a9512ec4ac12c92b35cebc4ec758cb2ea02f423ef51b1447",
+   "note": "\"The nest is […]\" says the same, and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In winter Inca doves roost huddled together in the shape of a pyramid. The pyramid helps them keep their body heat.",
+   "key_sha256": "bb598b0aa9bc5f070fb44c6c3a4584bbb1d9f9d5aad6026aca6976a5e01d4aeb",
+   "note": "\"During winter, Inca […]\" says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "pyr",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A pyramid can hold this many or more: 10 birds",
+   "key_sha256": "17936a3283eb81d4e95c3ea678ca91811b6e9efd8ba9368ef0e8976315a111f7",
+   "note": "The ground says \"These pyramids can […]\", and the line keeps both the figure and the \"or more\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A flock can grow to: up to 100 birds",
+   "key_sha256": "72996ad9815c3f4d39514f849aab0a9b04f93030282829739e61118aa7567867",
+   "note": "The ground says \"flocks growing up […]\"; the line keeps the number and the \"up to\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Inca doves often gather in flocks away from their own territories.",
+   "key_sha256": "7caa6a285f9fd085b5709fc8a279fa8c88da1eae34d701868662d4c50c580f6d",
+   "note": "\"They often flock […]\": the line keeps the \"often\", and \"away from\" is a plain rewording of \"outside of\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The song is a strong cooing. People have written it down in different ways.",
+   "key_sha256": "827bba2621bfceead66e80dc4de834e1d840a80bdb80f33aed99122d77c108be",
+   "note": "\"a forceful cooing […]\" is fairly given as a strong cooing written down in different ways.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A dove may sing from a tree or a wire, or from some other perch that is high and in the open: a television aerial, for one.",
+   "key_sha256": "c443f1c344007a2fc1e056892cfd36173ce7067f1f17119a60c6955059625bdf",
+   "note": "\"may be given […]\": the line keeps the \"may\" and the example.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Central America is filled whole for the book’s words; beyond Mexico and Guatemala the book says only “other parts” of it. Texas, where the book names one town, Laredo, is not drawn.",
+   "key_sha256": "7732451a45e915fd50d17212bc415a6df5d2d48bdc3a5a3ecd8f518788ffc88d",
+   "note": "Per T13, the filled area \"Central America\" holds Mexico and the seven lands, so it is filled whole. Mexico is named by the book itself, so the fill goes against neither T2 nor a ruling. The book does say only \"other parts of Central America\" beyond Mexico and Guatemala, and the map lists Laredo, Texas, as named but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The Inca dove lives from the American Southwest south as far as Costa Rica.",
+   "key_sha256": "e1f08be5508c157962cbdad8a599e57bb5939f5df92618c202b2505a61e8153c",
+   "note": "\"ranges from Costa […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Florida, Inca doves escaped in the past, or were set free on purpose. There is no sign that they breed there; they may last only because birds keep escaping or being set free.",
+   "key_sha256": "8669cdfb967b8989b4b7b1e75831c25df354d03d6d5b1475cbf791fe45720b0a",
+   "note": "\"escaped or been […]\" are all kept, hedges included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1869 book calls it a native of Mexico, Guatemala and other parts of Central America, and says it had lately been got at Laredo, in Texas.",
+   "key_sha256": "0a803a4803f79c9358a7edfb2c3dccd73375be8cd4b522c31590bd1bcb193ad8",
+   "note": "The ground is Elliot's book, 1869: \"a native of Mexico, Guatemala, and other parts of Central America, but has lately been procured at Laredo, Texas\". The line names the right kind of source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Where the habitat suits it, the Inca dove is often common, even abundant.",
+   "key_sha256": "47c551f0e3710eee5cf6912f75fc6befeaa5b2ee58e86bb0baaabeae6e54bde3",
+   "note": "\"is often common […]\": the line keeps the \"often\" and the condition of suitable habitat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "For the past few decades its range has been growing, both to the north and to the south.",
+   "key_sha256": "b80012da4c279b6f52638e88abae776da4e3be1684b4c9deb3bf17024ecaacb9",
+   "note": "The grounds say 'Its range has […]', and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The Inca Empire gave this dove its name, yet the bird lives nowhere in the lands that empire once held.",
+   "key_sha256": "6e6eef5e46accbd6d51a9876fc206ae7be95857982abc53e136549f49adf439f",
+   "note": "The grounds say it is 'named after the […]' yet 'does not occur […]', which is what the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "When an Inca dove takes off, its wings make a quiet rattling noise that one can tell it by.",
+   "key_sha256": "2e3a576260e50ced73b50ac02589148bac043537bc3d4334a83d35f1b1218757",
+   "note": "The grounds say 'upon takeoff, the […]'. 'That one can tell it by' is a fair plain rendering of 'distinctive'.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In 1869 a bird book said that no naturalist who had got this dove in its native country had recorded anything about its habits.",
+   "key_sha256": "487b197eedf5829b0c2f1b88b406f5d11430643b456383e83588c426bdb6d737",
+   "note": "The 1869 Elliot book says 'No accounts of its economy or habits has been recorded by any of the naturalists who have obtained it in its native country', matching the line and its year.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The 1869 book’s writer was happy to give the first pictures of the bird, drawn from specimens got at Laredo, Texas.",
+   "key_sha256": "e09f310e070d8c7114ff85ca4d73846a7b513dd1334b90e73c0cc77ea88bc1d2",
+   "note": "The book says 'I am happy to have been able to give the first figures of the S. Inca' and 'it is from some of these that my plate was drawn', the specimens being those 'procured at Laredo, Texas'. The line matches.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Another name for it is the Mexican dove.",
+   "key_sha256": "9786a1718672dcca034b5eb6ee24c5c632355fdaf0cd232fdd5bc28bbe019609",
+   "note": "The grounds say 'The Inca dove […]', so Mexican dove is another name for it.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "René Lesson, a French surgeon and naturalist, was the first to describe the species, in 1847.",
+   "key_sha256": "87746768065b6853e3d6d946ef6417058d1b6e8fd549c79892e64783c8d5e7ec",
+   "note": "The grounds say 'first described by […]', which the line repeats.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1869 book heads its account “Little Dove”, under the Latin name Scardafella inca.",
+   "key_sha256": "55f570b73f10f17bcb3a785e544f1377e0fa76a516bf1ee0ca2af97f7bd48e43",
+   "note": "The 1869 book's heading reads 'SCARDAFELLA INCA. LITTLE DOVE.', as the line says.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikipedia’s article writes the scientific name as Columbina inca.",
+   "key_sha256": "ffd7326dbcba99c3ed04a107d13a0f81fbbd112a52024db875662cfc16921ad2",
+   "note": "The article's sentence gives '(Columbina inca)' as the scientific name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1869 book calls the species a tiny representative of the Wild Pigeon.",
+   "key_sha256": "86b2de51c43e4bcf9f8f60245be1c218964357e57fc632de835b92b8576d9cc1",
+   "note": "The 1869 book says 'This species is a diminutive representative of the Wild Pigeon'. 'Tiny' is a plain word for 'diminutive'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays in a clutch. Read for it: Wikipedia, “Inca dove”, the revision of 17 October 2026: no sentence gives a number of eggs, and nothing else in the article does. Elliot, 1869, vol. 2, the unnumbered page of the bird’s account: none. Wikidata, item Q680708, as it stood on 14 November 2026: no clutch.",
+   "key_sha256": "ed892387f0cbcddb7b15c05bd832547a84c35cf2ed0116f822e14bbe4964618f",
+   "note": "No sentence, list, caption or box of the article gives a number of eggs. The Wikidata item has no litter-size (P7725) statement, and the Elliot passages say nothing of eggs."
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "“Seeds” is Wikipedia’s word; its sentence says they are the seeds of grass.",
+   "key_sha256": "4bac9f2b27913ef2e7de178964270c9a4b5df26e9b872799a05a58c50b33f4c7",
+   "note": "The sentence says the birds \"feed upon grass seeds\", so \"seeds\" is Wikipedia's word and they are seeds of grass.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “has lately been procured at Laredo, Texas”, and the map does not draw it: the book does not call the bird a native of Texas; it says only that the bird had lately been got at one town there, Laredo.",
+   "key_sha256": "2a4122969f511433b343dc360a86e2b0da3471c0b8875983c100710208f880c4",
+   "note": "The book calls the bird \"a native of Mexico, Guatemala, and other parts of Central America\" and says only that it \"has lately been procured at Laredo, Texas\". The line's reason is a fair account of those words, and leaving a single town unfilled with a line under the map fits T12.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1869 and shows Central America alone, whole: the book names Mexico, Guatemala and “other parts” of it. The American Southwest, the northern end in the first line below, is a part of the United States; it is not drawn. Texas, of which the book names a single town, and Florida, whose doves the second line below calls escaped or set free and not known to breed, are not filled either.",
+   "key_sha256": "6958f0cfc15c9d546c2bf0c1ae55242cb93b0c3395f7bfa3db09739e9eaee482",
+   "note": "The filled area \"Central America\" holds Mexico and the rest (T13), and the book names Mexico, Guatemala and \"other parts of Central America\". The American Southwest, Laredo, Texas, and Florida (\"no evidence that […]\") are rightly said to be unfilled. I judged by T2 although it says it is not the owner's ruling; Mexico is named separately by the book, so filling it goes against no entry.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Lives”, for these words of the book: “a native of Mexico, Guatemala, and other parts of Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3483579ba9a8f082c3de8dd15e9c1d179f73ab262f501644a9f15696db6274f6",
+   "note": "\"A native of Mexico, Guatemala, and other parts of Central America\" says the bird lives in Mexico and in Central America, so the whole area, Mexico included, is rightly filled under \"Lives\". T2 (not the owner's ruling, judged by all the same) would leave out Mexico only for the region's name, and the book names Mexico itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Feathers like scales",
+   "key_sha256": "2d8278c6a85389d313f5628058285e05c31933382ab92e59b399f2ef2673cb5f",
+   "note": "The article says it has \"a gray-brown […]\", which carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "look2",
+    "look4",
+    "wp:lead/p1/s6",
+    "look3",
+    "wp:lead/p1/s7",
+    "look3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6fc10a2d73e717d74a8dec0cb245df98bdb3055ed69dcae560b632850098600f",
+   "note": "\"It reaches a […]\": the row name matches the figure.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings spread, on average",
+   "key_sha256": "c8d843fc34d12b808f6c18c20d227e57087e57b1295f1c3de845b2ada7aec697",
+   "note": "\"An average wingspan […]\": the row name keeps \"on average\" and names the wingspan.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Habitat and food",
+   "key_sha256": "e8f6670487dfa97615af1ad52f4c7ff566acd2304db62bab5718aefcb4357ec8",
+   "note": "The part speaks of deserts, scrublands, cultivated and urban settings, and of feeding on grass seeds, so it covers both habitat and food.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Columbina inca",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cc9d2b2a47c331154198a471d3ffbac6f9b31e982ad80e1f234fa0d2da5266ce",
+   "note": "The title fits what stands under it: roosting in pyramid huddles and flocking outside territories are behaviour, and the forceful cooing song and the perches it is given from are voice. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s3",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "bird": "Petroica traversi",
+ "slug": "black-robin",
+ "name": "Black Robin",
+ "sources": {
+  "wikipedia": "Black_robin",
+  "wikidata": "Q218448"
+ },
+ "why": [
+  "The lead is the rescue: by the article the whole species was down to five birds in 1980, and every black robin of today descends from one female, Old Blue. Her long life stands on a ruler beside the mean.",
+  "The bird has a book (Buller, 1888, under the older name Miro traversi) and no picture, so the page opens with its lead and a ruler. The map is the book’s: the Chatham Islands, one area of the set. Where the article gives numbers they are drawn: the days from egg to a young bird that feeds itself, and the counts of 2024 and 2026."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Back from five birds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In 1980 only five black robins were still alive, on Little Mangere Island. By 2026 there were around 390.",
+      "on": [
+       "wp:Conservation_and_distribution/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Don Merton and his team from the Wildlife Service saved them from dying out, together with one robin: Old Blue, the last female still able to breed.",
+      "on": [
+       "wp:Conservation_and_distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Every black robin alive today descends from her.",
+      "on": [
+       "wp:Conservation_and_distribution/p3/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life expectancy on average, going by survival from 1980 to 1991",
+        "stat": {
+         "id": "life",
+         "fig": "4",
+         "unit": "years",
+         "as": "four years",
+         "on": [
+          "wp:Life_expectancy/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Old Blue’s life",
+        "other": true,
+        "stat": {
+         "id": "oldblue",
+         "fig": "14",
+         "unit": "years",
+         "as": "over 14 years",
+         "on": [
+          "wp:Life_expectancy/p1/s2"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Old Blue was the only female that bred in 1980."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Because all of them descend from one female, black robins are very much alike in what they inherit. Yet inbreeding does not appear to have caused them trouble.",
+      "on": [
+       "wp:Conservation_and_distribution/p3/s1",
+       "wp:Conservation_and_distribution/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–15",
+        "unit": "cm",
+        "as": "10–15 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Nearly all of its feathers are brownish-black. The bill is black, and the feet are brownish-black with yellow soles.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1888 book describes the male as black, with a tinge of brown on wings and tail, and the female as slightly smaller and without that tinge.",
+      "on": [
+       "look1",
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "It is a small bird, about as big as a sparrow, with dark brown eyes. Females are usually a little smaller than males.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in what remains of scrub forest on low ground.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "For a nest it likes best a hollow tree or a tree stump.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The winds are strong and the seas rough around the islands. For shelter, the robins keep to the low branches of the trees, or to flat ground where fallen leaves lie deep.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s1",
+        "from": "grubs"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s1",
+        "from": "wētā"
+       }
+      }
+     ],
+     "tiles_note": "A cricket stands for “wētā”, and a maggot for “grubs”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It searches the fallen leaves on the ground for worms, wētā, cockroaches and grubs.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts by day and also by night: it sees well in the dark.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       },
+       "whose": "Two is the usual number."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18",
+        "unit": "days",
+        "as": "about 18 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "Chicks in the nest",
+        "stat": {
+         "id": "nestdays",
+         "fig": "23",
+         "unit": "days",
+         "as": "about 23 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Parents feed them until this age",
+        "other": true,
+        "stat": {
+         "id": "fed",
+         "fig": "65",
+         "unit": "days",
+         "as": "about 65 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest. While she lays the eggs and sits on them, the male brings her food there.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The eggs are cream-coloured with purple splotches. They are laid from early October to late December; if the first clutch fails, a second may follow.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks",
+      "say": "Both parents feed the chicks, and keep feeding them after they have left the nest. That is a longer time of care than one would expect for a bird of its size.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Black robins hold territories. A male patrols his area and defends it.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s1",
+       "wp:Ecology_and_behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Females are known to have driven other females off.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It makes only short flights, branch to branch, and does not fly far.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It is a somewhat weaker flier than its relatives on the mainland.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A male’s song is one simple phrase of five to seven notes. The call is a single high-pitched note.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZC",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the Chatham Islands",
+       "to": "the Chatham Islands"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "being confined exclusively to Mangare",
+       "to": "being confined exclusively to Mangare"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the present bird is not found",
+       "to": "confined exclusively to Mangare",
+       "also": [
+        "habitat2"
+       ]
+      },
+      "why": "the book says that, as far as it knew, the bird is missing from the main island and from Pitt Island; Mangare, its only home, is a single island of the same group"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "about 450 miles eastward of New Zealand",
+       "to": "about 450 miles eastward of New Zealand"
+      },
+      "why": "a distance and a direction: the book says where the Chatham Islands lie, not that the bird is found in New Zealand"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Chatham Islands are filled whole, though the 1888 book knew the bird on one island of the group alone, Mangare; it says the bird was not found on the main island or on Pitt Island. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range2",
+     "habitat1",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888: the Chatham Islands, as one area. No single island of the group has a fill of its own: not Mangare, the book’s home of the bird, not the main island or Pitt Island, where the book says that, as far as it knew, the bird was not found, and not Little Mangere, Mangere or Rangatira, which the article names. Wikidata names New Zealand as the bird’s land; the map fills the Chatham Islands alone, for there, and nowhere else, the book and the article place the bird.",
+    "of": [
+     "map1",
+     "lead1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The black robin comes from the Chatham Islands, which lie in the sea east of New Zealand. Wikidata lists it as endemic to New Zealand: found nowhere else.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wd:P183:2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1888 book says that, as far as was known then, the bird was not found on the main island or on Pitt Island: it lived on Mangare alone.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The article has it dying out on the group’s main island before 1871. In 1980 only five were left, on Little Mangere Island; the birds that remained were then taken to Mangere Island. Today the robins live there and on Rangatira Island.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Conservation_and_distribution/p1/s1",
+       "wp:Conservation_and_distribution/p1/s3",
+       "wp:Conservation_and_distribution/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "two sentences call the bird endangered, and a third says that it is still vulnerable; none of them names the Red List or a year.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Conservation_and_distribution/p5/s2",
+       "wp:Conservation_and_distribution/p5/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "As of 2024",
+        "stat": {
+         "id": "pop-2024",
+         "fig": "200",
+         "unit": "birds",
+         "as": "under 200 Black robins",
+         "on": [
+          "wp:Conservation_and_distribution/p1/s6"
+         ],
+         "q": "under"
+        }
+       },
+       {
+        "label": "As of 2026",
+        "other": true,
+        "stat": {
+         "id": "pop-2026",
+         "fig": "390",
+         "unit": "birds",
+         "as": "around 390 black robins",
+         "on": [
+          "wp:Conservation_and_distribution/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Both counts are the article’s, each from a sentence of its own."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "To get more chicks, the team took away Old Blue’s first clutch each year and laid the eggs in nests of the Chatham Islands’ own kind of tomtit. Later it did the same with other females.",
+      "on": [
+       "wp:Conservation_and_distribution/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The tomtits brought up those chicks. The robins, with their eggs gone, laid again and raised a second brood themselves. This is called cross-fostering.",
+      "on": [
+       "wp:Conservation_and_distribution/p1/s5",
+       "wp:Conservation_and_distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It evolved where no mammals hunted it, so the cats and rats that people brought were a danger to it. On Rangatira Island, introduced starlings prey on nests: no other cause makes more nests fail there, and almost 21% of nests are lost to starlings.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Conservation_and_distribution/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "People are restoring its habitat and removing introduced predators, so that the robins can live in several separate groups. That lowers the risk that one natural disaster wipes them all out.",
+      "on": [
+       "wp:Conservation_and_distribution/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Many females once laid eggs on the rim of the nest, where an egg cannot live unless someone helps.",
+      "on": [
+       "wp:Conservation_and_distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "People pushed such eggs back into the nest, and so the gene behind the habit spread to over half of all females. The helpers stopped in time: in 2011, 9% of the birds still laid eggs on the rim.",
+      "on": [
+       "wp:Conservation_and_distribution/p2/s2",
+       "wp:Conservation_and_distribution/p2/s3",
+       "wp:Conservation_and_distribution/p2/s4",
+       "wp:Conservation_and_distribution/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1905 the black robin was believed to have vanished altogether.",
+      "on": [
+       "wp:Discovery_and_taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "New Zealand voted it Bird of the Year in 2026.",
+      "on": [
+       "wp:Conservation_and_distribution/p6/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1888 book tells of a bird it calls Anthornis melanocephala that showed a strong dislike of this robin, as a Mr. Travers had reported. The author found that quite unaccountable: the usual habits of the two birds did not clash in any way.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the Chatham Island robin. Its Moriori name is karure, its Māori name kakaruia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book calls it Miro traversi, the Chatham-Island Robin.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name honours Henry Travers (1844–1928), a botanist from New Zealand. By an 1888 book, he discovered the bird in 1871, on a visit to explore the Chatham Islands.",
+      "on": [
+       "wp:lead/p1/s4",
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Walter Buller was the first to describe it, in 1872.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The South Island robin is a close relative of it.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "To an 1888 book it appeared to be the Chatham Islands’ small, “degenerate” stand-in for the New-Zealand Robin, a bird that, strangely enough, does not live there.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It prefers woody growth under the canopy of akeake and trees like it.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "a tree a child will not know, and no source in hand says what it is; Habitat keeps the forest and the shelter"
+  },
+  {
+   "say": "It is an insect-eater and feeds on the ground of the forest or on branches low down.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the line on the fallen leaves names the food itself, worms among it; said twice it would crowd Food"
+  },
+  {
+   "say": "Black robins usually start to breed when they are two years old.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page passed 60 statements; Nesting keeps the clutch and the days"
+  },
+  {
+   "say": "For their first day or two out of the nest, chicks are often on the ground, still getting the knack of their wings, where predators can reach them.",
+   "on": [
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "the page passed 60 statements; the dangers stand under Conservation"
+  },
+  {
+   "say": "Moulting time is December to March.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a plain date with nothing to see; left out for length"
+  },
+  {
+   "say": "Some of them can reach 6 to 13 years of age.",
+   "on": [
+    "wp:Life_expectancy/p1/s3"
+   ],
+   "why": "the ruler in the lead sets the mean beside Old Blue; a third bar would blur the two"
+  },
+  {
+   "say": "The article has two more counts: about 300 birds “now”, with no year, and over 400 by December 2026, a rise it puts down to protected habitats.",
+   "on": [
+    "wp:Conservation_and_distribution/p5/s1",
+    "wp:Conservation_and_distribution/p1/s7"
+   ],
+   "why": "the first names no year and the second no unit word a figure may carry; the ruler shows the two dated counts that can be drawn, and the doubts tell all four"
+  },
+  {
+   "say": "Tries at founding one more population, behind a fence on Pitt Island, have not worked so far.",
+   "on": [
+    "wp:Conservation_and_distribution/p5/s3"
+   ],
+   "why": "the page passed 60 statements; Range keeps where the bird lives"
+  },
+  {
+   "say": "Science first heard of the bird in 1871, when William Travers presented in Wellington what his son Henry had found; Henry’s own notes were printed the year after, a month before Buller’s account, which counts as the official description.",
+   "on": [
+    "wp:Discovery_and_taxonomy/p1/s1",
+    "wp:Discovery_and_taxonomy/p1/s2",
+    "wp:Discovery_and_taxonomy/p1/s3"
+   ],
+   "why": "a story of who printed first; Its names keeps Buller’s year and his own words on the name"
+  },
+  {
+   "say": "An 1888 book measures the folded wing at 3·4 inches, the tail at 2·6 and the bill along its ridge at ·5.",
+   "on": [
+    "size2"
+   ],
+   "why": "measures of one specimen in the book’s own units; the book’s total length stands behind the length"
+  },
+  {
+   "say": "Starlings make nests fail more often where the robins nest in a hole than where the nest is open.",
+   "on": [
+    "wp:Conservation_and_distribution/p4/s2"
+   ],
+   "why": "the line on the starlings is long already"
+  },
+  {
+   "say": "Some have blamed conservationists: letting animals with harmful traits live on may do harm without meaning to.",
+   "on": [
+    "wp:Conservation_and_distribution/p2/s6"
+   ],
+   "why": "a dispute among people, not a fact about the bird"
+  },
+  {
+   "say": "Some think the species went through several such narrow passes long ago and so lost what makes inbreeding harmful; a small-island bird like this one may need fewer than ten to stay healthy.",
+   "on": [
+    "wp:Conservation_and_distribution/p3/s2",
+    "wp:Conservation_and_distribution/p3/s3"
+   ],
+   "why": "a guess the article calls speculation, and too hard for a child of ten"
+  },
+  {
+   "say": "The author of the 1888 book guesses that life on islands, with a harder struggle to live, may have bred the quarrelsome habit; in New Zealand, he adds, Anthornis melanura and the Robin live in perfect friendship.",
+   "on": [
+    "habits2",
+    "habits3"
+   ],
+   "why": "the passage does not say plainly whose habit is meant; the fun fact keeps to what the book reports and to the author’s wonder"
+  },
+  {
+   "say": "An 1888 book describes the Chatham group: a main island it calls Wharekauri, Pitt Island with a sheep-farmer on it, Mangare, South-east Island and other small rocky islands with no people.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "about the islands in 1888, not about the bird; the distance from New Zealand stands in the box of the map"
+  },
+  {
+   "say": "In his book of 1888 Buller writes that a Professor Hutton had proposed the same name, but published his description only after Buller’s had appeared.",
+   "on": [
+    "name1"
+   ],
+   "why": "a point of who printed a name first, of little use to a child; taken out when the legend of the map took the book’s words on Mangare and the page passed 60 statements"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black robin”, the revision of 2 December 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q218448, as it stood on 14 November 2026: no wingspan. Buller, 1888, vol. 1, the passages proved for this page: the folded wing only (“wing, from flexure, 3·4”)."
+  }
+ ],
+ "doubts": [
+  "The book’s bird is the card’s bird: Buller’s “Miro traversi, Chatham-Island Robin” of 1888 is the Black Robin under its older name, so no passage speaks of a wider or a narrower species.",
+  "The length: Wikipedia gives 10–15 cm, the 1888 book 6 inches for an adult male, which is 15.2 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The weight: the article gives none. Wikidata’s 23.5 gram, marked as an adult’s weight, has a reference of its own (a paper on body sizes of birds) and is shown, named as Wikidata’s.",
+  "The clutch: the article’s one to three eggs, with two as the usual number, is shown. Wikidata’s “litter size” of 2 (same paper) agrees with the usual number and is not shown beside it. Wikidata’s 18 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies; the figure shown is the article’s, which is the same.",
+  "The counts: the article has four that do not sit well together: about 390 for 2026 and five for 1980 in one sentence; under 200 for 2024; over 400 by December 2026; about 300 “now” on two islands, with no year. The lead gives five and about 390 (one sentence); the ruler under Conservation draws the two dated counts that a figure can carry. The other two are among the candidates. The game card’s own line (a single pair left in 1980, about 300 in 2025) is not shown: a page shows only the card’s nest.",
+  "Old Blue: one sentence calls her the last female that could still have young, another the only female breeding in 1980. Both are told, each from its sentence.",
+  "The status: Wikidata gives Vulnerable, from the Red List’s edition 2021.3. The article’s opening calls the bird endangered, a later sentence counts it among endangered birds of the Chathams, and one says that it is still vulnerable; none names the Red List or a year. The page shows Wikidata’s status and says beside it what the article says. The generator’s pattern finds none of the three; they were found by reading.",
+  "Where it lived: the 1888 book has the bird on Mangare alone and missing from the main island and Pitt Island. The article has it gone from the main island before 1871 and found afterwards on Little Mangere and Rangatira, has the last five on Little Mangere in 1980, and places today’s birds on Mangere and Rangatira. The book’s line and the article’s line stand one under the other. Whether the book’s Mangare is today’s Mangere Island or Little Mangere Island, no source in hand says; the page keeps the book’s spelling for the book.",
+  "The map: one fill, the Chatham Islands as “Lives”, for the 1888 book’s sentence on the discovery (rule of names: the whole area, though the book means one island of the group). The legend carries the book’s own words on Mangare beside it, as the ground of “Lives”; the fill’s second reader was given both passages, the one that says the bird was missing from the main island and Pitt Island among them, and passed the fill as a part that fills its area (round 605). The set has the group three times with the same land (su-NZC, NZ-CIT, NZ-region-chatham-islands); the page takes su-NZC, whose name is the book’s own. No place rests on a sentence of the article: its opening names the Chatham Islands too, and a sentence does not name a book’s fill again. Left to the builder as a decision: the one area holds two islands of which the book says the bird was not found there.",
+  "The map, New Zealand: the book names it for a distance and in another bird’s name (the New-Zealand Robin), the article to say where the Chatham Islands lie, and Wikidata as the land the bird is endemic to. By the ruling on parts (a land of which the sources name a part that the set has is filled in that part), only the Chatham Islands are filled; the line under the map says so. The frame is the one cut for the Chatham Islands (177° E to 169° W, 41° S to 47° S); by those edges the two main islands of New Zealand should lie outside it. The picture itself was not opened.",
+  "The map, islands without an area: Mangare (the book), Little Mangere, Mangere, Rangatira and Pitt Island (the article), and the group’s main island are no areas of the set; all lie inside the filled Chatham Islands, also the two where the book says the bird was missing. Wharekauri and South-east Island stand in the book only in its description of the group.",
+  "Food: the article calls the bird wholly an insect-eater and, elsewhere, lists worms among its food. The page gives the list and leaves the first word to the candidates.",
+  "Food pictures: two new pairs, a maggot under “grubs” and a cricket under “wētā”, which a reader of pictures has yet to hold against their words. The build has no picture of a cockroach or a worm; they are named in the line.",
+  "The antipathy in the 1888 book: Buller reports, from Mr. Travers, that Anthornis melanocephala disliked this robin, and then guesses at how a “pugnacious habit” arose. The passage does not say plainly which bird’s habit he means, so the guess is not shown.",
+  "Wikidata’s “endemic to: Chatham Islands” names no source and is not shown; its “endemic to: New Zealand” has a reference and stands in the first line of Range. Not used: the range map image (a file of someone else’s).",
+  "The rim eggs: the article gives over 50% of females at the worst and 9% of birds in 2011, two shares of different wholes; they stand in a line, not on a ruler.",
+  "The box of the map: the reason why the book’s words on the main island, Pitt Island and Mangare are not drawn was doubted twice (round 601: the book’s “so far as our information goes” was lost; round 602: that none of the three is an area of the set cannot be seen in the passage). It now says only what the two passages carry.",
+  "Length: 60 statements and about 1,230 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 230 of them, the status with its fixed lines and the article’s line about 70. The cuts made for length are among the candidates.",
+  "Changed after the page was read whole by a second reader of the batch: the line on where the bird lives told the move to Mangere Island straight after the loss of the main island before 1871, so that the move read as a thing of the 1800s. It now names the five birds of 1980 on Little Mangere Island before the move, as the article does, and rests on that sentence too."
+ ],
+ "status_read": []
+}

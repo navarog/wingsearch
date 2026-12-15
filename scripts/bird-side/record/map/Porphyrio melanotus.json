@@ -1,0 +1,93 @@
+{
+ "bird": "Porphyrio melanotus",
+ "fills": [
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "universally distributed over Tasmania",
+   "fact": "map1"
+  },
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the greater part of the continent of Australia",
+   "fact": "map3"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "examples procured in South Australia and New South Wales",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "examples procured in South Australia and New South Wales",
+   "fact": "map2"
+  },
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "New Zealand's main islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "New Zealand's main islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NZC",
+   "kind": "lives",
+   "words": "Chatham",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-MA",
+   "kind": "lives",
+   "words": "the Moluccas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-MU",
+   "kind": "lives",
+   "words": "the Moluccas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Port Essington",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the banks of the Derwent above Bridgewater",
+   "why": "banks of a water in Tasmania, not a land of their own; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the lagoons between Kangaroo Point and Clarence Plains",
+   "why": "lagoons between two places in Tasmania; no area of the map’s set has either name",
+   "fact": "nd4"
+  },
+  {
+   "words": "on the Tamar for ten miles below Launceston",
+   "why": "a stretch of ten miles inside Tasmania, not a land of its own",
+   "fact": "nd5"
+  }
+ ]
+}

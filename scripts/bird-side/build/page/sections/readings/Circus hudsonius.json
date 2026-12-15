@@ -1,0 +1,906 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Circus hudsonius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A typical harrier, it hunts in low flight and closely follows the shape of the land beneath, its long wings set in a shallow V.",
+   "key_sha256": "e33511fcae8f5f85560d0b740cec9c484e854cf10f5b63409be3668b9b8f0f2d",
+   "note": "The line matches \"typical harrier, which […]\".",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For the size of its body, no bird of prey found in North America has longer wings or a longer tail.",
+   "key_sha256": "9d636f4800da82ccaac4ba7c09ef450df70c0bfdec82a09fce6adf1f42b2ae99",
+   "note": "The line restates \"longest wing and […]\" without adding to it.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length: 41–52 cm",
+   "key_sha256": "44182464289f147eb17b3f500ef8e29fd1eb4f802c9c65123840c96678115ef1",
+   "note": "The grounds say \"41–52 cm […]\": the number, unit and span are the same, and they are the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread: 97–122 cm",
+   "key_sha256": "8ef8471acc7c9731a7589143ef04f80b2fec5a9a939a0b336e0a7045b53c5c73",
+   "note": "The grounds say \"a 97–122 […]\", which is the spread wings, with the same span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Harriers take prey by surprise. They fly low over open ground, drifting above moors and fields, and circle one area several times, looking and listening.",
+   "key_sha256": "251f56e96eae676b7a698178d44a32485801827c6425c05d17f5c9a46be48ff7",
+   "note": "The line follows \"hunt by surprising […]\" and \"circle an area […]\".",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s10",
+    "wp:Hunting_behavior/p1/s11"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Their hearing is exceptionally good for birds of prey of the daytime, and they use it regularly to find prey. That is what their owl-like disc of a face is for.",
+   "key_sha256": "901af1345dcdb80cdfc8ec3a34dd93479cf2422a1cc2ac2827f02859bbb7ac8e",
+   "note": "The line follows \"use hearing regularly […]\".",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s12"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "drop-b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "So says an 1893 book, which calls the bird the Marsh Hawk.",
+   "key_sha256": "4c7ae17225626feb275fa1c729caffdb151ae7ff2db913e5fe3bfadf406209ee",
+   "note": "The grounds show Fisher's 1893 book, p. 27, on the hawk poising and dropping on prey, and its heading \"MARSH HAWK. Circus hudsonius.\" on p. 26. I could judge \"so says\" only against the passage given.",
+   "rests_on": [
+    "food4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A male’s weight: 290–400 g",
+   "key_sha256": "84fdf99f2c6da3568604bba481a1f30b9032b3a0a1059c154e5ea41bbd6376fb",
+   "note": "The grounds say \"males weighing 290 […]\"; the figure is given for the male only, as the line does.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A female’s weight: 390–750 g",
+   "key_sha256": "7cc5768fb294264bb30c956916899fbee9c68f1dc274a33c0ea2dcc659ea4171",
+   "note": "The grounds say \"females weighing 390 […]\"; the figure is given for the female only, as the line does.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "meas-book",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book gives its measures in inches: 19.50 to 24.00 long, and 40.00 to 45.00 in what it calls “extent”. That is about 50 to 61 cm long and about 102 to 114 cm in extent.",
+   "key_sha256": "48a87d38b251c5dfbd9baf8642a9d3362dfc47940c2165be0f65c978eb948b4d",
+   "note": "Fisher 1893, p. 30, gives \"Length: 19.50 to 24.00 inches\" and \"extent, 40.00 to 45.00 inches\". Converted, these are about 49.5–61.0 cm and 101.6–114.3 cm, so \"about 50 to 61\" and \"about 102 to 114\" are right.",
+   "rests_on": [
+    "number4",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Like other harriers, the male and the female wear plumages that are plainly different. “Grey Ghost” is a nickname sometimes given to the adult male, for his striking plumage and ghostly air.",
+   "key_sha256": "9a07861f5b83b3e90db7dacb24473cac810059e07a2797aa0283030052b3f761",
+   "note": "'resembles other harriers […]' and 'sometimes nicknamed the […]' are both carried, hedge 'sometimes' kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says it is easy to tell in any plumage by the large white patch on its rump.",
+   "key_sha256": "ee7ef92b226c71acfb3592fb671e48772be79c883117c1b8808d1cb58dde67fc",
+   "note": "Fisher 1893, p. 29: 'may be easily distinguished in any plumage by the large white patch on the rump'. The source kind and year match.",
+   "rests_on": [
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "share",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Small mammals, of what it eats: up to 95%",
+   "key_sha256": "bb5a00f69a2a95088fce4d3c67771930ab2b37b7ed2267cc6191b18a4db03564",
+   "note": "'Up to 95 […]'. The figure and the hedge 'up to' are kept.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Like most harriers it hunts small mammals above all. Ground squirrels, voles and cotton rats can be among the prey it likes best.",
+   "key_sha256": "9e00eb1b69c8cb8b7025f05f096cebc3dc265db4826b71e6d5065d4ec3d8482d",
+   "note": "'hunt primarily small […]' and 'Preferred prey species […]'. The hedge 'can' is kept.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s2",
+    "wp:Hunting_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says its food is largely small rodents, such as meadow mice, half-grown squirrels, rabbits and ground squirrels. Its writer rarely examined a stomach from the West that held no remains of ground squirrels.",
+   "key_sha256": "611721deecfaea4621ef11679a1e274765cb1b650c43f05093e8011b69f96fd1",
+   "note": "Fisher 1893, p. 27: 'food consists largely of small rodents, such as meadow mice, half-grown squirrels, rabbits, and spermophiles or ground squirrels' and 'rarely has examined a stomach from the West which did not contain their remains'.",
+   "rests_on": [
+    "food5",
+    "food6"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It hunts birds too, with some regularity, the males especially: above all larks, sparrows and pipits of open country, small shorebirds, and young waterfowl. Once in a while it adds frogs and other amphibians, reptiles and insects.",
+   "key_sha256": "377d59707b7c7227676de35dd8d1c8781d97d2a9b642a2b9a38b8502c229be30",
+   "note": "'birds are hunted […]'. Leaving out galliforms is no fault.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s5",
+    "wp:Hunting_behavior/p1/s6",
+    "wp:Hunting_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 31–32 days",
+   "key_sha256": "02f4b959dc24f229a06a9b404c99498c80ecb203cf0e01f8099d810420a4f533",
+   "note": "'incubated mostly by […]'. The span and unit match, and the figure is named as the incubation time.",
+   "rests_on": [
+    "wp:Behaviour/p2/s7"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest lies on the ground itself, or on top of a mound of plants or dirt. It is made of sticks; grass and leaves line the inside.",
+   "key_sha256": "7a4c0ea4d3e09a10f06d09dd0fe6821781615a8b0424a16b5db73e675ca4a444",
+   "note": "'built on the […]' and 'made of sticks […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book: always on the ground, usually in a marsh or prairie with tall rushes, grass or bushes, not far from water. In the book it is chiefly dry grass, with a few dead sticks and a thin lining of feathers.",
+   "key_sha256": "b5f63b1c727084551a139a95be4abfb060b87417db7770f6a6022acd1ea8c185",
+   "note": "Fisher 1893, p. 27: 'always placed on the ground, usually in a marsh or prairie grown up with tall rushes, grass, or bushes, and not far from water' and 'composed chiefly of dry grass ... a few dead sticks ... a sparse lining of feathers'. The hedges 'usually' and 'chiefly' are kept.",
+   "rests_on": [
+    "nest4",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are whitish and measure about 47 mm by 36 mm.",
+   "key_sha256": "83553fbc4937508942eef271444ffdde726b45e88728805b109a56aeec06e7e2",
+   "note": "'whitish eggs' and 'measure approximately 47 […]'. The hedge 'approximately' is kept as 'about'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5",
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The chicks fledge when they are about 36 days old. Females are not ready to breed until they are 2 years old, males until 3.",
+   "key_sha256": "fd64f03538d6a7d3f4ece1b846c1b5e97d370693f606ce79c8cfdf8a0eca4868",
+   "note": "Matches \"fledge at around […]\" and \"breeding maturity is […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s11"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "care",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are sat on mostly by the female, while her mate hunts and carries food to her and to the chicks. In an 1893 book he also helps to build the nest and to sit on the eggs.",
+   "key_sha256": "fb41c16d8fa158530e454d25a0d38b5709cf1702879ef0834406ab66395f2b48",
+   "note": "Matches \"incubated mostly by […]\" and \"the male hunts […]\". The 1893 book (Fisher) says \"The male assists the female in the construction of the nest, in incubating the eggs\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s7",
+    "wp:Behaviour/p2/s8",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "sky",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book tells what the male sometimes does in spring. High in the air he throws his wings over his back and falls several yards, turning over and over much like a tumbler pigeon; near the ground he climbs fast and starts again.",
+   "key_sha256": "7eba76a66577d6631d107bb053bab94feafeabb15da20515625972eec5644092",
+   "note": "Follows Fisher 1893 closely: \"In the spring the male sometimes\", \"at a considerable altitude\", \"throws its wings over its back\", \"falling several yards turns over and over much like a tumbler pigeon until near the ground, when it ascends rapidly again to repeat\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "mates",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "One male takes several females as mates, which few birds of prey are known to do. As many as five are known for a single male in one season.",
+   "key_sha256": "bc6f14f36eb60381658c0b4e072a4423ba49a94a71d7f664e973fede05f80160",
+   "note": "Matches \"one of the […]\" and \"Up to five […]\"; \"as many as\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "voice",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Males and females alike call with fast notes, which go on for 1–2 seconds. They pitch them higher when they face predators or are surrounded by smaller birds.",
+   "key_sha256": "f8d8ec45a0eeba6395edd5701a970c19430ae43b0398c0bb32f5b9625d7c9316",
+   "note": "Matches \"males and females […]\" and \"When faced with […]... at a higher pitch\". Leaving out \"mostly silent\" is an omission, which is allowed.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "defend",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Father and mother alike go at possible predators: they give alarm calls and strike with their talons.",
+   "key_sha256": "e9f3fb3925d38497bfa153413936ac6fe3baa2296c265454c0d72640f9490a5b",
+   "note": "Matches \"Both parents attack […].\"",
+   "rests_on": [
+    "wp:Mortality_and_competition/p1/s7"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "defend-b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book calls it very zealous in guarding its young: it has been known to attack people or dogs that came into its domain.",
+   "key_sha256": "ed652264715f98ff288e92ac8945c770ed4a7e966bb8a2d366ce5d5863c1113a",
+   "note": "Matches Fisher 1893: \"very zealous in protecting its young from intruders and has been known to attack persons or dogs who have entered its domain\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book gives it “the whole of North America”, and the map fills the whole continent for those words. Alaska, Panama and Cuba, which the book names as limits of its breeding and of its wintering, are not drawn apart for the book.",
+   "key_sha256": "a8c76fdd5b42662efcde84d24da349a820f0aa637643973de7fd6e561884b4f2",
+   "note": "The legend fills \"North America\" for \"inhabits the whole of North America\" (T13). The map's \"Named in the book, not drawn\" line holds \"breeding north to Alaska\" and \"southward to Panama and Cuba\", which are limits of breeding and wintering. Panama is filled only for Wikipedia's \"Central America\" (T2), not for the book.",
+   "rests_on": [
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It breeds in Canada and in the northernmost United States. In winter the breeders of Canada and of the northern Great Plains move south: to Central America, Mexico and the American South.",
+   "key_sha256": "12a31cd3e3b7a33d69ac7d9f427539273d436568ef60c675dc2f3aa5d4f3e6e3",
+   "note": "Matches \"breeds... in Canada and […]\" and \"breeding birds in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It may be found all year in three parts of the U.S.: the Midwest, the mountain west and the states of the north Atlantic.",
+   "key_sha256": "8432b8b6c57367867337e864c8f13e228bccda48786c104533f79336d962fa9b",
+   "note": "Matches \"In the midwestern […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "rngb",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book gives it the whole of North America. There it breeds north to Alaska and “the fur countries”, and winters from about latitude 40° N. southward to Panama and Cuba.",
+   "key_sha256": "3ac94f77accad9b41ce686c47fce32eee1a28e0bd3b45c92e5fdbb2561599277",
+   "note": "The book says it 'inhabits the whole of North America, breeding north to Alaska and the fur countries, and wintering from about latitude 40° N., southward to Panama and Cuba'. The 1893 date and the 'about' hedge are kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "rngb2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book has it breeding from the southern border of the United States northward, and most common in the prairie country of the West.",
+   "key_sha256": "3537a7e850227a85566f8d0d86fa568553c5b18de7e21d2438a8a403e4e9a940",
+   "note": "The book has it breeding 'from the southern border of the United States to the northern limits of its range' and 'most common through the prairie country of the West'. Leaving out 'in suitable localities' does not widen the claim.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives in open country, such as prairies and marshes. It breeds as well on moorland, in bogs and swamps, on farmland and in grasslands.",
+   "key_sha256": "775116deec220795939dae513914fe27b0323259e435735999fc29a00d774ece",
+   "note": "'inhabits prairies, open […]' carries the first sentence. The breeding list names moorland, bogs, farmland, grasslands and swamps.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book: as fall comes on, several families join and fly south, so that forty or fifty birds at one time, scattered over the bigger marshes, are no unusual sight.",
+   "key_sha256": "1fa7be942e94654dc212c4dddc3fdc34287e4669f94381dd391ab1338668d7b9",
+   "note": "'as fall advances several families unite and migrate southward' and 'not unusual to see forty or fifty individuals at one time scattered over the more extensive marshes' carry the line.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its range is large. There is evidence that its numbers are falling, though not, it is believed, by anything near 30% over three generations or ten years.",
+   "key_sha256": "ef526b1ab0162cde30ebc62bb5be6d25638bcf93358ad11a8c54e399772204fe",
+   "note": "The grounds say 'large range', 'evidence of a […]' and 'not believed to […]'. The hedge 'believed' is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "During the 1970s and the 1980s, heavy use of pesticides made harrier numbers fall.",
+   "key_sha256": "0b0d3f701663e1b1d6853d10ee6723c39ce36228ec8be5e4a13841bb68600bf2",
+   "note": "The line restates 'Heavy pesticide use […]'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "con3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Farmers have long thought well of harriers, unlike many birds of prey: they eat mice that harm crops and animals that prey on quail eggs. They are sometimes named “good hawks”, being no danger to poultry.",
+   "key_sha256": "6e4d7e783c1fadc5ccd28ea5da8f03d666eb6e232f84d5e8874a76c115539a9b",
+   "note": "The grounds say 'historically been favorably […]' and 'sometimes called \"good […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book calls it one of the most beneficial hawks, and one of the most abundant; it wants the law to protect the bird.",
+   "key_sha256": "def283e2c8f2e779539249ef441c15d916cb886a22aa55cf6339d6198dc0d630",
+   "note": "The book says 'unquestionably one of the most beneficial as it is one of our most abundant Hawks' and calls for 'protecting it by law'.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book tells how the male, while the young are being fed, often drops the food from high up as he passes near the nest. The female darts upward and catches it before it reaches the ground.",
+   "key_sha256": "ed293ae8cd46bb9e16d0bfe7cc782d86ed39b68cb0cd3f1d354f22522452ae22",
+   "note": "The book says 'the male often drops the food to the female from a considerable height, as he passes near the nest, she darting upward and catching it before it reaches the ground'. The hedge 'often' is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Now and then it takes bigger prey, such as a rabbit or a grown duck. Harriers are known to have drowned such prey to overpower it.",
+   "key_sha256": "94dae748349677f34d49264ded77a714a6c9a88a960aa807d6945a53806e6d74",
+   "note": "The grounds say 'Larger prey such […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s9"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Short-eared owls like the same prey and places as harriers. Now and then one of the two pesters the other until it lets go of its catch, and steals it. Most commonly the harrier is the thief.",
+   "key_sha256": "bd4e70a310a85b3db5066d41fd9bcc2672f6f871970092cd2ebf63dddfad5a4b",
+   "note": "Grounds: owls 'favor the same […]'; 'Occasionally, both … will harass each […]'. The line keeps the hedges.",
+   "rests_on": [
+    "wp:Mortality_and_competition/p1/s8",
+    "wp:Mortality_and_competition/p1/s9",
+    "wp:Mortality_and_competition/p1/s10"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Other names for it are the marsh hawk and the ring-tailed hawk.",
+   "key_sha256": "69ff3b724f9d6ba34b90ade5c980b9e5113519d0eb9b41be52f9b62cad7b314d",
+   "note": "Grounds: 'also known as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "George Edwards, an English naturalist, pictured and described it in 1750, and called it a “Ring-tail’d Hawk”. His bird had been collected near Hudson Bay, in Canada.",
+   "key_sha256": "f3fea04ff1e3ce001d25d7c8a96b66281c63ff58df6ec5f7a041b70fdb9d84a5",
+   "note": "Grounds: in 1750 the […] Edwards gave 'an illustration and […]' and used 'The Ring-tail'd Hawk'. His bird was 'collected near the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Carl Linnaeus gave it the name Falco hudsonius in 1766. The word hudsonius comes from Hudson Bay; today the bird stands in the genus Circus.",
+   "key_sha256": "38402d0a5ce119afa466f0adf8845603d3e73a6974f66318d6928e246b591778",
+   "note": "Grounds: Linnaeus 'coined the binomial […]' in 1766; 'hudsonius is from […]\"'; it 'is now placed […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On average a male weighs 350 g and a female 530 g.",
+   "key_sha256": "d05e2ae81cc9609bc4be4e6181426b3ccb30ed18ed3e824cbe53b4174dd78dff",
+   "note": "Grounds: males 'with an average […]', females 'with an average […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals” and a frog for “amphibians”; both are Wikipedia’s words. “Rabbits” is an 1893 book’s word.",
+   "key_sha256": "071e8591a85d25eaea9f0b71bd5af9f85019e7ffc22a806702cce453db17991b",
+   "note": "'small mammals' and 'amphibians' are words of the Wikipedia sentences. 'rabbits' is from Fisher's 1893 book. The pictures are a rat (stand-in) and a frog (stand-in).",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s4",
+    "food5",
+    "wp:Hunting_behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “breeding north to Alaska and the fur countries, and wintering from about latitude 40° N., southward to Panama and Cuba”, and the map does not draw it: limits (“north to”, “from … southward to”) and a line of latitude: the book says how far the breeding range and the winter range reach; and no area of the map’s set is named “the fur countries”.",
+   "key_sha256": "df336774dd64e17096bcff06386a98c4d15c7f8f1dac292da4e24fb9780c3c5f",
+   "note": "'breeding north to Alaska' and 'wintering from about latitude 40° N., southward to Panama and Cuba' are limits, with a hedge ('about'), and are not drawn. The map's list shows these words as 'Named in the book, not drawn'. No area named 'the fur countries' is shown, and no ruling asks that they be drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "The book names “from the southern border of the United States to the northern limits of its range, but is most common through the prairie country of the West”, and the map does not draw it: limits (“from … to …”): the book says between which limits it breeds; and prairie country told by a direction. The map’s set has a “West (United States of America)”, which holds Alaska and Hawaii too; the book’s “the West” is not matched to it.",
+   "key_sha256": "8497b7212b32b63e235979667e40bc2a61ea94d9ba6059860893f64adcbeb596",
+   "note": "'from the southern border … to the northern limits' is a limit, and the map lists these words as not drawn. But the claim that the set's 'West (United States of America)' holds Alaska and Hawaii is not carried by any ground or told piece. Calling 'the prairie country of the West' a direction is also arguable, since it is a region where the bird is 'most common'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1893, which gives the bird the whole of North America. For sentences of Wikipedia’s, Canada is marked as a breeding land, and Mexico, Central America and the American South as winter lands. The rest of the United States stays “Lives”: neither its northernmost part, where a line below has the bird breeding, nor the parts where it may be found all year are marked apart. Nor is the book’s breeding range, which begins at the southern border of the United States.",
+   "key_sha256": "d8d5a5e794586ac81e932a2bbbea79dee11dbd47687c627abccca1ba4301fc89",
+   "note": "The map's own words are 'Lives: North America. Breeds: Canada. Winters: South (United States of America), Mexico, Belize … Panama'. These match the line, and the line rightly says that the northernmost US, the all-year parts and the book's breeding range are not marked apart. Central America is drawn as seven lands without Mexico, which is a writers' reading (T14) that the owner has not ruled; I judged by it all the same.",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “inhabits the whole of North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c8bdba6754d313327a40b17e5b349faa57439c1c23d84cc84f6a172a8494855",
+   "note": "The book says 'This well-known hawk inhabits the whole of North America'. That names the continent as a place where the bird is found, so a whole fill under 'Lives' fits the rule and T4.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dbceded8bcd06f2f05a4bcc9618eafb56d8d7125cea6de79fcb509771a5beda3",
+   "note": "\"It breeds ... in Canada\" names Canada as a breeding land without a hedge. T4 and T5 say a land named whole is filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “Winters”, for these words of Wikipedia’s: “American south”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "db6250fcbcad34d12d553e1849428f17f6aa5dbee99bd4601bc26ae8e015ab72",
+   "note": "\"breeding birds ... moving to the […]\" in winter names the American south as a place the bird winters, not merely as a limit of the journey. So it is filled under Winters.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ebcbe26e88c1688be420c11ff364e7bdf4887f028e057f87d5ad76aa1e573eba",
+   "note": "\"moving to the […]\" in winter names Mexico as a wintering land without a hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0bce61de2c5e9e96e7fd288ed65748a36f35cfa65673ce042e79ddada50c9660",
+   "note": "\"moving to ... Central America\" in winter names Central America as a wintering place. T11 fills the seven lands from Belize to Panama; that entry is the writers' reading, not the owner's ruling, and I judged by it all the same.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "83f793e4f152dccc32587df75509db3c3dad459ba99ab58ad1daf77d96cce383",
+   "note": "The sentence speaks only of the range, the decline and the thresholds of the IUCN […]. It states no status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1066995854816bc0d0a16ed5f132e7a58961c40c549daa60c0960d7af39f80d8",
+   "note": "\"classified as 'least concern'\" is the same status Wikidata gives, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Low over the fields, looking and listening",
+   "key_sha256": "f8391eda442647ffa63957be08af40adb32e097779d8101d9df4758c487fbb80",
+   "note": "\"flying low ... as they drift […]\" and \"circle an area […]\" carry the title.",
+   "rests_on": [
+    "wp:Hunting_behavior/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Hunting_behavior/p1/s10",
+    "wp:Hunting_behavior/p1/s11",
+    "wp:Hunting_behavior/p1/s12",
+    "food4",
+    "food4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "09ac98fc0f1e280488721db6e88df013fed3a512eb56300e3de39431e5786063",
+   "note": "What stands under the title is weights, measures (Fisher 1893) and plumage (\"distinct male and […]\", the white rump patch), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "number4",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "habitat9"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b05c4212ad6acb748ad3a97db13a411ce3661cabf8d761ddd7c625cadc4ad560",
+   "note": "\"Four to eight […]\" is the number of eggs laid, which is a clutch.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says:",
+   "key_sha256": "8ff3913db5396b86a37489e4700ff775c037008dfef1966fc534c6cfc7be1c22",
+   "note": "The quotation is from A. K. Fisher, The Hawks and Owls of the United States..., 1893, p. 27, which is an 1893 book.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says:",
+   "key_sha256": "a993fe0078b35c0f264c47b7d983b9a03ab8ff9d3911c508bbe344a3f24405f8",
+   "note": "The quoted words 'the period of incubation is nearly four weeks' come from A. K. Fisher's book of 1893, p. 27. So 'An 1893 book says:' names the right kind of source and the right year.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3e4db781381c95a08f891ad541d5da0e14b5b9e8cf6e65dc0b9f058423c75806",
+   "note": "Everything under the title is about where the bird lives, breeds, winters or stays all year, and the habitats it uses, from Wikipedia and Fisher 1893. The plain title 'Where it lives' claims nothing beyond these grounds.",
+   "rests_on": [
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "nest1",
+    "habitat1",
+    "nest1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "nest1",
+    "habitat1",
+    "wp:lead/p2/s3",
+    "wp:Behaviour/p1/s1",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Circus hudsonius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "15004",
+   "verdict": "true",
+   "line": "The book names “from the southern border of the United States to the northern limits of its range, but is most common through the prairie country of the West”, and the map does not draw it: limits (“from … to …”): the book says between which limits the bird breeds. Where it is most common the book tells by a kind of country, “the prairie country of the West”; no area of the map’s set has that name.",
+   "key_sha256": "b58336356cc03ed08d50b2af0e57e23407f2db7eea99c2b83190171a8294ccd7",
+   "note": "The book says the Marsh Hawk \"breeds in suitable localities everywhere from the southern border of the United States to the northern limits of its range\", which gives the breeding range by its limits; under the rules, words that only give a limit are not drawn, so leaving them off the map goes against no ruling. \"Most common through the prairie country of the West\" names a kind of country, and no area of the map's set (T12, T13) bears that name.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

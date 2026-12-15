@@ -46,7 +46,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "Females are brownish grey and show slight hints of that shine. Their eyes are dark brown; a male’s are bright yellow.",
+   "line": "Females are brownish grey and show slight hints of that shine. Their eyes are […]; a male’s are bright yellow.",
    "key_sha256": "97bed74a0450b7354cb9f0f8e975125d026bfa1d7843bd5190169ef88bd36c43",
    "note": "Grounds: \"brownish-grey with […]\" and \"female's eyes are […]\".",
    "rests_on": [
@@ -980,6 +980,37 @@
     "size1",
     "wp:Description/p1/s6",
     "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "14014",
+   "verdict": "true",
+   "line": "Females are brownish grey and show slight hints of that shine. A female has dark brown eyes; a male’s are bright yellow.",
+   "key_sha256": "e1321146501b962caf217825440b0366cbfa7df805ff584beb8d1cd1a56076d2",
+   "note": "The grounds say the female is […]', has 'dark brown' eyes, and the male's eye is 'bright yellow'. The line says only this, in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus cyanocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "14014",
+   "verdict": "true",
+   "line": "The male’s shining head",
+   "key_sha256": "8d3190b5a67133df73acd4b982897ca4a3b37279b063087aa8ce48cfe699449a",
+   "note": "The grounds carry 'iridescent purple head', a 'violet or steel-blue sheen' on the head that 'contrasts with the general greenish hue', and the name cyanocephalus explained as 'blue' and 'head'. The title claims nothing beyond these; that the part also covers the body and the female does not make it false.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "look1",
+    "H:s",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
    ]
   }
  ]

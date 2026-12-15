@@ -1,0 +1,808 @@
+{
+ "bird": "Circus hudsonius",
+ "slug": "northern-harrier",
+ "name": "Northern Harrier",
+ "sources": {
+  "wikipedia": "Northern_harrier",
+  "wikidata": "Q2603050"
+ },
+ "why": [
+  "The lead is the way it hunts: low over open ground with its wings in a shallow V, finding prey by ear as well as by eye. The packet names no figure of the book, so the page has no picture and the lead carries a ruler: the body against the spread wings, which are the longest for its size among the birds of prey of its continent.",
+  "The 1893 book (Fisher, who calls the bird the Marsh Hawk) stands wherever its writer watched the bird: the drop on prey, the tumbling of the male in spring, the food passed in the air, the nest, the flocks of the fall, its measures in its own inches, and its words for the range, from which the map is filled. Habitat was thin and stands with Range under “Where it lives”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Low over the fields, looking and listening",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A typical harrier, it hunts in low flight and closely follows the shape of the land beneath, its long wings set in a shallow V.",
+      "on": [
+       "wp:Hunting_behavior/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "For the size of its body, no bird of prey found in North America has longer wings or a longer tail.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "41–52",
+         "unit": "cm",
+         "as": "41–52 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "97–122",
+         "unit": "cm",
+         "as": "97–122 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Harriers take prey by surprise. They fly low over open ground, drifting above moors and fields, and circle one area several times, looking and listening.",
+      "on": [
+       "wp:Hunting_behavior/p1/s10",
+       "wp:Hunting_behavior/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Their hearing is exceptionally good for birds of prey of the daytime, and they use it regularly to find prey. That is what their owl-like disc of a face is for.",
+      "on": [
+       "wp:Hunting_behavior/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "drop",
+      "quote": "food4"
+     },
+     "more": {
+      "id": "drop-b",
+      "say": "So says an 1893 book, which calls the bird the Marsh Hawk.",
+      "on": [
+       "food4",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "290–400",
+         "unit": "g",
+         "as": "290 to 400 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "390–750",
+         "unit": "g",
+         "as": "390 to 750 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "On average a male weighs 350 g and a female 530 g."
+     }
+    },
+    {
+     "line": {
+      "id": "meas-book",
+      "say": "An 1893 book gives its measures in inches: 19.50 to 24.00 long, and 40.00 to 45.00 in what it calls “extent”. That is about 50 to 61 cm long and about 102 to 114 cm in extent.",
+      "on": [
+       "number4",
+       "number1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Like other harriers, the male and the female wear plumages that are plainly different. “Grey Ghost” is a nickname sometimes given to the adult male, for his striking plumage and ghostly air.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1893 book says it is easy to tell in any plumage by the large white patch on its rump.",
+      "on": [
+       "habitat9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Hunting_behavior/p1/s4",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat2",
+        "word": "food5",
+        "from": "rabbits",
+        "to": "rabbits"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Hunting_behavior/p1/s7",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals” and a frog for “amphibians”; both are Wikipedia’s words. “Rabbits” is an 1893 book’s word."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Small mammals, of what it eats",
+       "stat": {
+        "id": "share",
+        "fig": "95",
+        "unit": "%",
+        "as": "Up to 95%",
+        "on": [
+         "wp:Hunting_behavior/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like most harriers it hunts small mammals above all. Ground squirrels, voles and cotton rats can be among the prey it likes best.",
+      "on": [
+       "wp:Hunting_behavior/p1/s2",
+       "wp:Hunting_behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1893 book says its food is largely small rodents, such as meadow mice, half-grown squirrels, rabbits and ground squirrels. Its writer rarely examined a stomach from the West that held no remains of ground squirrels.",
+      "on": [
+       "food5",
+       "food6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts birds too, with some regularity, the males especially: above all larks, sparrows and pipits of open country, small shorebirds, and young waterfowl. Once in a while it adds frogs and other amphibians, reptiles and insects.",
+      "on": [
+       "wp:Hunting_behavior/p1/s5",
+       "wp:Hunting_behavior/p1/s6",
+       "wp:Hunting_behavior/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour/p2/s5",
+        "from": "Four to eight (exceptionally 2 to 10)"
+       },
+       "also": {
+        "label": "An 1893 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "usually from four to six",
+         "to": "as many as eight have been found"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "31–32",
+        "unit": "days",
+        "as": "31 to 32 days",
+        "on": [
+         "wp:Behaviour/p2/s7"
+        ]
+       },
+       "also": {
+        "label": "An 1893 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest7",
+         "from": "nearly four weeks",
+         "to": "nearly four weeks"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies on the ground itself, or on top of a mound of plants or dirt. It is made of sticks; grass and leaves line the inside.",
+      "on": [
+       "wp:Behaviour/p2/s3",
+       "wp:Behaviour/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1893 book: always on the ground, usually in a marsh or prairie with tall rushes, grass or bushes, not far from water. In the book it is chiefly dry grass, with a few dead sticks and a thin lining of feathers.",
+      "on": [
+       "nest4",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are whitish and measure about 47 mm by 36 mm.",
+      "on": [
+       "wp:Behaviour/p2/s5",
+       "wp:Behaviour/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The chicks fledge when they are about 36 days old. Females are not ready to breed until they are 2 years old, males until 3.",
+      "on": [
+       "wp:Behaviour/p2/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care",
+      "say": "The eggs are sat on mostly by the female, while her mate hunts and carries food to her and to the chicks. In an 1893 book he also helps to build the nest and to sit on the eggs.",
+      "on": [
+       "wp:Behaviour/p2/s7",
+       "wp:Behaviour/p2/s8",
+       "food1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "sky",
+      "say": "An 1893 book tells what the male sometimes does in spring. High in the air he throws his wings over his back and falls several yards, turning over and over much like a tumbler pigeon; near the ground he climbs fast and starts again.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mates",
+      "say": "One male takes several females as mates, which few birds of prey are known to do. As many as five are known for a single male in one season.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "Males and females alike call with fast notes, which go on for 1–2 seconds. They pitch them higher when they face predators or are surrounded by smaller birds.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "defend",
+      "say": "Father and mother alike go at possible predators: they give alarm calls and strike with their talons.",
+      "on": [
+       "wp:Mortality_and_competition/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "defend-b",
+      "say": "An 1893 book calls it very zealous in guarding its young: it has been known to attack people or dogs that came into its domain.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "inhabits the whole of North America",
+       "to": "inhabits the whole of North America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "breeding north to Alaska and the fur countries",
+       "to": "southward to Panama and Cuba"
+      },
+      "why": "limits (“north to”, “from … southward to”) and a line of latitude: the book says how far the breeding range and the winter range reach; and no area of the map’s set is named “the fur countries”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "from the southern border of the United States",
+       "to": "the prairie country of the West"
+      },
+      "why": "limits (“from … to …”): the book says between which limits the bird breeds. Where it is most common the book tells by a kind of country, “the prairie country of the West”; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book gives it “the whole of North America”, and the map fills the whole continent for those words. Alaska, Panama and Cuba, which the book names as limits of its breeding and of its wintering, are not drawn apart for the book.",
+    "on": [
+     "nest1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-region-south",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "American south"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1893, which gives the bird the whole of North America. For sentences of Wikipedia’s, Canada is marked as a breeding land, and Mexico, Central America and the American South as winter lands. The rest of the United States stays “Lives”: neither its northernmost part, where a line below has the bird breeding, nor the parts where it may be found all year are marked apart. Nor is the book’s breeding range, which begins at the southern border of the United States.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rngb",
+     "rngb2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Canada and in the northernmost United States. In winter the breeders of Canada and of the northern Great Plains move south: to Central America, Mexico and the American South.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "It may be found all year in three parts of the U.S.: the Midwest, the mountain west and the states of the north Atlantic.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngb",
+      "say": "An 1893 book gives it the whole of North America. There it breeds north to Alaska and “the fur countries”, and winters from about latitude 40° N. southward to Panama and Cuba.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "rngb2",
+      "say": "The book has it breeding from the southern border of the United States northward, and most common in the prairie country of the West.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country, such as prairies and marshes. It breeds as well on moorland, in bogs and swamps, on farmland and in grasslands.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1893 book: as fall comes on, several families join and fly south, so that forty or fifty birds at one time, scattered over the bigger marshes, are no unusual sight.",
+      "on": [
+       "nest6"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large. There is evidence that its numbers are falling, though not, it is believed, by anything near 30% over three generations or ten years.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "During the 1970s and the 1980s, heavy use of pesticides made harrier numbers fall.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Farmers have long thought well of harriers, unlike many birds of prey: they eat mice that harm crops and animals that prey on quail eggs. They are sometimes named “good hawks”, being no danger to poultry.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "An 1893 book calls it one of the most beneficial hawks, and one of the most abundant; it wants the law to protect the bird.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1893 book tells how the male, while the young are being fed, often drops the food from high up as he passes near the nest. The female darts upward and catches it before it reaches the ground.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then it takes bigger prey, such as a rabbit or a grown duck. Harriers are known to have drowned such prey to overpower it.",
+      "on": [
+       "wp:Hunting_behavior/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Short-eared owls like the same prey and places as harriers. Now and then one of the two pesters the other until it lets go of its catch, and steals it. Most commonly the harrier is the thief.",
+      "on": [
+       "wp:Mortality_and_competition/p1/s8",
+       "wp:Mortality_and_competition/p1/s9",
+       "wp:Mortality_and_competition/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are the marsh hawk and the ring-tailed hawk.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Edwards, an English naturalist, pictured and described it in 1750, and called it a “Ring-tail’d Hawk”. His bird had been collected near Hudson Bay, in Canada.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Carl Linnaeus gave it the name Falco hudsonius in 1766. The word hudsonius comes from Hudson Bay; today the bird stands in the genus Circus.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "it names the Red List only for the rule by which a falling population is judged, and says the bird does not come near it; it states no status of the bird and no year. The first line of Conservation rests on it"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1893 book finds the eggs in Texas by the latter part of April, and in “the fur countries” not before the middle of June.",
+   "on": [
+    "nest3"
+   ],
+   "why": "Nesting has its four tiles; and the book’s wider words for where it breeds stand under the map. Texas is not marked apart as a breeding land: see the doubts"
+  },
+  {
+   "say": "The longest life known for one of these birds is 16 years plus 5 months, though a grown bird rarely gets past 8.",
+   "on": [
+    "wp:Mortality_and_competition/p1/s2",
+    "wp:Mortality_and_competition/p1/s3"
+   ],
+   "why": "a record by itself is no fun fact, and the article says that little is known of how long the bird lives"
+  },
+  {
+   "say": "Eggs and nestlings are taken by foxes, badgers, skunks, raccoons, dogs, owls, crows and ravens; young that have left the nest fall above all to great horned owls.",
+   "on": [
+    "wp:Mortality_and_competition/p1/s5",
+    "wp:Mortality_and_competition/p1/s6"
+   ],
+   "why": "a list; Conservation keeps to what people did"
+  },
+  {
+   "say": "It has been seen to hunt bats where there are bats to be had.",
+   "on": [
+    "wp:Hunting_behavior/p1/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "When it is time to mate, the female gives a loud scream, at which the male mates with her or brings food.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "left out for length; the line on the voice keeps to the notes both sexes give"
+  },
+  {
+   "say": "Once the chicks hatch the male helps to feed them, but usually stays with them no longer than some 5 minutes at a time; mostly he hands the food to the female.",
+   "on": [
+    "wp:Behaviour/p2/s9",
+    "wp:Behaviour/p2/s10"
+   ],
+   "why": "the first fun fact tells the handing over of food as the 1893 book saw it, in the air"
+  },
+  {
+   "say": "An 1893 book: when hard pressed it is said to eat offal and carrion, and in spring and fall it sometimes takes the dead and wounded water fowl that gunners leave.",
+   "on": [
+    "food8"
+   ],
+   "why": "hearsay in the book itself (“it is said”), and Food has its four tiles"
+  },
+  {
+   "say": "An 1893 book finds its flight less elegant than that of some other hawks, but well sustained and often long kept up; when the bird beats back and forth over the meadows for food, the flight is easy, regular and not rapid, much like that of some herons.",
+   "on": [
+    "habits1",
+    "food3"
+   ],
+   "why": "the lead already tells the low flight from the article and quotes the book on the drop; a third line on the flight made the lead too long"
+  },
+  {
+   "say": "It was once held to be one species with the hen harrier; its male is a darker grey than that bird’s, its female darker too and more rufous.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "a comparison with a bird the page does not show, and “species” would need explaining"
+  },
+  {
+   "say": "The cinereous harrier, a South American bird, is its nearest kin.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "it names a land of another bird, which the map would then have to speak of"
+  },
+  {
+   "say": "The name Circus goes back to a Greek word, kirkos, for a bird of prey that flies in circles.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "Its names keeps to the English names and to Hudson Bay"
+  },
+  {
+   "say": "The article also measures the folded wing (32.8 to 40.6 cm), the tail (19.3 to 25.8 cm) and the tarsus; the 1893 book has the wing at 12.90 to 16.00 inches and the tail at 8.80 to 10.50.",
+   "on": [
+    "wp:Description/p1/s4",
+    "number2",
+    "number3"
+   ],
+   "why": "measures of parts that need explaining; the page keeps to the length and the spread wings. The book’s wing, turned into centimetres, is the article’s to the millimetre"
+  },
+  {
+   "say": "An 1893 book calls it probably the most active and determined foe of meadow mice and ground squirrels.",
+   "on": [
+    "habitat8"
+   ],
+   "why": "the book’s praise stands in Conservation already, and its ground squirrels under Food"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The old name: Fisher’s book of 1893 heads the account “Marsh Hawk”; the page says so once, under the book’s words in the lead. The article gives marsh hawk as another name of today’s bird.",
+  "Whose habits: several sentences of the article’s part on hunting, and those on farmers and on owls, speak of harriers, or of northern or hen harriers, and not of this bird by name. The lines that rest on them say “harriers” as the sentences do.",
+  "Length: Wikipedia has 41–52 cm, the 1893 book 19.50 to 24.00 inches (49.5–61.0 cm), which overlaps Wikipedia’s span only at its upper end. Wikipedia’s stands on the ruler of the lead; the book’s stands in a line of Size and look, in its own inches and turned into centimetres with “about”. Neither is corrected.",
+  "Wingspan: Wikipedia has 97–122 cm; the book’s “extent” of 40.00 to 45.00 inches (101.6–114.3 cm) lies inside it. The line says “across the spread wings” for the book’s “extent” and names the book’s word. The game card prints 109 cm (not shown).",
+  "The book’s measures are not shown as figures. A first form set them on a ruler beside the article’s (statements of the kind “number”), and the second readers passed it; but the checker’s test of a book’s figure ended in an error on them: the data file writes each span with the word “to” between its two ends, and the test splits a span only at a dash. The data file and the checker are not a writer’s to change (one line is written into the requests), so the measures stand in a line, in the book’s own inches.",
+  "The clutch: the article has four to eight, with 2 to 10 as the exception; the 1893 book usually four to six, and as many as eight. The article’s words stand as the figure (they are no plain span), the book’s under them.",
+  "Days on the eggs: the article has 31 to 32 days, the book “nearly four weeks”, said of most hawks alike. Both are shown.",
+  "The nest: the article has it of sticks, lined with grass and leaves; the book chiefly of dry grass, with a few dead sticks and a sparse lining of feathers. Both are told, the book’s as the book’s.",
+  "Who sits: the article has the eggs sat on mostly by the female while the male hunts; the book has the male help with the sitting. Both are told in one line.",
+  "The voice: in its part on the look of the bird the article calls it mostly silent; in its part on hunting it says the bird tends to be very vocal over its hunting ground. The page states neither and gives only the notes.",
+  "The article gives the size of a male’s territory as lengths in km with square miles in brackets after them: the unit is plainly garbled, and no figure of it is used.",
+  "The map, the book: “inhabits the whole of North America” names the continent, so the continent is filled as the set has it (rule of names), which takes in Greenland, Central America and the Caribbean. A first wording of the line under the legend said so; its reader doubted it, since the grounds given with that line do not list what the continent holds, and the line now says only that the whole continent is filled. The rulings of 7 Dec 2026 fill Canada and the United States for a region of North America named as a whole (“Eastern N. Am.”, “Temperate N. Am.”); the book’s words here are the continent itself and no region of it, so the guide’s rule was followed. This is put as a question in the hand-back.",
+  "The map, the book’s limits: Alaska (“north to”), Panama and Cuba (“southward to”) are ends of the range and no fills of their own; all three lie inside the continent’s fill. “The fur countries” and “the prairie country of the West” are no areas of the set. The United States in “from the southern border of the United States to the northern limits of its range” is a limit of the breeding range, not drawn as a breeding land.",
+  "The map, Texas: the book has eggs found in Texas by late April (nest3), which by the rule of names could fill Texas as “Breeds”. It is not filled and the passage is not shown: one state marked as breeding in the far south, with the article’s breeding range in Canada and the far north of the United States, would mislead more than it tells. The book’s own summary (breeding from the southern border northward) stands in a line under the map, and the line under the map says that this is not marked.",
+  "The map, Wikipedia’s places: Canada is “Breeds” (named outright); the area “South (United States of America)” is “Winters” for the words “American south”, Mexico and the seven lands of Central America are “Winters”, all for one sentence on where the breeders go in winter. The set’s subregion “Central America” holds Mexico too, so the seven lands are listed by themselves, as on an earlier page.",
+  "The map, the United States: sentences name its northernmost part for breeding and its south for the winter, and three parts where the bird might stay the whole year (a hedge: not filled). The set has no area for the northernmost part; by the ruling of 7 Dec 2026 on a part the set does not have, the land may be filled whole by the clause “part” or the part left unfilled with a word under the map. The second was chosen: the land keeps the book’s “Lives”, its South is marked for the winter, and the line under the map says which part is not marked.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Its other sentence on the Red List gives the reason (a large range; a fall in numbers that does not come near the rule’s 30%), and the first line of Conservation tells that.",
+  "Then and now: the book of 1893 calls the bird one of the most abundant hawks; the article has evidence of a fall in numbers and blames pesticides for a fall during the 1970s and the 1980s. Both stand in Conservation, each as its source’s.",
+  "Food pictures: “small mammals” under the rat and “amphibians” under the frog were read before as stand-ins; “rabbits” under the rabbit was read for another bird’s page and is a new pair here. Ground squirrels, a main food in both sources, have no picture: the build’s squirrel has not been read against any word, so they are said in two lines.",
+  "Wikidata: the item’s only other statement the tool knows is the range map image, which has no source and is a file of someone else’s; it is not used."
+ ]
+}

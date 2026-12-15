@@ -44,7 +44,7 @@
     {
      "line": {
       "id": "lead3",
-      "say": "Females are brownish grey and show slight hints of that shine. Their eyes are dark brown; a male’s are bright yellow.",
+      "say": "Females are brownish grey and show slight hints of that shine. A female has dark brown eyes; a male’s are bright yellow.",
       "on": [
        "wp:Description/p1/s3",
        "wp:Description/p1/s4"

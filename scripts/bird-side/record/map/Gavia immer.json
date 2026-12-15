@@ -1,0 +1,94 @@
+{
+ "bird": "Gavia immer",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "in winter, on all the water-courses of the United States",
+   "fact": "map1"
+  },
+  {
+   "area": "US-ME",
+   "kind": "breeds",
+   "words": "those which breed in the State of Maine",
+   "fact": "map2"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "It is found equally in Europe",
+   "fact": "map3"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRL",
+   "kind": "breeds",
+   "words": "Greenland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "Iceland, in Svalbard, in Jan Mayen",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NSV",
+   "kind": "breeds",
+   "words": "Iceland, in Svalbard, in Jan Mayen",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NJM",
+   "kind": "breeds",
+   "words": "Iceland, in Svalbard, in Jan Mayen",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GBR",
+   "kind": "winters",
+   "words": "United Kingdom",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Maryland to Maine",
+   "why": "a limit (“from … to”): the two ends of where the book has it breeding in the United States",
+   "fact": "nd1"
+  },
+  {
+   "words": "along the whole of our Atlantic coast, from Maine to the extremity of Florida, and from thence to the mouths of the Mississippi, and the shores of Texas, about Galveston Island",
+   "why": "a coast, traced by its ends (“from … to”, “from thence to”); the shores of Texas, the last of them, are named for one district",
+   "fact": "nd2"
+  },
+  {
+   "words": "In the Fur Countries it is plentiful",
+   "why": "a name for a region; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the northern parts of Asia",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

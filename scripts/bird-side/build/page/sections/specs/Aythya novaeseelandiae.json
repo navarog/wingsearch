@@ -1,0 +1,754 @@
+{
+ "bird": "Aythya novaeseelandiae",
+ "slug": "new-zealand-scaup",
+ "name": "New Zealand Scaup",
+ "sources": {
+  "wikipedia": "New_Zealand_scaup",
+  "wikidata": "Q646096"
+ },
+ "why": [
+  "The lead is the dive: both sources are at their best on it. The article gives how deep the bird goes and how long it stays down; the 1888 book calls it a very expert diver and a feeble flier. How long a dive takes stands in a line, since the build has no unit for seconds.",
+  "The book names no land of the map’s set, so the map rests on one sentence of the article and shows the two main islands. Where the sources give numbers they are drawn: the weights of the two sexes on one ruler, and a female against one of her eggs, which the book calls rather large for such a bird. The book’s two best stories (wet duck-weed over the eggs, the eel-fishers’ fires) are fun facts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The little diver",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small, dark duck dives for its food. It spends a lot of time under water, where it can also cover a good distance.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Feeding/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It dives at least this deep",
+       "stat": {
+        "id": "depth",
+        "fig": "3",
+        "unit": "m",
+        "as": "at least 3 metres",
+        "on": [
+         "wp:Feeding/p1/s3"
+        ]
+       },
+       "whose": "Probably it goes much deeper."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A dive mostly takes 15 to 20 seconds, though some run past a minute.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1888 book calls it “a very expert diver” that usually trusts to its diving to escape when it is chased.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Its flight, says the book, is very feeble: it takes wing unwillingly and never rises high, generally just skimming the surface.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40",
+        "unit": "cm",
+        "as": "around 40 centimetres",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1888 book, total length of an adult male:",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "695",
+         "unit": "g",
+         "as": "around 695 grams",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "610",
+         "unit": "g",
+         "as": "around 610 grams",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The males are the heavier birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is dark black-brown, with a dark greenish head and a yellow eye that stands out. The female is a duller chocolate brown, brown-eyed, and has a white patch on her face in the breeding season.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Both have a grey bill, and both show a white bar on the wing when they fly.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "meas",
+      "quote": "size2",
+      "from": "Total length 17 inches",
+      "to": "extent of wings 26"
+     },
+     "more": {
+      "id": "measb",
+      "say": "An 1888 book’s measures of an adult male, the second with wings spread. It gives him bright yellow eyes, a bluish black bill and dark brown feet.",
+      "on": [
+       "size2",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on deep lakes and ponds of fresh water, both natural ones and ones that people have made.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Lately it has also taken to oxidation ponds and hydroelectric lakes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1888 book found it on most rivers and lagoons, seldom on creeks in the bush, and never on the open sea-shore.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Under water it looks for insects, mussels, water snails, small fish and water plants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Sometimes it is seen beside Australian coots. The thought is that the coots stir up food while they search for shrimps, and that the scaup makes use of it.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–8",
+        "unit": "eggs",
+        "as": "typical range is 6–8 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1888 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size5",
+         "from": "from five to seven, or even more",
+         "to": "from five to seven, or even more"
+        }
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "around 30 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days until the young are fledged",
+       "stat": {
+        "id": "fledge",
+        "fig": "75",
+        "unit": "days",
+        "as": "around 75 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in thick cover near water. The nest, a bowl of sedges, grass and plants like them, has a lining of down.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "By September scaups typically leave the winter flocks, and males turn territorial. Where good places to breed are scarce, they sometimes nest in loose colonies.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy white, about 65 mm by 45 mm. A clutch can hold from 2 to 15; one of 12 or more was probably laid by more than one female.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1888 book calls the eggs rather large for such a bird, and of a rich dark cream colour.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "w-f",
+        "label": "A female’s weight"
+       },
+       {
+        "label": "One egg’s weight",
+        "other": true,
+        "stat": {
+         "id": "egg-w",
+         "fig": "71",
+         "unit": "g",
+         "as": "around 71 grams",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In autumn and winter one usually sees scaups in flocks. The big ones turn up where scaups traditionally moult and winter, for example on the Ashburton Lakes, Lake Taupō and Lake Rotorua.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Flocks seen at long-used places for moulting and wintering",
+       "stat": {
+        "id": "flock",
+        "fig": "200",
+        "unit": "birds",
+        "as": "over 200 birds",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s1"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "play",
+      "say": "An 1888 book found it interesting to watch a flock at play: the birds stand up on their feet and flap their wings, splash as they chase one another, and swim under the surface.",
+      "on": [
+       "size4"
+      ]
+     },
+     "more": {
+      "id": "voice",
+      "say": "Males whistle on a high pitch and females quack. The book heard a soft hissing note from the players and, now and then, a feeble quacking.",
+      "on": [
+       "wp:Description/p4/s1",
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tame",
+      "say": "The 1888 book calls it a fearless bird by nature, one that becomes very tame on waters where it is protected.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "NZ-region-north-island",
+      "NZ-region-south-island"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "North and South Island"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Both islands are filled whole: the sentence has the bird throughout them.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled for one sentence of Wikipedia’s, which has the bird throughout the North Island and the South Island. New Zealand as a whole is not filled: only these two islands are, each of them whole. Northland, the upper Waikato, Hawke’s Bay, the West Coast and North Canterbury, five of the places where a line below puts most scaups, have no fill of their own: they lie inside the filled islands.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but New Zealand.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1888 book found it “freely distributed over the country”.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found throughout the North Island and the South Island, but patchily. Most scaups live where the habitat suits them in the Southern Alps, North Canterbury, the West Coast, Hawke’s Bay, Taupō, Rotorua, the upper Waikato and Northland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It does not migrate, unlike the other members of its genus. But if lakes in the high country freeze in winter, it moves from them to open water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From the late 1800s into the early 1900s its numbers fell: its habitat was destroyed, predators were brought in, and ducks were hunted.",
+      "on": [
+       "wp:Threats_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Partial protection came in 1921 and full protection in 1934; after that the scaups started to recover.",
+      "on": [
+       "wp:Threats_and_conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "New places to breed and feed, and the control of predators, have let the numbers rise, especially in Christchurch, an area scaups have recolonised.",
+      "on": [
+       "wp:Threats_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The last assessment of its numbers dates from the 1990s: an estimate of around 20,000. They have most likely grown since.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1888 book tells of a man who watched a sitting duck: when she left her nest, she used to hide the eggs under duck-weed taken dripping wet from the lake.",
+      "on": [
+       "nest4",
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "He saw it several times. When he looked at the eggs afterwards they were quite wet, yet perfectly warm.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1888 book calls this duck half a night bird, and inquisitive: when eel-fishing parties light their fires on the banks of a stream, it swims close up, full of curiosity about what is going on.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Once the ducklings hatch, their mother broods them on the nest, 24 hours at most, and then leads them to water. They can dive for their food straight away.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Now and then several mothers and their ducklings form one raft, which can hold up to 50 birds.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the black teal. Pāpango is one of its several names in Māori.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book lists the names Papango, Tetepango, Matapouri, Titiporangi and Raipo, and gives “Black Teal” and “Widgeon” as the colonists’ names.",
+      "on": [
+       "native1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1888 book calls it Fuligula novæ zealandiæ, the New-Zealand Scaup. Today it is placed in the genus Aythya, with 11 other species.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1789 and named it Anas novaeseelandiae. He kept every duck, goose and swan in the genus Anas.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Georg Forster went on the second of James Cook’s voyages to the Pacific Ocean. In Dusky Sound, a fiord in New Zealand’s south-west corner, he drew a male of this duck in April 1773.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "That picture is the holotype of the species. London’s Natural History Museum holds it now.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Scaups weigh around 650 grams.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the opening’s round figure for both sexes; the page shows the two figures of the description, one a sex, on a ruler"
+  },
+  {
+   "say": "Its legs are black and its feet webbed, for swimming.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the look has its lines; the 1888 book’s dark brown feet stand there, and two colours for one pair of feet would need a line of their own"
+  },
+  {
+   "say": "Ducklings start out in down of white and pale brown; a young bird looks like the female, but has no white where the bill begins.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "Size and look has four tiles; the grown birds come first"
+  },
+  {
+   "say": "The eggs follow one another at 1.2 to 1.4 days.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "a fine figure for a child of ten; the days on the eggs from the same sentence are shown"
+  },
+  {
+   "say": "How long a scaup lives, when it first breeds and how many fledged young survive is not known: few have been banded.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "a gap in what is known, not a fact about the bird; left out for length"
+  },
+  {
+   "say": "Gmelin went by John Latham’s account of 1785; Latham had been given Georg Forster’s water-colour of the bird by Joseph Banks.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "four names in one line; Its names keeps the describer and the painter"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Flocks of that size have also been seen on Lake Tūtira and on the sewage ponds at Bromley.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "the line names three of the five places; five would run along the article’s list"
+  },
+  {
+   "say": "Wikidata gives a mass of 63 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "a hatchling’s weight by its mark, and the item does not say hatchling; beside the egg of about 71 g it would ask for an explanation no source in hand gives"
+  },
+  {
+   "say": "An 1888 book gives the egg as 2·5 inches long by 1·75 broad.",
+   "on": [
+    "size5"
+   ],
+   "why": "it agrees with the article’s 65 mm by 45 mm, which stands in the line on the eggs"
+  },
+  {
+   "say": "Predators can take adults and ducklings at nesting time and while the young are reared, which may mean that few young are raised.",
+   "on": [
+    "wp:Threats_and_conservation/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the fall, the protection and the count"
+  },
+  {
+   "say": "The name Aythya comes from an Ancient Greek word that may have meant a duck living on the sea.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "the page ran long, and the sentence itself is unsure of what the word meant"
+  },
+  {
+   "say": "An 1888 book: large flocks in winter, mixing freely with the Grey Duck and other species; at other times mostly pairs, or parties of four or five.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the line above it has the flocks from the article, and this one says them again for 1888"
+  },
+  {
+   "say": "The book says this small duck has all the habits of a true Scaup, though people generally call it by other names.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the book’s two names for the bird stand in the line above"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives around 40 cm; the 1888 book’s adult male is 17 inches, 43.2 cm. Wikipedia’s stands on the face (the newer source wins a figure of the living bird), the book’s right under it.",
+  "The weight: the article’s opening gives around 650 g for the bird, its description around 695 g for males and 610 g for females. The page shows the two of the description; the opening’s figure is among the candidates.",
+  "The wingspan: the article gives none. Wikidata’s 60 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; the card prints 60. The book’s “extent of wings 26” is shown in the book’s own words; its unit, inches, stands only with the first measure of the row (26 inches would be about 66 cm; the page does not reckon it).",
+  "Bill and feet: the article has a grey bill in both sexes and black legs; the 1888 book gives the adult male a bluish black bill and dark brown feet. Both bills are on the page, each with its source; of the legs only the book’s feet.",
+  "The clutch: the article’s typical 6–8 (it can be 2–15; the opening says around 7); the 1888 book “from five to seven, or even more”. Both are shown. Wikidata’s “litter size” is 5.7, no whole number, and is not shown.",
+  "The eggs’ colour: creamy white in the article, “a rich dark cream-colour” in the book. Both are told. The size agrees (the book’s 2·5 by 1·75 inches are 63.5 by 44.5 mm).",
+  "Days on the eggs: Wikipedia’s around 30 days is shown. Wikidata’s 29 days cites the Handbook of the Birds of the World and is not shown.",
+  "The flight: the 1888 book calls it very feeble; the article says nothing of how well the bird flies, only that a white wing bar shows in flight. The book’s words stand as the book’s.",
+  "“In autumn and winter”: the article’s sentence on the flocks is garbled at this point (it runs the two seasons together with an “in”). The page reads it as both seasons and cites beside it the sentence that calls them wintering flocks.",
+  "The watcher of the nest: the proved passages say only “He”; who he was stands higher on the book’s page and is not among them. The page says “a man”.",
+  "The names in the book: the passage lists five names without saying whose they are, and then the colonists’ two. The page calls only pāpango a Māori name, on the article’s word, and gives the book’s row as names.",
+  "The map: the book says only that the bird is spread over the country; that names no area of the map’s set, so the map rests on the article alone. One place: the North Island and the South Island as “Lives”, for the sentence that has the bird throughout both (clause “named”). New Zealand whole is not filled (GUIDE3: where a sentence names parts, the parts are filled), so the Chatham Islands and the outlying islands stay plain. Northland, Waikato, Hawke’s Bay, West Coast and Canterbury, which another sentence names (two of them by a part) as where most scaups are, get no fill of their own: they lie inside the islands, the map has no kind for “most are here”, and a second “Lives” would change nothing on the map. Read strictly, the ruling on parts could be taken to fill these five alone and leave the rest of both islands plain; the page does not, because the sentence’s own word for the islands is “throughout”. Left to the builder as a decision.",
+  "Not places of the map: Rotorua, Taupō, Christchurch, Dusky Sound, the lakes and ponds of the flocks (no areas of the set); the Southern Alps (mountains).",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names no Red List status. Its sentences on the years of protection (1921, 1934) speak of protection, not of a listing, and stand as lines.",
+  "The last count: around 20,000 in the 1990s, by the article; the sentence names no unit word after the number, so it stands in a line and not as a figure.",
+  "Seconds: the build has no unit “seconds”, so the 15 to 20 seconds of a dive stand in a line. A request is written.",
+  "The holotype: the page says the word without explaining it; the sentence gives no explanation, and one of the page’s own would have no source.",
+  "Not used from Wikidata: the range map image (no source; a page reads nothing from a map of someone else’s) and the mass marked “birth weight”.",
+  "Food pictures: none. The build holds no picture of a water plant, a fish, a snail or a mussel; a beetle alone, for the insects that the sentence names last, would mislead by its weight. The food is told in lines.",
+  "Length: 55 statements and about 1,210 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 110 of them, the status with its fixed lines about 45. Four lines were moved to the candidates for it (the predators at nesting time, the meaning of Aythya, the 1888 book’s flocks, the book on the habits of a true Scaup); the next to go would be the book’s line on how tame the bird becomes."
+ ],
+ "status_read": []
+}
