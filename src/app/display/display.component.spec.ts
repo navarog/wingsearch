@@ -15,7 +15,7 @@ import { WORDS } from '../words.directive'
 import { changeLanguage, resetLanguage, scroll } from '../store/app.actions'
 import { ListPlaceService } from '../list-place'
 import { SearchComponent } from '../search/search.component'
-import { initialState } from '../store/app.reducer'
+import { appReducer, initialState } from '../store/app.reducer'
 import { AppState, BirdCard, BonusCard, RulingCard } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
 import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
@@ -832,6 +832,10 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
     .filter(action => action.type === scroll().type && action.across === cards)
   const languages = () => dispatch.calls.allArgs().map(([action]) => action)
     .filter(action => action.type === changeLanguage.type || action.type === resetLanguage.type)
+  /** Rulings as the list shows them among its cards: they span the list and stand before the cards. */
+  const rulings = (many: number) => Array.from({ length: many }, (_, at) => (
+    { CardType: 'Ruling', id: `2020010${at}`, name: 'Action', text: 'A ruling.', source: 'European Expansion', cards: [] }
+  )) as unknown as RulingCard[]
   /** The store shows these cards of the list, and the page is drawn. */
   const show = (shown: number, app: Partial<AppState> = {}) => {
     store.setState({ app: { ...initialState, displayedCards: all.slice(0, shown), displayedCardsHidden: all.slice(shown), ...app } })
@@ -901,13 +905,12 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
       expect(places.now().y).toBe(777)
     })
 
-    it('by its cards and not its rulings', () => {
-      const ruling = { CardType: 'Ruling', id: '20200101', name: 'Action', text: 'A ruling.', source: 'European Expansion', cards: [] }
+    it('by everything it has drawn: its cards, and the rulings that stand before them', () => {
       drawn()
-      store.setState({ app: { ...initialState, displayedCards: [ruling, ...all.slice(0, 20)], displayedCardsHidden: all.slice(20) } })
+      store.setState({ app: { ...initialState, displayedCards: [...rulings(3), ...all.slice(0, 20)], displayedCardsHidden: all.slice(20) } })
       fixture.detectChanges()
 
-      expect(places.now().cards).toBe(20)
+      expect(places.now().cards).toBe(23)
     })
   })
 
@@ -929,6 +932,74 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
       show(40)
 
       expect(scrolled).not.toHaveBeenCalled()
+    })
+
+    it('brings the page there when the page has become long enough, once', () => {
+      const long = spyOnProperty(document.documentElement, 'scrollHeight').and.returnValue(window.innerHeight + 100)
+      drawn(BACK)
+      show(40)
+      expect(scrolled).withContext('the page is too short to stand 900px down').not.toHaveBeenCalled()
+
+      long.and.returnValue(window.innerHeight + 5000)
+      show(40)
+      expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+      show(40)
+      expect(scrolled.calls.count()).withContext('and not at the pass after it').toBe(1)
+    })
+
+    it('brings the page there once, and not at a later pass: what scrolls the page with no wheel, touch, pointer or key is the visitor\'s', () => {
+      drawn(BACK)
+      show(40)
+      expect(scrolled).toHaveBeenCalledWith(0, 900)
+      scrolled.calls.reset()
+
+      // The page stands elsewhere, and the list is drawn again: with what it had, and with the next cards it takes there.
+      spyOnProperty(window, 'scrollY').and.returnValue(2400)
+      show(40)
+      show(58)
+      show(58)
+
+      expect(scrolled).withContext('the list is as whole as it was: the page stays where it was scrolled to').not.toHaveBeenCalled()
+      expect(scrolls()).withContext('and nothing more was asked for').toEqual([jasmine.objectContaining({ across: 40, rowOnly: true })])
+    })
+
+    it('with its rulings among the cards, takes whole pages while no card is drawn, and then exactly what it lacks', () => {
+      // 57 rulings stand before the cards, and 57 rulings and 40 cards were drawn when the list was left.
+      const list = [...rulings(57), ...all]
+      let app: AppState = { ...initialState, displayedCards: list.slice(0, 18), displayedCardsHidden: list.slice(18) }
+      store.setState({ app })
+      places.comesBack({ ...BACK, cards: 97 })
+      // The store's own rule for a scroll: the list gets what it asks for.
+      dispatch = spyOn(store, 'dispatch').and.callFake((action => {
+        app = appReducer(app, action)
+        store.setState({ app })
+      }) as typeof store.dispatch)
+      fixture = TestBed.createComponent(DisplayComponent)
+      fixture.detectChanges()
+      TestBed.inject(ApplicationRef).tick()
+
+      const drawnNow = app.displayedCards as { CardType: string }[]
+      expect(drawnNow.filter(card => card.CardType === 'Ruling').length).withContext('rulings drawn').toBe(57)
+      expect(drawnNow.filter(card => card.CardType !== 'Ruling').length).withContext('cards drawn').toBe(40)
+      const asked = dispatch.calls.allArgs().map(([action]) => action).filter(action => action.type === scroll().type)
+      expect(asked.filter(action => !action.rowOnly)).withContext('whole pages, while nothing but rulings is drawn')
+        .toEqual([scroll(), scroll(), scroll()])
+      expect(asked.filter(action => action.rowOnly && action.across === 40).length).withContext('what the list lacks, by its cards').toBeGreaterThan(0)
+      expect(scrolled).toHaveBeenCalledWith(0, 900)
+    })
+
+    it('left among its rulings, with no card drawn, takes the pages of rulings it had', () => {
+      const list = [...rulings(57), ...all]
+      drawn({ ...BACK, cards: 54 }, { displayedCards: list.slice(0, 18), displayedCardsHidden: list.slice(18) })
+      const pages = () => dispatch.calls.allArgs().map(([action]) => action).filter(action => action.type === scroll().type && !action.rowOnly)
+      expect(pages()).toEqual([scroll()])
+      expect(scrolled).not.toHaveBeenCalled()
+
+      show(0, { displayedCards: list.slice(0, 36), displayedCardsHidden: list.slice(36) })
+      expect(pages()).toEqual([scroll(), scroll()])
+      show(0, { displayedCards: list.slice(0, 54), displayedCardsHidden: list.slice(54) })
+      expect(pages().length).withContext('the rulings are there: nothing more is asked for').toBe(2)
+      expect(scrolled).toHaveBeenCalledWith(0, 900)
     })
 
     it('leaves a list that was left at its top with its first cards as it is drawn', () => {

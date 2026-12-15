@@ -1,8 +1,9 @@
 import { Injectable } from '@angular/core'
 
 /**
- * Where the list stands: how far down the page, how many cards it has drawn, and whether the
- * filters are shown.
+ * Where the list stands: how far down the page, how much of it is drawn (`cards`: its cards, and
+ * the rulings that stand before them where the list shows its rulings), and whether the filters
+ * are shown.
  */
 export interface ListPlace { y: number, cards: number, filters: boolean }
 
