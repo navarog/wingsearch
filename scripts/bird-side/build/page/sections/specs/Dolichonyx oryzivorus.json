@@ -332,7 +332,7 @@
   },
   {
    "part": "behaviour",
-   "title": "A long journey",
+   "title": "Journey and calls",
    "tiles": [
     {
      "figs": [
@@ -384,7 +384,7 @@
     {
      "line": {
       "id": "beh3",
-      "say": "Besides the songs, nine call notes are on record. Several belong to the female alone, among them a whining call that solicits and a “quipt” call of defence.",
+      "say": "Besides the songs, nine call notes are on record. Several belong to the female alone, among them a whining call that solicits and a call of defence.",
       "on": [
        "wp:Calls/p3/s1"
       ]
