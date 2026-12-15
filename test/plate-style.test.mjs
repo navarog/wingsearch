@@ -583,11 +583,12 @@ test('the plates from books the notes say have had their scene taken away are th
     const [guide, notes] = [read('scripts/plates/README.md'), read('CLAUDE.md')]
     assert.deepEqual(fromBooksProblems(guide, notes), [])
     const said = guide.replace(/\s+/g, ' ').match(/([A-Z][a-z-]+|\d+) plates from books had their scene taken away the same way: /)
-    const named = SMALL.indexOf(said[1].toLowerCase())
+    // the number that the sentence's word names, as inWords() writes one: twenty and more are no words of SMALL
+    const named = Array.from({ length: 100 }, (_, n) => inWords(n)).indexOf(said[1].toLowerCase())
     assert.ok(named >= 10, 'the sentence names ten plates or more, by a word')
     // And the rule can fail: with the number one short, as it once stood, in either text; with a name less in one
     // text; and with a plate that is no plate from a book.
-    const fewer = SMALL[named - 1]
+    const fewer = inWords(named - 1)
     const Fewer = fewer[0].toUpperCase() + fewer.slice(1)
     const short = text => text.replace(/\s+/g, ' ').replace(`${said[1]} plates from books had their scene`, `${Fewer} plates from books had their scene`)
         .replace(`So have ${said[1].toLowerCase()} plates from books,`, `So have ${fewer} plates from books,`)

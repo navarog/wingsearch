@@ -1356,3 +1356,4 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	species	https://species.wikimedia.org/wiki/Rollandia_microptera	2026-12-11T23:20:37Z	82621	fdd9c5f57547ca2bb698c2a724b09bb0f5ff4891ca1cdfb8a71cca665091b9f9
 620	page	https://commons.wikimedia.org/wiki/File:Avium_Species_Novae_(8423953152).jpg	2026-12-11T20:22:35Z	155331	2e834e9252d4374becd92368b2ef64942e2e13426883f4f5175bbe6c7e5747b3
 620	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Avium_Species_Novae_%288423953152%29.jpg/960px-Avium_Species_Novae_%288423953152%29.jpg	2026-12-04T17:38:13Z	206976	ce78fe27319cce878919a6cd3819f228748e911421aa087d8aeebc7bb39ed176
+602	rendition	https://ia903106.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr05audu&itemPath=%2F10%2Fitems%2Fbirdsofamericafr05audu&server=ia903106.us.archive.org&page=n279_w960.jpg	2026-12-05T18:09:37Z	336655	7ab6c585b2d917bf89eea680d1c3102444732b2fd4cd982884d7e39faec3a2b4
