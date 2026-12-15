@@ -2802,6 +2802,10 @@ form, where the credit names a person in full and the years are those of a perso
 Wikimedia Commons that lists the lettered form as another name: the credit says whom the plate
 letters and as what, where the years are from, and that no page of the plate's book says that
 the two are one person (`maker-years-by-name`).
+*A print that letters who put it on stone or engraved it, and nobody as having drawn it.* The
+credit names the lettered one and says that who drew the picture is not said; where words
+quoted with the note say that the print was coloured, it says that who coloured it is not said
+either (`drawer-not-lettered`).
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2843,6 +2847,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-from-other-file` | a file of Wikimedia Commons whose own page names no artist; the line under the picture where such a print names who drew it could be read in neither of two readings; and the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons | what each of two readers made of the line, with what could not be read in square brackets and no letter outside them; the words of the file's own page for its author, where it has such a field; and the other page's words for its author, which hold the credit's maker and the year of death the ground counts, and for its source, each with its field | "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 | `name-tie-book-list` | a leaf of a book letters a name that is no name of the card; the plate's account in its own book gives the bird an earlier name; and the page of Wikispecies for the card's scientific name lists that earlier name, letter for letter, capitals aside | the lettered name, as two readings give it alike; the earlier name; words of a text of the plate's own book, as a machine read them, that hold the lettered name (the heading of the plate's account) and that hold the earlier name; and words of that page of Wikispecies that hold the earlier name | "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name." |
 | `maker-years-by-name` | a leaf of a book, on a ground that rests on its makers, letters its maker in a short form; the credit names a person in full; and the year of death the ground counts is that of one person's page at Wikimedia Commons, which lists the lettered form as another name | the print's line as each of two readers read it, alike but for a space; the lettered name; what the line's word says that one did; the heading of the person's page, with the credit's name and the year of death; and that page's other names, which hold the lettered name | "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person." |
+| `drawer-not-lettered` | the print letters who put it on stone or engraved it, in a line that two readings give alike but for a space, and no line of it has a word for drawing or painting; the credit names the lettered one | the print's line as each of two readers read it; what the line's word says that one did (lithographer or engraver); and, where there are any, words of the plate's own page or record or of its own book, which may say that the print was coloured | "The plate letters its {did} and nobody as having drawn it; who drew the picture is not said."; where quoted words say that the print was coloured: "The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3859,6 +3864,33 @@ names. More may be quoted of the person's page, of the record of the plate's own
 text of that book, for what speaks for and against; none of it is in the sentence. The test of
 the fetch table holds the person's page to being a `person` row. What the import does not hold:
 that the lettered one is the person of the page, which is what the sentence says is not known.
+**`drawer-not-lettered`: a print that letters who put it on stone or engraved it, and nobody as
+having drawn it** (answered on 14 December 2026). The ground of such a plate counts the one maker
+the print letters, as the pack does for a plate that prints its makers, and the credit names
+that one. Who drew the picture is then not said, and the credit says so:
+
+```json
+"read": { "artist": [{ "on": "plate", "words": "<the print's line>" }] },
+"notes": [{ "kind": "drawer-not-lettered",
+            "readings": ["<the line as the first reader read it>", "<the same, of the second: alike but for a space>"],
+            "did": "<lithographer or engraver, by the line's word>",
+            "quotes": [{ "field": "description", "words": "<words of the plate's own record, where they say that the plates are coloured>" }] }]
+```
+
+The credit says: "The plate letters its lithographer and nobody as having drawn it; who drew the picture is not said." Where words quoted with the note
+say that the print was coloured, it says: "The plate letters its lithographer and nobody as having drawn it; who drew the picture and who coloured the print is not said."
+It says that only where a quoted word bears it. The import refuses the note where the two
+readings differ in a letter; where a reading, or a line of the print that the record quotes for
+its artist, holds a word for drawing or painting (del., delin., pinx., ad viv.): the print then
+letters who drew the picture; where the line's word says more than putting on stone or
+engraving; where the credit names another than the lettered one (that is the note
+`maker-lettered-not-named`); with words of another page than the plate's own page or record and
+its own book; and beside the notes for a print that letters no maker, whose maker's line was not
+read or was not read for certain, and for a maker whom the page of another file names. **The
+wrong change, named:** a sentence that says that the lettered one drew the picture, because the
+book's authors call that one their artist in the account of another plate. Such words may be
+quoted with the note, and are not in the sentence. What the import does not hold: that the
+print has no other line of a maker than the one quoted; that is for whoever reads the print.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

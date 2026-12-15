@@ -34,6 +34,7 @@ import {
   NOTE_MAKER_FROM_OTHER_FILE,
   NOTE_NAME_TIE_BOOK_LIST,
   NOTE_MAKER_YEARS_BY_NAME,
+  NOTE_DRAWER_NOT_LETTERED, NOTE_DRAWER_NOT_LETTERED_COLOURED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1280,6 +1281,44 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a print that letters who put it on stone or engraved it, and nobody as having drawn it (answered on 14 December 2026).
+      describe('a print that letters who put it on stone and nobody as having drawn it', () => {
+        const noteOfIt: PlateNote = { kind: 'drawer-not-lettered', did: 'lithographer' }
+        const told = 'The plate letters its lithographer and nobody as having drawn it; '
+          + 'who drew the picture is not said.'
+
+        it('says what the lettered one did and that who drew the picture is not said', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_DRAWER_NOT_LETTERED.match(/\{\w+\}/g)).toEqual(['{did}'])
+          // It does not say that the lettered one drew the picture, and nothing of colouring where no quoted word bears it.
+          expect(told).not.toMatch(/colou?red|also drew|who drew it/)
+        })
+
+        it('puts what that one did where a language\'s own sentence has its place', () => {
+          const german = 'Die Tafel nennt nur: {did}.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_DRAWER_NOT_LETTERED ? german : words))
+            .toEqual(['Die Tafel nennt nur: lithographer.'])
+        })
+
+        it('is the English sentence where a translation has lost the place', () => {
+          const lost = (words: string) => words === NOTE_DRAWER_NOT_LETTERED ? 'Die Tafel nennt niemanden.' : words
+          expect(groundFacts(noted(noteOfIt), lost)).toEqual([told])
+        })
+
+        it('says that who coloured the print is not said either, where the note says that the print was coloured', () => {
+          const coloured: PlateNote = { kind: 'drawer-not-lettered', did: 'engraver', coloured: true }
+          const toldSo = 'The plate letters its engraver and nobody as having drawn it; '
+            + 'who drew the picture and who coloured the print is not said.'
+          expect(groundFacts(noted(coloured), english)).toEqual([toldSo])
+          expect(NOTE_DRAWER_NOT_LETTERED_COLOURED.match(/\{\w+\}/g)).toEqual(['{did}'])
+          expect(groundFacts(noted({ kind: 'drawer-not-lettered', did: 'engraver', coloured: false }), english))
+            .toEqual(['The plate letters its engraver and nobody as having drawn it; who drew the picture is not said.'])
+          // The first wording's translation is not used for this one: each is a row of its own.
+          const first = (words: string) => words === NOTE_DRAWER_NOT_LETTERED ? 'Die Tafel nennt nur: {did}.' : words
+          expect(groundFacts(noted(coloured), first)).toEqual([toldSo])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1481,7 +1520,8 @@ describe('historical plates', () => {
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces',
           'maker-from-other-file',
           'name-tie-book-list',
-          'maker-years-by-name']
+          'maker-years-by-name',
+          'drawer-not-lettered']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

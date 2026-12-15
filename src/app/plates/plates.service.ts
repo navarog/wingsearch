@@ -121,6 +121,9 @@ export interface PlateLicence {
  * `maker-years-by-name` (answered on 14 December 2026) is for a print that letters its maker in a
  * short form, where the years in the credit are those of a person's page that lists that form as
  * another name: `name` is the lettered name and `did` what the line's word says that one did.
+ * `drawer-not-lettered` (answered on 14 December 2026) is for a print that letters who put it on
+ * stone or engraved it, and nobody as having drawn it: `did` is what the line's word says that
+ * one did, and `coloured` is there where quoted words say that the print was coloured.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -152,6 +155,7 @@ export type PlateNote =
   | { kind: 'maker-from-other-file', source: string }
   | { kind: 'name-tie-book-list', name: string, earlier: string }
   | { kind: 'maker-years-by-name', name: string, did: string }
+  | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -555,6 +559,20 @@ export const NOTE_NAME_TIE_BOOK_LIST = phrase('The plate letters this bird {name
  */
 // eslint-disable-next-line max-len
 export const NOTE_MAKER_YEARS_BY_NAME = phrase('The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate\'s book says that the two are one person.')
+/**
+ * A print that letters who put it on stone or engraved it, and nobody as having drawn it
+ * (answered on 14 December 2026). What the line's word says that one did goes where the braces
+ * are. The sentence says that who drew the picture is not said; it does not say that the
+ * lettered one drew it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_DRAWER_NOT_LETTERED = phrase('The plate letters its {did} and nobody as having drawn it; who drew the picture is not said.')
+/**
+ * The same for a note that says that the print was coloured: words quoted with the note say so,
+ * and nothing that was read says who coloured it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_DRAWER_NOT_LETTERED_COLOURED = phrase('The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -580,6 +598,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
+  if (note.kind === 'drawer-not-lettered' && note.coloured)
+    return { text: NOTE_DRAWER_NOT_LETTERED_COLOURED, place: '{did}', fill: note.did }
   if (note.kind === 'year-of-the-work' && note.lettered)
     return { text: NOTE_YEAR_OF_THE_WORK_LETTERED, place: '{of}', fill: note.of }
   if (note.kind === 'year-of-the-work' && note.rests)
@@ -632,6 +652,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-book-list': return { text: NOTE_NAME_TIE_BOOK_LIST, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier } }
     // eslint-disable-next-line max-len
     case 'maker-years-by-name': return { text: NOTE_MAKER_YEARS_BY_NAME, place: '{name}', fill: note.name, second: { place: '{did}', fill: note.did } }
+    case 'drawer-not-lettered': return { text: NOTE_DRAWER_NOT_LETTERED, place: '{did}', fill: note.did }
     default: return null
   }
 }

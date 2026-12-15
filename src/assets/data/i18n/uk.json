@@ -16004,6 +16004,12 @@
     },
     "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person.": {
       "Translated": null
+    },
+    "The plate letters its {did} and nobody as having drawn it; who drew the picture is not said.": {
+      "Translated": null
+    },
+    "The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.": {
+      "Translated": null
     }
   },
   "parameters": {

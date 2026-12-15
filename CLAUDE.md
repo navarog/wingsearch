@@ -2336,6 +2336,25 @@ with a sentence typed into it,
 twice in a record,
 and on the made-up plate that stands on its year and its place.
 It holds the page that such a note quotes for its years to being a person's row of the fetch table.
+It runs the import on the kind for a print that letters who put it on stone or engraved it and nobody as having drawn it,
+on the made-up leaf of a book:
+which passes with what the line's word says that one did in its credit,
+with an engraver's line,
+with words of the book's record and of its text quoted,
+and with the credit told that the print was coloured exactly where a quoted word says so,
+and is refused with a reading that holds a word for drawing,
+with the record's own line of the print that holds one,
+where the credit names another than the lettered one,
+with two readings that differ in a letter,
+with one reading,
+with a line without a word for who put it on stone or engraved it,
+with a line that says that one made the print,
+with what the line's word does not say,
+with words of another page,
+beside the note for a print without a maker's line,
+beside the note for a line that could not be read,
+with a sentence typed into it,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17552,6 +17571,32 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and beside another note on the maker's line.
   More may be quoted of the person's page and of the plate's own book, and is not in the sentence.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_YEARS_BY_NAME` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a print that letters who put it on stone or engraved it, and nobody as having drawn it.**
+  `drawer-not-lettered`:
+  the print's line names who put it on stone or engraved it,
+  as two readings give it alike but for a space,
+  and no line of the print has a word for drawing or painting;
+  the credit names the lettered one,
+  whom the plate's ground counts;
+  the note has the two readings and what the line's word says that one did (`did`),
+  and may quote words of the plate's own page or record and of its own book;
+  the credit's sentence says that the plate letters that one and nobody as having drawn it,
+  and that who drew the picture is not said.
+  Where words quoted with the note say that the print was coloured,
+  the import writes `coloured` into the credit,
+  and the sentence,
+  in a second wording,
+  says that who coloured the print is not said either;
+  it says so only then.
+  It does not say that the lettered one drew the picture: that the authors of a book call that one their artist in the account of another plate is no word of this plate.
+  The import refuses the note where a reading or a quoted line of the print holds a word for drawing or painting,
+  where the two readings differ in a letter,
+  where the line's word says more than putting on stone or engraving,
+  where the credit names another than the lettered one,
+  with words of another page,
+  and beside the notes for a print that letters no maker or whose maker's line was not read.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_DRAWER_NOT_LETTERED` and its second wording `NOTE_DRAWER_NOT_LETTERED_COLOURED` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

@@ -127,7 +127,12 @@ for a maker's years that rest on a name (answered on 14 December 2026): the prin
 a book letters its maker in a short form, the credit names a person in full, and the years of
 that person are those of a person's page at Wikimedia Commons which lists the lettered form as
 another name ("maker-years-by-name": the print's line as two readings give it, the lettered
-name, what the line's word says that one did, and the words of that one page). The
+name, what the line's word says that one did, and the words of that one page). And one kind is
+for a print that letters who put it on stone or engraved it, and nobody as having drawn it
+(answered on 14 December 2026): the credit names the lettered one, and says that who drew the
+picture is not said ("drawer-not-lettered": the print's line as two readings give it, and what
+the line's word says that one did; where words quoted with it say that the print was coloured,
+the credit says that who coloured it is not said either). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1623,6 +1628,21 @@ NAME_TIE_BOOK_LIST = 'name-tie-book-list'
 # name, in order, and hold more than half of its letters. It is none of NAME_TIES: its sentence gives the pieces
 # and no name, and it does not say that the two files show one plate.
 NAME_TIE_PIECES = 'name-tie-pieces'
+# A print that letters who put it on stone or engraved it, and nobody as having drawn it (answered on 14 December
+# 2026). The credit names the lettered one, whom the ground counts as the print's one lettered maker, and says that
+# who drew the picture is not said. The note holds the print's line as two readings give it, alike but for a space,
+# and what the line's word says that one did ("did": lithographer or engraver). It may quote words of the plate's own
+# page or record and of its own book; where such words say that the print was coloured, the credit says that who
+# coloured it is not said either. A line that holds a word for drawing or painting letters who drew the picture, and
+# is no case of this kind; that the lettered one drew it too, because a text calls that one an artist elsewhere, is
+# said nowhere.
+DRAWER_NOT_LETTERED = 'drawer-not-lettered'
+# The print's words for drawing or painting: a line that holds one letters who drew or painted the picture.
+LETTERED_DRAWING = re.compile(r'\b(?:del|delt|delin|delineavit|pinx|pinxt|pinxit)\b|\bad viv')
+# What this kind's line may say that the lettered one did.
+PUT_ON_STONE_OR_ENGRAVED = ('lithographer', 'engraver')
+# A word that says that a print was coloured, in the words such a note quotes.
+COLOURED = re.compile(r'\bcolou?red\b|\bcolou?ring\b|\bcolori[ée]e?s?\b|\bkoloriert\b', re.I)
 # A maker's years that rest on a name (answered on 14 December 2026), for a leaf of a book on a ground that rests on
 # its makers. The print letters its maker in a short form ("J. Smit lith."), which two readings give alike but for a
 # space. The credit names a person in full, and the year of death the ground counts is that of ONE person's page at
@@ -1657,7 +1677,7 @@ PIECE = re.compile(r'[^\W\d_]+(?: [^\W\d_]+)*')
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -3008,6 +3028,82 @@ def maker_years_problems(record, note, kinds):
     return found
 
 
+def coloured_said(note):
+    """Whether words that a DRAWER_NOT_LETTERED note quotes say that the print was coloured."""
+    return any(isinstance(quote, dict) and COLOURED.search(text(quote.get('words'))) for quote in note.get('quotes') or [])
+
+
+def drawer_not_lettered_problems(record, note, kinds):
+    """A note for a print that letters who put it on stone or engraved it, and nobody as having drawn it
+    (DRAWER_NOT_LETTERED, answered on 14 December 2026).
+
+    "readings" is the print's line on its maker as each of two readers read it; the two are alike but for a space.
+    The line holds a word for putting on stone or for engraving and none for drawing or painting, and so does every
+    line of the print that the record quotes for its artist. "did" is what the line's word says the lettered one
+    did. The credit names the lettered one: a lettered maker whom the credit does not name has another kind
+    (MAKER_LETTERED_NOT_NAMED). Words may be quoted with it ("quotes"): of the plate's own page or record (a "field"
+    and no "in") or of a text of its own book ("in": its address). Where they say that the print was coloured, the
+    credit says that who coloured it is not said either; it says so only then.
+
+    The credit's sentence says that the plate letters that one and nobody as having drawn it, and that who drew the
+    picture is not said. It does not say that the lettered one drew it."""
+    kind, found = note['kind'], []
+    readings, did, names = note.get('readings'), note.get('did'), drew(record)
+    crafts = lambda words: set(LETTERED_MAKER.findall(plain(words)))
+    drawing = lambda words: LETTERED_DRAWING.search(plain(words))
+    line = None
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the print\'s line on its maker as each of two readers read it: two readings')
+    elif squeezed(readings[0]) != squeezed(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings differ in a letter ({readings[0]!r} and {readings[1]!r}): the note is for a '
+                     f'line that two readers read alike, a space aside; a line that was not read for certain has the note '
+                     f'"{MAKER_UNSURE}"')
+    elif any(drawing(reading) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading of the lettering holds a word for drawing or painting ({drawing(next(r for r in readings if drawing(r))).group(0)}): '
+                     f'the print then letters who drew the picture, and the note is left out')
+    elif not crafts(readings[0]):
+        found.append(f'"notes" ({kind}): {text(readings[0])!r} holds none of the print\'s words for who put it on stone or engraved it '
+                     f'(lith., sc.): the note is for a line of the print that says who did that')
+    else:
+        line = text(readings[0])
+    if line is None:
+        if did not in PUT_ON_STONE_OR_ENGRAVED:
+            found.append(f'"notes" ({kind}): "did", what the line\'s word says the lettered one did ({" or ".join(PUT_ON_STONE_OR_ENGRAVED)})')
+    else:
+        said = sorted({CRAFT_DID[word] for word in crafts(line)})
+        if not set(said) <= set(PUT_ON_STONE_OR_ENGRAVED):
+            found.append(f'"notes" ({kind}): the line {line!r} says that the lettered one was the {" and the ".join(said)}: the note is '
+                         f'for a line that says who put the print on stone or engraved it, and nothing more')
+        elif did not in said:
+            found.append(f'"notes" ({kind}): "did", what the line\'s word says the lettered one did: {" or ".join(said)}, by {line!r}')
+        if names is None or not all(unmarked(plain(name.strip().split(' ')[-1])) in unmarked(plain(line)) for name in names):
+            found.append(f'"notes" ({kind}): the credit names {text(record.get("artist")) or "nobody"}, and the line {line!r} letters '
+                         f'another: the note is for a credit that names the one the print letters; a lettered maker whom the credit '
+                         f'does not name has the note "{MAKER_LETTERED_NOT_NAMED}"')
+    printed = [text(entry.get('words')) for entry in (record.get('read') or {}).get('artist') or []
+               if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if any(drawing(words) for words in printed):
+        found.append(f'"notes" ({kind}): the record quotes a line of the print that holds a word for drawing or painting '
+                     f'("read.artist", "on": "plate": {next(words for words in printed if drawing(words))!r}): the print letters who '
+                     f'drew the picture, and the note is left out')
+    unquoted = quotes_problems(kind, note, needed=False)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                      or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+    if quotes and not all(('in' not in quote and text(quote.get('field'))) or of_the_book(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page or record (a "field") or of a text of its own '
+                     f'book ("in": its address), and of no other page')
+    beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_LETTERED_NOT_NAMED, MAKER_FROM_OTHER_FILE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": this note is for a print whose one line of a '
+                     f'maker was read alike and names the one the credit names, and the two do not stand together')
+    if set(note) - {'kind', 'readings', 'did', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "did" and, where words are quoted with it, "quotes", and nothing else')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -3454,6 +3550,9 @@ def notes_problems(record):
         elif kind == MAKER_YEARS_BY_NAME:
             # The print's line, the lettered name, and the person's page whose years the credit's maker has.
             found += maker_years_problems(record, note, kinds)
+        elif kind == DRAWER_NOT_LETTERED:
+            # The print's line on who put it on stone or engraved it, where no line says who drew the picture.
+            found += drawer_not_lettered_problems(record, note, kinds)
         elif kind == MAKER_FROM_OTHER_FILE:
             # What two readers made of the maker's line, which neither could read, and the other file's page that names the maker.
             found += maker_other_file_problems(record, note, kinds)
@@ -3526,7 +3625,9 @@ def notes_credit(record):
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
     name of that book whose species word is the card's. A name tied in two steps through the plate's own book
     and a list of names gives the lettered name and the earlier name. A maker whose years rest on a name gives the lettered name and what the line's word
-    says that one did. A maker whom the page of another
+    says that one did. A print that letters who put it on stone or engraved it, and nobody as having drawn it, gives
+    what the line's word says that one did and, where words quoted with it say that the print was coloured, that it
+    was. A maker whom the page of another
     file names gives what that page gives as its source. A title that was read only in pieces gives the pieces, as
     one text with " … " between them, and what the page of the other file gives as its source."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
@@ -3554,6 +3655,8 @@ def notes_credit(record):
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
               # the earlier name that the plate's own book gives the bird, which the list of names has for the card's bird
               **({'earlier': note['earlier'].strip()} if note['kind'] == NAME_TIE_BOOK_LIST else {}),
+              # what the line's word says the lettered one did, and that the print was coloured where quoted words say so
+              **({'did': note['did'], **({'coloured': True} if coloured_said(note) else {})} if note['kind'] == DRAWER_NOT_LETTERED else {}),
               # the name the print letters for its maker, and what the line's word says that one did
               **({'name': note['name'].strip(), 'did': note['did']} if note['kind'] == MAKER_YEARS_BY_NAME else {}),
               # the source that the page of the other file gives, where that page names the maker
