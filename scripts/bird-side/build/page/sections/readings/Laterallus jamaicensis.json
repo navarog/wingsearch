@@ -546,7 +546,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "A draft plan of the United States’ Fish and Wildlife Service, of August 2025, reckons it would take 60 years and $433 million to stop the eastern black rail dying out.",
+   "line": "A draft plan of the United States’ Fish […], of August 2025, reckons it would take 60 years and $433 million to stop the eastern black rail dying out.",
    "key_sha256": "5c73e26266b77d560dd9bca9b5db047f18e91a736b825f1d1a8ec9795fa7bad9",
    "note": "The grounds say 'In August 2025 ... released a draft […]' that 'estimated that it […]'. The line's 'reckons' keeps the hedge of 'estimated'.",
    "rests_on": [
@@ -969,6 +969,20 @@
    "note": "The grounds say \"Females may give […]\". The line keeps the hedge \"may\" and only leaves out the sound of the call.",
    "rests_on": [
     "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "14015",
+   "verdict": "true",
+   "line": "A draft plan of the Fish and Wildlife Service of the United States, of August 2025, reckons it would take 60 years and $433 million to stop the eastern black rail dying out.",
+   "key_sha256": "3b1da145538beb94518c2051891afa88ed8a7af1725c920216921f0b668f9068",
+   "note": "The grounds say 'In August 2025 […]' that 'estimated that it […]'. The line's date, source, figures and the hedge 'reckons' all match.",
+   "rests_on": [
+    "wp:Threats/p1/s9",
+    "wp:Threats/p1/s10"
    ]
   }
  ]

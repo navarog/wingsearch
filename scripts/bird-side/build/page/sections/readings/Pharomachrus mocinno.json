@@ -1,0 +1,933 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "People know this bird for its colourful plumage. In a breeding male, the green feathers that cover and hide the tail are especially splendid: longer than all the rest of him.",
+   "key_sha256": "05d275dfd07daf0352c27173acc3d9f0dfe20e4067fab5ba9975cfc37c14b55b",
+   "note": "Grounds: 'well known for […]' and 'green upper tail […].' The line leaves out 'complex' and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length: 36–40 cm",
+   "key_sha256": "b4752b86192e5d41348b25d67566408989b32e28015fe3dd1727d3ee6be9e3d7",
+   "note": "Grounds: 'It is 36 […].' The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "smed",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Median streamers, males of one subspecies: 75 cm",
+   "key_sha256": "8f276d07d1ab1084e7694e2e78fb9bcab8fbf0a7654a2cf5fe441554cb8dbc67",
+   "note": "Grounds: 'in the nominate subspecies ... with the median […].' The line says males of one subspecies, which matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "smax",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Longest streamers of one subspecies: 100.5 cm",
+   "key_sha256": "325606d8f050a61bd488d9ba8dd8dcabae98879984ef666bdd285d4fc0ea87ed",
+   "note": "Grounds: 'in the nominate […] ... and 100.5 cm.' The line gives the top of that span for one subspecies and makes no claim about sex.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1838 book says that in fine adults the longest of these plumes measure from three feet to three feet four inches.",
+   "key_sha256": "0bf065f9ae3f0284f6325c871ba8cd0d829440db7a57de73f928c022a79fd694",
+   "note": "Grounds: Gould's 1838 monograph, 'the longest of which in fine adults measure from three feet to three feet four inches.' The book's rump plumes match the line's 'these plumes', which follows the tail coverts of lead1. The kind of source and the year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The same 1838 book gives the bird’s total length, from the bill to the end of the tail, as 12 to 14 inches.",
+   "key_sha256": "7e74cd1209a7966e9db6780e9f0ee933e15e886d2c16a203232dea48f62932b0",
+   "note": "Grounds: the same 1838 Gould monograph, 'Total length, from the bill to the end of the tail, 12 to 14 inches.' The figure and what it measures match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A young quetzal starts to fly after a month. A male’s long tail feathers may need three years to grow.",
+   "key_sha256": "99e90ac6797619cd41dcf707f8d3ad319b96adc71fee5aa714cc412ee9c53795",
+   "note": "Grounds: 'Young quetzals begin […].' 'May need' keeps the source's hedge 'can take'.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "big1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "No other trogon is as large. Its family is named Trogonidae.",
+   "key_sha256": "6b55f068079c17b2d322e3efa7d88b627637a4e468eb7a270ef5ac12224310ee",
+   "note": "Grounds: 'The resplendent quetzal […]' and 'part of the […].'",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy, in one subspecies: about 210 g",
+   "key_sha256": "5736f401b6d9e85ade40a1982bfd0592e6b7ec8dba0cc93731949f7726169bdf",
+   "note": "Grounds: 'The nominate subspecies […].' The line keeps 'about' and says it of one subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The male has shining green plumes, red on the belly and lower breast, black inner wings and white under the tail.",
+   "key_sha256": "95e3e80afa31a17f347a400118c51d5193fe4a864f2e5af955fd3458a2c0fb54",
+   "note": "Grounds: 'Males have iridescent […].' Every part of the line matches.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The female is duller and her tail is shorter. Her head is bronze-green; her bill, belly and lower breast are grey.",
+   "key_sha256": "79419f51a55a51a834298ad1cbfa19fe53225d8a225ed544263bbf135e8fd713",
+   "note": "The grounds say females \"are duller […] \"grey lower breasts […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "look3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The male wears a crest shaped like a helmet. A grown male’s bill is yellow; a female’s is grey.",
+   "key_sha256": "def875e9475e1e4d8d6f55b798ce8298f5afcc96f478a85cb237cd6561676a17",
+   "note": "The grounds say \"The male has […]\" and the bill \"is yellow in […]\". The line matches both.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its home is tropical forest, most of all the cloud forest of mountains.",
+   "key_sha256": "81393a1bcdfc98263a3b54b764bc568ac9b8c7d77fae4e06ee3ddf6923677779",
+   "note": "The source says \"lives in tropical […]\". \"Most of all the cloud forest of mountains\" is a plain rendering of \"particularly\", not a stronger claim.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1838 book has it only in the “dense and gloomy forests” of Mexico’s southern states, far from where people live.",
+   "key_sha256": "1f0a02c3ee57df7b926601da55f4c3b41045adbbd0655070a599cf9e8834a8fd",
+   "note": "Gould's 1838 monograph (a book of 1838) says it \"is only to be found in the dense and gloomy forests of the southern states of Mexico, remote from the haunts of civilized man\". The \"only\" is the book's own word.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How high up it lives: 900–3,200 m",
+   "key_sha256": "ebcff2b843e193d5cb49b51541231397ee8bf27150dc9bc3f1a0a428395314fe",
+   "note": "The source gives \"at high elevations […])\" for where the species lives. The number, unit and span match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its trees are those of the rainforest’s canopy and of the layer just under it. Ravines and cliffs can hold it too.",
+   "key_sha256": "4217eed3071cc5639b24c985f56a35d64d712e467d6fda49eba47390b149365a",
+   "note": "The source says they populate \"trees […]\". The line keeps the \"can\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "feeds",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "Fruit species it feeds on: 41–43 species",
+   "key_sha256": "3995e7fbf48e093b8f2e33ea7f0cdd760599b35686c9fe980b12126c55599821",
+   "note": "The sentence says \"specialized fruit-eaters […]\" but never says these are fruit or plant species. The name \"Fruit species\" is a likely reading, not stated words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "seeds",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Tree species whose seeds it helps spread, at least: 32 species",
+   "key_sha256": "82373a70b947fd863534a3d247f2edaa316d3c97a8ab193e4aecfed84ee93867",
+   "note": "The source says \"helping disseminate the […]\". The figure, the hedge \"at least\" and the name all match.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It eats mainly the fruits of plants of the laurel family. Wild avocados are among the fruits that matter most.",
+   "key_sha256": "2cc278aeeb393b22a0a43a03987890450030d823f512db55879732c7847746fc",
+   "note": "The source says the diet \"mainly consists […]\" and \"Particularly important are ... wild avocados\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It swallows such fruit whole and later brings the pits back up, which helps these trees to spread.",
+   "key_sha256": "f8a6cb5e880cb119a1f3e5e4105517b216b2abe866b36d761bbc984ae4b6eae9",
+   "note": "The source says the birds \"swallow […]\". The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Now and then it also takes snails, lizards, frogs and insects, chiefly ants, wasps and larvae.",
+   "key_sha256": "ea12de0253de25c0a9760b131ad4d062cdedf159ddcb2e7be4a4849e4fbd79c3",
+   "note": "The grounds say it 'occasionally also […]', and give the insects as 'primarily wasps, ants […]'. 'Now and then' keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1–3 eggs",
+   "key_sha256": "a372ec4aeb2532b04c3eccfdd9f4d79b23e97822af888e0e8191fcded6f7a23c",
+   "note": "The grounds say 'The female usually […]'; the hedge and the span are kept.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 17–19 days",
+   "key_sha256": "52360c26adf67573e842f7c71d285e92395dc90e7ac24f34419bd54f35f6b4ff",
+   "note": "The grounds say 'The incubation period […]'; the hedge, the span and the unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "fail",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Nests that fail: 67–78%",
+   "key_sha256": "16dd308ff8eeca4316c791fb5b9c0253da461688f4ec5b770b22d11f571f6e79",
+   "note": "The grounds say the birds 'are known to […]%'; the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest is a hole in a rotting tree. The birds carve it themselves, or take one that woodpeckers have made.",
+   "key_sha256": "03447e32599a3f8eb49868e763ea4e7bc89b0d849c501b67326ef9fa99e0e210",
+   "note": "The grounds say they 'hollow holes in […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are pale blue. On average one measures 38.9 by 32.4 mm.",
+   "key_sha256": "20cec11d1f0032d06f600af257fe77cb3dd38ad364be204a7c1fce35d38192ea",
+   "note": "The grounds give 'pale blue eggs […] ... x 32.4 millimetres'.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs in turns: generally the male by day and the female at night.",
+   "key_sha256": "64157e0ad3a3dd48fca425bbf145ef248a7b88d471f9fa9022bb1dd1e5ffa506",
+   "note": "The grounds say 'Both parents take […]' and 'the male generally […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "sit1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both look after the chicks. Near the end the female often neglects them or even leaves, and the male goes on alone until the young can live on their own.",
+   "key_sha256": "1831f8c147d4c4cd5aa70df33c47f698cf5181af266970a153d3eed19508f0b0",
+   "note": "The grounds say 'both parents take […]' and 'Nestlings are often […]', with the male caring for them 'until they are […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is generally shy and quiet, to keep clear of predators. In the mating season it is rather vocal instead.",
+   "key_sha256": "d47882eb7f817b353fb2289ce7d3baf3fe035e14bf3f1f5e01001b6b8eabd06d",
+   "note": "The grounds say they 'generally display shy […]' and are 'rather vocal […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "song1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its song is a string of full, mellow notes, slurred into simple patterns, and it is often strikingly tuneful.",
+   "key_sha256": "49ded8f2e5ab3bf1699ec21d9a8e3eae03f124ebcc828da0dd08b8631d6e27a9",
+   "note": "The grounds say the song is 'an […]'; the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s11"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "pred",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Hawks and owls are among the known predators of grown birds, the ornate hawk-eagle for one. Eggs or nestlings are taken by squirrels, kinkajous, long-tailed weasels, brown jays and emerald toucanets.",
+   "key_sha256": "02b08928fa7e4e073b4a58ec9aaf1cf0ca60e62c537130aa17dd86c570bc0574",
+   "note": "The grounds give 'the ornate hawk […]' and 'emerald toucanets, brown […]'. Leaving out the golden eagle is allowed.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Guatemala is filled for the book’s “Guatimala”, an old spelling; the book counts it as a part of Mexico. Its “southern states of Mexico” are not drawn: the book does not say which states they are.",
+   "key_sha256": "fbd6eb5ffdc3a015e57a3803be2f2639887323123a5d011ac77b9c8a4926f447",
+   "note": "The book says 'Habitat Guatimala in Mexico', so it places Guatimala within Mexico. It says only 'the southern states of Mexico' without naming them, and the map lists these words as 'Named in the book, not drawn'. That fits T5 and T10, which fill only named parts.",
+   "rests_on": [
+    "voice1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its home is Central America and the south of Mexico. It can be found from Chiapas and southernmost Oaxaca to Chiriquí, in the west of Panama.",
+   "key_sha256": "c4794e03627474772f9a536c9113b7b59f04103821e6bcf5096dc2a5ca69d009",
+   "note": "The grounds say 'found in Central […]' and 'from southern Mexico […])'. The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "There are two subspecies. The home of one is Guatemala, Honduras, northern El Salvador, southern Mexico and north-western Nicaragua; the other is found in western Panama and Costa Rica.",
+   "key_sha256": "5ea41394d823a459f09f2838ed483bb7869f34c0322194cf1b7409e0a08b4b57",
+   "note": "The grounds say 'Two subspecies are recognized'. Mocinno is in southern Mexico […], and costaricensis in Costa Rica […]. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From where it breeds, in lower montane rainforest, it migrates to pre-montane rainforest where the slopes face the Pacific, and stays three to four months, from July to October. Then it goes on to the Atlantic slopes, beyond the continental divide.",
+   "key_sha256": "ef4772e3b3ff1327ccc5d6823505cd8a21ba4533d11ce622e328f886b92e59c2",
+   "note": "The grounds say it goes 'from its breeding […])', then 'across the continental […]'. The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Estimated number of birds: 20,000–49,999 birds",
+   "key_sha256": "41dd0ed2de47c74b32bce4fa1e910f7e2f216a55a5c710966ce228b50389ac23",
+   "note": "The grounds give 'an estimated population […]'. The figure, its span and the hedge 'estimated' are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "What threatens it most is the loss of its habitat: forest cut down, forest broken into pieces, land cleared for farming. Sometimes it is also hunted for food, or trapped to be sold illegally.",
+   "key_sha256": "a1cb2e8d419053bd1cd9c8da3978af03477a9f9c1209a958b88db31783f89283",
+   "note": "The grounds give 'biggest threats are […]' and 'sometimes hunted for […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In general its numbers are going down, though not alike in every population: some may be growing, or at least holding steady.",
+   "key_sha256": "d2e4b4d8e36e6712f5ba904094b469ace30b3ba4a989a750f5090ff18d1b7c87",
+   "note": "The grounds say the trend 'varies between […]'. The hedges 'generally' and 'may' are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In 2001 it was left in only 11 small patches of forest, each cut off from the others.",
+   "key_sha256": "c94a41ac727b8033e58205d8ca3ad320e473003e6adbae3bcb99b3be3785dcae",
+   "note": "The grounds say 'In 2001, the […]'. The line matches.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its plumage looks green, but really it is brown. The cause is a pigment, melanin.",
+   "key_sha256": "a12c9ec4452bb5c6061715077af851a9da8b0b1578ada3e7b2d8095773506a52",
+   "note": "The grounds say 'plumage appears green […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A parent sitting on the eggs has the long feathers that cover its tail folded forward, out of the nest hole. Then they look like a clump of fern that grows from the hole.",
+   "key_sha256": "d0ad26dcdd91d10f14956f025d8ef77d1205e87a3fd181f315cf13cbb8316835",
+   "note": "The grounds say \"Both parents take […].\" \"A parent\" and \"the long feathers that cover its tail\" are plainer words for this.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Maya and Aztec law forbade the killing of quetzals. A bird was only caught, its long tail feathers were plucked, and it was let go.",
+   "key_sha256": "e719d27cf6d4ef6351c519517bfcf2978a28780cb73fcded3889e7c8082e1c32",
+   "note": "The grounds say \"the killing of […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:In_culture/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1838 book tells that the long plumes adorned the head-dresses of the ancient Mexicans.",
+   "key_sha256": "c763f0e55415db413acb37ed63911b74ad086a2c9d75a27c47c1c3af0689a80a",
+   "note": "Gould's 1838 Monograph says \"the long plumes were used to adorn the head-dresses of the ancient Mexicans\". The line names the right kind of source and the right year.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The word “quetzal” comes from Nahuatl (Aztec). There quetzalli means a tall plume that stands upright, and then the tail feather of a quetzal.",
+   "key_sha256": "5860ffc09fc8ac632ba69c5aa4fe836ef9b1d8941b294693da39179138e487ab",
+   "note": "The grounds say \"quetzalli ... means 'tall upstanding […] Nahuatl (Aztec). The line gives exactly this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Guatemala’s money, the quetzal, takes its name from the bird. The bird is that country’s national animal too, and is pictured on its coat of arms and its flag.",
+   "key_sha256": "4c14f0d72d1205f3c9b26f11910fd874f91677e8654473b12934adeeb0163f10",
+   "note": "The grounds say it is \"the […].\"",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1838 book calls it the Resplendent Trogon, Trogon resplendens, and says that in “Guatimala in Mexico” it is called Quesal.",
+   "key_sha256": "cc6ea64a9a19ae5a5ceb995b2781d2516da0e388f5f8333b3f31810f2502d4dd",
+   "note": "Gould's 1838 book has \"TROGON RESPLENDENS. Resplendent Trogon.\" and \"Habitat Guatimala in Mexico, where it is called Quesal.\"",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Resplendent quetzal”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q459267: no wingspan. Gould, 1838, the bird’s account on an unnumbered page: the folded wing only (“wing, 8 to 9”).",
+   "key_sha256": "92cfca7bf4abacb03dfd9f57c0b95837ce78ff1c86514f2ad619ba4156f6ff9e",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan; the box gives none. Wikidata has no P2050 statement, and Gould gives only \"wing, 8 to 9\"."
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The tail streamers were measured in the subspecies that the article calls the nominate one. The shortest were 31 cm.",
+   "key_sha256": "4555e07a0f09698d3ddd719e450e15feb6fabea4af2821e3820c642d9905e7f9",
+   "note": "The grounds say \"in the nominate […]\". The shortest, 31 cm, is said of the nominate subspecies, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, a beetle for “insects”.",
+   "key_sha256": "f1cd03365e962af76194f832f853aea0070b8e8c68dd847596bbdb5a1caf97c7",
+   "note": "The pictures are held as stand-ins for \"fruits\" (cherries) and \"insects\" (a beetle), both of which the diet sentence names. The line says only that they stand for those words.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “the southern states of Mexico”, and the map does not draw it: a part of Mexico, told only by a direction: the book names none of the states.",
+   "key_sha256": "97675ee5becb8a0c5227efbfe2ab527027f0840ee79d501b2e92e07eb60f2a9d",
+   "note": "Gould says only \"the southern states of Mexico\" and names no state. By T10, a part the map can't draw stays unfilled with the source's words under the map, so the line describes the map and the book correctly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Guatemala is filled from a book of 1838; the other lands for two sentences of Wikipedia’s. Of Mexico only two states are filled, Oaxaca and Chiapas. Of Central America, which the first line below names whole, only the six lands of the legend are filled; Belize is left plain. Oaxaca, El Salvador, Nicaragua and Panama are each filled whole, though their sentences name only a part: the southernmost part of Oaxaca, the north of El Salvador, the north-west of Nicaragua, the west of Panama.",
+   "key_sha256": "84930a4b2ff94cf09fd2b45bc5452913efb6860257604f30966e251ff257ef7d",
+   "note": "The map lists Lives: Guatemala, Oaxaca, Chiapas, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, so Belize is plain and only Oaxaca and Chiapas of Mexico are filled. Filling a named part's land whole, with the line saying which, is what T12 allows; leaving Belize plain goes against no ruling (T1), though I judged by the T2 entry, which is not the owner's ruling.",
+   "rests_on": [
+    "voice1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Taxonomy/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Habitat Guatimala in Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cb2cc9c8a34f07ee6b2e34a2e1bf0294c5eda65ec3f6a55c36099aa84a090e99",
+   "note": "'Habitat Guatimala' uses an older spelling of Guatemala, and 'Habitat' says the bird is found there, which fits 'Lives'. The book's 'in Mexico' does not make the name mean another land.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Oaxaca” is filled and listed under “Lives”, for these words of Wikipedia’s: “southernmost Oaxaca”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "74186aeac16e5a17ac7aa69ce79b6bb32fa3f349774850f58e218987936166a6",
+   "note": "'can be found […])' names a part of Oaxaca as a place of the bird. T12 lets a writer fill the land whole for a named part, and the line under the map says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Chiapas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chiapas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "321df58cadfe81904328eaaf15d149b180fd653bd68dcf9f3b62dd193b21f662",
+   "note": "'southernmost Oaxaca and Chiapas' names Chiapas as a place where the bird can be found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "018d313007b1ec56fb5a9ca1d86ae2bc600a19256ba9a9274b8ce74005b53d01",
+   "note": "'P. m. mocinno […] ... Guatemala and Honduras' names Honduras whole as a place of the bird, so T6 fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern El Salvador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "177cea6cf02d9498d46317205436605613a0f9e1e99f7d7e596da3ebb0cca6e3",
+   "note": "'found in ... northern El Salvador' names a part of the land. Filling it whole is allowed by T12, and the line under the map says which.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwestern Nicaragua”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c7e223becdaef24d40e986b41189fa8f0da4b2066615bbab1fec156301a2fed3",
+   "note": "'found in ... northwestern Nicaragua' names a part of the land. Filling it whole is allowed by T12, and the line under the map says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "af3f0285d584a5259d6450c3dab082b00bfe205aca10cc09daecd65d2c3b3368",
+   "note": "'P. m. costaricensis […]' names the whole land as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "76194b37cbc438b8544ac4bb53c79986f09df7783df49b4efcd4a52f92b55856",
+   "note": "'found in Costa […]' names a part of Panama. Filling it whole is allowed by T12, and the line under the map says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "357987d90083dfb5db018f68358374402df386316bff5b493907c7aea7844fef",
+   "note": "The sentence states only 'near threatened on […]' and gives no year. It states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "02dd70e531fb01995c84a6ac9ea3cbef2adf256e4c8cd9ee380003783c2e2dcf",
+   "note": "The sentence says 'classified as being […]'. It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "63ffa5d53c38c47f092c56484ce7e149f54af62d06c62747256bef0911e253ca",
+   "note": "'could lead to […]' is a possible future change, not a stated status. No other Red List status or newer year is given.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f92d8226dc4a64974ccb62f60757edbfdcb88ae28073eba9cfb170099925ee21",
+   "note": "The sentence speaks of threatened cloud forests and protected areas. It states no Red List status of the bird at all, so nothing other than near threatened.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The long green plumes",
+   "key_sha256": "5c2949baa3c08e0a528ea6699695a736328648824e06f7b21365fad82a5208ba",
+   "note": "What stands under the title concerns the green upper tail coverts and streamers: 'green upper tail coverts… longer than the […]', the streamer figures, and Gould's 'plumes… of a most resplendent golden green'. The body-length figures beside them are not called plumes by the title.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "size1",
+    "size2",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "451ccd9c7b3a02f45a85d8f8a5a371788bc39fba77e1ac2e4a45120d051effe5",
+   "note": "Under the title are 'the largest trogon', 'weighs about 210 g', and the plumage, crest and bill of each sex. That is size and look; the family name beside them claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The words introduce what the card prints: 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c423f9f0ae033f6fd5af7029b5eea453e3e2ad410aabf0102c66bb0312f658de",
+   "note": "Under the title are the shy, quiet and vocal behaviour, the song ('array of full […]') and the predators. That fits 'Behaviour and voice' and claims nothing beyond it.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Description/p2/s11",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pharomachrus mocinno",
+   "fact": "feeds",
+   "kind": "fig",
+   "round": "14001",
+   "verdict": "true",
+   "line": "Species it feeds on as a fruit-eater: 41–43 species",
+   "key_sha256": "eb97128451cbd904969f5076ee6eb5d47d442649b89ba4af3474bea360b2d875",
+   "note": "The sentence says the bird is 'considered specialized fruit […]…'. That ties the 41–43 species to its fruit-eating, and the line keeps the number and span. The hedge 'considered' qualifies 'specialized', which the line does not claim, so nothing is lost.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

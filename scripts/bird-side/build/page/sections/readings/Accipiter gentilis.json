@@ -1,0 +1,1074 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It is a powerful hunter of birds and mammals in woodland, and often ambushes them, using speed and cover. With its fairly short wings and its long tail it is ideally built for short, agile, twisting hunting flights through thick growth.",
+   "key_sha256": "a8a256d9234e59fb59a7c91f0f9fb39c1e2476a7b1dcde81f9351cee5c0703dd",
+   "note": "Matches 'powerful hunter, taking […]'. It also matches 'relatively short wings […] … ideally adapted to … brief but agile […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Hunting_behaviour/p1/s2",
+    "wp:Hunting_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Speed reported in a chase: 61 km/h",
+   "key_sha256": "0a3adbe8013e09992b1a440d1bafa870339228b918de6b36959aaf6fa242e10a",
+   "note": "The source says 'sustained, horizontal speed […]'. The figure, unit and 'reported' match, and 'in a chase' is the source's 'in pursuit of prey'.",
+   "rests_on": [
+    "wp:Hunting_behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "kinds",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Kinds of prey reported: over 500 species",
+   "key_sha256": "9052772a7b0e3af4d4a53a22c972d086feffa17cae81af11562f92d31a59d2d2",
+   "note": "The source says 'a varied diet […]'. Both the hedge 'reported' and 'over 500' are kept.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It is typically counted a perch-hunter: it makes a string of quick flights close to the ground and, between them, watches briefly from a high perch for prey that suspects nothing.",
+   "key_sha256": "89a5a6063a6e0cd58eba335b1fb04d1c3a41af9ee89b8122c8fa775866bb47ce",
+   "note": "Matches 'typically considered a […]' and 'a series of […]'.",
+   "rests_on": [
+    "wp:Hunting_behaviour/p1/s6",
+    "wp:Hunting_behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A male’s length: 46–63 cm",
+   "key_sha256": "1676fe618c94abebf8f2533c781f03521c7bbe2c7d7a574feb5e9b86da2ff485",
+   "note": "The source says 'Male Eurasian goshawks […] … long'. The span, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A female’s length: 58–69 cm",
+   "key_sha256": "a3dd2bacd3c316a839be2b667d0cfa047bbd84a681392cc2fc530b088df6c052",
+   "note": "The source says 'The female … 58 to 69 cm … long'. The span, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A male’s wings, spread: 89–122 cm",
+   "key_sha256": "aa0f992edbfe784aa4c7b5d09370012bace8fb750ebd0226f86558bdcc4f8643",
+   "note": "The source gives the male 'a 89 to […] … wingspan'. 'Wings, spread' is the wingspan, so the figure is named correctly.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A female’s wings, spread: 108–127 cm",
+   "key_sha256": "bd34598f57ccb61fea619b0facedcccf2a3c4e7d78315ec3f32f03eef459feff",
+   "note": "The source gives the female 'a 108 to […] … wingspan'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A male’s weight: 357–1,200 g",
+   "key_sha256": "6c163a429617a51f090c48e083b515032a7e4687a0fa69c43f2bdd2ce70a457e",
+   "note": "The source gives males 'a range from […]'. The line gives that range, not the average.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A female’s weight: 758–2,200 g",
+   "key_sha256": "7f4f17f941d16d0c051cac011b0cb6aebdf594d2e8cf2b6c09d471c129d32b76",
+   "note": "The source gives the female 'an overall range […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Over most of its range the upper side is blue-grey or brownish-grey, and the underside is grey or white with dark bars or streaks. An adult always has a white eye stripe.",
+   "key_sha256": "51ab32cb2c6d07f3340e637d502fdeb0f2b4160ec686ff01cca8973312df0891",
+   "note": "Matches 'Across most of […]' and 'Adults always have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "prey-w",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Staple prey in Eurasia: usually 50–2,000 g",
+   "key_sha256": "881f210d40a08ac5a9585a60a4efe71ec5c37fc26a4a1aa0d6ef6e6e4fa02d73",
+   "note": "The source says staple prey 'usually weighs between […]'. The hedge, the span and the unit are all kept.",
+   "rests_on": [
+    "wp:Prey_spectrum/p2/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "hare",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "doubt",
+   "line": "Grown mountain hares caught by females: 2,700–3,627 g",
+   "key_sha256": "0673e722e9be48b0933ab86a7e993d6f7e1983e37aa3c081ee0a561d6659e5f6",
+   "note": "The source gives 2,700 to 3,627 g for 'adult mountain hares […]'. The line drops 'in Fennoscandia', so the figure can be read as holding everywhere.",
+   "rests_on": [
+    "wp:Hares_and_rabbits/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "doubt",
+   "line": "In most parts of its range, a few groups of animals dominate what it eats. Among birds these are mainly the crow family, then pigeons and grouse, pheasants and thrushes, and woodpeckers, roughly in that order of importance. Among mammals they are squirrels, hares and rabbits.",
+   "key_sha256": "05e66f2b893900597b3f3a732ede412658e192bd70d21ece01136ff0b17717b8",
+   "note": "In the source, 'mainly' covers the whole list 'corvids, pigeons, grouse […]'. The line's 'mainly the crow family, then …' can be read as saying crows are the main prey, which is more than the source says. The order and the mammals match.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28–37 days",
+   "key_sha256": "98bc42fab401419d44b5ce18bf0af4c22ae31058f0557839106924810b30256c",
+   "note": "Matches 'incubation stage last […]'. Leaving out 'rarely up to […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Parental_behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Most nests are built in a tree, close to its main fork or below the canopy, on average 9 to 25 m high. New nests are mostly built by the male.",
+   "key_sha256": "81eb81f58ff237c41c245d76cbe2cb387de57154bb053e08bac4f0dce406488d",
+   "note": "Matches 'Most nests are […]' and 'Males construct most […]'.",
+   "rests_on": [
+    "wp:Nest_characteristics/p1/s10",
+    "wp:Nest_characteristics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "An 1899 book says it often builds its own nest, a large structure of sticks in a tree, generally on the outskirts of a forest or near a clearing, and uses it year after year.",
+   "key_sha256": "6a3e1b2ddd700842a1932a9cbde172d5ea4b5aef13f8be36a868c93c836121be",
+   "note": "The 1899 Saunders manual says the bird 'frequently builds its own, which is a large structure of sticks, placed in a tree—generally on the outskirts of a forest or near a clearing, and used year after year'. The line's 'often' renders 'frequently', and the source and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The eggs are rough and unmarked, dirty white or pale bluish. They are laid from April to June, usually in May, on average 2 to 3 days apart.",
+   "key_sha256": "7c0f71c1365587f57b059277e740e526a3cb9b9fe59084dc0c186f6ca3924f35",
+   "note": "Matches 'rough, unmarked pale […]' and 'laid at 2 […])'.",
+   "rests_on": [
+    "wp:Eggs/p1/s2",
+    "wp:Eggs/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It is always found alone or in pairs, and it is highly territorial: adults keep their territories with display flights. Normally it calls only in courtship and the nesting season.",
+   "key_sha256": "f1d11a0cb37bf742fcc6c27d46cdcbe8e16b27b90ee65b9fcb11ace9fb583132",
+   "note": "Matches 'always found solitarily […]', 'highly territorial', 'Territories are maintained […]' and 'normally only call […]'.",
+   "rests_on": [
+    "wp:Territoriality/p1/s1",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p1/s3",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "doubt",
+   "line": "A male bringing food gives a quick call, high in pitch.",
+   "key_sha256": "d6746039a85820dac8efabaf5038fdbfa0770f5362d3d3939599bfcb5c0f8cc3",
+   "note": "The source says the male calls […]'. The line drops the alternative call, so it can be read as saying the male always gives the quick high call.",
+   "rests_on": [
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "the book has the bird common in the forest-regions of Scandinavia and Russia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "key_sha256": "3e8e5d9544b9f88f43632e51721085523facd73e5d9d22185eb486c2aaf3d132",
+   "note": "The book says \"common in the forest-regions of Scandinavia and Russia\". T3 rules (7 Dec 2026) that \"Scandinavia\" is drawn as Norway's main part and Sweden.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map4w",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "the book has the bird rather scarce and local in Italy and in the Spanish Peninsula, where it breeds as far south as Andalucía; by a ruling of the map’s owner of 7 Dec 2026 a book’s “the Spanish Peninsula” is drawn as the main parts of Spain and Portugal, and a land that a book calls scarce for a bird is filled",
+   "key_sha256": "09f7efc791740392c6f401f8c3bdf1f0a6daf97737d01ee22b46a00efe4fcbf9",
+   "note": "The book says \"In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucía\". T2 rules the Peninsula drawn as the main parts of Spain and Portugal, and T5 (row 7) has a land called scarce filled; both rulings are of 7 Dec 2026.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "For the book’s “Russia” its part in Europe is filled; France and Italy are filled as their main parts. For its “Scandinavia” Norway (its main part) and Sweden are filled, and for its “Spanish Peninsula” the main parts of Spain and Portugal, though the book calls the bird rather scarce and local there: by rulings of the map’s owner. The seas and Andalucía are limits, and the British Islands, where the book knew only rare visitors, and its Asia are not filled for the book.",
+   "key_sha256": "a2635651a17a6c5327775e960f28a8ea0adceadfd5c3100b59548fb83b628163",
+   "note": "The legend fills Russia (in Europe) and the main parts of France and Italy for the book; T3 and T2 cover Scandinavia and the Spanish Peninsula. The seas and Andalucía stand only as limits, and the book has adults \"rarely obtained\" in the British Islands. Russia (in Asia), Japan and the British areas are filled only for Wikipedia's words, so \"not filled for the book\" holds.",
+   "rests_on": [
+    "habitat3",
+    "nest1",
+    "range1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It lives in Europe and Asia. Most parts of Europe have it, but not Ireland and not Iceland. In western Europe (Great Britain, Spain and France, for example) its range is fairly patchy; elsewhere on the continent it is found more or less without a break.",
+   "key_sha256": "c7e9caf1fa94c54671c0d772953d160e5182c99b32afbefbe26d825f10e27b5a",
+   "note": "This matches \"distributed in Eurasia\", \"most areas of […]\" and \"fairly spotty distribution […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It ranges without a break over most of Russia, leaving out the wholly treeless tundra of the north, and reaches Kamchatka and Anadyr. Its southern limits include the far north-west of Morocco, Turkey and the Caucasus, the Himalayas (of Nepal and India) in some of their parts, the west of China, and Japan.",
+   "key_sha256": "67a0debc4bd3f331f69a723c4729bbc1ad3083c1f9cf55b587a55451088a793a",
+   "note": "This matches \"sweeps continuously across […]\". The southern limits given (extreme northwestern Morocco, Turkey, the Caucasus, some parts of the Himalayas (India […], Japan) are all in the source; the line leaves some out, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Mostly it stays in one place all year, but birds of colder regions fly south for the winter. An 1899 book says the young leave the northern districts, and the old birds rarely do.",
+   "key_sha256": "43962356b9ac2cb170dc2282466c21023575d8351eef4ae330307cefd53f8214",
+   "note": "\"Mainly resident, but […]\" carries the first sentence. The 1899 book says \"The young migrate from the northern districts; the adults rarely do so.\"",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "rng3c",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Reports of stray birds have come from North Africa (Egypt among other lands), from Ireland, from Newfoundland and from Alaska.",
+   "key_sha256": "dcb34dabfd5adf7b2ff184297d7f7fb26d33ae54af048debf4d835b0529b7896",
+   "note": "The source's vagrant list names Alaska, Newfoundland, Ireland and North Africa including Egypt; the line keeps \"among other lands\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It may be met in forests of either kind, coniferous or deciduous. It is known to live in big cities of Central Europe too, such as Hamburg and Berlin, in areas that are fairly densely wooded; that began during the twentieth century.",
+   "key_sha256": "2f9a9cdf06415e61d831aacacea1e9ca2fcc260de5f441a05ed2c3119f99fe90",
+   "note": "This matches \"both deciduous and […]\" and \"known to live […]\". The line does not drop the \"some\" so far as to claim all such areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "pop-eu",
+   "kind": "fig",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Grown birds in Europe, an estimate: 234,000–380,000 birds",
+   "key_sha256": "c341d2be33b2158e50a95e756bf0d5eb8660d95f45c56325319c435555e07c00",
+   "note": "The source says \"European population ... estimated at 234,000 […]\"; \"grown birds\" fairly renders mature individuals, and the hedge \"an estimate\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "In Ireland and the United Kingdom it was wiped out during the nineteenth century, because collectors took specimens and gamekeepers persecuted it. In recent years the bird has come back to the British Isles: some flew in from Europe, some escaped from falconers, and some were set free on purpose. Overall, Britain has some 620 pairs.",
+   "key_sha256": "827016bd380811dcf7638143e22e0bc77713946c10584420a8e1be5151de1036",
+   "note": "This matches \"extirpated in the […]\" and \"some 620 pairs […]\".",
+   "rests_on": [
+    "wp:Status/p1/s9",
+    "wp:Status/p1/s11"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A chick starts calling while still inside its shell, up to 38 hours ahead of hatching.",
+   "key_sha256": "e3b41cbf926b3948ab726375c39748e1d25fef5702c75cf8bd30bae605fb699a",
+   "note": "\"as much as […]\" becomes \"up to 38 hours ahead\": the hedge is kept, and calling from within […] is stated.",
+   "rests_on": [
+    "wp:Hatching_and_development/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The Azores, islands of Portugal, are named after the goshawk: açor is the Portuguese word for it.",
+   "key_sha256": "5ddc7cc971d61847e57f3d5ac09e6ad52c6b37402bd59e7fea7dcc5acffa8749",
+   "note": "The Azores, Portugal, take their name \"from the […])\".",
+   "rests_on": [
+    "wp:Human_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The explorers who found the islands believed that the birds of prey there were goshawks. In fact they were common buzzards or kites, as was found out later.",
+   "key_sha256": "9e1026d7731d662985598b33c24477c65ed7b4dd4184aebaa5cffeefac3b8777",
+   "note": "The explorers \"thought the birds […]\".",
+   "rests_on": [
+    "wp:Human_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "It has been seen going after prey on foot, at times running straight into thick bramble bushes, and into water as well.",
+   "key_sha256": "89448593420d1dfb0a42d5f769a873eaa06c63c525274ba102e179a2fb2d25a4",
+   "note": "The grounds say \"observed going on […]\". \"Straight\" and \"thick bramble bushes\" are plainer words for this.",
+   "rests_on": [
+    "wp:Hunting_behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "“Goshawk” goes back to the Old English word gōsheafoc, which means “goose-hawk”.",
+   "key_sha256": "2921192bb418b69c43caa776f4cf6712e24acab20c9dddbab639f445203f6f77",
+   "note": "\"comes from the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Even so, it seldom takes geese, which are generally much larger than it is.",
+   "key_sha256": "563c8253fa83ca627849e51e47e779d8d0ca8f21bb4d2ee7e2a166826f7c4ecc",
+   "note": "\"geese are seldom […]\": the line keeps both \"seldom\" and \"generally\".",
+   "rests_on": [
+    "wp:Other_birds/p1/s11"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1758, as Falco gentilis. The Latin word gentilis means “noble” or “gentle”: in the Middle Ages, flying goshawks in falconry was allowed to the nobility alone.",
+   "key_sha256": "d1f0aa6bb4e0f72197e32cb2196195a968008f6080100d494646dd93efb0013a",
+   "note": "The grounds give \"formally described in […] ... Falco gentilis\" and \"gentilis is […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Goshawks living in North America have been set apart, as of 2023, as a species of their own: the American goshawk.",
+   "key_sha256": "6f3cd00a855d69df9c76191ea3c65eb39301e5048cd5b2fed495f8917bdd3e12",
+   "note": "\"As of 2023 […]\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "A female can weigh over twice as much as a male.",
+   "key_sha256": "caf41097cc3fe8d7f76a80480ed05cce8ed62a07eeecf2d049a5106a758251b5",
+   "note": "\"The female can […]\": the line keeps this as a possibility with \"can\", and the ranges beside it (357–1,200 g against 758–2,200 g) agree.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "doubt",
+   "line": "A dove stands for “pigeons”. The three words are Wikipedia’s.",
+   "key_sha256": "fba2dd2080cfe700d0143741a49b07488342fbda0e24db44ba71586e30f04248",
+   "note": "All three words (pigeons, squirrels, rabbits) stand in the Wikipedia sentence. But the picture under \"pigeons\" was read as a general flying bird with \"no beak detail to say which kind\" and was held to be a stand-in, so \"A dove\" claims more than the picture shows.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s7",
+    "wp:Prey_spectrum/p1/s7",
+    "wp:Prey_spectrum/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "At the most, such a hare was 2.4 times as heavy as the bird that caught it.",
+   "key_sha256": "71855e95c02e17be99298d7b32a74d6ba9752f8b7260cf6fdce55bceb2270fd7",
+   "note": "The sentence says the adult mountain hares taken by female goshawks weighed \"up to 2.4 […]\", and the line says this as \"at the most … 2.4 times\".",
+   "rests_on": [
+    "wp:Prey_spectrum/p2/s4",
+    "wp:Hares_and_rabbits/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The book names “rarely obtained in the British Islands”, and the map does not draw it: the book knows it there only as a visitor that turns up at long intervals: a straggler, with no proof of breeding in Great Britain since before 1804.",
+   "key_sha256": "ab8cbc7af2816c87c51ffaa0288306204ece52be9db71de4dc53ada668ed028a",
+   "note": "The book has adults \"rarely obtained\" and immature birds that \"have occurred, at long intervals\", which is straggler wording under T2. It says the eyries were seen \"prior to 1804\" with \"no later proof\" of breeding in Great Britain, so the line's reason for not drawing these words holds.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The book names “a rare visitor to Heligoland”, and the map does not draw it: Heligoland is not the name of an area of the map’s set, and the book has the bird there only as a rare visitor.",
+   "key_sha256": "765ef7bef5a0bd06ead0d645e4de60373ed4e7cf2a91d90ae5b684486f49e4cb",
+   "note": "The book calls the bird \"a rare visitor to Heligoland\", and Heligoland is not plausibly an area name of its own; the set's names are not given here, so I judged that part only as far as the grounds show. The line's \"only as a rare visitor\" restates the book's words and does not call rare a straggler against T2.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The book names “Central Europe generally”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "33482bb1319ba4f2ddfe3faebeff68bc6bcfdccf98626eb040cfb6a6c3330ec7",
+   "note": "The book's \"Central Europe generally\" is a vague region and not an area name of the map's set, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the book’s Palestine is an old region, not one area of the map’s set.",
+   "key_sha256": "fd0bf6fe57f78b754fdd8b10ab0faa6c7c7ab7057a102d238bc92c52c12d5c12",
+   "note": "T24 rules that the book's \"Palestine\" may be wider than \"State of Palestine\" and is not drawn. The line says exactly this.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The book names “Eastward it ranges across Asia to the Sea of Okhotsk, Japan, and China”, and the map does not draw it: a direction and the ends of a range (“eastward … across … to”); a continent is not filled for such words.",
+   "key_sha256": "b64fbaf91ebd5b8fd1c43d7cd42311eb8c2dd23a9275f34647b2904d5357a585",
+   "note": "\"Eastward it ranges across Asia to the Sea of Okhotsk, Japan, and China\" is a direction with range limits, which is not drawn under T25/T7 practice. The line describes this correctly.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, with Great Britain, Finland, Russia in Asia and Japan added for sentences of Wikipedia’s. Norway and Sweden are filled for the book’s “Scandinavia”, Spain and Portugal for its “Spanish Peninsula”. Russia in Asia is filled whole, its treeless northern tundra too; so is Morocco, though the second line below names only its far north-west. Many lands of Europe, and Turkey and China, are left plain; the Caucasus and the Himalayas, two ranges of mountains, are not drawn as such. Egypt is filled for the book’s winter visits; the article has only stray birds reported there.",
+   "key_sha256": "906ab9dde3a4307d025132c0df75fc98823bd804955d7c2f4633e03635643649",
+   "note": "The map's list matches the line on every point: Lives covers the book's lands plus England, Scotland, Wales, Finland, Russia (in Asia) and Japan, the last ones resting on Wikipedia sentences and on T26. Scandinavia and the Spanish Peninsula are filled per T23 and T25, Morocco under Breeds is filled whole while the article names only \"extreme northwestern Morocco\", Egypt under Winters rests on the book's \"in winter it visits Egypt\", and the article has Egypt only among vagrants.",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "habitat3",
+    "nest1",
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is common in the forest-regions of Scandinavia and Russia, down to the Black and Caspian Seas”. The legend’s word rests on: the book has the bird common in the forest-regions of Scandinavia and Russia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d017e68570ae51a21bc2819ad5cbd12ac6e7364bd1b06fe2d34fb431bb32398c",
+   "note": "The book's \"common in the forest-regions of Scandinavia\" is a place of the bird. T23 draws Scandinavia as Norway (main part) and Sweden, so filling Norway's main part under Lives, without Svalbard and Jan Mayen (T12), follows the ruling; that the book means only the forest regions is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is common in the forest-regions of Scandinavia and Russia, down to the Black and Caspian Seas”. The legend’s word rests on: the book has the bird common in the forest-regions of Scandinavia and Russia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8297e36aa91c385743b4fe00f09c1737361023951cf2bd3b07af5fb0f0260f3d",
+   "note": "Under T23 the book's \"common in the forest-regions of Scandinavia\" fills Sweden whole under Lives. The book meaning only the forest regions is no fault under the page's rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is common in the forest-regions of Scandinavia and Russia, down to the Black and Caspian Seas”. The legend’s word rests on: the book has the bird common in the forest-regions of Scandinavia and Russia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "36d64df8fa6bf51a7e445752ac56accdca8007ba3e2aca45c052775e13db4a0d",
+   "note": "The book's \"common in the forest-regions of … Russia, down to the Black and Caspian Seas\" speaks of European Russia, so drawing Russia as its European part (T6, T13) under Lives fits the words. The book meaning only its forests is no fault under the rule.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundant in the wooded districts of Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51a76a87d08462ce35885f1926da7bcf05eaaf1095e8041b5a99663e8cfdc53b",
+   "note": "\"Abundant in the wooded districts of Germany\" says the bird is found in Germany. The book means only a part of the land, which is no fault under the rule, so filling it whole under Lives is right.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “not rare in many parts of France, especially Normandy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e85e7243d0d5df0c2416efc406605c5bb67ec0aacc9d28f00e9cbc71a86b796",
+   "note": "\"Not rare in many parts of France, especially Normandy\" gives France as a place of the bird. By T2 rare is not a straggler, and by T6 a European land is drawn as its main part. The book means only parts of France, which is no fault.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucía”. The legend’s word rests on: the book has the bird rather scarce and local in Italy and in the Spanish Peninsula, where it breeds as far south as Andalucía; by a ruling of the map’s owner of 7 Dec 2026 a book’s “the Spanish Peninsula” is drawn as the main parts of Spain and Portugal, and a land that a book calls scarce for a bird is filled. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "afcf3cfd4a45a6d3af4834b588b841bef1bf9fbf526db45f928f88817836a5b6",
+   "note": "\"In Italy ... it is rather scarce and local\" says the bird is found there. By T2 a land called scarce is filled. Drawing Italy as its main part follows T6 and T13.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucía”. The legend’s word rests on: the book has the bird rather scarce and local in Italy and in the Spanish Peninsula, where it breeds as far south as Andalucía; by a ruling of the map’s owner of 7 Dec 2026 a book’s “the Spanish Peninsula” is drawn as the main parts of Spain and Portugal, and a land that a book calls scarce for a bird is filled. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1e402c4625ce92725124bc634c2cbefeba7f07729892dc65aee059c1cba3061d",
+   "note": "\"In ... the Spanish Peninsula, it is rather scarce and local\" names the peninsula as a place of the bird, not only as a limit. By T12 it is drawn as Spain (main part), and by T2 scarce is filled, so Lives is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Italy, as well as in the Spanish Peninsula, it is rather scarce and local, though it breeds as far south as Andalucía”. The legend’s word rests on: the book has the bird rather scarce and local in Italy and in the Spanish Peninsula, where it breeds as far south as Andalucía; by a ruling of the map’s owner of 7 Dec 2026 a book’s “the Spanish Peninsula” is drawn as the main parts of Spain and Portugal, and a land that a book calls scarce for a bird is filled. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6321ccd012ea90b5b534ca7904c007e36640bb2729fd9672ddc789beb43277f8",
+   "note": "The book's \"the Spanish Peninsula\", where the bird is \"rather scarce and local\", is drawn by the owner's ruling T12 as the main parts of Spain and Portugal. Portugal (main part) is therefore filled as ruled, under Lives.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it even nests in Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c9150acc7bb7d3de66a7fdca6a76745f3f600351d811f034d63fe62930898c0f",
+   "note": "\"It even nests in Morocco\" names the area and says the bird nests there, so Breeds is right. Nothing in the grounds shows that T7 (a far land named only by an old book) covers Morocco.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter it visits Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b6bebf5ed526ad4867b409d512fba526100b48136fbc53a1ad808127e265d273",
+   "note": "\"In winter it visits Egypt\" makes Egypt a land of a season's visit. By T3 that is filled with the season as the legend's word, which here is Winters.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fc808288e9041a3ff854e00d1ba71a4b68931e0f78839b154eb787a24e98ec5d",
+   "note": "\"Sweeps continuously across […]\" says the bird lives through Asian Russia, so filling Russia (in Asia) under Lives is carried. Whether European Russia is also filled is not this place's question.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the areas “England”, “Scotland” and “Wales” are filled and listed under “Lives”, for these words of Wikipedia’s: “Great Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "16bded522ff6a965eca1664fcc5003d5f5af78fe040913252faf77f81519e605",
+   "note": "\"A fairly spotty […] ...)\" gives Great Britain as a place of the bird. \"Spotty\" is no hedge of presence, and by the ruling of 6 Dec a name holding several areas fills each of them, so England, Scotland and Wales are filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Finland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Finland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a755a95f7ae1f1ac1cc1145cc246b295c7b1be18558f31fb36d0312e4eb1f3f5",
+   "note": "\"Finland (6,000 pairs)\" among the countries \"most populated by goshawks\" names Finland as a place of the bird, without a hedge. Lives is right.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3a4fc2fc41295a373c17bf8373625064f5cc170391417cb2c8f843925771762c",
+   "note": "The sentence says \"they are found […] ... western China and Japan\". That states the bird is found in Japan, not merely a limit of a journey. Japan is named as a whole land, so the whole fill is in line with T4/T5, and \"Lives\" matches \"found\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7faf8b9da970d1a4d49b3c0ae83eaf029390fe1dfd78d53be44ddc579d31bec6",
+   "note": "The sentence speaks only of extirpation and recolonisation in the United […]. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8001",
+   "verdict": "true",
+   "line": "The hunter in the woods",
+   "key_sha256": "19fbaa112bb16a222e5dcb970b6e79a9f630eac499aca9e8e2f2131b20d82558",
+   "note": "The grounds call it \"a powerful hunter […]\" and speak of hunting flights \"through […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Hunting_behaviour/p1/s2",
+    "wp:Hunting_behaviour/p1/s1",
+    "wp:Hunting_behaviour/p2/s4",
+    "wp:Prey_spectrum/p1/s6",
+    "wp:Hunting_behaviour/p1/s6",
+    "wp:Hunting_behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c2fcd41ce015ba88894dd5ab29347088f9c9e4dbb74775563be534fbfd4b320c",
+   "note": "Everything under the title is length, wingspan, mass and plumage colour, which is size and look. The title adds no claim.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4ea2f43364e6aab3dcd2623a86afe958bd7c9b3231fa599a70d2f7eecd77a8b7",
+   "note": "The name stands over \"Clutch size almost […]\". The figure is the number of eggs in a clutch, and the name claims nothing more.",
+   "rests_on": [
+    "wp:Eggs/p1/s6"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "86f8635264ad51e2ba67f2074ead9296ea9106781c8797e1a3706996202d0cd2",
+   "note": "The part holds solitary or paired habits, territoriality and display flights (behaviour) and the calls (voice). The title matches what stands under it.",
+   "rests_on": [
+    "wp:Territoriality/p1/s1",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p1/s3",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8001",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "5356708f50a5cee887919be76aa9da0e0a127757f49cac9a250a52bb12f0dc0d",
+   "note": "The part gives the distribution from Wikipedia (\"distributed in Eurasia\", \"found in most […]\") and from the 1899 book, with the map. Lines on strays and winter visits stand under it as range notes, and the plain title claims nothing beyond the range.",
+   "rests_on": [
+    "habitat3",
+    "habitat3",
+    "habitat3",
+    "habitat3",
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Status/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "nest1",
+    "nest1",
+    "range1",
+    "range2",
+    "habitat2",
+    "habitat3",
+    "habitat3",
+    "nest1",
+    "range4",
+    "habitat3",
+    "nest1",
+    "range1",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s5",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "hare",
+   "kind": "fig",
+   "round": "14005",
+   "verdict": "true",
+   "line": "Grown mountain hares caught by females in Fennoscandia: 2,700–3,627 g",
+   "key_sha256": "cc5046129c668241a41c447fee7aadfff74ea3a419de5abf9ca6367666949004",
+   "note": "The sentence says \"adult mountain hares […]\". The number, the unit, the span and the name all match, and \"grown\" is a plain word for \"adult\".",
+   "rests_on": [
+    "wp:Hares_and_rabbits/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "14005",
+   "verdict": "doubt",
+   "line": "In most parts of its range, a few groups of animals dominate what it eats. Among birds these are mainly the following, roughly from the most important down: the crow family, pigeons and grouse, pheasants and thrushes, and woodpeckers. Among mammals they are squirrels, hares and rabbits.",
+   "key_sha256": "3cb4172116d9b2596431342c54b9c6013d138c83beff55fd7d9f6b49adbc8081",
+   "note": "The source gives one list \"in roughly descending […]\". The line pairs \"pigeons and grouse\" and \"pheasants and thrushes\", which can be read as shared ranks the source does not give. It also says of mammals plainly \"they are\", where the source's \"mainly\" covers the whole list.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "14005",
+   "verdict": "true",
+   "line": "A male bringing food gives either a quick call, high in pitch, or a croaking one that sounds quite different.",
+   "key_sha256": "844025bd147fb3bfa05063c097ee0163d7e4c022e5f1950a7aa3e733e5a2e3d6",
+   "note": "The source says \"The male calls […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "14005",
+   "verdict": "true",
+   "line": "A flying bird stands for “pigeons”. The three words are Wikipedia’s.",
+   "key_sha256": "6d200894bcfd0582ebf16ba909f974c6a1d621a3111e0a35dc590b68ba3f6c68",
+   "note": "The picture under \"pigeons\" is held to be a stand-in, a general flying bird, and the line says only that it stands for the word. \"Pigeons\", \"squirrels\" and \"rabbits\" all appear in the Wikipedia sentence.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s7",
+    "wp:Prey_spectrum/p1/s7",
+    "wp:Prey_spectrum/p1/s7"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "14005",
+   "verdict": "true",
+   "line": "At the most, such a hare was 2.4 times as heavy as the bird that caught it.",
+   "key_sha256": "6d078e4c223aa52e8c8913aff6068590759363acd02f8132735a950c851c4958",
+   "note": "The source says the hares weighed \"up to 2.4 […]\", meaning the female goshawks'. \"At the most\" keeps the hedge \"up to\".",
+   "rests_on": [
+    "wp:Prey_spectrum/p2/s4",
+    "wp:Hares_and_rabbits/p1/s9"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "14005",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1addd7572864ddd95fec01fd2e6766039c51d380e2b0cd2718371d44b3d329a1",
+   "note": "The title stands over lines on solitary habits, territories, display flights and calls. All of these are behaviour and voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Territoriality/p1/s1",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p1/s3",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Accipiter gentilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "14006",
+   "verdict": "true",
+   "line": "In most parts of its range, a few families of animals dominate what it eats. They are mainly these: among birds, roughly from the most important down, the crow family, pigeons, grouse, the pheasant family, thrushes and woodpeckers; among mammals, squirrels, rabbits and hares.",
+   "key_sha256": "413c086a8345ef8d973f040fa71f381b7ca3c232f27648900fdd2f9ee20ee707",
+   "note": "The line keeps the source's hedges: 'a few prey […]' and 'in roughly descending […]'. Reading 'pheasants' as 'the pheasant family' fits, since the source lists prey families, and leaving out the tree versus ground squirrel detail is an allowed omission.",
+   "rests_on": [
+    "wp:Prey_spectrum/p1/s7"
+   ]
+  }
+ ]
+}

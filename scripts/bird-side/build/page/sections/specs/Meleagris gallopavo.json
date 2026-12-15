@@ -1,0 +1,973 @@
+{
+ "bird": "Meleagris gallopavo",
+ "slug": "wild-turkey",
+ "name": "Wild Turkey",
+ "sources": {
+  "wikipedia": "Wild_turkey",
+  "wikidata": "Q26844"
+ },
+ "why": [
+  "The lead is the wild bird behind the tame one: the article opens by naming it the forebear of the domestic turkey, and the 1903 book calls the Mexican bird the original of the domestic race. A child knows the farm bird; the page starts there.",
+  "Where the sources give numbers they are drawn: the weights of male, female and the record male stand on one ruler. The fall to 30,000 birds and the return to millions is told under Conservation in lines, because the build has no unit for millions of birds. The map fills the six states that the 1903 book names as places of the bird, and Mexico, three provinces of Canada and three more states from Wikipedia."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf209",
+  "alt": "An old black-and-white picture of two big birds on open ground, with trees behind them. The nearer one stands seen from the side, its small head held high on a long neck, a tuft hanging from its breast and its feathers marked like scales; a smaller one stands farther back.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap491"
+  },
+  "credit": "From Coues, 1903, p. 729, in the middle of the page. The picture is signed Edwin Sheppard. The caption says it is from “Game Birds of North America,” by D. G. Elliot."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tame turkey’s wild ancestor",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This wild bird is the ancestor of the domestic turkey. The tame kind was first bred from one of its subspecies, the wild turkey of southern Mexico.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Native peoples in Mexico were the first to tame turkeys. In colonial times tame ones were taken to Europe, and in the 1600s European settlers carried tame turkeys to the north of North America.",
+      "on": [
+       "wp:Range_and_population/p1/s3",
+       "wp:Range_and_population/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is the heaviest bird of its order, the Galliformes, and one of the heaviest birds in the world that can fly.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book calls the Mexican bird the original of the tame race, and says it was this form, taken to Europe, that Linnaeus named gallopavo.",
+      "on": [
+       "tame"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A grown male’s length, normally",
+       "stat": {
+        "id": "len-m",
+        "fig": "100–125",
+        "unit": "cm",
+        "as": "100–125 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A grown female’s length, typically",
+       "stat": {
+        "id": "len-f",
+        "fig": "76–95",
+        "unit": "cm",
+        "as": "76 to 95 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.25–1.44",
+        "unit": "m",
+        "as": "1.25 to 1.44 m",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight, normally",
+        "stat": {
+         "id": "w-m",
+         "fig": "5–11",
+         "unit": "kg",
+         "as": "5 to 11 kg",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown female’s weight, typically",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.5–5.4",
+         "unit": "kg",
+         "as": "2.5–5.4 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The record male, by a turkey federation’s report",
+        "stat": {
+         "id": "w-rec",
+         "fig": "17.06",
+         "unit": "kg",
+         "as": "17.06 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The record is the one reported by a body called National Wild Turkey Federation."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body feathers are dark, generally blackish, and shine like copper. Hens are duller all over, brown and grey.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown male’s head is big, bare of feathers and reddish; his throat is red, with red wattles there and on the neck.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male typically has one “beard” or more: coarse filaments like hair, in a tuft that grows from the middle of his breast. About one hen in ten has a beard too, usually thinner and shorter.",
+      "on": [
+       "wp:Description/p5/s6",
+       "wp:Description/p5/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers hardwood forest, or hardwoods mixed with conifers, broken by scattered openings like orchards, fields, pastures and seasonal marshes.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "At twilight most turkeys go to roost in trees, well above the ground, for safety: they see very well by day but very poorly at night.",
+      "on": [
+       "wp:Flight/p2/s1",
+       "wp:Flight/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book says of the wild turkey of the east, the form it calls fera, that it lives in woodland and stays all year wherever it is found. Turkeys do not migrate: where winters are snowy, conifer trees give them shelter during blizzards.",
+      "on": [
+       "woodland",
+       "H:f",
+       "wp:Flight/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Foraging/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike. It finds its food on the ground, or climbs into small trees and shrubs for it.",
+      "on": [
+       "wp:Foraging/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Best liked are acorns, nuts and the other hard fruits of trees, and with them seeds, berries, buds, leaves, roots, fern fronds and insects.",
+      "on": [
+       "wp:Foraging/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "10–14",
+        "unit": "eggs",
+        "as": "10–14 eggs",
+        "on": [
+         "wp:Social_structure_and_mating/p3/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "10–14 or more",
+         "to": "(11–13)"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs, at least",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "at least 28 days",
+        "on": [
+         "wp:Social_structure_and_mating/p3/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "The young leave the nest in",
+       "stat": {
+        "id": "leave",
+        "fig": "12–24",
+        "unit": "hours",
+        "as": "about 12–24 hours",
+        "on": [
+         "wp:Social_structure_and_mating/p3/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow dip in the dirt, with woody plants growing thickly all round it.",
+      "on": [
+       "wp:Social_structure_and_mating/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A hen usually lays one egg a day. A 1903 book calls the eggs creamy or buff, finely speckled or spotted with chocolate and reddish-brown.",
+      "on": [
+       "wp:Social_structure_and_mating/p3/s3",
+       "eggs"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To show off to females, a male puffs his feathers out, spreads his tail and drags his wings. This is most often called strutting.",
+      "on": [
+       "wp:Social_structure_and_mating/p1/s2",
+       "wp:Social_structure_and_mating/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A turkey’s head and neck are red, white and blue. The colours can change with its mood: solid white means the most excited.",
+      "on": [
+       "wp:Social_structure_and_mating/p1/s4",
+       "wp:Social_structure_and_mating/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "In early spring males gobble to let females and rival males know that they are there. A gobble can be heard as far as a mile away.",
+      "on": [
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "For all their weight, wild turkeys are fast, agile fliers, unlike tame ones. Usually a flight stays low over the ground and is no longer than 400 m.",
+      "on": [
+       "wp:Flight/p1/s1",
+       "wp:Flight/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Now and then a tom attacks a parked car or a shiny surface: he thinks he sees another turkey there and must defend his territory.",
+      "on": [
+       "wp:Predators/p5/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-TX",
+       "US-CO",
+       "US-NM",
+       "US-AZ"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "srange",
+       "from": "Wild in western Texas",
+       "to": "Arizona"
+      }
+     },
+     {
+      "area": [
+       "US-KS",
+       "US-MO"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "frange",
+       "from": "become rare in Kansas and Missouri",
+       "to": "become rare in Kansas and Missouri"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "srange",
+       "from": "and southward",
+       "to": "and southward"
+      },
+      "why": "a direction; it names no land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "frange",
+       "from": "Eastern U. S.",
+       "to": "South Dakota and Nebraska"
+      },
+      "why": "the book gives the east of the United States as the bird’s range, under the words “Eastern U. S.”, and narrows it by limits (“from …”, “S. to …”, “W. to …”, “S. W. to …”). Where a source gives “Eastern U. S.” as a place of a bird, the main part of the United States is filled whole. This page does not fill it for these words, so its map shows less here than the book says. Ontario is named only as an end the range starts from; then comes a range the book calls former, and three states it says the bird was lately gone from"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "frange",
+       "from": "still abundant in the Indian Territory",
+       "to": "still abundant in the Indian Territory"
+      },
+      "why": "a name of the book’s time; no area of the map’s set is called so"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "limits",
+       "from": "The present northern limits",
+       "to": "Minnesota"
+      },
+      "why": "the book gives these as the northern limits of the range, some portions of each: they tell how far north the range reaches and are no places of their own; southern Ontario comes with a “probably”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas, Colorado, New Mexico, Arizona, Kansas and Missouri are filled whole for the book. Of Texas it names only parts, and in Kansas and Missouri it calls the bird rare. The book’s “Eastern U. S.” is not drawn: “About this map” lists it with the other things the book names that are not drawn.",
+    "on": [
+     "srange",
+     "frange"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4",
+      "from": "northwestern portions of Mexico"
+     }
+    },
+    {
+     "area": "CA-ON",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+      "from": "Ontario"
+     }
+    },
+    {
+     "area": "CA-MB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+      "from": "Southeastern Manitoba"
+     }
+    },
+    {
+     "area": "CA-QC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+      "from": "Southwestern Quebec"
+     }
+    },
+    {
+     "area": "US-ME",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s2",
+      "from": "Maine"
+     }
+    },
+    {
+     "area": "US-FL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Osceola_wild_turkey_or_Florida_wild_turkey_(Meleagris_gallopavo_osceola)/p1/s1",
+      "from": "Florida peninsula"
+     }
+    },
+    {
+     "area": "US-OK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Rio_Grande_wild_turkey_(Meleagris_gallopavo_intermedia)/p1/s1",
+      "from": "Oklahoma"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Six states are filled for a 1903 book’s words. Mexico, Manitoba, Ontario, Quebec, Maine, Florida and Oklahoma are filled for sentences of Wikipedia’s; of all but Ontario and Oklahoma those sentences name only a part, or name the state as an end of a range. The map shows less than the range: Wikipedia has one subspecies over the whole eastern half of the country, and of that half the map fills only Maine, Florida and Missouri. Minnesota and Illinois, which that sentence names for how far west the range goes, are not drawn. Wikipedia’s sentences name more states than are drawn here, Oregon, Utah and California among them. The Maritime Provinces, New Zealand and Hawaii, named in the lines below, are not drawn either.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw7",
+     "mapw8",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "North America is its native land. When Europeans reached the New World, wild turkeys were found from the south-east of the United States to Mexico.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Range_and_population/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Canada the range reaches into south-eastern Manitoba, Ontario, south-western Quebec and the Maritime Provinces. In Mexico, Gould’s wild turkeys are abundant in parts of the north-west.",
+      "on": [
+       "wp:Eastern_wild_turkey_(Meleagris_gallopavo_silvestris)/p1/s3",
+       "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s2",
+       "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Game officials moved wild-caught birds to new ground, some of it in western states outside the native range. After introductions, New Zealand and Hawaii also have populations of some size living wild.",
+      "on": [
+       "wp:Range_and_population/p3/s3",
+       "wp:Range_and_population/p3/s4",
+       "wp:Range_and_population/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By the start of the 1900s, overhunting and the loss of habitat had made the wild turkey’s numbers and range plummet.",
+      "on": [
+       "wp:Range_and_population/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Game managers estimate that as few as 30,000 wild turkeys were left in the whole United States by the later 1930s. Before people began to bring them back, they had died out in 18 states.",
+      "on": [
+       "wp:Range_and_population/p2/s1",
+       "wp:Range_and_population/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hand-reared birds, set free at first, could not survive in the wild. Later, game officials protected the wild birds that were left, let their numbers grow, caught the surplus with a device that shot a net over them, and moved it to land without turkeys, again and again.",
+      "on": [
+       "wp:Range_and_population/p3/s1",
+       "wp:Range_and_population/p3/s2",
+       "wp:Range_and_population/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Numbers rebounded. In 1973 the United States had an estimated 1.3 million wild turkeys; today’s estimates put the whole population of wild turkeys at 7 million.",
+      "on": [
+       "wp:Range_and_population/p3/s6",
+       "wp:Range_and_population/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Males may court hens in pairs. Genetic tests show the two are close relatives, and in one study the dominant male of such a pair fathered six more eggs, on average, than a male that courted alone.",
+      "on": [
+       "wp:Social_structure_and_mating/p2/s1",
+       "wp:Social_structure_and_mating/p2/s2",
+       "wp:Social_structure_and_mating/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Did Benjamin Franklin want the turkey for America’s national bird? A myth, that story has been called: in public he never proposed the turkey as a symbol of the nation.",
+      "on": [
+       "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p1/s1",
+       "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p3/s1",
+       "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus named it Meleagris gallopavo in 1758. Meleagris is Ancient Greek for a guineafowl; gallopavo joins the Latin gallus, a fowl, and pavo, a peacock.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A grown male is a tom or gobbler, a grown female a hen, and a young male a jake. A jake differs from a tom in his very short beard and in a tail fan whose middle feathers are longer.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p6/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book heads the wild bird of the east “Common Wild Turkey of Eastern North America”, and the Mexican bird “The Turkey. Domestic Turkey. Mexican Turkey.”",
+   "on": [
+    "H:f",
+    "H:s"
+   ],
+   "why": "was the third line of Its names, read true; cut when the map’s new places took the page past 60 statements"
+  },
+  {
+   "say": "By 1620 tame turkeys were common enough for the Pilgrim settlers of Massachusetts to bring some along from England. They were unaware that a bigger, closely related bird already lived in the forests there.",
+   "on": [
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s6",
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s7"
+   ],
+   "why": "was the third fun fact, read true; taken out because no statement of the page may rest on the section on the south Mexican subspecies (see the doubts), and no other section tells it"
+  },
+  {
+   "say": "One subspecies, the south Mexican one, was thought as of 2010 to be critically endangered.",
+   "on": [
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s1",
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s9"
+   ],
+   "why": "was a small line under Conservation, read true; taken out for the same reason, and no other section tells it"
+  },
+  {
+   "say": "In the mid-1500s the Spaniards took tame turkeys to Europe, where they spread from Spain to France, and later to Britain, as farmyard birds.",
+   "on": [
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s6"
+   ],
+   "why": "was the second half of the lead’s second line, read true; taken out for the same reason. That line now rests on two sentences of another section, which tell of Europe and of the settlers and not of Spain, France and Britain"
+  },
+  {
+   "say": "A picture of grain with Wikipedia’s word “seeds”.",
+   "on": [
+    "wp:Foraging/p1/s2"
+   ],
+   "why": "was the fourth food picture; cut when the map’s new places took the page past 60 statements. The line under the pictures still names seeds"
+  },
+  {
+   "say": "Now and then a turkey also eats a salamander, a lizard or a small snake.",
+   "on": [
+    "wp:Foraging/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps the plants and the insects, which the pictures show"
+  },
+  {
+   "say": "Turkeys often feed where cows graze, like cropland once it is harvested, and sometimes come to bird feeders in back yards.",
+   "on": [
+    "wp:Foraging/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "They like best to eat early in the morning and late in the afternoon.",
+   "on": [
+    "wp:Foraging/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Open forest of old trees, with many kinds of tree mixed through it, appears to be what it likes best.",
+   "on": [
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "says little more than the line on hardwood forest with openings"
+  },
+  {
+   "say": "Because turkeys nest on the ground, predators prey on them heavily, and on their nests.",
+   "on": [
+    "wp:Social_structure_and_mating/p3/s7"
+   ],
+   "why": "the page ran long; the card’s line and the nest line both say the nest is on the ground"
+  },
+  {
+   "say": "An egg is 4.9–6.9 cm long and 4.1–4.7 cm wide.",
+   "on": [
+    "wp:Social_structure_and_mating/p3/s4"
+   ],
+   "why": "the page ran long; Nesting has three figures already. The 1903 book’s size, 2.45 × 1.85, has no unit and is not shown either"
+  },
+  {
+   "say": "When a predator comes near, turkeys and their young usually run off rather than take wing; if pressed, they may fly a short way.",
+   "on": [
+    "wp:Predators/p3/s5"
+   ],
+   "why": "the page ran long; the line on flight says how short a flight is"
+  },
+  {
+   "say": "Males also make a low drumming sound, by moving air in a sac in the chest.",
+   "on": [
+    "wp:Vocalizations/p1/s5"
+   ],
+   "why": "the page ran long; the gobble is the call a child knows"
+  },
+  {
+   "say": "The article lists twelve calls, from the assembly call to the putt.",
+   "on": [
+    "wp:Vocalizations/p1/s1"
+   ],
+   "why": "a row of names that tells a child nothing without the sounds"
+  },
+  {
+   "say": "The Franklin story goes back to a letter of January 1784 to his daughter, in which he thought the turkey much the more respectable bird, next to the bald eagle.",
+   "on": [
+    "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p1/s1",
+    "wp:Benjamin_Franklin_and_the_myth_of_U.S._national_bird_suggestion/p2/s10"
+   ],
+   "why": "the page ran long; the fun fact keeps to what is a myth and what he never did"
+  },
+  {
+   "say": "A 1903 book translates gallus as a cock and pavo as a pea-fowl.",
+   "on": [
+    "H:s"
+   ],
+   "why": "nearly what the article says (a fowl, a peacock), which stands under Its names"
+  },
+  {
+   "say": "In Spanish the south Mexican subspecies is best known as guajolote, a name that comes down from the Aztecs.",
+   "on": [
+    "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s8"
+   ],
+   "why": "the page ran long; Its names keeps the scientific name, the names of male, female and young, and the book’s headings"
+  },
+  {
+   "say": "A 1903 book gives the male up to 30 pounds or more, though averaging much less, and the female about 12 pounds.",
+   "on": [
+    "weight"
+   ],
+   "why": "in pounds, and said of the Mexican bird; it agrees with the article’s weights, which stand on the ruler"
+  },
+  {
+   "say": "A 1903 book has it breeding from February to June, mostly in April and May.",
+   "on": [
+    "woodland"
+   ],
+   "why": "the page ran long; the article gives March and April only for the start of courtship"
+  },
+  {
+   "say": "By two large studies a grown male weighs 7.6 kg on average and a grown female 4.26 kg.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "both lie inside the spans on the ruler, which has three rows already"
+  },
+  {
+   "say": "A turkey has roughly 5,000 to 6,000 feathers.",
+   "on": [
+    "wp:Description/p6/s4"
+   ],
+   "why": "weighed as a fun fact; the ones shown are things turkeys or people did"
+  },
+  {
+   "say": "Now and then turkeys look for food beside squirrels and deer, and may play with them too.",
+   "on": [
+    "wp:Positive_relationships_with_other_wild_species/p1/s1"
+   ],
+   "why": "weighed as a fun fact; the page ran long"
+  },
+  {
+   "say": "When a tom is excited, the snood, a fleshy flap on his bill, grows larger, and his bare head and neck go red.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "the page ran long; the changing colours of the head are told under Behaviour"
+  },
+  {
+   "say": "The tail is 24.5 to 50.5 cm long, an adult’s bill 2 to 3.2 cm.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5"
+   ],
+   "why": "measures of parts; the page ran long"
+  },
+  {
+   "say": "Since the 1980s wild turkeys have been brought back to more than one Canadian province, and by 2018 they seemed to do very well there.",
+   "on": [
+    "wp:Range_and_population/p3/s8",
+    "wp:Range_and_population/p3/s9"
+   ],
+   "why": "the page ran long; Range names the provinces the eastern subspecies reaches"
+  },
+  {
+   "say": "King George II, the story goes, had some thousands of them in a park near London.",
+   "on": [
+    "wp:Range_and_population/p4/s2"
+   ],
+   "why": "about people more than about the bird, and told as hearsay"
+  },
+  {
+   "say": "Many Native American peoples used turkey feathers in headgear and cloaks; the Lenape have three clans, and one is named for the turkey.",
+   "on": [
+    "wp:Significance_to_U.S._Native_Americans/p1/s5",
+    "wp:Significance_to_U.S._Native_Americans/p2/s1",
+    "wp:Significance_to_U.S._Native_Americans/p2/s2"
+   ],
+   "why": "about people more than about the bird; the page ran long"
+  },
+  {
+   "say": "A 1903 book says of the turkeys as a family that the head and upper neck are naked, with a dewlap on the throat, and that a tuft of hair-like feathers hangs on the breast.",
+   "on": [
+    "wattles",
+    "beard"
+   ],
+   "why": "said of the family, not of this bird alone; the article’s lines on the head and the beard say as much"
+  },
+  {
+   "say": "A 1903 book says the female is less lustrous, smaller and spurless.",
+   "on": [
+    "sexes"
+   ],
+   "why": "said of the genus; the article’s line on the duller hen stands under Size and look"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives 1.25 to 1.44 m. Wikidata gives 119 with a unit that the pinned item has no words for (the packet says the statement may be shown; the generator refuses it for the missing words). If the unit is the centimetre, 119 lies below Wikipedia’s span. The card prints 135. Only Wikipedia’s is shown.",
+  "The weight: the 1903 book gives the male up to 30 lbs. or more and the female about 12 lbs., of the Mexican bird. That is about 13.6 kg and 5.4 kg, and agrees with the article (a male over 13.8 kg is uncommon but not rare; a female up to 5.4 kg). The book’s measure is in pounds and no figure of the data, so it stands among the candidates and not on the ruler.",
+  "The hedges of the two sentences on size: “normally” stands before the male’s weight and “typically” before the female’s. A second reader took “typically” to govern the female’s length as well, so the names over all four figures keep the hedge of their sentence.",
+  "The record weight is, by the article, one body’s report. A second reader would not take “the heaviest male on record” without that, so the row’s name says it is a federation’s report, and the note under the ruler names the body.",
+  "The book’s line on woodland is said of the form fera. A second reader would not take it for the turkey as a whole, so the line names the form, and rests on the book’s heading for it too.",
+  "The sentence on the north-west of Mexico says “they”; it stands in the article’s part on Gould’s subspecies. A second reader doubted the line while it said wild turkeys in general; it now names Gould’s wild turkeys and rests also on the sentence that names them.",
+  "The clutch: the article has 10–14, the 1903 book 10–14 or more, ordinarily 11–13. They agree; both are shown.",
+  "The eggs’ colour is the book’s alone; the article gives the size of an egg and not its colour.",
+  "The book treats two forms: “M. gallopavo”, which it takes for the Mexican bird and the tame one, and “M. g. fera”, the common wild turkey of the east. Today’s species holds both. The box behind each “i” says of which form the book speaks.",
+  "A second reader read that fill false: it took in North Dakota, South Dakota and Nebraska, which the same passage sets apart as lately lost to the bird. What the book names outright as places of the bird is filled state by state: Texas, Colorado, New Mexico and Arizona (“Wild in …”, said of the Mexican bird), and Kansas and Missouri (“become rare in …”: a rare bird is still there, and is no straggler).",
+  "The map, the northern limits: the book’s sentence on the present northern limits names seven states (Pennsylvania, Ohio, Indiana, Illinois, Michigan, Wisconsin, Minnesota), “some portions” of each. They are not filled: the book’s own word is limits, and by the rule a limit is no place of its own. One could read “include some portions of” as placing the bird there; a second reader is told to answer false where the words are only a limit, so the states are listed as not drawn.",
+  "The map, the Indian Territory: a name of 1903 that no area of the set has. It was not the same land as today’s Oklahoma, so it is not taken for an older name of that state. Oklahoma is filled for a sentence of the article that names it outright (clause “named”).",
+  "The map, places from sentences: seven areas, where the guides say about six. Mexico, Ontario, Manitoba and Quebec stand as before. New: Maine, as an end of the eastern subspecies’ range (on the map it joins Quebec); Florida, for the sentence that has one subspecies most common on its peninsula (clause “part”; as an end in the eastern subspecies’ sentence it would stand apart from the other fills); Oklahoma. Missouri stands in the eastern subspecies’ sentence too, but is the book’s already.",
+  "The map, Minnesota and Illinois: they were filled as ends of the eastern subspecies’ range (clause “end”: Minnesota joins Manitoba and Ontario, Illinois joins Missouri). A second reader doubted the place: the words are a western limit, and it is unclear whether the bird lives through these states or only reaches their edges. A place that is doubted is taken out, so both are plain, and the line under the map says so.",
+  "The map, Hawaii: the article has an introduced population there. It is not drawn (introduced, cut off); the line under the map says so.",
+  "The map, kind: the book calls the bird resident wherever found, which would carry “All year”. The book’s fills are “Lives”, like the places from Wikipedia, so that one bird that does not migrate is not drawn in two colours.",
+  "The map, Ontario: the book names southern Ontario twice, once as an end the range starts from and once with “probably”; neither fills it by the rule. It is filled for the article’s sentence on the eastern subspecies in Canada (clause “named”), with Manitoba and Quebec (clause “part”). The Maritime Provinces of the same sentence are not drawn: the set has no area of that name, and the sentence names none of the three provinces.",
+  "The map, Mexico: filled for the article’s sentence that has Gould’s subspecies abundant in the north-west of Mexico (clause “part”). The book only says “southward” and calls the bird Mexican; that names no land.",
+  "The map, not added: states that sentences of the article name and the map leaves plain, to stay near the guides’ count: Oregon and Utah (in the sentence that names Oklahoma), Montana, Wyoming and South Dakota (in the sentence on Merriam’s subspecies; of South Dakota the 1903 book says the bird was lately gone), California (introduced there), Idaho (named in passing). Also not added: “much of Canada”, which would fill the whole country where the provinces say less; Hawaii, New Zealand, Germany and the Czech Republic (introduced, cut-off populations); Guatemala (an old find of bones, not a place of the bird today).",
+  "The book’s passage on the eastern range is given in two parts: the data left out a clause between them (on New England), whose print could not be read for certain.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status of the species. It calls the south Mexican subspecies critically endangered (2010) and speaks of the threatened standing of Gould’s subspecies; a status of a subspecies alone is not the bird’s, so both sentences are in status_read, and neither is told on the page: the small line on the first was taken out with the other lines that rested on its section. The generator’s pattern does not find the sentence on Gould’s; it is listed all the same.",
+  "The section on the south Mexican subspecies: no statement of the page cites it. For every sentence a statement cites the generator writes a source line that names the sentence’s section, and this section’s name is seven words in a row of one of its own sentences, so the build’s checker read five such source lines as the article’s words. Taken out, and now among the candidates: the small line on that subspecies’ status, the fun fact on the Pilgrims’ tame turkeys, and the half of the lead’s second line that told of the Spaniards, Spain, France and Britain. That line now rests on two sentences of the part on range and population. status_read still names the section’s sentence on a status: the generator asks for every such sentence, and the entry puts no text on the page; four candidates name sentences of the section too, and a candidate is not shown.",
+  "The article’s sentences on dying out in 18 states, and in New York and Vermont, speak of states, not of a status of the species; they are not in status_read.",
+  "Three numbers of birds (30,000; 1.3 million; 7 million) stand in lines and not on a ruler: the first sentence does not name the unit beside its figure, and the build has no unit for millions. A request is written.",
+  "The flight of 400 m is said in a line: its sentence hedges with “no more than”, which the generator reads as “more than”, so that it cannot stand as a figure. The gobble’s mile is the article’s own unit; the article gives no metric figure for it.",
+  "Not used from Wikidata: the diel cycle (diurnality; its source is given only as an item number), the main food sources (no source), the two range map images (files of someone else’s).",
+  "The lead: the tie to the tame turkey is taken as what the bird is known for; that it is the heaviest of its order stands in the lead’s third line, and the strut and the gobble under Behaviour and voice.",
+  "The picture: the cut shows two birds; the book’s caption says only “Wild Turkey”, and no line of the page says which is male and which female.",
+  "Length: 60 statements and about 1,370 words on the face, above the guide’s aim; the map with its legend and two lines, and the sources, take a large part of them. The cuts made for length are among the candidates. When the map was filled state by state it took four statements more; to stay at 60, four lines that had been read true were cut. Two of them, the female’s length and the book’s clutch, came back when the two lines on the south Mexican section went out; the book’s headings and the food picture for seeds are still among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Range_and_population/p2/s2",
+   "why": "tells where the bird had nearly died out by the 1940s (Canada) and how far it had shrunk in the United States: no Red List category, no listing and no year of one"
+  },
+  {
+   "on": "wp:South_Mexican_wild_turkey_(Meleagris_gallopavo_gallopavo)/p1/s9",
+   "why": "a status of one subspecies alone (the south Mexican), given without naming the Red List; not told on the page"
+  },
+  {
+   "on": "wp:Gould's_wild_turkey_(Meleagris_gallopavo_mexicana)/p1/s9",
+   "why": "speaks of the threatened standing of one subspecies alone (Gould’s): no Red List category and no year"
+  }
+ ]
+}

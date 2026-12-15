@@ -1,0 +1,855 @@
+{
+ "bird": "Strigops habroptila",
+ "slug": "kakapo",
+ "name": "Kākāpō",
+ "sources": {
+  "wikipedia": "K%C4%81k%C4%81p%C5%8D",
+  "wikidata": "Q179959"
+ },
+ "why": [
+  "The lead is the one thing no other parrot shares: it cannot fly, and it is the heaviest of them. The packet names no figure of the book, so the page opens with its lead and two rulers: the weight of male and female, and how small a share of the body is breast muscle.",
+  "The 1865 book gives a heading and two passages: one on the first skin and the feather plumes, one on where the bird had lived and what was destroying it. They stand under Its names, Range and Conservation. The booming of the males stands under Behaviour and among the fun facts; the life span stands under Conservation, which is titled for it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The parrot that cannot fly",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No other parrot in the world is flightless, and none is heavier.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A hyacinth macaw, the largest parrot that flies, is about 400 g lighter than a kākāpō on average.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-male",
+         "fig": "2",
+         "unit": "kg",
+         "as": "2 kg",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-female",
+         "fig": "1.5",
+         "unit": "kg",
+         "as": "1.5 kg",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "The males are a good deal heavier than the females."
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Its wings are short for its size, and its breastbone lacks the keel, the part to which other birds’ flight muscles are fixed.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Breast muscle, as a share of its weight",
+        "stat": {
+         "id": "chest",
+         "fig": "3.3",
+         "unit": "%",
+         "as": "3.3%",
+         "on": [
+          "wp:Ecology_and_behaviour/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "With so little of it, the wings cannot lift the bird’s heavy body from the ground."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long an adult can be",
+       "stat": {
+        "id": "len",
+        "fig": "58–64",
+        "unit": "cm",
+        "as": "from 58 to 64 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "82",
+        "unit": "cm",
+        "as": "82 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, its feathers are a yellowish moss-green with bars or mottling of black, or of a dark brownish grey. Among the native plants these colours blend in well.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A disc of fine feathers round its face is like an owl’s face.",
+      "on": [
+       "wp:Description/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is easy to tell from a male: her head is narrower and less domed, and her tail is longer for her body.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Kākāpō once lived in many kinds of country: tussock land, scrub and coasts as well as forest.",
+      "on": [
+       "wp:Habitat/p1/s3",
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Fiordland, ground covered by the rubble of avalanches and slips, where plants were growing back and fruiting heavily, came to be known as “kākāpō gardens”.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology_and_behaviour/p3/s4",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology_and_behaviour/p3/s4",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”. “Seeds”, “fruits” and “berries” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats only plants: besides seeds, fruits and berries there are nuts, pollen, moss and fungi, roots, leaf buds and green shoots, even the bark of trees.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Rimu fruit is a special favourite: in seasons when there is plenty of it, a kākāpō will eat nothing else.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Its beak strips the nourishing parts from a plant and leaves a ball of fibre that cannot be digested: a telltale sign that a kākāpō is about.",
+      "on": [
+       "wp:Feeding/p1/s6",
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, per breeding cycle",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "1–4 eggs",
+        "on": [
+         "wp:Breeding/p6/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "The eggs hatch within",
+       "stat": {
+        "id": "hatch",
+        "fig": "30",
+        "unit": "days",
+        "as": "usually hatch within 30 days",
+        "on": [
+         "wp:Breeding/p6/s5"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Age on leaving the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "10–12",
+        "unit": "weeks",
+        "as": "approximately 10 to 12 weeks",
+        "on": [
+         "wp:Breeding/p6/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "Kākāpō do not nest every year. They breed only when the trees have a heavy crop of fruit that year, which gives plenty to eat.",
+      "on": [
+       "wp:Breeding/p7/s4",
+       "wp:Breeding/p7/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A hollow tree trunk or some other hole may hold the nest; otherwise it lies on the ground, with plants for cover.",
+      "on": [
+       "wp:Breeding/p6/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female lays the eggs and raises the chicks by herself; the male gives no care.",
+      "on": [
+       "wp:Breeding/p5/s5",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "She lays her eggs several days apart and begins to sit once the first is laid. Every night she has to go off the nest to find food.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is mostly active at night. By day it roosts under cover, up in a tree or on the ground.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s1",
+       "wd:P9566"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A kākāpō that feels in danger freezes, and its feathers hide it among the plants they resemble.",
+      "on": [
+       "wp:Ecology_and_behaviour/p6/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It climbs very well, right to the tops of the tallest trees. To come down it can “parachute”: it leaps and spreads its wings.",
+      "on": [
+       "wp:Ecology_and_behaviour/p2/s1",
+       "wp:Ecology_and_behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "boom1",
+      "say": "In the courting season the males leave home for hilltops and ridges. There each digs one or more shallow bowls in the ground and booms from them, low and loud, to draw females.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "boom1b",
+      "say": "In a mating year a male may boom for 6–8 hours a night, and go on doing so each night for over four months.",
+      "on": [
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One nesting female, to her food",
+        "stat": {
+         "id": "walk-f",
+         "fig": "1",
+         "unit": "km",
+         "as": "up to 1 km",
+         "on": [
+          "wp:Ecology_and_behaviour/p4/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A male, to the mating ground",
+        "other": true,
+        "stat": {
+         "id": "walk-m",
+         "fig": "5",
+         "unit": "km",
+         "as": "up to 5 km",
+         "on": [
+          "wp:Ecology_and_behaviour/p4/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "How far a kākāpō may walk. One female was seen to go to her food and back twice each night."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole, because its sentence names only the land.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s, which names New Zealand alone; nothing is filled for the 1865 book’s words. New Zealand is filled whole, the northern island included, where the book thought the bird probably gone. The birds known today are kept on four small islands of it; in 2023 the bird was also put back at one place on the mainland. Europe, named under Its names, is where a skin was sent and where settlers came from; it is no place of the bird.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "nam2",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The kākāpō lives nowhere in the world but New Zealand.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The birds known today are kept on four small islands of New Zealand that are free of predators. In 2023 kākāpō were also put back on the mainland, at Sanctuary Mountain Maungatautari.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Before people arrived it was spread widely over both of New Zealand’s main islands.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1865 book says that not very long before it had doubtless lived on all the islands of the New Zealand group, and that it probably no longer lived on the northern island.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "it too calls the kākāpō critically endangered, and counts 325 known living birds as of 2026. New Zealand’s Department of Conservation ranks it “Nationally Critical”.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Conservation/p1/s2",
+       "wp:Kākāpō_Recovery_programme/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The world count fell to",
+        "stat": {
+         "id": "pop-low",
+         "fig": "49",
+         "unit": "birds",
+         "as": "49 birds",
+         "on": [
+          "wp:Genetics/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Known alive in 2026",
+        "other": true,
+        "stat": {
+         "id": "pop-now",
+         "fig": "325",
+         "unit": "birds",
+         "as": "living individuals is 325",
+         "on": [
+          "wp:lead/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Mammal predators that people brought in, such as stoats, ferrets, cats and rats, came close to wiping the kākāpō out.",
+      "on": [
+       "wp:lead/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1865 book put the bird’s probable loss from the northern island partly down to the pig, the dog, the cat and the brown rat, brought in since the navigator Cook’s visit and gone wild. It thought they would probably reach the middle and southern islands before long.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Every known kākāpō, some young chicks aside, has a name of its own. Each bird carries a radio transmitter and gets a health check every year.",
+      "on": [
+       "wp:Monitoring/p1/s1",
+       "wp:Monitoring/p1/s2",
+       "wp:Monitoring/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A kākāpō lives long: on average it can expect 60 years, give or take 20. A life span of as much as 100 years has been reported.",
+      "on": [
+       "wp:Breeding/p7/s1",
+       "wp:lead/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On a still night the booming of a male carries 1 km or more, and a wind can bear the sound 5 km or more.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The animated emoji known as the party parrot was inspired by a real kākāpō, a bird named Sirocco.",
+      "on": [
+       "wp:In_the_media/p3/s4",
+       "wp:In_the_media/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A kākāpō has a smell all its own, musty and sweet, and the smell often gives it away to predators.",
+      "on": [
+       "wp:Description/p7/s4",
+       "wp:Description/p7/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Kākāpō is a Māori name, made of kākā, “parrot”, and pō, “night”. The same word serves for one bird and for many.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its owl-like face led early settlers from Europe to call it the “owl parrot”.",
+      "on": [
+       "wp:Description/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its genus name, Strigops, is built from the old Greek words for “owl” and “face”; habroptilus, from those for “soft” and “feather”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book lists it as Strigops habroptilus, G. R. Gray, “Kakapo”. It says the first skin was sent to Europe in 1845, though plumes of its feathers, worn by the “Maories”, had long before proved that the bird existed.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its scientific name is spelled two ways. Many bird scientists wrote habroptila, after a ruling of 1955 that the word Strigops is feminine; in 2024 two checklists of birds went back to habroptilus.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Grown males weigh around 1.5 to 3 kg, grown females 0.95 to 1.6 kg.",
+   "on": [
+    "wp:lead/p2/s6"
+   ],
+   "why": "the two averages stand on the lead’s ruler; four weights would crowd it"
+  },
+  {
+   "say": "They seem to have liked best forests of broadleaf trees, or of mountain beech with Hall’s tōtara, where winters are mild and much rain falls.",
+   "on": [
+    "wp:Habitat/p2/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the kinds of country and the kākāpō gardens"
+  },
+  {
+   "say": "Rimu trees bear such a crop just once in three to five years.",
+   "on": [
+    "wp:Breeding/p7/s6"
+   ],
+   "why": "the article gives three different spans for how often the bird breeds (see the doubts); the page says only that it is not every year"
+  },
+  {
+   "say": "Of every 100 eggs, 61 fail to hatch; the birds are closely related to each other.",
+   "on": [
+    "wp:Genetics/p1/s1",
+    "wp:Genetics/p1/s2"
+   ],
+   "why": "needs inbreeding explained; not for a child of ten, and Conservation is full"
+  },
+  {
+   "say": "From 1894 a caretaker carried over 200 of the birds to an island reserve in Fiordland; by 1900 stoats had swum across, and within six years the birds were gone.",
+   "on": [
+    "wp:Early_protection_efforts/p1/s2",
+    "wp:Early_protection_efforts/p1/s4",
+    "wp:Early_protection_efforts/p1/s5"
+   ],
+   "why": "a long story of people and years; Conservation has four tiles already"
+  },
+  {
+   "say": "All 18 birds found in Fiordland from 1974 to 1978 were males.",
+   "on": [
+    "wp:1950–1989_conservation_efforts/p2/s4"
+   ],
+   "why": "Conservation is full; the ruler tells how low the count fell"
+  },
+  {
+   "say": "A cloak of kākāpō feathers took up to 11,000 feathers.",
+   "on": [
+    "wp:Use_for_food_and_clothing/p3/s1",
+    "wp:Use_for_food_and_clothing/p3/s2"
+   ],
+   "why": "about people more than about the bird; the three fun facts are things of the bird itself"
+  },
+  {
+   "say": "Because it breeds when certain trees fruit heavily, Māori credited the bird with telling the future.",
+   "on": [
+    "wp:In_Māori_culture/p1/s2"
+   ],
+   "why": "a belief of people, not a fact about the bird"
+  },
+  {
+   "say": "Twice, in 2008 and in 2020, a vote in New Zealand made it the bird of that year.",
+   "on": [
+    "wp:In_the_media/p6/s1"
+   ],
+   "why": "about people; three fun facts stand already"
+  },
+  {
+   "say": "Its sense of smell is well developed and helps it at night.",
+   "on": [
+    "wp:Description/p7/s1"
+   ],
+   "why": "the fun fact tells of the bird’s own smell; two lines on smelling would confuse"
+  },
+  {
+   "say": "A writer of 1912, quoted in the article, likened its affection to a dog’s and its play to a kitten’s.",
+   "on": [
+    "wp:Ecology_and_behaviour/p8/s2",
+    "wp:Ecology_and_behaviour/p9/s1"
+   ],
+   "why": "a quotation inside the article: it could stand only as a marked block, and the writer’s name is in another sentence than his words"
+  },
+  {
+   "say": "It is a solitary bird, yet curious, and now and then comes up to people.",
+   "on": [
+    "wp:Ecology_and_behaviour/p5/s2",
+    "wp:Ecology_and_behaviour/p5/s4"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "A lighter female can glide over a gap of 3 to 4 m.",
+   "on": [
+    "wp:Ecology_and_behaviour/p2/s4"
+   ],
+   "why": "the page ran long; the parachute jump stands for how it comes down"
+  },
+  {
+   "say": "A study of 1984 counted 25 kinds of plant as its food.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "a later sentence adds 67 more plant groups from old droppings; one number alone would mislead"
+  },
+  {
+   "say": "After a row of about 20 booms the male gives a high, metallic sound.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "the page ran long; the booming has a line, a smaller line and a fun fact"
+  },
+  {
+   "say": "No other parrot breeds in a lek, where males gather and females choose.",
+   "on": [
+    "wp:lead/p2/s4",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "needs the word lek explained; the line on the bowls shows what the males do"
+  },
+  {
+   "say": "The chicks hatch grey, fluffy and quite helpless, and the female feeds them for three months.",
+   "on": [
+    "wp:Breeding/p6/s5",
+    "wp:Breeding/p6/s6"
+   ],
+   "why": "the page ran long; Nesting has three figures and three lines"
+  },
+  {
+   "say": "By the 1920s it was gone from the North Island.",
+   "on": [
+    "wp:Early_protection_efforts/p3/s1"
+   ],
+   "why": "Range is full; the book’s line of 1865 already doubts that it lived there"
+  },
+  {
+   "say": "Its feathers are exceptionally soft, since they need not be stiff for flying.",
+   "on": [
+    "wp:Description/p3/s5"
+   ],
+   "why": "the page ran long; Its names gives “soft feather” as the meaning of the scientific name"
+  },
+  {
+   "say": "An 1865 book calls it a comparatively helpless bird.",
+   "on": [
+    "range2"
+   ],
+   "why": "the book’s line on the animals that destroyed it says why; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The slug: the generator makes it of the card’s name with the marks over the letters dropped, which gives “kakapo”; it refuses any other, and the spec carries that name.",
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The scientific name: the card and this site write Strigops habroptila; the article and the 1865 book write habroptilus, and the article says two checklists went back to that spelling in 2024. The page keeps the card’s name at its head and tells both spellings under Its names.",
+  "The keel: the sentence the lead rests on says the breastbone lacks the keel; the article’s opening speaks of a diminished keel and its part on the skeleton of a low one. The page follows the sentence it cites. I could not settle which is meant.",
+  "The weight: the averages (2 kg and 1.5 kg) stand on the ruler; the article’s opening gives spans for grown males and females, which hold both averages and are not shown.",
+  "The length: 58 to 64 cm in the description, and the opening has 64 cm as the most; a sentence on the males’ bowls speaks of a bird half a metre long. The description’s span stands on the face.",
+  "How often it breeds: the article has three spans in three places (roughly 2 to 4 years between matings; 3 to 5 years between the rimu’s heavy crops; once in 2 to 5 years). The page gives no number and says only that the bird does not nest every year.",
+  "The count: 325 known living birds as of 2026 stands in the article’s opening; the 49 is the count the population once fell to, and its sentence names no year. A second reader would not take “at its lowest” for it, so the row says “fell to”.",
+  "The status: Wikidata’s Critically Endangered is of the Red List’s edition 2021.3. The article’s opening states the same and adds the count as of 2026; another sentence gives the ranking by New Zealand’s Department of Conservation. Both stand as the second line of the status tile. The sentence on the trade convention is named in status_read. A sentence under “In the media” counts the bird among animals in danger in general words; the generator does not find it, and it states no status on a list.",
+  "The map, the book: the book says where the bird had lived (all the islands of the New Zealand group), where it was probably gone (the northern island), and which islands the animals gone wild would probably reach (the middle and southern ones). It does not say outright that the bird is in a land, so nothing is filled for the book. A first form of the spec kept the three places as places named in the book and not drawn, each with its reason, and second readers held the three reasons true; the checker refuses a box that speaks of a book on a map that no book fills, so the spec has no map of the book’s, and the book’s places are told in the lines of Range and Conservation and in the line under the map. The other reading: that the forecast implies the bird in the middle and southern islands, and that “the middle island” is an old name of the South Island, which would then be filled for the book. I believe from outside the sources that the names are meant so; the sources in hand do not say it. With that fill the generator would refuse a fill of New Zealand whole for the article’s sentence, which would paint over the book’s.",
+  "The map, the sentence: New Zealand is filled whole for the article’s sentence that names it alone as the bird’s land (clause “named”). Other sentences name the North, the South and Stewart Island for the past, and the North Island for four males set free in a fenced sanctuary in 2023: a past range and a cut-off flock, neither of which is filled by itself. The birds known today live on four small islands and in that sanctuary; the map’s set has an area for none of them, so the land stays filled whole and the line under the map says which small parts the birds are kept to. The book’s northern island, where it thought the bird probably gone, lies inside the fill; no land can be left plain there, since the generator takes a land out only of a book’s fill, and the article has birds put back on that island in 2023.",
+  "The life span: an average of 60 years, give or take 20, and a reported life reaching 100 years stand in two sentences; both are told in one line, each as its sentence has it.",
+  "The booming: the article gives the distances as “at least” 1 and 5 kilometres. The first could not stand as a figure, since the generator’s unit words for km lack the singular “kilometre”; both are told in a fun fact, and the ruler under Behaviour shows how far the birds walk instead.",
+  "The walk of the female: the article reports one female seen making the trip to food up to 1 km away; a second reader doubted a row named for nesting females in general, so the row names one female.",
+  "Wikidata: “endemic to New Zealand” and “nocturnal” have references of their own and are cited beside the article’s sentences; the range map image has none and is a file of someone else’s, not used.",
+  "The card prints no wingspan for this bird (a star: it cannot fly); the article’s 82 cm stands on the page. The card’s nest, “ground”, agrees with the article, which adds holes such as hollow trunks.",
+  "The book’s “Maories” is kept in quotation marks under Its names; the page’s own lines write Māori.",
+  "Length: 56 statements and about 1,270 words on the face, with a map and four rulers; the line under the map alone has some 80 words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s6",
+   "why": "names a convention on trade, whose title holds the words for species in danger: no Red List status of the bird and no year"
+  }
+ ]
+}

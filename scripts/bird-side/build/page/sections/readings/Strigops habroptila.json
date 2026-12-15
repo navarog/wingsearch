@@ -1,0 +1,914 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Strigops habroptila",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "No other parrot in the world is flightless, and none is heavier.",
+   "key_sha256": "d4b83563f6c106623064c0f2fbb41b212f5513f2df54f7f93ac2a050badb4a7d",
+   "note": "The grounds say \"the world's only […] the line says just that.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A hyacinth macaw, the largest parrot that flies, is about 400 g lighter than a kākāpō on average.",
+   "key_sha256": "22bc336334d868c0d9937ca334d30461af90acd27f1a19d5942359623ca7ffb3",
+   "note": "\"On average weigh […]\" is turned round faithfully, and the hedge \"about\" and \"on average\" are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "w-male",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A male, on average: 2 kg",
+   "key_sha256": "5c2be2f4f77b36dd50de5702d06136249231cb7e5d766f384dd0e6810812f986",
+   "note": "\"Males ... average weight of […]\": the number, the unit, the sex and \"average\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "w-female",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A female, on average: 1.5 kg",
+   "key_sha256": "3afe336f86fd960d508bf1d746745e3543005a8e25517d719a78b352d6124b91",
+   "note": "\"Just 1.5 kg […]\" is given as the average weight, which the line names correctly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its wings are short for its size, and its breastbone lacks the keel, the part to which other birds’ flight muscles are fixed.",
+   "key_sha256": "eee638f1885e0959990ab4aeb4e0c2f7ef78d2ee306c3a456a7685f2473e9e42",
+   "note": "\"Relatively short wings […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "chest",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Breast muscle, as a share of its weight: 3.3%",
+   "key_sha256": "e5c351a187e1e4c5b64966ebca01dcb5c8081c7f552ee0b1cd5c7c0ca8944d0a",
+   "note": "\"Only 3.3% of […]\": breast muscle as a share of its weight is a fair plain wording.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "len",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "How long an adult can be: 58–64 cm",
+   "key_sha256": "f6e8b6512cefb46bf299237b83784856a714319d86b4a02694833c1ac8da6f92",
+   "note": "\"Adults can measure […] ... in length\": the span, the unit and the \"can\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "span",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Wings spread: 82 cm",
+   "key_sha256": "038cba55953a9ab0d9dd06aca75fe727809b2c9ea7f410d058661af19ed6d6fe",
+   "note": "\"A wingspan of […]\" is given as the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "look1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Above, its feathers are a yellowish moss-green with bars or mottling of black, or of a dark brownish grey. Among the native plants these colours blend in well.",
+   "key_sha256": "7ba9e70aa62942943058300b519e79d4ae92aee906e19d92243571b594675db4",
+   "note": "\"Upper parts ... yellowish moss-green […]\" is restated without addition.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A disc of fine feathers round its face is like an owl’s face.",
+   "key_sha256": "2ef3ee1647865bafc718a9827c3b5519cf5aeb5401e848adb54ae22517893b3b",
+   "note": "\"A conspicuous facial […]\" is carried by the line.",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "look2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A female is easy to tell from a male: her head is narrower and less domed, and her tail is longer for her body.",
+   "key_sha256": "01da8b57775e48e15b96477d02118cdef5b2b3af37e8a9afe3be0e7cb9f7c57f",
+   "note": "The grounds say females are 'easily distinguished' and have a 'narrower […]' and a 'proportionally longer tail'; the line keeps these and leaves the rest out.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Kākāpō once lived in many kinds of country: tussock land, scrub and coasts as well as forest.",
+   "key_sha256": "a0f92c34d19753040e66497edc47e1f26322843bd11aefdaffbb8adc078bec40",
+   "note": "The grounds say it 'lived in a […]' and 'also inhabited forests'; the past tense and the list match.",
+   "rests_on": [
+    "wp:Habitat/p1/s3",
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "In Fiordland, ground covered by the rubble of avalanches and slips, where plants were growing back and fruiting heavily, came to be known as “kākāpō gardens”.",
+   "key_sha256": "a4bc57191ce08ea1676946b7a125e27f7be45729077b322cce872a2b958533a4",
+   "note": "This matches 'In Fiordland, areas […]\"'; the line only drops the plant names.",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "food1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "It eats only plants: besides seeds, fruits and berries there are nuts, pollen, moss and fungi, roots, leaf buds and green shoots, even the bark of trees.",
+   "key_sha256": "39b9d7417a323f2163621bb02b9c015025d4eaf907a048d023ce1c817e2aa678",
+   "note": "'Entirely herbivorous' carries 'eats only plants'. Every food the line names is in the grounds' list; rhizomes, tubers and sapwood are left out, which is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "food2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Rimu fruit is a special favourite: in seasons when there is plenty of it, a kākāpō will eat nothing else.",
+   "key_sha256": "b1bcdfe43a334cbb375323f6165c9636930c90456ccd84faff478ec5cde9dede",
+   "note": "This matches 'specifically fond of […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "food3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its beak strips the nourishing parts from a plant and leaves a ball of fibre that cannot be digested: a telltale sign that a kākāpō is about.",
+   "key_sha256": "fc7f1b9ca10c82affcf361b970b757a6cc29d9774f276bd3a739196c3c93d772",
+   "note": "This matches 'strips out the […]' and 'a distinctive sign […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s6",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "7e36ae8772c2156fc67acc982fe001660ed214080a2296e8b220325cda6c9866",
+   "note": "The figure 1–4 is right, but the sentence gives it 'per breeding cycle', not per clutch. The name 'Eggs in a clutch' may not be what the sentence says the figure is.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The eggs hatch within: usually 30 days",
+   "key_sha256": "531c68070351bc2f0e6e4e822d90b6b88c9fd1347c12ed2c1dc2807d09ab9837",
+   "note": "This matches 'Kākāpō eggs usually […]', with the hedge 'usually' kept.",
+   "rests_on": [
+    "wp:Breeding/p6/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Age on leaving the nest: about 10–12 weeks",
+   "key_sha256": "6cf08e3ecb8affd77709f124a63fcb710c1e46017c7f22cfc0807287bbf88c55",
+   "note": "This matches 'leave the nest […]', with the hedge kept as 'about'.",
+   "rests_on": [
+    "wp:Breeding/p6/s8"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Kākāpō do not nest every year. They breed only when the trees have a heavy crop of fruit that year, which gives plenty to eat.",
+   "key_sha256": "d8b16db0743a8102220e7cf1453c67e40843e1b4561fb92171c7608c9c23b1e1",
+   "note": "This matches 'does not breed […]'.",
+   "rests_on": [
+    "wp:Breeding/p7/s4",
+    "wp:Breeding/p7/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A hollow tree trunk or some other hole may hold the nest; otherwise it lies on the ground, with plants for cover.",
+   "key_sha256": "00670cd19afafa0b77b275e5a8ac301091d774e29c682ba88d3002faee3ae924",
+   "note": "\"placed on the […]\" carries both places. The \"may … otherwise\" order adds no claim of which is usual.",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The female lays the eggs and raises the chicks by herself; the male gives no care.",
+   "key_sha256": "361a8452450784630d3209e3d78b4ec731fe2012b02636a4b5ae81fb9770139c",
+   "note": "\"the female returns […]\" carry both halves.",
+   "rests_on": [
+    "wp:Breeding/p5/s5",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "She lays her eggs several days apart and begins to sit once the first is laid. Every night she has to go off the nest to find food.",
+   "key_sha256": "fec934c9d1bb89311159b8b7056258fef54fdf27b770c3d4a8284558050be46d",
+   "note": "\"with several days […]\" and \"incubates the eggs […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p6/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "It is mostly active at night. By day it roosts under cover, up in a tree or on the ground.",
+   "key_sha256": "c7625cf5b1ec532f4b0970e0fa50a5a4682d36af85643b655bafc6152a7e4268",
+   "note": "\"primarily nocturnal; it […]\" matches the line. The hedge is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A kākāpō that feels in danger freezes, and its feathers hide it among the plants they resemble.",
+   "key_sha256": "ab00063530d591be78b4f6ce44adff787bf4cd1edf57d90b13d4c7d502a8fee8",
+   "note": "\"When a kākāpō […]\" carries the line.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p6/s4"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "It climbs very well, right to the tops of the tallest trees. To come down it can “parachute”: it leaps and spreads its wings.",
+   "key_sha256": "5b5ba62b6783599d5614cb196c273fb65fd273f2eff947ca64cf51fbb96e3e1d",
+   "note": "\"an excellent climber […]\" and \"'parachute' – descending by […]\" carry the line.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p2/s1",
+    "wp:Ecology_and_behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "boom1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "In the courting season the males leave home for hilltops and ridges. There each digs one or more shallow bowls in the ground and booms from them, low and loud, to draw females.",
+   "key_sha256": "686b650d60a47db90cb64077ab3e5019723cad6d01ade219924c02c96ab8b4bd",
+   "note": "\"males leave their […] deep\" and \"To attract females […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "boom1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "In a mating year a male may boom for 6–8 hours a night, and go on doing so each night for over four months.",
+   "key_sha256": "4370ffe031b13fb597491c43f7485603282f9e4e2298f77b0f8930a327838aba",
+   "note": "\"In mating years […]\" matches the line, with the hedge \"may\" kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "walk-f",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "One nesting female, to her food: up to 1 km",
+   "key_sha256": "646aed623bfc0db98430c94f72648e83c709f695da61046833e66e18640c0399",
+   "note": "\"A female has […] away\" matches \"one nesting female, to her food: up to 1 km\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "walk-m",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A male, to the mating ground: up to 5 km",
+   "key_sha256": "0c8f1c6250a0ea30a73c65dbbed387d217001c191e7fef8a9b6a9577ff0cc190",
+   "note": "\"the male may […] away\" matches the figure, unit and \"up to\". The label \"mating ground\" fits \"mating arena\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "which",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "New Zealand is filled whole, because its sentence names only the land.",
+   "key_sha256": "44d85ef045aabfe7fad9c253c3abf85922d0ca76bc53eb8c502a18f5a5f82f3a",
+   "note": "The sentence \"It is endemic […]\" names only the land. Ruling T5 (\"where it names only the land, fill the whole land\") and T4 make the whole fill right. T12 shows the whole area as filled.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The kākāpō lives nowhere in the world but New Zealand.",
+   "key_sha256": "99a397ab0834d46ce274f978b01afbd22d2c771599c7744578bcfb5ade2a9b02",
+   "note": "\"It is endemic […]\" and Wikidata's \"endemic to: New Zealand\" carry \"nowhere in the world but New Zealand\".",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The birds known today are kept on four small islands of New Zealand that are free of predators. In 2023 kākāpō were also put back on the mainland, at Sanctuary Mountain Maungatautari.",
+   "key_sha256": "8610f32cbc530f19a37d7e6fe4b473f5f8b846776657b09a41ceaef0a37402e0",
+   "note": "The grounds say \"confined to four […]\" and \"in 2023, a […])\". The line keeps both parts.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Before people arrived it was spread widely over both of New Zealand’s main islands.",
+   "key_sha256": "19c06b311a0396618e955e08b1d2f394c32de983c3e149fc5389a43749481473",
+   "note": "This matches \"Before the arrival […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1865 book says that not very long before it had doubtless lived on all the islands of the New Zealand group, and that it probably no longer lived on the northern island.",
+   "key_sha256": "be7bb0dfdd2fed6b113370b5bc21c1d207222c14fc70ae890ea65f82bfa32832",
+   "note": "The grounds show a book of 1865 (Gould, Handbook). It says \"At no very distant date it doubtless inhabited alike all the islands\" and \"it probably no longer exists in the northern island\". The line keeps both hedges.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "it too calls the kākāpō critically endangered, and counts 325 known living birds as of 2026. New Zealand’s Department of Conservation ranks it “Nationally Critical”.",
+   "key_sha256": "0835307a948c86dac5b616b2d77b5b69637b0c4ecca3a3d6b6ed450538109e84",
+   "note": "The grounds say \"critically endangered; the […])\" and the Department of Conservation ranks it \"Nationally Critical\". The source that \"too\" points back to is not among the grounds, so only the rest was judged.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Kākāpō_Recovery_programme/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "pop-low",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The world count fell to: 49 birds",
+   "key_sha256": "9a194d3fd562a9e133f7d1c33ee8c4c4f633d2418580d766b63d2199a272fae0",
+   "note": "The grounds say \"their world population […]\".",
+   "rests_on": [
+    "wp:Genetics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "pop-now",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Known alive in 2026: 325 birds",
+   "key_sha256": "4965f828da5080627e7c82ae9463cdc0f91a04db8c71dd299474d72c057da6ee",
+   "note": "The grounds say \"the total known […])\".",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "con1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Mammal predators that people brought in, such as stoats, ferrets, cats and rats, came close to wiping the kākāpō out.",
+   "key_sha256": "4512f23f2a1d356cbe30e945d833ca28cd184ff2c2dfb4055b21eb2d02645657",
+   "note": "The grounds say \"Introduced mammalian predators […].\"",
+   "rests_on": [
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1865 book put the bird’s probable loss from the northern island partly down to the pig, the dog, the cat and the brown rat, brought in since the navigator Cook’s visit and gone wild. It thought they would probably reach the middle and southern islands before long.",
+   "key_sha256": "495d6d97532c894a92eef8946c3567b6de2225020c21e54ba82ec1d710dd7ec0",
+   "note": "The book gives \"a variety of causes\" (so \"partly\" fits), and the probable loss matches \"probably no longer exists in the northern island\". It names the Pig, Dog, Cat and brown Rat, brought in since Cook and \"now become wild\". It says \"the time is probably not far distant\" when they reach the middle and southern islands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "con2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Every known kākāpō, some young chicks aside, has a name of its own. Each bird carries a radio transmitter and gets a health check every year.",
+   "key_sha256": "87fc4e68b127dde8678e1f9b0c96a135b6794f4ae85cafb905add0e236f83b75",
+   "note": "The grounds say every known kākāpō […] a name, and that 'each bird is […]' and 'receives an annual […]'.",
+   "rests_on": [
+    "wp:Monitoring/p1/s1",
+    "wp:Monitoring/p1/s2",
+    "wp:Monitoring/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A kākāpō lives long: on average it can expect 60 years, give or take 20. A life span of as much as 100 years has been reported.",
+   "key_sha256": "df8ad50fbcf859fbfd2482d4022e9d2ea5862dc5f0ee4cf8de3b42fe8f8d58f8",
+   "note": "The grounds give 'average life expectancy […]'. The line keeps 'reported' and 'up to', and dropping 'possibly one of […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p7/s1",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "On a still night the booming of a male carries 1 km or more, and a wind can bear the sound 5 km or more.",
+   "key_sha256": "a3ba1499318eaf5f6eef31052e62ed83d0770d1050b0bbdcd132c4f0306d697e",
+   "note": "The grounds say the booms are 'heard at least […]' and 'wind can carry […]', and that males make them. 'Or more' matches 'at least'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The animated emoji known as the party parrot was inspired by a real kākāpō, a bird named Sirocco.",
+   "key_sha256": "1f55437dd88a600685d35597c711ba1eb42cea761f19096be274bf41bc96c043",
+   "note": "The grounds say 'a kākāpō named Sirocco' and that 'Sirocco became the […]'.",
+   "rests_on": [
+    "wp:In_the_media/p3/s4",
+    "wp:In_the_media/p3/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A kākāpō has a smell all its own, musty and sweet, and the smell often gives it away to predators.",
+   "key_sha256": "75b67f9b4c0f504242cc244e7af01acb93e9f1f2d6fe5681e9e68b2114ca19f6",
+   "note": "The grounds give 'distinct musty-sweet odour' and 'The smell often […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Description/p7/s4",
+    "wp:Description/p7/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Kākāpō is a Māori name, made of kākā, “parrot”, and pō, “night”. The same word serves for one bird and for many.",
+   "key_sha256": "1ea8d02dfdc84577da96a65ea7d6a76f1b317b4f67b2c54ffd69509dd02f5277",
+   "note": "The grounds say the name is 'Māori, from […]\")' and 'both singular and plural'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its owl-like face led early settlers from Europe to call it the “owl parrot”.",
+   "key_sha256": "c469045f44e263cf7d4de8cd8d1232cea96e47fd6d74fcfcd5bf40becec146a4",
+   "note": "The grounds say the 'facial disc ... resembling the face […]\"'.",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its genus name, Strigops, is built from the old Greek words for “owl” and “face”; habroptilus, from those for “soft” and “feather”.",
+   "key_sha256": "f38ce58bfcf975d6764e2fff9d2ad7fa361933ceb67b325b874d19c73ecb2233",
+   "note": "The grounds say Strigops comes from 'Ancient Greek strix ... (\"owl\"), and ops (\"face\")', and habroptilus from 'habros (\"soft […]\")'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1865 book lists it as Strigops habroptilus, G. R. Gray, “Kakapo”. It says the first skin was sent to Europe in 1845, though plumes of its feathers, worn by the “Maories”, had long before proved that the bird existed.",
+   "key_sha256": "26b34b1de57479828f86a79e8599f333d06c872cc50957e375d11df19d7c9990",
+   "note": "The grounds show the source is a book, Gould's Handbook to the Birds of Australia, 1865, so 'An 1865 book' is right. It lists 'STRIGOPS HABROPTILUS, G. R. Gray. Kakapo' and says 'Long before 1845, when a skin ... was for the first time sent to Europe, we had conclusive evidence ... plumes made of its feathers being worn by the Maories'.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its scientific name is spelled two ways. Many bird scientists wrote habroptila, after a ruling of 1955 that the word Strigops is feminine; in 2024 two checklists of birds went back to habroptilus.",
+   "key_sha256": "d781462bf19f52ff46357298cb40bd4d4bbb60d7a52b62baf8e36d338e546b36",
+   "note": "The grounds give the 1955 ICZN ruling that 'Strigops was feminine' and say 'many ornithologists used […]'. They also say 'in 2024 the […] ... back to Strigops habroptilus'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The males are a good deal heavier than the females.",
+   "key_sha256": "eb7341a0ae7d40185ee95c525ef72f836427130a0bf145d5d03f55ba4b94466d",
+   "note": "\"Males are significantly […]\" (2 kg against 1.5 kg) carries \"a good deal heavier\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "With so little of it, the wings cannot lift the bird’s heavy body from the ground.",
+   "key_sha256": "cec627d67ff1594d25e5d7d03b581244eebf77a86012d187a2096325c63d220c",
+   "note": "\"With only 3.3 […]\" carries both the link to the small muscle share and the claim itself.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”. “Seeds”, “fruits” and “berries” are Wikipedia’s words.",
+   "key_sha256": "8d1c00d1fa7d0383dfaf1a869886d7e946266d43d22f59a8e3e2f177ea911343",
+   "note": "The cherry picture is marked a stand-in for \"fruits\". \"Seeds\", \"fruits\" and \"berries\" all stand in the article's sentences.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s4",
+    "wp:Ecology_and_behaviour/p3/s4",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "How far a kākāpō may walk. One female was seen to go to her food and back twice each night.",
+   "key_sha256": "0d61fafd95e72ef689a29567cc1b38458ea4a8ce49df510235601f24b19b8e31",
+   "note": "\"A female has […]\" carries the line. The nesting is kept in the row's \"One nesting female\", and \"may walk\" keeps the hedge.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p4/s3",
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names New Zealand alone; nothing is filled for the 1865 book’s words. New Zealand is filled whole, the northern island included, where the book thought the bird probably gone. The birds known today are kept on four small islands of it; in 2023 the bird was also put back at one place on the mainland. Europe, named under Its names, is where a skin was sent and where settlers came from; it is no place of the bird.",
+   "key_sha256": "4d82676ea87a23797bd0c852990fbbdfaed33a8f9d505929af6a6114432bdb45",
+   "note": "The map fills New Zealand alone for \"It is endemic […]\". Per T4, T5 and T12 it is filled whole, North Island included, and nothing is filled for the book, as T7 allows. The four islands and the 2023 Maungatautari return match the article. Europe is named only for the skin sent there and the settlers' name \"owl parrot\"; that this stands under a part titled \"Its names\" is shown only by the grounds' content.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wd:P183",
+    "wp:lead/p1/s2",
+    "wp:lead/p4/s2",
+    "wp:Habitat/p1/s1",
+    "range2",
+    "wp:Description/p3/s6",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "11005",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1ddf7b9a6aa906a4e297b1bc1092a59fd050743c86860a7637a90bcb4eb397df",
+   "note": "\"It is endemic […]\" names the land as the bird's place with no hedge. Filling it whole under \"Lives\" follows T4 and T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "beb9d8b6e79a037d0bdbbcc76fc47ab427d48de5ad62fff5c9b6dd557cd35341",
+   "note": "The sentence speaks only of the CITES Appendix I listing, which is not a Red List status. It states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The parrot that cannot fly",
+   "key_sha256": "442d33734766cd9dce54905bf6dea3516930a18323c840fb0e349aa85af6d6c1",
+   "note": "\"It is the […]\" and \"The kākāpō cannot fly\" carry the title.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Ecology_and_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "157bfb51ded9a40a6c19f5ceb3cc15c230e02cbe09844a99c7a53a548694b8c5",
+   "note": "\"Adults can measure […] ... in length\": the row name matches what the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "683ae07e9e9a6fc64f5affe04989cdf39ee77e78fc2a7bde2d54d2019581afd5",
+   "note": "\"with a wingspan […]\": \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aebccf8d56e4d2392d38e76206cffeb9d0d5de9747557ce0c361c60307ae9b77",
+   "note": "Everything under the title is size (58–64 cm length, 82 cm wingspan) or look (moss-green barred upper parts, owl-like facial disc, how females differ). 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s6",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the words 'On the game card, the nest is:' stand over exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "72f019c8974188512442b98ea3b1a6f3a39a54323479be6f053a56479512a7dd",
+   "note": "What stands under the title is behaviour (nocturnal roosting, freezing, climbing, parachuting, travel to courts and food) and voice (booming calls from the bowls). The title claims no more than that.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wd:P9566",
+    "wp:Ecology_and_behaviour/p6/s4",
+    "wp:Ecology_and_behaviour/p2/s1",
+    "wp:Ecology_and_behaviour/p2/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p2/s8",
+    "wp:Ecology_and_behaviour/p4/s3",
+    "wp:Ecology_and_behaviour/p4/s3"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "f86ec48f32514c486715a815f7e4ee3b86da1bb3340650757f5a1bc944a9e35a",
+   "note": "What stands under the title is conservation (the Red List status, the 325 known birds, the 'Nationally Critical' rank, the 49-bird bottleneck, predators, monitoring) and life span (60 ± 20 years, a reported 100 years). The title fits.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p4/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Kākāpō_Recovery_programme/p2/s2",
+    "wp:Genetics/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s3",
+    "range2",
+    "wp:Monitoring/p1/s1",
+    "wp:Monitoring/p1/s2",
+    "wp:Monitoring/p1/s5",
+    "wp:Breeding/p7/s1",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strigops habroptila",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "14003",
+   "verdict": "true",
+   "line": "Eggs in a clutch, per breeding cycle: 1–4 eggs",
+   "key_sha256": "4714e2811ead441aa97850d2dd4c31ac290b0222a28e73bb73d6cc0d54508071",
+   "note": "The ground reads \"lays 1–4 […]\". The line keeps the number, the unit, the span and the \"per breeding cycle\" frame, and calling the eggs of one cycle a clutch is only a plainer word.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  }
+ ]
+}

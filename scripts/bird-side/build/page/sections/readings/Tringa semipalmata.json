@@ -1,0 +1,1031 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The willet is named after the sound of its territorial song, which is loud and piercing.",
+   "key_sha256": "d8c5fd7d3f7312a2134bab6d7875accae470e079493b733b93212a5bf6fded1c",
+   "note": "Grounds: the name is \"onomatopoeic […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book lists “Will-willet”, “Pill-willet”, “Pill-will-willet” and “Bill-Willie” among its names.",
+   "key_sha256": "1e071f4a0a7072c7cc8acd8c3b5af59d52d553736b71723e6a62c05ef3ca8e0f",
+   "note": "Coues, Key to North American Birds, 1903, p. 829 lists \"Will-willet. Pill-willet. Pill-will-willet. Bill-Willie\" among its names. The year and the kind of source match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book calls it a wary, restless and noisy bird. When its breeding places are invaded, the book says, its shrill cries go on without a stop and alarm the whole neighbourhood.",
+   "key_sha256": "f451d22ff9eab127ac9aebeb1fd5a83e53b2ab504972011590246fb212d36bb9",
+   "note": "The book says \"such a wary, restless, and noisy bird\" and \"shrill reiterated cries, incessant when its breeding places are invaded, alarm the whole neighborhood\". \"Without a stop\" is a fair plain word for \"incessant\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: 31–41 cm",
+   "key_sha256": "91ba5cefcf4638b88cb7fb267d18814544d8821fa853ceb0af2b4b172e2fddf9",
+   "note": "The sentence gives \"31–41 cm ... in overall length\". The number, the unit, the span and the name all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy: 200–330 g",
+   "key_sha256": "43b1a2f05029a8c3e53ae4c73477d3066bb6188977b0ab5bdc34210ac7c6ecf3",
+   "note": "The sentence says it \"weighs 200–330 g\". The figure and the name match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its plumage is grey on top, with a white rump; the underside is white. A narrow whitish ring round the eye helps to give it a spectacled look. Breeding birds show brown bars on the upperparts; others are plainer.",
+   "key_sha256": "adea1d48b9466e57b797cd18d265d9173c119afd90285f3098e0be7e5c2f161e",
+   "note": "The grounds say \"gray above with […]\" (together with the white area above […], which \"helps\" allows for). They also say \"brown barring on […]\" in breeding plumage and \"Non-breeding birds […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the ground a willet is known by its grey legs and its bill: shortish, heavy and straight. In flight a broad white band on the wing stands out against black, and the bird then resembles a godwit.",
+   "key_sha256": "3d1d7bf238a007bfe295fa47643d92b344d719f951208f011606e859d86f7898",
+   "note": "The grounds say \"gray legs and […]\" and \"resembling a godwit […]\". The line keeps to these words.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book says it is known at a glance by its “white-mirrored black-lined wings and blue legs”.",
+   "key_sha256": "0c48caf75cfb08324dbe918ea41befbb455b1b875cb10fd381e69e0111dd40eb",
+   "note": "The 1903 Coues text, p. 830, says \"known at a glance by its white-mirrored black-lined wings and blue legs\". The quotation is exact.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eastern and the western willet breed in very different places. The eastern one breeds in saltmarshes on the coast. The western one breeds inland: in freshwater marshes of the prairies, in sloughs and potholes and other wetlands.",
+   "key_sha256": "31628906ce59de7d17883e16ae839970eeb275eaf2ee6aca0fb1f37f3c0d82d6",
+   "note": "The grounds say \"very different breeding habitats\", \"eastern willet breeds […]\" and the western one in \"freshwater prairie […]\". The line leaves out the hedge on species status, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In winter both are birds of the coast. They are found on rocky shores and sandy ones, on mudflats and in marshes by the sea.",
+   "key_sha256": "365c043d1ce9d923311fceaebaf4de4c146af80449f93cb00adb39b45b82f521",
+   "note": "The grounds say \"In winter both […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book has it breed in fresh or salt marshes, by pairs or in small companies, and calls its nest “a slight affair in a tussock of grass or reeds just out of the water”.",
+   "key_sha256": "539283cbdca7c9b38b3c50f5ba9e210767de8a4d959bebde48f0ae9f5397ebc2",
+   "note": "Coues 1903: \"Breeds by pairs or in small companies in fresh or salt marshes; nest a slight affair in a tussock of grass or reeds just out of the water\". The quote is exact, and a 1903 book is the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the coast small fiddler crabs are a favourite prey. Clams, worms, mole crabs and other invertebrates are eaten too.",
+   "key_sha256": "0d0ad512c9f360beeb388c055b01d20df1de82eb34cc181d8ab2d1b1f77dc824",
+   "note": "\"A favored prey […]\". The line keeps fiddler crabs as the favoured prey and only says the others are eaten too, which claims no more.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Willets find food in more than one way. Walking at a steady pace, they peck prey up from the ground. They also push the sensitive bill into mud or silt, and may stalk bigger prey where the water is shallow.",
+   "key_sha256": "fdbd54e7008b8768177e2fa4355410f4c4c13182bd72f8d9dc96bbfb76d5a7b8",
+   "note": "\"flexible in their […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For prey that moves about more, such as fish and water insects, a willet hunts in the water itself, and will wade in up to its belly.",
+   "key_sha256": "99861171f3ad27b5303a9cddc87c40280eec5e882dd6d766df6aa297ca0c5fa0",
+   "note": "\"actively hunt more […]\". The line matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 22–29 days",
+   "key_sha256": "d08be595a58ef944a90919f24250c569ecd721da2db980553b5ae5348cc5b727",
+   "note": "\"Both sexes incubate […]\". The number, the span and the unit match, and the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For a nest the birds scrape out a shallow hollow with their feet and breast. Western willets put it among grass near the water’s edge; eastern willets in saltmarsh or on sand dunes.",
+   "key_sha256": "38f4a9d8cce4fcb2c054d953591d4862b942ee18a9bfad3bc12b0e3bf731054c",
+   "note": "\"shallow depression scraped […]\" and \"among grass close […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest, across: 15 cm",
+   "key_sha256": "9a150776cdcac1955cba5560553afb595e77ceb63c7a96d51f4e73830c7539eb",
+   "note": "\"it measures 15 […]\". The figure, the unit and the name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nest-d",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest’s depth: 5 cm",
+   "key_sha256": "02606032664b5a55790346d8503ad4690304ac0b2ed20706c5250380faed82cf",
+   "note": "\"5 cm deep\". The figure, the unit and the name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs; the male tends to take the night. The female leaves the territory before the young can fly, and the male alone looks after them through roughly their last two weeks before they fly.",
+   "key_sha256": "3aa9b427d5760493f4b2d3baa4ebca668d793e5d613c9d09b8e28b9938a27ced",
+   "note": "\"male tends to […]\". The hedge \"or so\" is kept as \"roughly\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: brownish, buffy-olive or clay-coloured, boldly spotted and splashed with shades of umber-brown.",
+   "key_sha256": "7e8500208db0623027d94e53858a2c8b57175adc55f42f3dcbaec9a126256fd2",
+   "note": "Coues 1903: \"brownish or buffy-olive or clay color, boldly and distinctly spotted and splashed with umber-brown shades\". The source is a 1903 book, as the line says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Willets hold territories both where they breed and where they winter. Even so, breeding birds gather in loose colonies and wintering birds in loose groups.",
+   "key_sha256": "704aec4a77b898ae3c417a8d1cd0153ec3baca9b640251e31438f663e1634ef5",
+   "note": "The line matches \"territorial both on […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A male defends the territory against other willets. He challenges a neighbour with a ritual walk along the border the two share, and often that ends in a fight.",
+   "key_sha256": "a2f385ff19658d2c44f8160a64188641c19372743c5266829d9d0633c5688b05",
+   "note": "The line keeps the ritualized walk along […] and the hedge \"often this leads […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Breeding birds answer a predator with a repeated, staccato call. A willet crossing another’s territory gives a distinct call, and migrating willets use that call to keep in contact.",
+   "key_sha256": "43d911483a512ef9f869918643e442d2b10168eec41014ab37537ee5cbbdbfe2",
+   "note": "The repeated, staccato predator call of breeding birds and the \"klay-dir\" crossing call, used as a […] on migration, are both in the grounds.",
+   "rests_on": [
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "“Temperate North America at large” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole. The United States stands under “Breeds”, for the book’s words on its U. S. range",
+   "key_sha256": "48ae9f8e0caaf192ff34585a5268cc09dd2150c5cf59bb53a2a00192df983576",
+   "note": "T2 rules (7 Dec 2026) that \"Temperate N. Am.\" fills Canada and the United States (main part), each whole. The legend puts the United States under Breeds for \"breeding throughout its U. S. range\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For the book’s “Temperate North America at large” the map fills Canada and the main part of the United States, each whole: more land than the book means. The Caribbean is filled for the book’s “West Indies”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "a664a9c915c6aa5ec6374090f074ba198a45ac56a835dd1a26f5accd6ed0bce0",
+   "note": "Under T2 the entry fills Canada and the US main part, each whole, which is more than \"N. to 56° at least in the interior, but chiefly U. S.\". The legend fills the Caribbean for \"West Indies\", and the map's text lists the not-drawn phrases.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It breeds in the West Indies and in North America. In winter it is found in South America, the West Indies, Central America and the south of North America.",
+   "key_sha256": "19d8eced68f056e4696dd70937fa7d7e1869ad1992d99d2ef22721f06a285e51",
+   "note": "The line matches \"breeds in North […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book has it over temperate North America at large, north to latitude 56° at least in the interior, but chiefly in the United States. It calls the bird resident in the Southern States, and has it also migrate in winter to the West Indies, and to South America.",
+   "key_sha256": "129c7c765c1a8d834635bc9d47a7e8e42322660b9bbd7514075fe7d986078959",
+   "note": "The grounds show the year 1903 (Coues, Key to North American Birds). The book's words \"N. to 56° at least in the interior, but chiefly U. S.\", \"resident in the Southern States\" and \"in winter also migrating to the West Indies […]\" are kept.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Europe sees a willet only as a vagrant, and very rarely. There are records from Finland, Norway, France, mainland Portugal and the Azores.",
+   "key_sha256": "3810ab31d5e06c18a3989bd2c238a079c9443463c01c3800c845416fcd91b040",
+   "note": "The line matches \"very rare vagrant […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The willet is also considered a species that risks becoming endangered or threatened if no action is taken to conserve it.",
+   "key_sha256": "372812e32f4a079412a09997da2e94db00aeb9735718a875e40ef0a0bf0b1ca6",
+   "note": "The line rephrases \"considered to be […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In parts of its range the willet remains a common bird, although it seems to have declined since the 1960s.",
+   "key_sha256": "4fff14725cfd2fec76d46612ac2be0adf430d4f4d9a8ede1ddf2379104da587a",
+   "note": "The line keeps \"still common in […]\" and renders the hedge \"apparent decline since […]\" as \"seems to have declined\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1918 law (its name: Migratory Bird Treaty Act) shielded the willet from heavy hunting for food, and its numbers could climb back to where they stand today.",
+   "key_sha256": "1d2cf7fe2f56656961ed185d59fde56bae70dee14a8b4591184a7604eb328dd7",
+   "note": "The grounds say the Migratory Bird […] of 1918 \"protected the […]\"; the line matches.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "All of North America’s willets: 250,000 birds",
+   "key_sha256": "0ef8bb72302dcd4205f250aa2971b82fca171e97b4d6e4da7fbd9a38ce78f49c",
+   "note": "The grounds say \"There are a […]\"; the number and the name match.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Willets can be killed by flying into power lines that cross the wetlands where they breed. The western willet is threatened where native grasslands are converted and wetlands drained to make way for farming.",
+   "key_sha256": "7a3ef42457da8cda09ed65e235c0ead9a1a1d24837794d41cffc106a5ae76fe3",
+   "note": "The grounds give collisions with \"power lines […]\" and say \"the western subspecies […]\". Leaving out the California part is allowed.",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Western willets winter in the east too, so the eastern willets are probably far fewer than the 90,000 counted there.",
+   "key_sha256": "110e91cfa28af4e533d189d84afbf7a76871e6db4db2088969cf8b683b2704be",
+   "note": "The grounds say \"Since the Western […]\". The line keeps the hedge \"probably\" and the figure.",
+   "rests_on": [
+    "wp:Conservation/p1/s7",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Thanks to a sensitive bill, willets are able to hunt by night and by day alike.",
+   "key_sha256": "1eb079a3d1639af0eb7731f3e88b24660e0a692c63bbf287f1ac6c397b6b185b",
+   "note": "The grounds say \"The sensitive bill […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "When a pair looks for a place to nest, it is normally the male who leads the way through the territory. He makes trial scrapes for a nest, and the female considers them until she picks the site.",
+   "key_sha256": "9774f1fa378d49f557e653a1f6da6b1ad41b78f68efecefe9285871ee9a3b454",
+   "note": "In the source, \"normally\" governs both \"leads the female\" and \"creates trial […]\". The line hedges the leading, but its second sentence, \"He makes trial scrapes\", is stated without the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A female whose nest lies among grass may pull stalks of grass over it, to hide it.",
+   "key_sha256": "2a68920f95d7117b45557c91d0176d1e58cdb7ff4f347089e03ca01d6ffad143",
+   "note": "The grounds say \"If the nest […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, formally described the willet in 1789 and named it Scolopax semipalmata. He worked from the “semipalmated snipe”, a New York bird that John Latham and Thomas Pennant had each described in 1785.",
+   "key_sha256": "091ef5888ed86801ae8572d226a54dea46f33d72cf12e4f1b8be5eaca63f149a",
+   "note": "The grounds give \"formally described in […]\", \"Scolopax semipalmata\", and the \"semipalmated snipe […]\" John Latham and Thomas Pennant.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Semipalmata is built from two Latin pieces: palmatus, which means “palmate”, and semi-, “half” or “small”.",
+   "key_sha256": "3cbdc2e58c56b4f7a268d60a72c4b8a2bf3bfaed20f09cdbafb85c0ed164a4f0",
+   "note": "The grounds say semipalmata \"combines the […]\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book translates semipalmata as “half-webbed”. Among the bird’s English names it lists “Humility”.",
+   "key_sha256": "d4d17afb1cad8f8f8462c8bc791cba054c54c5a8a4f9d811bdaafe27fa1daf4f",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, so the kind and year are right. It reads \"Lat. semipalmata, half-webbed\" and lists \"Humility\" among the names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikipedia’s article tells of an eastern and a western willet. Formerly the two were accepted as subspecies of one bird; since a split in October 2026 they are treated as separate species.",
+   "key_sha256": "1e0db0988672a81c84acc31a1017ea8546933d57821ba0b2ef7c60b0d84de208",
+   "note": "The grounds name the eastern and western willet and say: \"Two subspecies were […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The article’s first sentence also calls this bird the saltmarsh willet.",
+   "key_sha256": "fd59eca164c6e7d3e971117bbc6033add526327475645a866692ceaae5e7f28f",
+   "note": "The first sentence reads \"The saltmarsh willet […])…\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives one figure for each sex; the female’s is the higher.",
+   "key_sha256": "bd64f69b5c1ec1dc646c29f8545b0172546bf80c165fa4830ef4fefe12dc1642",
+   "note": "Wikidata gives 273 g marked male and 301.4 g marked female, so the female's figure is the higher.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "13c9ee8cab929e4cf22bb7cb4ec8b62535f3406032a595f7632467c91ebfb394",
+   "note": "\"insects\" comes from Wikipedia's \"aquatic insects\" and \"fiddler crabs\" from its prey sentence. The beetle picture is held as a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “N. to 56° at least in the interior”, and the map does not draw it: a limit (“N. to”) on a line of latitude: how far north the book has the bird, not a land with a name.",
+   "key_sha256": "a91a64ce11563c399d75022cd842b4dbe8e559072a86f46cfdb0fdfbfcde7258",
+   "note": "\"N. to 56° at least in the interior\" is a northward limit on a line of latitude, not a named land, so leaving it undrawn is right.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “rarely and locally on the Atlantic coast beyond New Jersey; resident in the Southern States”, and the map does not draw it: a limit on a coast (“beyond New Jersey”: past that state breeding becomes rare), and a group of states told by a direction (“Southern”), not a land that the book names; the United States is filled already, as “Breeds”.",
+   "key_sha256": "ff629fbc96f55bbbf5070afa62e6ccc5e956d2a5f97b6dcd713f5137086d627e",
+   "note": "\"breeding … but rarely and locally on the Atlantic coast beyond New Jersey\" is a limit on a coast, and \"Southern States\" names no land of the set. The map does list the United States (main part) under Breeds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “not common on the Atlantic coast beyond Massachusetts”, and the map does not draw it: a limit (“beyond”) on a coast: the book says past which state the bird is no longer common.",
+   "key_sha256": "bb1a248632a78166df8abd02446a733a96e6563b0c3108a04d05ed084ec87123",
+   "note": "\"not common on the Atlantic coast beyond Massachusetts\" is a limit on a coast and names no area to fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "Canada, the main part of the United States, the Caribbean and South America are filled from a book of 1903, each whole; the seven lands of Central America are marked “Winters” for a sentence of Wikipedia’s. The first line below says more than the map shows: it has the bird breed in the West Indies too, where the map says only “Winters”, and winter in the south of North America, which the map does not mark as a winter land. Mexico is not filled: no line below names it. No “All year” is drawn for the book’s “resident in the Southern States”. The lands of Europe in the last line are not filled: the bird is only a very rare vagrant there. The United States is drawn without Alaska and Hawaii, which no line below names.",
+   "key_sha256": "da6e7ed3c5c5c7236af5ec0f045a31e2e4ca7d8d5e9526b7b0ebea149ab272f4",
+   "note": "The line says the Caribbean and South America are filled \"from a book of 1903\", but the book's words are \"in winter also migrating to the West Indies […]\", the kind of journey limit that is not drawn. These winter fills are carried by Wikipedia's sentence (\"winters in … the West Indies […]\"), so the attribution is unclear. The rest holds: Central America by the T16 reading (not the owner's ruling, judged by it all the same), Mexico not named, no All year, Europe only a vagrant, Alaska and Hawaii left out (T13).",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "range4",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate North America at large”. The legend’s word rests on: “Temperate North America at large” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole. The United States stands under “Breeds”, for the book’s words on its U. S. range. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "031416c9a65e4176260fa2a2407e1fc04a7f8b5dca29c6fa4ed408af8b357b4e",
+   "note": "The book gives \"Temperate North America at large\" as the bird's range. By the owner's ruling T2 (7 Dec 2026) these words fill Canada whole, and \"Lives\" matches \"is found there\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “but chiefly U. S.; breeding throughout its U. S. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e75c0b921cf822e19a4d26e825ae5895705381674192e8a1fabbeffd27d1dea5",
+   "note": "\"breeding throughout its U. S. range\" names the U.S. and says the bird nests there, so the main part is filled under Breeds. Alaska and Hawaii are left apart (T13).",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “in winter also migrating to the West Indies […]”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fd0fba7b5015a0efe279b4efaf8f45d236dcc41bb3936cde42f4c8eb3cb6b3f5",
+   "note": "The book says \"in winter also migrating to the West Indies\". That reads as a winter destination, and West Indies is the shorter name for the Caribbean area. But the instructions list \"migrating in winter to …\" among the limits of a journey that are not drawn, so it is unclear whether these words carry a fill under \"Winters\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “in winter also migrating to the West Indies […]”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d5c1a437f955ddf79523b89fc050a6764a561e5ee699a702e76afd53bf75fd2d",
+   "note": "The ground is the same phrase, \"in winter also migrating to … South America\". It may mean the bird winters there, but the instructions name \"migrating in winter to …\" as a journey limit that is not drawn. Under T4 and T5 the whole-land fill would otherwise be in order.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d32c9ed4b99ce8f5c95d92cba57ed905e545a626cb56094090b6f0cb9b2a010",
+   "note": "Wikipedia says \"winters in southern […]…\", which names Central America as a place where the bird winters, with no hedge. The seven lands follow T11's entry; I judged by it although it says it is a writers' reading the owner has not ruled.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1c0cb583c586bbc544cece3f780bf60119d9f160767673afb3e8f5dce6a2ec32",
+   "note": "The sentence speaks of threats to the western subspecies and to its wintering habitat in California. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Named for its own song",
+   "key_sha256": "ca4269737a1feb09f9a446e9dc02f9523fba5146ebeabcff849ca6f38fca0d3d",
+   "note": "The article says \"The willet's name […] carries \"Named for its own song\".",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "H:s",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "ec234df301a300fd50497d6a1bf042669ea7793e500cf80190eb8953ab9a910a",
+   "note": "In the 1903 book, \"extent about 28.00\" is the spread of the wings, and the page keeps \"about\" in \"about 71.1 cm\" (28 in is 71.1 cm).",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "5f1d61e0efdac81b9c6b7c42dd6e0c0fbc20f8dc51aa49561a0d6aa2c3d79a72",
+   "note": "The figure rests on Coues, Key to North American Birds, vol. 2, 1903, so \"From a 1903 book\" names the right kind of source and year.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A willet’s weight",
+   "key_sha256": "9ac5407d6d0b3e7c93e345c439d5643563a4b4c1c8c5c44d9c402192054362a3",
+   "note": "The article says the bird \"weighs 200–330 g\", which the row \"A willet's weight\" fits.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "dadea401d82fee9033088da7393edb6adc48279f15ce09a68af3b52019959e28",
+   "note": "Wikidata gives mass 273 gram, marked male organism, adult weight, which matches \"A grown male, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "6352bd2dcff52548a62ba1edcdc554c0f0890a99511ce0fbace36ff26e686965",
+   "note": "Wikidata gives mass 301.4 gram, marked female organism, adult weight, which matches \"A grown female, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e786bba267c4ad4cdc38ca878d08ea43893d8ac977c80548f97503ce90565683",
+   "note": "The title stands over figures for length, wingspan (Coues' 'extent'), weight and plumage and identification lines. All of these concern size and appearance, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "ext",
+    "wp:Description/p1/s3",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a0092a63636aac4b82cf9b39044edbc8c187c26ae7e4d03768a6938e706ce9c2",
+   "note": "Coues gives 'eggs 3–4' in his account of the nest, so it is the number of eggs laid in a nest, which is a clutch.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "0e4ece6b8a0d611692012670cdec73a123b57afe014e1606c952ae3b684e1872",
+   "note": "The grounds cite Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 830, a book of 1903, for 'eggs 3–4'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a2021f3f7069e0f0548b49a0313e0c4dd1ab958e33727cc55e1072a88af12168",
+   "note": "The title stands over lines on territoriality, the ritualized boundary walk and fights, and calls ('kleep', 'klay-dir'). That is behaviour and voice.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Breeding/p1/s7",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The count from the western flyway was 150,000; in the eastern it was 90,000.",
+   "key_sha256": "9d07aaa1df2fd732f700de6e41512784868429cfc9a6a721ab95d61b3262c6db",
+   "note": "The source says '150,000 were counted […]', and the line repeats this exactly.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "which",
+   "kind": "say",
+   "round": "15008",
+   "verdict": "true",
+   "line": "For the book’s “Temperate North America at large” the map fills Canada and the main part of the United States, each whole: more land than the book means. In the book the “West Indies” stand where a winter journey ends, and “South America” too: those words fill nothing, and both lands are marked for a sentence of Wikipedia’s. “About this map” lists the book’s words that no fill of the map rests on.",
+   "key_sha256": "5a09651006d56a3ced7847be81a20e131c672556eaf8c75d72c21f37364cb192",
+   "note": "Under T2, \"Temperate North America at large\" is drawn as Canada and the United States (main part), each whole, which is more land than the book means. \"In winter also migrating to the West Indies […]\" is the end of a journey, so it is not drawn, and the map's \"Named in the book, not drawn\" list holds it. The Caribbean and South America are marked for Wikipedia's \"winters in … the West Indies […]\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "15008",
+   "verdict": "true",
+   "line": "When a pair looks for a place to nest, it is normally the male who leads the way through the territory and scrapes out trial nests there; the female looks them over until she picks the site.",
+   "key_sha256": "306eaba73341095fffd399605ad861fb7872eec5b5c48f0c6890173213a75a16",
+   "note": "The ground says \"The male normally […].\" The line keeps \"normally\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "15008",
+   "verdict": "true",
+   "line": "The book names “in winter also migrating to the West Indies […]”, and the map does not draw it: the end of a winter journey (“migrating to”): the book says where the bird goes in winter, and such words fill no land. The Caribbean and South America are marked “Winters” for a sentence of Wikipedia’s.",
+   "key_sha256": "ddfe2aefe764160fecfd5450542549fc2337e98d2dc5f007d4e5c5d10f8f4819",
+   "note": "The book's \"in winter also migrating to the West Indies […]\" is a journey's end and fills no land. The Caribbean and South America are marked \"Winters\" for Wikipedia's \"winters in … the West Indies […]\", as the legend shows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "15008",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, each whole; the Caribbean, South America and the seven lands of Central America are marked “Winters” for a sentence of Wikipedia’s. The first line below says more than the map shows: it has the bird breed in the West Indies too, where the map says only “Winters”, and winter in the south of North America, which the map does not mark as a winter land. Mexico is not filled: no line below names it. No “All year” is drawn for the book’s “resident in the Southern States”. The lands of Europe in the last line are not filled: the bird is only a very rare vagrant there. The United States is drawn without Alaska and Hawaii, which no line below names.",
+   "key_sha256": "38ef6b881fbb844f8883826eb84d3aada5a42598c9d08e06ede85075f2bcfb36",
+   "note": "Each claim matches the grounds. The fills and their sources match the legend and T2/T3. Wikipedia's \"breeds in North […]\" are not drawn as such. The book's \"resident in the Southern States\" is listed as not drawn. Europe is a \"very […]\" land. Alaska and Hawaii are left out per T14, and no line names Mexico, Alaska or Hawaii.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "range4",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "15008",
+   "verdict": "true",
+   "line": "On the map the areas “Caribbean” and “South America” are filled and listed under “Winters”, for these words of Wikipedia’s: “the West Indies and South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "db2644c53e7ea32d463458079836343a37cd6284f09755e6e1e6360ea3b9e16b",
+   "note": "The sentence says the bird \"winters in … the West Indies […]\", naming both lands whole without a hedge. Under T6/T7 the Caribbean (the West Indies […] are filled whole under \"Winters\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "which",
+   "kind": "say",
+   "round": "15014",
+   "verdict": "true",
+   "line": "For the book’s “Temperate North America at large” the map fills Canada and the main part of the United States, each whole: more land than the book means. In the book the “West Indies” stand where a winter journey ends, and “South America” too: those words fill nothing, and both lands are marked for a sentence of Wikipedia’s. “About this map” lists the book’s words that no fill of the map rests on.",
+   "key_sha256": "d5f00202596a9822ab90b7dd3899c5169196ebee439327f87552e6c1a8cb7115",
+   "note": "By T2, \"Temperate N. Am.\" is drawn as Canada and the United States (main part), each whole, which is more than \"N. to 56° at least in the interior\". The book's \"in winter also migrating to the West Indies […]\" is a journey's end and fills nothing, and the legend draws the Caribbean and South America from Wikipedia's words. The 'Named in the book, not drawn' list matches \"About this map\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "15014",
+   "verdict": "true",
+   "line": "The book names “in winter also migrating to the West Indies”, and the map does not draw it: the end of a winter journey (“migrating to”): the book says where the bird goes in winter, and such words fill no land. The Caribbean is marked “Winters” for a sentence of Wikipedia’s.",
+   "key_sha256": "a4e81bc5446a95dd53f513eecdabf84a15f44447499b04a051dab9dc51974c41",
+   "note": "The book's \"in winter also migrating to the West Indies\" is the end of a winter journey, which is not drawn by T2's terms. The legend marks the Caribbean \"Winters\" for Wikipedia's \"the West Indies […]\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "15014",
+   "verdict": "true",
+   "line": "The book names “South America”, and the map does not draw it: the end of the same winter journey, named next in the book: such words fill no land. South America is marked “Winters” for a sentence of Wikipedia’s.",
+   "key_sha256": "7a62d03809efba148a1c09e3f9777ef4b6bbfe94c94d823d765b580556b644ca",
+   "note": "\"South America\" follows in the same clause, \"migrating to the West Indies […]\", so it is the end of the same journey and is not drawn. The legend marks South America \"Winters\" for Wikipedia's words.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tringa semipalmata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "15014",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, each whole; the Caribbean, South America and the seven lands of Central America are marked “Winters” for a sentence of Wikipedia’s. The first line below says more than the map shows: it has the bird breed in the West Indies too, where the map says only “Winters”, and winter in the south of North America, which the map does not mark as a winter land. Mexico is not filled: no line below names it. No “All year” is drawn for the book’s “resident in the Southern States”. The lands of Europe in the last line are not filled: the bird is only a very rare vagrant there. The United States is drawn without Alaska and Hawaii, which no line below names.",
+   "key_sha256": "7e77abde9347a613e117f82f73003d1e96d9a9b3cac2b8ffdeb414f728445ce9",
+   "note": "The map fills Canada (Lives) and US main part (Breeds) from the 1903 book, and the Caribbean, South America and the seven Central American lands as Winters (T3 reading, not the owner's ruling, judged by it all the same). The page line \"breeds in the West Indies […] of North America\" in winter does say more than the map shows. No line names Mexico, Alaska or Hawaii, no All year is drawn, and Wikipedia calls the bird \"a very rare […]\".",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range4",
+    "wp:lead/p1/s4",
+    "range4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "range4",
+    "wp:Taxonomy/p4/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,734 @@
+{
+ "bird": "Spiza americana",
+ "slug": "dickcissel",
+ "name": "Dickcissel",
+ "sources": {
+  "wikipedia": "Dickcissel",
+  "wikidata": "Q1210224"
+ },
+ "why": [
+  "The lead is the song: the article writes it out in syllables, and anyone who reads them beside the bird’s name hears why the page opens there. The song stands in a block of Wikipedia’s own words, since a call cannot be said in other words.",
+  "The sources give few numbers, so the page draws what there is: the length against the spread wings, and the article’s weight against Wikidata’s male and female. Habitat was thin and stands with Range under “Where it lives”. The story of the range that grew east and shrank again stands under Conservation, where a 1903 book is a witness of its own day. The book has no picture of the bird that the packet names, so the page has none."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Dick, dick, cissel",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It sings out in the open, from a perch in a field. The song has a sharp start and a buzzing end.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p2/s2",
+      "from": "a sharp dick dick",
+      "to": "dick dick ciss ciss ciss"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "On the wing it gives a low, buzzing call that sounds electric.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A small bird that migrates and eats seeds, it belongs to the family Cardinalidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "140–160",
+        "unit": "mm",
+        "as": "140–160 mm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2",
+          "from": "Length 6.00–7.00",
+          "to": "extent 10.50–11.00"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "250–260",
+        "unit": "mm",
+        "as": "250–260 mm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "26–40",
+        "unit": "g",
+        "as": "26–40 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight, on Wikipedia"
+       },
+       {
+        "label": "A grown male, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Look for a big, pale bill and a yellow line above each eye. It is brownish above, with black streaks on its back; the wings are dark, with a rust-coloured patch on each shoulder, and the underside is light.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown male wears grey on crown and cheeks, yellow on the breast and a black patch on the throat.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The words under the pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts for its food in fields or down on the ground. Mostly that food is seeds and insects.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Except in the nesting season, feeding is usually done in flocks.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "In some regions farmers count it a pest, because a flock can eat a great deal of the grain they grow.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest1",
+        "from": "4–5",
+        "to": "4–5"
+       },
+       "whose": "The words of a 1903 book."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is near the ground, in thick grass or a small shrub, or as high as 91–122 cm up in a bush or a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book puts the nest in a low bush, or on the ground.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs: normally plain greenish-white, rarely speckled.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male may have as many as six mates. Several males win none at all, and most win just one or two.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Few songbirds are truly polygynous like this: one male, several mates.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Partners stay together only to raise one brood. A male left without a mate gets another try the next summer, if he lives that long.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It comes rather late to its breeding range: the first birds only in May, and most not until early June.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "By about early August it is off again to its winter quarters.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "breeds throughout its U. S. range",
+       "to": "breeds throughout its U. S. range"
+      }
+     },
+     {
+      "area": "CA-ON",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "where it extends into southern Ontario",
+       "to": "where it extends into southern Ontario"
+      }
+     },
+     {
+      "area": "con-south-america",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "winters wholly extralimital",
+       "to": "South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "N. to Massachusetts",
+       "to": "N. to Massachusetts"
+      },
+      "why": "a limit (“N. to”): the book says how far north the bird goes, not a land it fills"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "W. to Kansas, Nebraska, Colorado",
+       "to": "S. W. even to Arizona"
+      },
+      "why": "limits (“W. to”, “S. W. even to”): the book says how far west and south-west the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "scarcely reaching the N. border of the U. S. anywhere",
+       "to": "the region of the Great Lakes"
+      },
+      "why": "a limit, told by a border, and a region of lakes for which the map’s set has no area"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "rare E. of the Alleghanies",
+       "to": "rare E. of the Alleghanies"
+      },
+      "why": "a direction from a range of mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "absent from many Atlantic localities",
+       "to": "the District of Columbia"
+      },
+      "why": "the book says the bird is missing there; the District is not filled for these words, though it lies inside the United States, which the map fills"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern U. S.”, and Ontario whole, though the book names its south. South America is filled whole.",
+    "on": [
+     "habitat1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, Ontario and South America are filled from a book of 1903, Ontario whole, though the book names only its south; Central America for a sentence of Wikipedia’s. Mexico is not filled: the second line below has the flocks leave for its south after breeding, and a land that is named only as the end of a journey is left plain. The lines below name less than the map fills: the Midwest, for breeding, and the north of South America.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in fields and on prairie grassland, in the Midwest of the United States.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book found it abundant in the fertile parts of the eastern United States.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "After the breeding season it leaves in large flocks for the south of Mexico, for Central America and for the north of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers often go up and down, sometimes so much that its range changes noticeably.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Early in the 1800s it spread east from the tallgrass prairies and settled in the mid-Atlantic states and New England. After 1850 its range shrank, and about the end of that century the eastern population disappeared.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Changes in how people used the land probably lay behind both its coming and its going.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "A 1903 book found it rare east of the Alleghanies by then, and absent from many places by the Atlantic where it used to be common.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Of its group of related birds in the family, the dickcissel alone has no blue structural colours in its plumage.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A breeding male, with head and breast at their brightest, resembles an eastern meadowlark. Females and young birds look somewhat like house sparrows.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789 and called it Emberiza americana.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His account rested on a “black-throated bunting” which Thomas Pennant, a Welsh naturalist, had described and pictured in 1785.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book still names it the Black-throated Bunting, and explains americana as Latin for “of America”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Ancient Greek, “spiza” was a word for a common kind of finch, which people now take to be a chaffinch.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book calls it an elegant species, trim of form, with tasteful colours and very smooth plumage.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a judgement of taste of 1903; Size and look has its four tiles"
+  },
+  {
+   "say": "Charles Lucien Bonaparte, a French naturalist, set up the genus Spiza in 1824. No other species is placed in it now.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps what the genus name means"
+  },
+  {
+   "say": "For the winter the article’s opening names northern Venezuela, northern Colombia and Central America.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page ran long; the line on where the flocks go names the north of South America, and the map fills the continent"
+  },
+  {
+   "say": "In 2014 a bird like Townsend’s was photographed in Ontario, which the article takes as proof that it still exists.",
+   "on": [
+    "wp:\"Townsend's_dickcissel\"/p1/s4"
+   ],
+   "why": "the article calls the specimen unique in the sentence before; the page ran long and tells the specimen alone"
+  },
+  {
+   "say": "A 1903 book names the District of Columbia as one place by the Atlantic that the bird had left.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long; the line from the book keeps the Alleghanies and the Atlantic"
+  },
+  {
+   "say": "A dickcissel may turn up as a vagrant, far outside its normal range.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; the sentence names no land, and the map shows no vagrant"
+  },
+  {
+   "say": "When the birds leave in August, what little bond a pair had is broken.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; the line before says that partners stay together for one brood only"
+  },
+  {
+   "say": "Its bill, robust and shaped like a cone, gives its relationships away: it is stouter than an American sparrow’s or a true finch’s, birds that it looks a little like at first.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the page ran long, and what a bill tells of a bird’s relatives is hard for a child of ten"
+  },
+  {
+   "say": "Wikidata calls the bird diurnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source there is given only as an item number, and no sentence of the article says when the bird is active"
+  },
+  {
+   "say": "Wikidata has a third mass, 2.75 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "nothing read says whether an egg or a hatchling was weighed"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "“subspecies” wants explaining, and Its names has three tiles"
+  },
+  {
+   "say": "The other birds of its group are the genera Passerina, Cyanoloxia, Cyanocompsa and Amaurospiza.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "four genus names tell a child little; the fun fact says “a group of related birds”"
+  },
+  {
+   "say": "Townsend heard his odd bird make sounds that reminded him of an indigo bunting more than of a dickcissel.",
+   "on": [
+    "wp:\"Townsend's_dickcissel\"/p5/s2"
+   ],
+   "why": "it belongs to the idea of a hybrid, which the article finds not very plausible; the fun fact is long as it is"
+  },
+  {
+   "say": "Some sources list a second species in the genus, one that is supposedly extinct.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "that is Townsend’s bird, told among the fun facts as a colour variant"
+  },
+  {
+   "say": "The 1903 book measures the eggs at 0.80 by 0.65, the wing at 3.25–3.50 and the tail at 2.30–2.75.",
+   "on": [
+    "nest1",
+    "size2"
+   ],
+   "why": "the book names no unit; its length and its spread of wings stand behind the “i” of the length"
+  },
+  {
+   "say": "The 1903 book says the bird scarcely reaches the northern border of the United States, except about the Great Lakes, and goes west to Kansas, Nebraska and Colorado and south-west even to Arizona.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a row of limits of 1903; the map’s box lists them as not drawn, and Range has three tiles"
+  },
+  {
+   "say": "Between 1966 and 2015 the dickcissel lost more than 1.5% of its numbers in the north of the range where it breeds, and all over the Midwestern United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "taken off the page (8 Dec 2026): the article gives this loss for the 49 years as a whole; it may be a yearly rate whose word the article lost, and no source that may be asked can settle it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 140–160 mm. The 1903 book’s “Length 6.00–7.00” names no unit; as inches it would be about 152–178 mm, which reaches above the article’s span. The article’s figure stands on the face, the book’s words are behind the “i” of the length and are not turned into millimetres.",
+  "The wingspan: the article gives 250–260 mm. The book’s “extent 10.50–11.00” names no unit (as inches, about 267–279 mm). The card prints 25 cm. Only the article’s figure is shown as a figure.",
+  "The weight: the article gives 26–40 g. Wikidata gives 28.5 gram for a grown male and 25.2 gram for a grown female, both from a paper on bird sizes; the female’s lies just below the article’s span. All three stand on one ruler, each row named for its source; the ruler has no note, since the page ran long.",
+  "The clutch: no sentence of the article gives one, and Wikidata has none. The 1903 book’s “4–5” stands as the figure, in the book’s words.",
+  "The nest: the article has it near the ground or up to 91–122 cm high; the 1903 book in a low bush or on the ground itself; the card prints “ground”. All three are shown, each as its source’s.",
+  "The fall in numbers: the article’s sentence gives one figure, greater than 1.5%, for the years 1966 to 2015 and does not say whether it is a yearly rate. The page says it as the article does, in a small line, and draws no figure of it.",
+  "Townsend’s bird: the article calls the specimen unique in one place and in another says the bird was photographed in Ontario in 2014. The page tells the specimen of 1833 alone; the photograph is among the candidates, and the page does not say that no second one is known.",
+  "The polygyny: the small line under the mates explains the word by the sentence before it in the article (a male may have several mates); the article itself does not define the word.",
+  "The map, the United States: the book’s “Eastern U. S.” is drawn as the main part of the United States, whole, as the map rulings of 7 Dec 2026 draw a region of the United States named as a whole. “Breeds” is the book’s (it breeds throughout its range in the United States). The article places the breeding birds in the Midwest and says the eastern population disappeared; the line under the map says that the whole land is filled all the same.",
+  "The map, Ontario: the book says the range extends into southern Ontario about the Great Lakes. That is read as a place of the bird, not as a limit, and Ontario is filled whole as “Lives” by the rule of names. The book’s limits (Massachusetts, Kansas, Nebraska, Colorado, Arizona) are not drawn as places of their own; all five lie inside the filled United States.",
+  "The map, South America: the book’s “in Central and even South America” fills the whole continent of South America as “Winters”. The article names only the north of South America, with the north of Colombia and of Venezuela; the continent is not far from the lands the article names, so the book’s fill is made as the guide says, and the line under the map says that the lines name only the north.",
+  "The map, Central America and Mexico: the seven lands from Belize to Panama are filled as “Winters” for the article’s opening sentence, which names Central America as a winter land (clause “named”); the set’s own area called Central America takes in Mexico, so the lands are listed one by one. Mexico is not filled: the one sentence that names it, on where the flocks go after breeding, gives the south of Mexico as the end of a journey, which is no place of the map, and the line under the map says so. The book’s words stay in the legend, with South America.",
+  "The map, the District of Columbia: the book says the bird had gone from there. The map’s set has the District as an area, but a book’s words cannot take a land out of a book’s fill, so it stays inside the filled United States; “About this map” lists the words as not drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status of the bird.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the mass marked as a birth weight, and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 52 statements and 937 words on the face, with a map and two rulers; the limit set for this page was 1,000. The cuts made for length are among the candidates: the bill, the vagrants, the winter lands of the article’s opening, the man who set up the genus, the photograph of 2014 and a note under the ruler of weights.",
+  "The lead: the song is taken as what the bird is known for. No source read says in words that the bird is named for its song; the page does not say it either and lets the title and the block speak."
+ ],
+ "status_read": []
+}
