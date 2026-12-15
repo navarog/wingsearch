@@ -1,0 +1,55 @@
+{
+ "bird": "Butorides virescens",
+ "fills": [
+  {
+   "area": "USA",
+   "kind": "breeds",
+   "words": "U. S. and a little beyond (Ontario, Manitoba)",
+   "fact": "map1",
+   "why": "“Breeds anywhere in its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "breeds",
+   "words": "U. S. and a little beyond (Ontario, Manitoba)",
+   "fact": "map1",
+   "why": "“Breeds anywhere in its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CA-MB",
+   "kind": "breeds",
+   "words": "U. S. and a little beyond (Ontario, Manitoba)",
+   "fact": "map1",
+   "why": "“Breeds anywhere in its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "all-year",
+   "words": "resident in the South, and beyond in the West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "all-year",
+   "words": "resident in the South, and beyond in the West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "central Panama",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Central and northern South America",
+   "why": "the book’s “Central” is short for Central America, so the words name two regions where it has the bird resident: Central America and the north of South America. Where a source gives Central America as a place of a bird, the seven lands from Belize to Panama are filled. This page fills none of them for these words, so its map shows less here than the book says. Of the north of South America the book names no single land",
+   "fact": "nd1"
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Petroica traversi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "In 1980 only five black robins were still alive, on Little Mangere Island. By 2026 there were around 390.",
+   "key_sha256": "17c1cbf80c3bd96597e2f5ef1db0675acdc74fdd4b6d1b6a968ba1c01367fa30",
+   "note": "Matches \"around 390 black […]\". The hedge \"around\" is kept.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Don Merton and his team from the Wildlife Service saved them from dying out, together with one robin: Old Blue, the last female still able to breed.",
+   "key_sha256": "521551657d758c0bc9a0609d7be64ae945900edf661a5b183dddca4b6b1853b9",
+   "note": "Matches \"saved from extinction […]\".",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Every black robin alive today descends from her.",
+   "key_sha256": "ca7acb5bdcf46f77e13e3b1722d2c3f9fb4b5673fac6b5591ae08a9382c5af17",
+   "note": "Matches \"All of the […]'\".",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "life",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "doubt",
+   "line": "Life expectancy, on average: 4 years",
+   "key_sha256": "825da81a2c260daacd2a9f25f314011bf27101169005a2081d2fd8a1478c791e",
+   "note": "The ground says \"Survivorship between 1980 […]\". The figure's name drops that this is drawn from 1980–1991 data and only \"indicates\", so it reads as a settled general figure.",
+   "rests_on": [
+    "wp:Life_expectancy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "oldblue",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Old Blue’s life: over 14 years",
+   "key_sha256": "d29372943a67fd17f9e18a81b3527b6095245f1b90cc4844ffdf792caa422923",
+   "note": "Matches \"'Old Blue'... lived for over […]\". The span and the hedge \"over\" are kept.",
+   "rests_on": [
+    "wp:Life_expectancy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Because all of them descend from one female, black robins are very much alike in what they inherit. Yet inbreeding does not appear to have caused them trouble.",
+   "key_sha256": "ac2ec036d87f4c51b08d2418970241bc21586d1f8420ad4ed0b6592f48d07760",
+   "note": "\"very much alike in what they inherit\" renders \"little genetic variation\". \"does not appear to have caused\" keeps the hedge of \"does not seem […]\".",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p3/s1",
+    "wp:Conservation_and_distribution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "How long: 10–15 cm",
+   "key_sha256": "85e13a9b65ffe28367b25de7461b2dbac0d962a18d9c9030fcdeed4022753ebc",
+   "note": "Matches \"measuring 10–15 centimetres\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Nearly all of its feathers are brownish-black. The bill is black, and the feet are brownish-black with yellow soles.",
+   "key_sha256": "ac0b11038ee79d287b3cd43e1f97b15bc43c22999ba6a6740da6e1c54c6725e4",
+   "note": "Matches \"plumage is almost […]\". \"Nearly all\" keeps \"almost entirely\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "An 1888 book describes the male as black, with a tinge of brown on wings and tail, and the female as slightly smaller and without that tinge.",
+   "key_sha256": "0a0cc8de4e2198fbf2db3fa091e5ec91dbeaab972f359a2f7868b6033cea3bef",
+   "note": "Buller's 1888 book (second edition) gives the male as \"whole of the plumage black\", with wing-feathers \"tinged with brown\" and tail \"very slightly tinged with brown\". It gives the female as \"Slightly smaller... without the brown tinge on the wings and tail\".",
+   "rests_on": [
+    "look1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "look3",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It is a small bird, about as big as a sparrow, with dark brown eyes. Females are usually a little smaller than males.",
+   "key_sha256": "1a09ccc975ef38a47a4562e6588856767379bba5f6e7072be480b11892bb0c17",
+   "note": "Matches \"small, sparrow-sized bird\", \"Their eyes are […]\" and \"Females are usually […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It lives in what remains of scrub forest on low ground.",
+   "key_sha256": "99ec48eb91098fb157f37d8d5bf1ec7f97c423aa29d87dcf9e0d1dca3a23ba1e",
+   "note": "Matches \"live in low […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "doubt",
+   "line": "For a nest it likes best a hollow tree or the stump of one.",
+   "key_sha256": "7904cec8edba656a5393c5a94c899fc4cd009311a2cd109e41d3956fb9aae02c",
+   "note": "The source says \"hollow trees and […]\". \"The stump of one\" can be read as the stump of a hollow tree, which the source does not say; \"likes best\" for \"preferring\" is fine.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The winds are strong and the seas rough around the islands. For shelter, the robins keep to the low branches of the trees, or to flat ground where fallen leaves lie deep.",
+   "key_sha256": "a6cb39c224b3e6567d863d58e38704c0bfb8f8ae0471ee76d403784d5f45e460",
+   "note": "Matches \"To shelter from […]\". \"Keep to\" is a plain rendering of \"frequent\".",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It searches the fallen leaves on the ground for worms, wētā, cockroaches and grubs.",
+   "key_sha256": "6c802cb1ac37b89c2a22d9b55c051defc20a33a845fe2e803d86c463a0864b9c",
+   "note": "Matches \"forage in the […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It hunts by day and also by night: it sees well in the dark.",
+   "key_sha256": "1a18ed858d2eb7cfee2787d32d07c5bac46784f30e63b344edbd4a913bac643f",
+   "note": "Matches \"will hunt for […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "5be5461affaeef7ecd8f850c9d605f4bdf71ddb882fcd0c47e0cab62c6b14cc2",
+   "note": "Matches \"varies from one […]\". Leaving out that two is typical is not a fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 18 days",
+   "key_sha256": "4200482fdd2d95f0b55b70d686063c717e34efc73c489c214436e333cedf450e",
+   "note": "The female sits on the eggs \"until they hatch […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nestdays",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Chicks in the nest: about 23 days",
+   "key_sha256": "0ea1b0d945655be7c4a8f00fe74b4c9d882c09cfb7539d7a593ca72b105d5309",
+   "note": "Matches \"stay in the […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Parents feed them until this age: about 65 days",
+   "key_sha256": "95a96928e8ae73b9d0d4e92ea92dc3cf3346e37f7410e363bbd37cc419c4551b",
+   "note": "Matches \"the parents will […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The female builds the nest. While she lays the eggs and sits on them, the male brings her food there.",
+   "key_sha256": "474f934cdb6a9b5c1a46511f21c99e494f60fa276ad360b57f9e3096834ab79f",
+   "note": "Matches \"The female robin […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The eggs are cream-coloured with purple splotches. They are laid from early October to late December; if the first clutch fails, a second may follow.",
+   "key_sha256": "91e92ae8a3963c1033fda86b53bbeee5f302c8dfb140796a457be0c9625f12d8",
+   "note": "Matches 'creamy in colour […]' and 'A second clutch […]'. The 'may' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "chicks",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Both parents feed the chicks, and keep feeding them after they have left the nest. That is a longer time of care than one would expect for a bird of its size.",
+   "key_sha256": "b520a595a3aa3321b7a957221fcc30f5c2424d4833da8cdc34c77c33014b4e12",
+   "note": "Grounds: 'both parents will […]', and the period of care is 'longer […]'. 'One would expect' is a fair plain rendering.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Black robins hold territories. A male patrols his area and defends it.",
+   "key_sha256": "6f8db2ac84f2309c774da8e4fcf7cfda36e968d514e2a07f27467bcacf7b08ea",
+   "note": "Grounds: 'Black robins are territorial' and 'Males will patrol […]'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Ecology_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Females are known to have driven other females off.",
+   "key_sha256": "e764576039eb50d13b6a015609c6207191cbefae1424c9848eefce2e924eb969",
+   "note": "Grounds: 'Females have been […]'. 'Driven off' is a plain rewording.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It makes only short flights, branch to branch, and does not fly far.",
+   "key_sha256": "0e224bb68ae889ea39fe74f84a16103be75e62c7ac2f568c6a99856c6017d57e",
+   "note": "Grounds: 'short flights from […]'. The 'only' is carried by 'do not fly […]'.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It is a somewhat weaker flier than its relatives on the mainland.",
+   "key_sha256": "eafc7884fad321db58ccbc33af4ba404bd908c08b011a675375ceee2f22735ae",
+   "note": "Grounds: 'Unlike its mainland […]'. The 'somewhat' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "A male’s song is one simple phrase of five to seven notes. The call is a single high-pitched note.",
+   "key_sha256": "66ea971661408791f937622e26e91648b6253fc7af3468b253bc571a13c85e2a",
+   "note": "Grounds: 'a simple phrase […]' and 'a high-pitched […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "which",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The Chatham Islands are filled whole, though the 1888 book knew the bird on one island of the group alone, Mangare; it says the bird was not found on the main island or on Pitt Island. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "0ed44cf6921cf208efea901078f639be4fc5ea69bfd293125cc6026429ca98f1",
+   "note": "The map fills the Chatham Islands under Lives. The book says the bird is 'not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare', hedged 'so far as our information goes', which 'knew' reflects. Filling the land whole for a named small part, with the line saying which, accords with T4, T5 and T11, and the not-drawn list matches 'Named in the book, not drawn'. The heading 'About this map' itself is not shown in the grounds.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The black robin comes from the Chatham Islands, which lie in the sea east of New Zealand. Wikidata lists it as endemic to New Zealand: found nowhere else.",
+   "key_sha256": "2d368572d44c754dabf5752ab0490b603579bbf77ef49dca66bcbb53238463d6",
+   "note": "Grounds: 'from the Chatham […]' and Wikidata's 'endemic to: New Zealand'. 'Found nowhere else' is a plain gloss of endemic.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183:2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "An 1888 book says that, as far as was known then, the bird was not found on the main island or on Pitt Island: it lived on Mangare alone.",
+   "key_sha256": "01dd1b2631c597380b65841bf264c63cd8d552bc4cd99f326b65a21f372ad9c9",
+   "note": "The 1888 book (second edition) says 'so far as our information goes, the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare'. The hedge is kept as 'as far as was known then'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The article has it dying out on the group’s main island before 1871. In 1980 only five were left, on Little Mangere Island; the birds that remained were then taken to Mangere Island. Today the robins live there and on Rangatira Island.",
+   "key_sha256": "6b2b779f9c89fb5ff4690d982cb9c8fa6aba9b83b5eeaa831606cc3fddb50865",
+   "note": "The line matches the grounds: 'extinct on the […]' and 'now numbers … in populations on […]'. The grounds give no date for the move, but 'then' only gives the order of events.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Conservation_and_distribution/p1/s1",
+    "wp:Conservation_and_distribution/p1/s3",
+    "wp:Conservation_and_distribution/p5/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "two sentences call the bird endangered, and a third says that it is still vulnerable; none of them names the Red List or a year.",
+   "key_sha256": "0b60c11d905082d9f9cc759e5d65d62ebc00462108211a9dcc244c0d42f02f7c",
+   "note": "Two sentences call it endangered: 'is an endangered bird' and 'this and other […]'. A third says 'The species is […]'. None of them names the Red List or a year.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Conservation_and_distribution/p5/s2",
+    "wp:Conservation_and_distribution/p5/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "pop-2024",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "As of 2024: under 200 birds",
+   "key_sha256": "cea276ee2a202357be2a0e2789efe2f2b287ecbc1c6da5e153a13ac231e8d512",
+   "note": "The grounds say 'As of 2024 […].' The figure and its hedge match.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "pop-2026",
+   "kind": "fig",
+   "round": "13004",
+   "verdict": "true",
+   "line": "As of 2026: about 390 birds",
+   "key_sha256": "79b2f1a1196f86fde592a739518fe88b17e3b9bbf87a48238c8072069ce11b64",
+   "note": "The grounds say 'around 390 black […]'. 'About' keeps the hedge.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "To get more chicks, the team took away Old Blue’s first clutch each year and laid the eggs in nests of the Chatham Islands’ own kind of tomtit. Later it did the same with other females.",
+   "key_sha256": "c34d8b98d6b78d510583aeeac0c5b074065071cf9fe98110dd530acd6b1dc5ce",
+   "note": "The grounds say 'removing the first […]', and 'Old Blue (and […])' carries the last sentence.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The tomtits brought up those chicks. The robins, with their eggs gone, laid again and raised a second brood themselves. This is called cross-fostering.",
+   "key_sha256": "fc5578b42e1ec0e31e77f96dc4d8d0f90eff181715f08ff6c963be194e832a00",
+   "note": "The grounds say 'The tomtits raised […]', and the technique is 'known as cross-fostering'.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s5",
+    "wp:Conservation_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It evolved where no mammals hunted it, so the cats and rats that people brought were a danger to it. On Rangatira Island, introduced starlings prey on nests: no other cause makes more nests fail there, and almost 21% of nests are lost to starlings.",
+   "key_sha256": "568ce5eef5b43bd63cd2e085268fee2a23013d8625612a1fa41704024988035f",
+   "note": "The grounds say 'Evolution in the […]'. For Rangatira they say 'Nest predation by […]', which the line keeps, including the hedge 'almost'.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Conservation_and_distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "People are restoring its habitat and removing introduced predators, so that the robins can live in several separate groups. That lowers the risk that one natural disaster wipes them all out.",
+   "key_sha256": "f69ec111a8a7a1811fca06d34a93546f7303ff2c9a0fcd805d52f03954ce97a4",
+   "note": "The grounds say 'restoration of habitat […]'. The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p5/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Many females once laid eggs on the rim of the nest, where an egg cannot live unless someone helps.",
+   "key_sha256": "c4c255be6bb4898457fc971f37791575f720b05273b332bc3b2bcbcff292e25e",
+   "note": "The grounds say 'Many females laid […].'",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "People pushed such eggs back into the nest, and so the gene behind the habit spread to over half of all females. The helpers stopped in time: in 2011, 9% of the birds still laid eggs on the rim.",
+   "key_sha256": "60b80cf49d530011b3af29407cc3992d452e77ab5db6aeba1e155e17dc11ba28",
+   "note": "The grounds say 'pushed the eggs […]' and 'stopped pushing eggs […]'. They also give '9% of birds […]'. The cause in 'and so' is implied by the 'stopped … in time to prevent' sentence.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p2/s2",
+    "wp:Conservation_and_distribution/p2/s3",
+    "wp:Conservation_and_distribution/p2/s4",
+    "wp:Conservation_and_distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "In 1905 the black robin was believed to have vanished altogether.",
+   "key_sha256": "376fb56375b99d927f2e05a7d6d8a888e7cd35dbeacf7bcb17737eaa0acae1c2",
+   "note": "The grounds say \"In 1905 it […]\", and \"vanished altogether\" says the same.",
+   "rests_on": [
+    "wp:Discovery_and_taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "New Zealand voted it Bird of the Year in 2026.",
+   "key_sha256": "02bbf1e50019b97db94186be3cfa286fab7d3fc3516a170b80245f6c15d52787",
+   "note": "The grounds say \"In 2026, the […]\"; \"voted\" is a plainer word for \"elected\".",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p6/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "An 1888 book tells of a bird it calls Anthornis melanocephala that showed a strong dislike of this robin, as a Mr. Travers had reported. The author found that quite unaccountable: the usual habits of the two birds did not clash in any way.",
+   "key_sha256": "3e45bca53d56dfa10308eb743c3751eb42fef226b14065dd9ab45b26c3649a62",
+   "note": "Buller (1888): \"The antipathy, mentioned by Mr. Travers, on the part of Anthornis melanocephala towards this species is quite unaccountable, because the ordinary habits of the two birds do not conflict in any way.\" The line keeps the book's year and its meaning.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "It is also called the Chatham Island robin. Its Moriori name is karure, its Māori name kakaruia.",
+   "key_sha256": "a78c67eb51e6ce135f75da589cee32c68e7214521aae9ce6700612e11840157b",
+   "note": "The grounds say \"The black robin […]...)\", which is all the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "An 1888 book calls it Miro traversi, the Chatham-Island Robin.",
+   "key_sha256": "0fd1d228a6b08e6709706a411e138e36a0f1170e0f996a44fb38ed319ea2d63a",
+   "note": "The 1888 book's heading reads \"MIRO TRAVERSI. (CHATHAM-ISLAND ROBIN.)\", which carries both names the line gives.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Its scientific name honours Henry Travers (1844–1928), a botanist from New Zealand. By an 1888 book, he discovered the bird in 1871, on a visit to explore the Chatham Islands.",
+   "key_sha256": "44af86bcf48bba87ffa7acfcc016d66d23c1f08e80cf38cfd702615108d65e8f",
+   "note": "Wikipedia says \"commemorates the New […])\". The 1888 book says he discovered the bird \"during an exploratory visit to the Chatham Islands in 1871\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Walter Buller was the first to describe it, in 1872.",
+   "key_sha256": "b5d8d2292bb8820891682820dcd9673b501b7c56a4e98579c25d2efc73ab5dc2",
+   "note": "The grounds say \"It was first […]\", which the line repeats.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The South Island robin is a close relative of it.",
+   "key_sha256": "36fa64b6459c66822f8059d1a33f639872c113f7e2cdd84c6a9dfbccd991819b",
+   "note": "The grounds say \"It is closely […])\", which the line repeats in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "13004",
+   "verdict": "true",
+   "line": "To an 1888 book it appeared to be the Chatham Islands’ small, “degenerate” stand-in for the New-Zealand Robin, a bird that, strangely enough, does not live there.",
+   "key_sha256": "e83f3565d52fb725a894e2dffa53bf66aadc7f225f74c6005cd37537e933f0bd",
+   "note": "Buller (1888): \"appears to be the small degenerate representative of the New-Zealand Robin, which, strangely enough, does not occur in the Chatham Islands\". The line keeps the hedge \"appears\" and the quoted word.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black robin”, the revision of 2 December 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q218448, as it stood on 14 November 2026: no wingspan. Buller, 1888, vol. 1, the passages proved for this page: the folded wing only (“wing, from flexure, 3·4”).",
+   "key_sha256": "690d493fff32ad4c05296765d4d93dfaf2ed8693771916d198eeb87f3f13354d",
+   "note": "No sentence, box row, caption or list of the article gives a wingspan, and Wikidata has no P2050. The book gives only \"wing, from flexure, 3·4\", as the line says."
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Old Blue was the only female that bred in 1980.",
+   "key_sha256": "6cb2769e3702f837907e68072e750cdbfaec45edad2603a84e9d9f06e1bebec5",
+   "note": "The grounds say \"Old Blue\", the […]. The line says the same.",
+   "rests_on": [
+    "wp:Life_expectancy/p1/s1",
+    "wp:Life_expectancy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "13004",
+   "verdict": "true",
+   "line": "A cricket stands for “wētā”, and a maggot for “grubs”. Both words are Wikipedia’s.",
+   "key_sha256": "fa1739fab1d4bdfd2acb1eb54eae294cdf8521413a165f03dd932a2f4bc0c0d4",
+   "note": "The pictures are lorc/maggot under “grubs” and delapouite/cricket under “wētā” (marked as a stand-in). Both words stand in the article's sentence \"forage ... for grubs, cockroaches […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The book names “the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare”, and the map does not draw it: the book says that, as far as it knew, the bird is missing from the main island and from Pitt Island; Mangare, its only home, is a single island of the same group.",
+   "key_sha256": "9ffc328c805b417a195c4858dfa70192574a05cadd1af81a1b2e05360a69a96a",
+   "note": "The book says \"so far as our information goes, the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare\". Its account of the group lists Mangare as one of its islands, \"the home of Miro traversi\". The line keeps the hedge, and these words are listed among those not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The book names “about 450 miles eastward of New Zealand”, and the map does not draw it: a distance and a direction: the book says where the Chatham Islands lie, not that the bird is found in New Zealand.",
+   "key_sha256": "0516b41201cc9646cd3dd7b17d041d24766b19aa5a6f10efa9976e50bf62989d",
+   "note": "\"Are situated about 450 miles eastward of New Zealand\" gives a distance and a direction for the Chatham Islands. It does not place the bird in New Zealand, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "13004",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888: the Chatham Islands, as one area. No single island of the group has a fill of its own: not Mangare, the book’s home of the bird, not the main island or Pitt Island, where the book says that, as far as it knew, the bird was not found, and not Little Mangere, Mangere or Rangatira, which the article names. Wikidata names New Zealand as the bird’s land; the map fills the Chatham Islands alone, for there, and nowhere else, the book and the article place the bird.",
+   "key_sha256": "75e393efccf6301ee6a0750eddf33cbf6c26546b1dcdbca3eeb44736a4ada2e8",
+   "note": "The book is of 1888 and has the bird discovered in the Chatham Islands and confined to Mangare. The article names Little Mangere, Mangere and Rangatira Islands and calls the bird \"from the […]\". Wikidata gives endemic to New Zealand. The map lists \"Lives: Chatham Islands\" only, and T12 says New Zealand's other parts are not filled.",
+   "rests_on": [
+    "range2",
+    "wp:Conservation_and_distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wd:P183:2",
+    "habitat1",
+    "wp:lead/p1/s6",
+    "wp:Conservation_and_distribution/p1/s1",
+    "wp:Conservation_and_distribution/p1/s3",
+    "wp:Conservation_and_distribution/p5/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Both counts are the article’s, each from a sentence of its own.",
+   "key_sha256": "f73ebed82ae92e87cc82c964f6dfa042b0d33b44a6076e246dcdf8a69279d2ab",
+   "note": "\"As of 2024 […]\" and \"around 390 black […]\" are two separate sentences of the article. Both figures and their hedges are kept.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s6",
+    "wp:Conservation_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "13004",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Chatham Islands”. The legend’s word rests on: “being confined exclusively to Mangare”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bf9658ae5571fdd0a8606393b1ed56008f5d1d8e62c8aa89bba97189eb5b6295",
+   "note": "The book has the bird discovered \"during an exploratory visit to the Chatham Islands\" and \"confined exclusively to Mangare\", one island of that group. Under the page's rule and T4/T5 the whole area is filled though the book means only a part. The book's \"not found\" on the main island and Pitt Island concerns parts the map cannot draw (T10/T11), not the area as a whole.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Back from five birds",
+   "key_sha256": "b1a0f5b620a255dd3bab8419392405aa8d225239f736e3fe44bd5c8ad952d2d8",
+   "note": "\"In 1980 only […]\" and \"around 390 ... as of 2026\" carry the title of a population brought back from five birds.",
+   "rests_on": [
+    "wp:Conservation_and_distribution/p1/s1",
+    "wp:Conservation_and_distribution/p1/s2",
+    "wp:Conservation_and_distribution/p3/s1",
+    "wp:Life_expectancy/p1/s1",
+    "wp:Life_expectancy/p1/s2",
+    "wp:Conservation_and_distribution/p3/s1",
+    "wp:Conservation_and_distribution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "f04ef55cad8c5e2310b69feb46719331b40e91122e9487f415bd4447f14c250f",
+   "note": "Wikidata gives \"mass: 23.5 gram\", so \"How heavy\" names the figure rightly.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "c3f2a896b0155e767f7ca81a2ae05bca0bb5db150865fd9580839cb9a126e10b",
+   "note": "Wikidata marks the mass with \"object of statement has role: adult weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fb997168fbdea58a3248efa56ec3c15f64fcfd569dbb42b794617d638f4fd973",
+   "note": "The title stands over the size (10–15 cm, sparrow-sized), the adult weight (23.5 g), the plumage, bill, feet and eye colour, and the 1888 description of male and female. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "look1",
+    "look2",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Two is the usual number.",
+   "key_sha256": "e9554be651d75d9fa05cd5aff5bf5978ac315b5ba50ab9a56b8b8905a83bbe2c",
+   "note": "The grounds say 'The clutch size […]', so 'Two is the usual number' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "d90c0f91b656e57f294842f3ba000b7dc783636b50b8fc28e9f6a7cfc5acec0a",
+   "note": "The grounds say 'the female will […]', so the row name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the words before it claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "13004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "004eed10ebf68eed4dad21e1450e8cc4f8ea281f9f563041bf2cec59e0bee05d",
+   "note": "The title stands over territorial behaviour, the chasing of other females, short flights and reduced flight capacity, the male song of 5 to […] and the high-pitched call. These are behaviour and voice, and the title claims no more.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Ecology_and_behaviour/p1/s2",
+    "wp:Ecology_and_behaviour/p1/s3",
+    "wp:Ecology_and_behaviour/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "life",
+   "kind": "fig",
+   "round": "14013",
+   "verdict": "true",
+   "line": "Life expectancy on average, going by survival from 1980 to 1991: 4 years",
+   "key_sha256": "cb836630327b8cd22e58ed649068517c38964b4baa7aaf1155403f8715d6e86e",
+   "note": "The source says \"Survivorship between 1980 […].\" The label, the span of years and the figure all match, and \"on average\" renders \"mean\".",
+   "rests_on": [
+    "wp:Life_expectancy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "14013",
+   "verdict": "true",
+   "line": "For a nest it likes best a hollow tree or a tree stump.",
+   "key_sha256": "7125401e6c41d61edbd1c6fd1b9cad3c8ee1a8804e71fea0b63bb25193e11423",
+   "note": "The source says \"preferring to nest […]\". \"Likes best\" keeps the sense of \"preferring\", and the line adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica traversi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "14013",
+   "verdict": "true",
+   "line": "Old Blue was the only female that bred in 1980.",
+   "key_sha256": "195abfc30c25058845df550a6f76cb2afd1e7ef78975fb6d2a542172ac4f38bd",
+   "note": "The source says \"Old Blue\" was \"the sole breeding […]\". \"The only female that bred in 1980\" says the same and no more.",
+   "rests_on": [
+    "wp:Life_expectancy/p1/s1",
+    "wp:Life_expectancy/p1/s2"
+   ]
+  }
+ ]
+}

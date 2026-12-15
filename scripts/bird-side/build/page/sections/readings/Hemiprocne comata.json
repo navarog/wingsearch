@@ -1,0 +1,744 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Long white “whiskers” mark its face: one above the eye and one below.",
+   "key_sha256": "25c927eee9cc6ae1ea5c32a519b3071287a07dd032153c697f2cb344f2a0a92c",
+   "note": "The grounds give \"elongated 'whiskers' above […]\" and \"two elongated white […]\", which carry one long white whisker above the eye and one below.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On a male, the upper whisker starts at the forehead and reaches back past the nape of the neck.",
+   "key_sha256": "2b7bac5225f3db9d25cf79b99af552017e1f62dd417bd1755e0d44f8a105def3",
+   "note": "The grounds give \"Male … one above eye […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Of the four species in the genus Hemiprocne, this one is the smallest.",
+   "key_sha256": "41202e7a654a5204f70cd533f3b0aa0db3891bc0e52ab80f52cc8e00f497f4a8",
+   "note": "The grounds give \"It is the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The family it belongs to is called Hemiprocnidae.",
+   "key_sha256": "d48654cc6f7c20171e6a81a2f2781309c6910412f6cf4ac3fafdc189bd5b78ed",
+   "note": "The grounds give \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: usually 14–16 cm",
+   "key_sha256": "daae045774d06bf1469482d7c7e95d46a011e9dbb6758e2e4ec21aca38ae656f",
+   "note": "The sentence says \"usually 14-16 […]\"; the number, unit, span and hedge are all kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "Its wings: 13 cm",
+   "key_sha256": "430eb43161720f7a54e5ae597c194364159f12bbcccfd13d00bf03096d507194",
+   "note": "The sentence reads \"usually 14-16 […]\", so \"usually\" can be read to cover the wings too, and the line drops it. The sentence also does not say how the wing is measured.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It wears a shaggy crest, and its tail is deeply forked. Its bill is black, its eyes dark brown and its legs a purplish brown.",
+   "key_sha256": "5c729aca67c4d4c5728d2da7ea98d3833265912cee81080e7948758bbb95f926",
+   "note": "The grounds give \"shaggy crest, deeply […]\" and \"Bill black; eye […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The two sexes look much the same, but the female has no chestnut on the ear.",
+   "key_sha256": "29ee402ae62b36391303df3fd14bd7bf9d3eb8d103f883a74076a37ff9fd61dd",
+   "note": "The grounds give \"sexes similar\" and \"Female lacks chestnut ear\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male’s throat and tail are dark metallic blue, and so are parts of his wings and the rest of his head. His ear is chestnut.",
+   "key_sha256": "c2daaf8f5a7c6cf46a10240dbf4fe0c56d0063077b612ffd4eb424228d3ac345",
+   "note": "The grounds give \"ear chestnut; rest […]\". The coverts and primaries are parts of the wings, so \"parts of his wings\" holds.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The lower belly is white; the upper belly, the breast and the back are bronze-olive.",
+   "key_sha256": "5db09935826f93de86dafb4a0ce3843b4ebc75dba607ecdb18765dcd43906dca",
+   "note": "The grounds give \"back to uppertail […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A parent that is not sitting on the egg also uses its free time to hunt insects.",
+   "key_sha256": "90d01f1f94fe667301bbbeef85166fd088a2600813d99053eee7601e6c111f6c",
+   "note": "Grounds: 'The parent treeswifts […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The mother comes back to the nest and brings up the food she has found, into the upturned head of her chick.",
+   "key_sha256": "e3a0cd8172a9ed33ddb2ab00994352fe6586cf90e36488421b0b55c47b5b137f",
+   "note": "Grounds: 'the female treeswift […].' 'Brings up' plainly renders 'regurgitate'.",
+   "rests_on": [
+    "wp:Nesting/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days the egg is sat on, it is thought: 14–20 days",
+   "key_sha256": "bd174c11df90e07e8ec729813900c14cbe4884104606f7d4b77de76541782842",
+   "note": "Grounds: 'The incubation is […].' The span, the unit and the hedge 'thought' are kept, and the name fits incubation.",
+   "rests_on": [
+    "wp:Nesting/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The nest has been seen to be made of small feathers. They are shaped into a cup with saliva.",
+   "key_sha256": "d446e41f103fa09e499d14959863e084b0e86b02f88335d660dd00aa309afccb",
+   "note": "Grounds: 'have been observed […]' and 'shaped in a […]).' The hedge 'observed' is kept as 'seen'.",
+   "rests_on": [
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A nest is usually just big enough for a single egg.",
+   "key_sha256": "46904c3ccdcbee2e0c0eaa8ea480ac5ef49879d81cfb1a64a9c25ba807d7a90a",
+   "note": "Grounds: 'Their nests are […].' The 'usually' is kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "These birds are known to build on twigs in the tops of tall trees. They tend to place the nest several metres above the crowns of the forest.",
+   "key_sha256": "792b03f364161b579c7c7b4c94187d165681f13cb70105650ec6effeb3a86de2",
+   "note": "Grounds: 'have been known […]' and 'tend to create […].' The hedges 'known' and 'tend' are kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s6",
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The egg is kept warm by both parents in turn; the female tends to do the larger share.",
+   "key_sha256": "7f621a9a84cf820c80fe70dc9cdc1bd0e741055586f76cf2377478fbb23b6787",
+   "note": "Grounds: 'Both male and […].' The 'tends' is kept.",
+   "rests_on": [
+    "wp:Nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "egg1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The bird that is not sitting usually stays perched close to the nest, ready to take over or to protect the egg.",
+   "key_sha256": "28b3657226fe4f05de7d21e2998b2b6e7cfb5f9f5093dfeb9993d12936cefd55",
+   "note": "Grounds: 'usually remains perched […].' The line keeps 'usually' and only leaves out the condition about foragers, which adds nothing.",
+   "rests_on": [
+    "wp:Nesting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A newly hatched chick is described as blind and naked, with greyish skin.",
+   "key_sha256": "755848f93a8efe10ec9cd5657389266834762d94501bd8536ac80fd57522277e",
+   "note": "Grounds: 'the hatchling is […].' The hedge 'described' is kept.",
+   "rests_on": [
+    "wp:Nesting/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "What is left of the egg after hatching is taken out of the small nest.",
+   "key_sha256": "74707f8547996356fb3e33c0bd63ef3853c1c0dbb962afaa1b75c4fe31afd008",
+   "note": "Grounds: 'After the hatching […].' The line says the same.",
+   "rests_on": [
+    "wp:Nesting/p3/s4"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "grow1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "From the age of two weeks the young bird is typically on its own for longer stretches. Its parents then rest further up in the same tree.",
+   "key_sha256": "ea6dd392e37f82aeb3340dfb7e77e651e33db05148cff6c0479c5c53416ca256",
+   "note": "The grounds say 'After two weeks […]' while they are 'brooding (or resting […]'. The line keeps 'typically' and only drops the brooding.",
+   "rests_on": [
+    "wp:Nesting/p3/s5"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "like",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days old when it looks much like its parents: 28 days",
+   "key_sha256": "ceda5abfb219852742bf955ec9a0c88f90c6312a659a2946ce67957593ebb219",
+   "note": "The grounds say 'At 28 days […]'. The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Nesting/p3/s7"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Weeks until it is fairly independent: 8 weeks",
+   "key_sha256": "62e2d97e05ccd5ee2ce67d5402ad509da2ac23bb921bdd44feb274e1a96f808c",
+   "note": "The grounds say 'After a period […]'. 'Fairly independent' keeps the hedge of 'relatively'.",
+   "rests_on": [
+    "wp:Nesting/p3/s8"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "leave1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Within one more week it has usually left its parents’ territory.",
+   "key_sha256": "20cebbbf6f40416a2882d79754c8a8e5461b0430b159d9fe8d54a71b51e07b9f",
+   "note": "The grounds say 'Within an additional […]'. The line keeps 'usually' and the span of one week.",
+   "rests_on": [
+    "wp:Nesting/p3/s8",
+    "wp:Nesting/p3/s9"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "All seven countries are filled whole. The sentence gives only their names and does not say where in each land the bird lives.",
+   "key_sha256": "37c855a9d44f7bc5c48b50808cd9bad894715c7c2d4195dbc8b621367269d47a",
+   "note": "The sentence only names 'Brunei, Indonesia, Malaysia […]', and the legend fills all seven whole under Lives. This follows the rulings T4 and T5 (fill a land whole where only the land is named).",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Seven countries have it: Myanmar, Thailand, Malaysia, Singapore, Brunei, Indonesia and the Philippines.",
+   "key_sha256": "2ecd121ab74fa14b9824d7b820d8c9dddfdcd86f22122377a10914ad554c3642",
+   "note": "The line names the same seven countries as 'is found in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its natural homes are forests in tropical or subtropical lands.",
+   "key_sha256": "7cc3461185252f7868e3a7fa95d0bcbf5fa30083bba7e93b6d210d3053373941",
+   "note": "Every habitat listed is a 'subtropical or tropical' forest (moist lowland, mangrove, moist montane), so the line is a plain summary.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "There are three kinds: moist lowland forest, mangrove forest and moist forest in the mountains.",
+   "key_sha256": "aa6efbff1394e8d7f7c02b327108fe12858a711c9fb158bf9fed16c6e2334ebe",
+   "note": "The three habitats are moist lowland forest, mangrove forest and moist montane forest. Leaving out 'subtropical or tropical' here is an omission and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Feathers of other birds go into the nest too. In one study, the birds were seen adding a pigeon’s feather.",
+   "key_sha256": "50d630a6243599b4fe3a57fb3e393fc3564e3fa083f296d4b216ad9d7b111886",
+   "note": "The grounds say they 'utilize feathers from […]' and 'have been spotted […]'.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "As the young bird grows, it ends up too big for its nest.",
+   "key_sha256": "bf960cbe12cacb27930f0d0c91949f0cf648e4d86f24e5a78101e5104e876d97",
+   "note": "The grounds say 'As the fledgling […]'.",
+   "rests_on": [
+    "wp:Nesting/p3/s6"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "After the young bird has gone, the nest stays fixed to its twig above the forest’s crowns for many more weeks.",
+   "key_sha256": "f29179f850e4a7ce940d2e1ae8cac81fde33217375eede7b15d122a98ffa171c",
+   "note": "The sentence says the nest \"remains attached to […]\". The line keeps this and states no timing, so the \"usually\" on the parting is not lost.",
+   "rests_on": [
+    "wp:Nesting/p3/s9"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Not shown: a count of the eggs in a clutch. Wikipedia says only what a nest usually has room for, a single egg; a line under Nesting tells that. Read for it: Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: one sentence says that a nest is usually of a size for one egg, and gives no count of the eggs laid; the other sentences speak of “the egg”. Wikidata, item Q1006422, as it stood on 1 September 2026: a litter size of 1, whose only source is a work that this site links and never copies.",
+   "key_sha256": "f58801a7db27242d907c7c0e3c507d48d78439453de11385054e50924a169271",
+   "note": "The article says only \"Their nests are […]\" and otherwise speaks of \"the egg\"; no clutch count stands in any list, table or the box. Wikidata's litter size 1 rests on Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: no sentence gives a weight. Wikidata, item Q1006422, as it stood on 1 September 2026: no mass.",
+   "key_sha256": "008b10f436f9b160d2ec52da5d6b34345c96bf91fc3a15abd92072027c25dd50",
+   "note": "No sentence, list, table or box entry of the article gives a weight. Wikidata has no mass (P2067)."
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: no sentence gives one; one sentence gives the wings as 13 cm and does not call that a span. Wikidata, item Q1006422, as it stood on 1 September 2026: no wingspan.",
+   "key_sha256": "dc0f5d36e97f771eaa454de64df125949e0bcdd964f4ab38b93d3f65947a2134",
+   "note": "Only \"14-16cm […]\" appears, and it is not called a span. Neither the article nor Wikidata gives a wingspan."
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q1006422, as it stood on 1 September 2026: the status alone.",
+   "key_sha256": "e7e7afca6c2792717bc23c5e0dca0bf55a130dd8e77b85033b41ae66601479d0",
+   "note": "The article speaks of no threat or population trend; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has only P141 least concern."
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "2045708e5d3962d677008d22afd375df4240af0f8d6a5a2485d3d0104264cefb",
+   "note": "The ground notes the picture under \"insects\" as a scarab beetle and a stand-in. The line says only that it stands for insects.",
+   "rests_on": [
+    "wp:Nesting/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It names seven countries as places of the bird and no part of any of them, so each is filled whole. The line below names the same seven countries.",
+   "key_sha256": "8719064dcfd62177e8ee98868b80205f2666532b78ac0c9162ae232bdf07eae1",
+   "note": "The lead sentence names Brunei, Indonesia, Malaysia […] and no parts of them. Each is filled whole under Lives, per T4 and T5, and the line below names the same seven.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "06de7a2b04217fa0cc5f84817b22d9d592606f3d1c7630974afb5691168cc1e1",
+   "note": "\"is found in ... Myanmar\" names the land as a place of the bird, with no hedge. It is filled whole per T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a08fbe3510c4a5f2f5fa15bd73aa4b80017eb7633ca3909ac036240b7a510482",
+   "note": "\"is found in ... Thailand\" names the land as a place of the bird, with no hedge. It is filled whole per T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bc4248533b009c54ae8818379aa84b25e61c905bd34cbb458cf280b5e09cd98a",
+   "note": "\"is found in ... Malaysia\" names the land as a place of the bird, with no hedge. It is filled whole per T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b9615f17e644d9a63eabd1de83fb9d8415b1909e271b98a1128e9ddae01c4e73",
+   "note": "The sentence says the bird \"is found in … Singapore\" with no hedge, so it names Singapore as a place where it lives. Filling it whole under \"Lives\" follows T4/T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Brunei” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brunei”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c766ef379760f26252989913d62a99022bc3793498f28a948c2a4a197c648fb0",
+   "note": "The sentence says the bird \"is found in Brunei\" with no hedge. Filling the whole land under \"Lives\" follows T4/T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d92fc9fab14129a00a779ddd7b9670deaa0fa1be19fb432db579bb7e1dea31b7",
+   "note": "The sentence says the bird \"is found in … Indonesia\" with no hedge and names no parts. By T5 the whole land is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e4d41067b29a683151c450cadbade998503c1d810cfcd823757a6da0d895ec40",
+   "note": "The sentence says the bird \"is found in … the Philippines\" with no hedge. Filling the whole land under \"Lives\" follows T4/T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "The white whiskers",
+   "key_sha256": "cd1534527c803f58811bd96d2707848dcb5a606c2c1307839d1850e45184897b",
+   "note": "The whiskers are called \"unique white elongated 'whiskers'\", so they fit a part on what the bird is known for. But the title also stands over lines on being the smallest of the genus and on the family Hemiprocnidae, which it does not cover.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "9b6d6ce46058b169abf9f2cc76acd8845695a5d9d3bf0093beb72b2bdfc1f3d8",
+   "note": "The row stands over \"usually 14–16 cm\", taken from \"usually 14-16 […]\"; it is the length and the hedge is kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings",
+   "key_sha256": "f6b6b9fe657de17fbe9333ce7fac756c0613984167df430a30c482f2acd82935",
+   "note": "The row stands over \"13 cm\", taken from \"with 13cm wings\"; it is the wing and not the wingspan.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "de2c28b77305110c33806f757d096da13f7c8e4fc2dbc199f9d89305e8181753",
+   "note": "Everything under it is size (length, wings) or appearance (crest, tail, bill, eye, legs, sexes, colours), all from the grounds.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "It introduces \"bowl\", which matches the card's \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "For its food it still depends on the grown birds.",
+   "key_sha256": "5050c0d31642c052e7ac815280646ffe2248864f644908167fae38c44de24b5b",
+   "note": "The source says the nestling at 28 days \"still relies on […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Nesting/p3/s7"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Even then it stays close to its parents’ territory.",
+   "key_sha256": "87ae194e2acc44c84295de34b417fc68af312071c7b5cd7d7c2387b9af0f7c7c",
+   "note": "The grounds say that after 8 weeks the […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Nesting/p3/s8"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Growing up",
+   "key_sha256": "c1962834ef85cedc0a968ef6f9386a9d42c218a67b5558f39b14a4f418b9e957",
+   "note": "Every statement under the title follows the young bird from hatching through 28 days and 8 weeks to leaving the parental territory, so \"Growing up\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Nesting/p3/s1",
+    "wp:Nesting/p3/s4",
+    "wp:Nesting/p3/s5",
+    "wp:Nesting/p3/s7",
+    "wp:Nesting/p3/s8",
+    "wp:Nesting/p3/s8",
+    "wp:Nesting/p3/s9"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its status and its forests",
+   "key_sha256": "bb4bb5feea1b54ed98761459583cacb20500da367cd746ee91dc6df0221fe69e",
+   "note": "Under the title stand Wikidata's IUCN status \"least concern\" and the article's natural habitats, which are all forests (moist lowland, mangrove and moist montane forest).",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "14004",
+   "verdict": "true",
+   "line": "Its wings, usually: 13 cm",
+   "key_sha256": "175d8f0d74f30a3d2b153dfa72b0debe5284d8dcc45f2d56231ff4cc4c5b9d2a",
+   "note": "The source says \"usually 14-16 […]\". The line keeps the hedge \"usually\" and the 13 cm figure, and gives it as the wings, as the sentence does.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiprocne comata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "14004",
+   "verdict": "true",
+   "line": "Its whiskers, its genus, its family",
+   "key_sha256": "66b971a8ba93fb665c177d050e683ab3b7f14638916395bbf54064146fce2ad2",
+   "note": "The title only names the topics under it: the white 'whiskers', the genus Hemiprocne (smallest of 4 species) and the family Hemiprocnidae. Each is stated in the grounds, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

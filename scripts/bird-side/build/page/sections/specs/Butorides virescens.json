@@ -1,0 +1,793 @@
+{
+ "bird": "Butorides virescens",
+ "slug": "green-heron",
+ "name": "Green Heron",
+ "sources": {
+  "wikipedia": "Green_heron",
+  "wikidata": "Q498228"
+ },
+ "why": [
+  "The article gives tool use a section of its own: this heron fishes with bait, which very few birds are known to do. So the lead is the bait, and with it how the bird hunts otherwise: standing still, by day or by night. The page has no picture, because the packet names no figure of the book.",
+  "Where the article gives numbers they are drawn: the days on the eggs and the two ages of the young on one ruler, the clutch and the height of a nest as figures. The 1903 book stands beside the article for the map, the clutch, the nest, the heronries and the nicknames. Wikidata gives no status with a reference, so Conservation says so and tells what the sources have: the time of arrival that has not changed, and the book’s “abundant”."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Fishing with bait",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Only a few kinds of bird are known to use tools, and the green heron is one of them. It fishes with bait.",
+      "on": [
+       "wp:Tool_use/p1/s1",
+       "wp:Tool_use/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "For bait it commonly takes a crust of bread, an insect or some other thing, and drops it on the water. When a fish comes for the bait, the heron grabs the fish and eats it.",
+      "on": [
+       "wp:Tool_use/p1/s2",
+       "wp:Tool_use/p1/s3",
+       "wp:Tool_use/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It has been seen with mayflies it had caught, with feathers and with bread as a lure on top of the water.",
+      "on": [
+       "wp:Ecology/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It typically hunts by waiting. It stands still, on the shore or out in the shallows, or it perches on a branch until prey comes.",
+      "on": [
+       "wp:Ecology/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It can also hover for a moment to make a catch.",
+      "on": [
+       "wp:Ecology/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Day or night is all the same to it: it shows no special liking for either, and often hunts in both.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "44",
+        "unit": "cm",
+        "as": "about 44 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size1",
+          "from": "Length 16.00–18.00",
+          "to": "Length 16.00–18.00"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird wears a glossy cap of greenish black. Its back has a greenish shimmer, its neck is chestnut with white lines running down its front, its underparts are grey and its short legs yellow.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "shape",
+      "say": "It often keeps its neck pulled in tight against its body. Its dark bill ends in a long, sharp point.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "wings1",
+      "say": "Green herons that migrate have longer wings than those that stay in one place all year.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown female tends to be the smaller bird, and her feathers are duller and lighter than a male’s, above all in breeding time.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives and looks for food on the land beside rivers, in wetlands, and at ponds and lakes. Canals and ditches that people have made suit it too.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Green herons living on a shore go by the tides and their rhythm.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For its nest it picks a patch of forest or swamp, and a spot above water or among plants that grow close to it.",
+      "on": [
+       "wp:Ecology/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s4",
+        "from": "frogs"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is small fish, frogs and arthropods that live in water. Yet it may take any animal it can catch, with a backbone or without.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "That can be a mouse, a lizard, a snake, a tadpole, a spider, a crayfish, a dragonfly, an earthworm or a leech.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Among the many kinds of fish it eats are eels, perch, catfish, sunfish and minnows. In towns it takes goldfish as well.",
+      "on": [
+       "wp:Ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It will not put up with other birds where it feeds, not even with other green herons, and it is not seen hunting in groups.",
+      "on": [
+       "wp:Ecology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "usually 2–6 pale green eggs",
+        "on": [
+         "wp:Ecology/p5/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "eggs 3-6",
+         "to": "eggs 3-6"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "19–21",
+        "unit": "days",
+        "as": "about 19–21 days",
+        "on": [
+         "wp:Ecology/p5/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How high some nests are",
+       "stat": {
+        "id": "nest-h",
+        "fig": "20",
+        "unit": "m",
+        "as": "up to 20 m",
+        "on": [
+         "wp:Ecology/p4/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "Young sometimes start leaving the nest",
+        "stat": {
+         "id": "leave",
+         "fig": "16",
+         "unit": "days",
+         "as": "16 days",
+         "on": [
+          "wp:Ecology/p5/s4"
+         ]
+        }
+       },
+       {
+        "label": "Fully fledged, able to look after itself",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "30–35",
+         "unit": "days",
+         "as": "30–35 days",
+         "on": [
+          "wp:Ecology/p5/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds a platform out of sticks: often up in a shrub or a tree, sometimes down on the ground. Trees are liked best, and a height of several metres is more usual than 20.",
+      "on": [
+       "wp:Ecology/p4/s4",
+       "wp:Ecology/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book calls the nest a platform of twigs, roughly made as a rule, though neatly made ones occur.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale green. They are laid two days apart, though the second may come as much as six days after the first.",
+      "on": [
+       "wp:Ecology/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Both parents sit on the eggs, and both feed the young. They feed them less often as the young get close to fledging.",
+      "on": [
+       "wp:Ecology/p5/s2",
+       "wp:Ecology/p5/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It gives strings of quieter calls, and one call that comes suddenly and loudly.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "A courting male calls with his bill wide open. In flight he beats his wings noisily and calls again, and sometimes he calls to the female before he lands again.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "Pairs form on the breeding grounds, once the males have put on an intense courtship display. The male chooses where to nest, and he flies noisily in front of her, the feathers of his head and neck puffed up.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "colony",
+      "say": "Only rarely do large numbers of them gather to nest in one heronry.",
+      "on": [
+       "wp:Ecology/p4/s6"
+      ]
+     },
+     "more": {
+      "id": "colony-b",
+      "say": "A 1903 book has it breed sometimes in heronries with larger species, often by itself in pairs.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "USA",
+       "CA-ON",
+       "CA-MB"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "U. S. and a little beyond (Ontario, Manitoba)",
+       "to": "U. S. and a little beyond (Ontario, Manitoba)"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habits1",
+       "from": "Breeds anywhere in its range",
+       "to": "Breeds anywhere in its range"
+      }
+     },
+     {
+      "area": [
+       "US-region-south",
+       "sub-caribbean"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "resident in the South",
+       "to": "the West Indies"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Central and northern South America",
+       "to": "Central and northern South America"
+      },
+      "why": "the book’s “Central” is short for Central America, so the words name two regions where it has the bird resident: Central America and the north of South America. Where a source gives Central America as a place of a bird, the seven lands from Belize to Panama are filled. This page fills none of them for these words, so its map shows less here than the book says. Of the north of South America the book names no single land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States, Ontario and Manitoba are each filled whole as breeding lands. The South of the United States and the Caribbean (for the book’s West Indies) are marked “All year”. For the book’s words “Central and northern South America” nothing is filled: they are listed as named in the book and not drawn. Panama is filled for Wikipedia’s words, not for the book’s.",
+    "on": [
+     "range1",
+     "habits1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy/p5/s1",
+      "from": "central Panama"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1903, but for Panama, which is filled whole for a sentence of Wikipedia’s that names its centre. North America and Central America, named in the first line below, are filled only in part: Mexico and the lands between it and Panama are left plain. The United States is filled whole for the book’s “U. S.”, Alaska and Hawaii with it, though the small line below says that green herons may only stray out to Hawaii. The book’s words for Central America and northern South America fill nothing.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This small heron is a bird of two parts of the world: North America and Central America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Green herons of North America’s Pacific coast may stray out as far as Hawaii.",
+      "on": [
+       "wp:Taxonomy/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Green herons of the north move to their breeding grounds in March and April. In September they start back for their winter quarters; by late October they are gone from every region that is not their home all year round.",
+      "on": [
+       "wp:Ecology/p2/s1",
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Where green herons do not migrate, they leave their territories when the breeding season is over and roam the region. They may return to last year’s breeding place or not: that depends on whether their roaming led them to better habitat.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its journey north, at least, has not shifted with global warming so far: the birds arrive on their breeding grounds at the same time of year as a century ago.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A 1903 book calls it abundant in summer in the United States and a little beyond.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In western Europe a green heron is a rare stray. A sighting of 2018, in Pembrokeshire, was just the second on record for Wales.",
+      "on": [
+       "wp:Taxonomy/p6/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where its range slightly overlaps the striated heron’s (central Panama, and Trinidad and Tobago) the two close relatives breed with each other. Their hybrids look in between, and are generally greyer below than a typical green heron.",
+      "on": [
+       "wp:Taxonomy/p5/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Fossils of an extinct heron of long ago were found in Florida. It might have been the green heron’s ancestor: in the fossil record, the living bird seems to take its place.",
+      "on": [
+       "wp:Taxonomy/p7/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Butorides is made of the Middle English word butor, “bittern”, and an Ancient Greek ending that means “resembling”. The Latin word virescens means “greenish”.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book translates virescens as “growing green”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "For a long time it and the striated heron, its sister species, were counted as one species. Together the two went by the name “green-backed heron”.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book heads its account “Green Heron” and gives two nicknames beside it: “Fly-up-the-creek” and “Chalk-line”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its writer calls the nicknames ridiculous, and the bird a very pretty and engaging little heron.",
+      "on": [
+       "name2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article also calls fishing with bait common among herons.",
+   "on": [
+    "wp:Ecology/p1/s10"
+   ],
+   "why": "it speaks of herons at large and sits oddly beside the sentence that counts tool use as rare among birds; the lead keeps to what is said of this bird"
+  },
+  {
+   "say": "Most of all in the tropics, it sometimes breeds two times in one year.",
+   "on": [
+    "wp:Ecology/p5/s5"
+   ],
+   "why": "left out for length: Nesting has its four tiles and the page stands at 60 statements"
+  },
+  {
+   "say": "A chick is covered in down when it hatches: light grey on top and white on its belly.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "Young birds are duller: brown-and-white streaks on the sides of the head, on the neck and below, and a greenish-yellow bill and legs.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "A pair keeps together for one season at a time.",
+   "on": [
+    "wp:Ecology/p4/s1"
+   ],
+   "why": "left out for length; the line on courtship tells how pairs form"
+  },
+  {
+   "say": "A sitting bird has one more courtship call.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length; a line of the page’s own tells of the courting male’s calls already"
+  },
+  {
+   "say": "Near the northern edge of its range, nesting is in full swing when May ends.",
+   "on": [
+    "wp:Ecology/p2/s1"
+   ],
+   "why": "left out for length; the line on migration gives the months"
+  },
+  {
+   "say": "Where the birds do not migrate, the rain sets the time of breeding, by the prey it brings.",
+   "on": [
+    "wp:Ecology/p3/s3"
+   ],
+   "why": "cut when the page passed 60 statements"
+  },
+  {
+   "say": "The article counts four subspecies as widely accepted, and calls the lines between subspecies uncertain at best.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “subspecies” explained, and the article itself calls the matter unsettled; not for a child of ten"
+  },
+  {
+   "say": "Some authors count the birds of the Caribbean and of Central America as a subspecies of their own.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "a dispute among authors about subspecies; not for a child of ten"
+  },
+  {
+   "say": "It used to be placed in the species striata, whose name was then usually spelt “striatus”, as if it were masculine.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a point of Latin grammar; Its names tells of the two herons counted as one in plain words"
+  },
+  {
+   "say": "On the wings the feathers are grey-black and shade into green or blue.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the line on the colours is long enough without the wings"
+  },
+  {
+   "say": "A 1903 book gives “Length 16.00–18.00; extent about 25.00; wing 6.50–7.50; bill 2.50”, and names no unit beside the figures.",
+   "on": [
+    "size1"
+   ],
+   "why": "a measure without a unit tells a child nothing; the length stands behind the “i” of the figure in the book’s own words. By the look of the figures the unit is the inch, which the passage does not say"
+  },
+  {
+   "say": "A 1903 book gives the eggs as elliptical, 1.37 × 1.12, pale greenish.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the size has no unit in the passage, and the article’s line gives the colour"
+  },
+  {
+   "say": "A 1903 book describes a grown bird in breeding dress: crown, crest and the long narrow feathers of the back a lustrous dark green; wing-coverts green with tawny edgings; the neck a rich dark purplish-chestnut; the bill greenish-black; the legs greenish-yellow.",
+   "on": [
+    "nest1",
+    "look1",
+    "look2"
+   ],
+   "why": "the article’s line on the colours says much the same in plainer words; the book’s greenish-yellow legs against the article’s yellow ones are told in the doubts"
+  },
+  {
+   "say": "A 1903 book has it in the United States and a little beyond, in Ontario and Manitoba; resident in the South, and beyond in the West Indies, Central America and northern South America.",
+   "on": [
+    "range1"
+   ],
+   "why": "the map’s legend shows the book’s own words for the lands that are filled, and the lines under it tell of the rest; said a third time it only made the part longer"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Green heron”, the revision of 18 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 881: none. Wikidata, item Q498228, as it stood on 25 November 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "the spread of its wings. Wikipedia gives a wingspan only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Green heron”, the revision of 18 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 881: “extent about 25.00”, with no unit named beside it. Wikidata, item Q498228, as it stood on 25 November 2026: no wingspan.",
+   "stands": true
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Green heron”, the revision of 18 November 2026: no sentence names a threat or says whether its numbers rise or fall; one says that its journey north has not shifted with global warming. Wikidata, item Q498228, as it stood on 25 November 2026: nothing on either. Coues, 1903, vol. 2, p. 881: it calls the bird abundant in summer, and names no threat."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The status: Wikidata’s item has no statement of a conservation status at all, so Conservation says in fixed words that Wikidata gives none, and the page states no status. No sentence of the article speaks of a status (the generator found none, and the writer read all 58): a status stands only in the article’s box of the species, which a page does not cite. So status_read is empty.",
+  "Threats: no sentence names a threat or says how the numbers go. The sentence on global warming says only that the time of arrival in the north has not changed; it stands under Conservation as what it is, and the note of the kind “threats” in the sources says so too. The 1903 book’s “abundant in summer” is told as the book’s.",
+  "The length: the article’s sentence has about 44 cm; its list of measurements, which a page does not cite, has 41–46 cm. The 1903 book has “Length 16.00–18.00”, with no unit in the passage. By the custom of that book the figures are inches (40.6–45.7 cm, which agrees with the article), but the passage does not say so and the page does not either: the book’s words stand behind the “i” of the figure as they are.",
+  "The wingspan: the article has one only in its list of measurements (64–68 cm); the game card prints 66 cm (not shown); the 1903 book has “extent about 25.00” without a unit (as inches, 63.5 cm); Wikidata has none. The page shows no wingspan and says so in the sources (“Not shown”).",
+  "The weight: only in the article’s list of measurements (240 g); Wikidata has no mass and the book none. Not shown, and said so in the sources.",
+  "The clutch: the article has usually 2–6, the 1903 book 3–6. Both are shown, the book’s under the article’s.",
+  "The legs: the article gives a grown bird short yellow legs and a young one greenish-yellow legs; the 1903 book gives the adult in breeding dress greenish-yellow legs. The page follows the article; the book’s colours are among the candidates.",
+  "Tool use: one sentence counts this heron among the few birds known for tools; another calls fishing with bait common among herons. The page says the first, and that this heron fishes with bait; the second is among the candidates.",
+  "The calls: the article writes the calls out in letters in its own running text. The page writes none of them out: one line tells of the quieter calls and of the sudden, loud one in plain words, and another line of the page’s own tells what the courting male does, where a block of the article’s own words stood before.",
+  "The row “Young sometimes start leaving the nest”: the hedge of its sentence is no word the generator knows as a hedge, so it stands in the row’s name. The 30–35 days are, in the sentence, the age before which the young are not fully fledged; the row is named for being fully fledged.",
+  "The nest’s height: the figure is the article’s greatest (up to 20 m, for some nests); the line on the nest says that several metres is more usual.",
+  "Plain words for hard ones: the land beside rivers for riparian zones; arthropods that live in water; other green herons for conspecifics. The fossil relative, which the article names as a species of the green heron’s own genus from the Early Pleistocene, is called an extinct heron of long ago.",
+  "The map, the United States: the book’s “U. S.” fills the whole land of the set, Alaska and Hawaii with it, as the guide says for a land the set has twice when the book names no far part by itself. No source places the bird in Alaska, and the article has it only stray out to Hawaii. A “not here” for Hawaii was tried, and the generator refused it: the country is painted as one shape, so there was nothing to take away. The line under the map says that Alaska and Hawaii are filled with the rest; a first wording of the line under the legend said the same and was doubted there, because that reader’s grounds do not show what the country holds.",
+  "The map, the legend’s words: Breeds for the United States, Ontario and Manitoba rests on the book’s sentence that it breeds anywhere in its range (the same clause calls it abundant in summer there). All year for the South (the set’s region of the United States with that name) and for the Caribbean (the book’s West Indies) rests on “resident”.",
+  "The map, Central America: the book’s words were tried twice. As the set’s subregion of that name the fill was read false (the area holds Mexico, which the book’s words do not cover); as the seven lands from Belize to Panama, which is how the Bobolink’s map of the first layout draws the same book’s words, each land was read false (the words name a region, not that land). So the words are listed as not drawn, together with northern South America, and the line under the map says that they fill nothing.",
+  "The map, the sentences: the article’s first sentence names North America and Central America as lands of the bird; another names central Panama, and Trinidad and Tobago, as places where its range meets the striated heron’s. By the rule of parts a land of which a sentence names a part that the set has is filled in that part and not whole: so Panama is filled (Lives, clause “part”) and Central America is not filled whole. Trinidad and Tobago lies inside the Caribbean that the book fills as All year. North America as a continent would paint over the book’s fills; it is filled only in the lands the book names. Mexico is named by no source in hand and is left plain. Not filled: Hawaii and western Europe with Wales (strays), and Florida (named for a fossil relative, not for this bird).",
+  "Food pictures: one, a frog under “frogs”, a new pair for the reader of pictures. The build has no picture of a fish, the other main food, so fish are said in two lines. Pictures of prey it only may take (a snake, a rat) were left out: at a glance they would mislead.",
+  "Wikidata: the item has no status, no mass, no wingspan and no clutch; its range map image names no source and is a file of someone else’s. Nothing of Wikidata’s is shown but the note that it gives no status.",
+  "Length: 60 statements and about 1,300 words on the face. The map with its legend and its two lines, the fixed lines of the sources and three notes of things not shown or not found take a good part of them. The cuts made for length are among the candidates."
+ ]
+}

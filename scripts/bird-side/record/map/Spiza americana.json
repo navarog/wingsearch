@@ -1,0 +1,101 @@
+{
+ "bird": "Spiza americana",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S.",
+   "fact": "map1",
+   "why": "“breeds throughout its U. S. range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "where it extends into southern Ontario",
+   "fact": "map2"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "winters wholly extralimital, in Central and even South America",
+   "fact": "map3"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Massachusetts",
+   "why": "a limit (“N. to”): the book says how far north the bird goes, not a land it fills",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. to Kansas, Nebraska, Colorado, and S. W. even to Arizona",
+   "why": "limits (“W. to”, “S. W. even to”): the book says how far west and south-west the bird goes",
+   "fact": "nd2"
+  },
+  {
+   "words": "scarcely reaching the N. border of the U. S. anywhere, except in the region of the Great Lakes",
+   "why": "a limit, told by a border, and a region of lakes for which the map’s set has no area",
+   "fact": "nd3"
+  },
+  {
+   "words": "rare E. of the Alleghanies",
+   "why": "a direction from a range of mountains; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "absent from many Atlantic localities where it used to be common, as in the District of Columbia",
+   "why": "the book says the bird is missing there; the District is not filled for these words, though it lies inside the United States, which the map fills",
+   "fact": "nd5"
+  }
+ ]
+}

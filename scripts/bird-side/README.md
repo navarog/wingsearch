@@ -14,9 +14,16 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
 - **Wikidata** gives the conservation status and a few figures, each with the item it was read from.
   Where its item gives a bird no status with a reference, the page says so in the build's fixed words,
   in a tile of its own, and states none; `check.py` takes such a page in the build's form alone.
+  `test_check.py` makes such a page in memory once for each wording in which the build says what was read
+  for the status, read from the build when the test runs, and tries its faults of such a page on each.
 - **Old books** in the public domain give passages, figures and pictures: the words given as a book's
   are the book's own, proved letter for letter against the scan.
-- **The card** gives what the game prints.
+- **The card** gives what the game prints: the card's own word, in a tile, and a value of the card where a
+  line of the page's own names one among its grounds. `check.py` holds the card's word to the site's card
+  data. Of such a line it asks nothing about the words, which a second reader read; it holds the line's
+  record to a value it reads in the site's card data (the nest type or the name, and no other), to the
+  passage the build writes for that value as the card data has it today, and to being the card's alone, and
+  the page to the card's block in the line's box and the card's line among its sources.
 - **An open data set** (AnAge, CC BY 3.0) gives the number of one cell of a bird's row, set into a fixed
   pattern of this site's words that names the data set ("AnAge lists 1 clutch a year."). Pages have such
   lines since the batch of 12 December 2026.
@@ -77,6 +84,14 @@ anything in a folder of pinned sources or a layer of the map's source. `test_tak
 of each of those kinds among the files that are taken, and a page's picture and a folder of sources
 where neither list speaks, and requires each refusal.
 
+A hand-over that lacks a file the repository keeps of a build is refused as well. **The build's list of
+people is one of those files**: `build/tools/in/people.json` and a file a person in the folder beside
+it, the makers and writers with the year of death of each. The build reads it for the name of the one who
+signed an account, where the record of a book's leaf names a signer, and the check loads the build: without
+the list it stops as soon as a leaf's record names one. A hand-over is asked for the list once the
+repository holds a file of it (`ONCE_KEPT` in the tool), since until a hand-over has brought it the
+repository's own pages, given out again, are a hand-over without it.
+
 ## Where things lie
 
 | | |
@@ -99,7 +114,7 @@ where neither list speaks, and requires each refusal.
 | `borders.json` | how the base fills each place where maps of the world differ |
 | `RULES-SECTIONS.md` | the rule of a page in sections, in full |
 | `sightings/` | the map of recorded sightings: the tool that draws it from a download of GBIF's counts, its way in (`sightings_take_in.py`), its check, its records and its rules. **Not a folder of `take-in.py`'s**: that tool neither writes nor takes out a file of it, or of `src/assets/data/bird-sightings/`, which the site serves from it |
-| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the books and volumes that later birds brought, the list of ties with the two files it is made from, the tools. `build/README-SECTIONS.md` says what is where |
+| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the books and volumes that later birds brought, the list of ties with the two files it is made from, the list of people, the tools. `build/README-SECTIONS.md` says what is where |
 
 What the site serves is made from these and committed: `src/assets/data/bird-side/<bird>.json` (the
 part's markup and its boxes, fetched when the bird's page is opened), `index.json` beside it (which
