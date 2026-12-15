@@ -214,12 +214,12 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
     'maker-lettered-not-named': 'line', 'race-not-told': 'name', 'name-tie-book-other-file': 'name', 'name-word-unsure': 'word',
-    'name-tie-other-book': 'name' }
+    'name-tie-other-book': 'name', 'file-data-software': 'rows' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -250,6 +250,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
     // (a leaf that letters no name of a bird gives its number in the place of a lettered name)
     ...(note.kind === 'name-tie-book-other-file' ? { ...(note.number !== undefined ? { number: note.number } : {}), book: note.book, ...(note.older ? { older: note.older } : {}) } : {}),
+    // the rows of the file's embedded data that the note quotes, each by its name and its value, and nothing of the file history
+    ...(note.kind === 'file-data-software' ? { rows: note.quotes.filter(quote => quote.field === 'embedded data').map(quote => `${quote.row}: ${quote.words}`).join('; ') } : {}),
     // the age that the plumage shows, where neither the print nor its page says it
     ...(note.kind === 'age-from-plumage' ? { age: note.age } : {}),
     // the name of the second book whose species word is the card's, beside the lettered name that this book ties
@@ -4053,6 +4055,11 @@ const MADE_UP_NOTES = {
     // as the record quotes them, and the row of the table of the file's embedded data that gives when the data were made.
     'year-with-file-time': { kind: 'year-with-file-time',
         quotes: [{ field: 'date', words: '23 November 1862, 13:48:33' }, { field: 'embedded data', row: 'Date and time of data generation', words: '13:48, 23 November 2022' }] },
+    // A file whose embedded data name a program while its page says nothing of a change: the row of the table of the
+    // file's embedded data that names the software, a row that gives a time, and the comment of the file's one version.
+    'file-data-software': { kind: 'file-data-software',
+        quotes: [{ field: 'embedded data', row: 'Software used', words: 'A Photo Editor 10.0' }, { field: 'embedded data', row: 'File change date and time', words: '13:50, 23 November 2022' },
+            { field: 'file history', words: 'Uploaded a work by Ann Example with UploadWizard' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4101,6 +4108,8 @@ const MADE_UP_NOTE_RECORD = {
     'name-tie-other-book': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
     // The record quotes the words of the date field, which hold the year with a day and an hour.
     'year-with-file-time': plate => { plate.read.date = [{ field: 'date', words: '23 November 1862, 13:48:33' }] },
+    // The record says nothing of a second version of its file and quotes no change.
+    'file-data-software': () => {},
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4153,6 +4162,7 @@ const NOTE_SENTENCES = {
     'name-word-unsure': ['NOTE_NAME_WORD_UNSURE', 'The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'],
     'name-tie-other-book': ['NOTE_NAME_TIE_OTHER_BOOK', 'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.'],
     'year-with-file-time': ['NOTE_YEAR_WITH_FILE_TIME', 'The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate\'s own year was read nowhere else.'],
+    'file-data-software': ['NOTE_FILE_DATA_SOFTWARE', 'The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -6139,6 +6149,64 @@ test('a credit says that the page gives the year with the day and the hour of th
     }, MADE_UP_FACTS_RECORD)
 })
 
+// A file whose embedded data name an image editor while its page says nothing of a change (answered on 13 December
+// 2026). The page of a file shows a table of the data stored in the file, and a row of it can name a program, an
+// image editor for one, with a time of the file's change or a keyword beside it, while no sentence of the page says
+// that the picture was changed. Such a file may be shown, and its credit then says what the data name and that the
+// page says nothing of a change, and no more. The note quotes the rows from the plate's own page: the one that names
+// the software, always; rows that give a time and a row of keywords, where the record quotes them; and, where it
+// quotes that, the comment of the file's one version. The credit is given the rows, each by its name and its value.
+// The note says neither that the picture was changed nor that it was not, and nothing of a look at it: its form
+// holds the kind and the quotes and nothing else. It is not for a file whose page lists a second version or says
+// what was changed, which the record tells under "pageSays". The kind is allowed and never asked for.
+test('a note says what the embedded data of a file name, a program among it, where the page says nothing of a change, and no more', needsPython, async () => {
+    const KIND = 'file-data-software'
+    const SOFTWARE = 'Software used: A Photo Editor 10.0', CHANGED = 'File change date and time: 13:50, 23 November 2022'
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        const taken = await tried(withNote(KIND))
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, rows: `${SOFTWARE}; ${CHANGED}` }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), taken.written.credits[MADE_UP_ID].notes[0])
+        // The row of the software alone: the credit gives the program and no time.
+        const alone = await tried(withNote(KIND, note => { note.quotes = [note.quotes[0]] }))
+        assert.equal(alone.code, 0, alone.stderr)
+        assert.deepEqual(alone.written.credits[MADE_UP_ID].notes, [{ kind: KIND, rows: SOFTWARE }])
+        // With a keyword and with the time of the data's making: each row in the note's order, in its own words.
+        const more = await tried(withNote(KIND, note => {
+            note.quotes.splice(1, 0, { field: 'embedded data', row: 'Other Keywords', words: 'retouch' }, { field: 'embedded data', row: 'Date and time of data generation', words: '13:48, 23 November 2022' })
+        }))
+        assert.equal(more.code, 0, more.stderr)
+        assert.deepEqual(more.written.credits[MADE_UP_ID].notes,
+            [{ kind: KIND, rows: `${SOFTWARE}; Other Keywords: retouch; Date and time of data generation: 13:48, 23 November 2022; ${CHANGED}` }])
+        // It stands beside the note on a year that the page gives with the day and the hour of the file's own data.
+        const withTheYear = await tried(plate => { withNote('year-with-file-time')(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) })
+        assert.equal(withTheYear.code, 0, withTheYear.stderr)
+        const another = /"notes" \(file-data-software\): the record says that its page lists another version of the file or says what was changed \("pageSays\.versions", "pageSays\.turned" or "pageSays\.changed"\): this note is for a file whose page lists one version and says nothing of a change, and a file that was changed is told by what its page says was changed/
+        const nothingElse = /"notes" \(file-data-software\): the kind and "quotes", and nothing else: the note says what the file's data name and that the page says nothing of a change, and never that the picture was changed, that it was not, or that it was looked at/
+        const rowsAlone = /"notes" \(file-data-software\): the words quoted are rows of the table of the file's embedded data on the plate's own page \("field": "embedded data", with the row's name under "row"\) and, where the note quotes it, the comment of the file's one version \("field": "file history"\): the note says what the file's data name and quotes nothing else/
+        await refused([
+            // And the rule can fail.
+            ['quoted rows that name no software', withNote(KIND, note => { note.quotes.shift() }),
+                /"notes" \(file-data-software\): no quoted row names software \("row": "Software used"\): the note is for a file whose embedded data name a program, and quotes that row/],
+            ['a row that is neither the software\'s, a time\'s nor a keyword\'s', withNote(KIND, note => { note.quotes.push({ field: 'embedded data', row: 'Orientation', words: 'Normal' }) }),
+                /"notes" \(file-data-software\): "row" is 'Orientation': beside the row that names the software the note quotes rows that give a time \(Date and time of data generation, Date and time of digitizing, File change date and time\) and keywords \(Keywords, Other Keywords\), and no other row/],
+            ['a row quoted twice', withNote(KIND, note => { note.quotes.push(structuredClone(note.quotes[0])) }),
+                /"notes" \(file-data-software\): a row of the file's embedded data is quoted twice: each row once/],
+            ['a row quoted from the page of another file', withNote(KIND, note => { note.quotes[0] = { in: MADE_UP_OTHER_FILE, row: 'Software used', words: 'A Photo Editor 10.0' } }), rowsAlone],
+            ['words of another field of the page', withNote(KIND, note => { note.quotes.push({ field: 'description', words: 'restored by the uploader' }) }), rowsAlone],
+            ['two quotes of the file history', withNote(KIND, note => { note.quotes.push({ field: 'file history', words: 'a second comment' }) }),
+                /"notes" \(file-data-software\): one quote of the file history, the comment of the file's one version/],
+            ['the kind on a record whose page lists two versions of the file', withNote(KIND, (note, plate) => { plate.pageSays.versions = 2 }), another],
+            ['the kind on a record whose file a bot turned', withNote(KIND, (note, plate) => { plate.pageSays.versions = 2; plate.pageSays.turned = ['Bot: Image rotated by 90°'] }), another],
+            ['the kind beside what the page says was changed', withNote(KIND, (note, plate) => { plate.pageSays.changed = { words: 'Cropped and colour-corrected', where: 'Other versions' } }), another],
+            ['a sentence that says the picture was looked at and found unchanged', withNote(KIND, note => { note.sentence = 'The picture was looked at and no sign of a change was found.' }), nothingElse],
+            ['what a look at the picture found, typed into the note', withNote(KIND, note => { note.found = 'No sign of a change in the picture.' }), nothingElse],
+            ['nothing quoted', withNote(KIND, note => { delete note.quotes }), /"notes" \(file-data-software\): "quotes", the words of a fetched page the note rests on/],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+})
+
 // "year-not-known": no fetched page and no lettering gives the plate's year. The record then says "year not known"
 // where the year stands, quotes no year, and has this note with what was read for the year, named; it stands on a
 // ground that does not rest on the plate's year, or on a licence alone. The credit says "year not known" in the
@@ -6944,7 +7012,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
@@ -7449,6 +7517,35 @@ test('a record that says nothing of a second version of its file is refused when
         assert.notEqual(outside.status, 0, 'a row that a note quotes, whose words the page holds outside the table of the file\'s embedded data')
         assert.match(outside.stderr, new RegExp(`^${id} notes \\(year-with-file-time\\): the table of the file's embedded data on the fetched page has no row `
             + '\'Date and time of data generation\' that says \'13:48, 23 November 2022\' .*\\n1 problem\\(s\\)\\.\\n$'))
+
+        // A record with the note for a file whose embedded data name a program while its page says nothing of a change
+        // ("file-data-software") is held to that page: the file history lists one version, the page has no field "Other
+        // versions", every quoted row is a row of the table, and the comment the note quotes of the file's one version
+        // stands in the file history's entry.
+        const SOFT = ['Software used', 'A Photo Editor 10.0']
+        const software = (...more) => [{ kind: 'file-data-software', quotes: [{ field: 'embedded data', row: SOFT[0], words: SOFT[1] }, ...more] }]
+        const unchangedPage = withANote(filePage(1, true, table([SOFT, ['Other Keywords', 'retouch']])),
+            software({ field: 'embedded data', row: 'Other Keywords', words: 'retouch' }, { field: 'file history', words: 'higher resolution, color, brightness' }))
+        assert.equal(unchangedPage.status, 0, unchangedPage.stderr)
+        assert.match(unchangedPage.stdout, / 2 rows of embedded data that notes quote are rows of the tables on their pages\. 1 pages of files whose embedded data name a program list one version and have no field of other versions\./)
+        // And the rule can fail: a page that lists two versions of the file, with the record saying so or not;
+        const twoVersions = check(filePage(2, true, table([SOFT])), 2, {}, undefined, undefined, software())
+        assert.notEqual(twoVersions.status, 0, 'the note for a file whose page says nothing of a change, on a page that lists two versions')
+        assert.match(twoVersions.stderr, new RegExp(`^${id} notes \\(file-data-software\\): the file history of the fetched page lists 2 version\\(s\\): the note is for a file `
+            + 'whose page lists one version and says nothing of a change .*\\n1 problem\\(s\\)\\.\\n$'))
+        assert.match(withANote(filePage(2, true, table([SOFT])), software()).stderr, /notes \(file-data-software\): the file history of the fetched page lists 2 version\(s\)/)
+        // a page with a field of other versions;
+        assert.match(withANote(filePage(1, true, field + table([SOFT])), software()).stderr,
+            new RegExp(`^${id} notes \\(file-data-software\\): the fetched page has a field "Other versions": the note is for a file whose page lists one version `
+                + 'and says nothing of a change .*\\n1 problem\\(s\\)\\.\\n$'))
+        // a quoted keyword that is no row of the page's table, and a row of the software with another value;
+        assert.match(withANote(filePage(1, true, table([SOFT])), software({ field: 'embedded data', row: 'Other Keywords', words: 'retouch' })).stderr,
+            /notes \(file-data-software\): the table of the file's embedded data on the fetched page has no row 'Other Keywords' that says 'retouch'/)
+        assert.match(withANote(filePage(1, true, table([['Software used', 'Another Program']])), software()).stderr,
+            /notes \(file-data-software\): the table of the file's embedded data on the fetched page has no row 'Software used' that says 'A Photo Editor 10\.0'/)
+        // and a comment that the file history's entry does not hold.
+        assert.match(withANote(filePage(1, true, table([SOFT])), software({ field: 'file history', words: 'the first upload' })).stderr,
+            /notes \(file-data-software\): the fetched page does not say 'the first upload' in the file history's entry for the file's one version/)
 
         // Another number than the page's, either way, and a page without the list.
         assert.match(check(filePage(2), 3).stderr, /pageSays\.versions: the file history of the fetched page lists 2 version\(s\) and the record says 3;/)

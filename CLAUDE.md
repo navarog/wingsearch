@@ -2261,6 +2261,33 @@ a row of the file's embedded data that the note quotes passes where the table of
 and is refused with another value than the row's,
 under another row's name,
 and where the page holds the row's words outside that table.
+It runs the import on the kind for a file whose embedded data name a program while its page says nothing of a change,
+on the made-up leaf of a book:
+which passes with the quoted rows in its credit,
+each by its name and its value,
+also with the row of the software alone,
+with a keyword and the time of the data's making beside it,
+and beside the note on a year that the page gives with the day and the hour of the file's own data,
+and is refused where no quoted row names software,
+with a row that is neither the software's,
+a time's nor a keyword's,
+with a row twice,
+with a row quoted from the page of another file or words of another field,
+with two quotes of the file history,
+on a record that says that its page lists two versions of the file,
+that a bot turned its file or what its page says was changed,
+with a sentence typed into it that says the picture was looked at and found unchanged,
+with what a look found typed into it,
+with nothing quoted,
+and twice in a record.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where the made-up file page lists one version,
+has no field of other versions and has every quoted row in its table,
+and is refused on a page that lists two versions,
+on a page with a field "Other versions",
+with a quoted keyword that is no row of the page's table,
+with a row of the software of another value,
+and with a comment that the file history's entry does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17342,6 +17369,41 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the hour or the minute of the two quotes differ,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_WITH_FILE_TIME` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **A file whose embedded data name an image editor, while its page says nothing of a change, may be shown with a credit that says so** (answered on 13 December 2026).
+  The rule for a file that was changed lets one in where its record quotes what its page says was changed.
+  A page can say nothing of a change while the data stored in the file, which the page shows in a table, name an image editor as the software used.
+  Such a file is shown only where a look for a sign of a change in the picture was made and written down by fresh eyes when the plate was made and found none,
+  and where its record stands on a ground that the import takes;
+  whether the look was made and what it found is read from the papers of the plate's making,
+  and is no part of a record or of a test.
+  `file-data-software`:
+  the note quotes,
+  each from the plate's own page,
+  the row of the table of the file's embedded data that names the software,
+  always,
+  rows that give a time and a row of keywords where the record quotes them,
+  and,
+  where it quotes that,
+  the comment of the file's one version in the file history;
+  the credit's sentence gives the quoted rows,
+  each by its name and its value in the page's own words,
+  and says that the page says nothing of a change to the picture.
+  **It says no more: not that the picture was changed, and not that it was not, not what the program was used for, not what a keyword says was done, and nothing of a look.**
+  The import refuses the note where no quoted row names software,
+  with a row of another name or a row twice,
+  with words of another field or of another page,
+  on a record that says that its page lists another version of the file or says what was changed,
+  which is the rule for a changed file and stands as it was,
+  twice in a record,
+  and with a sentence typed into it.
+  `check-fetched.py` holds such a record to the fetched page:
+  every quoted row is a row of the page's table,
+  the file history lists one version,
+  the page has no field "Other versions",
+  and the quoted comment stands in the file history's one entry.
+  **The kind is allowed and never asked for**: other plates of the pack are of files whose embedded data name a program, no test asks the note of them, and none of them has it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

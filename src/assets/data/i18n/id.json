@@ -16087,6 +16087,9 @@
     },
     "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else.": {
       "Translated": null
+    },
+    "The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.": {
+      "Translated": null
     }
   },
   "parameters": {

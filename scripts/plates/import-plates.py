@@ -110,7 +110,12 @@ kind is for a year that the page gives together with a day and an hour that are 
 data stored in the file (answered on 14 December 2026): only the year is the page's word for
 the plate, and nothing else that was read gives the plate's year ("year-with-file-time": the
 words of the page's date field, and the row of the page's table of the file's embedded data
-that gives when the data were made). The
+that gives when the data were made). And one kind is for a file whose embedded data name a
+program, an image editor, while its page says nothing of a change to the picture (answered on
+13 December 2026): the credit says what the data name and that the page says nothing of a
+change, and no more ("file-data-software": the row of the page's table of the file's embedded
+data that names the software, a row that gives a time and a keyword where the record quotes
+them, and the comment of the file's one version where it quotes that). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1538,6 +1543,23 @@ DATA_MADE_ROWS = ('Date and time of data generation', 'Date and time of digitizi
 # A day with its month and year, and an hour with its minute, as a file's page writes them.
 DAY_OF_A_DATE = re.compile(r'\b(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})\b')
 HOUR_OF_A_DATE = re.compile(r'\b(\d{1,2}):(\d{2})(?::\d{2})?\b')
+# A file whose embedded data name an image editor while its page says nothing of a change (answered on 13 December
+# 2026). Such a file may be shown; its credit then says what the data name and that the page says nothing of a
+# change to the picture, and no more: not that the picture was changed, and not that it was not. The note quotes,
+# each from the plate's own page: the row of the table of the file's embedded data that names the software
+# (SOFTWARE_ROW), always; beside it rows that give a time (DATA_TIME_ROWS: when the data were made, when the file
+# was changed) and a row of keywords (KEYWORD_ROWS), where the record quotes them; and, where it quotes that, the
+# comment of the file's one version in the file history (HISTORY_FIELD). The credit is given the quoted rows, each
+# by its name and its value as the page shows them, and nothing of the file history. The note is for a page that
+# lists one version of the file and has no field of other versions: a file that was uploaded again, or whose page
+# says what was changed, has the record's own account of that ("pageSays.versions", "pageSays.turned",
+# "pageSays.changed"), and this note does not stand beside it. The note is allowed and never asked for.
+FILE_DATA_SOFTWARE = 'file-data-software'
+SOFTWARE_ROW = 'Software used'
+DATA_TIME_ROWS = DATA_MADE_ROWS + ('File change date and time',)
+KEYWORD_ROWS = ('Keywords', 'Other Keywords')
+# The field by which a note quotes the comment of a version in the file history of the plate's own page.
+HISTORY_FIELD = 'file history'
 NAME_TIE_PAGE_NAME = 'name-tie-page-name'
 NAME_TIE_OTHER_FILE = 'name-tie-other-file'
 NAME_TIES_BY_ANOTHER_PAGE = (NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE)
@@ -1601,7 +1623,7 @@ NAME_TIE_OTHER_BOOK = 'name-tie-other-book'
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE)
 # The kinds of note on a year: a record has the first alone, and the last stands beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -2641,6 +2663,55 @@ def year_with_file_time_problems(record, note, kinds):
     return found
 
 
+def rows_given(note):
+    """The rows of the file's embedded data that a note quotes, as a credit gives them: each by its name and its value,
+    in the note's order."""
+    return '; '.join(f'{text(quote.get("row"))}: {text(quote.get("words"))}' for quote in embedded_quotes(note))
+
+
+def file_data_software_problems(record, note, kinds):
+    """A note on a file whose embedded data name a program while its page says nothing of a change (FILE_DATA_SOFTWARE,
+    answered on 13 December 2026). "quotes" are of the plate's own page: rows of the table of the file's embedded data,
+    each with the field EMBEDDED_FIELD, its name under "row" and its value as its words, one of which names the
+    software (SOFTWARE_ROW) and the others a time (DATA_TIME_ROWS) or keywords (KEYWORD_ROWS); and at most one quote
+    of the file history (HISTORY_FIELD), the comment of the file's one version. The record says nothing of another
+    version of the file and quotes no change: a file whose page lists a second version, or says what was changed, is
+    told by "pageSays", and this note is not for it. The note holds nothing else: what a look at the picture found
+    is no part of a record, and a credit never says that a picture was changed or that it was not."""
+    kind, found = note['kind'], []
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes, rows = note_quotes(note), embedded_quotes(note)
+        history = [quote for quote in quotes if text(quote.get('field')) == HISTORY_FIELD and 'in' not in quote]
+        named = [quote.get('row') for quote in rows]
+        allowed = (SOFTWARE_ROW,) + DATA_TIME_ROWS + KEYWORD_ROWS
+        if len(rows) + len(history) != len(quotes):
+            found.append(f'"notes" ({kind}): the words quoted are rows of the table of the file\'s embedded data on the plate\'s own page '
+                         f'("field": "{EMBEDDED_FIELD}", with the row\'s name under "row") and, where the note quotes it, the comment of the '
+                         f'file\'s one version ("field": "{HISTORY_FIELD}"): the note says what the file\'s data name and quotes nothing else')
+        elif SOFTWARE_ROW not in named:
+            found.append(f'"notes" ({kind}): no quoted row names software ("row": "{SOFTWARE_ROW}"): the note is for a file whose embedded '
+                         f'data name a program, and quotes that row')
+        elif any(name not in allowed for name in named):
+            found.append(f'"notes" ({kind}): "row" is {next(name for name in named if name not in allowed)!r}: beside the row that names the '
+                         f'software the note quotes rows that give a time ({", ".join(DATA_TIME_ROWS)}) and keywords '
+                         f'({", ".join(KEYWORD_ROWS)}), and no other row')
+        elif len(set(named)) != len(named):
+            found.append(f'"notes" ({kind}): a row of the file\'s embedded data is quoted twice: each row once')
+        elif len(history) > 1:
+            found.append(f'"notes" ({kind}): one quote of the file history, the comment of the file\'s one version')
+    says = record.get('pageSays') or {}
+    if says.get('versions', 1) != 1 or 'turned' in says or 'changed' in says:
+        found.append(f'"notes" ({kind}): the record says that its page lists another version of the file or says what was changed '
+                     f'("pageSays.versions", "pageSays.turned" or "pageSays.changed"): this note is for a file whose page lists one '
+                     f'version and says nothing of a change, and a file that was changed is told by what its page says was changed')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: the note says what the file\'s data name and that the '
+                     f'page says nothing of a change, and never that the picture was changed, that it was not, or that it was looked at')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -3035,6 +3106,9 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == FILE_DATA_SOFTWARE:
+            # The rows of the file's embedded data that name the software, a time and a keyword, on a page that lists one version.
+            found += file_data_software_problems(record, note, kinds)
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
@@ -3108,7 +3182,8 @@ def notes_credit(record):
     of names ties gives the list's spelling beside the lettered name, where the two differ by that letter. An age that
     rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
-    name of that book whose species word is the card's."""
+    name of that book whose species word is the card's. A file whose embedded data name a program gives the rows
+    the note quotes of those data, each by its name and its value."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -3128,6 +3203,8 @@ def notes_credit(record):
               **({'line': note['readings'][0].strip(), 'did': note['did']} if note['kind'] == MAKER_LETTERED_NOT_NAMED else {}),
               # the list's spelling of the lettered name, where the list has it with a last "i" against "ii"
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
+              # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
+              **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
               # the name of the species, which the print letters alone, on the card of a race
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
               # the name of the second book whose species word is the card's, beside the lettered name that this book ties

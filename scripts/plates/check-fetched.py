@@ -63,7 +63,10 @@ held back, so that the import's rule cannot be passed by leaving such a row out 
 A note can quote a row of that table too (a quote with the field "embedded data" and the row's
 name under "row": a year that the page gives with the day and the hour of the file's own data):
 this script finds the row in the table of the fetched page, by its name and its value, and not
-merely its words somewhere on the page.
+merely its words somewhere on the page. A record with the note for a file whose embedded data name
+a program while its page says nothing of a change ("file-data-software") is held to that page: its
+file history lists one version, it has no field "Other versions", and the comment of the version
+that the note quotes (the field "file history") stands in the file history's one entry.
 
 A page can state a licence in the words of the one who holds the copyright: "I, the copyright holder
 of this work, hereby publish it under the following license". Whom such a licence asks to be named is
@@ -257,6 +260,10 @@ COPYRIGHT_ROW = re.compile(r'copyright|\(c\)|©|rights reserved|usage terms', re
 
 # The field by which a note quotes a row of that table, as the import has it (EMBEDDED_FIELD there).
 EMBEDDED_FIELD = 'embedded data'
+# The note for a file whose embedded data name a program while its page says nothing of a change, and the field by
+# which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
+FILE_DATA_SOFTWARE = 'file-data-software'
+HISTORY_FIELD = 'file history'
 
 
 def embedded_rows(raw):
@@ -582,7 +589,7 @@ def main():
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
-    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = 0
+    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = unchanged_pages = 0
     held = decisions.get('held', {})
     for key, record in records.items():
         address = record['fetched']['page']['address']
@@ -647,6 +654,25 @@ def main():
                 if (squash(str(entry.get('row', ''))), squash(str(entry.get('words', '')))) not in on_the_page:
                     problems.append(f'{key} notes ({note.get("kind")}): the table of the file\'s embedded data on the fetched page has no row '
                                     f'{entry.get("row")!r} that says {entry.get("words")!r} ({address})')
+        # A record with the note for a file whose embedded data name a program is of a page that says nothing of a
+        # change: one version in its file history, no field "Other versions". What the note quotes of the file
+        # history is the comment of that one version.
+        software = next((note for note in record.get('notes') or [] if isinstance(note, dict) and note.get('kind') == FILE_DATA_SOFTWARE), None)
+        if software is not None:
+            unchanged_pages += 1
+            raw = by_address[address].read_bytes()
+            if versions(raw) != 1:
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the file history of the fetched page lists {versions(raw)} version(s): the note '
+                                f'is for a file whose page lists one version and says nothing of a change ({address})')
+            if other_versions(raw) is not None:
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page has a field "Other versions": the note is for a file whose '
+                                f'page lists one version and says nothing of a change ({address})')
+            entries = history_entries(raw)
+            for entry in software.get('quotes') or []:
+                if isinstance(entry, dict) and entry.get('field') == HISTORY_FIELD and 'in' not in entry:
+                    if not (entries and squash(str(entry.get('words', ''))) and squash(str(entry.get('words', ''))) in squash(entries[0])):
+                        problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page does not say {entry.get("words")!r} in the file '
+                                        f'history\'s entry for the file\'s one version ({address})')
         # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
         # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
         # reads no page, so a row that the record leaves out would never be held to that.
@@ -714,6 +740,7 @@ def main():
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
           + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
+          + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')

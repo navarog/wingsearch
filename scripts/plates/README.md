@@ -2507,6 +2507,19 @@ changed nothing in it beyond what the plate's credit says: the cut to the card, 
 where the credit names one. The credit itself does not say that the file was changed: it links
 the file's page, which does.
 
+**A file whose embedded data name an image editor, while its page says nothing of a change, may
+be shown with a credit that says so** (answered on 13 December 2026). The rule above is for a page
+that says what was changed. A page can say nothing, in its file history or under "Other versions",
+while the data stored in the file, which the page shows in a table, name an image editor as the
+software used. Such a file is shown only where a look for a sign of a change in the picture was
+made and written down by fresh eyes when the plate was made, apart from the making, and found
+none, and where its record stands on a ground that the import takes. The credit then says what the
+data name and that the page says nothing of a change to the picture (the note
+`file-data-software`: "A credit says what is not known", below), and no more: neither that the
+picture was changed nor that it was not. Whether such a look was made and what it found is no
+part of a record or of a test: it is read from the papers of the plate's making before the plate
+comes in. The note is allowed and never asked for, and no plate came in with the rule itself.
+
 **A row of a file's embedded data that names a holder of a copyright holds no plate back.** Some
 files carry rows of data that a camera or a scanning program wrote into them, and the file's
 page lists them. A row can name a library, or a photographer of the scan, as the holder of a
@@ -2779,6 +2792,13 @@ those of the data stored in the file, which the page shows in its table of the f
 data: only the year is the page's word for the plate, and nothing else that was read gives the
 plate's year (`year-with-file-time`). It is the first kind that quotes a row of that table.
 
+*A file whose embedded data name an image editor while its page says nothing of a change*
+(answered on 13 December 2026). A file whose page shows, in its table of the file's embedded data,
+a row that names a program, with a time of the file's change or a keyword beside it, while no
+sentence of the page says that the picture was changed: the credit says what the data name and
+that the page says nothing of a change, and no more (`file-data-software`). "Four answers of 11
+December 2026", above, tells when such a file may be shown.
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2816,6 +2836,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 | `year-with-file-time` | its page gives one year together with a day and an hour that are those of the data stored in the file, and nothing else that was read gives the plate's year | the words of the page's date field, as the record quotes them, and the row of the page's table of the file's embedded data that gives when the data were made, quoted | "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else." |
+| `file-data-software` | the data stored in its file name a program, an image editor for one, and its page lists one version of the file and says nothing of a change to the picture | the row of the page's table of the file's embedded data that names the software and, where the record quotes them, rows that give a time and a row of keywords, each quoted by its name and its value; and, where it quotes that, the comment of the file's one version | "The page of this plate shows data stored in the picture file (…) and says nothing of a change to the picture." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3222,6 +3243,39 @@ are not the words the record quotes, where the row is none that gives when the d
 where the day, the month, the hour or the minute of the two quotes differ, and with anything else
 in it. No plate came in with the kind itself, and the rule is shown on the two made-up records and,
 for the row of the table, on a made-up file page.
+
+**`file-data-software`: the file's embedded data name a program, and its page says nothing of a
+change.** Answered on 13 December 2026. The page of a file of Wikimedia Commons shows the data
+stored in the file as a table, and a row of it can name a program ("Software used"), an image
+editor for one, with a row that gives when the file was changed or a keyword beside it, while the
+page lists one version of the file and no sentence of it says that the picture was changed:
+
+```json
+"notes": [{ "kind": "file-data-software",
+            "quotes": [{ "field": "embedded data", "row": "Software used", "words": "<the program, as the row has it>" },
+                       { "field": "embedded data", "row": "File change date and time", "words": "<the row's value>" },
+                       { "field": "file history", "words": "<the comment of the file's one version>" }] }]
+```
+
+`quotes` are of the plate's own page. The row that names the software is always among them. Beside
+it the note may quote rows that give a time ("Date and time of data generation", "Date and time of
+digitizing", "File change date and time") and a row of keywords ("Keywords", "Other Keywords"),
+each once, and no other row; and one quote of the file history, the comment of the file's one
+version. The credit's sentence gives the quoted rows, each by its name and its value in the page's
+own words, in the note's order, and says that the page says nothing of a change to the picture.
+**It says no more: not that the picture was changed, and not that it was not; not what the program
+was used for, not what a keyword says was done, and nothing of a look at the picture.** A note that
+quotes no time gives none. The import refuses the note where no quoted row names software, with a
+row of another name, with a row twice, with words of another field or of another page, on a record
+that says that its page lists another version of the file or says what was changed
+(`pageSays.versions`, `pageSays.turned`, `pageSays.changed`: that is the rule for a changed file,
+"Four answers of 11 December 2026", which stands as it was), twice in a record and with anything
+else in it, a typed sentence among it. `check-fetched.py` holds the record to the fetched page:
+every quoted row is a row of the page's table, by its name and its value; the file history lists
+one version; the page has no field "Other versions"; and the quoted comment stands in the file
+history's one entry. **The kind is allowed and never asked for**: other plates of the pack are of
+files whose embedded data name a program, no test asks the note of them, and none of them has it.
+No plate came in with the kind itself.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
 

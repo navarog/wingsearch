@@ -31,6 +31,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
   NOTE_YEAR_WITH_FILE_TIME,
+  NOTE_FILE_DATA_SOFTWARE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1170,6 +1171,33 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a file whose embedded data name a program while its page says nothing of a change (answered on 13 December 2026).
+      describe('a file whose embedded data name a program while its page says nothing of a change', () => {
+        const rows = 'Software used: A Photo Editor 10.0; File change date and time: 13:50, 23 November 2022'
+        const data: PlateNote = { kind: 'file-data-software', rows }
+        const told = `The page of this plate shows data stored in the picture file (${rows}) and says nothing of a change to the picture.`
+
+        it('gives the rows of the file\'s data, each in its own words, and says that the page says nothing of a change', () => {
+          expect(groundFacts(noted(data), english)).toEqual([told])
+          expect(NOTE_FILE_DATA_SOFTWARE.match(/\{\w+\}/g)).toEqual(['{rows}'])
+        })
+
+        it('says neither that the picture was changed, nor that it was not, nor that it was looked at', () => {
+          expect(NOTE_FILE_DATA_SOFTWARE).not.toMatch(/was changed|not changed|unchanged|looked|sign of|retouch|edited/i)
+        })
+
+        it('puts the rows where a language\'s own sentence has their place', () => {
+          const german = 'Die Seite zeigt Daten der Bilddatei: {rows}.'
+          expect(groundFacts(noted(data), words => words === NOTE_FILE_DATA_SOFTWARE ? german : words))
+            .toEqual([`Die Seite zeigt Daten der Bilddatei: ${rows}.`])
+        })
+
+        it('is the English sentence where a translation has lost the place of the rows', () => {
+          const lost = 'Die Seite zeigt Daten der Bilddatei.'
+          expect(groundFacts(noted(data), words => words === NOTE_FILE_DATA_SOFTWARE ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1368,7 +1396,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
