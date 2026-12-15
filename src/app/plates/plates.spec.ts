@@ -12,7 +12,7 @@ import { RulingSourcePipe } from '../ruling-source.pipe'
 import { SafePipe } from '../safe.pipe'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard, isBirdCard } from '../store/app.interfaces'
-import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, hasPlate } from '../store/asset-packs'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
 import { PagePlateComponent } from '../page-plate/page-plate.component'
@@ -50,6 +50,10 @@ const MANIFEST = 'assets/data/plates.json'
 const BOXES = 'assets/data/plate-boxes.json'
 const credits = PlatesFile.plates as unknown as PlateCredits
 const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
+// A bird without a plate is the spec's own: a bird of the data that has none today can get one
+// tomorrow. It is a whole row of the card data under an id and a name that no card has, so the
+// pack has no picture of it.
+const BARE: BirdCard = { ...initialState.birdCards.find(isBirdCard), id: 900001, 'Common name': 'A bird that no pack has' }
 const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
 // What a plate stands on (answered on 14 December 2026): a ground, or, where its record claims none, the licence
 // its scan or picture is under. The plates of a file of credits that stand on nothing, by their birds: no ground,
@@ -1593,7 +1597,7 @@ describe('historical plates', () => {
   // The one question a card's page asks: is there a plate to show, and what is its credit.
   describe('PagePlates', () => {
     const robin = card('American Robin')
-    const booby = card('Abbott\'s Booby')
+    const bare = BARE
     const picture = (id: number) => `assets/cards/birds-plates/${id}.webp`
     let seen: (Plate | null)[]
     // The picture and the credit of each answer. Its frame is left to plate-frame.spec.ts.
@@ -1639,10 +1643,13 @@ describe('historical plates', () => {
     })
 
     it('answers none for a card the pack has no plate for, and fetches nothing for it, whatever is chosen', () => {
+      // The spec's own bird: no card of the data has its id, and the pack's list does not name it.
+      expect(initialState.birdCards.some(other => other.id === bare.id)).toBe(false)
+      expect(hasPlate(bare.id)).toBe(false)
       for (const pack of [DEFAULT_ASSET_PACK, 'robbie', PLATES]) {
         TestBed.resetTestingModule()
         configure(pack)
-        watch(booby.id)
+        watch(bare.id)
 
         http.expectNone(MANIFEST)
         http.expectNone(BOXES)
@@ -3162,8 +3169,8 @@ describe('historical plates', () => {
       expect(art(render(BirdCardComponent, robin, PLATES).el)).toContain(`assets/cards/birds-plates/${robin.id}.webp`)
 
       TestBed.resetTestingModule()
-      const booby = card('Abbott\'s Booby')
-      expect(art(render(BirdCardComponent, booby, PLATES).el)).toContain(`assets/cards/birds/${booby.id}.webp`)
+      expect(hasPlate(BARE.id)).toBe(false)
+      expect(art(render(BirdCardComponent, BARE, PLATES).el)).toContain(`assets/cards/birds/${BARE.id}.webp`)
     })
 
     it('paints the silhouette while the plates are off', () => {
@@ -3231,7 +3238,7 @@ describe('historical plates', () => {
       expect(beak(render(BirdCardComponent, robin, SILHOUETTES).el)).toEqual([])
 
       TestBed.resetTestingModule()
-      expect(beak(render(BirdCardComponent, card('Abbott\'s Booby'), PLATES).el)).toEqual([])
+      expect(beak(render(BirdCardComponent, BARE, PLATES).el)).toEqual([])
     })
 
     it('strikes through both directions for a bird whose printed card faces neither way', () => {

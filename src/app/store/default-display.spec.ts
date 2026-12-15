@@ -10,8 +10,9 @@ import { TranslatePipe } from '../translate.pipe'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 import { changeAssetPack } from './app.actions'
+import { BirdCard, isBirdCard } from './app.interfaces'
 import { initialState } from './app.reducer'
-import { cardArtUrl, displayFor } from './asset-packs'
+import { cardArtUrl, displayFor, hasPlate, hasRobbieDrawing } from './asset-packs'
 
 // Who is shown which birds, by what the visitor has stored: the historical plates are what a
 // visitor who chose nothing sees, and a visitor's own choice stays. Every row runs against the test
@@ -23,12 +24,17 @@ describe('the bird display a visitor is shown', () => {
   let store: MockStore
   let form: SearchComponent
 
-  const idOf = (name: string): number => initialState.birdCards.find(card => card['Common name'] === name).id
-  // American Robin has a historical plate; Abbott's Booby has none.
-  const robin = idOf('American Robin')
-  const booby = idOf('Abbott\'s Booby')
-  const PLATE = `assets/cards/birds-plates/${robin}.webp`
-  const SILHOUETTE = `assets/cards/birds/${robin}.webp`
+  // The bird with a picture is the first of the card data that has a historical plate and a
+  // hand-drawn card. The bird without one is the spec's own: a bird of the data that has no plate
+  // today can get one tomorrow. It is a whole row of the card data under an id and a name that no
+  // card has, so no pack lists it.
+  const birds = initialState.birdCards.filter(isBirdCard)
+  const COVERED = birds.find(card => hasPlate(card.id) && hasRobbieDrawing(card.id))
+  const BARE: BirdCard = { ...birds[0], id: 900001, 'Common name': 'A bird that no pack has' }
+  const covered = COVERED.id
+  const bare = BARE.id
+  const PLATE = `assets/cards/birds-plates/${covered}.webp`
+  const SILHOUETTE = `assets/cards/birds/${covered}.webp`
 
   const expire = (name: string) => document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`
   const clearCookies = () => {
@@ -52,7 +58,7 @@ describe('the bird display a visitor is shown', () => {
   /** The display of the page as it stands: what the store started with, or what the form told it last. */
   const shown = () => told().at(-1) ?? storeStartsWith()
   /** The picture of the bird that has a plate, and of the bird that has none, on the page as it stands. */
-  const pictures = () => [cardArtUrl(shown(), robin), cardArtUrl(shown(), booby)]
+  const pictures = () => [cardArtUrl(shown(), covered), cardArtUrl(shown(), bare)]
 
   /** A page, loaded: the search form as the list builds it, with the browser's own cookies. */
   function load(): SearchComponent {
@@ -81,7 +87,19 @@ describe('the bird display a visitor is shown', () => {
   afterEach(clearCookies)
 
   // The same for every row: the bird without a plate keeps its silhouette whatever is shown.
-  afterEach(() => expect(pictures()[1]).toBe(`assets/cards/birds/${booby}.webp`))
+  afterEach(() => expect(pictures()[1]).toBe(`assets/cards/birds/${bare}.webp`))
+
+  it('takes its two birds for what they are: one of the data that has a plate and a hand-drawn card, '
+    + 'and one of its own that no pack has', () => {
+    // A page is loaded, as in every row: what follows each row asks it for the pictures.
+    load()
+
+    expect([COVERED, BARE].map(card => String(card.CardType))).toEqual(['Bird', 'Bird'])
+    expect([COVERED, BARE].map(card => hasPlate(card.id))).toEqual([true, false])
+    expect([COVERED, BARE].map(card => hasRobbieDrawing(card.id))).toEqual([true, false])
+    // The spec's own is no card of the data, of any kind.
+    expect([...initialState.birdCards, ...initialState.bonusCards].map(card => card.id)).not.toContain(BARE.id)
+  })
 
   describe('for a visitor who never chose', () => {
     it('is the plates on a first visit, with nothing opened and nothing stored', () => {
@@ -137,7 +155,7 @@ describe('the bird display a visitor is shown', () => {
       load()
 
       expect([storeStartsWith(), form.assetPack]).toEqual(['robbie', 'robbie'])
-      expect(pictures()[0]).toBe(`assets/cards/birds-robbie/${robin}.webp`)
+      expect(pictures()[0]).toBe(`assets/cards/birds-robbie/${covered}.webp`)
       expect(stored()).toBe('robbie')
       expect(dialog.open).not.toHaveBeenCalled()
 
