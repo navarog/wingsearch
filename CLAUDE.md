@@ -2285,6 +2285,34 @@ with a name typed into it,
 twice in a record,
 and on the made-up leaf of a book.
 It holds a row of another file's page to being quoted by a record's own quotes only where the record's note `maker-from-other-file` quotes the same page.
+It runs the import on the kind for a name tied in two steps through the plate's own book and a list of names,
+on the made-up leaf of a book:
+which passes with the lettered name and the earlier name in its credit,
+also where the list has the earlier name in other capitals,
+where the book's text lies under a machine of the Internet Archive and with more words of the two texts quoted,
+and is refused without words of Wikispecies,
+with an earlier name that the list or the book spells with another letter,
+with an earlier name that the list has only as the beginning of a longer word,
+without an earlier name,
+with the lettered name,
+the card's scientific name or a sentence as the earlier name,
+with book's words that lack the lettered name,
+with book's words that hold the card's scientific name,
+with list's words that hold the lettered name,
+with the list of another species,
+with the page of another file of the same plate,
+with a second book's words or a field of the plate's own record,
+with nothing quoted,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+where the print letters the card's own name,
+beside the kinds for a tie through the plate's own book,
+through a list and through a second book,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17441,6 +17469,39 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with anything else in it.
   The page of the other file is a `file` row of the fetch table, and `test/plates.test.mjs` takes a record's own quote of such a row only where the record's note of this kind quotes the same page.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_FROM_OTHER_FILE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a name tied in two steps, through the plate's own book and a list of names.**
+  `name-tie-book-list`:
+  the leaf of a book letters a name that is no name of the card's bird today,
+  which two readings give alike and which the record quotes as read on the plate;
+  the plate's account in its own book is headed with that name and gives the bird an earlier name;
+  and the page Wikispecies has for the card's scientific name lists that earlier name,
+  letter for letter,
+  capitals aside;
+  the note has the lettered name,
+  the two readings,
+  the earlier name (`earlier`) and the words of the two texts,
+  the book's as a machine read them;
+  the credit's sentence gives both names,
+  says that the plate's own book gives the earlier name and that Wikispecies,
+  which volunteers write,
+  lists that name for the card's bird,
+  and that neither the plate nor its book has the card's scientific name.
+  The import refuses the note on a file of Wikimedia Commons,
+  where the two readings differ,
+  where the book's quoted words lack the lettered name or the earlier name,
+  where they hold the card's scientific name,
+  which is a tie that `name-tie-book` says,
+  where no words of that page of Wikispecies are quoted or those words lack the earlier name,
+  where they hold the lettered name,
+  which is a tie that `name-tie-list` says,
+  with words of any other page,
+  the page of another file of the same plate among them,
+  beside another note on how a name is tied or beside the name the plate prints,
+  and with a sentence typed into it.
+  The test of the fetch table holds each of the two texts to being a row, and takes a quote of Wikispecies by a note of this kind as it takes one by `name-tie-list`.
+  That the earlier name is the card's bird stays a judgement of the list quoted.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

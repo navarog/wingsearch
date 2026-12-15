@@ -32,6 +32,7 @@ import {
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
   NOTE_NAME_TIE_PIECES,
   NOTE_MAKER_FROM_OTHER_FILE,
+  NOTE_NAME_TIE_BOOK_LIST,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1226,6 +1227,32 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a name tied in two steps through the plate's own book and a list of names (answered on 14 December 2026).
+      describe('a name tied in two steps through the plate\'s own book and a list of names', () => {
+        const noteOfIt: PlateNote = { kind: 'name-tie-book-list', name: 'Centropelma micropterum', earlier: 'Podiceps micropterus' }
+        const told = 'The plate letters this bird Centropelma micropterum. Its own book gives Podiceps micropterus as the bird\'s '
+          + 'earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; '
+          + 'neither the plate nor its book has this card\'s scientific name.'
+
+        it('gives the lettered name and the earlier name, and says what the book gives and what the list has', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_BOOK_LIST.match(/\{\w+\}/g)).toEqual(['{name}', '{earlier}'])
+          // It does not say that Wikispecies lists the lettered name, or that the book has the card's name.
+          expect(told).not.toMatch(/lists the name the plate letters|also gives it this card/)
+        })
+
+        it('puts the two names where a language\'s own sentence has their places', () => {
+          const german = 'Das Buch nennt {earlier} als früheren Namen; die Tafel trägt {name}.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_BOOK_LIST ? german : words))
+            .toEqual(['Das Buch nennt Podiceps micropterus als früheren Namen; die Tafel trägt Centropelma micropterum.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the two places', () => {
+          const lost = 'Die Tafel trägt {name}.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_BOOK_LIST ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1425,7 +1452,8 @@ describe('historical plates', () => {
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces',
-          'maker-from-other-file']
+          'maker-from-other-file',
+          'name-tie-book-list']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -115,6 +115,9 @@ export interface PlateLicence {
  * artist and whose maker's line could not be read: the credit's artist and the year of that
  * artist's death are from the page of one other file of Wikimedia Commons, and `source` is what
  * that page gives as its own source.
+ * `name-tie-book-list` (answered on 14 December 2026) is for a leaf of a book whose name is tied in
+ * two steps: `name` is the name the plate letters, and `earlier` the earlier name that the plate's
+ * own book gives the bird, which Wikispecies lists for the card's bird.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -144,6 +147,7 @@ export type PlateNote =
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
+  | { kind: 'name-tie-book-list', name: string, earlier: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -531,6 +535,14 @@ export const NOTE_NAME_TIE_PIECES = phrase('The title under the picture was read
  */
 // eslint-disable-next-line max-len
 export const NOTE_MAKER_FROM_OTHER_FILE = phrase('The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit\'s artist and the year of that artist\'s death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.')
+/**
+ * A name tied in two steps through the plate's own book and a list of names (answered on
+ * 14 December 2026). The name the plate letters and the earlier name that its own book gives the
+ * bird go where the braces are. The sentence says what the book gives and what the list has, and
+ * that neither the plate nor its book has the card's scientific name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_LIST = phrase('The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -604,6 +616,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'name-tie-pieces': return { text: NOTE_NAME_TIE_PIECES, place: '{pieces}', fill: note.pieces, second: { place: '{source}', fill: note.source } }
     case 'maker-from-other-file': return { text: NOTE_MAKER_FROM_OTHER_FILE, place: '{source}', fill: note.source }
+    // eslint-disable-next-line max-len
+    case 'name-tie-book-list': return { text: NOTE_NAME_TIE_BOOK_LIST, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier } }
     default: return null
   }
 }

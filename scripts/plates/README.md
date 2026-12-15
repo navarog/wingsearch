@@ -2792,6 +2792,11 @@ whole volume, whose own page names no artist, and whose line under the picture, 
 print names who drew it, could be read in neither of two readings: the credit names the maker
 whom the page of one other file names, with the year of death that page gives, and says so,
 with what that page gives as its source (`maker-from-other-file`).
+*A name tied in two steps, through the plate's own book and a list of names.* A leaf of a book that
+letters a name which is no name of the card, whose account in its own book gives the bird an
+earlier name, where the page Wikispecies has for the card's scientific name lists that earlier
+name: the credit gives both names and says what the book gives and what the list has
+(`name-tie-book-list`).
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2831,6 +2836,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 | `name-tie-pieces` | a file of Wikimedia Commons whose own page names no bird; the title under the picture spells the card's scientific name, two readings doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in full | the title as each of two readers read it, each doubted letter in square brackets; the pieces that both give letter for letter, in their order, which stand in the card's scientific name and hold more than half of its letters; and words of the other file's page, each with its field, that give the card's scientific name, with that page's words for its source | "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 | `maker-from-other-file` | a file of Wikimedia Commons whose own page names no artist; the line under the picture where such a print names who drew it could be read in neither of two readings; and the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons | what each of two readers made of the line, with what could not be read in square brackets and no letter outside them; the words of the file's own page for its author, where it has such a field; and the other page's words for its author, which hold the credit's maker and the year of death the ground counts, and for its source, each with its field | "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
+| `name-tie-book-list` | a leaf of a book letters a name that is no name of the card; the plate's account in its own book gives the bird an earlier name; and the page of Wikispecies for the card's scientific name lists that earlier name, letter for letter, capitals aside | the lettered name, as two readings give it alike; the earlier name; words of a text of the plate's own book, as a machine read them, that hold the lettered name (the heading of the plate's account) and that hold the earlier name; and words of that page of Wikispecies that hold the earlier name | "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3785,6 +3791,38 @@ words of that page's field "Author" hold the credit's maker, or the year of deat
 counts; without that page's words for its source; beside `maker-unsure`, `maker-line-unread` or
 `maker-not-lettered`; and with anything else in it. The sentence is a row of the translators'
 sheets that no language has translated. No plate came in with the kind itself.
+**`name-tie-book-list`: a name tied in two steps, through the plate's own book and a list of names**
+(answered on 14 December 2026). A leaf of a book can letter a name that Wikispecies does not list
+for the card's bird, in a book that does not have the card's scientific name: `name-tie-list` and
+`name-tie-book` both refuse it, rightly. Where the plate's account in its own book gives the bird
+an earlier name, and the list of names of the card's species has that earlier name, the tie has
+two steps, and the credit says both:
+
+```json
+"read": { "name": [{ "on": "plate", "words": "<the name as it is lettered>" }] },
+"notes": [{ "kind": "name-tie-book-list", "name": "<the lettered name>",
+            "readings": ["<the lettering as the first reader read it>", "<the same, of the second>"],
+            "earlier": "<the earlier name the book gives the bird>",
+            "quotes": [{ "in": "<the address of a text of the plate's own book>", "words": "<the heading of the plate's account, with the lettered name>" },
+                       { "in": "<the same address>", "words": "<the account's words that give the earlier name>" },
+                       { "in": "https://species.wikimedia.org/wiki/<the card's scientific name>", "words": "<the list's words that hold the earlier name>" }] }]
+```
+
+The book's words are quoted as a machine read the page, and the credit gives each name as the
+note has it: "The plate letters this bird Centropelma micropterum. Its own book gives Podiceps micropterus as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name."
+The import refuses the note on a file of Wikimedia Commons; where the two readings differ; where
+the record does not quote the lettered name as read on the plate; where the book's quoted words
+do not hold the lettered name or the earlier name as a whole name; where they hold the card's
+scientific name (the tie is then the book's own, `name-tie-book`); where no words are quoted from
+the page of Wikispecies for the card's scientific name, or those words do not hold the earlier
+name letter for letter, capitals aside (a list that has another name ties nothing); where they
+hold the lettered name (the tie is then the list's own, `name-tie-list`); with words of any other
+page, the page of another file of the same plate among them; beside another note on how a name
+is tied and beside `printedName`. Both texts are rows of the fetch table: the book's text a `book`
+row, the page of Wikispecies a `species` row. That the earlier name is the card's bird stays a
+judgement of the list quoted, which volunteers write, and the sentence says so. What the import
+does not hold: that the words quoted from the book are the heading of this plate's account and
+words of that account, and not of another's; `check-fetched.py` finds them in the fetched text.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the
