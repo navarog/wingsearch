@@ -140,7 +140,11 @@ kind is for a licence that the page states in its licence box and the review of 
 confirms, while the description that came with the file names another version of it (answered on
 14 December 2026): the credit gives the box's and the review's, and says what the description
 names ("licence-version-described": the words of the box, of the review and of the description,
-and the name the author field gives). The
+and the name the author field gives). And one kind is for small lines that a print letters
+beside the line of the one the credit names, an engraver's or a printer's, each read with a
+letter in doubt (answered on 14 December 2026): the credit names nobody from them and says so
+("maker-lines-in-doubt": the print's words for who did what, as both readings give them, with
+no letter of a name, and what the page says of who made the work). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1804,7 +1808,21 @@ DEDICATION = re.compile(r'\bCC0\b|public domain dedication|dedicated (?:the|this
 # licence the plate is under, and the plate stays out.
 LICENCE_VERSION_DESCRIBED = 'licence-version-described'
 DESCRIPTION_FIELD = re.compile(r'\bDescription\b', re.I)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED)
+# Small lines of a print that were each read with a letter in doubt, beside the line of the one the credit names
+# (answered on 14 December 2026). A print can letter three small lines on who made it: the painter's, which both of
+# two readings give letter for letter and from which the credit names the painter, and an engraver's and a printer's,
+# each read with one letter of its name in doubt. No page names an engraver or a printer. The credit names nobody
+# from those two lines, and its note says so. The note has the print's words for who did what in those lines ("sc.",
+# "imp."), as each of the two readings gives them, and NO LETTER OF A NAME: a name that was not read for certain is
+# given nowhere. It quotes what the plate's own page says of who made the work, which names neither. A line that both
+# readings give alike is no line in doubt: the record then quotes it as read on the plate, the kind for a maker whom
+# the print letters and the credit does not name is its note, and that kind's rule for the ground holds.
+MAKER_LINES_IN_DOUBT = 'maker-lines-in-doubt'
+# The words in which a print says who printed it.
+LETTERED_PRINTER = ('imp', 'impr', 'impressit')
+# The words in which a page names an engraver or a printer.
+ENGRAVER_OR_PRINTER = re.compile(r'\b(?:engrav\w*|grav(?:eur|é|ée|ure)\w*|sculps\w*|print(?:er|ed)\w*|imprim\w*|lithograph\w*)\b', re.I)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT)
 # The kinds of note on a year: a record has the first alone, and the last two stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -3246,6 +3264,84 @@ def licence_described_problems(record, note):
     return found
 
 
+def craft_of(piece):
+    """The print's word for who did what in a piece of a reading ("sc.", "imp."), in small letters without its point; or None
+    where the piece is more than one such word."""
+    words = re.findall(r'[^\W\d_]+', re.sub(r'[\'"“”‘’]', '', piece))
+    return plain(words[0]) if len(words) == 1 and plain(words[0]) in LETTERED_CRAFT + LETTERED_PRINTER else None
+
+
+def lines_in_doubt_did(note):
+    """What the lines of a note on small lines in doubt say their makers did, in the credit's words, in the order of the
+    first reading: "engraver and printer"."""
+    did = []
+    for piece in note['readings'][0]:
+        craft = craft_of(piece)
+        what = 'printer' if craft in LETTERED_PRINTER else CRAFT_DID[craft]
+        if what not in did:
+            did.append(what)
+    return did[0] if len(did) == 1 else ', '.join(did[:-1]) + ' and ' + did[-1]
+
+
+def lines_in_doubt_problems(record, note, kinds):
+    """A note on small lines of a print that were each read with a letter in doubt, beside the line of the one the
+    credit names (MAKER_LINES_IN_DOUBT, answered on 14 December 2026).
+
+    "readings" has, for each of two readers, the print's words for who did what in those lines ("sc.", "imp."): the
+    same words in both, and nothing else, so that no letter of a name stands in the note. The record quotes a line of
+    the print that says who made it ("read.artist", "on": "plate"), which is the line of the one the credit names; it
+    quotes no line with one of the note's words, because a line that was read alike is no line in doubt. The words
+    quoted are of the plate's own page, each with its field: what the page says of who made the work, which names
+    neither an engraver nor a printer."""
+    kind, found = note['kind'], []
+    readings = note.get('readings')
+    crafts = []
+    if not (isinstance(readings, list) and len(readings) == 2
+            and all(isinstance(reading, list) and reading and all(text(piece) for piece in reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the print\'s words for who did what in the small lines, as each of two readers '
+                     f'gives them: two lists')
+    else:
+        named = [piece for reading in readings for piece in reading if craft_of(piece) is None]
+        if named:
+            found.append(f'"notes" ({kind}): {named[0]!r} holds more than one of the print\'s words for who did what: no letter of a '
+                         f'name that was read with a letter in doubt is given, in a note either')
+        elif sorted(map(craft_of, readings[0])) != sorted(map(craft_of, readings[1])):
+            found.append(f'"notes" ({kind}): the two readings do not give the same lines: the note is for lines that both readers '
+                         f'found, each with a letter in doubt')
+        else:
+            crafts = sorted(set(map(craft_of, readings[0])))
+    entries = (record.get('read') or {}).get('artist')
+    on_plate = [plain(text(entry.get('words'))) for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate'] if isinstance(entries, list) else []
+    if not lettered_makers(record):
+        found.append(f'"notes" ({kind}): the record quotes no line of the print that says who made it ("read.artist", "on": "plate"): '
+                     f'the note is for small lines beside the line of the one the credit names, which both readings give')
+    alike = [craft for craft in crafts if any(re.search(rf'\b{craft}\b', line) for line in on_plate)]
+    if alike:
+        found.append(f'"notes" ({kind}): the record quotes a line of the print with "{alike[0]}" as read on the plate ("read.artist", '
+                     f'"on": "plate"), so the two readings give that line alike: a line that was read is no line in doubt, and the '
+                     f'note for it is "{MAKER_LETTERED_NOT_NAMED}", with what that kind asks of the ground')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if unquoted:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are those of the plate\'s own page, each with its field ("field"): what '
+                     f'the page says of who made the work')
+    else:
+        naming = [word.group() for quote in quotes for word in [ENGRAVER_OR_PRINTER.search(quote['words'])] if word]
+        if naming:
+            found.append(f'"notes" ({kind}): the words quoted speak of an engraver or a printer ("{naming[0]}"): the note is for a page '
+                         f'that names neither, and a page that names one is quoted for that one')
+    beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_BY_SIGNATURE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): one note on who made the picture: "{beside[0]}" is for a credit that does not name its maker '
+                     f'by a line that was read on the print, and this note stands beside such a line; the two do not stand together')
+    if set(note) - {'kind', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else')
+    return found
+
+
 def embedded_quotes(note):
     """The quotes of a note that are rows of the table of the file's embedded data on the plate's own page: each
     with the field EMBEDDED_FIELD, the row's name ("row") and the row's value as its words."""
@@ -3758,6 +3854,9 @@ def notes_problems(record):
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
+        elif kind == MAKER_LINES_IN_DOUBT:
+            # The print's words for who did what in small lines that were each read with a letter in doubt, beside the line of the one the credit names.
+            found += lines_in_doubt_problems(record, note, kinds)
         elif kind == LICENCE_VERSION_DESCRIBED:
             # The words of the licence box, of the review and of the description that names another version, on a record with a licence.
             found += licence_described_problems(record, note)
@@ -3849,7 +3948,8 @@ def notes_credit(record):
     that the page gives only as a span gives the span's two years and the one whose year of death the credit shows.
     A maker whom the drawing's own signature names gives the word of the signature that both readings give. A
     dedication by the holder beside the plate's own ground gives the holder. A licence whose other version the
-    description names gives the licence of the page's box and of the review, and the one the description names."""
+    description names gives the licence of the page's box and of the review, and the one the description names.
+    Small lines that were each read with a letter in doubt give what their words say their makers did."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -3872,6 +3972,8 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
               **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
+              # what the small lines that were read with a letter in doubt say their makers did
+              **({'did': lines_in_doubt_did(note)} if note['kind'] == MAKER_LINES_IN_DOUBT else {}),
               # the licence of the page's box and of the review, which is the record's, and the one the description names
               **({'stated': title([record['licence']['name'].strip(), record['licence']['version'].strip()]), 'described': note['described'].strip()}
                  if note['kind'] == LICENCE_VERSION_DESCRIBED else {}),

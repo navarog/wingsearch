@@ -2416,6 +2416,23 @@ without the review's words,
 with words of another page,
 with a sentence typed into it,
 and with nothing quoted.
+It runs the import on the kind for small lines beside the maker's line that were each read with a letter in doubt,
+on a file of the pack that was found by the bird's name,
+changed into a print whose painter's line was read:
+which passes with what the lines' words say their makers did in its credit,
+also with one such line,
+and is refused where the record quotes such a line as read on the plate,
+which is a line that the two readings give alike,
+with a name in a reading,
+also with its doubted letter in brackets,
+with readings that do not give the same lines,
+with one reading,
+on a record that quotes no line of the print for its maker,
+with words of the page that speak of an engraver,
+with words of another page,
+beside the kind for a picture that bears no signature,
+with a sentence typed into it,
+and with nothing quoted.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17757,6 +17774,32 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a licence of another name or one with NC or ND,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_LICENCE_VERSION_DESCRIBED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for small lines beside the maker's line that were each read with a letter in doubt.**
+  `maker-lines-in-doubt`:
+  the print letters who painted or drew it in a line that both of two readings give,
+  from which the credit names that one;
+  beside it the print letters others,
+  an engraver or a printer,
+  in small lines of which each was read with one letter of its name in doubt,
+  and no page names them;
+  the note has the print's words for who did what in those lines,
+  as each of the two readers gives them,
+  and no letter of a name,
+  and quotes what the plate's own page says of who made the work;
+  the credit's sentence says whose lines the print also letters,
+  that each was read with a letter in doubt,
+  and that the credit names nobody from them.
+  A line that both readings give alike is no line in doubt: the record then quotes it as read on the plate, and its note is `maker-lettered-not-named`, with that kind's rule for the ground.
+  The import refuses the note where a reading holds a name or a letter of one,
+  where the two readings do not give the same lines,
+  where the record quotes no line of the print for its maker or quotes a line with one of the note's words,
+  where the quoted words speak of an engraver or a printer,
+  beside `maker-unsure`,
+  `maker-line-unread`,
+  `maker-not-lettered` or `maker-by-signature`,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINES_IN_DOUBT` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

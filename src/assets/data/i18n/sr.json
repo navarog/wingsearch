@@ -14618,6 +14618,9 @@
     },
     "The page of this plate states {stated} in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, {described}. This credit gives the licence of the box and of the review.": {
       "Translated": null
+    },
+    "Beside the line of the one this credit names, the print letters its {did} in small lines that were each read with a letter in doubt. The credit names nobody from those lines.": {
+      "Translated": null
     }
   },
   "parameters": {

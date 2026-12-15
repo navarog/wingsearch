@@ -2865,6 +2865,12 @@ description that came with the file names another version of that licence: the c
 licence of the box and of the review, and says what the description names
 (`licence-version-described`).
 
+*Small lines beside the maker's line, each read with a letter in doubt* (answered on
+14 December 2026). A print that letters who painted or drew it in a line that was read, from which
+the credit names that one, and beside it an engraver or a printer in small lines of which each
+was read with one letter of its name in doubt: the credit names nobody from those lines and says
+so (`maker-lines-in-doubt`).
+
 *A year that the page gives only as a span* (answered on 14 December 2026). A plate whose page
 dates the print only between two years, the bracket of a collection for one, where nothing that
 was read gives the one year: the credit shows "before" the year that the page gives for the death
@@ -2920,6 +2926,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-by-signature` | a file of Wikimedia Commons whose page names no one who drew the picture, while the drawing itself is signed; the page of one person at Wikimedia Commons is the page of the one of that name whom the credit names | the words of the page's artist field, which name nobody; the one word of the signature that names the maker, as each of two readers read it; and the words of that person's page for who the person was and for the year of death, as the record quotes them under `read.died` | "The page of this plate names no one who drew it. The drawing is signed Raalten, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death." |
 | `dedication-beside-ground` | its page states a dedication to the public domain (CC0) by the institution the file comes from, and the plate stands on a ground of its own and not on that dedication | the institution, and the words of the plate's own page that state the dedication and name whose it is, each quoted with its field; and, where the page has them, its words on what its tag does not say | "The page of this plate states a dedication to the public domain (CC0) by Naturalis Biodiversity Center, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives." |
 | `licence-version-described` | its page states a licence in its licence box, the review of the upload says that this licence was confirmed at the place the file came from, and the description that came with the file names another version of the same licence | the licence the description names, with its version; and four passages of the plate's own page, each with its field: the words of the licence box, the words of the review, the words of the description that name the other version, and the name the author field gives | "The page of this plate states CC BY 2.0 in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, CC BY 4.0. This credit gives the licence of the box and of the review." |
+| `maker-lines-in-doubt` | the print letters who painted or drew it in a line that both readings give, from which the credit names that one; beside it the print letters others, an engraver or a printer, in small lines of which each was read with one letter of its name in doubt, and no page names them | the print's words for who did what in those lines ("sc.", "imp."), as each of two readers gives them, with no letter of a name; and what the plate's own page says of who made the work, with its field | "Beside the line of the one this credit names, the print letters its engraver and printer in small lines that were each read with a letter in doubt. The credit names nobody from those lines." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3475,6 +3482,46 @@ name; where the author field's words do not name the licence's author; with fewe
 the four quotes, or with words of another page; and with anything else in it. `check-fetched.py`
 finds the quoted words on the fetched page. The sentence is a row of the translators' sheets that
 no language has translated. No plate came in with the kind itself.
+
+**`maker-lines-in-doubt`: small lines beside the maker's line, each read with a letter in doubt**
+(answered on 14 December 2026). A print can letter three small lines on who made it: the
+painter's, which both of two readings give letter for letter and from which the credit names the
+painter, and an engraver's and a printer's, of which each was read with one letter of its name in
+doubt. No page names an engraver or a printer. The credit then names nobody from those two lines,
+and a note says so:
+
+```json
+"notes": [{ "kind": "maker-lines-in-doubt",
+            "readings": [["sc.", "imp."], ["sc.", "imp."]],
+            "quotes": [{ "field": "Description", "words": "<what the page says of who made the work>" }] }]
+```
+
+`readings` has, for each of the two readers, the print's words for who did what in those lines
+and nothing else: **no letter of a name stands in the note**, because a name that was read with a
+letter in doubt is given nowhere. Both readers give the same words. The record quotes the line of
+the one the credit names as read on the plate (`read.artist`, `"on": "plate"`), as every record
+does whose credit names the one its print letters; it quotes no line with one of the note's words.
+The quotes are of the plate's own page, each with its field: what the page says of who made the
+work, which names neither an engraver nor a printer. The credit's sentence says whose lines the
+print also letters, by what their words say those ones did ("engraver", "printer"), that each was
+read with a letter in doubt, and that the credit names nobody from them.
+
+**A line that both readings give alike is no line in doubt.** The record then quotes it as read
+on the plate, and its note is the one for a maker whom the print letters and the credit does not
+name (`maker-lettered-not-named`), which the import takes only on a ground that does not rest on
+who made the plate or on when they died. A line in doubt names nobody for certain: the ground
+that rests on who drew the plate counts the one the credit names, as it does where a print's
+second line was not read for certain (`maker-unsure`).
+
+The import refuses the note where a reading holds more than one of the print's words for who
+did what, a name or a letter of one among them; where the two readings do not give the same
+lines; with one reading; where the record quotes no line of the print for its maker; where the
+record quotes a line with one of the note's words as read on the plate; where the quoted words
+speak of an engraver or a printer; with words of another page; beside `maker-unsure`,
+`maker-line-unread`, `maker-not-lettered` or `maker-by-signature`, which are each for a credit
+that does not name its maker by a line that was read on the print; and with anything else in it.
+The sentence is a row of the translators' sheets that no language has translated. No plate came
+in with the kind itself.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the
