@@ -33,21 +33,22 @@ const SIDES: Side[] = ['left', 'top', 'right', 'bottom']
 interface Framed { id: number, name: string, box: number[], tall: number, faint?: Partial<Record<Side, number>> }
 // The three widest birds of the pack. All three are wider than the lowest frame, which is twice
 // as wide as tall: each stands in it with more room above and below. All three are edited plates.
-// The first is a plate of two plovers whose shore stays inside an oval that fades to nothing all
-// round: at the left and at the right the last columns of its box are too faint for a screenshot
-// to tell from white. Its top is the hard edge of a plover's back, and of its bottom one row is
-// too faint, which the bounds take. From the second and the third the background was taken away
-// and a soft patch of ground was kept under the bird. The second is a leaf of a book whose
-// picture lies on its side on the leaf. The third is a dove.
+// The first two are plates of two birds whose scene stays inside an oval that fades to nothing all
+// round, two plovers on their shore and two sandpipers by their stream. At a side where the last
+// columns of such a box are too faint for a screenshot to tell from white, the line says how many:
+// the first at the left and at the right, the second at the left. Where a line says nothing, the
+// side is the hard edge of a bird, or so few rows or columns are too faint that the bounds take
+// them. From the third the background was taken away and a soft patch of ground was kept under the
+// bird: it is a leaf of a book whose picture lies on its side on the leaf.
 const WIDEST: Framed[] = [
   { id: 490, name: 'Piping Plover', box: [73, 212, 355, 117], tall: 40, faint: { left: 10, right: 8 } },
+  { id: 227, name: 'Spotted Sandpiper', box: [73, 209, 355, 124], tall: 40, faint: { left: 7 } },
   { id: 660, name: 'Plain Chachalaca', box: [73, 206, 355, 129], tall: 40 },
-  { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
 ]
-// The eighth widest, and the widest that was not edited after the cut.
+// The ninth widest, and the widest that was not edited after the cut.
 // The tests of a credit or of boxes that arrive late open its page.
 const PIPIT: Framed = { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 }
-// The tenth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
+// The eleventh widest, and an edited plate too: it was the widest, in the lowest frame too, until its
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
