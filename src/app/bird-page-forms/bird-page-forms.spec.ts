@@ -20,6 +20,7 @@ import { RulingSourcePipe } from '../ruling-source.pipe'
 import { SafePipe } from '../safe.pipe'
 import { initialState } from '../store/app.reducer'
 import { BirdCard, BonusCard } from '../store/app.interfaces'
+import { hasPlate } from '../store/asset-packs'
 import { TranslatePipe } from '../translate.pipe'
 import { WayBackService } from '../way-back.service'
 import { WORDS } from '../words.directive'
@@ -44,6 +45,10 @@ const BOOBY = byName('Abbott\'s Booby')
 const KERERU = byName('Kererū')
 const WOODSTAR = byName('Amethyst Woodstar')
 const SIDES = { [WOODPECKER['Scientific name']]: 'acorn-woodpecker' }
+// A bird without the part and without a plate is the spec's own: a bird of the data that has no
+// plate today can get one tomorrow, and its page then holds the plate too. It is a whole row of
+// the card data, of a bird that is not in `SIDES`, under an id and a name that no card has.
+const BARE: BirdCard = { ...BOOBY, id: 900001, 'Common name': 'A bird that no pack has' }
 
 const state = (more: object = {}) => ({ app: {
   bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack: 'silhouette', ...more,
@@ -55,6 +60,10 @@ describe('the cards the two links are tried on', () => {
     expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => card.id)).toEqual([2, 263, 300, 2000])
     expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => String(card.CardType))).toEqual(['Bird', 'Bird', 'Bird', 'Hummingbird'])
     expect([WOODPECKER, BOOBY, KERERU, WOODSTAR].map(card => card['Scientific name'] in SIDES)).toEqual([true, false, false, false])
+    // The spec's own bird: no card of the data has its id, it is not in the spec's list, and no plate is its.
+    expect(birds.some(card => card.id === BARE.id)).toBe(false)
+    expect(BARE['Scientific name'] in SIDES).toBe(false)
+    expect(hasPlate(BARE.id)).toBe(false)
     // The list the site ships is of the same kind: a scientific name, and the name of that bird's file.
     const shipped = TestBed.inject(BIRD_SIDES)
     expect(Object.keys(shipped).length).toBeGreaterThan(0)
@@ -353,13 +362,13 @@ describe('a card\'s page', () => {
   const none = (request: { url: string }) => /bird-side/.test(request.url)
 
   it('of a bird without the part has the block after what the card says and before the fan art, and no line', () => {
-    const el = open(BOOBY)
+    const el = open(BARE)
 
     // What the card says is the container before: the block begins the container of the bird.
     expect(sheet(el)).toEqual(SHEET)
     expect(parts(el)).toEqual(['app-propose-page', 'app-fan-art'])
     expect(el.querySelector('#page-card app-propose-page, #page-card app-fan-art')).toBeNull()
-    expect(el.querySelector('app-propose-page a').getAttribute('href')).toBe(proposePageUrl('Abbott\'s Booby', 263))
+    expect(el.querySelector('app-propose-page a').getAttribute('href')).toBe(proposePageUrl(BARE['Common name'], BARE.id))
     expect(el.querySelector('app-correct-page')).toBeNull()
     expect(el.querySelector('app-bird-side')).toBeNull()
     // The block is known from the list in the bundle: nothing of the part is asked for.
@@ -442,7 +451,7 @@ describe('a card\'s page', () => {
   it('of a bird with a map of recorded sightings and no part has the block, and no line after the map', () => {
     // A piece in the shape the sightings' tool writes one. It is made up, and says so.
     seen = {
-      bird: BOOBY['Scientific name'], slug: 'made-up', labels: [],
+      bird: BARE['Scientific name'], slug: 'made-up', labels: [],
       piece: '<div class="sx-map seen" id="seen-made-up"><p class="kicker seen-head">'
         + '<span data-seen="made-up">(made-up counts, not data)</span></p><div class="maprow"><figure class="mapfig">'
         + '<svg id="map-made-up-seen" class="rangemap seenmap" xmlns="http://www.w3.org/2000/svg" '
@@ -450,7 +459,7 @@ describe('a card\'s page', () => {
         + '<title id="map-made-up-seen-t">Map of recorded sightings since 2000, drawn from made-up counts, not data.</title>'
         + '<g class="hexagons"><path class="s1" d="M10 10l4.6 2.66 0 5.31 -4.6 2.66 -4.6 -2.66 0 -5.31z"/></g></svg></figure></div></div>',
     }
-    const el = open(BOOBY)
+    const el = open(BARE)
 
     expect(parts(el)).toEqual(['app-propose-page', 'app-fan-art', 'app-bird-side'])
     expect(el.querySelector('app-bird-side').children.length).toBeGreaterThan(0)
