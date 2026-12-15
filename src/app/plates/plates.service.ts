@@ -133,6 +133,7 @@ export type PlateNote =
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'year-with-file-time' }
   | { kind: 'file-data-software', rows: string }
+  | { kind: 'name-tie-catalogue', name: string, first: string, other: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -520,6 +521,19 @@ export const NOTE_FILE_DATA_SOFTWARE =
   phrase('The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.')
 
 /**
+ * A name that a printed catalogue's list of names ties, against the page of the scan (answered on
+ * 14 December 2026). The print letters a name that is no name of the card ({name}, as two readings
+ * give it alike); one printed catalogue has a name of the print in one list of names with a second
+ * name ({first}), which the page Wikispecies has for the card's scientific name gives as the name
+ * the species was first described under; and the page of the scan names another species for the
+ * print ({other}). The sentence says each, and that the catalogue is quoted as a machine read its
+ * scan, that the last step rests on Wikispecies, and that no present-day authority was asked. It
+ * does not say that the print shows this card's bird for certain.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE = phrase('The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card\'s species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -587,6 +601,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
     case 'year-with-file-time': return { text: NOTE_YEAR_WITH_FILE_TIME }
     case 'file-data-software': return { text: NOTE_FILE_DATA_SOFTWARE, place: '{rows}', fill: note.rows }
+    // eslint-disable-next-line max-len
+    case 'name-tie-catalogue': return { text: NOTE_NAME_TIE_CATALOGUE, place: '{name}', fill: note.name, second: { place: '{first}', fill: note.first }, third: { place: '{other}', fill: note.other } }
     default: return null
   }
 }

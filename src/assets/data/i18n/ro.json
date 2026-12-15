@@ -15347,6 +15347,9 @@
     },
     "The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.": {
+      "Translated": null
     }
   },
   "parameters": {

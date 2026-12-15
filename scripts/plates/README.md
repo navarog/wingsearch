@@ -2797,6 +2797,14 @@ stands neither in the plate's own book nor in the book that ties it: one other b
 by its own work under a heading with the lettered name, beside a name whose species word is the
 card's (`name-tie-other-book`). "How a name is tied", below, has it.
 
+*A name that a printed catalogue's list of names ties, against the page of the scan* (answered on
+14 December 2026). A file of Wikimedia Commons whose print letters a name that is no name of its
+card, and whose own page does not give the card's scientific name and names another species for
+the print: one printed catalogue has a name of the print in one list of names with a second name,
+which the page Wikispecies has for the card's scientific name gives as the name the species was
+first described under. The credit says each step, what the page of the scan names, and what the
+tie rests on (`name-tie-catalogue`). "How a name is tied", below, has it.
+
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -2848,6 +2856,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 | `year-with-file-time` | its page gives one year together with a day and an hour that are those of the data stored in the file, and nothing else that was read gives the plate's year | the words of the page's date field, as the record quotes them, and the row of the page's table of the file's embedded data that gives when the data were made, quoted | "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else." |
 | `file-data-software` | the data stored in its file name a program, an image editor for one, and its page lists one version of the file and says nothing of a change to the picture | the row of the page's table of the file's embedded data that names the software and, where the record quotes them, rows that give a time and a row of keywords, each quoted by its name and its value; and, where it quotes that, the comment of the file's one version | "The page of this plate shows data stored in the picture file (…) and says nothing of a change to the picture." |
+| `name-tie-catalogue` | a file of Wikimedia Commons whose print letters a name that is no name of its card; one printed catalogue has a name of the print in one list of names with a second name, which Wikispecies gives as the name the card's species was first described under; and the page of the scan names another species for the print | the name the print letters, as each of two readers read it, alike; the second name of the catalogue's list; the other species that the page of the scan names; the heading of the list and the heading that follows it; and the words of the catalogue's scan, of the page of Wikispecies and of the plate's own page, each quoted | "The plate letters this bird Le Butor de Wilson. A printed catalogue of bird names has a name of this print in one list of names with Ardea minor, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, Ixobrychus exilis. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3759,6 +3768,80 @@ another note on how a name is tied, beside `race-not-told`, `name-word-unsure`, 
 fetched text of the second book. `test/plates.test.mjs` fails on such a note whose text is no
 `book` row of the fetch table. The sentence is a row of the translators' sheets that no language
 has translated. No plate came in with the kind itself.
+
+**`name-tie-catalogue`: a name that a printed catalogue's list of names ties, against the page of
+the scan** (answered on 14 December 2026). The print of a file of Wikimedia Commons can letter a
+name that is no name of its card, while the file's own page does not give the card's scientific
+name and names another species for the print. A printed catalogue of bird names can tie such a
+print all the same: under one heading it has a list of names that holds a name the print letters,
+or a name the file's own page gives the print, and beside it a second name, which the page
+Wikispecies has for the card's scientific name gives as the protonym, the name the species was
+first described under. Nobody settled such a print's name by hand against a list of today. So
+every step of the tie is quoted from a fetched file that is a row of the fetch table, none is
+inferred, and what speaks against the tie, the page of the scan, is said in the same sentence:
+
+```json
+"notes": [{ "kind": "name-tie-catalogue", "name": "<what the print letters>",
+            "readings": ["<the lettering, as the first reader read it>", "<the same, as the second read it>"],
+            "first": "<the second name of the catalogue's list>",
+            "other": "<the other species that the page of the scan names for the print>",
+            "heading": "<the heading of the catalogue's list of names>", "next": "<the heading that follows it>",
+            "quotes": [{ "in": "<the address of the text of the catalogue's scan>", "words": "<words of the list that hold a name of the print>" },
+                       { "in": "<the same address>", "words": "<words of the list that hold the second name>" },
+                       { "in": "https://species.wikimedia.org/wiki/<the card's scientific name>", "words": "<its words that hold the second name, as the protonym>" },
+                       { "field": "<a field of the plate's own page>", "words": "<its words for the other species>" }] }]
+```
+
+`name` is what the print letters, which the credit prints; `readings` are that lettering as each
+of two readers read it, the same letter for letter, and the record quotes it under `read.name`,
+marked `"on": "plate"`: the credit gives no name that the two readings did not give alike. `first`
+is the second name of the list and `other` the other species, each a scientific name. The quotes
+are of three places and of no other. Of ONE printed catalogue, from the text of its scan at the
+Internet Archive (`in`; a `book` row of the fetch table): words that hold, by their letters alone,
+the lettered name or a name that a quoted field of the plate's own page gives the print (capitals,
+spaces, hyphens, apostrophes, commas and full stops aside: "Le Grosbec bleu d' Angola" is "Le
+Gros-Bec bleu, d'Angola", and a name that differs by one letter is another name), and words that
+hold `first` as a whole name. Of the page Wikispecies has for the card's scientific name (`in`; a
+`species` row): words that hold `first` letter for letter and mark it as the protonym. And of the
+plate's own page, each with its field: among them words of a field that is no category that hold
+`other`. `heading` and `next` are the heading of the list and the heading that follows it, as the
+text of the scan has them: every word quoted from the catalogue stands between the two, which is
+what "one list of names" in the sentence rests on.
+
+The credit's sentence says, in this order: what the print letters; that a printed catalogue has a
+name of the print in one list of names with the second name, which Wikispecies gives as the name
+the card's species was first described under; that the page of the scan names another species for
+the print, named; and that the catalogue is quoted as a machine read its scan, that the last step
+rests on Wikispecies, which volunteers write, and that no present-day authority was asked. It does
+not say that the print shows the card's bird for certain. **The note is not the note
+`another-bird`:** that note says that a plate shows another bird than its card's, which is the
+opposite of what such a tie says; it stays the note of the one card the test names for it, and the
+two never stand together. The kind is for the case that was answered, a page of the scan that
+names another species; a tie through a catalogue where that page names none is not this kind's,
+and no plate has one. A plate with this note has a line under `species` in `decisions.json`, which
+says what the tie rests on as the note does and that its last step rests on Wikispecies.
+
+The import refuses the note on a record that is no file of Wikimedia Commons; with one reading or
+two that differ, with a name that the readings or the record's quote of the plate do not hold,
+and where the print's lettering holds a name of the card itself; without `first`, `other` or the
+two headings, with a `first` or an `other` that is the card's scientific name; with a quote of a
+page that is none of the three; where the plate's own page gives the card's scientific name (the
+tie is then the page's own); with words of two texts of a scan; where the catalogue's words hold
+the card's scientific name (the tie is then plain); where no words of the catalogue hold a name
+of the print or of its page, or none holds `first`; without words of the page of Wikispecies, or
+with words of it that do not hold `first` letter for letter as the protonym; where no quoted field
+of the plate's own page holds `other`; beside another note on how a name is tied, beside
+`another-bird`, `race-not-told`, `name-word-unsure`, `printedName` or `nameOfAnother`; and with
+anything else in it. `check-fetched.py` finds every quoted word on its fetched page, finds the
+catalogue's words between the two headings in the text of its scan, and reads the fetched page of
+the scan for what it names: a field "New Latin name" that holds another name than the card's, and
+a category of another species before a bracket ("Ardea minor (illustrations)"), each have to be
+quoted by the note, and a category the note quotes is one the page is filed under. A category that
+names another species without a bracket is not told from other categories, and is for whoever
+writes the record. `test/plates.test.mjs` fails on such a note with a quote of a page that is no
+`book` or `species` row of the fetch table, and on one whose record has no line under `species`
+that says that the last step rests on Wikispecies. The sentence is a row of the translators'
+sheets that no language has translated. No plate came in with the kind itself.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

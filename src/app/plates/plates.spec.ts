@@ -32,6 +32,7 @@ import {
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
   NOTE_YEAR_WITH_FILE_TIME,
   NOTE_FILE_DATA_SOFTWARE,
+  NOTE_NAME_TIE_CATALOGUE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1198,6 +1199,39 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a name that a printed catalogue's list of names ties, against the page of the scan (answered on 14 December 2026).
+      describe('a name that a printed catalogue\'s list of names ties, against the page of the scan', () => {
+        const tied: PlateNote = {
+          kind: 'name-tie-catalogue', name: 'Le Butor de Wilson', first: 'Ardea minor', other: 'Ixobrychus exilis',
+        }
+        const told = 'The plate letters this bird Le Butor de Wilson. A printed catalogue of bird names has a name of this print in one '
+          + 'list of names with Ardea minor, which Wikispecies gives as the name this card\'s species was first described under. The '
+          + 'page of the scan names another species for the print, Ixobrychus exilis. The catalogue is quoted as a machine read its '
+          + 'scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.'
+
+        it('says what the print letters, what the catalogue and Wikispecies say, what the scan\'s page names, and what it rests on', () => {
+          expect(groundFacts(noted(tied), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_CATALOGUE.match(/\{\w+\}/g)).toEqual(['{name}', '{first}', '{other}'])
+          expect(told).toMatch(/as a machine read its scan/)
+          expect(told).toMatch(/rests on Wikispecies, which volunteers write/)
+          expect(told).toMatch(/no present-day authority was asked/)
+        })
+
+        it('does not say that the print shows this card\'s bird, or another bird, for certain', () => {
+          expect(NOTE_NAME_TIE_CATALOGUE).not.toMatch(/shows|certain|is this card's bird|the same bird/i)
+        })
+
+        it('puts the three names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (translated: string) => groundFacts(noted(tied), words => words === NOTE_NAME_TIE_CATALOGUE ? translated : words)
+
+          expect(into('Seite: {other}; Liste: {first}; Druck: {name}.'))
+            .toEqual(['Seite: Ixobrychus exilis; Liste: Ardea minor; Druck: Le Butor de Wilson.'])
+          expect(into('Liste: {first}; Druck: {name}.')).toEqual([told])
+          expect(into('Seite: {other}; Druck: {name}.')).toEqual([told])
+          expect(into('Seite: {other}; Liste: {first}.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1396,7 +1430,8 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
+          'year-with-file-time', 'file-data-software', 'name-tie-catalogue']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

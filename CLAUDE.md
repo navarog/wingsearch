@@ -2288,6 +2288,44 @@ on a page with a field "Other versions",
 with a quoted keyword that is no row of the page's table,
 with a row of the software of another value,
 and with a comment that the file history's entry does not hold.
+It runs the import on the kind for a name that a printed catalogue's list of names ties,
+against the page of the scan,
+on a file of the pack that was found by the bird's name,
+changed:
+which passes with the lettered name,
+the second name of the list and the other species in its credit,
+also where the catalogue's list holds a name the file's own page gives the print in the place of a name the print letters,
+and where the list writes the lettered name with another hyphen,
+and is refused without the words of Wikispecies,
+with words of Wikispecies that lack the second name,
+hold it in another spelling or do not mark it as the protonym,
+with the page Wikispecies has for another species,
+with a catalogue's name that differs from the print's or from the page's by one letter,
+with a catalogue that lacks the second name or has the card's scientific name,
+with words of two catalogues,
+on a record whose page gives the card's scientific name,
+without what the page of the scan names,
+with another species that no quoted field of the page holds or that is the card's own,
+with two readings that differ,
+with a name that the readings or the record's quote of the plate do not hold,
+where the print letters the card's own name,
+with a quote of a page that is none of the three,
+without its two headings,
+beside the note for another bird,
+beside another note on a name's tie and beside the name the plate prints,
+with a sentence typed into it,
+with nothing quoted,
+and on a leaf of a book.
+It holds the pack's records with that note to a line under `species` that says that the last step of the tie rests on Wikispecies,
+tries that rule on a record without such a line,
+and holds the list of the cards that may carry the note for another bird to card 286 alone.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where every word quoted from the catalogue stands between the note's two headings in the made-up text of the catalogue's scan and the made-up page of the scan names no other species than the note quotes,
+and is refused with a quoted name that stands under the next heading,
+with a heading that the text does not have,
+on a page of the scan whose field "New Latin name" or whose category of another species the note does not quote,
+with a quoted category that the page is not filed under,
+and with a quote of a page that is no row of the table.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17430,6 +17468,61 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the quoted comment stands in the file history's one entry.
   **The kind is allowed and never asked for**: other plates of the pack are of files whose embedded data name a program, no test asks the note of them, and none of them has it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a name that a printed catalogue's list of names ties, against the page of the scan.**
+  `name-tie-catalogue`:
+  the print of a file of Wikimedia Commons letters a name that is no name of the card,
+  which two readings give alike and which the record quotes as read on the plate;
+  the file's own page does not give the card's scientific name and names another species for the print;
+  one printed catalogue,
+  in the text of its scan,
+  has a name the print letters or a name the file's own page gives the print in one list of names,
+  by its letters alone,
+  with a second name;
+  and the page Wikispecies has for the card's scientific name gives that second name,
+  letter for letter,
+  as the protonym,
+  the name the species was first described under;
+  the note has the lettered name,
+  the two readings,
+  the second name (`first`),
+  the other species that the page of the scan names (`other`),
+  the heading of the catalogue's list and the heading that follows it (`heading`, `next`),
+  and the words of the three places,
+  each quoted;
+  the credit's sentence says what the print letters,
+  what the catalogue and Wikispecies say,
+  what the page of the scan names,
+  that the catalogue is quoted as a machine read its scan,
+  that the last step rests on Wikispecies,
+  which volunteers write,
+  and that no present-day authority was asked.
+  It does not say that the print shows the card's bird for certain.
+  **Nobody settled such a print's name by hand against a list of today**, so every step is quoted from a fetched file that is a row of the fetch table, and none is inferred.
+  **The note is not the note for another bird**,
+  which says that a plate shows another bird than its card's:
+  that note stays the note of the one card the test names for it,
+  and the two never stand together.
+  The import refuses the note on a plate from a book,
+  with two readings that differ,
+  where the print letters a name of the card,
+  where the plate's own page gives the card's scientific name,
+  where no words of the catalogue hold a name of the print or of its page or none holds the second name,
+  where the words of Wikispecies do not hold the second name as the protonym or are of another species' page,
+  where no quoted field of the plate's own page holds the other species,
+  with a quote of a page that is none of the three,
+  beside another note on how a name is tied,
+  beside `another-bird`,
+  `printedName` or `nameOfAnother`,
+  and with a sentence typed into it.
+  `check-fetched.py` finds the catalogue's quoted words between the two headings in the text of its scan,
+  and holds the note to what the fetched page of the scan names:
+  its field "New Latin name" and a category of another species before a bracket,
+  where either is another name than the card's,
+  are quoted by the note.
+  `test/plates.test.mjs` holds every page such a note quotes to a `book` or a `species` row of the fetch table,
+  and the record to a line under `species` that says that the last step rests on Wikispecies.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
