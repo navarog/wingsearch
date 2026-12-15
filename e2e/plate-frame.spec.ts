@@ -32,20 +32,22 @@ type Side = 'left' | 'top' | 'right' | 'bottom'
 const SIDES: Side[] = ['left', 'top', 'right', 'bottom']
 interface Framed { id: number, name: string, box: number[], tall: number, faint?: Partial<Record<Side, number>> }
 // The three widest birds of the pack. All three are wider than the lowest frame, which is twice
-// as wide as tall: each stands in it with more room above and below. All three are edited plates:
-// the background was taken away and a soft patch of ground was kept under the bird. The first and
-// the third are leaves of books whose picture lies on its side on the leaf. The second is a dove.
-// The third is a plate of two terns, with a soft oval of ground under each: the picture ends at
-// the left and at the right with a tern's pale wing and tail, which a screenshot still shows.
+// as wide as tall: each stands in it with more room above and below. All three are edited plates.
+// The first is a plate of two plovers whose shore stays inside an oval that fades to nothing all
+// round: at the left and at the right the last columns of its box are too faint for a screenshot
+// to tell from white. Its top is the hard edge of a plover's back, and of its bottom one row is
+// too faint, which the bounds take. From the second and the third the background was taken away
+// and a soft patch of ground was kept under the bird. The second is a leaf of a book whose
+// picture lies on its side on the leaf. The third is a dove.
 const WIDEST: Framed[] = [
+  { id: 490, name: 'Piping Plover', box: [73, 212, 355, 117], tall: 40, faint: { left: 10, right: 8 } },
   { id: 660, name: 'Plain Chachalaca', box: [73, 206, 355, 129], tall: 40 },
   { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
-  { id: 530, name: 'New Zealand Fairy Tern', box: [73, 201, 355, 140], tall: 40 },
 ]
-// The seventh widest, and the widest that was not edited after the cut.
+// The eighth widest, and the widest that was not edited after the cut.
 // The tests of a credit or of boxes that arrive late open its page.
 const PIPIT: Framed = { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 }
-// The ninth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
+// The tenth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the

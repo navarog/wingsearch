@@ -3616,10 +3616,10 @@ and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
 The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
-Three of the nine are plates this site edited so that an edge fades to nothing:
+Four of the nine are plates this site edited so that an edge fades to nothing:
 by the pixels such a plate ends where the fade is too faint to tell from the frame's white,
 which the spec says for that plate and that side.
-Three of them say it of the bottom alone, where a perch or a mound was cut, and none of the left or the right, where a scene that stays inside an oval fades all round.
+Three of them say it of the bottom alone, where a perch or a mound was cut, and one of the left or the right, where a scene that stays inside an oval fades all round.
 A line of the spec's fixture may say it of each of the four sides, and the test then looks for that edge so many columns or rows of the plate's box further in.
 A side it says nothing of is a hard edge: it may end three and a half pixels short of where it is looked for or one and a half over, as before, and one that ends further short is refused.
 The test tries that rule on the picture it has just taken,

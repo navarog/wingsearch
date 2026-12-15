@@ -1353,3 +1353,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 404	page	https://commons.wikimedia.org/wiki/File:Longbilled_vulture_Gwillim.jpg	2026-12-09T15:37:20Z	71020	bb5c5f64a636da90d4af1f43cff06b38184e1f8be1598c0935e661b886117c16
 404	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Longbilled_vulture_Gwillim.jpg/960px-Longbilled_vulture_Gwillim.jpg	2026-12-09T15:52:09Z	100285	5c066f564d3065992d45da4d47b329703445fd8bb507608282cf71ad4f5221ea
 235	rendition	https://ia600508.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr06audu&itemPath=%2F14%2Fitems%2Fbirdsofamericafr06audu&server=ia600508.us.archive.org&page=n288_w960.jpg	2026-12-04T17:28:29Z	420708	1d5b7eff992fe59819c19f28d45f448b8daa90498817ecc95860829b5c30aa7c
+490	page	https://commons.wikimedia.org/wiki/File:220_Piping_Plover.jpg	2026-12-11T16:52:36Z	106206	a046716f632cf56a7555cef05d1cf5de33ae386e2c4274bca811a38c200ba95e
+490	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/220_Piping_Plover.jpg/1920px-220_Piping_Plover.jpg	2026-12-11T16:59:30Z	226849	a048a69e375a4fa814b4685c9c8ac4c75c918895e13d5c55ca7f95f75fa32b02
