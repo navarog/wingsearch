@@ -2353,7 +2353,7 @@ const REFUSED = [
         plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-SA-1.0')
     }), /"licence": CC BY-SA 1\.0 is not a licence the site owner has allowed/],
     ['licence: a field that a licence does not hold', underLicence(licence => { licence.sameLicence = true }),
-        /"licence\.sameLicence": not something a licence's entry holds, which are name, version, url, author, of, holder, title, notice, offered, freer/],
+        /"licence\.sameLicence": not something a licence's entry holds, which are name, version, url, author, of, holder, confirmed, title, notice, offered, freer/],
     ['licence: one that asks for no credit and is not listed', changed(ONE, plate => {
         plate.licence = { name: 'CC0', version: '1.0', url: 'https://creativecommons.org/publicdomain/zero/1.0/', author: 'Somebody' }
     }), /"licence": CC0 1\.0 is not a licence the site owner has allowed/],
