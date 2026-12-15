@@ -2825,6 +2825,10 @@ name than its card's, whose page gives the card's scientific name in no sentence
 description: a category of the page and a row of its structured data, which says of itself that
 it was inferred, tie the plate, and the credit says exactly that, with the other bird that the
 same data names under the lettered name where it names one (`name-tie-inferred`).
+*Small initials that two readings do not give alike.* A print whose maker's line was read can
+bear a few small initials somewhere else. Where two readings do not give them alike, the credit
+says that they are there, that they are not quoted and that whose they are is not known, and no
+letter of them is given anywhere (`initials-not-read`).
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2868,6 +2872,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-years-by-name` | a leaf of a book, on a ground that rests on its makers, letters its maker in a short form; the credit names a person in full; and the year of death the ground counts is that of one person's page at Wikimedia Commons, which lists the lettered form as another name | the print's line as each of two readers read it, alike but for a space; the lettered name; what the line's word says that one did; the heading of the person's page, with the credit's name and the year of death; and that page's other names, which hold the lettered name | "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person." |
 | `drawer-not-lettered` | the print letters who put it on stone or engraved it, in a line that two readings give alike but for a space, and no line of it has a word for drawing or painting; the credit names the lettered one | the print's line as each of two readers read it; what the line's word says that one did (lithographer or engraver); and, where there are any, words of the plate's own page or record or of its own book, which may say that the print was coloured | "The plate letters its {did} and nobody as having drawn it; who drew the picture is not said."; where quoted words say that the print was coloured: "The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said." |
 | `name-tie-inferred` | a file of Wikimedia Commons letters another name than its card's; no sentence and no description of its own page gives the card's scientific name; a category of the page holds that name, and a row of the page's structured data names the card's bird and says of itself that it was inferred | the lettered name, as two readings give it alike; the category; the structured data's words, which name the card's bird and say that they were inferred; and, where the same data names another bird under the lettered name, that bird as the data names it | "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card's bird."; where the same data names another bird: "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card's bird." |
+| `initials-not-read` | the print bears a few small initials, away from its line on its maker, and two readers did not read them alike | where on the print the initials stand, in plain words; what each of the two readers made of them, in plain words and small letters, with no letter of the initials; and, where the plate's own page or the record of its book speaks of initials on the plates, those words | "The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3965,6 +3970,28 @@ tied. That the card's bird is the bird of the print stays what the category and 
 say: no page that was read says it in a sentence, and the credit says so. `check-fetched.py`
 holds the quoted category to the categories the fetched page is filed under, as for
 `name-tie-category`, and finds the data's words on the page like every quote.
+**`initials-not-read`: small initials that two readings do not give alike** (answered on 14 December
+2026). A letter that was not read for certain is given nowhere, in a record either. So the note
+for such initials spells none of them: it says where they stand and what each reader made of
+them.
+
+```json
+"notes": [{ "kind": "initials-not-read",
+            "where": "<where on the print they stand, in at most twelve plain words>",
+            "readings": ["<what the first reader made of them, in plain words>", "<the same, of the second: it differs>"],
+            "quotes": [{ "field": "description", "words": "<what the record of the plate's book says of initials on its plates, where it says anything>" }] }]
+```
+
+The credit says: "The plate bears small initials above its title. Two readings do not give them alike, so they are not quoted here, and whose they are is not known."
+The import refuses a reading with a capital letter, a letter with a point, a figure or a square
+bracket, which is how initials are spelled; two readings that say the same, because initials
+that two readers read alike are quoted as read on the plate and need no note; a place that is
+not a few plain words; quoted words of another page than the plate's own page or record, and
+quoted words that do not speak of initials; anything else in the note, a name among it; and the
+note beside `maker-unsure` or `maker-line-unread`. **The wrong change, named:** the note
+`maker-line-unread` for such initials: its sentence says why the credit names the page's author,
+and the maker of such a plate is not in doubt. What the import does not hold: that the initials
+are not a maker's; nothing that was read says whose they are, and the credit says exactly that.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

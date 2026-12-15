@@ -17123,6 +17123,9 @@
     },
     "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card's bird.": {
       "Translated": null
+    },
+    "The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known.": {
+      "Translated": null
     }
   },
   "parameters": {

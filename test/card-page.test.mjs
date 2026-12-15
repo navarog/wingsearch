@@ -127,7 +127,8 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters its {did} and nobody as having drawn it; who drew the picture is not said.',
     'The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.',
     'The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card\'s bird.',
-    'The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card\'s bird.'],
+    'The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card\'s bird.',
+    'The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).

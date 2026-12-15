@@ -127,6 +127,9 @@ export interface PlateLicence {
  * `name-tie-inferred` (answered on 14 December 2026) is for a file whose page ties the lettered
  * name, `name`, to the card's bird by a category and by structured data that says of itself that
  * it was inferred; `another` is another bird that the same data names under the lettered name.
+ * `initials-not-read` (answered on 14 December 2026) is for a print that bears small initials which
+ * two readings do not give alike: `where` says in plain words where on the print they stand, and
+ * no letter of them is given.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -160,6 +163,7 @@ export type PlateNote =
   | { kind: 'maker-years-by-name', name: string, did: string }
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
   | { kind: 'name-tie-inferred', name: string, another?: string }
+  | { kind: 'initials-not-read', where: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -591,6 +595,13 @@ export const NOTE_NAME_TIE_INFERRED = phrase('The plate letters this bird {name}
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_INFERRED_ALSO = phrase('The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card\'s bird.')
+/**
+ * Small initials that two readings do not give alike (answered on 14 December 2026). Where on the
+ * print they stand goes where the braces are, in plain English words. The sentence says that the
+ * initials are there, that they are not quoted, and that whose they are is not known.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_INITIALS_NOT_READ = phrase('The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -674,6 +685,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'maker-years-by-name': return { text: NOTE_MAKER_YEARS_BY_NAME, place: '{name}', fill: note.name, second: { place: '{did}', fill: note.did } }
     case 'drawer-not-lettered': return { text: NOTE_DRAWER_NOT_LETTERED, place: '{did}', fill: note.did }
     case 'name-tie-inferred': return { text: NOTE_NAME_TIE_INFERRED, place: '{name}', fill: note.name }
+    case 'initials-not-read': return { text: NOTE_INITIALS_NOT_READ, place: '{where}', fill: note.where }
     default: return null
   }
 }

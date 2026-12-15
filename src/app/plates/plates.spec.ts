@@ -36,6 +36,7 @@ import {
   NOTE_MAKER_YEARS_BY_NAME,
   NOTE_DRAWER_NOT_LETTERED, NOTE_DRAWER_NOT_LETTERED_COLOURED,
   NOTE_NAME_TIE_INFERRED, NOTE_NAME_TIE_INFERRED_ALSO,
+  NOTE_INITIALS_NOT_READ,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1363,6 +1364,31 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for small initials that two readings do not give alike (answered on 14 December 2026).
+      describe('small initials that two readings do not give alike', () => {
+        const noteOfIt: PlateNote = { kind: 'initials-not-read', where: 'above its title' }
+        const told = 'The plate bears small initials above its title. Two readings do not give them alike, '
+          + 'so they are not quoted here, and whose they are is not known.'
+
+        it('says where the initials stand, that they are not quoted and that whose they are is not known', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_INITIALS_NOT_READ.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the initials, and says nothing of who made the plate.
+          expect(told).not.toMatch(/[A-Z]\.|drew|engraved|artist/)
+        })
+
+        it('puts the place where a language\'s own sentence has its place', () => {
+          const german = 'Die Tafel trägt kleine Initialen ({where}), die nicht sicher gelesen wurden.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_INITIALS_NOT_READ ? german : words))
+            .toEqual(['Die Tafel trägt kleine Initialen (above its title), die nicht sicher gelesen wurden.'])
+        })
+
+        it('is the English sentence where a translation has lost the place', () => {
+          const lost = (words: string) => words === NOTE_INITIALS_NOT_READ ? 'Kleine Initialen.' : words
+          expect(groundFacts(noted(noteOfIt), lost)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1566,7 +1592,8 @@ describe('historical plates', () => {
           'name-tie-book-list',
           'maker-years-by-name',
           'drawer-not-lettered',
-          'name-tie-inferred']
+          'name-tie-inferred',
+          'initials-not-read']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

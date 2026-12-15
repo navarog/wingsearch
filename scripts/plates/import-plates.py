@@ -138,7 +138,11 @@ Wikimedia Commons letters another name than its card's, no sentence and no descr
 page gives the card's scientific name, and what ties the plate is a category of the page and a
 row of the page's structured data that says of itself that it was inferred ("name-tie-inferred":
 the lettered name as two readings give it alike, the category, the data's words and, where the
-same data names another bird under the lettered name, that bird). The
+same data names another bird under the lettered name, that bird). And one kind is
+for small initials on a print that two readings do not give alike (answered on 14 December 2026):
+the note says where they stand and what each reader made of them, in plain words, and spells no
+letter of them, so that the credit says that they are there, that they are not quoted and that
+whose they are is not known ("initials-not-read"). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1647,6 +1651,21 @@ NAME_TIE_INFERRED = 'name-tie-inferred'
 STRUCTURED_DATA_FIELD = re.compile(r'Structured data\b')
 # The word by which a row of structured data says of itself that it was inferred.
 INFERRED = re.compile(r'\binferred\b', re.I)
+# Small initials on a print that two readings do not give alike (answered on 14 December 2026). The print's line on
+# its maker was read, so the maker is not in doubt; somewhere else the print bears a few small initials, and the two
+# readers did not read them alike. A letter that was not read for certain is given nowhere, so the note spells none:
+# it says where on the print the initials stand ("where", a place in plain words, which the credit sets into its
+# sentence) and what each of the two readers made of them ("readings", in plain words and small letters, with no
+# letter of the initials), and the two readings differ. Where the plate's own page, or the record of its own book,
+# says that plates of the set are initialled, its words may be quoted ("quotes"). The credit says that the plate
+# bears small initials there, that two readings do not give them alike, that they are not quoted and that whose they
+# are is not known. MAKER_LINE_UNREAD is not the kind: its sentence says why the credit names the page's author.
+INITIALS_NOT_READ = 'initials-not-read'
+# A letter that a reading of such initials would spell: a letter with a point after it, a figure or a square bracket
+# (a capital letter is refused by itself: a reading is in small letters throughout).
+SPELLS_A_LETTER = re.compile(r'\b[a-z]\.|[\d\[\]]')
+# What a quote beside such a note has to speak of.
+OF_INITIALS = re.compile(r'\binitial', re.I)
 # A title read only in pieces, on a file whose own page names no bird (answered on 14 December 2026). The file is
 # the scan of a whole volume, and its page at Wikimedia Commons names no bird in any field. The title under the
 # picture spells the card's scientific name, and two readings doubt some of its letters. A credit gives no letter
@@ -1706,7 +1725,7 @@ PIECE = re.compile(r'[^\W\d_]+(?: [^\W\d_]+)*')
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2971,6 +2990,64 @@ def inferred_tie_problems(record, note, kinds):
     return found
 
 
+def initials_problems(record, note, kinds):
+    """A note on small initials that two readings do not give alike (INITIALS_NOT_READ, answered on 14 December 2026).
+
+    "where" says where on the print the initials stand, in at most twelve plain words, which the credit sets into its
+    sentence. "readings" are what each of two readers made of the initials, in plain words and small letters
+    throughout: no capital letter, no letter with a point, no figure and no square bracket, so that no letter of the
+    initials is spelled; and the two differ, because initials that two readers read alike are quoted as read on the
+    plate and need no note. "quotes", where they are there, are words of the plate's own page or of the record of
+    its own book, each with its field, and one of them speaks of initials.
+
+    The note is not for a print whose line on its maker was not read (MAKER_UNSURE, MAKER_LINE_UNREAD): there the
+    credit's maker is what is not known, and one of those notes says so. The credit's sentence says that the plate
+    bears small initials at that place, that two readings do not give them alike, that they are not quoted, and
+    that whose they are is not known."""
+    kind, found = note['kind'], []
+    where = text(note.get('where'))
+    if not where:
+        found.append(f'"notes" ({kind}): "where", where on the print the initials stand, in plain words')
+    elif not PART_OF_A_BIRD.fullmatch(where):
+        found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: a place on the print in at most twelve plain words, small letters, '
+                     f'with no full stop, figure or bracket')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers made of the initials, in plain words and without their '
+                     f'letters: two readings')
+    else:
+        spelled = [reading for reading in readings if reading != reading.lower() or SPELLS_A_LETTER.search(reading)]
+        if spelled:
+            found.append(f'"notes" ({kind}): {spelled[0]!r} has a capital letter, a letter with a point, a figure or a bracket: the '
+                         f'initials were not read alike and are given nowhere, in a note either; a reading says in plain words, small '
+                         f'letters throughout, what the reader made of them')
+        elif plain(readings[0]) == plain(readings[1]):
+            found.append(f'"notes" ({kind}): the two readings say the same ({readings[0]!r}): initials that two readers read alike are '
+                         f'quoted as read on the plate ("read", "on": "plate") and need no note; this note is for initials that the '
+                         f'two did not read alike')
+    if 'quotes' in note:
+        unquoted = quotes_problems(kind, note)
+        found += unquoted
+        quotes = [] if unquoted else note_quotes(note)
+        if unquoted:
+            pass
+        elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page or of the record of its own book, each with '
+                         f'its field ("field"), and of no other page')
+        elif not any(OF_INITIALS.search(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted speak of initials: what is quoted beside this note is what the plate\'s own '
+                         f'page or the record of its book says of initials on the plates')
+    beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says that the print\'s line on its maker '
+                     f'was not read: this note is for a print whose maker is not in doubt, and what was not read of a maker\'s line '
+                     f'is said by that note alone')
+    if set(note) - {'kind', 'where', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "where", "readings" and, where the plate\'s page or the record of its book speaks of '
+                     f'initials, "quotes", and nothing else: no letter of the initials and no name')
+    return found
+
+
 def certain(reading):
     """What a reading gives for certain, as lettered() compares it: each doubted letter, which the reading sets in
     square brackets, is a break, so that no piece of the certain letters reaches across one."""
@@ -3760,6 +3837,9 @@ def notes_problems(record):
         elif kind == NAME_WORD_UNSURE:
             # The one word of the lettered name that was read for certain, as two readings give it, and the page's words that give the card's name.
             found += name_word_unsure_problems(record, note, kinds)
+        elif kind == INITIALS_NOT_READ:
+            # Where the initials stand, and what each of two readers made of them, with no letter of them.
+            found += initials_problems(record, note, kinds)
         elif kind == NAME_TIE_INFERRED:
             # The lettered name, the category of the file's page, and the row of its structured data that says it was inferred.
             found += inferred_tie_problems(record, note, kinds)
@@ -3844,7 +3924,8 @@ def notes_credit(record):
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
     name of that book whose species word is the card's. A name tied in two steps through the plate's own book
     and a list of names gives the lettered name and the earlier name. A name that a category and inferred data tie
-    gives the lettered name and, where the same data names another bird under it, that bird. A maker whose years rest on a name gives the lettered name and what the line's word
+    gives the lettered name and, where the same data names another bird under it, that bird. Small initials that
+    two readings do not give alike give where on the print they stand, and no letter of them. A maker whose years rest on a name gives the lettered name and what the line's word
     says that one did. A print that letters who put it on stone or engraved it, and nobody as having drawn it, gives
     what the line's word says that one did and, where words quoted with it say that the print was coloured, that it
     was. A maker whom the page of another
@@ -3853,7 +3934,7 @@ def notes_credit(record):
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
-             NAME_WORD_UNSURE: 'word', NAME_TIE_OTHER_BOOK: 'name', NAME_TIE_BOOK_LIST: 'name', NAME_TIE_INFERRED: 'name'}
+             NAME_WORD_UNSURE: 'word', NAME_TIE_OTHER_BOOK: 'name', NAME_TIE_BOOK_LIST: 'name', NAME_TIE_INFERRED: 'name', INITIALS_NOT_READ: 'where'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

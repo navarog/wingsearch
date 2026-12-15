@@ -2389,6 +2389,22 @@ with a sentence typed into it,
 twice in a record,
 and on the made-up leaf of a book.
 It runs `check-fetched.py` on a made-up file page with such a note: a quoted category that the page is not filed under is refused, and so are words of the structured data that the page does not hold.
+It runs the import on the kind for small initials that two readings do not give alike,
+on the made-up leaf of a book:
+which passes with where the initials stand in its credit,
+also with the words of the book's record on initials quoted,
+and is refused with a note that spells the initials,
+in capitals,
+in small letters or in square brackets,
+with the initials in the place,
+with no place,
+with two equal readings,
+with one reading,
+with quoted words that do not speak of initials,
+with words of another page,
+beside the note for a maker's line that could not be read and beside the note for one that was not read for certain,
+with a name typed into it,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17694,6 +17710,28 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with words of another page,
   and beside another note on how a name is tied.
   Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_INFERRED` and its second wording `NOTE_NAME_TIE_INFERRED_ALSO` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for small initials on a print that two readings do not give alike.**
+  `initials-not-read`:
+  the print's line on its maker was read,
+  and somewhere else the print bears a few small initials that two readers did not read alike;
+  the note says where they stand,
+  in plain words (`where`),
+  and what each reader made of them,
+  in plain words and small letters,
+  and spells no letter of them;
+  it may quote what the plate's own page or the record of its book says of initials on the plates;
+  the credit's sentence says that the plate bears small initials there,
+  that two readings do not give them alike,
+  that they are not quoted and that whose they are is not known.
+  The note `maker-line-unread` is not the kind: its sentence says why the credit names the page's author, and the maker of such a plate is not in doubt.
+  The import refuses a reading that spells a letter,
+  two readings that say the same,
+  a place that is not a few plain words,
+  quoted words that do not speak of initials or are of another page,
+  a name in the note,
+  and the note beside `maker-unsure` or `maker-line-unread`.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_INITIALS_NOT_READ` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
