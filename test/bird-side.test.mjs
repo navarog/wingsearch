@@ -37,20 +37,44 @@ const HERE = 'scripts/bird-side'
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8')
 const python = process.env.PYTHON || 'python3'
 const hasPython = spawnSync(python, ['--version']).status === 0
-// The workflow runs this file twice: with every other data test in its build job, and by itself in the job
-// bird-pages, which starts beside the build. The tests that run Python read every page of the part, so they
-// grow with the birds, and they are left to that job: the build job's step says so with this variable
-// (test/ci-bird-pages.test.mjs holds the workflow to setting it there and nowhere else).
+// The workflow runs this file with every other data test in its build job, and by itself in the job
+// bird-pages, which starts beside the build. The tests that run Python are the slow ones (about half an hour
+// together on one machine on 15 Dec 2026, with 713 birds), and they are left to that job: the build job's step
+// says so with this variable (test/ci-bird-pages.test.mjs holds the workflow to setting it there and nowhere else).
 const ELSEWHERE = process.env.BIRD_SIDE_RECORD === 'in-its-own-job'
 // On a machine without Python the tests are skipped and say so; in the workflow's job of their own they never are.
 const needsPython = { skip: ELSEWHERE ? 'run by the job bird-pages of the workflow' : !hasPython && !process.env.CI && `needs ${python}` }
+// The job bird-pages runs this file as parts, side by side, and hands each its name (its matrix;
+// test/ci-bird-pages-parts.test.mjs holds the workflow, this file and the script to each other). A test that
+// runs a script says in its first line which kind of part runs it. The part `others` runs every such test but
+// the test of the planted faults, and each part `faults-k-of-n` runs that test on share k of n of the script's
+// list: of that half hour the planted faults were about three quarters, because each fault runs the check anew.
+// The tests that run no script run in every part. With no part set the file runs whole, as on a desk. A part of
+// another name is an error, before any test starts: a variable that switches tests off fails quietly, and a
+// part whose name is mistyped must not be green.
+const PART = process.env.BIRD_SIDE_PART
+const SHARE = PART?.match(/^faults-([1-9]\d*)-of-([1-9]\d*)$/)?.slice(1).map(Number)
+const PART_KIND = PART === undefined ? null : PART === 'others' ? 'others' : SHARE && SHARE[0] <= SHARE[1] ? 'faults' : undefined
+if (PART_KIND === undefined)
+  throw new Error(`${import.meta.url.split('/').slice(-2).join('/')} was given the part "${PART}", and the parts it knows are "others" and "faults-k-of-n" with 1 <= k <= n, as the matrix of the job bird-pages names them: a part of another name would run no script and be green`)
+/** True, with the test skipped in words that say who runs it, in a part of another kind than the test's. */
+const leftTo = (t, kind) => {
+  if (!PART_KIND || PART_KIND === kind) return false
+  t.skip(`run by ${kind === 'faults' ? 'the parts faults-k-of-n' : `the part ${kind}`} of the job bird-pages`)
+  return true
+}
+/** In a part, one line for the job's log on what a test ran: a script's own output is not printed where its test passes. */
+const ran = (t, script, done, line) => {
+  if (PART_KIND) t.diagnostic(`part ${PART}: ${HERE}/${script} ran and said: ${done.stdout.split('\n').filter(said => line.test(said)).join(' | ')}`)
+}
 const run = (script, args = []) => spawnSync(python, ['-I', '-B', `${HERE}/${script}`, ...args], {
   cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' },
 })
 const files = folder => fs.readdirSync(new URL('../' + folder, import.meta.url), { recursive: true, withFileTypes: true })
   .filter(entry => entry.isFile()).map(entry => `${entry.parentPath ?? entry.path}/${entry.name}`.slice(root.length))
 
-test('the bird pages hold to their record', needsPython, () => {
+test('the bird pages hold to their record', needsPython, t => {
+  if (leftTo(t, 'others')) return
   const done = run('check.py')
   assert.equal(done.status, 0, done.stdout + done.stderr)
   // The build's own tests of the map ran, each of them: a line that says "did not run" or a missing
@@ -69,10 +93,13 @@ test('the bird pages hold to their record', needsPython, () => {
   assert.equal(inABrowser.length, 3)
   for (const [, name, why] of inABrowser)
     assert.match(why, /scripts\/bird-side\/site-maps\.py, e2e\/bird-side\.spec\.ts/, name)
+  ran(t, 'check.py', done, /^check: \d+ birds; /)
 })
 
-test('every planted fault is named by the check', needsPython, () => {
-  const done = run('test_check.py')
+test('every planted fault is named by the check', needsPython, t => {
+  if (leftTo(t, 'faults')) return
+  // A part plants its share of the script's list: every n-th fault from the k-th, in the list's order.
+  const done = run('test_check.py', SHARE ? ['--part', SHARE.join('/')] : [])
   assert.equal(done.status, 0, done.stdout + done.stderr)
   assert.doesNotMatch(done.stdout, /^NOT (FOUND|PLANTED)/m)
   const found = done.stdout.split('\n').filter(line => line.startsWith('found '))
@@ -129,22 +156,38 @@ test('every planted fault is named by the check', needsPython, () => {
   } else {
     assert.match(done.stdout, /^test_check: the build of this repository has no module of an open data set \(build\/dataset\): the \d+ faults of a line that rests on one are NOT planted/m)
   }
+  // A share has a part of the list, so what the list must go on planting is asked of the whole list, as the
+  // script names it without planting anything (--list).
+  const list = SHARE && run('test_check.py', ['--list'])
+  const listed = list && list.stdout.split('\n').filter(Boolean)
+  if (list) assert.equal(list.status, 0, list.stdout + list.stderr)
   for (const [kind, line] of Object.entries(kinds))
-    assert.ok(found.some(f => line.test(f)), `no planted fault was found for: ${kind}`)
+    assert.ok((listed ?? found).some(f => line.test(f)), `no planted fault was found for: ${kind}`)
+  // And the faults this run found are the share's faults of that list, each by its words, in the list's
+  // order, none missing and none more: the shares of the workflow's job are every share of one number
+  // (test/ci-bird-pages-parts.test.mjs), so every fault of the list is planted and found in one of them.
+  if (SHARE) {
+    const [share, total] = SHARE
+    const mine = listed.filter((_, i) => i % total === share - 1)
+    assert.deepEqual(found.map(line => line.replace(/^found {8}(.*) \([^()\s]+\)$/, '$1')), mine.map(line => line.replace(/ {2}\[[^\][]*\]$/, '')))
+    assert.match(done.stdout, new RegExp(`^test_check: share ${share} of ${total}: ${mine.length} of the list’s ${listed.length} faults\\b`, 'm'))
+  }
   assert.match(done.stdout, new RegExp(`^test_check: ${found.length} faults planted, ${found.length} found$`, 'm'))
   // A fault that changes one statement, one text or one file is found only by a finding that names that
   // place: most faults are of that kind, and the test tried its own measure, a fault at one statement
-  // asked for at another.
+  // asked for at another. A share must have its part of the 35, rounded up.
   const [, placed] = done.stdout.match(/^test_check: (\d+) of them are known by their place too/m)
-  assert.ok(Number(placed) >= 35 && Number(placed) <= found.length, placed)
+  assert.ok(Number(placed) >= (SHARE ? Math.ceil(35 * found.length / listed.length) : 35) && Number(placed) <= found.length, placed)
   assert.match(done.stdout, /^test_check: a finding of the right kind at another place does not count \(tried: .+ at the statement \S+, asked for at \S+\)$/m)
+  ran(t, 'test_check.py', done, /^test_check: (share \d+ of \d+: |\d+ faults planted, )/)
 })
 
 // take-in.py is the one way a page comes into the repository, and it is run by hand, on a hand-over
 // that is never in a repository. So that a change to it, or to the pieces it cuts a page into, is not
 // first noticed on the day a newer hand-over comes, the test makes a hand-over of the repository's
 // own pages in a folder of temporary files and runs the tool on it with `--check`, which writes nothing.
-test('the way in takes a hand-over of the repository’s own pages as it is, and says what a changed one changes', needsPython, () => {
+test('the way in takes a hand-over of the repository’s own pages as it is, and says what a changed one changes', needsPython, t => {
+  if (leftTo(t, 'others')) return
   const done = run('test_take_in.py')
   assert.equal(done.status, 0, done.stdout + done.stderr)
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
@@ -157,6 +200,7 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
     /a picture of a book’s page among the records of the scans/, /a folder of pinned sources at the top/, /a page that the record does not name/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
+  ran(t, 'test_take_in.py', done, /^test_take_in: \d+ cases, /)
 })
 
 // site-maps.py hands the build's measure of a map's pixels the pictures a browser test took. What is
@@ -165,7 +209,8 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
 // it from bands of each ring's edges, in a fraction of the time. An answer that differed from the build's
 // would make the measure one of other edges: test_site_maps.py holds the two to each other, on rings
 // made up for it, on the base's own, and on the edges the build's function finds with either.
-test('the measure of a map’s pixels is told which paths hold a point as the build’s own tool tells it', needsPython, () => {
+test('the measure of a map’s pixels is told which paths hold a point as the build’s own tool tells it', needsPython, t => {
+  if (leftTo(t, 'others')) return
   const done = run('test_site_maps.py')
   assert.equal(done.status, 0, done.stdout + done.stderr)
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
@@ -178,6 +223,7 @@ test('the measure of a map’s pixels is told which paths hold a point as the bu
     /the edges of a page’s areas, .+ are the same lists either way/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_site_maps: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
+  ran(t, 'test_site_maps.py', done, /^test_site_maps: \d+ cases, /)
 })
 
 // Nothing of a pinned source is in the repository: not an article of Wikipedia, not an item of
@@ -658,7 +704,8 @@ test('the part’s headings take the site’s second face after the part’s own
 // A browser test that needs the page a bird was handed over as asks the check for it (--pages). A page holds the
 // lands of its map, so the pages of every bird together are as many megabytes as there are birds: a test is handed
 // the pages it names, and the browser tests name them.
-test('the check writes the passed pages that are asked for, each by its SHA-256, and none for a bird without a page', needsPython, () => {
+test('the check writes the passed pages that are asked for, each by its SHA-256, and none for a bird without a page', needsPython, t => {
+  if (leftTo(t, 'others')) return
   const manifest = JSON.parse(read(`${HERE}/taken-in.json`))
   const [first, last] = [manifest.birds[0], manifest.birds.at(-1)]
   const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'bird-side-pages-'))
@@ -674,6 +721,7 @@ test('the check writes the passed pages that are asked for, each by its SHA-256,
     assert.equal(none.status, 2, none.stdout + none.stderr)
     assert.match(none.stdout, /no-such-bird/)
     assert.equal(fs.readdirSync(folder).length, 2, 'a bird without a page writes nothing')
+    ran(t, 'check.py --pages', two, /^check: wrote /)
   } finally {
     fs.rmSync(folder, { recursive: true, force: true })
   }
