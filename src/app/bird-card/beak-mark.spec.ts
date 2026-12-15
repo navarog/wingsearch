@@ -9,7 +9,7 @@ import { IconizePipe } from '../iconize.pipe'
 import * as appActions from '../store/app.actions'
 import { AppState, BirdCard, SearchQuery, beakFilterOn, isBirdCard, isBonusCard, isHummingbirdCard } from '../store/app.interfaces'
 import { appReducer, initialState } from '../store/app.reducer'
-import { PLATES, ROBBIE, SILHOUETTES, showsPlate } from '../store/asset-packs'
+import { PLATES, ROBBIE, SILHOUETTES, hasRobbieDrawing, showsPlate } from '../store/asset-packs'
 import { selectCard } from '../store/router'
 import { defaultQuery } from '../store/view-address'
 import { TranslatePipe } from '../translate.pipe'
@@ -35,6 +35,11 @@ const ICONS: Record<string, string[]> = {
 }
 const birds = initialState.birdCards.filter(isBirdCard)
 const hummingbirds = initialState.birdCards.filter(isHummingbirdCard)
+// A card without a plate is one the spec makes: a card of the data that has none today can get a
+// plate tomorrow. Each is a whole row of the card data, the bird's of a bird that faces left, under
+// an id and a name that no card has, so no pack lists it.
+const BARE_BIRD: BirdCard = { ...birds.find(bird => bird['Beak direction'] === 'L'), id: 900001, 'Common name': 'A bird that no pack has' }
+const BARE_HUMMINGBIRD: BirdCard = { ...hummingbirds[0], id: 900002, 'Common name': 'A hummingbird that no pack has' }
 const marks = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('.beak'))
 const icons = (el: HTMLElement) => Array.from(el.querySelectorAll('.beak img')).map(img => img.getAttribute('alt'))
 /** The reducer's state after a search with the form's query changed by `change`. */
@@ -108,10 +113,27 @@ describe('a card\'s beak mark', () => {
       fixture.detectChanges()
       return fixture
     }
-    // A bird that has a plate and one that has none, found by what the pack's list says of them.
+    // A bird that has a plate, found by what the pack's list says of it, and the spec's own bird, which has none.
     const withPlate = birds.find(bird => showsPlate(PLATES, bird.id) && bird['Beak direction'] === 'R')
-    const withoutPlate = birds.find(bird => !showsPlate(PLATES, bird.id) && bird['Beak direction'] === 'L')
+    const withoutPlate = BARE_BIRD
     const DISPLAYS = [PLATES, SILHOUETTES, ROBBIE]
+
+    it('takes its cards for what they are: a bird and a hummingbird of the data that have a plate, '
+      + 'and one of each of its own that has none', () => {
+      const plated = hummingbirds.find(bird => showsPlate(PLATES, bird.id))
+      const cards = [withPlate, plated, BARE_BIRD, BARE_HUMMINGBIRD]
+
+      expect(cards.map(card => String(card.CardType))).toEqual(['Bird', 'Hummingbird', 'Bird', 'Hummingbird'])
+      expect(cards.map(card => showsPlate(PLATES, card.id))).toEqual([true, true, false, false])
+      expect([withPlate, BARE_BIRD].map(bird => bird['Beak direction'] as string)).toEqual(['R', 'L'])
+      // The two the spec makes are no cards of the data, of any kind, and Robbie has drawn neither.
+      const taken = [...initialState.birdCards, ...initialState.bonusCards].map(card => card.id)
+      for (const made of [BARE_BIRD, BARE_HUMMINGBIRD]) {
+        expect(taken).not.toContain(made.id)
+        expect(hasRobbieDrawing(made.id)).toBe(false)
+      }
+      expect(BARE_BIRD.id).not.toBe(BARE_HUMMINGBIRD.id)
+    })
 
     it('draws no mark on a card that is not told to, whatever the card is painted with', () => {
       for (const display of DISPLAYS)
@@ -223,8 +245,9 @@ describe('a card\'s beak mark', () => {
     })
 
     describe('of a hummingbird', () => {
+      // The first hummingbird of the data that has a plate, and the spec's own, which has none.
       const plated = hummingbirds.find(bird => showsPlate(PLATES, bird.id))
-      const bare = hummingbirds.find(bird => !showsPlate(PLATES, bird.id))
+      const bare = BARE_HUMMINGBIRD
 
       it('is not drawn on a card that is not told to, with a plate or a silhouette', () => {
         for (const display of [PLATES, SILHOUETTES])
@@ -237,7 +260,7 @@ describe('a card\'s beak mark', () => {
         for (const display of [PLATES, SILHOUETTES]) {
           const fixture = draw(HummingbirdCardComponent, hummingbirds[0], display, true)
           const el: HTMLElement = fixture.nativeElement
-          const drawnWrongly = hummingbirds.filter(bird => {
+          const drawnWrongly = [...hummingbirds, bare].filter(bird => {
             fixture.componentRef.setInput('card', bird)
             fixture.detectChanges()
             return marks(el).length !== 1 || JSON.stringify(icons(el)) !== JSON.stringify(ICONS[bird['Beak direction']])
@@ -246,9 +269,9 @@ describe('a card\'s beak mark', () => {
           expect(drawnWrongly.map(bird => `${bird['Common name']} (${bird['Beak direction']})`)).withContext(display).toEqual([])
           expect(marks(el)[0].getAttribute('title')).toBe('Beak direction')
         }
-        // The pack has a hummingbird with a plate and one without, so both kinds of card were drawn.
+        // The pack has a hummingbird with a plate, and the spec's own has none, so both kinds of card were drawn.
         expect(plated).toBeDefined()
-        expect(bare).toBeDefined()
+        expect(showsPlate(PLATES, bare.id)).toBe(false)
       })
     })
   })
