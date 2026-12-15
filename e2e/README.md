@@ -3145,10 +3145,13 @@ of the pack the page must ask for the credits,
 the boxes and that one picture,
 and the list behind it must paint no card with a plate and ask for nothing more.
 Nothing may be kept for a visitor who comes for the first time, a stored choice of the silhouettes or of Robbie's birds must still be stored, and a stored pack that is gone must be taken away.
-The page of Abbott's Booby and of a hummingbird card without a plate must have no plate,
+The page of Abbott's Booby,
+and of the first hummingbird card without a plate where the card data has one,
+must have no plate,
 one column in its container "Bird" at 1280px,
 and no request to the pack for that page,
 for a visitor who chose nothing and for one who chose the silhouettes.
+Where every hummingbird card has a plate, the test goes over Abbott's Booby alone and says in its output that it left the hummingbird out.
 With the file of credits answered with a 404 the Greater Roadrunner's page must be the page of a bird without a plate,
 with no picture of the pack asked for by a visitor who chose the silhouettes and no larger picture by one who chose nothing,
 and the next page must ask for the file again and show its plate.
