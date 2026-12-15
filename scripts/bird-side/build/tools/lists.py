@@ -9,6 +9,9 @@ tools/sources.json, tools/works.json, tools/in/site-cards.json, tools/in/figures
 figures/figures-made.json, page/pictures-read.json. What a later bird brings lies beside them:
 
     tools/in/scans/<volume>/<leaf>.json        a page picture among the sources (tools/scan.py add): one file a leaf.
+                                               Where the account on the leaf is signed by another hand than the
+                                               work's writer, the record may say so (`account_signed_by`, `signature`:
+                                               signed_leaves below).
                                                It joins the volume's `scans` and the list of the sources' files.
     tools/in/cards/<Scientific name>.json      the bird's card as the site's data has it (tools/batch_card.py)
     tools/in/figures/<figure id>.json          a figure's box on its page and who made it (set by eye, by a writer)
@@ -99,6 +102,40 @@ def scan_files(root=ROOT):
                 if rec.get('volume') != volume or str(rec.get('leaf')) != name:
                     raise ListError('%s: the file does not name its own volume and leaf' % os.path.relpath(path, root))
                 out.append((volume, int(name), rec, path))
+    return out
+
+
+SIGNED_BY, SIGNATURE = 'account_signed_by', 'signature'
+
+
+@_memo
+def signed_leaves(root=ROOT):
+    """{(volume, leaf): the id of the person who signed the account that stands on the leaf}, for every added page picture
+    whose record says so: `account_signed_by`, the id of a person of the build's people, and `signature`, the words
+    that say where on the leaf the signature was read and what it reads. An account within a work may be signed by
+    another hand than the work's writer: every credit of a passage of such a leaf names the signer beside the writer
+    (page/make.py), and the ground of its words asks for the signer's year of death as it asks for the writer's
+    (tools/grounds.py). A signer who is not among the build's people, or for whom no year of death is on record, is
+    refused here, and so is a record that does not say where the signature was read. A leaf whose record has neither
+    field is credited as before. The people are read where a record names a signer and not before: a copy that keeps
+    no list of people (the site's repository keeps none) makes the pages that cite no signed account as it did."""
+    people, out = None, {}
+    for volume, leaf, rec, path in scan_files(root):
+        if SIGNED_BY not in rec and SIGNATURE not in rec:
+            continue
+        if people is None:
+            people = people_doc(root)['people']
+        rel, pid = os.path.relpath(path, root), rec.get(SIGNED_BY)
+        if not isinstance(pid, str) or pid not in people:
+            raise ListError('%s: the account on this leaf is said to be signed by “%s”, and the build’s people (tools/in/people.json, tools/in/people/) '
+                            'have no such person: a signer is named by the id of a person whose year of death is on record' % (rel, pid))
+        if not isinstance(people[pid].get('died'), int):
+            raise ListError('%s: the account on this leaf is said to be signed by %s (“%s”), and no year of death is on record for that person: '
+                            'the ground of the account’s words cannot be shown, and no page credits it' % (rel, people[pid].get('name', pid), pid))
+        if not isinstance(rec.get(SIGNATURE), str) or not rec[SIGNATURE].strip():
+            raise ListError('%s: the record names who signed the account on this leaf (“%s”) and does not say where the signature was read (“%s”)'
+                            % (rel, SIGNED_BY, SIGNATURE))
+        out[(volume, leaf)] = pid
     return out
 
 

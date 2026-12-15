@@ -2908,6 +2908,8 @@ the cards of the list's first page that show a plate (no beak filter is on in th
 the page's plate,
 the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
+as many links to a licence's text as the build's file of credits gives the list,
+one for every credit with a licence and one more for every such credit whose picture is offered under another version than its scan's,
 its first link to a licence's text and Close,
 and the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit.
 The cards are walked with the filters as a visit begins: closed where they would stand in the list's place, and left open beside the list.
@@ -5353,7 +5355,7 @@ On every bird's page,
 at both sizes,
 every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
-the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight or seven, two four),
+the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight, seven or six, two four),
 in their order,
 with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
@@ -6463,6 +6465,7 @@ The list of 13 Dec 2026, with 655 birds, is about a fiftieth longer again, nearl
 With 665 birds, on the same day, it is less than a hundredth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 684 birds, on 14 Dec 2026, it is about a sixty-fifth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 689 birds, on the same day, it is less than a four-hundredth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 692 birds, on the same day, it is less than an eight-hundredth longer again, all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

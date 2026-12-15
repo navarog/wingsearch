@@ -1,0 +1,26 @@
+{
+ "bird": "Lyncornis macrotis",
+ "files": {
+  "sections/wikipedia/Great_eared_nightjar.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_eared_nightjar",
+   "fetched": "2026-12-06T17:02:21Z",
+   "bytes": 144415,
+   "sha256": "ee92cc619a8fa5ea945ddf80a4633da24adbf55b9a4f60d8d1a3eab68d17396e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1263584.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1263584.json",
+   "fetched": "2026-12-05T05:46:37Z",
+   "bytes": 122074,
+   "sha256": "057b7f9fe88593dee64eda44348633fb63e30b9c6edf023a8ac4f16510026ae8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1263584.html": {
+   "url": "https://www.wikidata.org/wiki/Q1263584",
+   "fetched": "2026-12-06T17:02:31Z",
+   "bytes": 428588,
+   "sha256": "7d901f8fe03ea724982fd93988e3fdfd3f50204bc82db6926eca55674ab6704f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -99,8 +99,19 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.',
     'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.',
     'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.',
-    'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.'],
-    'the thirteen sentences of a credit\'s notes, one of them the second wording of a kind');
+    'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.',
+    'No signature and no maker\'s line was found on the picture, so the credit names the {role} its page gives.',
+    'No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.',
+    'The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.',
+    'The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.',
+    'The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.',
+    'The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.',
+    'The plate letters no name of a bird. Its page names the bird {name}, and Wikispecies, which volunteers write, gives that name and this card\'s scientific name for one species.',
+    'The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.',
+    'The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, {name}, is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.',
+    'The print letters "{line}" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.',
+    'The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.'],
+    'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

@@ -12,8 +12,10 @@
 
 Lines (read from the pages; no browser):
   - a page holds one map, and it is, byte for byte, what map_rule.render makes today of the list of its own bird
-    (the list that bears the scientific name the page gives its bird); two birds may have the same map, and a page
-    with the map of another bird's list is named; every list has its page, and no two pages name one bird;
+    (the list that bears the scientific name the page gives its bird); two birds may have the same map: a page
+    whose map the list of another bird makes too is counted and printed, with that bird, and is no fault; a page
+    with the map of another bird's list and not of its own is named; every list has its page, and no two pages
+    name one bird;
   - the base inside a page is base.svg's, byte for byte;
   - the only paths of a page's map that a stroke can reach are the coast's: by no rule of any style sheet in
     the page, the map's own or the page's, and by no attribute;
@@ -75,6 +77,16 @@ def pages():
     return _pages
 
 
+def the_same_map(lists):
+    """The lists that make one map: {a bird: the other birds whose lists make the same map as its own}. The id of a map
+    is written into it and scopes its rules, and nothing else of a map comes from the id: two lists make one map for a
+    page when they make one map under any id."""
+    made = {}
+    for name, bm in lists.items():
+        made.setdefault(map_rule.render(bm, 'map-x'), []).append(name)
+    return {name: sorted(n for n in names if n != name) for names in made.values() if len(names) > 1 for name in names}
+
+
 def _fail(self, bad, words):
     if bad:
         self.fail('%d times: %s. %s' % (len(bad), words, ' | '.join(bad[:8])))
@@ -96,7 +108,7 @@ class Lines(unittest.TestCase):
             if n.endswith('.json'):
                 with open(os.path.join(LISTS, n), encoding='utf-8') as f:
                     lists[n[:-5]] = json.load(f)
-        bad, used = [], {}
+        bad, used, same, twins = [], {}, [], the_same_map(lists)
         for slug, page in pages().items():
             # held against the list of the page's own bird, and no other: two birds may live in the same lands
             bird = page['bird']
@@ -108,6 +120,9 @@ class Lines(unittest.TestCase):
                 others = [n for n, bm in lists.items() if n != bird and map_rule.render(bm, page['uid']) == page['svg']]
                 bad.append('%s: the map in the page is not what the rule makes of the list of its own bird, %s%s' % (
                     slug, bird, ('; it is the map of the list of %s' % ', '.join(others)) if others else ''))
+            elif twins.get(bird):
+                # the page's map is its own bird's, and the list of another bird makes the same map: counted and printed, no fault
+                same.append('%s (%s; the list of %s makes the same map)' % (slug, bird, ', '.join(twins[bird])))
             if bird is not None:
                 used.setdefault(bird, []).append(slug)
             if page['uid'] != 'map-' + slug:
@@ -115,6 +130,8 @@ class Lines(unittest.TestCase):
         if not os.environ.get('PAGE_MAPS_ONLY'):
             bad += ['the list %s has no page' % n for n in lists if n not in used]
         bad += ['%d pages name the bird %s: %s' % (len(s), n, ', '.join(s)) for n, s in used.items() if len(s) > 1]
+        sys.stderr.write('pages whose map the list of another bird makes too, each held against the list of its own bird, and no fault: %d%s\n' % (
+            len(same), (': ' + ' | '.join(sorted(same))) if same else ''))
         self.none(bad, 'a page whose map is not made by the rule from its list')
 
     def test_only_the_coast_can_get_a_stroke(self):

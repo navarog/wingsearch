@@ -1,0 +1,728 @@
+{
+ "bird": "Lyncornis macrotis",
+ "slug": "great-eared-nightjar",
+ "name": "Great Eared Nightjar",
+ "sources": {
+  "wikipedia": "Great_eared_nightjar",
+  "wikidata": "Q1263584"
+ },
+ "why": [
+  "The lead is the ear-tufts: they are in the bird’s English name and in its scientific name, Wikipedia’s opening names them, the 1909 manual of Philippine birds tells the genus by them, and the one picture a book of the bird’s own gives is a head.",
+  "The article is short, so the two old books carry much of the page, and they are kept apart: the 1909 manual speaks of the bird in the Philippines (and, where the page says so, of nightjars as a group); the 1895 book of British India speaks of the form it calls Lyncornis cerviniceps, and every line from it says so. Only 18 of Wikipedia’s own words may be shown: they go to the length, the clutch and the lands of the map; the weights and the gape of the beak are said in lines."
+ ],
+ "hero": {
+  "figure": "blanford1895-leaf203",
+  "alt": "A stark black-and-white drawing of a bird’s head, seen from the side and facing right. It shows a large dark eye with a small white spot, a small bill, a pale speckled top of the head that ends at the back in a few long feathers, and dark feathers below the eye marked with fine curved bars.",
+  "credit": "From Blanford, 1895, p. 192, in the middle of the page. No maker’s name was read on the picture.",
+  "note": "On its page the picture stands under the heading “1096. Lyncornis cerviniceps. The Great Eared Nightjar.”"
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long ear-tufts",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a very large nightjar with long ear-tufts. Often the tufts lie down.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Its species name, macrotis, comes from Ancient Greek and means “long-eared”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1909 book of Philippine birds says of the bird’s genus that it has a conspicuous ear-tuft on each side of the head.",
+      "on": [
+       "tufts"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The 1909 book describes the adult: a light chocolate-brown head, very finely marked with gray and buff, with a number of large black spots on the ear-tufts and along the middle of the head, and a rusty collar on the neck that joins the white spot on each side of the throat. Male and female look alike.",
+      "on": [
+       "head",
+       "collar"
+      ]
+     },
+     "more": {
+      "id": "lead4",
+      "say": "Not every bird is coloured alike, the book adds: the crown is often largely rufous (a reddish colour), or it may be ochraceous (ochre-coloured), and other parts of the plumage vary too.",
+      "on": [
+       "varies"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead5",
+      "say": "An 1895 book on the birds of British India gives the name Great Eared Nightjar to the form it calls Lyncornis cerviniceps.",
+      "on": [
+       "H:b"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31–41",
+        "unit": "cm",
+        "as": "31 to 41 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book, of the form cerviniceps, naming no unit:",
+        "stat": {
+         "id": "len-b",
+         "quote": "b_size",
+         "from": "Length about 16",
+         "to": "Length about 16"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "A male from Mindoro, in a 1909 book",
+        "stat": {
+         "id": "mlen",
+         "number": "mlen"
+        }
+       },
+       {
+        "label": "A female from Luzon, in the same book",
+        "other": true,
+        "stat": {
+         "id": "flen",
+         "number": "flen"
+        }
+       },
+       {
+        "label": "The wing of that male",
+        "stat": {
+         "id": "mwing",
+         "number": "mwing"
+        }
+       }
+      ],
+      "note": "Both lengths of the 1909 book lie inside the span that Wikipedia gives."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Measured by length, no species of its family is larger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "On average a male weighs 131 g and a female 151 g. That makes it the second heaviest of its family; only the nacunda nighthawk is heavier.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is mottled, streaked and striped in grey-brown. The throat has a white band. The long wings and the tail are barred, with no white on them.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1895 book says of the form cerviniceps that it is rich brown above, with a beautifully mottled surface.",
+      "on": [
+       "b_look"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural home is forest: subtropical forest, or moist tropical forest of the lowlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1895 book on the birds of British India finds the form cerviniceps in evergreen forests near hills.",
+      "on": [
+       "b_dist"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "b_fly",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1895 book’s word for the food of the form cerviniceps."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1895 book says the form cerviniceps flies at a considerable height at first, then nearer the ground, and catches the insects it feeds on.",
+      "on": [
+       "b_fly"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A 1909 book of Philippine birds says of the nightjars as a group that they feed largely on moths and large beetles.",
+      "on": [
+       "dusk"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "single egg",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests on the ground, and a scrape is its nest.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "In leaf litter, the chick’s camouflage hides it well.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1895 book describes a single egg of the form cerviniceps, found on 10 January: a long cylindrical oval, cream-coloured, with irregular blotches of pale lilac-grey.",
+      "on": [
+       "b_egg"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It was laid on the ground in a slight hollow, the book says, without any nest.",
+      "on": [
+       "b_laid"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "A 1909 book of Philippine birds says of the nightjars as a group that the two mottled eggs are laid on the bare ground.",
+      "on": [
+       "eggs"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "As other nightjars are, it is nocturnal: it is active at dusk and by night.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1909 book of Philippine birds says the nightjars as a group are birds of twilight in their habits, and probably of the night.",
+      "on": [
+       "dusk"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1895 book says, after Blyth and Davison, that the form cerviniceps appears soon after sundown.",
+      "on": [
+       "b_dusk"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is distinctive. Part of it is a sharp note, then a pause, then a sound of two syllables.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1895 book describes the note of the form cerviniceps as a characteristic whistle, full and clear and of three syllables, uttered in flight or from a perch.",
+      "on": [
+       "b_note"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "b_dist",
+       "from": "Throughout Burma",
+       "to": "Throughout Burma"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "b_dist",
+       "from": "extending south into the northern part of the Malay Peninsula",
+       "to": "extending south into the northern part of the Malay Peninsula"
+      },
+      "why": "a direction and a peninsula; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "b_north",
+       "from": "north to Manipur, Upper Assam, and Cachar",
+       "to": "north to Manipur, Upper Assam, and Cachar"
+      },
+      "why": "a limit (“north to”): the book says how far north the form reaches"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "phil",
+       "from": "Basilan",
+       "to": "Mindoro (McGregor, Porter)"
+      },
+      "why": "four places named one after the other, each with names of people in brackets; no area of the map’s set has the name of any of the four"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Myanmar is filled whole for the 1895 book’s “Throughout Burma”, said of the form cerviniceps. No other land is filled for a book; “About this map” lists the places the two books name that are not drawn. The other lands are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "b_dist",
+     "b_north",
+     "phil"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IND",
+      "BGD",
+      "LKA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Sri Lanka",
+      "to": "India"
+     }
+    },
+    {
+     "area": "CN-region-southwest-china",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Southwest China"
+     }
+    },
+    {
+     "area": "VNM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Vietnam"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Thailand"
+     }
+    },
+    {
+     "area": [
+      "LAO",
+      "MYS",
+      "IDN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Indonesia",
+      "to": "Malaysia"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Philippines"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1895 (Myanmar) and from one sentence of Wikipedia’s (all the other lands, each whole). The Western Ghats, named in the second line below, are not drawn as a place of their own. India is filled whole, though the first line below speaks only of its southwest.",
+    "of": [
+     "map1",
+     "mapw4",
+     "mapw2",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Parts of Southeast Asia are its home, and so is the southwest of India.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Wikipedia’s article lists populations in India, Bangladesh, Myanmar, Southwest China, Thailand, Laos, Vietnam, Malaysia, Indonesia and the Philippines, and in Sri Lanka and the Western Ghats.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1909 book of Philippine birds lists it from Basilan, Luzon, Mindanao and Mindoro.",
+      "on": [
+       "phil"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1895 book finds the form cerviniceps throughout Burma, reaching south into the northern part of the Malay Peninsula and north to Manipur, Upper Assam and Cachar.",
+      "on": [
+       "b_dist",
+       "b_north"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1895 book says the form cerviniceps is common in August and September only, where its range reaches north to Manipur, Upper Assam and Cachar.",
+      "on": [
+       "b_north"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "They have beaks that are short and wide, Wikipedia’s article says, and that open to about 120 degrees.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1895 book reports that the form cerviniceps has been found roosting in caves in the daytime, by a Major Bingham.",
+      "on": [
+       "b_caves"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its genus name, Lyncornis, joins two Ancient Greek words: one for “lynx” and one for “bird”.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Nicholas Aylward Vigors, a zoologist from Ireland, formally described it in 1831. He worked from a sample that was collected near Manila, in the Philippines.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The name he coined for it was Caprimulgus macrotis.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Eurostopodus is the genus it used to be counted in.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 2010 a study of genes showed that it differs greatly from the other species of Eurostopodus. So it was moved, along with its close relative the Malaysian eared nightjar, into Lyncornis, a genus brought back into use.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1909 book of Philippine birds calls it the Philippine Eared Nightjar.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Wikipedia’s article counts five subspecies of the bird.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1909 book says the genus lacks rictal bristles and has no large white spot on the primaries.",
+   "on": [
+    "tufts"
+   ],
+   "why": "two terms a child of ten would need explained; that the wings show no white is said from Wikipedia"
+  },
+  {
+   "say": "The 1895 book’s other measures of the form cerviniceps: tail 8, wing 12, tarsus 0·75.",
+   "on": [
+    "b_size"
+   ],
+   "why": "the passage names no unit; the length alone is shown, as the book writes it, and the page says that no unit is named"
+  },
+  {
+   "say": "The 1909 book gives all its measurements in the metric system.",
+   "on": [
+    "unit"
+   ],
+   "why": "a note on the book, not on the bird; it is the ground of the millimetres behind the three figures of the ruler"
+  },
+  {
+   "say": "The 1895 book calls the ways of the form cerviniceps very similar to those of Caprimulgus.",
+   "on": [
+    "b_caves"
+   ],
+   "why": "the passage does not say what “those” are; the caves, the one thing it sets apart, are a fun fact"
+  },
+  {
+   "say": "Wikidata says “endemic to” of four protected areas of north-east India.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "four places cannot each be the only home of one bird, and the article and both books place it far beyond them; two of the four statements rest on a site this page links and never copies. Told in the doubts"
+  },
+  {
+   "say": "A male weighs 131 g on average and a female 151 g, as two figures on a ruler.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page may show 18 of Wikipedia’s own words; the weights are said in a line, and the words go to the length, the clutch and the map"
+  },
+  {
+   "say": "The beak’s gape of about 120 degrees, as a figure.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the article writes the sign for degrees, which the generator does not read as a unit; said in a line among the fun facts"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Great eared nightjar”, the revision of 24 August 2026: no sentence gives one. Wikidata, item Q1263584, as it stood on 27 November 2026: no wingspan. McGregor, 1909, pp. 342–343: the length of one wing only (“wing, 275”). Blanford, 1895, pp. 192–193: “wing 12”, without a unit; no spread of the wings is given."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Great eared nightjar”, the revision of 24 August 2026: no sentence speaks of either. Wikidata, item Q1263584, as it stood on 27 November 2026: the status alone. McGregor, 1909, pp. 342–343, and Blanford, 1895, pp. 192–193: nothing on either."
+  }
+ ],
+ "doubts": [
+  "Two books, two forms. McGregor’s manual of 1909 speaks of the card’s species in the Philippines under the name Philippine Eared Nightjar; three of its passages are said of nightjars as a group (the suborder) or of the genus, and the page says so in each line. Blanford’s book of 1895 heads its account “Lyncornis cerviniceps. The Great Eared Nightjar.”: the form of the mainland, which that book holds a species of its own. Every line from it names the form cerviniceps, and the box behind each “i” says so again.",
+  "The picture is Blanford’s figure of a head, from his account of cerviniceps; the note under it names the heading it stands under. The lettering under the figure in the book could not be read for certain on the scan and is not shown.",
+  "Blanford’s measures stand without a unit in the passage (“Length about 16; tail 8; wing 12; tarsus 0·75.”). The page shows the length as the book writes it, under Wikipedia’s figure, and says that no unit is named; it does not turn the figure into centimetres.",
+  "The length: Wikipedia gives 31 to 41 cm; McGregor’s male (348 mm) and female (368 mm) lie inside that span. The book’s figures are millimetres by its preface, which says all its measurements are metric.",
+  "The clutch: Wikipedia’s sentence gives one egg, and stands as the figure. Blanford tells of one egg found, which agrees. McGregor says of the suborder that “the two mottled eggs” are laid on bare ground: that is said of nightjars as a group and is shown as such, beside the one egg of this bird.",
+  "Wikipedia’s own words: the article has 377 words, so the page may show 18. They are spent on the length (4), the clutch (2) and the names of ten lands in the map’s legend (12). The two weights and the gape of the beak are said in lines of the page’s own; a ruler of male and female weight was given up for the map.",
+  "The map, Wikipedia’s lands: one sentence lists the lands; ten are filled for it, more than the six a guide advises, because a choice among the countries of one list would be arbitrary and would leave holes between filled lands. Myanmar, which the sentence names too, is already filled for Blanford’s “Throughout Burma”.",
+  "The map, the order of its places: the sentence lists its lands by the alphabet. The legend lays them by region instead: India, Bangladesh and Sri Lanka; then the southwest of China; then Vietnam, Thailand and Laos; then Malaysia, Indonesia and the Philippines. No row of the legend, and no list of the map’s areas, runs for five words as the sentence does.",
+  "The map, Sri Lanka: filled. The sentence names the island among the places that have populations, with no hedge, and the second line under the map names it too. An earlier form of this page left it plain, because the sentence joins it to the Western Ghats with an “and” and because the article’s opening names only southwest India for South Asia; neither is a ground against a land that the sentence names outright. The Western Ghats are no area of the map’s set and are not drawn as a place of their own; the line under the map says so.",
+  "The map, India: filled whole for the sentence that names India outright in its list, though the article’s opening speaks of southwest India and Blanford of Manipur, Upper Assam and Cachar. The map’s set also has India’s main part as an area of its own; the page keeps the whole land, as its line under the map says, and whether a land named whole in the body and by a part in the opening should rather be drawn smaller, or left plain, is open. Southwest China is an area of the map’s set under that very name and is filled whole.",
+  "The map, two regions: the sentence that lists the lands names Southeast Asia and South Asia before its list, and the opening speaks of parts of Southeast Asia. The set has both regions; the map fills the lands of the list and neither region whole.",
+  "The map, the books: McGregor names four islands of the Philippines; the map’s set has no area for an island of that country, so none is filled for the book, and the Philippines are filled for Wikipedia’s sentence. Blanford’s “north to Manipur, Upper Assam, and Cachar” is a limit and is not filled, though the set has Manipur and Assam; both lie in India, which is filled for Wikipedia. Blanford’s “the northern part of the Malay Peninsula” is reached by a direction (“extending south into”) and is a part of a peninsula; it is not drawn for the book, and Malaysia is filled for Wikipedia’s sentence either way.",
+  "Blanford’s “where this bird is common in August and September only” follows the three names Manipur, Upper Assam and Cachar; whether “where” means all three or the last is not plain. The page’s line keeps the book’s order and its “where”.",
+  "Conservation is thin: the article says nothing of threats or numbers (a note in the sources says so). The second tile is Blanford’s word on how common the form was, and when.",
+  "Wikidata’s item says “endemic to” of four places (Namdapha National Park, Ghosu Bird Sanctuary, Dehing Patkai National Park, Garbhanga Reserve Forest). They cannot each be the bird’s only home, and every other source places the bird far beyond them; two of the statements cite eBird, which this site links and never copies. None is shown.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same status.",
+  "“Recumbent”, the article’s word for the ear-tufts, is said as “lie down”.",
+  "The call: the article writes the call out in letters. The page writes no sound out; its line says in plain words what the call is like (a sharp note, a pause, a sound of two syllables).",
+  "The card prints a wingspan of 71 cm; no source read gives a wingspan, and the page shows none (a note in the sources).",
+  "Length of the page: the article has 21 sentences; much of the page is the two books’.",
+  "The article’s sentence on the pointed wings, the long tail and the beak that opens to about 120 degrees begins with “They”. A second reader doubted whether it speaks of this bird or of nightjars in general. The fun fact on the beak keeps the article’s “they”; the pointed wings and the long tail are left out of the line on the plumage.",
+  "Southwest China stood in one row of the legend with three countries; a second reader doubted whether the area fills more of China than the words carry. It is the region of that name in the map’s set (not the whole country) and now stands in a row of its own."
+ ],
+ "status_read": []
+}

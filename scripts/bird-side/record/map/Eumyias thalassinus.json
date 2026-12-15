@@ -1,0 +1,29 @@
+{
+ "bird": "Eumyias thalassinus",
+ "fills": [
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "in collections from other parts of India",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INL",
+   "kind": "lives",
+   "words": "in collections from other parts of India",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "found in the Dukhun",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "in the range of the Himalaya mountains",
+   "why": "a range of mountains, which the map does not fill",
+   "fact": "nd2"
+  }
+ ]
+}

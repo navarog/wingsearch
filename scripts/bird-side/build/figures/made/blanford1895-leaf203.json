@@ -1,0 +1,51 @@
+{
+ "id": "blanford1895-leaf203",
+ "volume": "blanford1895",
+ "leaf": 203,
+ "page": "",
+ "page_from": "the scan data",
+ "source": "TheFaunaOfBritishIndiaBirdsVolIII/n203_w1200.jpg",
+ "source_sha256": "b20f67823cbb94af88c61169bad639fda67bf7d0356766906f0e913a00ad9f99",
+ "source_size": [
+  2547,
+  4463
+ ],
+ "box_set_by_eye": [
+  176,
+  2022,
+  2374,
+  2745
+ ],
+ "cut": [
+  562,
+  2062,
+  1933,
+  2745
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "blanford1895-leaf203.webp",
+ "size": [
+  640,
+  319
+ ],
+ "bytes": 33974,
+ "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up",
+ "lettering": "none read",
+ "ground": {
+  "holds": true,
+  "says": "published in London in 1895; the maker is not named (not named in the book; no name was read on the cut)",
+  "makers": [],
+  "published": 1895
+ }
+}

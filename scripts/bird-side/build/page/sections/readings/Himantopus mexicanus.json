@@ -1,0 +1,896 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "This shorebird has legs that are long and pink. Its bill is black, long and thin.",
+   "key_sha256": "e4c2a94bef483f594d51187afe2a72adce9989d65f5692190a80d201d364787b",
+   "note": "Matches \"They have long […]\" and \"a locally abundant shorebird\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A 1903 book also calls the bird “Long-shanks”. It describes the legs, and the eyes, as carmine.",
+   "key_sha256": "3fdbc840a6a3ea6d4f59ef1c4e48fbb82518738afada88f2ba576c4a2535793c",
+   "note": "Coues 1903 lists \"Long-shanks\" among the names and gives \"eyes and legs carmine\"; leaving out \"latter drying yellowish\" is an omission, not an added claim.",
+   "rests_on": [
+    "H:s",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The black of its back goes on unbroken up the back of its neck, and makes a cap on its head.",
+   "key_sha256": "1d85c04676ba5692d3ba48a134314c67ef0692d7a9f91753b70b19bcd57bbbbd",
+   "note": "Matches \"A continuous area […]\" and \"it forms a […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Its underside is white. Its wings and its back are black.",
+   "key_sha256": "7494fd313f218790bfca26305f48cce809f2a950eb2b7257a03b928ced50f95c",
+   "note": "Matches \"They are white […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A 1903 book adds: in life the long black wings fold right over the white upper parts and the tail, so that the bird looks all black above.",
+   "key_sha256": "6229e08b47df4260498dfb6b48612c1e210d094713e6bc3c9eeb9750ebe2d08f",
+   "note": "A close paraphrase of Coues 1903: \"In life the long black wings fold entirely over the white upper parts and tail, so that the bird looks entirely black above.\"",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "cap",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "On the head the black ends just under the eyes. It leaves out the parts round the bill, and a little white spot over the eye.",
+   "key_sha256": "6d79e9cfd0d38eabec8d878d9be3b9c2232f12800aa415f16e5b852e8173fed0",
+   "note": "Matches \"from the top […]\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A male’s back and wings have a greenish gloss, above all in the breeding season. On a female the gloss is weaker or missing, and those parts have a brown tinge instead. In other ways the two look alike.",
+   "key_sha256": "43b2528b0de38f61fd68d886db7b0e8554ece169464df52eb9351d4409de56be",
+   "note": "Keeps the hedges \"particularly in the […]\" and \"less pronounced or […]\", and the brown tinge; \"Otherwise, the sexes […]\" is kept too.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "It is found in wetlands: at estuaries, at lakes and on salt ponds, among others. Wetlands that are flooded only for a season have it too.",
+   "key_sha256": "23cfe71b2b64c185e36a0b0a74ccef4439454309a63a7bd877a4368c2eb04fc1",
+   "note": "The source names estuarine, lacustrine, salt […], so \"among others\" covers the one left out; \"also found in […]\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "h-typ",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Typically found below: 1,600 m",
+   "key_sha256": "f7cf2c263b85f3c8c4c7082582c2d21138db5053754ea07fead18f96b4f96d43",
+   "note": "Matches \"typically found at […]\", with the hedge \"typically\" kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "h-max",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Highest found, Central America: 2,500 m",
+   "key_sha256": "9a277c0ca4d68b4fad001b1c90239770efadb2d8581467bd0f7a0c69357d4a8c",
+   "note": "Matches \"in Central America […]\"; the label \"Highest found\" fits \"found up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "In the United States it has used salt evaporation ponds significantly more since 1960. By now they may be its main winter habitat.",
+   "key_sha256": "1eefe8a47111acc86b7b7fcc1850aa886c1477933d62f53793072010dbf9328d",
+   "note": "The grounds say \"Use of salt […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "It finds its food by probing and gleaning, above all on mudflats and the shores of lakes, and in very shallow water close to shore as well.",
+   "key_sha256": "913dbe053993b737b4b2150ff80f0ded9b0f658e370d2effd2adc69ad0247a2b",
+   "note": "The grounds say \"forages by probing […]\". \"Above all\" renders \"primarily\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "It looks for a range of water animals without backbones: in the main crustaceans (shrimp, for one), with other arthropods and molluscs. It takes small fish and tadpoles too, and very rarely the seeds of plants.",
+   "key_sha256": "6ddfc594ba89e1b92291adc8bedfd73dc5e53cd4859886bc8ac29416b5756168",
+   "note": "The grounds say \"aquatic invertebrates – mainly […]\". The hedges \"mainly\" and \"very rarely\" are kept, and leaving out the worms and flies examples is no fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Its main food changes with what is to be had: inland birds usually eat mainly water insects and the larvae of these, coast birds mostly other water animals without backbones.",
+   "key_sha256": "f151fdec7954fa8e1b4e2fbe107634788bfa6794a6e90f6da446e13f0f7bbc7d",
+   "note": "The grounds say \"mainstay food varies […]\". All hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "d4305b5499b1747473a11e555e496450c2efc0b30379f34e94dc1bec1344d814",
+   "note": "The grounds say \"The clutch size […]\". \"Usually\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 22–26 days",
+   "key_sha256": "13cf1be68cd2b2027d58a581d29d977ef796fb999089814d730d088d523045ec",
+   "note": "The grounds say \"For 22–26 […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Days old when young fly well: 27–31 days",
+   "key_sha256": "45ad7fdfb67861b2e1158fbcbde4c4d29afe210a0fb090a4d5bbb6a42426afa3",
+   "note": "The grounds say the young are brooded \"until they are […])\". \"Fly well\" fairly renders \"sustained flight\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "For its nest it chooses a mudflat, the dried-out edge of a lake or a levee, so long as the soil there crumbles easily.",
+   "key_sha256": "ceacd5852cb337ccd9973c4313d51dcf182a1cb1d1b72269c9ba8304f03b3124",
+   "note": "The grounds say \"chooses mudflats, desiccated […]\". The line is a plain rendering of this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A 1903 book calls the nest a mere depression at the water’s edge, or on heaped plants just above the surface of shallow water.",
+   "key_sha256": "83f30ecf2360b4e2f003ae71260d28432a6989fe13cf8f021daa1029f6371a53",
+   "note": "The grounds say \"Nest a mere depression at the water’s-edge or on heaped vegetation just above the surface in shallow water\". The source is a book (Coues, Key to North American Birds, 1903), so \"a 1903 book\" is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The eggs, says a 1903 book, are greenish-drab or pale brownish-olive to dark ochre in colour, boldly marked all over with spots and splashes of blackish-brown.",
+   "key_sha256": "c84489560e68d9b5b427dad70c4a8ebd25b4ac2f1664fa6d62c71aab666931be",
+   "note": "The grounds say \"greenish-drab or pale brownish-olive to dark ochraceous, boldly marked all over with spots and splashes of blackish-brown\". The source is Coues's 1903 book, so the year is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "col1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "It is counted as semicolonial: a nest rarely stands alone. A colony usually numbers dozens of pairs, rarely hundreds.",
+   "key_sha256": "c6cfd2ce9dff08bea61f03c2847dff3b046fcd21068fb5bf91fd478a725a8adc",
+   "note": "Matches \"classified as semicolonial […]\"; the hedges \"usually\" and \"rarely\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "gap",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Gap between nests, approximately: 20 m",
+   "key_sha256": "9720a85433dbf2a254ddc3a0d5ccb893ea1080479f8b9da980274e7210357aca",
+   "note": "\"Spacing between nests […])\": the figure, the unit and the hedge are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "near",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Sometimes nests are within: 2.1 m",
+   "key_sha256": "136882f0cbf38107e09fb9518aa65c84a8076ddf8b4911955c4750dbb6b20409",
+   "note": "\"sometimes nests are […]\": the figure and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "far",
+   "kind": "fig",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Some, as far as: 40 m",
+   "key_sha256": "a5a6da77202d62624f4615e881a95f3af2c7e2744d9b19a2b761922844b55862",
+   "note": "\"some nests in […]\": the figure, \"some\" and \"as far as\" are kept. The name drops \"from the nearest neighbor\" but claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "col2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Pairs defend a wide ring round a group of nests, and patrol it together with their neighbours.",
+   "key_sha256": "1183359a669d34fdd00387dd6ec702cb2119d9ffab6fbf8f80c0d82236585b3a",
+   "note": "\"the pairs defend […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "mig",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Usually all the birds that breed at one site arrive, raise their young there and leave again, migrating about 15 to a flock: sometimes young birds gathered in small groups, at other times brothers and sisters with family groups.",
+   "key_sha256": "af807ea064a8abce355b081bd46fa55ace64917528207eaa8297ef6ea421b291",
+   "note": "\"Usually, the entire […]\": the hedges \"usually\", \"about\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "For the book’s “U. S. generally” the main part of the United States is filled whole, as a breeding land; Florida, which the book names too, lies inside it. The book’s winter stretch, from Texas and Louisiana to the West Indies and South America, is told by its two ends and fills nothing.",
+   "key_sha256": "db343e38fe8a0cedf5f59cb11450789360e84204d13fbda263226a2b4be1a2c5",
+   "note": "The legend fills \"U. S. generally\" as Breeds on United States (main part), and the book says \"breeds ... in its regular U. S. range\". Florida lies in that area, and the map lists \"in winter S. from Texas and Louisiana to West Indies and S. Am.\" as named in the book, not drawn; this agrees with T1, T8 and T13.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "In the United States it lives on California’s coasts, across much of the inland west, and by the Gulf of Mexico, where Florida is its eastern end. Southward its range runs through the Caribbean and Central America, down to Peru, Brazil and the Galápagos Islands.",
+   "key_sha256": "5663a21ac79904abee2d17f34e35acf64db91c1c393705d63445b15ea4f74755",
+   "note": "Matches \"from the coastal […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Hawaii has a population of its own, cut off from the rest: the Hawaiian stilt.",
+   "key_sha256": "84870287921e70fec9c9a4c789a154239403826b6c447960246bc958fd1ecf8f",
+   "note": "\"with an isolated […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The northernmost birds migrate, those from inland above all. Their winter lands begin in the United States’ extreme south and go down to southern Mexico, rarely to Costa Rica.",
+   "key_sha256": "61084099fd93ca3f1bdc879c89ed77f1be2ef1d5d53eb06bd171a5d7c1607576",
+   "note": "Matches \"The northernmost populations […]\"; \"rarely\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A 1903 book has it over the United States generally: abundant in the West and by then rare eastward, though still rather common in Florida.",
+   "key_sha256": "bbdb90508e0dd9ba7c769e1545145e9b92d95409df589533fb0451e36858d31b",
+   "note": "Coues 1903, p. 792: \"U. S. generally … now rare eastward, though still rather common in Florida; abundant in the West\". The kind of source and year match, and \"by then\" renders the book's \"now\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "status",
+   "kind": "none",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q280358, as it stood on 14 November 2026: it has no statement “IUCN conservation status”.",
+   "key_sha256": "315ffe0ed57becde1d0cf80822d07704d7d859ecb7993e273a16153964da3854",
+   "note": "The Wikidata item Q280358, revision 2568975091, has no P141 (IUCN conservation status) statement, so no referenced status was found."
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Over the twentieth century its numbers fell somewhat, in North America especially. The main causes: habitat turned over to human use, and pollution, which harms the birds themselves and their food as well.",
+   "key_sha256": "a5df3ff4ccb1114ab8932560a4bc4c6fba5715c3418a102bea7162113ca05658",
+   "note": "\"Particularly the North […].\" The hedges \"somewhat\" and \"mainly\" are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Taken as a whole, though, it is a healthy population with a large range.",
+   "key_sha256": "3a3f13b345ccd4f7cc08ffa153dc676113f4add3f0e11e6fc9604bcf84f12b7f",
+   "note": "\"But altogether, the […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Very rare, though, is the Hawaiian stilt: fewer than 2,000 birds.",
+   "key_sha256": "2833e3cd59188b25e3e24bc530980dd882541573f91a418b1e77736345eb12b7",
+   "note": "\"The Hawaiian stilt … is very rare […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The small Indian mongoose, brought in to hunt rats, preys on the Hawaiian stilt and is suspected of having added to its decline.",
+   "key_sha256": "a5d34f32fff46162d8e7fec50f79d8a1effff03bf270a683100abaaa5be52cf5",
+   "note": "\"Predation by the […].\" The hedge \"suspected\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "con4",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Often a nest lies near the edge of the water, where a rising pond or tide can harm it. Salt ponds that people manage are a particular danger: when such a pond is flooded, the water level may change fast.",
+   "key_sha256": "34ad95712e0c749b33c15a8aad05a62da29dc7d586f21dbf9cb8dbd56e8e9f65",
+   "note": "\"The nests are […]\" and \"particularly a hazard […].\" \"Often\" and \"may\" keep the hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Before it is two hours old a chick is seen swimming, and that early it can move fast on land as well.",
+   "key_sha256": "3e77d5d2ab486df468f64596b37a1662d47bf2310e81ddd64ad80c62896b3b82",
+   "note": "\"seen swimming within […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Even so, for a day or two more the young normally go back to the nest to rest.",
+   "key_sha256": "1e6fdcd918feb06c9f1eedaa24fb42e2ef185409380dfdbb79ee55f3ce558a8b",
+   "note": "\"the young normally […].\" The line keeps \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Its two eyes do different jobs. The left eye serves to make out predators, rivals and mates; the right eye is the one that finds and catches prey.",
+   "key_sha256": "7414852dcb606628a0100e939a2cd3dd5bf69eff1a1a499ee103df4da0d74385",
+   "note": "\"their left eye […].\"",
+   "rests_on": [
+    "wp:Visual_Adaptations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "One of the names a 1903 book lists for it is “Lawyer”.",
+   "key_sha256": "fc57ebf3788a29881e5b35b12697fff041ca4f41d216656999e3eafadd91c743",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, lists \"Black-necked Stilt. Long-shanks. Lawyer.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Philipp Statius Müller, a zoologist from Germany, formally described it in 1776. He named it Charadrius mexicanus.",
+   "key_sha256": "afccb091073b440818dfccf31316bee03d7d3f9cd98d06df5ff0887fec71233a",
+   "note": "\"formally described in […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A 1903 book explains “mexicanus” as Latin for “Mexican”.",
+   "key_sha256": "9227f96c0b8dae1456f6904d5197cbe2f5ba591dd548bc519f97df44ab432759",
+   "note": "The 1903 Coues book gives \"(Lat. mexicanus, Mexican.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Pied stilt is another name for it.",
+   "key_sha256": "29338f0c6711190f22791c6e31794755377b3b38aa7b5c936038a01e7e58fe97",
+   "note": "\"also called the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Often it has been counted as one subspecies of another stilt: the black-winged stilt, also named the common stilt. The AOS, though, has always held that it is a species by itself.",
+   "key_sha256": "7e4fd8aee8a1cb3cc160b50805a518aff5bbc303b0f164b2f0d6d0bb05210388",
+   "note": "\"has often been […]\" and \"the AOS has […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "16010",
+   "verdict": "true",
+   "line": "It has three recognised subspecies. One, the white-backed stilt of much of South America, has at times been counted as a species apart; so, rarely, has the Hawaiian stilt.",
+   "key_sha256": "f80a05321e5b65f57cf170c306bd2d6894ab415c65626d2f360b1e9418089a03",
+   "note": "\"Three subspecies are recognised\". The white-backed […]\", and the Hawaiian stilt \"rarely has been […] hedges are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p4/s4",
+    "wp:Taxonomy/p4/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Black-necked stilt”, the revision of 20 October 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 792: an “extent” of about 30.00, with no unit named. Wikidata, item Q280358, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "5021d7c376a71cc033ae2640d06d29b3fcea4624e1dd411971e3fa359cb412d6",
+   "note": "The wingspan stands only in the Description list (\"Wingspan: 28.1–29.7 in (71–75 cm)\") and in no sentence. Coues gives \"extent about 30.00\" with no unit, and the Wikidata item has no P2050."
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The weight is Wikidata’s.",
+   "key_sha256": "e277ec5f1cc0f6f2de670bd8aadb52f88e3b7b10efa6811a3e4dbd92c6b8cb29",
+   "note": "The page's 169 g matches Wikidata's \"mass: 169 gram\" with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "16010",
+   "verdict": "true",
+   "line": "These are heights above the sea. In general it is a bird of low country.",
+   "key_sha256": "28aaf8b63f18b9e65bd95e340f6733fb4bfd9a5dcde4944926047f3c9d623bcd",
+   "note": "\"elevations below 1,600 metres\" and \"up to 8,200 […]\" are heights above the sea, and \"generally a lowland bird\" carries \"in general it is a bird of low country\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Male and female take turns on the eggs.",
+   "key_sha256": "4ff251e2c87afa83b4f8b60c28894c54ca5640c4ee4a568f5d06cc6cf206b832",
+   "note": "\"For 22–26 […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The book names “in winter S. from Texas and Louisiana to West Indies and S. Am.”, and the map does not draw it: a stretch told by its two ends (“from … to …”): the book says from where the bird is found southward in winter and how far, not that it winters all through those lands.",
+   "key_sha256": "a6daeff3473518d9a1f4a6020c2cbb0828638d2f7008b96db11d3a41b6a3cafe",
+   "note": "The words \"in winter S. from Texas and Louisiana to West Indies and S. Am.\" give only a stretch told by its two ends, so they are not a place of the bird. The map lists them as \"Named in the book, not drawn\", which matches the line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled whole from a book of 1903; the first line below, from Wikipedia, gives only California’s coasts, the inland west and the Gulf of Mexico. The Caribbean, Central America and, as a winter land, Mexico are filled for sentences of Wikipedia’s. Peru, Brazil and the Galápagos Islands, named in that first line as the far ends of the range, are not drawn; nor is Hawaii, whose birds are cut off from the rest. The book’s winter words fill nothing.",
+   "key_sha256": "c3645c5d74c22c42773e8594901ea6859cdd83ecd29f44ea84f5868ace124ca7",
+   "note": "The map's own words bear out each part of the line: Breeds \"United States (main part)\" from the book's \"U. S. generally\"; Lives for Central America and […]; Winters for Mexico; the book's winter words not drawn; Hawaii unfilled (T12). Peru, Brazil and the Galápagos lie outside the picture (to 4° N) and are not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "16010",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S. generally”. The legend’s word rests on: “breeds indifferently in its regular U. S. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "315fec4e3e80780a5417bdc45e2041a7b961f3f0910581f40e5e539143cc311a",
+   "note": "\"U. S. generally\" names the land, and \"breeds indifferently in its regular U. S. range\" says the bird nests there, which carries \"Breeds\". \"Now rare eastward\" is still filled by T2, and the main part without Alaska and Hawaii follows T12.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "16010",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica”, “Panama” and “Caribbean” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America and the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "31ffac24cbc3c8dbf5f7a4aeb43ac956b78c0d0955fc926e8e62cf3339e24de2",
+   "note": "\"then south through […]\" names both as lands the bird is found in, with no hedge. The seven lands without Mexico follow entry T14, which is not the owner's ruling but a writers' reading; I judged by it all the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "16010",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d2ab365cb5722121126152fafc7464e50e492f95aee8f384cc9b20bdff62d1a3",
+   "note": "Mexico is reached through \"wintering from the […]\", and the page's clause fills it as \"an end of the bird's range\". The text counts words given only as a limit (\"to …\") as not drawn, and the page leaves the book's like \"from … to\" stretch undrawn; though the span does run across Mexico, it is unclear the sentence carries a fill of all of Mexico.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground names the IUCN and speaks of no status and of no listing of the bird; the page states no status from it.",
+   "key_sha256": "6e1abc902bf3b39817cff5a2cf7e45b6111c4db398373e429bd1a0a2ff9cff87",
+   "note": "\"Some authorities, including […]\" is a matter of naming, not a Red List status or listing. The line says just that, and the page shows no status.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground names the IUCN and speaks of no status and of no listing of the bird; the page states no status from it.",
+   "key_sha256": "a397d8e9ce48974d73142acd76dcca2f222d1f2e7b7b800e7064e4e360117633",
+   "note": "The sentence says only that the IUCN does not treat the Hawaiian stilt as a separate species. It states no Red List status or listing, as the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "fbee25c6e99a736e22e1f6208831a24d73a8783231a4432e7f3fa8dea98f32ae",
+   "note": "\"classified as a […]\" speaks of a status. The page states none from it, as the ruling requires.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "16010",
+   "verdict": "true",
+   "line": "Weight of an adult",
+   "key_sha256": "65138ac22ea54b7ab671a6bcdf87c75d12dcce494d777d4855b6d6985d3311a1",
+   "note": "Wikidata gives mass 169 gram with the role \"adult weight\", which the row's name matches.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "16010",
+   "verdict": "true",
+   "line": "The long pink legs",
+   "key_sha256": "564dbf7865c5745feaad28b1cdcebdb8968ccae53c8235708e6807bf848dd673",
+   "note": "\"They have long […]\" carries the title. The book's \"legs carmine\" stands beside it as the book's word, and the title claims nothing beyond the long pink legs.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wd:P2067",
+    "H:s",
+    "look2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "16010",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "4bfca3faac8389774a96ae5a4c943c9c1b4116e4760505825d640b98dfa82514",
+   "note": "Every line under the title describes the bird's look: white below, black wings and back, the cap, and the male's greenish gloss against the female's brown tinge. The title claims nothing more than these appearance statements carry.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "habits1",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "16010",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "72d3bbe58aa3ee5fa5ffbb6723008e599218259a3b2da751e103b6ba4f83943c",
+   "note": "The quoted 'eggs 3–4' is from Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 792, which is a book of 1903, so the lead-in names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "16010",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground' under these words, so the lead-in claims nothing beyond what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "16011",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d2ab365cb5722121126152fafc7464e50e492f95aee8f384cc9b20bdff62d1a3",
+   "note": "\"Wintering from the […]\" is a span that takes in Mexico, not a bare limit. \"On the Baja […]\" also has the bird wintering in Mexico, so filling the whole land under \"Winters\" fits the sentence and T4/T5.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "16012",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0f46f5ae305a3476103672d3f6d96671ee4cb8b39a479d23548700b3714a0935",
+   "note": "The sentence has the northern birds \"wintering from the […]\", a span that runs through Mexico, and says that on \"the Baja […]\". So it does say the bird winters in Mexico, and the fill under \"Winters\" fits T4/T5. \"Southern Mexico\" is the span's end rather than a named part, but Mexico is not named only as a limit, so the fill is carried.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Himantopus mexicanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "16015",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled whole from a book of 1903; the first line below, from Wikipedia, gives only California’s coasts, the inland west and the Gulf of Mexico. The Caribbean, Central America and, as a winter land, Mexico are filled for sentences of Wikipedia’s; Mexico is filled whole, though its sentence names only southern Mexico. Peru, Brazil and the Galápagos Islands, named in that first line as the far ends of the range, are not drawn; nor is Hawaii, whose birds are cut off from the rest. The book’s winter words fill nothing.",
+   "key_sha256": "2bdc2c7ea5244b0937b37656c3629956db7e18e34191b9b3915ef67aafa5284f",
+   "note": "The map fills the United States (main part) under Breeds from Coues 1903 ('U. S. generally … breeds indifferently in its regular U. S. range'). It fills Central America (an entry that is not the owner's ruling, which I judged by all the same) and the Caribbean from 'south through Central […]', and Mexico as winter land from 'wintering … to southern Mexico'. Brazil, Peru and […] are only the limit 'to …', Hawaii is left unfilled (T14) with its isolated population noted, and the book's winter words are listed as not drawn; all of this matches the map and the grounds.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range1"
+   ]
+  }
+ ]
+}
