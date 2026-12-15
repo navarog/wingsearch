@@ -358,6 +358,10 @@ CONFIRMED = ('review',)
 LICENCE_BOX_FIELD = re.compile(r'\bLicen[cs](?:e|ing)\b', re.I)
 REVIEW_FIELD = re.compile(r'\breview\b', re.I)
 WAS_CONFIRMED = re.compile(r'\bconfirmed\b', re.I)
+# A word that takes a confirmation back, wherever it stands in the review's quoted words ("could not be confirmed",
+# "was never confirmed", "confirmed not to be", "unable to", "failed to"): such a review confirms nothing. The record
+# quotes the words that say that the licence was confirmed, and no more.
+TAKES_BACK = re.compile(r"\b(?:not|never|cannot|unable|fail(?:ed|s|ure)?|no longer|neither|nor|invalid|incorrect(?:ly)?|wrong(?:ly)?)\b|n['’]t\b", re.I)
 # A Creative Commons licence that asks for credit, as a page names it: with a tag or a short name
 # (CC-BY-2.0, cc-by-sa-4.0, CC BY 2.0), in words (Creative Commons Attribution-Share Alike 4.0
 # International) or by the address of its text (https://creativecommons.org/licenses/by/2.0/). The
@@ -916,6 +920,10 @@ def confirmed_problems(record, mine, speaks, by_field):
         named = licences_in(words)
         if not WAS_CONFIRMED.search(words):
             found.append('"read.licence": the review\'s quoted words do not say that the licence was confirmed')
+        elif TAKES_BACK.search(words):
+            found.append(f'"read.licence": the review\'s quoted words hold {TAKES_BACK.search(words).group(0)!r}, a word that takes a '
+                         f'confirmation back: a review that does not confirm the licence lets no licence stand beside a ground. '
+                         f'The record quotes the words that say that the licence was confirmed, and no more')
         elif named != [mine]:
             found.append(f'"read.licence": the review\'s words name {", ".join(map(title, named)) or "no licence with its version"}, '
                          f'and the record says {title(mine)}. The review confirms the licence that the box states and the '
@@ -3249,7 +3257,7 @@ def licence_described_problems(record, note):
             found.append(f'"notes" ({kind}): the words quoted from the licence box state '
                          f'{", ".join(map(title, licences_in(box[0]))) or "no licence with its version"}, and the record\'s licence is '
                          f'{title(mine)}: the credit gives the licence of the box')
-        if not WAS_CONFIRMED.search(review[0]) or licences_in(review[0]) != [mine]:
+        if not WAS_CONFIRMED.search(review[0]) or TAKES_BACK.search(review[0]) or licences_in(review[0]) != [mine]:
             found.append(f'"notes" ({kind}): the words quoted from the review do not say that {title(mine)} was confirmed')
         named = licences_in(told[0])
         if not named or any(other[1] is None for other in named):

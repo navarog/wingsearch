@@ -837,7 +837,10 @@ that was answered: the record holds **the ground and the licence together** and 
 (`"confirmed": "review"` under `licence`). It quotes under `read.licence` the words of the licence
 box and the words of the review, each with its field ("Licensing", "Flickr review"), and both name
 the record's licence with its version; the licence's author is the name the page's author field
-gives, quoted under `read.licenceAuthor` with that field. The ground is one that rests on years
+gives, quoted under `read.licenceAuthor` with that field. A review whose quoted words take the
+confirmation back ("could not be confirmed", "confirmed not to be") confirms nothing: the import
+refuses it, and the record quotes the words that say that the licence was confirmed and no more.
+The ground is one that rests on years
 that were read (`artist`, `us-before-1929`, `printed-by-1849`, `died-by-1955`): such a page states
 nothing else of rights, so a ground that asks for the source's own word has nothing to rest on.
 The plate stands on its ground and never on the licence. The credit shows the licence as every
