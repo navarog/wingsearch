@@ -39,6 +39,15 @@ on that folder and on changed copies of it:
                              files of the build;
   no list of ties            or none of the two files it is made from, of its tool, of the checker's changed copies
                              of its pages: each refused, exit 2, the file named as one the repository keeps;
+  the list of people         the build's shared list of people and a person's own file, each made up here: exit 1,
+                             each listed among the files of the build. A file one folder below the folder of the
+                             people, and a file of another kind in that folder: each refused, exit 2, as a file on
+                             neither list;
+  no list of people          a hand-over without it, handed to a copy of the way in that lies in a made-up
+                             repository (the way in knows its repository by where it lies itself): the two names
+                             of the people are named as lacking where that repository holds a file of theirs,
+                             each by its own, and are not asked where it holds none. So the repository's own
+                             pages, given out again, are taken as they are until a hand-over has brought the list;
   more files of the build    than the list of them shows (200 lines): exit 1, a file that was here and changes is
                              listed before the new ones, and the list says how many it does not show;
   a page the record lacks    refused, exit 2.
@@ -109,10 +118,31 @@ def give_out(folder):
             write(folder, 'sections/map/%s.json' % NAME[slug], REPO.bytes('%s/map/%s.json' % (pieces.RECORD, NAME[slug])))
 
 
-def take_in(folder):
-    done = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'take-in.py'), folder, '--check'],
+def take_in(folder, repository=None):
+    """What `take-in.py <folder> --check` ends with and says: the repository's own tool, or the copy of it that lies in
+    a made-up repository (a_repository below)."""
+    tool = os.path.join(repository, *pieces.HOME.split('/')) if repository else HERE
+    done = subprocess.run([sys.executable, '-I', '-B', os.path.join(tool, 'take-in.py'), folder, '--check'],
                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE='1'))
     return done.returncode, done.stdout
+
+
+def a_repository(*kept):
+    """A folder that is a repository to a copy of the way in: take-in.py and pieces.py where they lie in one, and of the
+    build nothing but the files that are named, each made up. The way in knows its repository by where it lies itself."""
+    top = tempfile.mkdtemp(prefix='bird-side-repository-')
+    for name in ('take-in.py', 'pieces.py'):
+        with open(os.path.join(HERE, name), 'rb') as f:
+            write(top, '%s/%s' % (pieces.HOME, name), f.read())
+    for rel in kept:
+        write(top, '%s/%s' % (pieces.HOME, rel), '{"made up for this test": true}\n')
+    return top
+
+
+def lacked(said):
+    """The names of the list of what is taken that a refusal says the hand-over lacks."""
+    words = 'the hand-over lacks what the repository keeps of a build:\n'
+    return [line.strip() for line in said.split(words, 1)[1].split('\n') if line.strip()] if words in said else None
 
 
 def a_statement(folder):
@@ -437,6 +467,49 @@ def cases(given):
             passed.append('%s: exit %d\n%s' % (rel, code, said[-400:]))
     yield ('a hand-over without the list of ties, without one of the two files it is made from, without its tool or without the '
            'checker’s changed copies of its pages: each refused, and the file is named', not passed, '\n'.join(passed))
+
+    # ---- the build's list of people: the shared list and a file a person, which the build reads for the name of the
+    #      one who signed an account. Every name and id here is made up for this test.
+    people, person = '%s/people.json' % inside, '%s/people/a-person-made-up-for-this-test.json' % inside
+    folder = copy_of(given)
+    write(folder, people, '{"people": {"another-person-made-up-for-this-test": {"name": "Made Up For This Test", "died": 1900}}}\n')
+    write(folder, person, '{"name": "Also Made Up For This Test", "died": 1901}\n')
+    code, said = take_in(folder)
+    listed = said.split('The build:\n', 1)[1].split('\n') if 'The build:\n' in said else []
+    yield ('the build’s list of people and a person’s own file: each is taken, and listed among the files of the build',
+           code == 1 and all('  new: %s/%s' % (pieces.HOME, rel) in listed or '  changed: %s/%s' % (pieces.HOME, rel) in listed for rel in (people, person)), said)
+
+    # ---- ... and nothing else of that folder: a file one folder below it, and a file of another kind in it
+    below, another_kind = '%s/people/a-new-kind/a-person-made-up-for-this-test.json' % inside, '%s/people/notes-made-up-for-this-test.txt' % inside
+    passed = []
+    for rel in (below, another_kind):
+        write(folder, rel, '{}\n')
+        code, said = take_in(folder)
+        os.remove(os.path.join(folder, *rel.split('/')))
+        if not (code == 2 and 'refused, and nothing written' in said and 'neither on the list of what is taken' in said and rel in said):
+            passed.append('%s: exit %d\n%s' % (rel, code, said[-400:]))
+    yield ('a file one folder below the folder of the people, and a file of another kind in that folder: each refused, as a file on neither list, '
+           'and named', not passed, '\n'.join(passed))
+
+    # ---- a hand-over without the people. The two names are asked of a hand-over once the repository holds a file of
+    #      theirs, and not before: the repository's own pages, given out again, are a hand-over without them until a
+    #      hand-over has brought them. The repository is made up here (the way in knows its own by where it lies): one
+    #      that holds neither, one that holds the list, one that holds a person's file. The hand-over lacks the list of
+    #      ties as well, so that each run ends where the way in says what a hand-over lacks, before it cuts a page.
+    for rel in (people, ties[0]):
+        os.remove(os.path.join(folder, *rel.split('/')))
+    shutil.rmtree(os.path.join(folder, *os.path.dirname(person).split('/')))
+    asked = []
+    for kept in ((), (people,), (person,)):
+        repository = a_repository(*kept)
+        code, said = take_in(folder, repository)
+        shutil.rmtree(repository)
+        asked.append(sorted(lacked(said)) if code == 2 and 'refused, and nothing written' in said and lacked(said) is not None else 'exit %d\n%s' % (code, said[-400:]))
+    shutil.rmtree(folder)
+    yield ('a hand-over without the list of people (and without the list of ties): the people’s two names are not asked of it by a repository that '
+           'holds no file of theirs, and each is asked, and named as lacking, by a repository that holds a file of its own',
+           asked == [[ties[0]], sorted([ties[0], people]), sorted([ties[0], '%s/people/*.json' % inside])],
+           '\n'.join('a repository that holds %s: %s' % (kept, was) for kept, was in zip(('neither', 'the list', 'a person’s file'), asked)))
 
     # ---- more files of the build than the list of them shows
     folder = copy_of(given)
