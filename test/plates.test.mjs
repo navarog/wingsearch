@@ -2695,6 +2695,27 @@ const notTakenProblems = (guide, records = everything, lines = held, neverShown 
         ]
     }).concat(lists.length >= 2 ? [] : [`the guide has ${lists.length} lists of plates that were not taken with their batch, and it had two`])
 }
+// The trials of the test below plant their changes in the sentences of those lists that name plates that came into
+// the pack later. These are read from the guide, in its order: where each sentence stands, its count word, and the
+// plates of its list.
+const notTakenSentences = guide => [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)].flatMap(found => {
+    const said = found[1].match(/\((\w+)\s+of\s+them,\s+[^()]*?,\s+came\s+into\s+the\s+pack\s+later/)
+    return said ? [{
+        at: found.index + found[0].indexOf(found[1]) + said.index, sentence: said[0], count: said[1],
+        items: [...found[2].matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].map(([, bird, id]) => ({ bird, id })),
+    }] : []
+})
+const inSentence = (guide, { at, sentence }, change) => guide.slice(0, at) + change(sentence) + guide.slice(at + sentence.length)
+// The bird that the test plants as one that did not come in: the first plate of those lists, in the guide's order and
+// in each list's own, whose card has no record, neither shown nor held back. No bird is typed for it: a typed bird
+// stops being one that did not come in on the day its plate comes into the pack.
+const notTakenWithoutARecord = (guide, records = everything) => {
+    for (const list of notTakenSentences(guide)) {
+        const item = list.items.find(({ id }) => !(id in records))
+        if (item) return { ...item, list }
+    }
+    return null
+}
 test('the guide says of every plate that was not taken with its batch and came in later that it did', () => {
     const guide = readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')
     assert.deepEqual(notTakenProblems(guide), [])
@@ -2707,9 +2728,26 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.match(notTakenProblems(stale).join('\n'), /the Masked Lapwing's plate is in the list and came into the pack later, and the sentence does not say so/)
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
-    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
-        /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
-    assert.match(notTakenProblems(guide.replace('(five of them, the California Scrub-Jay', '(six of them, the California Scrub-Jay')).join('\n'), /"six of them" came into the pack later, and 5 did/)
+    // The bird that did not come in and the other counts are read from the guide and from the records: the bird is
+    // planted into its own list's sentence as one more plate that came in later, and the count word of that sentence
+    // is planted as the word after it and as the word before it in the list of count words. A trial that plants
+    // nothing proves nothing, so the test fails where no plate of those lists is without a record.
+    const absent = notTakenWithoutARecord(guide)
+    assert.ok(absent, 'every plate of the guide\'s lists whose sentence names a plate that came in later has a record: no bird is left to plant as one that did not come in')
+    assert.equal(notTakenWithoutARecord(guide, new Proxy({}, { has: () => true })), null, 'with a record for every plate of the lists no bird is found')
+    assert.ok(!(absent.id in everything) && !absent.list.sentence.includes(`the ${absent.bird}'s`), 'the bird that is planted has no record and is not named in its sentence')
+    assert.match(notTakenProblems(inSentence(guide, absent.list, said => said.replace(/(of\s+them,\s+)/, `$1the ${absent.bird}'s, `))).join('\n'),
+        new RegExp(`the sentence says that the ${absent.bird}'s plate came into the pack later, and it did not`))
+    // A plate of that list that came in is no bird for this trial: the check says nothing when such a plate is named
+    // once more, so a trial that planted it would hold nothing.
+    const shown = absent.list.items.find(({ id }) => id in plates)
+    assert.ok(shown, 'a plate of the list is in the pack')
+    assert.deepEqual(notTakenProblems(inSentence(guide, absent.list, said => said.replace(/(of\s+them,\s+)/, `$1the ${shown.bird}'s, `))), [])
+    const cameIn = IN_WORDS.indexOf(absent.list.count)
+    assert.ok(cameIn >= 1 && cameIn + 1 < IN_WORDS.length, `the list of count words has "${absent.list.count}", the word before it and the word after it`)
+    for (const other of [IN_WORDS[cameIn + 1], IN_WORDS[cameIn - 1]])
+        assert.match(notTakenProblems(inSentence(guide, absent.list, said => said.replace(/^\(\w+/, `(${other}`))).join('\n'),
+            new RegExp(`"${other} of them" came into the pack later, and ${cameIn} did`))
     // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
     // another reason did not, and the sentence then has to say that its bird got a record that is held back.
     const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
@@ -2718,7 +2756,9 @@ test('the guide says of every plate that was not taken with its batch and came i
     const told = notTakenProblems(guide, everything, other).join('\n')
     assert.match(told, /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
     assert.match(told, /the Plains-Wanderer's plate is in the list and its bird got a record later that is held back, and the sentence does not say so/)
-    assert.match(told, /"five of them" came into the pack later, and 4 did/)
+    const ofThatPlate = notTakenSentences(guide).find(list => list.items.some(({ id }) => id === '325'))
+    assert.ok(ofThatPlate, 'a list whose sentence names plates that came in later has card 325')
+    assert.match(told, new RegExp(`"${ofThatPlate.count} of them" came into the pack later, and ${IN_WORDS.indexOf(ofThatPlate.count) - 1} did`))
     // The same for the first plate that each sentence names as one that came in, whichever plates those are: the
     // trial reads them from the guide and types no card, so it holds while one of them is itself out for a look.
     const firstNamed = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)].flatMap(([, head, list]) => {
