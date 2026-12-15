@@ -1,0 +1,840 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "This small, dark duck dives for its food. It spends a lot of time under water, where it can also cover a good distance.",
+   "key_sha256": "35e03be2abc04863fc527a905f3e4e97d48a6ac2b5294d07bb57f15bce08a2a6",
+   "note": "Grounds give 'small, round-bodied […]', 'dives to look for' its food, and 'spend a lot […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "depth",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It dives at least this deep: 3 m",
+   "key_sha256": "659b0ef948f8c921f62cd48ccca4dfff93745f8358ad822aa97a047cfb93835e",
+   "note": "'Scaups dive to […]'. The line keeps 'at least' and only leaves out 'probably dive much deeper'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A dive mostly takes 15 to 20 seconds, though some run past a minute.",
+   "key_sha256": "6f96ca2b80044e4a36cb41f8f5023ec130b1891775ee90e7ede26c2a28a874af",
+   "note": "'Most dives last […]'. 'Mostly' keeps the hedge 'most'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book calls it “a very expert diver” that usually trusts to its diving to escape when it is chased.",
+   "key_sha256": "a7bfd805d5c581cdefee63eef860be15302d28d5c5fe24fdbf293f9e2fab28f8",
+   "note": "Buller's History of the Birds of New Zealand, 2nd ed., 1888, says 'a very expert diver, and usually trusts to this faculty for eluding pursuit'. Year and kind of source match.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its flight, says the book, is very feeble: it takes wing unwillingly and never rises high, generally just skimming the surface.",
+   "key_sha256": "a8111ad689b2edfd95e51f61e15ed7ba176ab4861038d1f83b584784f0ce3254",
+   "note": "'Its powers of flight are very feeble; it takes wing with reluctance, and never rises high in the air, generally only skimming the surface'. The line keeps 'generally'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "How long: about 40 cm",
+   "key_sha256": "9b2a13574f1ae315a90b7c76ed6a7fd17341bd292b9ebdf9efdf5f9cabf2ad04",
+   "note": "'They measure around […] ... in length'. 'About' matches 'around'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A male’s weight: about 695 g",
+   "key_sha256": "43b494f92c5109e71f96e45c3ae73852e3e631ee7c654c2cf19fd835ecced7a7",
+   "note": "'weigh around 695 grams ... for males'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A female’s weight: about 610 g",
+   "key_sha256": "edee1e23d30dcb88c5f9adf3ee83d45cf2dbeb1925e8b41ccbabb0fd4d4dc11b",
+   "note": "'around 610 grams ... for females'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The male is dark black-brown, with a dark greenish head and a yellow eye that stands out. The female is a duller chocolate brown, brown-eyed, and has a white patch on her face in the breeding season.",
+   "key_sha256": "d456c0f871eabb340b3472b5fca1341292afc7efd0dc875cb7cca98381af6134",
+   "note": "'dark black-brown […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Both have a grey bill, and both show a white bar on the wing when they fly.",
+   "key_sha256": "c5d385e04404ef60e4dad376d2e9ee13c885f3167b260a70a74eba52c0632f70",
+   "note": "'A white wing […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "measb",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book’s measures of an adult male, the second with wings spread. It gives him bright yellow eyes, a bluish black bill and dark brown feet.",
+   "key_sha256": "fa1c7bd46f2b5537d5e75e0f68ff6b760a14db71d38199acc7a90d6f87dbdd84",
+   "note": "Buller 1888 gives the adult male's 'Total length 17 inches; extent of wings 26' and 'Irides bright yellow; bill bluish black; feet dark brown'.",
+   "rests_on": [
+    "size2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It lives on deep lakes and ponds of fresh water, both natural ones and ones that people have made.",
+   "key_sha256": "ab9405ae585dcb480e1893c369fd856d86b6f7d376539a5d663345c9aff93425",
+   "note": "The grounds say 'deep natural and […]' and 'deep freshwater lakes […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Lately it has also taken to oxidation ponds and hydroelectric lakes.",
+   "key_sha256": "d9ac69adfd667d568072167e275412f3873325d2a9e1080d904419c28558f65a",
+   "note": "The grounds say 'and recently, hydroelectric […]'; 'Lately' keeps 'recently'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book found it on most rivers and lagoons, seldom on creeks in the bush, and never on the open sea-shore.",
+   "key_sha256": "9d952184e000e390e6f2540cdcdbf2f556eee921da454e62cf9fd0b32154fa0e",
+   "note": "Buller 1888 says 'frequenting most of the rivers and lagoons, but seldom being met with in the bush-creeks, and never on the open sea-shore'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Under water it looks for insects, mussels, water snails, small fish and water plants.",
+   "key_sha256": "0140f99da4e2847e85b4c3d12babd30e6409fc22da356419a7956d686e7bea49",
+   "note": "The ground says it 'dives to look […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Sometimes it is seen beside Australian coots. The thought is that the coots stir up food while they search for shrimps, and that the scaup makes use of it.",
+   "key_sha256": "49d06f495ff289fd37d61584d82c36c1f9dd4a7d9d613955a12a48dabd7f304a",
+   "note": "The ground says it is 'sometimes […]' and that 'it is thought' the scaup uses food the coots stir up 'as they fossick […]'; both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 6–8 eggs",
+   "key_sha256": "76dbfc2cafd3f0b049df0d63b98c03d571d054e9572b922261a2233f192adb6b",
+   "note": "The ground says 'the typical range […]'; 'usually' matches 'typical'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: about 30 days",
+   "key_sha256": "12752cfc3cc961d5d6450ee5c1f12e348241888d7f52ac46903f7e2da19cb901",
+   "note": "The ground says the eggs 'are incubated by […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Days until the young are fledged: about 75 days",
+   "key_sha256": "3b4a857297973411f9a6ddbe633b30d3894e48b1dd96866c846e8e3af3a0b5cb",
+   "note": "The ground gives a 'fledging period of […]', and the line keeps 'about'.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It nests in thick cover near water. The nest, a bowl of sedges, grass and plants like them, has a lining of down.",
+   "key_sha256": "2a52fe31fa651f8e71e53aaee637b9a598fff2ceba514668d0144a52e73c5dfa",
+   "note": "The ground says the nest is […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "By September scaups typically leave the winter flocks, and males turn territorial. Where good places to breed are scarce, they sometimes nest in loose colonies.",
+   "key_sha256": "bfa8774dd32c8657a871611afbb31a1d7ba796e062d2d162d6b873f2d6f3e179",
+   "note": "The grounds say they 'typically leave their […]', and 'sometimes' breed in loose […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The eggs are creamy white, about 65 mm by 45 mm. A clutch can hold from 2 to 15; one of 12 or more was probably laid by more than one female.",
+   "key_sha256": "af711e36fd5a6acc9d48b230f556f2c126d21c4609516ca07fc3e2b9fed3aa75",
+   "note": "The grounds give 'can contain 2 […]', size 'around 65mm […]'. The hedges are kept, and leaving out the typical range is allowed.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book calls the eggs rather large for such a bird, and of a rich dark cream colour.",
+   "key_sha256": "f275dac280f75caf9540f1230a8dc77f4d0a97e39e3250c244ca47278c7c104e",
+   "note": "Buller's 1888 second edition says 'of a rather large size for such a bird' and 'of a rich dark cream-colour'.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "One egg’s weight: about 71 g",
+   "key_sha256": "8c51fcc0e9bf57fa28afcc0a7f72dcd5b638b4b27b6cc211c036dd620fa0a140",
+   "note": "The sentence says the eggs 'weigh around 71 grams'. The figure keeps the hedge and the unit, and the weight is said of the egg.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "In autumn and winter one usually sees scaups in flocks. The big ones turn up where scaups traditionally moult and winter, for example on the Ashburton Lakes, Lake Taupō and Lake Rotorua.",
+   "key_sha256": "b2de5f173e6045df39248aa96629f13f4f1d2b8c8c426030b28b68795a617c24",
+   "note": "The grounds say 'usually seen in […] ... and the Ashburton Lakes'. The line's 'for example' keeps 'such as'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "doubt",
+   "line": "How many flock together where they moult and winter: over 200 birds",
+   "key_sha256": "2d8bf991032945c04e022e07ad2d73c4a1b9bbbb2a023f2cd0ecd5fe2c238de7",
+   "note": "The sentence says 'flocks of over […] ...'. The figure's name, 'How many flock together where they moult and winter', can be read as the usual size of every flock at all such places, not as flocks that have been seen at traditional sites.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "play",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book found it interesting to watch a flock at play: the birds stand up on their feet and flap their wings, splash as they chase one another, and swim under the surface.",
+   "key_sha256": "a702f18c6a515a1fbc5125f31fb33ee4a61abdc0125edf4b784c99d1a0cc97ca",
+   "note": "Buller 1888 says 'It is interesting to watch a flock ... disporting', then 'standing up on their feet and flapping their wings, splashing the water as they chase one another, swimming under the surface'.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "voice",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Males whistle on a high pitch and females quack. The book heard a soft hissing note from the players and, now and then, a feeble quacking.",
+   "key_sha256": "faf5a646c7e2f2db9ba203f867bb091f22884ddc1c1bc7def1615e368336e054",
+   "note": "The article says 'high pitched whistle […]'. The book says 'a soft sibilant note and, at intervals, a feeble quack-quack'; 'hissing' is a plain word for 'sibilant'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "tame",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The 1888 book calls it a fearless bird by nature, one that becomes very tame on waters where it is protected.",
+   "key_sha256": "46e3f5f4a0fc0a833928eaca4039ea92cf453b5e9ee2a00d325cb9751479e5f9",
+   "note": "Buller 1888 says 'It is naturally a fearless bird, and in waters where it is protected it becomes very tame'.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Both islands are filled whole: the sentence has the bird throughout them.",
+   "key_sha256": "e3cc14c80fa615c89c47aca683e35b337a268118f31637774112c9965502583e",
+   "note": "The sentence says 'found throughout both […]'. Filling both islands whole is what ruling T5 asks where only the land is named, and T12/T13 show each island filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It lives nowhere but New Zealand.",
+   "key_sha256": "315175e607eea606841e74dfcd4ea990362d505ec3663fc8c7a3b747e658d168",
+   "note": "Wikidata says 'endemic to: New Zealand' and the article says 'endemic to New Zealand'.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book found it “freely distributed over the country”.",
+   "key_sha256": "6f017ff47cb113c52af2e1bbf66bc85cf9f2c78160bd6893490b6c716ca2b5d9",
+   "note": "Buller's 1888 second edition says 'It is freely distributed over the country'. The quote and the year are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It is found throughout the North Island and the South Island, but patchily. Most scaups live where the habitat suits them in the Southern Alps, North Canterbury, the West Coast, Hawke’s Bay, Taupō, Rotorua, the upper Waikato and Northland.",
+   "key_sha256": "27d1533b0abecccd3f572e1ee02ab2989448829d6f5b6dcb4c904e64b8109128",
+   "note": "The sentences say 'found throughout both […]', with 'a patchy distribution', and that 'most scaups are […]' the eight places named. Leaving out the lake types is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It does not migrate, unlike the other members of its genus. But if lakes in the high country freeze in winter, it moves from them to open water.",
+   "key_sha256": "90847f66332f186153bafdbc6c57a3c3aa0e2d2b08ad79c6db7bba4722774811",
+   "note": "The sentence says 'Unlike other members […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "From the late 1800s into the early 1900s its numbers fell: its habitat was destroyed, predators were brought in, and ducks were hunted.",
+   "key_sha256": "7b5f2ab9be166ce0068a996d840f77a1acbfc76ff7b824ec219ca94c363816b5",
+   "note": "The sentence says the populations 'declined due […].",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Partial protection came in 1921 and full protection in 1934; after that the scaups started to recover.",
+   "key_sha256": "197ebdbbbfc7b44dfc0e6db897a32ccbee937e707a44a02bafecca7fd2a2f52b",
+   "note": "The sentence says scaups 'started recovering […]'.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "New places to breed and feed, and the control of predators, have let the numbers rise, especially in Christchurch, an area scaups have recolonised.",
+   "key_sha256": "02b3ce7b3d8fae05078644e26ec63faec019d17ed68a48ed35f57e6d913bdd66",
+   "note": "The sentence says 'Predator control and […].'",
+   "rests_on": [
+    "wp:Threats_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The last assessment of its numbers dates from the 1990s: an estimate of around 20,000. They have most likely grown since.",
+   "key_sha256": "0534825a7158c7e2798147451ced7bc828051e1f20619fbf14cc68c225378312",
+   "note": "The sentence says it was 'last ... assessed in the […]', and has 'most likely […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book tells of a man who watched a sitting duck: when she left her nest, she used to hide the eggs under duck-weed taken dripping wet from the lake.",
+   "key_sha256": "f6bf143d278bc9a166e51e062094eb955256041d686fce048df5e0ef9003c16e",
+   "note": "Buller (1888) says 'during incubation, the duck was accustomed on leaving the nest to conceal the eggs by a covering of duck-weed taken dripping wet from the lake'. 'Used to hide' renders 'was accustomed', and 'a man' follows the book's 'He'.",
+   "rests_on": [
+    "nest4",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "He saw it several times. When he looked at the eggs afterwards they were quite wet, yet perfectly warm.",
+   "key_sha256": "27ada7ed0bec352c85964dec7d1717018f09af9dc23595f73cb3628aea563bd9",
+   "note": "Buller says 'He observed this on several occasions, and on examining the eggs afterwards he found that although quite wet they were perfectly warm.'",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book calls this duck half a night bird, and inquisitive: when eel-fishing parties light their fires on the banks of a stream, it swims close up, full of curiosity about what is going on.",
+   "key_sha256": "c4a44e8aa6bf7d65bbcab7b6342d1eafb4db46e3032afbe16bd058a9d65aaf30",
+   "note": "The 1888 Buller book, second edition, says \"semi-nocturnal in its habits\" and that \"this inquisitive bird swims close up to the spot, and manifests the utmost curiosity\" when eel-fishers light fires. The line follows this.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Once the ducklings hatch, their mother broods them on the nest, 24 hours at most, and then leads them to water. They can dive for their food straight away.",
+   "key_sha256": "f18cd8ccb49878d3d5203ea94d0a3cae8850414fa05397d350da68d7f3e9694a",
+   "note": "\"broods the ducklings […]\" and \"immediately capable of […]\". \"24 hours at most\" keeps the \"up to\" hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Now and then several mothers and their ducklings form one raft, which can hold up to 50 birds.",
+   "key_sha256": "d4db2e202682f1d9d45470a754f1ee3a418bb12b67ebb2cdd0d6ddf48987caa7",
+   "note": "\"Occasionally, rafts are […].\" \"Now and then\" keeps \"Occasionally\", and \"up to 50\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Another name for it is the black teal. Pāpango is one of its several names in Māori.",
+   "key_sha256": "7cdb8892c829b5e5b29512f55c736e5a187b0175c194b0cd78ecebb674a00675",
+   "note": "\"also known as […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book lists the names Papango, Tetepango, Matapouri, Titiporangi and Raipo, and gives “Black Teal” and “Widgeon” as the colonists’ names.",
+   "key_sha256": "91b62858ac9b791ca2bae24bede5e068b0e31625c871cd634821f273999f03a7",
+   "note": "The 1888 Buller book lists \"Papango, Tetepango, Matapouri, Titiporangi, and Raipo; 'Black Teal' and 'Widgeon' of the colonists\". The line does not add a language for the first names.",
+   "rests_on": [
+    "native1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book calls it Fuligula novæ zealandiæ, the New-Zealand Scaup. Today it is placed in the genus Aythya, with 11 other species.",
+   "key_sha256": "4795821c1ba06ae1812e7ecc9b21854261f72be545310e89c5780a2cbe091450",
+   "note": "The 1888 book's heading is \"FULIGULA NOVÆ ZEALANDIÆ. (NEW-ZEALAND SCAUP.)\". The article says it is \"now placed […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1789 and named it Anas novaeseelandiae. He kept every duck, goose and swan in the genus Anas.",
+   "key_sha256": "ac207ff05af9c6545dcfe182beca3e2a1f6c3f76bad353d100d294d91ae8ca67",
+   "note": "\"formally described in […]\" and \"placed it with […]\". \"Kept\" is a plainer word for \"placed\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Georg Forster went on the second of James Cook’s voyages to the Pacific Ocean. In Dusky Sound, a fiord in New Zealand’s south-west corner, he drew a male of this duck in April 1773.",
+   "key_sha256": "ef2ab259582588c91e514a2023915bddf82689e723565e5cdaea7f648df476a0",
+   "note": "Forster \"had accompanied James […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "That picture is the holotype of the species. London’s Natural History Museum holds it now.",
+   "key_sha256": "c07b40c06e3d612755aba73325dbc39e7f548caa59a6372a74d7fa242fa4b581",
+   "note": "\"This picture is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The males are the heavier birds.",
+   "key_sha256": "8d69ad5d4bbe3fc01f03f3139731eac79546bab5383f0e02bef28f81369e918a",
+   "note": "The weights are \"around 695 grams ... for males, and […] ... for females\", so the males are the heavier birds.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Filled for one sentence of Wikipedia’s, which has the bird throughout the North Island and the South Island. New Zealand as a whole is not filled: only these two islands are, each of them whole. Northland, the upper Waikato, Hawke’s Bay, the West Coast and North Canterbury, five of the places where a line below puts most scaups, have no fill of their own: they lie inside the filled islands.",
+   "key_sha256": "b2638e4edf10106fcf805d1ed73d3860fcd70acc7bf1112ffacf5fc45e5253a7",
+   "note": "The map gives Lives: North Island and South Island only, for \"found throughout both […]\". T12 and T13 put Northland, Waikato, Hawke's Bay, West Coast and Canterbury inside those two islands, so the five places have no fill of their own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "11004",
+   "verdict": "true",
+   "line": "On the map the areas “North Island (New Zealand)” and “South Island (New Zealand)” are filled and listed under “Lives”, for these words of Wikipedia’s: “North and South Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eff36f26851f3ff8ab9481a043ad37c16bab6839a0d34d3d4e007a0ed931a493",
+   "note": "\"They are found […]\" names both islands as where the bird lives, with no hedge. Filling each whole fits the rulings T4 and T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Probably it goes much deeper.",
+   "key_sha256": "d572f564ec7b6f964e001b92e0b5251aaf89089731348b97936afcf7ec860a0c",
+   "note": "\"but probably dive […]\": the line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The little diver",
+   "key_sha256": "c5a046a4bf37049662a77786731a5ac698cf83bdeceba1fe079830018b088325",
+   "note": "\"a small, round […]\" and \"a diving duck […]\" food carry \"little diver\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "habits2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book, total length of an adult male:",
+   "key_sha256": "ca096ec09d383146b6a4466ea851d2952bbdd9c13cb5a2e5bd800cb468e32de5",
+   "note": "Buller's 1888 second edition, \"Adult male. … Total length 17 inches\" (about 43.2 cm), matches the line.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "440a503d3dab52c06dd8305b8cbc0b4ab5a219af1120e5d09056d419cd4ebe99",
+   "note": "What stands under the title is length, weight, plumage, bill, eyes and the wing bar, which is all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "number1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size2",
+    "size2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book says:",
+   "key_sha256": "d7d71459bbfd1f4f020609aa538f4dbb340c554a741343c3fd1c5c14b8ab85dc",
+   "note": "The quotation \"from five to seven, or even more\" is from Buller's 1888 book.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A female’s weight",
+   "key_sha256": "ce24a23d9c40536763e56da2d06ed2af97c3fed587632c8cbf09f12fb5a052cd",
+   "note": "\"around 610 grams […]\" is the female's weight, and the figure keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "fd79a3bc854ae295f2fe041ae2b68971530d52314bc97abe3bcd1cbaf077d78f",
+   "note": "Under the title stand the flocks of autumn and winter, the play of a flock, the males' whistle and females' quack, and tameness, which is behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "size4",
+    "wp:Description/p4/s1",
+    "size4",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Aythya novaeseelandiae",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Flocks seen at long-used places for moulting and wintering: over 200 birds",
+   "key_sha256": "7f78589bc99c9c13517350e0d4eab1a6cb1982a6cee9938b6bb5d4e3c5234625",
+   "note": "The source says \"flocks of over […]\". The figure \"over 200 birds\" keeps the number and its hedge, and \"long-used places\" is a plain rendering of \"traditional\". Leaving out the season and the site names is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  }
+ ]
+}

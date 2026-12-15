@@ -1,0 +1,940 @@
+{
+ "bird": "Pharomachrus mocinno",
+ "slug": "resplendent-quetzal",
+ "name": "Resplendent Quetzal",
+ "sources": {
+  "wikipedia": "Resplendent_quetzal",
+  "wikidata": "Q459267"
+ },
+ "why": [
+  "The lead is the male’s train of green plumes: the article names the plumage as what people know the bird for and gives the measures of the streamers, and the 1838 book measured the longest plumes in feet. So the bird is set against its streamers on one ruler. The page has no picture, because the packet names no figure of the book.",
+  "Figures and rulers stand where the article gives numbers: the streamers, the species it feeds on, the eggs, the nests that fail, the count of birds. The 1838 book knew the bird from Guatemala and the south of Mexico alone; its words fill Guatemala on the map and stand beside the article’s under the lead, Habitat, Fun facts and Its names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long green plumes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People know this bird for its colourful plumage. In a breeding male, the green feathers that cover and hide the tail are especially splendid: longer than all the rest of him.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "36–40",
+         "unit": "cm",
+         "as": "36 to 40 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Median streamers, males of one subspecies",
+        "stat": {
+         "id": "smed",
+         "fig": "75",
+         "unit": "cm",
+         "as": "75 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Longest streamers of one subspecies",
+        "other": true,
+        "stat": {
+         "id": "smax",
+         "fig": "100.5",
+         "unit": "cm",
+         "as": "100.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The tail streamers were measured in the subspecies that the article calls the nominate one. The shortest were 31 cm."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1838 book says that in fine adults the longest of these plumes measure from three feet to three feet four inches.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The same 1838 book gives the bird’s total length, from the bill to the end of the tail, as 12 to 14 inches.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A young quetzal starts to fly after a month. A male’s long tail feathers may need three years to grow.",
+      "on": [
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "big1",
+      "say": "No other trogon is as large. Its family is named Trogonidae.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy, in one subspecies",
+       "stat": {
+        "id": "weight",
+        "fig": "210",
+        "unit": "g",
+        "as": "about 210 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male has shining green plumes, red on the belly and lower breast, black inner wings and white under the tail.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female is duller and her tail is shorter. Her head is bronze-green; her bill, belly and lower breast are grey.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The male wears a crest shaped like a helmet. A grown male’s bill is yellow; a female’s is grey.",
+      "on": [
+       "wp:Description/p2/s6",
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is tropical forest, most of all the cloud forest of mountains.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1838 book has it only in the “dense and gloomy forests” of Mexico’s southern states, far from where people live.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives",
+       "stat": {
+        "id": "elev",
+        "fig": "900–3,200",
+        "unit": "m",
+        "as": "900–3,200 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its trees are those of the rainforest’s canopy and of the layer just under it. Ravines and cliffs can hold it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s3",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, a beetle for “insects”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Species it feeds on as a fruit-eater",
+        "stat": {
+         "id": "feeds",
+         "fig": "41–43",
+         "unit": "species",
+         "as": "41 to 43 species",
+         "on": [
+          "wp:Feeding/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Tree species whose seeds it helps spread, at least",
+        "other": true,
+        "stat": {
+         "id": "seeds",
+         "fig": "32",
+         "unit": "species",
+         "as": "at least 32 tree species",
+         "on": [
+          "wp:Behavior/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly the fruits of plants of the laurel family. Wild avocados are among the fruits that matter most.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It swallows such fruit whole and later brings the pits back up, which helps these trees to spread.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it also takes snails, lizards, frogs and insects, chiefly ants, wasps and larvae.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "usually lays one to three eggs",
+        "on": [
+         "wp:lead/p2/s6"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–19",
+        "unit": "days",
+        "as": "about 17 to 19 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Nests that fail",
+       "stat": {
+        "id": "fail",
+        "fig": "67–78",
+        "unit": "%",
+        "as": "67-78%",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole in a rotting tree. The birds carve it themselves, or take one that woodpeckers have made.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue. On average one measures 38.9 by 32.4 mm.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "Both parents sit on the eggs in turns: generally the male by day and the female at night.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "sit1b",
+      "say": "Both look after the chicks. Near the end the female often neglects them or even leaves, and the male goes on alone until the young can live on their own.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is generally shy and quiet, to keep clear of predators. In the mating season it is rather vocal instead.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is a string of full, mellow notes, slurred into simple patterns, and it is often strikingly tuneful.",
+      "on": [
+       "wp:Description/p2/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred",
+      "say": "Hawks and owls are among the known predators of grown birds, the ornate hawk-eagle for one. Eggs or nestlings are taken by squirrels, kinkajous, long-tailed weasels, brown jays and emerald toucanets.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "GTM",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "Habitat Guatimala in Mexico",
+       "to": "Habitat Guatimala in Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the southern states of Mexico",
+       "to": "the southern states of Mexico"
+      },
+      "why": "a part of Mexico, told only by a direction: the book names none of the states"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Guatemala is filled for the book’s “Guatimala”, an old spelling; the book counts it as a part of Mexico. Its “southern states of Mexico” are not drawn: the book does not say which states they are.",
+    "on": [
+     "voice1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MX-OAX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "southernmost Oaxaca"
+     }
+    },
+    {
+     "area": "MX-CHP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Chiapas"
+     }
+    },
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Honduras"
+     }
+    },
+    {
+     "area": "SLV",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "northern El Salvador"
+     }
+    },
+    {
+     "area": "NIC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "northwestern Nicaragua"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "western Panama"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Guatemala is filled from a book of 1838; the other lands for two sentences of Wikipedia’s. Of Mexico only two states are filled, Oaxaca and Chiapas. Of Central America, which the first line below names whole, only the six lands of the legend are filled; Belize is left plain. Oaxaca, El Salvador, Nicaragua and Panama are each filled whole, though their sentences name only a part: the southernmost part of Oaxaca, the north of El Salvador, the north-west of Nicaragua, the west of Panama.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Central America and the south of Mexico. It can be found from Chiapas and southernmost Oaxaca to Chiriquí, in the west of Panama.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "There are two subspecies. The home of one is Guatemala, Honduras, northern El Salvador, southern Mexico and north-western Nicaragua; the other is found in western Panama and Costa Rica.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "From where it breeds, in lower montane rainforest, it migrates to pre-montane rainforest where the slopes face the Pacific, and stays three to four months, from July to October. Then it goes on to the Atlantic slopes, beyond the continental divide.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated number of birds",
+       "stat": {
+        "id": "pop",
+        "fig": "20,000–49,999",
+        "unit": "birds",
+        "as": "20,000–49,999 individuals",
+        "on": [
+         "wp:Conservation_status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "What threatens it most is the loss of its habitat: forest cut down, forest broken into pieces, land cleared for farming. Sometimes it is also hunted for food, or trapped to be sold illegally.",
+      "on": [
+       "wp:Conservation_status/p1/s5",
+       "wp:Conservation_status/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In general its numbers are going down, though not alike in every population: some may be growing, or at least holding steady.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In 2001 it was left in only 11 small patches of forest, each cut off from the others.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its plumage looks green, but really it is brown. The cause is a pigment, melanin.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A parent sitting on the eggs has the long feathers that cover its tail folded forward, out of the nest hole. Then they look like a clump of fern that grows from the hole.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Maya and Aztec law forbade the killing of quetzals. A bird was only caught, its long tail feathers were plucked, and it was let go.",
+      "on": [
+       "wp:In_culture/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1838 book tells that the long plumes adorned the head-dresses of the ancient Mexicans.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “quetzal” comes from Nahuatl (Aztec). There quetzalli means a tall plume that stands upright, and then the tail feather of a quetzal.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Guatemala’s money, the quetzal, takes its name from the bird. The bird is that country’s national animal too, and is pictured on its coat of arms and its flag.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1838 book calls it the Resplendent Trogon, Trogon resplendens, and says that in “Guatimala in Mexico” it is called Quesal.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1838 book calls the flowing plumes “a long train of metallic brilliancy”.",
+   "on": [
+    "size5"
+   ],
+   "why": "praise, not a fact a child would repeat; the lead keeps the book’s measure of the plumes"
+  },
+  {
+   "say": "An 1838 book: the female, or a young bird of the year, has only rudiments of the long plumes, seldom more than an inch past the tail’s tip.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page ran long; the line on the female under Size and look says her tail is shorter"
+  },
+  {
+   "say": "An 1838 book describes the male: bill gamboge yellow, upper surface, throat and chest golden green, breast and belly crimson scarlet, outer tail feathers white.",
+   "on": [
+    "size1"
+   ],
+   "why": "agrees with the article’s colours, which stand on the face; the page ran long"
+  },
+  {
+   "say": "With the light its feathers can shine in many colours, green, lime and yellow, cobalt and ultramarine.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the fun fact on the brown pigment is the more surprising of the two"
+  },
+  {
+   "say": "Its eyes are large, fitted for seeing where the forest light is dim.",
+   "on": [
+    "wp:Description/p2/s10"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its skin tears easily, being very thin; thick plumage has evolved as a protection.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "a fourth fun fact; a part holds three"
+  },
+  {
+   "say": "Glossy and green as the canopy’s leaves are, its feathers work as camouflage up there in rainy weather.",
+   "on": [
+    "wp:Description/p2/s8",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the forest, the height and the canopy"
+  },
+  {
+   "say": "The second subspecies is a little smaller; its tail plumes run from 32 to 86 cm, and their median is 63 cm.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "one ruler of streamers is enough; the sentence with these figures does not itself name the subspecies"
+  },
+  {
+   "say": "It picks fruit from near the branch tips by hovering and by stalling, and feeds oftenest around midday.",
+   "on": [
+    "wp:Feeding/p1/s6",
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Laurels make up more than half of the fruit it eats.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the article writes the share in words, which cannot stand as a figure; the first line of Food says that laurel fruit is the main food"
+  },
+  {
+   "say": "Chicks are fed mainly insects, with snails, lizards and little frogs; whole fruits come as early as day two.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A pair tends to lay two clutches a year, and often goes back to a site used before.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "the page ran long; the share of nests that fail is shown from the same sentence"
+  },
+  {
+   "say": "In Mexico breeding runs through March and April, in Guatemala from March into May, in El Salvador through May and June.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:lead/p2/s8"
+   ],
+   "why": "a list of months by country; the opening gives another span (usually from March, as late as August)"
+  },
+  {
+   "say": "How high the nest is: one sentence has nests more than 60 m up, another gives 10 m for the stubs and 9 m for the holes.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the two sentences of the article do not agree, and nothing in hand ranks them; neither is shown"
+  },
+  {
+   "say": "Before going into the nest, a sitting parent lands and turns its head from side to side: “bowing in”.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the page ran long; Behaviour keeps the shyness, the song and the predators"
+  },
+  {
+   "say": "When not breeding it usually lives alone; a breeding pair holds a territory, 6–10 ha in Guatemala.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Six calls are on record; one whistle of two notes goes with a male’s territory, and another whistle is for mating.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page tells of the song in a line of its own; the list of calls names more than six"
+  },
+  {
+   "say": "A lowland called the Nicaraguan depression (600 km long, 50 km wide) keeps the two subspecies apart, together with a lack of breeding habitat beside it.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the page ran long; Range has three lines under the map"
+  },
+  {
+   "say": "Several protected areas hold it, and birdwatchers seek it out.",
+   "on": [
+    "wp:Conservation_status/p1/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Caught birds used to die soon: iron taken in with their water was the cause. Zoos now avoid iron in the food and give tannic acid; in 2004 captive breeding was made known.",
+   "on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s4",
+    "wp:Conservation_status/p2/s5"
+   ],
+   "why": "a fourth fun fact, and it needs much explaining for a child of ten"
+  },
+  {
+   "say": "Because it died in cages, it became a symbol of liberty; the Maya saw freedom and wealth in it.",
+   "on": [
+    "wp:Conservation_status/p2/s2",
+    "wp:In_culture/p2/s3"
+   ],
+   "why": "about people’s beliefs more than about the bird; the page ran long"
+  },
+  {
+   "say": "In ancient Maya culture the feathers were so precious that people paid with them, which is where the name of Guatemala’s money comes from.",
+   "on": [
+    "wp:In_culture/p2/s6"
+   ],
+   "why": "the line on the money under Its names rests on the opening; the page ran long"
+  },
+  {
+   "say": "It was linked with the god Quetzalcoatl, a feathered serpent, and a Maya legend tells how its breast turned red with the blood of the hero Tecún Umán.",
+   "on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s4",
+    "wp:In_culture/p3/s5"
+   ],
+   "why": "a legend, not a fact about the bird"
+  },
+  {
+   "say": "Pablo de La Llave, a Mexican naturalist, described it first, in 1832, and named it for José Mariano Mociño.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the page ran long; Its names keeps the word quetzal, the money and the book’s names"
+  },
+  {
+   "say": "Pharomachrus, the genus name, joins Greek words for “mantle” and “long”.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Resplendent quetzal”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q459267: no wingspan. Gould, 1838, the bird’s account on an unnumbered page: the folded wing only (“wing, 8 to 9”)."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, Mexico: the 1838 book says “the southern states of Mexico” and names no state. By the rule of names for a book that would fill Mexico whole. A sentence of the article names two states that the map’s set has (the southernmost part of Oaxaca, and Chiapas), and the guide says that a land of which a sentence names such parts is filled in those parts and not whole. The two cannot both be drawn. The page fills the two states for the sentence and lists the book’s words as not drawn; the line under the map says that Mexico is filled in two states only.",
+  "The map, Guatemala: filled for the book’s “Habitat Guatimala in Mexico”. “Guatimala” is taken as an older spelling of Guatemala; that the book puts it “in Mexico” is told in the line under the legend. The article names Guatemala too, so the fill does not rest on the old book alone.",
+  "The map, parts: Oaxaca (its southernmost part), El Salvador (the north), Nicaragua (the north-west) and Panama (the west) are each filled whole by the clause “part”, and the line under the map names the part. Seven places rest on sentences, one more than the guide’s “about six”: each is a land or a state that a sentence names outright, and all eight fills join.",
+  "The map, Central America: the opening of the article names Central America as a whole. The lands are filled one by one as the sentence on the two subspecies names them; Belize, which no sentence names, is left plain, and the line under the map says so.",
+  "The map’s kind: every fill is “Lives”. One sentence gives breeding months for Mexico, El Salvador and Guatemala; no fill is turned into “Breeds” for it, since the bird breeds in the other lands as well.",
+  "The length: Wikipedia has 36 to 40 cm; the 1838 book’s total length, bill to end of tail, is 12 to 14 inches (30.5–35.6 cm by the proved data’s reckoning), which lies below. Wikipedia’s stands on the ruler. The book’s stands in a small line under its measure of the plumes, in the book’s own inches, and rests on the passage that holds the words. The book’s figure is not shown as a figure, neither on a ruler nor behind an “i”: the proved entry keeps the value as the book prints it, a range written with “to”, and the checker cannot convert such a range.",
+  "The streamers: the article gives 31 to 100.5 cm with a median of 75 cm for males in the nominate subspecies, and 32 to 86 cm with a median of 63 cm in the next sentence, which follows the one on the second subspecies. The ruler shows the first set only. The 1838 book’s three feet to three feet four inches for the longest plumes of fine adults stands in a line, in the book’s own measure: the passage is no number of the proved data.",
+  "The weight: about 210 g is said of the nominate subspecies alone; the name over the figure says “in one subspecies”.",
+  "The eggs sat on: the opening says 17 to 19 days without a hedge, the Breeding section puts “about” before the same span; the hedged sentence is the figure’s. Wikidata’s 18 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The nest’s height: one sentence of the article has the nests more than 60 m up, another gives 10 m for the stubs and 9 m for the holes. They do not agree; neither is shown.",
+  "The diet: the opening calls the bird mostly omnivorous, the Feeding section a specialised fruit-eater. The page says fruit is the main food and names the animals as taken now and then, as the opening does.",
+  "The predators: the article’s list names the golden eagle beside the ornate hawk-eagle. The page’s line leaves the golden eagle out and says “among”; nothing in hand confirms or denies it.",
+  "The migration: the opening has the bird moving between the slopes and the forest canopy in the breeding season, which is hard to follow; the page tells the move as the Distribution section has it.",
+  "The 1838 book says the bird is “only to be found” in the forests of the southern states of Mexico; the article has it as far as western Panama. The page tells the book’s words as the book’s, under Habitat.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3; the article states the same status twice and names no year.",
+  "The wingspan: no source in hand gives one; the game card prints 62 cm, and of the card only the nest is shown.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the 18 days on the eggs (above).",
+  "Food pictures: “fruits” under the cherry and “insects” under the beetle were both read before, each as a stand-in; the line under the pictures names them. Frogs, lizards and snails are said in a line: the build has a frog, but no reader has held it against “frogs”.",
+  "The count of species it feeds on: the sentence gives 41 to 43 species right after calling the birds fruit-eaters and does not say outright what the species are. A second reader took them for fruit species and doubted a wider name, so the row is named “Fruit species it feeds on”.",
+  "Length: 60 statements and about 1,150 words on the face, above the guide’s 900 to 1,000 for a page with a map and rulers: the legend with its eight places and the line under the map take some 200 of them. The cuts made for length stand under candidates; a reader may rule that more should go."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "it says only that more monitoring might one day move the bird into a higher category: no other status is stated, and no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s7",
+   "why": "its word “threatened” is said of cloud forests as an ecosystem, not of the bird: no status of the bird, and no year"
+  }
+ ]
+}

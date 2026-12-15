@@ -1,0 +1,718 @@
+{
+ "bird": "Peucaea cassinii",
+ "slug": "cassins-sparrow",
+ "name": "Cassin's Sparrow",
+ "sources": {
+  "wikipedia": "Cassin%27s_sparrow",
+  "wikidata": "Q2229803"
+ },
+ "why": [
+  "The lead is the song flight: the article says twice that the bird is known best by its song and its skylarking, and it gives the height of the flight, which stands as the one bar of the lead.",
+  "There is no book and no picture, so the look of the bird is told in words under “Size and look”. The length is in inches only, so it stands in a line and not as a figure. Food is the fullest part, because the article gives a count from a watched nest."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male takes off from a bush or another open perch, climbs into the air and sings on his way back down. This song flight is called skylarking.",
+      "on": [
+       "wp:Song/p3/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high he climbs",
+        "stat": {
+         "id": "flight-height",
+         "fig": "5–10",
+         "unit": "m",
+         "as": "as much as 5 – 10 m",
+         "on": [
+          "wp:Song/p3/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Coming down, he glides or flutters in a curve and lands on a bush close by or on the ground.",
+      "on": [
+       "wp:Song/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "He keeps his wings flat, bends his head back and lifts his tail.",
+      "on": [
+       "wp:Song/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Only a few kinds of sparrow are known to skylark. This one is among them.",
+      "on": [
+       "wp:Song/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The singing is done by the males alone.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "A Cassin’s Sparrow measures 5 to 6 inches. He and she are the same grey, but he is bigger.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "For a sparrow it is fairly big. It is plain and greyish, with no marks that catch the eye.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It has dark marks on its back and its sides, and its belly is whitish.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Adult/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "The tail is long and roundish, grey-brown, and white at the corners.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "tail1b",
+      "say": "In the air the white feather tips of the tail sometimes show. Late in summer these tips can be worn down, in part or altogether.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Adult/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Botteri’s Sparrow looks much like it in size and marks, but its grey is weaker. The surest way to tell the two apart is the song of the Cassin’s Sparrow.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Brushy grassland is where it is commonly found. It is nomadic: a wanderer.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its homes differ a little from one part of the range to another. Two things seem to be needed everywhere: grass, usually short, and shrubs.",
+      "on": [
+       "wp:Habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The shrubs may be oaks, rabbitbrush, hackberry, sage or mesquite. Plants with a shrub’s shape will do as well: bunch grasses, ocotillo, paddle cacti or yucca.",
+      "on": [
+       "wp:Habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Why shrubs? The bird needs perches: to sing from, and to start its song flight from.",
+      "on": [
+       "wp:Habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "The mix, it appears, can differ widely: from grassland with very few shrubs to shrubland with grass growing in it.",
+      "on": [
+       "wp:Habitat/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "hab4b",
+      "say": "One watcher noted that when fledged young were about, the mesquite thickets in a territory were clearly preferred.",
+      "on": [
+       "wp:Habitat/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer it eats mainly insects. In autumn and winter it eats seeds, from grasses and weeds.",
+      "on": [
+       "wp:Diet/p2/s1",
+       "wp:Diet/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "What the young are fed is insects, almost nothing else.",
+      "on": [
+       "wp:Diet/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Grasshoppers among one nest’s insects",
+        "stat": {
+         "id": "grasshopper-share",
+         "fig": "95",
+         "unit": "%",
+         "as": "95%",
+         "on": [
+          "wp:Diet/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "In 1984 one nest was watched for 18 hours. The chicks were brought 208 insects, and 197 of them were grasshoppers."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food mostly or only on the ground. It hops about in fairly open spots and picks things off the ground or off the stems of plants.",
+      "on": [
+       "wp:Diet/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Searching the leaves of mesquite and other shrubs became common only once there were chicks. The fledged young seemed to get most of their food there, not on the ground.",
+      "on": [
+       "wp:Diet/p4/s4",
+       "wp:Diet/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3 to 5 eggs",
+        "on": [
+         "wp:Habitat/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid by the female: three, four or five.",
+      "on": [
+       "wp:Habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it mixes various weeds and grasses. The nest sits in grass.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Low shrubs are often used as a place for the nest too.",
+      "on": [
+       "wp:Habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The singing season is long: it begins in mid-February and lasts into early September, depending on the place.",
+      "on": [
+       "wp:Song/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Some people report a good deal of singing at night when the season is at its height.",
+      "on": [
+       "wp:Song/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When the breeding season begins, a male sings only from an open perch where he stays put, and males often answer one another with the main song. Song flights are rare until later, when the females come back.",
+      "on": [
+       "wp:Song/p3/s2",
+       "wp:Song/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The main song opens softly, with a single or double note. Then comes a long, high trill that stays on one pitch. After it there are usually two notes, lower and set well apart.",
+      "on": [
+       "wp:Song/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "If something scares it up, it heads for a fence or a bush, or it may simply drop into the grass again.",
+      "on": [
+       "wp:Diet/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Writers often call it secretive and hard to watch when it is not singing. But one watcher found that the birds readily put up with someone watching, above all when the breeding season was young.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Song/p1/s4",
+      "from": "Midland County, Texas"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole, though its sentence names only one county there, Midland County, and tells of the bird there in spring.",
+    "on": [
+     "wp:Song/p1/s4"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s article. Texas is coloured whole for one county, Midland County, which that sentence names for the bird in spring; the map’s legend has no word for spring, so Texas stands under Lives. Nebraska and Mexico, the two ends of the range in the first line below, are not coloured: this map colours no land for the end of a range. The south-central states of the second line are not named one by one, so they are not drawn.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The range begins in the west of Nebraska and ends in the north-central part of Mexico.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "South-central states are among the places where it is found.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It is seldom found in the north of its range, and rainfall might be why.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Some birds, mostly in the east of the range, are redder above. Rare as they are, such red birds have turned up even on the Farallon Islands, far away off California.",
+      "on": [
+       "wp:Juvenile/p2/s1",
+       "wp:Juvenile/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From 1955 to 1989 there were fewer of these sparrows than average. Even so, their number climbs and drops from one year to the next.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In its first six months a young bird replaces all its pennaceous (firm, flat) body feathers twice.",
+      "on": [
+       "wp:Juvenile/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Such an extra moult has been found, so far, in 16 kinds of North American passerines, the perching birds.",
+      "on": [
+       "wp:Juvenile/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Does it need to drink? Two writers reported that it seems to live very well with no water to drink.",
+      "on": [
+       "wp:Diet/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The article says that this seems to rest on little: few records of the bird drinking, nests mostly far from water, and birds that seldom go outside their territories. Another watcher saw birds drink from a small pool right after rain.",
+      "on": [
+       "wp:Diet/p3/s2",
+       "wp:Diet/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The main song differs from one male to the next. The difference is big enough that studies of the birds have used the song to tell single males apart.",
+      "on": [
+       "wp:Song/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name honours John Cassin, a student of birds from Philadelphia.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Samuel W. Woodhouse described the bird in 1852. His specimen came from near San Antonio in Texas.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its first scientific name was Zonotrichia cassinii.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Later it was put in the genus Peucaea and in the end in Aimophila. The American Ornithologists’ Union brought Peucaea back in 2010, and the bird became Peucaea cassinii again.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has no recognised subspecies or races.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Ten adults were opened in the nesting season: animal and plant food were about equal in them (52% and 48%); five migrants had 99% animal food.",
+   "on": [
+    "wp:Diet/p2/s5",
+    "wp:Diet/p2/s6"
+   ],
+   "why": "two small samples of stomachs; the count at the watched nest tells a child more, and Food has its four tiles"
+  },
+  {
+   "say": "Other small animals named as its food: moths, snails, spiders, weevils, wasps, bees, ants and true bugs.",
+   "on": [
+    "wp:Diet/p2/s2"
+   ],
+   "why": "a list; the three main insects stand under the pictures"
+  },
+  {
+   "say": "There is one report of it eating the flower buds of a blackthorn bush.",
+   "on": [
+    "wp:Diet/p2/s7"
+   ],
+   "why": "a single report"
+  },
+  {
+   "say": "A second song, made of trills and of chip and buzz notes, comes before the main song; the birds also have a range of calls, to which writers give different uses.",
+   "on": [
+    "wp:Song/p2/s3",
+    "wp:Song/p2/s4"
+   ],
+   "why": "the second song’s name stands in quotation marks in the article and its notes are told by sound words; left out, so that no line comes near a call written out"
+  },
+  {
+   "say": "A second flight song is given only by adults that are on edge; chicks have a call of their own.",
+   "on": [
+    "wp:Song/p1/s5",
+    "wp:Song/p1/s6"
+   ],
+   "why": "both sentences tell the voice by sound words; Behaviour has its four tiles"
+  },
+  {
+   "say": "The article writes the song out in letters.",
+   "on": [
+    "wp:Song/p1/s1"
+   ],
+   "why": "a song written out in letters is not shown on a page"
+  },
+  {
+   "say": "A book on spring in Texas is quoted on the song as a sign of spring in Midland County.",
+   "on": [
+    "wp:Song/p1/s4"
+   ],
+   "why": "what is said of the voice stands inside quotation marks, as the book’s own words; not retold in any line"
+  },
+  {
+   "say": "Fine points of the plumage: the streaked head with a buff stripe over the eye, the brownish grey bill, the dark brown eye, a pale yellow feather group at the bend of the wing, a wing bar, pinkish legs.",
+   "on": [
+    "wp:Adult/p1/s1",
+    "wp:Adult/p1/s2",
+    "wp:Adult/p1/s3",
+    "wp:Adult/p1/s6",
+    "wp:Adult/p1/s7",
+    "wp:Adult/p1/s13"
+   ],
+   "why": "a field guide’s detail in a birder’s words; too fine for a child of ten and for a page without a picture"
+  },
+  {
+   "say": "Young birds look much like the adults.",
+   "on": [
+    "wp:Juvenile/p1/s1"
+   ],
+   "why": "a plain fact with a long list of feather detail"
+  },
+  {
+   "say": "Grown birds moult their body feathers little by little all through the breeding season.",
+   "on": [
+    "wp:Juvenile/p3/s2"
+   ],
+   "why": "the young bird’s double moult is the more surprising half of the sentence"
+  },
+  {
+   "say": "It was long placed with Botteri’s and Bachman’s Sparrows in one group of the genus Aimophila, and the genus was much argued over.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "a history of classification; the three names it has had are enough for Its names"
+  },
+  {
+   "say": "Unusual conditions may bring it to sing at times of the year when it usually does not.",
+   "on": [
+    "wp:Song/p2/s4"
+   ],
+   "why": "vague: the sentence says neither which conditions nor which times"
+  },
+  {
+   "say": "Males with a territory sit low to sing: on the ground, in grass or in low bushes.",
+   "on": [
+    "wp:Song/p3/s1"
+   ],
+   "why": "the lead and Behaviour already say where a male sings from"
+  },
+  {
+   "say": "It forages slowly and methodically, one watcher reported.",
+   "on": [
+    "wp:Diet/p4/s3"
+   ],
+   "why": "one watcher’s impression; Food has its four tiles"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Cassin's sparrow”, the revision of 14 October 2026: no sentence gives one. Wikidata, item Q2229803, revision 2533995619: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Cassin's sparrow”, the revision of 14 October 2026: no sentence gives one. Wikidata, item Q2229803, revision 2533995619: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The size: the article’s opening calls the bird medium-sized, its description fairly large. The page follows the description and says “fairly big”.",
+  "The length stands in inches only (5 to 6) in the article. The page gives it in a line as the sentence has it and turns it into no metric figure: a figure of a page is metric and must stand in its sentence.",
+  "Wikidata gives an incubation of 11 days and names the Handbook of the Birds of the World as its source, a work this site links and never copies. It is not shown, and the article gives no incubation.",
+  "The nest: one sentence puts it in grass, another speaks of low shrubs often used for it. The page tells both.",
+  "The singing season: one sentence gives February and September as its ends, another the middle of February and early September, with the place deciding. The page gives the second.",
+  "The clutch sentence has a slip of the pen before its numbers; the figure 3 to 5 is plain all the same.",
+  "The status is Wikidata’s, of the Red List’s edition 2021.3. The article’s text states no status.",
+  "The map, first drawing: Texas whole, by the clause for a part of a land, for the county in the sentence on spring; and Mexico whole, by the clause for an end that joins another fill, for the opening’s sentence, which tells the range only by its two ends. Nebraska, the other end, was left plain, because it would have stood apart. A second reader read the Mexico fill false (an end of a range is a limit and no place of the bird) and doubted the Texas fill (the sentence lets one infer that the bird is there and does not state that it lives there). Both fills were taken out, and a note stood in the map’s place.",
+  "The map, second drawing: the note in the map’s place was read false and, worded anew, doubted, by two readers who both held that the county in Texas is a place of the bird in spring (one of them also that the two ends may be read as parts where the bird lives). The readers disagree, and a page must have a map or the note. Texas was put back, as a land the bird is told of in a season is filled under Lives, and the line under the map says that the sentence tells of spring. Nebraska and Mexico stay plain. For whoever decides on maps: a range told only by its two ends, and a land named for one county in one season.",
+  "Texas is named a second time for the first specimen of 1852 (near San Antonio), told under Its names; California stands for islands where rare red birds were seen, far from the range, and is not filled; the south-central states are not named one by one."
+ ]
+}

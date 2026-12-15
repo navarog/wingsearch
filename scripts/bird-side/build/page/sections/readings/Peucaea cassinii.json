@@ -1,0 +1,810 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The male takes off from a bush or another open perch, climbs into the air and sings on his way back down. This song flight is called skylarking.",
+   "key_sha256": "0236cd5219ec00990dfc2fb311d4a608d7676ac1d49b405a21a3297f644d2e59",
+   "note": "The grounds say the male \"flies up […]\" and \"sings as he […]\". They name this \"flight songs (or skylarking)\", so the line matches.",
+   "rests_on": [
+    "wp:Song/p3/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "flight-height",
+   "kind": "fig",
+   "round": "9005",
+   "verdict": "true",
+   "line": "How high he climbs: up to 5–10 m",
+   "key_sha256": "e37c6520b4a6b575f2e9644848d6ff5267e9f684ea3627a8134f35b2391f38a8",
+   "note": "The grounds say \"to as much […]\". The line keeps the number, the span, the unit and the hedge (\"up to\").",
+   "rests_on": [
+    "wp:Song/p3/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Coming down, he glides or flutters in a curve and lands on a bush close by or on the ground.",
+   "key_sha256": "97eeba9bac2efa0642b7e11067b270ce2b8162a3a9a838309cc330e77600d790",
+   "note": "The grounds say he \"glides or […]\", which the line restates.",
+   "rests_on": [
+    "wp:Song/p3/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "He keeps his wings flat, bends his head back and lifts his tail.",
+   "key_sha256": "4affd69ca82abe82659328ffc0cca5c86b5b91dbf8e1fe9e8b602a1f02e5ba35",
+   "note": "The grounds say \"wings are held […]\" during the descent, which the line restates.",
+   "rests_on": [
+    "wp:Song/p3/s5"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Only a few kinds of sparrow are known to skylark. This one is among them.",
+   "key_sha256": "5f3ed2f7f0978b8d3d201ab2d32fb1eb02b3e82c17acd3a6b025f9ffc1e42912",
+   "note": "The grounds say the males are \"one of […]\". The line keeps \"only a few\" and \"known\".",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The singing is done by the males alone.",
+   "key_sha256": "52aa21c5de4c1305a054ba5298a95e20073ae360e29b7699de55d15974777c78",
+   "note": "The grounds say \"Only the males sing\".",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "size1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "A Cassin’s Sparrow measures 5 to 6 inches. He and she are the same grey, but he is bigger.",
+   "key_sha256": "11dcec5e060f8640104a0c7158fc3ccb1dd7062ecee0636728dbac810390b1b7",
+   "note": "The grounds say both sexes are \"the same […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "For a sparrow it is fairly big. It is plain and greyish, with no marks that catch the eye.",
+   "key_sha256": "0fcf652fee346c907b51fcc273179544137939173b4bfaa0d3cbf9b3d93f87cf",
+   "note": "The grounds call it \"a fairly large […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "It has dark marks on its back and its sides, and its belly is whitish.",
+   "key_sha256": "a01f2b41f60fdbc5f19c779e01b52c7e1538256dcaeb5d324a7ac615ff27e1ba",
+   "note": "The grounds say it \"has dark marks […]\" and \"the belly is whitish\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Adult/p1/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The tail is long and roundish, grey-brown, and white at the corners.",
+   "key_sha256": "c0274a7f1421159554cf39a602bb7cca8c590a87a8500bea329487f4c5557b1f",
+   "note": "The grounds say \"long tail, gray […] \"the long, roundish tail\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "tail1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "In the air the white feather tips of the tail sometimes show. Late in summer these tips can be worn down, in part or altogether.",
+   "key_sha256": "355f64a2a43d52760c3f6f268fe60cb0f6692810a7d122bc5e367e615ea65250",
+   "note": "The grounds say the white tips are 'sometimes apparent' in flight and 'by late […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Adult/p1/s12"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Botteri’s Sparrow looks much like it in size and marks, but its grey is weaker. The surest way to tell the two apart is the song of the Cassin’s Sparrow.",
+   "key_sha256": "4152b49b33dd91854fd58646e574c6c55cd58c363e3ce52842898545e152a18d",
+   "note": "The grounds say Botteri's resembles it 'because of its […]', and 'the best way […].",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Brushy grassland is where it is commonly found. It is nomadic: a wanderer.",
+   "key_sha256": "446ce8c88ceca5f18bc6a7e5e75dc864934a8c55a34dc8930e0e29b513b92f87",
+   "note": "The grounds say it 'can commonly be […]'. 'A wanderer' only puts 'nomadic' in plainer words.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Its homes differ a little from one part of the range to another. Two things seem to be needed everywhere: grass, usually short, and shrubs.",
+   "key_sha256": "bb9fdb18b783bf6339a03fb43b47768d4288d261a83f6153eaba2827e35a55eb",
+   "note": "The grounds say 'slightly different habitats […]' and that the common denominator 'seems to be' a grass component […]. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The shrubs may be oaks, rabbitbrush, hackberry, sage or mesquite. Plants with a shrub’s shape will do as well: bunch grasses, ocotillo, paddle cacti or yucca.",
+   "key_sha256": "5a5e30f01a0489d383c1545c9682d7c0de2daad5d77bb3fb23e672d97d8d8126",
+   "note": "The line gives the same shrub species and the same 'vegetative forms that […]' as the grounds, and keeps 'may be'.",
+   "rests_on": [
+    "wp:Habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Why shrubs? The bird needs perches: to sing from, and to start its song flight from.",
+   "key_sha256": "e90838ef5be5d441f359ddf8b8dc15d22b50506e71240ef00e31e1dc297612af",
+   "note": "The grounds give the 'need for perches […]'. The line leaves out nest placement, which is allowed.",
+   "rests_on": [
+    "wp:Habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "doubt",
+   "line": "The mix can differ widely: from grassland with very few shrubs to shrubland with grass growing in it.",
+   "key_sha256": "14cb6838f4d936414f72d896149c65ccd474dc66906f7a91d0b9e4ec16e98c4d",
+   "note": "The source hedges with 'It appears that' the proportions 'cover a wide range'. The line states 'The mix can differ widely' without that hedge.",
+   "rests_on": [
+    "wp:Habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab4b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "One watcher noted that when fledged young were about, the mesquite thickets in a territory were clearly preferred.",
+   "key_sha256": "d8c6449ca609829d73fbcdbda06672a021ef28161d3ac9944d0f9176777b7a10",
+   "note": "The grounds say 'Schnase (1984) also […]'. 'One watcher' is a plain stand-in for the cited author.",
+   "rests_on": [
+    "wp:Habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "In summer it eats mainly insects. In autumn and winter it eats seeds, from grasses and weeds.",
+   "key_sha256": "ab6927a1a895f54019a4c8423aa936669dce2c518bf80f5c3111921eef9eadf9",
+   "note": "The grounds say the summer diet 'consists primarily of insects' and that 'in fall and winter' it eats 'the seeds of […]'.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s8"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "What the young are fed is insects, almost nothing else.",
+   "key_sha256": "cfa57da4ec2621d1ac5cd46d53a35ef34943171ce586e550ebf5fd4ab4ea8510",
+   "note": "The grounds say 'The young are […]'.",
+   "rests_on": [
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "grasshopper-share",
+   "kind": "fig",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Grasshoppers among one nest’s insects: 95%",
+   "key_sha256": "542f29aa81394e4349bf83fa86334fb7fe4d93248f7a7f36524bfe492518fb9a",
+   "note": "The grounds say that of 208 […] at one nest over 18 hours, 197 (95%) were […]. The figure, the unit and the subject all match.",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "It looks for food mostly or only on the ground. It hops about in fairly open spots and picks things off the ground or off the stems of plants.",
+   "key_sha256": "724ad30d46ab106b8a3232282c4b1d845fe26b59481325aec3af97288d8de4fc",
+   "note": "The grounds say it forages 'mostly or entirely […]'. The line keeps the hedge 'mostly or only'.",
+   "rests_on": [
+    "wp:Diet/p4/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Searching the leaves of mesquite and other shrubs became common only once there were chicks. The fledged young seemed to get most of their food there, not on the ground.",
+   "key_sha256": "7b86a39037a1caa0c6031b1ac98e506d2ba8a5dbe00d22e072848990bb2a3e45",
+   "note": "The grounds say foliage gleaning in mesquite and other shrubs […]' and that fledglings 'apparently acquired […]'. The line keeps the hedge 'apparently' as 'seemed'.",
+   "rests_on": [
+    "wp:Diet/p4/s4",
+    "wp:Diet/p4/s5"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "20f15d1b1349cb554e0b1a8d86406f05aaf3b0b1c0fe749db988b8abf3ccb520",
+   "note": "The grounds say 'The female lays […]', which matches 3–5 eggs.",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The eggs are laid by the female: three, four or five.",
+   "key_sha256": "fb1a8d17631a18e270ded0019f0baa0523ec4dcb67ab1d9c24b4d76f03523ffe",
+   "note": "The grounds say 'The female lays […]', which matches the line.",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "For its nest it mixes various weeds and grasses. The nest sits in grass.",
+   "key_sha256": "03e0851d27feedad1c69948f6387b2c3b5b59a7afa907648a28f3f01e39f3738",
+   "note": "The grounds say the nest 'is in […]', which matches the line.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Low shrubs are often used as a place for the nest too.",
+   "key_sha256": "8668d46b33c89082721b5474bb127da1d1b2b63517cfb9bae4df110a2c8f1b5e",
+   "note": "The grounds speak of 'its frequent use […]', which carries 'often used as a place for the nest'.",
+   "rests_on": [
+    "wp:Habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The singing season is long: it begins in mid-February and lasts into early September, depending on the place.",
+   "key_sha256": "0287a863a58c7ab5e711cee11001959c5f744dfefc8783b9535a1c4c44036118",
+   "note": "The grounds say 'Song can be […]'. The line keeps the span and the hedge 'depending on the place'.",
+   "rests_on": [
+    "wp:Song/p3/s6"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Some people report a good deal of singing at night when the season is at its height.",
+   "key_sha256": "eebe49db81b1e7ff97a68cccaf986b142d0eae2ae8e1b4925b051bb43de7c02f",
+   "note": "The grounds speak of 'considerable night singing […]', which matches the line.",
+   "rests_on": [
+    "wp:Song/p3/s6"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "When the breeding season begins, a male sings only from an open perch where he stays put, and males often answer one another with the main song. Song flights are rare until later, when the females come back.",
+   "key_sha256": "7849e7707c22f1ed0ec3f941a951e075e9ddbd1564f926f504cf838eb7552692",
+   "note": "The grounds say 'all song is […]', and that flight songs are 'infrequent until […]'. The line matches both.",
+   "rests_on": [
+    "wp:Song/p3/s2",
+    "wp:Song/p3/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The main song opens softly, with a single or double note. Then comes a long, high trill that stays on one pitch. After it there are usually two notes, lower and set well apart.",
+   "key_sha256": "cca8502f3e134cba81178053e47fcc5c8b07d0c218fffd679493af2e8fcfd5ef",
+   "note": "The grounds give a soft double […], a long high trill on one […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Song/p2/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "If something scares it up, it heads for a fence or a bush, or it may simply drop into the grass again.",
+   "key_sha256": "f95cccab09c558f5ca116ed817eafd9c85e04a8012e6c6a3274f0f001028760e",
+   "note": "The grounds say 'When flushed, they […]'. The line keeps 'may'.",
+   "rests_on": [
+    "wp:Diet/p4/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Writers often call it secretive and hard to watch when it is not singing. But one watcher found that the birds readily put up with someone watching, above all when the breeding season was young.",
+   "key_sha256": "078c6bd4e623c4560b1ec9cd6dfe953a17a8e24fa9636db8bb4003756e34e56e",
+   "note": "The grounds say 'often characterized in […]' and that Schnase (1984) found the birds 'readily accommodated the […]'. 'One watcher' is a fair plain rendering of that single cited observer.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "which",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Texas is filled whole, though its sentence names only one county there, Midland County, and tells of the bird there in spring.",
+   "key_sha256": "6a12ac9b98fa08c24aec5d9cd78b662e96a0efb0d5b9b5eccf86affc6f9e004b",
+   "note": "The legend and map grounds show Texas filled whole for 'Midland County, Texas'. The sentence names only that county, as a place where the trills are a clue that […]. The line says truly what the map does, as T11 allows the line under the map to say which.",
+   "rests_on": [
+    "wp:Song/p1/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The range begins in the west of Nebraska and ends in the north-central part of Mexico.",
+   "key_sha256": "ec33688af7b323708421e194318b518c3529492747df659624053b6005f4396c",
+   "note": "The grounds say the range 'is from […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "South-central states are among the places where it is found.",
+   "key_sha256": "595181e883f3cfb03913bd7bc7c5d5d06da6b55f0947dab7a7667e58d1801a90",
+   "note": "The grounds say 'The sparrow can […]'. 'Among the places' adds nothing beyond that.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "It is seldom found in the north of its range, and rainfall might be why.",
+   "key_sha256": "847ad22164aab35bbb22181d94c393360bb3ec2e00ed526d7ff5e96ab5d7e9a2",
+   "note": "The grounds say it is 'rarely found […]'. 'Seldom' and 'might' keep the source's sense and hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Some birds, mostly in the east of the range, are redder above. Rare as they are, such red birds have turned up even on the Farallon Islands, far away off California.",
+   "key_sha256": "6f4ae365f5e678c3b9dbbf9a8ce19392874e556d0b0e3033cf5fdf1108d71500",
+   "note": "The grounds say 'mainly in the […]', 'more rufous above', and that the rufous morph, 'although rarer', 'has been observed […]'. 'Rare as they are' is a plain rendering of 'rarer'.",
+   "rests_on": [
+    "wp:Juvenile/p2/s1",
+    "wp:Juvenile/p2/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "From 1955 to 1989 there were fewer of these sparrows than average. Even so, their number climbs and drops from one year to the next.",
+   "key_sha256": "bf635461839f9813d97881ef3cb2b9ec43753c207b0fd41757953987a412d917",
+   "note": "The grounds say 'Between 1955 and […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "In its first six months a young bird replaces all its pennaceous (firm, flat) body feathers twice.",
+   "key_sha256": "58246b3dde47fab4f0ce1d0170de510e8061844356a827e113feedd56ac9baf9",
+   "note": "The grounds say 'They replace all […]'. The gloss of 'pennaceous' adds no claim.",
+   "rests_on": [
+    "wp:Juvenile/p3/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Such an extra moult has been found, so far, in 16 kinds of North American passerines, the perching birds.",
+   "key_sha256": "a98c4af87b6182163f432a96ab6a50e13409cb561565c78a1499be3fb77ac443",
+   "note": "The grounds say the moult has been \"found in […]\". \"So far\" keeps the \"to date\", and \"the perching birds\" is only a plain gloss of passerines.",
+   "rests_on": [
+    "wp:Juvenile/p3/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Does it need to drink? Two writers reported that it seems to live very well with no water to drink.",
+   "key_sha256": "7e4f943109825bd852598d2db0043999969a7c16824f088266debdaeb0cb395a",
+   "note": "The line follows \"Williams & LeSassier (1968 […]\": two authors, and the hedge \"seem\" is kept.",
+   "rests_on": [
+    "wp:Diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The article says that this seems to rest on little: few records of the bird drinking, nests mostly far from water, and birds that seldom go outside their territories. Another watcher saw birds drink from a small pool right after rain.",
+   "key_sha256": "6c8c21ed79b25ac80ae1604b9b1bb74560b9431ff94a6aa0467a708817c69dc7",
+   "note": "The grounds say the conclusion \"appears to […]\". They also say Schnase saw birds \"drinking water […]\"; the line's summary stays within these words.",
+   "rests_on": [
+    "wp:Diet/p3/s2",
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The main song differs from one male to the next. The difference is big enough that studies of the birds have used the song to tell single males apart.",
+   "key_sha256": "ad51b0ee5bdb39ed4727ff0e6c72d40bd340ba28dca6785ece53bd56858f9b23",
+   "note": "The grounds say there is \"enough […]\", which the line restates.",
+   "rests_on": [
+    "wp:Song/p2/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Its name honours John Cassin, a student of birds from Philadelphia.",
+   "key_sha256": "6dc92c0e742c68f8fac5ea19e33668a419b8535a129c49e2f68e88346b3501fb",
+   "note": "The grounds say the bird was named \"in honor of […]\"; \"a student of birds\" is a plainer word for ornithologist.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Samuel W. Woodhouse described the bird in 1852. His specimen came from near San Antonio in Texas.",
+   "key_sha256": "a07bd3010df25c5a18849f27566cd012859ee073ed402e43a44988e1d71c4763",
+   "note": "The grounds say it was \"described in […]\", as the line does.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Its first scientific name was Zonotrichia cassinii.",
+   "key_sha256": "77d9e3a4574876ac71e3258e8cbc9272f6d46d4cde4582544ea247706610de44",
+   "note": "The grounds say \"The species was […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Later it was put in the genus Peucaea and in the end in Aimophila. The American Ornithologists’ Union brought Peucaea back in 2010, and the bird became Peucaea cassinii again.",
+   "key_sha256": "e138bc160398317c1ccc5c95fb8bafb0de67f2a70cccf08b4daad8881b4076d0",
+   "note": "The grounds say it was \"subsequently […]\". They also say that \"In 2010, the […]\", moving the bird \"back to Peucaea cassinii\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "9005",
+   "verdict": "true",
+   "line": "It has no recognised subspecies or races.",
+   "key_sha256": "e33da9d4e438723a5da6e454970fd8c89250a146cf93321be3f1d185292b03b6",
+   "note": "The grounds say \"No subspecies or […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Cassin's sparrow”, the revision of 14 October 2026: no sentence gives one. Wikidata, item Q2229803, revision 2533995619: no mass.",
+   "key_sha256": "eee9af6ebf42b100d5fd48a3586167057e95888d249c147a2984e3e860baaee9",
+   "note": "No sentence, list, table, caption or box of the article gives a weight; it gives only a length of \"5 to 6 inches\". The Wikidata statements read have no P2067 mass, and the revision and date match the texts read."
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Cassin's sparrow”, the revision of 14 October 2026: no sentence gives one. Wikidata, item Q2229803, revision 2533995619: no wingspan.",
+   "key_sha256": "0652df89855a2c6886a249d1c65d857191bc044fbe9b980372da47a12169256b",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan. The Wikidata statements read include no P2050, and the revision date of 14 October 2026 matches the article's last edit."
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "9005",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "e83942ac55b7e7bbdd104392b1b4aef88845e38c63eaf52e6306ccebd8f59621",
+   "note": "The picture under “beetles” is delapouite/flying-beetle, a beetle with its wings spread, which the reader judged a stand-in. So saying a flying beetle stands for “beetles” is right.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "9005",
+   "verdict": "true",
+   "line": "In 1984 one nest was watched for 18 hours. The chicks were brought 208 insects, and 197 of them were grasshoppers.",
+   "key_sha256": "abc1c194d362371a7dbb5fde71e21fa343c1275ce075ace3a1225634865f7180",
+   "note": "The grounds say one nest was watched for 18 hours […], and of 208 insects […]. The line matches this.",
+   "rests_on": [
+    "wp:Diet/p2/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "9005",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s article. Texas is coloured whole for one county, Midland County, which that sentence names for the bird in spring; the map has no word for a season, so Texas stands under Lives. Nebraska and Mexico, the two ends of the range in the first line below, are not coloured: this map colours no land for the end of a range. The south-central states of the second line are not named one by one, so they are not drawn.",
+   "key_sha256": "42693d5bb0cc2415af04696ad58fa5531859c651a1599af9b155d62f57b59a69",
+   "note": "Most of the line holds: filling Texas whole for a named part is allowed by T11, the range ends are not drawn as limits, and the south-central states are not named one by one (T8). But “the map has no word for a season” is not so: T3 says the legend has “Winters” and lacks only a word for summer, autumn or passage (here spring).",
+   "rests_on": [
+    "wp:Song/p1/s4",
+    "wp:lead/p2/s1",
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "9005",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Midland County, Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f54c3a52af019e02fa9ffd05899f7a81eda8809fe705e58a6a6b3c04f6701ffe",
+   "note": "The sentence has the bird's trills heard in Midland County, Texas, as a sign of spring, so the bird is found there in that season. T3 allows such a land under Lives, and T11 lets a writer fill the land whole for a named part, which the page does and says.",
+   "rests_on": [
+    "wp:Song/p1/s4"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "9005",
+   "verdict": "true",
+   "line": "The song flight",
+   "key_sha256": "e9bebc8fe8f42dcf2a8e548b934f0899fd96cdc48f8d0556881cfafb8bb41edd",
+   "note": "Everything under “The song flight” is drawn from the skylarking sentences: the male flies up as much as […], then glides or flutters […], wings flat, head arched back, tail raised; only a few sparrows skylark; only the males sing. The title claims nothing more.",
+   "rests_on": [
+    "wp:Song/p3/s4",
+    "wp:Song/p3/s4",
+    "wp:Song/p3/s4",
+    "wp:Song/p3/s5",
+    "wp:Song/p1/s3",
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "9005",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6207259dba7240ce961d6cfc49c9286d6fe1e71146a8895853486229f9b74732",
+   "note": "The lines under “Size and look” give size (5 to 6 inches, males bigger) and plumage, tail, wear of the tips and the likeness to Botteri's sparrow. Each keeps its source's hedges (“sometimes”, “may be partly […]”), and the title covers them.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Adult/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Adult/p1/s12",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "9005",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints “nest: ground”, and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "9006",
+   "verdict": "true",
+   "line": "The mix, it appears, can differ widely: from grassland with very few shrubs to shrubland with grass growing in it.",
+   "key_sha256": "99de28015f6ca48fcb3a4aca8f60331764f68988f9026eed99599394e4b03165",
+   "note": "The ground says \"It appears that […]\". The line keeps the hedge \"it appears\" and only uses plainer words.",
+   "rests_on": [
+    "wp:Habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Peucaea cassinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "9006",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s article. Texas is coloured whole for one county, Midland County, which that sentence names for the bird in spring; the map’s legend has no word for spring, so Texas stands under Lives. Nebraska and Mexico, the two ends of the range in the first line below, are not coloured: this map colours no land for the end of a range. The south-central states of the second line are not named one by one, so they are not drawn.",
+   "key_sha256": "adff02289db1220929c8b190fe4403c1fcd802f16c37b558a816c7ec5d6c9ce4",
+   "note": "The map holds only Texas, from the sentence on Midland County and the spring trills. Filling the whole land for a named part, with the line saying so, is allowed by T11, and a fill under Lives for a seasonal presence is no fault by T3. Nebraska and Mexico are only the ends of a range (\"from western Nebraska […]\"), and \"south-central states\" names no land, so leaving them unfilled is as the rules say.",
+   "rests_on": [
+    "wp:Song/p1/s4",
+    "wp:lead/p2/s1",
+    "wp:Habitat/p1/s3"
+   ]
+  }
+ ]
+}

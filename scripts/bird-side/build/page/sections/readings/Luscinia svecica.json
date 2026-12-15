@@ -1,0 +1,1091 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Luscinia svecica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A male bluethroat has a throat of vivid, glossy blue. Below the blue there is usually a narrow band of black, and below that a broad band of brick red.",
+   "key_sha256": "a07850e071da6258ef5f8615845807fc1bda271be6d780cc17de12aefa64e960",
+   "note": "Matches 'vivid glossy blue […]', and the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Often the blue also has a spot at its centre, and the spot is either red or white.",
+   "key_sha256": "8853a0192150aa18af725c7ecff883cd49db1ecf98a3394bab09925c2cf38a52",
+   "note": "Matches 'additionally there is […]', with 'often' kept.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book describes two forms, perhaps three. The first, of Arctic and sub-Arctic Europe and Asia, has a red spot; the second, which breeds south of the Baltic, has a white one.",
+   "key_sha256": "caec3b65bc510e5f31351b6094d2ce9f544e000163321e9a157f555b5e27ea42",
+   "note": "Saunders 1899 says 'two, and perhaps three, forms': the first has 'its breeding-grounds in Arctic and sub-Arctic Europe and Asia' with a red spot, and the second 'breeds south of the Baltic' with the spot white. The book and year match the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the book’s third and rarer form the blue has no spot. Raised, its feathers show white at their bases, and so the book thinks it probably a development of the white-spotted form.",
+   "key_sha256": "bd10dad6d4dccd1e3eefa907a661398830f1698c6ba06aebab224f6783231faa",
+   "note": "Matches 'third and rarer form, the gorget is unspotted blue, but as the feathers, on being raised, show white at their bases, it seems probable that this last is an intensified development of the white-spotted form'. The hedge 'probable' is kept as 'probably'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "However different the males look, recent studies of their genes found the forms to vary only a little, and confirm that all are one species.",
+   "key_sha256": "5fbede4a2a9c0319f80ebf9fd6135d8764bdaa2fd458320750190cde3903cdf3",
+   "note": "Matches 'Despite the distinctive […].'",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its size: 13–14 cm",
+   "key_sha256": "b14a546f72463765bbd657860b832d95522033001675c21ce8cac5b06bd5b405",
+   "note": "The sentence gives 'similar in size […]', so the name 'size', the number and the unit all match.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The upper side is plain brown, all but the tail. That is brown too, but its outer corners are black, and it has red patches at the sides of its base.",
+   "key_sha256": "d1adcbafce60cda343da71f09fe11f0df39fd9d5cf476ef9360895f2fdb22e1f",
+   "note": "Matches 'plain brown above […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A strong white stripe runs above the eye.",
+   "key_sha256": "0d8dc6266c395ac4ad388a92fb4f6680428be29d6a7e4fae35d1ac1c2efe5110",
+   "note": "Matches 'It has a […]' and Saunders's 'a white stripe above the eye'.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A female usually has only a blackish crescent, with very little blue, on a throat and breast that are otherwise cream. Older females can develop plumage more like a male’s.",
+   "key_sha256": "310f3ddeadee51da8ce47161c292cfcff96f2bf4c75d0eb6f500734d8e26effc",
+   "note": "Matches 'usually have just […]'. The hedges 'usually' and 'can' are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The young, newly out of the nest, wear dark brown freckles and spots above and below. A few weeks on they moult, and in first-winter plumage males and females alike look like grown females.",
+   "key_sha256": "37b79dfb58fbca0aa03ad97e10720499ede36f3b86d9266f8e15970c72b6806c",
+   "note": "Matches 'freckled and spotted […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "For breeding it chooses wet birch woods or swamps full of bushes.",
+   "key_sha256": "461729f3b2af5516526463a87b1de4854463afcb1c990143ecdc3a2832e878ae",
+   "note": "The grounds say 'breeding in wet […]'. The line restates this plainly and leaves out the places, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In Czechia a cut-off population breeds high up in the north of the Carpathian Mountains. Another subspecies lives low down in the same area; height and way of life keep the two apart.",
+   "key_sha256": "989d032a3ce77c251fc8af8b8cedb9711b011717316d4b02bdf68ad096f48104",
+   "note": "The grounds say 'disjunct population ... breeds at high […]'. The line carries this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book lists its food: insects, mosquitoes above all, and their larvae, with earthworms and small seeds. Wikipedia too calls it an insect-eater.",
+   "key_sha256": "a344adc234c22909e08054acdcbb42364a085b10c8f44dbcd2b7fee76ae2f860",
+   "note": "The 1899 Saunders manual says 'insects—especially mosquitoes—and their larvæ, earth-worms and small seeds', and Wikipedia says 'insectivorous'. The source kind and year are right.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The nest is in a tussock, or low down in a thick bush.",
+   "key_sha256": "83293a5675f62c2f41c04f19f6d0494a59148e340fb7e651e63a0596db7f3259",
+   "note": "The grounds say 'It nests in […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says the nest is like the Redbreast’s and is placed in the side of a hummock among swampy thickets.",
+   "key_sha256": "236c36154f24ef23591a26d4d6a9f1bc17c6af74ea5ba41f5e8d0619022e5cea",
+   "note": "The 1899 book says 'similar to that of the Redbreast, is placed in the side of a hummock among swampy thickets'. The line matches.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The same book has the eggs laid about the middle of June. They are pale olive, with minute rufous (reddish) spots.",
+   "key_sha256": "c1587835bd767becd9e04fe799aeb3e3fffd6f9fb9af52b4d3ea35c2957ccacd",
+   "note": "The same 1899 book says 'laid about the middle of June, are pale olive with minute rufous spots'. The line keeps the hedge 'about'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The male’s song is varied, and he imitates a great deal.",
+   "key_sha256": "bc8aa2e8e4f9467d6dd71ff19a7f4a53f03ae95f7e64c8978c3c460fc168f6ca",
+   "note": "The grounds say 'The male has […]'. 'Imitates a great deal' is a fair plain rendering.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The call is the typical sound of a chat.",
+   "key_sha256": "884e29c12f92c20e1fa1a367077b8874abcf22a27ea70d7996f3a95a641ba9a6",
+   "note": "The grounds say 'a typical chat […]'. The line leaves out the word 'chack' but adds nothing.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says the cock is often bold and easy to see, while the female skulks in the undergrowth and is very seldom seen.",
+   "key_sha256": "064704eac4778e26f3ee75ed3f4deca3e41860581c9f01000433d43d98496e41",
+   "note": "The 1899 book says 'The cock is frequently bold and conspicuous, while the female skulks among the undergrowth, and is very seldom seen'. 'Often' keeps the hedge 'frequently'.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "moult",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days the moult takes: 40–45 days",
+   "key_sha256": "afb49b20f976322cf35f71facb0313e96259fabe60bfd8e4f8461061c66c58d7",
+   "note": "The grounds say the moult 'is completed in […]'. The number, unit and span match, and the name fits the figure.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "the book has the red-spotted form breed in the northern portions of Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "key_sha256": "977f5a96a7fc58c0e0d8582666e130e25d2d997e4274f216d5a58bd9cf267083",
+   "note": "The book says \"breeds in the northern portions of Scandinavia\" of the Red-spotted Bluethroat. T2 rules that a book's \"Scandinavia\" is drawn as Norway (main part) and Sweden, by the owner on 7 Dec 2026.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map6w",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "the book has the red-spotted form breed in Siberia, as far as Kamchatka; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia",
+   "key_sha256": "d594e09ff1e9d24611f45f0384e1833f08760dab35e669116bfab50f9882a466",
+   "note": "The book names Siberia itself as a breeding place: \"breeds in … Siberia as far as Kamchatka\". Only Kamchatka is the limit. T3 rules that \"Siberia\" is drawn as Russia in Asia, by the owner on 7 Dec 2026.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Each area is filled whole; of Russia the book names the north and the west, and its part in Europe is drawn. Holland is drawn as the Netherlands. For the book’s “Scandinavia”, of which it names the northern portions, Norway (its main part) and Sweden are filled, and for its “Siberia” Russia in Asia: both by rulings of the map’s owner. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "4444fbc42ee95e4ff64e465beedc886476f3f3de833a8e95e406a3aa56323c96",
+   "note": "The book names \"northern portions of … Russia\" and \"Western Russia\", and the map draws Russia (in Europe), filled whole as T7 and T13 allow. Holland is drawn as Netherlands (main part) (T16). Scandinavia and Siberia follow T2 and T3. The not-drawn list does name the places the book gives that are not filled.",
+   "rests_on": [
+    "range3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is a migrant that breeds in Europe, and also across the Palearctic. It has a foothold in the west of Alaska too.",
+   "key_sha256": "9086ac2c6717d1ac17213b6dba17a2258b29790cc8d8278027e2e2bf0cf31e84",
+   "note": "The sentence reads \"a migratory insectivorous […]\". The line leaves out the habitat, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its winter lands are the Iberian Peninsula, Africa’s northern half and southern Asia, the Indian subcontinent among other parts.",
+   "key_sha256": "cab3ab7396cbd4de93d7f9015fd92a070003bd55fee0506659e8986d8d70c830",
+   "note": "The sentence reads \"winters in the […])\", and the line keeps the \"among others\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book has the red-spotted form breeding in the north of Scandinavia and Russia, in the high Pamir region and in Siberia as far as Kamchatka, and migrating to China, India, Arabia and North-eastern Africa.",
+   "key_sha256": "951d1552a771df27c82e9cd47ba1dcce70214f067871dba662ef0f8873d274bc",
+   "note": "The 1899 book has the bird breeding in \"the northern portions of Scandinavia and Russia, the elevated Pamir region, and Siberia as far as Kamchatka\" and \"migrating to China, India, Arabia and North-eastern Africa\". \"High\" is a plain word for \"elevated\", and leaving out Alaska is allowed.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "status",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q26578, as it stood on 7 December 2026: its statement “IUCN conservation status” names no source.",
+   "key_sha256": "5f33da2463c952b324bf7be2721c6f9c3428119b05e1ebba391c221b49cc154f",
+   "note": "Wikidata's P141 gives \"least concern\" and \"Wikidata names no source for it\", so there is no status with a reference."
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says the Arctic form had been recorded in England since 1826, at irregular intervals: generally on the autumn migration, and sparingly in spring.",
+   "key_sha256": "4690b67002a390c4b7965eea119793801e2d8bc8470eca65c0fc9efa014ead80",
+   "note": "The book says \"Since 1826 this Arctic race has been recorded in England at irregular intervals, generally on the autumnal migration, and sparingly in spring\". The year 1899 matches the source.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Five were on record from Scotland, the book goes on, and none had yet been obtained in Ireland.",
+   "key_sha256": "d6e5af8f8c3331e56875ed852de4994d24b78bf5c949c3e25972073870f8b4a7",
+   "note": "The book says \"Five are recorded from Scotland … Not yet obtained in Ireland.\"",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Two groups of bluethroats that breed in the same area of Czechia go separate ways for the winter: the birds from high in the mountains fly to India, the low-level birds to Africa.",
+   "key_sha256": "7ce32b59d91acb4e670841b19b4a8d5d86d2ccc43dc3cba797bf3f54e7d5aeca",
+   "note": "The sentence has svecica breeding \"at high altitudes […] Czechia\" and cyanecula \"at low […]\". It says \"these birds migrate […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "After the summer moult a male’s new feathers end in pale tips, and these hide the pattern on his throat.",
+   "key_sha256": "02ba441178b80e9f0278646d08701e8e5a7fe7fc50a041d0aa5fa01a10e22f86",
+   "note": "The grounds say that after the summer […]\", and the sentence speaks of male plumage. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Late in winter and early in spring the tips wear away, and the feathers’ brighter bases show. In spring and summer he is at his brightest.",
+   "key_sha256": "4b727c4e9342018b92b5fcef59363c57d204e4cc979e1ebbede05927fb88ae70",
+   "note": "The grounds say \"These tips then […]\" and that the male plumage […]\". The line keeps both.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says the song, heard in the Arctic summer when there is no night, is described as rivalling the Nightingale’s in richness. It ends with a metallic sound.",
+   "key_sha256": "84748a4e208a8ede12064dab1c240a423a2f30388b473b78b2c1e5c2681f6b26",
+   "note": "Saunders, 1899, p. 36 gives the song \"as heard during the nightless summer of the Arctic regions\", \"described as rivalling that of the Nightingale in richness\", \"ending with a metallic ting ting\". The line keeps the hedge \"is described\", and the source and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758. He named it Motacilla svecica.",
+   "key_sha256": "0bc06e39bf222b3cf47c941a22b077bb110e44140c1232b2529633e73c8a42ed",
+   "note": "The grounds say \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "“Swedish” is what svecica means; the word is Modern Latin.",
+   "key_sha256": "d5e85dc7b61c4ad29ae91f9ef796544d0ee5e30659cd106c4497bb99dcd506e0",
+   "note": "The grounds say \"svecica is Modern […]\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Today it is one of four species in the genus Luscinia. Thomas Forster, an English naturalist, introduced that genus in 1817.",
+   "key_sha256": "413dd37f5ea9fc5a5ac55a22a40a928109567cfb154f2602ca80d1302c46e45a",
+   "note": "The grounds say \"now one of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It belongs to the family of Old World flycatchers. The bluethroat and other small European flycatchers like it are often called chats.",
+   "key_sha256": "94805b1ab170bd0de4165b4532e8cb510a5f7ba54ae77a1b40c080313bfc4cd9",
+   "note": "The grounds say \"in the Old […]\" and that it and \"similar small […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book names two of its forms the Red-spotted Bluethroat and the White-spotted Bluethroat.",
+   "key_sha256": "d8fe1a174b11c9ed4a305063cdcd6dbdf64b5fbcebd1f8e5649f540542266f76",
+   "note": "Saunders, 1899, p. 36 names \"the Red-spotted Bluethroat\" and \"the White-spotted Bluethroat\". The line says only that the book names two of the bird's forms so, which the grounds carry.",
+   "rests_on": [
+    "range3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Bluethroat”, the revision of 18 November 2026: nothing in it gives a weight. Wikidata, item Q26578, as it stood on 7 December 2026: no mass. Saunders, 1899, pp. 35–36: none.",
+   "key_sha256": "f3b09b43acd02e0dc61b2f37e983ecbd7a4cb5c7904dc47684024f77dd74aeed",
+   "note": "No sentence, list, table, caption or box row of the article gives a weight. The Wikidata statements hold no mass (P2067), and the Saunders passages give only length and wing."
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Bluethroat”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q26578, as it stood on 7 December 2026: nothing on either. Saunders, 1899, pp. 35–36: records of visits to Britain, and nothing on either.",
+   "key_sha256": "d24d7a637ce35ed95f0d0d40db0554d11bb635d2f1379204a34049daf1f65bb4",
+   "note": "The article gives only the box row \"Least Concern (IUCN 3.1)\", which is a status, not a threat or a trend, and no sentence speaks of either. Wikidata has only the status, and Saunders gives visit records to Britain (range1, habits1, range2) and nothing on threats or numbers."
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "8441728648795b1718a3f28a8d8cfa2897e7bd3177ad78845d59da523787b26f",
+   "note": "Both 'insects' and 'seeds' come from Saunders 1899, which says 'The food consists of insects… and small seeds'. The beetle picture is judged a stand-in for 'insects'.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The birds moult from July, when breeding is done, and finish before they migrate.",
+   "key_sha256": "74db57b5954d194d64d1be1d4dc3b22b719ced6c1e5fb2104205ff6d966f5acd",
+   "note": "The grounds say 'Moult begins in […]', and the line keeps all of this.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “the elevated Pamir region”, and the map does not draw it: a high mountain region, and not the name of one area of the map’s set.",
+   "key_sha256": "aa00c50ba32f67d47b88b9e91468351babe16926e1b2f25936ffe97c470aa9ae",
+   "note": "'The elevated Pamir region' is a high mountain region and not a name in the map's set. No ruling asks that it be drawn (T1, T12).",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Arabia and North-eastern Africa”, and the map does not draw it: no area of the map’s set has either name, and the second is a part of a continent told by a direction.",
+   "key_sha256": "01a8cbffaef18b4d0fbe7b59a5f1f626c98dbe52621d52141ab7881a46e42eec",
+   "note": "'Arabia' and 'North-eastern Africa' are not names of areas in the set. The second is a part of a continent given by a direction, so leaving them out goes against no ruling.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “From Egypt westward the White-spotted Bluethroat appears, and predominates in North-western Africa and South-western Europe”, and the map does not draw it: a starting point with a direction (“from … westward”), and parts of two continents told by directions; no area of the map’s set has such a name.",
+   "key_sha256": "2e63835f9cc09f4a4dc3300858ea51901143503ae17f6771c65a0db545883074",
+   "note": "'From Egypt westward' is a starting point with a direction. 'North-western Africa and South-western Europe' are parts of continents given by directions.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “as far south and east as Armenia and Afghanistan”, and the map does not draw it: the two ends of the range (“as far … as”), not places of their own.",
+   "key_sha256": "4d6a777f322f97942d3d99a4ea61fe8a2e0ad2e3db582d3f3ec4575e746c81a7",
+   "note": "'as far south and east as Armenia and Afghanistan' gives the limits of the breeding range. Such limit words are not drawn.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "The book names “Arctic and sub-Arctic Europe and Asia, exhibits a red spot in the centre of the blue gorget of the adult male; the second form, which breeds south of the Baltic”, and the map does not draw it: belts of two continents told by their climate, and a direction from a sea; a continent is filled only where the book names it whole.",
+   "key_sha256": "e7676f52a9529960eb54ab97815c7ccdf66da46c823f5d099ac0f290dd62cd0b",
+   "note": "The reading of 'Arctic and sub-Arctic Europe and Asia' and 'south of the Baltic' is right. But 'a continent is filled only where the book names it whole' is a rule that none of the told rulings (T6–T13) states.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "The book names “recorded in England at irregular intervals”, and the map does not draw it: the book knows it there only as a passing visitor at irregular intervals, which merely stays to rest; Norfolk, the county it names, is no area of the map’s set.",
+   "key_sha256": "82c24f0fdf4e11f37f0c0da6668b8d722f1df3fed4f0d1660de16ee1e7d4720f",
+   "note": "The book says 'recorded in England at irregular intervals, generally on the autumnal migration', with 'considerable numbers' and 'a much larger flock'. It is unclear that this makes the bird a straggler there, which is the only case T4 leaves unfilled, or a seasonal visitor that T5 fills. 'merely stay to rest' is said of 'these visitors', most of them immature, so 'only as a passing visitor' goes slightly beyond the book.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Five are recorded from Scotland, one of these from the Monach Island lighthouse, Outer Hebrides, in October; another Pentland Skerries, Orkney, on May 12th, 1890. Not yet obtained in Ireland”, and the map does not draw it: the book has five records in all from Scotland, and says it had not yet been obtained in Ireland.",
+   "key_sha256": "c5f2bc69e5fb9b9e5cd10218b3822e4f020166ef6192652082088fd92e0d913d",
+   "note": "The book says 'Five are recorded from Scotland' and 'Not yet obtained in Ireland', and the line reports both correctly.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Alaska (the sentence names its west) and Spain and Portugal, for the Iberian Peninsula, are added for sentences of Wikipedia’s. Norway and Sweden are filled for the book’s “Scandinavia” and Russia in Asia for its “Siberia”. The book’s Pamir region, Arabia and North-eastern Africa (third line below) fill nothing. Africa’s northern half, southern Asia apart from India, and the breeding lands in the rest of Europe and the Palearctic are left plain.",
+   "key_sha256": "c258ed766ecea272079ab0864435213280718516770bd917fb41bb8288a0cd76",
+   "note": "The rule's map text bears this out: China and India for the book, Alaska and Spain/Portugal for Wikipedia's 'western Alaska' and 'Iberian Peninsula', Norway/Sweden for 'Scandinavia' (T2), Russia in Asia for 'Siberia' (T3), and Pamir, Arabia and NE Africa not drawn. The other Wikipedia winter and breeding lands are unfilled. The grounds do not show the page layout behind 'third line below'.",
+   "rests_on": [
+    "nest2",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "range3",
+    "range3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in France, Belgium, Holland, Germany, Western Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8da5fd26cdafe5535c401162a266a03ecb34a40a4b051cdc8c53ada47f8a19db",
+   "note": "The book says the white-spotted form is \"breeding in France\". Filling France's main part under Breeds follows the ruling that a European land is drawn as its main part (T6).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in France, Belgium, Holland, Germany, Western Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "abd985913c9b86cb515238a482046930b2605f05fa3c0e55140a55dc2ca13b66",
+   "note": "The book names \"Belgium\" among the lands where the bird is breeding, so the whole area under Breeds is carried.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in France, Belgium, Holland, Germany, Western Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "42b237b4e9bfb2068678d2a87628f36bc85a8ba497123b140fc823fc3cfb47da",
+   "note": "\"Holland\" is an older, shorter name for the Netherlands, and the book says the bird is breeding there. Drawing it as the main part follows T6.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in France, Belgium, Holland, Germany, Western Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d407f6494ceee6cde54f9a1b62a243634604877cfe418cf359708669342092a8",
+   "note": "The book names \"Germany\" among the breeding lands, so filling it under Breeds is carried.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in France, Belgium, Holland, Germany, Western Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b215f196cfbeef8aaa6b0630d23ebae584f58c2569e668d69bf60fa539ea58a0",
+   "note": "\"breeding in ... Western Russia\" names a part of Russia, and filling Russia (in Europe) for it is allowed by T5 and T10. That the book may mean only part of the area is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in the northern portions of Scandinavia”. The legend’s word rests on: the book has the red-spotted form breed in the northern portions of Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32d4658d8bcac9b04e02459fd0f198427ab5cdf3a7794c6f43929598c0b4275c",
+   "note": "\"breeds in the northern portions of Scandinavia\" gives Scandinavia as a breeding place. The owner's entry (T14) draws it as Norway (main part) and Sweden; that only the northern part is meant is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds in the northern portions of Scandinavia”. The legend’s word rests on: the book has the red-spotted form breed in the northern portions of Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8d90040768b127c10134c9764235b3b0a03f7ddeecfe51f5b0f001777c02e48a",
+   "note": "The same words, \"breeds in the northern portions of Scandinavia\", carry Sweden under Breeds through the Scandinavia entry (T14). Only the north is meant, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Siberia as far as Kamchatka”. The legend’s word rests on: the book has the red-spotted form breed in Siberia, as far as Kamchatka; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "187692e1afba8460d0fd7b0db9f8fdf1c8e675e618d133b8a33c2a75fb0dc7e1",
+   "note": "The book says the bird \"breeds in ... Siberia\"; \"as far as Kamchatka\" is only the limit. The Siberia entry (T16) draws this as Russia (in Asia) under Breeds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "false",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “migrating to China, India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c03ea120a84330c2ec390a3b8c823d51143f2b6b9074768e24418546af84d85",
+   "note": "\"migrating to China\" is only the end of a journey, which T14/T16 say is not drawn. The book also never says the bird spends the winter there, so the \"Winters\" word is not carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "false",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “migrating to China, India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b13624fef6948efec696b0db858cea71a1aa56607576863b9b81ac3df48a317",
+   "note": "\"migrating to ... India\" is only the end of a journey, which is not drawn. The book does not say the bird winters in India, so the \"Winters\" fill is not carried.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "88a4554209d14b0adfc60f9b5703f4b9951aeb34e8bd65a6307fe9634f0ea849",
+   "note": "The sentence has the species \"breeding … with a foothold […]\", so Alaska is a breeding place. Filling the land whole for the named part \"western Alaska\" is what T10 allows, provided the line under the map says so.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the areas “Spain (main part)” and “Portugal (main part)” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Iberian Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5b0f9fb018e3018f2c5af500eff3d733871021f0806068e934eb32f6e62040e3",
+   "note": "\"It winters in […]\" names the peninsula as a wintering place, without a hedge. Under T6, Spain and Portugal are drawn as their main parts. T11 and T12 leave the Balearics, Canaries, Azores and Madeira unfilled, and the peninsula does not cover them.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The blue throat",
+   "key_sha256": "b3893cc9ddcc09a7f93d3c7248427b17916fc7debbc3bdaf31986b3cfcfb62ff",
+   "note": "Everything under the title describes the male's blue throat and its spot forms, so \"The blue throat\" claims nothing beyond it.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s4",
+    "nest1",
+    "nest1",
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "790bb18332f5204496eeb22b1fc8cf6553f66bdde4b6e4a65b51048ab4ab6de0",
+   "note": "Wikidata gives \"wingspan: 22 centimetre\", and \"Wings spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b6f95db456a8824203f925b5e633fb3067fb760c5781fa724ef09bba9be47f15",
+   "note": "The 22 cm figure is Wikidata's own statement, with a BTO reference.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its size",
+   "key_sha256": "634d7ab801d38ffe208474517532294556b01a7c0ca544c2ffbbe19e83c06c0f",
+   "note": "\"similar in size […]\": the sentence speaks of size, so \"Its size\" claims no more than it says.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wing of a grown male, Arctic form, in an 1899 book",
+   "key_sha256": "48afc54fccd20d8f25f425b79a94889c9fc04839614e007bf244cac856a3d310",
+   "note": "The 1899 Saunders book gives \"Adult male, Arctic form: … wings … 2·85 in\", which is about 7.2 cm. The row's name matches the sex, the form, the measure and the book's year.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d1072a91e4b204d143e047c86ab1cbf3a8709856ea9697843d9aba785a20583a",
+   "note": "This is Wikidata's \"wingspan: 22 centimetre\", and \"Its wings, spread\" names it rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "88f7122c168d82db222aa5deed3d3af0552f5a9b8f092d5566d984c3be068895",
+   "note": "What stands under the title is the bird's length, wingspan, wing length and plumage descriptions, which together are its size and look.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wd:P2050",
+    "number2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "size1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "35c23f126160f66d95bfa2e82318badc83ee20d15fbb94f9f69881f8372808d8",
+   "note": "The 1899 book says \"the 5–6 eggs, laid about the middle of June\" in the nest. That is the clutch, so the title fits the figure.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "From an 1899 book.",
+   "key_sha256": "e79af259b11483d3d2c963d1825ca836fbe9014075c17b5b6fdd07eeb13688e9",
+   "note": "The figure \"5–6 eggs\" rests on Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 36, so \"From an 1899 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Behaviour, voice and moult",
+   "key_sha256": "0af03dbf14341e4c815ec3e34ab919325adfe27e85ffc0fe512f3aada74f32c0",
+   "note": "Under the title stand the varied, imitative song and the chat call (voice), the bold cock and skulking female (behaviour), and moult in 40–45 days (moult). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "habits3",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Conservation and old records",
+   "key_sha256": "8158878e0fb8b1a57db2ec87795dd421939d700471e0347c4422959cc3ad8198",
+   "note": "Under the title stand the line on Wikidata's unreferenced IUCN status (conservation) and Saunders' 1899 records from England, Scotland and Ireland (old records). The title fits both and claims nothing more.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "which",
+   "kind": "say",
+   "round": "15010",
+   "verdict": "true",
+   "line": "Each area is filled whole; of Russia the book names the north and the west, and its part in Europe is drawn. Holland is drawn as the Netherlands. For the book’s “Scandinavia”, of which it names the northern portions, Norway (its main part) and Sweden are filled, and for its “Siberia” Russia in Asia: both by rulings of the map’s owner. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "0eb23825237a4abdaa19ede2710db0482bcef0f279469952b79da7a7c8d7986e",
+   "note": "The book names 'northern portions of Scandinavia and Russia' and 'Western Russia', and Russia in Europe is filled. Holland is drawn as the Netherlands. 'Scandinavia' (T2) and 'Siberia' (T3) are drawn by the owner's rulings, and areas are filled whole per T6. The map's text has a 'Named in the book, not drawn' list.",
+   "rests_on": [
+    "range3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "15010",
+   "verdict": "true",
+   "line": "The book names “Arctic and sub-Arctic Europe and Asia, exhibits a red spot in the centre of the blue gorget of the adult male; the second form, which breeds south of the Baltic”, and the map does not draw it: belts of two continents told by their climate, and a direction from a sea; no area of the map’s set has such a name.",
+   "key_sha256": "b36df43fa4787063993653ca1693a12889dfbbbcdc09678c0b9f7ee485f5ed6b",
+   "note": "'Arctic and sub-Arctic Europe and Asia' are belts named by climate, and 'breeds south of the Baltic' is a direction from a sea. Neither is an area name, so leaving them undrawn is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "15010",
+   "verdict": "true",
+   "line": "The book names “recorded in England at irregular intervals”, and the map does not draw it: records of birds on passage, made “at irregular intervals”, mostly in autumn and in two autumns in numbers: no word of the map’s legend stands for such records, and no land is marked for them. Norfolk, the county the book names, is no area of the map’s set.",
+   "key_sha256": "b2444b0eac91fc427c955379f7e51858fe7f8c218fe01acfe48d9dc6d2561899",
+   "note": "The book has 'recorded in England at irregular intervals, generally on the autumnal migration, and sparingly in spring', with numbers in September 1883 and 1884, 'especially in Norfolk'. These are irregular passage records, not a seasonal visitor's land under T5, and the legend has no passage word.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "15010",
+   "verdict": "true",
+   "line": "The book names “migrating to China, India”, and the map does not draw it: the end of a journey (“migrating to”): the book names these lands as where the red-spotted form migrates to, and such words fill no land.",
+   "key_sha256": "d75a18e0514ad36ab0dfb1ac1d9e12715aabbad412ef08af0131164d3d2a2710",
+   "note": "'migrating to China, India, Arabia and North-eastern Africa' is said of the Red-spotted Bluethroat and is the end of a journey. Per T2/T3 and the rules, such words are not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "15010",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899; Alaska (the sentence names its west) and Spain and Portugal, for the Iberian Peninsula, are added for sentences of Wikipedia’s. Norway and Sweden are filled for the book’s “Scandinavia” and Russia in Asia for its “Siberia”. The book’s Pamir region, Arabia and North-eastern Africa (third line below) fill nothing, and neither do China and India, which the book names as where the red-spotted form migrates to. Africa’s northern half, southern Asia, and the breeding lands in the rest of Europe and the Palearctic are left plain.",
+   "key_sha256": "e1ddf07dc96c3a42e078656f9ffb8b958be8bcbff465e56a43fe2fdcd6b61f10",
+   "note": "The fills match the grounds: Alaska for 'western Alaska', Spain and Portugal for 'the Iberian Peninsula', T2 for Scandinavia, T3 for Siberia, and the remaining Wikipedia ranges are left plain. But '(third line below)' cannot be checked: in the not-drawn list the Pamir region and 'Arabia and North-eastern Africa' are separate first and second entries, not one third line.",
+   "rests_on": [
+    "nest2",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "range3",
+    "range3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Luscinia svecica",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "15011",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Alaska (the sentence names its west) and Spain and Portugal, for the Iberian Peninsula, are added for sentences of Wikipedia’s. Norway and Sweden are filled for the book’s “Scandinavia” and Russia in Asia for its “Siberia”. The book’s Pamir region, Arabia and North-eastern Africa fill nothing, and neither do China and India, which the book names as where the red-spotted form migrates to. Africa’s northern half, southern Asia, and the breeding lands in the rest of Europe and the Palearctic are left plain.",
+   "key_sha256": "f1445bc4492390481f94a53ad050427c2ada6bcf30bff8dd8b94a9f5ab7e915d",
+   "note": "The map fills from the 1899 book's breeding list (France, Belgium, Holland, Germany, Western Russia). It also fills Norway (main part) and Sweden for 'Scandinavia' (T2) and Russia (in Asia) for 'Siberia' (T3). Alaska is filled for 'a foothold in […]', drawn whole and named as its west (T13), and Spain and Portugal under Winters for 'winters in the […] book's Pamir region, Arabia, North-eastern Africa and 'migrating to China, India' are listed as not drawn, and the northern half […], southern Asia and the wider Europe/Palearctic are unfilled, all as the line says. The line does not say that the book names only the 'northern portions' of Scandinavia and Russia, but it says correctly that those lands are filled, and a line may leave things out.",
+   "rests_on": [
+    "nest2",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "range3",
+    "range3",
+    "range3"
+   ]
+  }
+ ]
+}

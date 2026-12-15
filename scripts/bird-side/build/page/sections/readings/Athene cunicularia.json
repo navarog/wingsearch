@@ -1,0 +1,772 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Athene cunicularia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "A small, long-legged owl of open country in North America and South America. It keeps mainly to the ground, though it can fly.",
+   "key_sha256": "cb947bcc94b3dfa1ca9701351da51b574395ce8731e19a791494262c727d7212",
+   "note": "'small, long-legged […]' carries every part, and 'mainly' keeps 'primarily'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Its length: 19–28 cm",
+   "key_sha256": "b74295bfc8c90b7c8d45753adc5b226fb91154f065f5778bb3b03eeb70e0eb65",
+   "note": "'measures 19–28 […]': the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Its wings, spread: 50.8–61 cm",
+   "key_sha256": "67d67a69d27546e265d208c140eb7223f22f4260aceaadc9fda5138fa2e417ee",
+   "note": "'spans 50.8–61 […]' is the wingspan, as the line names it.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It nests and roosts in burrows. Despite its name it does not often dig them: it takes over holes that prairie dogs, ground squirrels, foxes, American badgers and others dug and left.",
+   "key_sha256": "7979b9392f044bc8c5902211e0bb2fb90e5274ce8d508d24f2e79426bc294337",
+   "note": "'do not often […], foxes, ground squirrels or […], among others'. The hedge 'not often' and 'among others' are kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "size2",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It weighs 140–240 g. An average grown bird is slightly bigger than an American robin.",
+   "key_sha256": "cd93afdac8ffac10ae39d14fb0daf2810d17dc4b3391bd568464dd7740b3a806",
+   "note": "'weighs 140–240 g' and 'an average adult […]' carry both sentences.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It has bright eyes, no ear tufts, a white “chin” patch and prominent white eyebrows. A grown bird’s head and wings are brown, spotted with white.",
+   "key_sha256": "3d6029a140ca8fced4da190dc0a8f0c4c5daf2d964d686edbf28c99f16945864",
+   "note": "'bright eyes', 'lack ear tufts', 'prominent white eyebrows […]', and 'Adults have brown […]' carry it all.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Typically it lives in grassland, rangeland, farmland, desert, or any other dry, open place with low plants.",
+   "key_sha256": "b9f8b5cd4b0cd55a044770485785b71a286f3bd12b5713ae010d92caa55ecb08",
+   "note": "'typically found in […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Slightly tolerant of people, it often nests near homes, farms and roads.",
+   "key_sha256": "9b61e475f44a42b2fefda36bc4f9d9aa462cacdbd21a21f2a0eb94b746c28d44",
+   "note": "'slightly tolerant of […]'. The line keeps 'slightly' and 'often' and leaves out the canals, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Small rodents and large insects are its main food. Unlike other owls it also eats fruits and seeds.",
+   "key_sha256": "93fd695ce4e816787d6a966d44aca38535ee56457440246278ec6000bb8af393",
+   "note": "'mainly eat large […]' and 'Unlike other owls […]' carry both sentences.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It hunts from a perch, and sometimes chases prey on foot.",
+   "key_sha256": "bf5fc941771b0c1a7117da7b48fe67c0c769a49e26570cd5241c020f90a3c7f9",
+   "note": "'When hunting, they […]' and 'Sometimes, they chase […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Though ground squirrels are often its close neighbours, it rarely preys on them.",
+   "key_sha256": "d7944349dad4b4f6b042ae5da6900aa7bc7e2866159ff232045e3f13574322ce",
+   "note": "Grounds: \"often live close […]\" and \"rarely prey upon them\". The line keeps both the \"often\" and the \"rarely\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "An 1893 book has it feed on ground squirrels, grown and young, and on young prairie dogs.",
+   "key_sha256": "6a04c655fa69f2b1f75f6d81613c04a08e57c1a31abfa855ed6a0e962b39d2d5",
+   "note": "Fisher's 1893 book says it \"feeds upon the young of the former [prairie dog] as well as the adult and young of the latter [ground squirrel]\". The line names the source and year correctly.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–12 eggs",
+   "key_sha256": "4b5debd97b43859d5d832b8b0755b3137f97a34b2052373bd57a7b4d7d4a8f3a",
+   "note": "The sentence says a clutch \"can consist of […]\". The figure gives the same span, unit and thing.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Weeks on the eggs: 3–4 weeks",
+   "key_sha256": "0f7be5c181b27f7f061a0ba5580a400d24ef05693c25b0a35b250aafe99e50b1",
+   "note": "The sentence says \"incubates the eggs […]\". The figure matches in number, unit and span.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Every day or two the female adds an egg until the clutch is full, usually 9 eggs. Then she broods, and her mate brings her food.",
+   "key_sha256": "de2360a1ae76865177fd8c7c4d19c35528d0d87fa680425975a81d09fe0a3013",
+   "note": "Grounds: \"an egg every […]\", \"(usually 9)\" and \"while the male […]\". The hedge \"usually\" is kept, and \"broods\" is a plainer word for incubates.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The nest is in a burrow. Where none is to be had, the owls may dig one, if the ground is neither hard nor rocky.",
+   "key_sha256": "dd6064d23691666be0e069d4929f1f59f6ec78269f10e67a36d707df4f4f426e",
+   "note": "Grounds: \"nest in a burrow\" and \"If burrows are […]\". The line keeps the \"may\" and the soil condition.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Unlike most owls it is often active by day, though it tends to avoid the midday heat. It hunts mostly around sunrise and sunset.",
+   "key_sha256": "63c9f4b4948da517853822eee94ccdea44f08d34588eff0e6c5b4142a588f54b",
+   "note": "Grounds: \"often active during […]\" and \"mostly crepuscular hunters... during sunrise and sunset\". The hedges \"often\" and \"mostly\" are kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "bow",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "An 1893 book tells how it bows: so low that its throat nearly touches the ground.",
+   "key_sha256": "20f9015538f9b437d4dc7ceb9c301f9a973b4a7afd3617317290b64289996747",
+   "note": "Fisher's 1893 book says it makes \"a low and profound bow, so that the throat nearly touches the ground\". The line names the right source and year.",
+   "rests_on": [
+    "habits7"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "stay",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It stays all year over most of its range. An 1893 book has it migrate in winter in the northern part of its range.",
+   "key_sha256": "5c510946e5c7d5a00a409dc31c72408f41f18b83ae0c976160ea5f152ef5e466",
+   "note": "Wikipedia says \"year-round residents […]\". Fisher 1893 says \"in the northern part of its range, where it is migratory in winter\". Both are rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "which",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Argentina, Chile and Paraguay are each filled whole, though the book puts its typical form in southern South America. Not drawn: the West Indies as a whole; Guadeloupe, Nevis and Antigua, the islands of two island races; Santo Domingo; and the plains of its North American form with their limits.",
+   "key_sha256": "4a9e82d7ba07b3b9c54ffc89a35e702bd4334ddad3a2e9069c8d2fe8bc5f30ff",
+   "note": "The map lists Argentina, Chile and Paraguay as filled, whole per the T4 ruling; T12 shows Chile's area takes in its islands. The book puts the typical form in \"southern South America\". The map's \"not drawn\" list holds the West Indies, Guadeloupe and Nevis (guadeloupensis) and Antigua (amaura), which are two races, plus Santo Domingo and the hypogæa plains sentence, so the line says nothing untrue of the map or the book.",
+   "rests_on": [
+    "range9",
+    "range2",
+    "range3",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Its range runs from the south of four provinces of western Canada, all through Mexico, to western Panama.",
+   "key_sha256": "ea1ce9ccf4dda0e68d199e34ace80fbcc4850a420fb24eb8092ff036a4c61dd8",
+   "note": "The grounds say 'southern portions of […]' and name four of them, 'all the way […]'. The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It is known from every country of South America, and is fairly common there; only the dense inner rainforest of the Amazon and the Andes’ highest ranges are left out.",
+   "key_sha256": "3134840f5d88bd9748263a53c539b706f664d8746c9c4082b982a464defbc576",
+   "note": "The grounds say 'fairly common', 'every country on […]' and 'with the exception […]'. The line's 'only' matches that single stated exception.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It also lives all across Florida, and on some islands of the Caribbean.",
+   "key_sha256": "4cd99e6ab39a70d25658e344fe02b7d44e4c8dfa1b66d6b58081156deceef86e",
+   "note": "The grounds say 'found across the […]'. 'All across' is a plain rewording of 'across', and 'some' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Wikipedia counts 18 subspecies; two of them have died out.",
+   "key_sha256": "cda369b2b4f8e18e170da9a7ea3117a883f93ebd2c30763695afea3c0cb53cf1",
+   "note": "The grounds say 'The 18 recognised […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "In Canada it is endangered, and in Mexico threatened.",
+   "key_sha256": "81fc68923f2abd5f62e21c66b3700545ec292122f4b3e9067c06f406a5267be4",
+   "note": "The grounds say 'endangered in Canada […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "In North America it is declining, mainly through loss of habitat and programs to control prairie dogs.",
+   "key_sha256": "cf9e475ada64e48f6c85a123c8e914fa2e2ced317bb2a1ffbbfe9f08c6986ff2",
+   "note": "The grounds give 'The major reasons […]'. 'Mainly' fits 'major reasons'.",
+   "rests_on": [
+    "wp:Dependency_on_burrowing_animals/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "When threatened it retreats into its burrow and makes rattling, hissing sounds much like a rattlesnake’s.",
+   "key_sha256": "e04c973701f2199321a72c2004798f4adc35aa1d308bc8cd98ba21e791c49edc",
+   "note": "The grounds say 'When threatened, the […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "It is known to lay the dung of large plant-eating mammals around its burrow, to draw dung beetles: a steady supply of food.",
+   "key_sha256": "fcd8d8a0fe1b3c5a6aa882ee62b64500d669345bd1ef24581c84d2e9d2e86642",
+   "note": "The grounds say 'known to place […]'. The hedge 'known to' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Juan Ignacio Molina, a Spanish naturalist, formally described it in 1782 as Strix cunicularia.",
+   "key_sha256": "eb583414335cd9cffcb84dee54b1d0fa654f1d1d32f57f294d286636dd9cf33c",
+   "note": "The grounds say 'formally described by […]'. The line only leaves out the Chile specimen.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "7001",
+   "verdict": "true",
+   "line": "An 1893 book heads its account “Burrowing Owl” and calls the North American form Speotyto cunicularia hypogæa. Wikipedia’s article gives Athene cunicularia.",
+   "key_sha256": "96e1c20cc5fd70a9129e94509b86c6bd706271f3b74f779473603bfc1078e205",
+   "note": "Fisher's 1893 work heads p. 189 'BURROWING OWL. Speotyto cunicularia hypogæa.' and on p. 190 calls 'The North American form (Speotyto c. hypogæa)'. The Wikipedia lead gives 'Athene cunicularia'.",
+   "rests_on": [
+    "H:s",
+    "habitat3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”, a rat for “rodents”, cherries for “fruits”.",
+   "key_sha256": "85ba011c1a827bacff16a08659bf73b86fbcb8bce5a81e2d84ae89f28a3ed1bd",
+   "note": "The beetle, rat and cherry pictures stand under “large insects”, “rodents” and “fruits”, and each is held as a stand-in. Calling the rodent picture (delapouite/rat) “a rat” fits the reader's own words “It could be a mouse or a rat”.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The book names “Several insular races inhabit the West Indies”, and the map does not draw it: a wide group of islands, named as a whole; the book goes on to name the islands themselves, one by one.",
+   "key_sha256": "5a429d630517667ecaa33b843610a1a8ef56c7c30c6356dc680bb88fb1addf9b",
+   "note": "The book has “Several insular races inhabit the West Indies, where …” and then names Guadeloupe, Nevis, Santo Domingo and Antigua one by one. The map lists these words as not drawn, which T7 allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The book names “Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis”, and the map does not draw it: two islands that the book gives to one island race, which it calls Speotyto c. guadeloupensis; the map keeps the words and fills nothing for them.",
+   "key_sha256": "d0e874ef2e21429c05de6c2ae40400dcd1b7ea7673619c3339f297aa4e59e515",
+   "note": "The book has “Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis”: two islands for one race. The map lists these words as not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The book names “Speotyto c. amaura on Antigua”, and the map does not draw it: the island that the book gives to another island race, which it calls Speotyto c. amaura; the map keeps the words and fills nothing for it.",
+   "key_sha256": "d1478a4d1978d3752e2d88d2f95deea911c2b86926f581fc836adf5630184fd5",
+   "note": "The book has “Speotyto c. amaura on Antigua”, a different race from guadeloupensis. The map lists these words as not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The book names “Speotyto c. dominicensis on Santo Domingo”, and the map does not draw it: an island’s name, given for one island race; the passage does not say which land the island belongs to.",
+   "key_sha256": "9409db1fd4f675726c81b403bb226b3bb516d937c6efc159f9c5c100e91ec2b7",
+   "note": "The book has “Speotyto c. dominicensis on Santo Domingo”, and the passage indeed names no country for the island. The map does not draw these words.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The book names “The North American form (Speotyto c. hypogæa) inhabits the plains region of the western part of the continent from British Columbia south to Guatemala, and east to Dakota, Nebraska, Kansas, Indian Territory, and Texas”, and the map does not draw it: a region of plains in the west of a continent, told by its limits (“from … south to …”, “east to …”): the words name no single land, and the names in them are ends of the range, not places of their own.",
+   "key_sha256": "3e0763e1fbd3cebe90dea02b6a57e7ca4b5b7f8617013d910f92729d8d1af02f",
+   "note": "“from British Columbia south to Guatemala, and east to Dakota … Texas” gives the plains region only by its limits. The map lists these words as not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "7001",
+   "verdict": "true",
+   "line": "The map is filled from an 1893 book and from sentences of Wikipedia’s. For the book, Argentina, Chile and Paraguay are filled whole, though it puts its typical form in southern South America. For Wikipedia’s sentences, South America is filled whole, though its sentence leaves out the dense inner Amazon rainforest and the Andes’ highest ranges; four provinces of Canada are filled whole, though their sentence names their southern portions; five states are filled whole, though their sentence speaks of areas of them. Canada is not filled whole: its sentence names four provinces, and the map fills those. Panama is not filled: its sentence names western Panama only as the end of the range. The Caribbean is not filled whole: the sentence speaks of only some of its islands. Nor are the West Indies: the book goes on to name the islands themselves. Of those islands, Guadeloupe, Nevis and Antigua are not drawn: the book gives them to two island races, and the lines below name none of the three. One of those lines says that two of the bird’s subspecies have died out; it does not say which two. Santo Domingo is not drawn: the passage does not say which land the island belongs to. The plains of the book’s North American form are not drawn; Guatemala, Dakota, Nebraska, Kansas and Indian Territory, which the book names as ends of that range, are not filled.",
+   "key_sha256": "63ff8448206592e47d7696051e2a50f46f94a0d1c61f85c1fba4dab015f08a31",
+   "note": "Each claim checks against the map's list and the sources. Argentina, Chile and Paraguay are filled for the book's “southern South America”; South America is filled whole despite the Amazon and Andes exception; four provinces are filled for “southern portions” and five states for “areas of”, as T11 allows with the line saying so. Panama is named only as an end (“to western Panamá”), the Caribbean only as “some Caribbean islands”, and the island and plains words are listed as not drawn (T7). The subspecies line indeed names no extinct subspecies.",
+   "rests_on": [
+    "range9",
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "habitat3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the Argentine Republic, Chile, Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe2c2a83c593d4a4df1c3d4147ffbf6906c24c73fbd428a004a5c09eac8e1807",
+   "note": "“inhabiting the Argentine Republic” names Argentina by its older name and says the bird lives there, which fits “Lives”. The book means southern South America, which is only part of it; under the rule that is no fault.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the area “Chile” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the Argentine Republic, Chile, Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3be7d5bb29e6a33ef59acb02803ff9e2e19e00e5d4db728749a56f517735c209",
+   "note": "“inhabiting … Chile” says the bird lives there, which fits “Lives”. The whole area (with Easter Island, T12) is filled as the rule and T4 say, though the book means southern South America.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the Argentine Republic, Chile, Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4a257ae81d418cd377a8a9426f4e6eaa25108871e351a314f0506fc8f48a6a3a",
+   "note": "“inhabiting … Paraguay” says the bird lives there, which fits “Lives”. The whole area is filled under the rule and T4.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits Florida and the adjacent Bahama Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7fb458030044831c30b399f5954c3c863db42df8e890b4ec1846acae03c5a188",
+   "note": "The 1893 book says the race floridana \"inhabits Florida\", which is a named area where the bird is found, so \"Lives\" fits. The race is still of this species, so T8 does not apply, and Florida is not a far land under T7.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits Florida and the adjacent Bahama Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c8982b950158c2bfed0e85514f3df91dd2ca5c7e0496f14acce23cfbd03eaa4c",
+   "note": "\"inhabits ... the adjacent Bahama Islands\" names the land of The Bahamas as a place where the bird is found, so \"Lives\" fits. It is adjacent, not a far land under T7, and the area lies within what the book's words cover.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta”, “British Columbia”, “Manitoba” and “Saskatchewan” are filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia, Alberta, Saskatchewan, Manitoba”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "daf83f07e9331249452191481f13a30673be4ccc84aed1b489c5d69e662e8280",
+   "note": "\"range from the […])\" names parts of these lands as places of the bird. T10 lets a writer fill the land whole for a named part, with the line under the map saying so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "93704e8277bad1705828ee7300318f550a7da28d09374bad3663e51ce7bd07d3",
+   "note": "\"all the way […]\" names Mexico whole as part of the range, with no hedge, so it is filled whole under T4/T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the map the areas “Arizona”, “Colorado”, “Texas”, “New Mexico” and “California” are filled and listed under “All year”, for these words of Wikipedia’s: “Colorado, Arizona, New Mexico, Texas and California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b4a4a41df91ef2888a0b674dd9795da7e647789978b1b71c913ec8cd9eed23cc",
+   "note": "\"Known resident populations […]\": resident carries \"All year\". These are named parts, which T10 allows to be filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "7001",
+   "verdict": "doubt",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fca194ca33cd7cf1a71572d11d1b6e95547e1095d50ec254b8a99dcb1834c852",
+   "note": "The sentence says the bird inhabits every country \"with the exception […]\". The line calls this naming the land with no cut-off, yet a large area is said to lack the bird, which T10 allows to be left out only where the part is small.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ad7e312cfb814020675af9a43beb1d67932e1aa71576fb859588657eeecdf349",
+   "note": "\"state threatened species […]\" are state listings, not Red List statuses.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "62d2eec49c8bc56cefe4a703711eec7b3e154f841cc22354ec3e6d9c177eb21d",
+   "note": "\"listed as Least […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "90ac1f374bd6f95e34f228283164c32efdb3cee2c89776aed07b7c8f8b5a8e3f",
+   "note": "\"NatureServe lists the […]\" is a NatureServe rank, not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "57e3169e71954dbc40787f593f44bf2089eccbdc68c84d6a81a034f10a8a3364",
+   "note": "A March 2024 California Endangered Species […] is a state matter about populations, not an IUCN Red List status.",
+   "rests_on": [
+    "wp:California_Endangered_Species_Act_Listing_Petition/p1/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "128251ef4d2e959367d8d8851df3de51707ef2f54024a4523756c709fff33a22",
+   "note": "The sentence speaks of a petition for endangered and threatened status in parts of California. That is a listing under law, not a Red List status, and it covers regional populations, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:California_Endangered_Species_Act_Listing_Petition/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Its home is a burrow",
+   "key_sha256": "81e8a2baeb8e2fb2355142b49ac4afaa518a0f3ca5fddb6f04262bdcd1c324b2",
+   "note": "The title rests on \"They nest and […]\". Calling the burrow its home claims no more than nesting and roosting there.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "18c773e62eddc9200223feabde5dcda08da2f4e7d2eda55a2d1e04f2b431481b",
+   "note": "The part under this title gives the weight, a size comparison with an American robin, and the eyes, eyebrows, chin patch and plumage. That is size and look.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7001",
+   "verdict": "true",
+   "line": "An 1893 book:",
+   "key_sha256": "12b54d6baad23b7fc2f2c8fcdce2cb6aa4970adea29e095643c787aa4321a8c3",
+   "note": "The quoted words come from A. K. Fisher, The Hawks and Owls of the United States in their Relation to Agriculture, 1893, p. 195. That is a book of 1893.",
+   "rests_on": [
+    "nest15"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\" under this title.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Athene cunicularia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "15001",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b97b1c6da719045046ce828e1cc2eaf7d274e220fa77f054fa90ccd352bca492",
+   "note": "The sentence says the bird is \"fairly common\" and is \"known to inhabit […]\", so filling South America under \"Lives\" is carried; the exceptions (Amazon interior, highest Andes) are small parts, and T10 allows filling the land whole. The sentence names the whole land rather than a part, so the clause the line cites fits loosely, but T5 (\"where it names only the land, fill the whole land\") gives the same fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  }
+ ]
+}
