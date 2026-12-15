@@ -1037,6 +1037,24 @@ describe('ViewAddressService', () => {
         expect(cookieJar).toEqual({})
       })
 
+      it('gives a visitor their own plain list back: the sets and the language they keep, with nothing written on the address', () => {
+        cookieJar = { language: 'de', 'expansion.oceania': '0', 'expansion.promoUK': '0' }
+        const address = opened('')
+        const own = address.current
+        expect(own.language).toBe('de')
+        expect(own.query.expansion.oceania).toBe(false)
+        const gone = listDrawn()
+        goes('/birdle')
+        gone()
+        expect(bar.left().search).withContext('what the puzzle\'s entry keeps of a visitor\'s own plain list').toBe('')
+
+        goes('/')
+
+        expect(address.current).toEqual(own)
+        expect(bar.search()).toBe('')
+        expect(cookieJar).toEqual({ language: 'de', 'expansion.oceania': '0', 'expansion.promoUK': '0' })
+      })
+
       it('leaves the puzzle\'s address plain: what was left is kept on the puzzle\'s entry, and `current` there is the plain view', () => {
         const address = leftForThePuzzle()
 

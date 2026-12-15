@@ -366,6 +366,48 @@ test('Forward to the list that came back shows it with the view it was given, an
   await expect.poll(async () => view(await read(page)), 'the list\'s first entry again').toEqual(view(left))
 })
 
+test('where two lists were left, a door shows the one its puzzle\'s entry was reached with, and Back shows every entry\'s own', async ({ page }) => {
+  const noted = await reads(page)
+  await page.clock.install({ time: at() })
+  await page.goto('./?habitat=wetland')
+  await expect(tiles(page)).toHaveCount(firstPage(page))
+
+  // The first list, the puzzle, and back by "Cards".
+  const first = await leaveBy(page, noted, birdleDoor(page))
+  await backBy(page, cardsDoor(page))
+  await asLeft(page, first, 'after "Cards"')
+
+  // A filter more, which is an entry more, and the puzzle again: its new entry is given the second list.
+  await openFilters(page)
+  await tile(page, 'platform nest').click()
+  await expect(tile(page, 'platform nest')).toHaveAttribute('aria-pressed', 'true')
+  await showList(page)
+  await expect(setChips(page)).toHaveCount(2)
+  const second = await leaveBy(page, noted, birdleDoor(page))
+  expect(second.query, 'the second list\'s address').toBe('?habitat=wetland&nest=platform')
+  expect(second.count, 'the second list is another list').not.toBe(first.count)
+
+  // Back to the second list, to the first list as "Cards" wrote it, and to the first puzzle.
+  await page.goBack()
+  await expectPath(page, '')
+  await expect.poll(async () => view(await read(page)), 'Back from the second puzzle: the second list').toEqual(view(second))
+  await page.goBack()
+  await expect.poll(async () => view(await read(page)), 'Back again: the first list').toEqual(view(first))
+  await page.goBack()
+  await onThePuzzle(page)
+
+  // "Cards" on the first puzzle: the list that was left for it, not the list that was left last.
+  await backBy(page, cardsDoor(page))
+  await asLeft(page, first, 'after "Cards" on the first puzzle')
+
+  // And Back from the first puzzle is its own entry's list, the first.
+  await page.goBack()
+  await onThePuzzle(page)
+  await page.goBack()
+  await expectPath(page, '')
+  await expect.poll(async () => view(await read(page)), 'Back from the first puzzle: the first list').toEqual(view(first))
+})
+
 test('a link with a query wins over a view that was left, and a puzzle that is opened anew by its address leads to the plain list', async ({ page }) => {
   const noted = await reads(page)
   await page.clock.install({ time: at() })
@@ -484,6 +526,32 @@ test('nothing is counted for the list that a door leads back to: the doors say t
   expect(told.controls(), 'the names of controls after the list came back').toEqual([...before.controls, 'birdle-link', 'birdle-to-list'])
   expect(told.members(), 'which filter, and what the search came to: nothing more').toEqual(before.members)
   expect(told.views(), 'the list is one screen, counted once for a page load').toEqual(before.views)
+  expect(told.cards(), 'no card is told').toEqual([])
+  await leave(told)
+})
+
+test('nothing is counted for a view that an address brought either: after the doors, no name of its filters and nothing of its search', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL, { more: ZONE })
+  const { page } = told
+  const soon = { timeout: 15_000, intervals: [200] }
+  const noted = await reads(page)
+  await page.clock.install({ time: at() })
+  // Nothing of this view was pressed or typed in this page view, so the count was told none of it:
+  // a name that the way back said of it would be said for the first time.
+  await page.goto('./?find=e&habitat=wetland&nest=platform&eggs=2&bonus=1014')
+  await expect(setChips(page)).toHaveCount(4)
+  await expect.poll(told.views, soon).toEqual(['view-list'])
+
+  await leaveBy(page, noted, birdleDoor(page))
+  await expect.poll(told.controls, soon).toEqual(['birdle-link'])
+  await backBy(page, cardsDoor(page))
+  await expect(tiles(page).first()).toBeVisible()
+  await expect.poll(told.controls, soon).toEqual(['birdle-link', 'birdle-to-list'])
+  // A typed search is told a second after the typing has rested: the list that came back has rested that long.
+  await page.clock.runFor(2500)
+  expect(told.controls(), 'the names of controls: the two doors').toEqual(['birdle-link', 'birdle-to-list'])
+  expect(told.members(), 'no filter by its name, and nothing of what the search came to').toEqual([])
+  expect(told.views(), 'the list is one screen, counted once for a page load').toEqual(['view-list'])
   expect(told.cards(), 'no card is told').toEqual([])
   await leave(told)
 })
