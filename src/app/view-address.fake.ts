@@ -68,7 +68,10 @@ export class FakeAddressBar implements AddressBar {
     this.put(search, how)
   }
 
-  /** A new entry after the one the bar is at, which ends the entries that lay ahead; or `search` in place of that one, which keeps what it kept. */
+  /**
+   * A new entry after the one the bar is at, which ends the entries that lay ahead; or `search` in
+   * place of that one, which keeps what it kept.
+   */
   private put(search: string, how: 'push' | 'replace') {
     if (how === 'push') {
       this.entries = [...this.entries.slice(0, ++this.index), search]

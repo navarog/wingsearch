@@ -356,7 +356,10 @@ export class ViewAddressService {
     }
   }
 
-  /** Keeps what was left on the entry the address bar is at. A browser that refuses the write keeps nothing: the door then leads to the plain list. */
+  /**
+   * Keeps what was left on the entry the address bar is at. A browser that refuses the write keeps
+   * nothing: the door then leads to the plain list.
+   */
   private keep(left: ListLeft) {
     try {
       this.bar.keep(left)
