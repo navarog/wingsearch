@@ -1542,7 +1542,7 @@ Nine licensed plates of the pack are edited, the White-Tipped Dove's (card 706),
 Cock-of-the-Rock's (card 603), the Blue-Grey Tanager's (card 612), the Many-Colored
 Fruit-Dove's (card 312), the Plumbeous Redstart's (card 414), the Grassland Sparrow's (card
 628), the Keel-Billed Toucan's (card 640), the Eastern Whipbird's (card 285) and the Scarlet
-Ibis' (card 674). What changes a colour
+Ibis's (card 674). What changes a colour
 (`levels`) is refused for a licensed plate as for every other.
 
 ```bash

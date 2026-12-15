@@ -16619,7 +16619,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Plumbeous Redstart's (card 414),
   the Grassland Sparrow's (card 628),
   the Keel-Billed Toucan's (card 640),
-  the Eastern Whipbird's (card 285) and the Scarlet Ibis' (card 674),
+  the Eastern Whipbird's (card 285) and the Scarlet Ibis's (card 674),
   whose licence's line says what was done,
   and none is a plate whose painted scene was left out.
   Two plates of the pack are under CC BY-SA today, and no plate is held back for such a licence.
@@ -17679,7 +17679,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     the Plumbeous Redstart's (card 414),
     the Grassland Sparrow's (card 628),
     the Keel-Billed Toucan's (card 640),
-    the Eastern Whipbird's (card 285) and the Scarlet Ibis' (card 674).
+    the Eastern Whipbird's (card 285) and the Scarlet Ibis's (card 674).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
