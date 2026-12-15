@@ -646,9 +646,35 @@ a choice that is kept,
 a language the address names and a pick followed on every page,
 filters alone and a search text,
 and a reload off the list.
+It also holds the list that was left for the daily puzzle (see "View in the address"):
+the view coming back when the router arrives at the list by a door,
+whole and written in place,
+the puzzle's entry staying plain and keeping what was left,
+Back and Forward showing the entry's own view,
+the view the puzzle's entry was reached with where two could be meant,
+nothing for a page that opens on the puzzle or by an address,
+a reload on the puzzle,
+Birdle's own door,
+a card over a filtered list and a card over the puzzle,
+a language that is held back,
+a browser that refuses to keep it,
+and the place:
+noted at a door,
+handed to the list once,
+and never at an entry that Back or Forward reaches.
+`src/app/list-place.spec.ts` holds what the service and the list hand each other of the place,
+and `src/app/display/display.component.spec.ts` the list to saying where it stands and to standing there again:
+exactly the cards that were drawn,
+the page at its place once it is that long,
+the filters as they were left,
+the view's language asked for where the page shows another,
+the place held until the visitor touches the page,
+and nothing where no place was handed over.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
+what the daily puzzle's entry keeps of the list that was left for it,
+which is carried as the mark is and is on no other entry,
 and Back,
 Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
@@ -3982,7 +4008,7 @@ the band above the puzzle against the band above the list at 1280,
 the same doors in the same places,
 each a finger's height,
 with Birdle's door as the one that says it is the page a visitor is on and nothing of the list under the band;
-"Cards" leading from the puzzle to the list at the site's own address,
+"Cards" leading from the puzzle to the list as it was left for the puzzle,
 Back bringing the game back as it was left,
 and the puzzle's page having no link of its own;
 no page having the large name,
@@ -4022,6 +4048,32 @@ where the bar's edge is two pixels heavier by an outline that no other mode has;
 every text of the puzzle and of its three sheets standing out from its ground,
 the marks of the tiles' states on their bands among them;
 and the band above the puzzle in German and in Japanese at three sizes.
+`e2e/filters-kept-across-birdle.spec.ts` holds the list that a door of the band leads back to from Birdle (see "View in the address"):
+a search typed and four filters pressed,
+to Birdle by its door and back by "Cards" and by the site's name,
+with the list as it was left and one entry more;
+a view from a link in its own sets and language,
+with no cookie written;
+the same after a reload on the puzzle,
+with what was left on the puzzle's entry of the history and in no storage;
+Back and Forward entry by entry;
+a link with a query and a puzzle that an address opened,
+which lead to that link's list and to the plain list at its top;
+the list's address after the way back,
+loaded again and in a second browser;
+Birdle's door out of reach under a card's page;
+the count,
+which is told the doors' names and nothing of a filter or a search again;
+a letter typed after the way back as one step;
+the bird display;
+and the place:
+a list that was scrolled far and left from the band,
+with every card that was drawn,
+a list left from far down by a click that moves nothing,
+after a reload on the puzzle too,
+the filters shown or hidden as they were left,
+and the top wherever nothing was left.
+`e2e/new-version.spec.ts` holds the same list after the page's own load for a new version on the puzzle.
 `e2e/search-field-outline.spec.ts` holds the search field to one outline,
 its pill's (the same section):
 with the caret in the field,
@@ -7933,6 +7985,7 @@ or the card before this one.
   `ownHistory.replace` keeps what the entry had,
   and the entry a visit starts on has none.
   A browser keeps an entry's state, so a card that is loaded again is still what it was, and so is one reached by Back or Forward.
+  The daily puzzle's entry keeps one thing more in its state, in the same way: the list that was left for it (see "View in the address").
   It is read at the moment of the wish.
   A count of the app's own navigations would be lost by a reload.
 - **A step back that is not heard of within a second ends at the list** (`NOWHERE_AFTER`):
@@ -10089,10 +10142,34 @@ Nothing is added for it on screen.
   A link with filters alone opens in the reader's language, since the four name-based bonus cards score on the names printed on the reader's own cards.
   The picture pack is not in the address.
 - **The count without cookies is not told the view**: it is never handed an address (see "The count without cookies").
+- **The daily puzzle's address is plain, and a door of the band leads back from it to the list as it was left** (asked on 15 December 2026).
+  The puzzle's address is the one people share, and it carries nothing of the list.
+  Until December 2026 the service forgot the view there, so the door "Cards" and the link with the site's name led to the plain list, and only the browser's Back showed the list as it was left.
+  Now the service keeps what was left on the puzzle's own entry of the history, when the router arrives there from the list by a door: the list's query as the address had it, and where the list stood.
+  When the router comes away from that entry by a door, the view is read from that query as an address is read, and is written on the list's new entry, in place.
+  So it is what a reload of the list at that address would show this visitor, a reload there keeps it, and the address copied there shows the same list.
+  **The place comes back with the view**, at the list's own address: the cards that were drawn, the place on the page, and the filters shown or hidden.
+  The list says where it stands while it is on the page and stands there again, once, when it is drawn anew (`ListPlaceService` in `src/app/list-place.ts`, and `DisplayComponent`).
+  It asks the store for exactly the cards that were drawn, and brings the page to its place once the page is that long.
+  Where the page shows another language than the view's, as after a reload on the puzzle, the list asks for the view's.
+  It is held at its place until the visitor touches the page or presses a key,
+  eight seconds at the most (`PLACE_HELD_FOR`):
+  a list that begins anew when a language's file arrives is brought there again.
+  **A press on a door brings the page to the door first, and the doors are in the band at the page's top.**
+  So a visitor leaves the list from there, with every card that was drawn, and the place far down the page is kept for whatever leaves the list from down there.
+  **Back and Forward are as they were**: every entry shows its own view, and the list they reach is drawn anew, at its top, with its first cards.
+  **An address wins**: a page that an address opens shows that address's view, and a puzzle that an address opened keeps nothing, so its doors lead to the plain list at its top.
+  A card that lies over the puzzle is an entry of its own and keeps nothing: a ruling's link in it leads to a card over the plain list, as before.
+  Where two views could be meant (the list, the puzzle, the list changed, two steps back to the puzzle),
+  it is the one the puzzle's entry was reached with:
+  a reload on the puzzle never changes what "Cards" shows.
+  Nothing is counted for the list that comes back but the door's own name.
+  **Nothing new is kept on a visitor's device**: the view was in the tab's history before, in the address of the list's own entry, and what the puzzle's entry keeps is gone with the tab.
 - **Everything the site writes to the address goes through the browser's own two functions**,
   taken when the bundle loads (`ownHistory` in [src/app/browser-history.ts](src/app/browser-history.ts)):
   the view (`ADDRESS_BAR`) and the router's `/card/<id>` and `/` (`SitePlatformLocation`, provided as `PlatformLocation` in `app.module.ts`).
   That is where an entry of the history gets the mark a card is left by (see "Leaving a card").
+  It is also where the daily puzzle's entry keeps the list that was left for it (`ownHistory.keepList`), which `ownHistory.replace` carries as it carries the mark.
   **Do not call `history.pushState` or `history.replaceState` anywhere else.**
 
 ### The daily puzzle, Birdle (`/birdle`)
@@ -10141,11 +10218,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Above the puzzle Birdle's door says that it is the page a visitor is on (`aria-current="page"`, filled, as "Cards" is above the list), and "Cards" does not.
   A press on Birdle's door there leaves the address and the game as they are and brings the page to its top.
   **"Cards" leads from the puzzle to the list,
-  at the site's own address**:
-  the list as the plain address shows it to that visitor,
-  at its top,
-  whatever the list was searched for before the puzzle was opened.
-  Back brings the game back as it was left, and one more step back the list as it was left for the puzzle.
+  and the list is as it was left for the puzzle** (since December 2026; until then it was the plain list, at its top):
+  the search,
+  every filter,
+  the sets and the language of that view,
+  the cards that were drawn,
+  the place on the page and the filters shown or hidden (see "View in the address").
+  A puzzle that no list was left for, as one that an address opened, leads to the plain list at its top.
+  Back brings the game back as it was left, and one more step back the list's first entry as it was left for the puzzle.
   The puzzle's page has no link of its own: until December 2026 its head began with "← All cards", and that link, its arrow and its row of the sheets are gone.
   The link with the site's name, in a window from 1024px, leads to the list as well.
   The search row and the filters are the list's and are not drawn above the puzzle;
@@ -10658,7 +10738,8 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   **The link with the site's name and the door "Cards" lead to the list's own address.**
   On the list the router is at that address already, whatever is searched for and filtered, because the view is no part of what the router routes on (see "View in the address").
   So a press there takes nothing of the visitor's search or filters away and writes nothing to the address: it brings the page to its top.
-  Above the puzzle the two lead from Birdle to the list, which is then the list of the plain address, at its top, and Back brings the game back.
+  Above the puzzle the two lead from Birdle to the list, which is then the list as it was left for the puzzle, and Back brings the game back.
+  Where no list was left for the puzzle it is the list of the plain address, at its top (see "View in the address").
   From a card's page or the rules question page the band is behind a dialog and cannot be pressed.
 - **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.
   It holds the field, in a pill, inside an element with `role="search"`.
@@ -10730,6 +10811,7 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
+  One way remembers it: a door of the band that leads back from the daily puzzle shows the list with its filters as they were left (see "View in the address").
   - **From 1080px of window** (`FILTERS_BESIDE` in `src/app/search/filters-beside.ts`,
     a file that imports nothing,
     so that the browser tests read the number) the open filters are a sidebar 320px wide at the list's left.

@@ -4215,13 +4215,15 @@ with the same doors in the same boxes,
 each 44px tall or more and as wide as the next.
 One door says `aria-current="page"` on either page, "Cards" above the list and Birdle's above the puzzle, drawn the same way, and under the band above the puzzle nothing of the list is drawn.
 "Cards" is pressed from a game with two guesses that was opened from a searched list:
-the list is shown at the site's own address,
-with no search,
+the list is shown as it was left for the puzzle,
+at the list's own address,
+which says the search again,
 at its top,
 one entry further;
 Back shows the game with its two guesses and what the browser keeps of it unchanged,
 Back again the list as it was searched,
-and Forward goes the same way.
+and Forward goes the same way,
+to the list's second entry with the same search.
 The puzzle's page has no link of its own, and Birdle's door pressed above the puzzle leaves the address, the game and the history alone and brings the page to its top.
 No page (the list, the puzzle, a card's page) holds the large name's element,
 gives the box around the app a room or a painting,
@@ -4405,6 +4407,7 @@ and no cards taken by a scroll while the list is not drawn;
 "Show {n} cards" and Escape hide them and hand the keyboard back,
 Escape only after an open list of the form has had the key.
 A window that crosses 1080px opens and closes them, and whether they are open is kept nowhere: not in the address, a cookie or a store, and a page loaded again opens as a first one does.
+(One way remembers it, and another file holds it: a door of the band that leads back from Birdle shows the filters as they were left.)
 At 1280x800 and at 360x640 every control of the open filters is whole inside the frame, which does not scroll sideways.
 Beside the list a food's picture stands inside its tile,
 and no picture is nearer to another tile than the 5px the keyboard's ring reaches;
@@ -4714,6 +4717,53 @@ which is answered with the card's own page as GitHub Pages answers it;
 opens broken and half-right addresses;
 and checks that a link changes nothing the visitor has stored and which language a link opens in.
 
+[filters-kept-across-birdle.spec.ts](filters-kept-across-birdle.spec.ts) is about the list that a door of the band leads back to from Birdle (`src/app/view-address.service.ts`,
+`src/app/list-place.ts`),
+on both screens,
+with the page's clock held at the day [daily.ts](daily.ts) fixes.
+A visitor types a search and presses four filters (a habitat, a nest, a step of the eggs and a bonus card),
+goes to Birdle by its door and comes back by "Cards",
+and where the band holds it by the link with the site's name.
+The list has to be as it was left: the address's query, the search field, the tiles and steps that are pressed, the chips, the line that counts the cards and the first cards' names.
+And at its place: as many cards drawn, the same card first in the window within 8px of where it stood, and the filters shown or hidden.
+**Both are read in the page at the press that leaves the list**, by a listener of the test's own that hears the press before the site does.
+A pointer's press on a door brings the page to the door first,
+and the doors are in the band at the page's top:
+read before the press,
+a list that was scrolled down would be noted at a place it was not left at.
+So one story scrolls far, comes back up to the band and presses Birdle's door where it stands, 24px down the page, with every card that was drawn.
+And one leaves the list from far down by a click that a script hands the door, which moves nothing: no control of the site leaves the list from there, and the story holds the place for whatever will.
+The other stories:
+a link's view with its own sets and language,
+with no cookie written,
+and the same after a reload on the puzzle,
+where the page asks for the view's language again;
+a reload on the puzzle,
+with what was left on the puzzle's entry of the history and nothing of it in a cookie or a storage;
+Back and Forward entry by entry,
+a filter changed after the way back as one step,
+and a letter typed there as one step;
+a link with another query in the tab that left a view,
+a puzzle opened by its address,
+and "Cards" pressed on the list itself,
+each at the top;
+the list's address after the way back,
+loaded again and in a second browser that holds nothing;
+that Birdle's door takes no press and no Tab under a card's page,
+which is why the rule for a card over a filtered list is held by the unit spec alone;
+the bird display as the visitor's cookie has it;
+and,
+under the published name with the count's stand-in,
+that the doors say their own names and no name of a filter or of a search is said again.
+On the base before the change the stories of the list as it was left are red,
+and the ones of what must not change are green:
+Back from the list a door led to,
+a link's view,
+a puzzle that an address opened,
+the count,
+the bird display and the top where nothing was left.
+The story of the page's own load for a new version on the puzzle is in [new-version.spec.ts](new-version.spec.ts), beside its other stories on Birdle.
+
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:
 in the tab,
@@ -4744,6 +4794,7 @@ the number changes at the visitor's midnight,
 which a count of 24-hour spans gets wrong for an hour.
 The list's link leads to the plain `/birdle` from a filtered list, the solved page's card opens the bird's page over the puzzle, and Back returns to each as it was left.
 The way from the puzzle to the list is the band's door "Cards": the puzzle's page has no link of its own.
+That door leads to the list as it was left for the puzzle, which [filters-kept-across-birdle.spec.ts](filters-kept-across-birdle.spec.ts) holds.
 The first day whose bird has a historical plate is played three times.
 By a visitor who chose the silhouettes:
 the reveal and the guesses are silhouettes,
