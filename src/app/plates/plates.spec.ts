@@ -28,6 +28,7 @@ import {
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
+  NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
@@ -994,6 +995,50 @@ describe('historical plates', () => {
           expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Buch: {book}; Tafel: {name}.', spelled)).toEqual([told.spelled])
           expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {name} und {name}.', spelled))
             .toEqual([told.spelled])
+        })
+      })
+
+      // The same kind's second form: a leaf that letters no name of a bird, only its number.
+      describe('a leaf that letters only its number, whose bird the page of another file ties', () => {
+        const numbered: PlateNote = { kind: 'name-tie-book-other-file', number: 'Plate XXXV', book: 'Sialia arctica' }
+        const spelled: PlateNote = {
+          kind: 'name-tie-book-other-file', number: 'Plate IV', book: 'Sterna Havelli', older: 'Sterna havellii',
+        }
+        const told = {
+          numbered: 'The plate letters no name of a bird, only its number, Plate XXXV. The text of its own book names the bird of '
+            + 'that plate Sialia arctica. The page of another file of Wikimedia Commons, which volunteers write, gives that name as '
+            + 'an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.',
+          spelled: 'The plate letters no name of a bird, only its number, Plate IV. The text of its own book names the bird of '
+            + 'that plate Sterna Havelli. The page of another file of Wikimedia Commons, which volunteers write, gives Sterna '
+            + 'havellii, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by '
+            + 'this card\'s scientific name; the tie rests on that one page.',
+        }
+
+        it('says that the plate letters no name, its number, the name its book gives, and that one other page ties it', () => {
+          expect(groundFacts(noted(numbered), english)).toEqual([told.numbered])
+          // It calls the number no name, and says neither that the two files show one plate nor anything of a list.
+          expect(told.numbered).not.toMatch(/letters this bird|same plate|one plate|same print|list/)
+        })
+
+        it('gives both spellings where the page spells the book\'s name with one letter more or less', () => {
+          expect(groundFacts(noted(spelled), english)).toEqual([told.spelled])
+          expect(told.spelled).not.toMatch(/letters this bird|same plate|one plate|same print|list/)
+        })
+
+        it('puts the number and the names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, 'Das Buch nennt ihn {book}, die Tafel hat nur {number}.', numbered))
+            .toEqual(['Das Buch nennt ihn Sialia arctica, die Tafel hat nur Plate XXXV.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, 'Die Tafel hat nur {number}.', numbered)).toEqual([told.numbered])
+          // The first form's rows are not this form's, and each of its two wordings is a row of its own.
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Das Buch nennt ihn {book}, die Tafel {name}.', numbered)).toEqual([told.numbered])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, 'Das Buch nennt ihn {book}, die Tafel hat nur {number}.', spelled))
+            .toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {number}.', spelled))
+            .toEqual(['Seite: Sterna havellii; Buch: Sterna Havelli; Tafel: Plate IV.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED, 'Buch: {book}; Tafel: {number}.', spelled)).toEqual([told.spelled])
         })
       })
 

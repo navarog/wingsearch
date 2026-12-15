@@ -101,7 +101,9 @@ export interface PlateLicence {
  * letters `name`, which is no name of this card; its own book names the bird `book`; and the page
  * of one other file of Wikimedia Commons gives the book's name as an older name of the bird it
  * names by this card's scientific name. `older` is there where that page spells the book's name
- * with one letter more or less at its end, and is the page's spelling.
+ * with one letter more or less at its end, and is the page's spelling. In the kind's second form
+ * the print letters no name of a bird, only its number: the note has `number`, the number in the
+ * print's own words, and no `name`.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -125,7 +127,7 @@ export type PlateNote =
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
   | { kind: 'race-not-told', name: string }
-  | { kind: 'name-tie-book-other-file', name: string, book: string, older?: string }
+  | { kind: 'name-tie-book-other-file', book: string, older?: string } & ({ name: string } | { number: string })
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
@@ -456,6 +458,18 @@ export const NOTE_NAME_TIE_BOOK_OTHER_FILE = phrase('The plate letters this bird
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = phrase('The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
 /**
+ * The same tie for a leaf that letters no name of a bird, only its number (the kind's second form,
+ * answered on 14 December 2026). The plate's number, in the print's own words, goes where the first
+ * braces are, and the name that the text of its own book gives the bird of that plate where the
+ * second are. Like the first form's, the sentence says that the tie rests on the one page of another
+ * file, and neither that the two files show one plate nor anything of a list. Its second wording is
+ * for a page that spells the book's name with one letter more or less at its end.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER = phrase('The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED = phrase('The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
+/**
  * A bird's age that rests on its plumage alone (answered on 12 December 2026): the plate shows a
  * young bird, and neither the print's lettering nor the plate's page has a word of an age. The
  * sentence says what the plate shows and that nothing says so, and names no book and no feature
@@ -512,6 +526,11 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
   if (note.kind === 'name-tie-list' && note.listed !== undefined)
     return { text: NOTE_NAME_TIE_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
+    const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
+    return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }
+      : { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED, ...places, third: { place: '{older}', fill: note.older } }
+  }
   if (note.kind === 'name-tie-book-other-file' && note.older !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book }, third: { place: '{older}', fill: note.older } }

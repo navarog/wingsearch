@@ -1539,6 +1539,12 @@ RACE_NOT_TOLD = 'race-not-told'
 # thing alone, a last "i" against "ii" (SPELLED_WITH_AN_I): the note then holds both as they stand. It is none of
 # NAME_TIES: its sentence gives the lettered name, the book's name and what the one page says, and it does not say
 # that the two files show the same plate or that the print's own title was found in a list.
+# The kind has a second form (answered on 14 December 2026), for a leaf that letters no name of a bird, only its
+# number: the note then holds the plate's number in the words the print letters it in ("number") in the place of a
+# lettered name, the words quoted from the plate's own book hold that number beside the name the book gives the bird
+# (number_in(): letter for letter, or with one letter that is no letter of a Roman number in the place of one, which
+# is what a machine makes of a worn letter; the note then holds the number as the text has it too, "machine"), and
+# the other page is quoted by its two fields or by one passage of its own text that holds both names.
 NAME_TIE_BOOK_OTHER_FILE = 'name-tie-book-other-file'
 # A bird's age that rests on its plumage alone (answered on 12 December 2026: a plate that shows only the young bird
 # is shown where its picture is good and its credit says what it shows). The note has the age, one word of AGES; the
@@ -2138,6 +2144,32 @@ def spelled(one, other):
     return SPELLED_WITH_AN_I if long == short + 'i' and short.endswith('i') and not short.endswith('ii') else None
 
 
+# The letters of a Roman number, and a plate's number as a print letters it: words and, last, a Roman number.
+ROMAN_LETTERS = 'ivxlcdm'
+PLATE_NUMBER = re.compile(r'((?:[^\W\d_]+\.? )+)([IVXLCDM]+)\.?')
+
+
+def number_in(words, number):
+    """How words hold a plate's number (PLATE_NUMBER, "Plate XXXV"), capitals aside: the number as the words have it
+    and 'same' where it stands there letter for letter; the number as the words have it and 'one letter' where its
+    Roman number differs in ONE letter and the letter that stands in that place is no letter of a Roman number (a
+    text that a machine read has "PLATE XXXY" for a worn V); None for any other difference, and where the words do
+    not have it: a number that differs by a letter of a Roman number is another plate's."""
+    said = PLATE_NUMBER.fullmatch(re.sub(r'\s+', ' ', text(number)))
+    if not said:
+        return None
+    before, roman = said.group(1), said.group(2).lower()
+    close = None
+    for have in re.finditer(rf'(?<![^\W\d_]){re.escape(before)}([^\W\d_]+)(?![^\W\d_])', re.sub(r'\s+', ' ', text(words)), flags=re.I):
+        letters = have.group(1).lower()
+        if letters == roman:
+            return have.group(0), 'same'
+        differ = [at for at in range(len(roman)) if letters[at] != roman[at]] if len(letters) == len(roman) else []
+        if len(differ) == 1 and letters[differ[0]] not in ROMAN_LETTERS:
+            close = close or (have.group(0), 'one letter')
+    return close
+
+
 def book_other_file_problems(record, note, kinds):
     """A note on an older name of a print from a book that only the page of another file ties (NAME_TIE_BOOK_OTHER_FILE,
     answered on 14 December 2026). Nobody reviewed such a leaf's name by hand, so every step that ties the plate to its
@@ -2152,9 +2184,19 @@ def book_other_file_problems(record, note, kinds):
     no tie.
 
     That the page's older name is the card's bird stays a judgement of the page quoted, written down in the note. The
-    sentence does not say that the two files show the same plate: no fetched page says so."""
+    sentence does not say that the two files show the same plate: no fetched page says so.
+
+    The second form is for a leaf that letters no name of a bird, only its number. "number" stands in the place of
+    "name": the plate's number in the words the print letters it in, which the two readings give alike and the record
+    quotes from the plate; the words the record quotes from the plate hold no word of the book's name (a print that
+    letters that name is the first form's). The words quoted from the plate's own book hold the number beside the
+    book's name (number_in()); where they have it with one letter that is no letter of a Roman number, "machine" is the
+    number as they have it. The other page is quoted by its two fields, as in the first form, or by ONE passage of
+    its own text ("passage": true, and no field) that holds the book's name, by the same spelling, and the card's
+    scientific name."""
     kind, found = note['kind'], []
     name, book, older = text(note.get('name')), text(note.get('book')), text(note.get('older'))
+    by_number, number, machine = 'number' in note, text(note.get('number')), text(note.get('machine'))
     scientific, bird = text(record.get('scientific')), text(record.get('bird'))
     on_the_plate = [text(entry.get('words')) for entry in (record.get('read') or {}).get('name') or []
                     if isinstance(entry, dict) and entry.get('on') == 'plate']
@@ -2164,7 +2206,33 @@ def book_other_file_problems(record, note, kinds):
                      f'{COMMONS} is tied by its own page ("{NAME_TIE_PAGE}", "{NAME_TIE_CATEGORY}") or by one other page '
                      f'("{NAME_TIE_PAGE_NAME}", "{NAME_TIE_OTHER_FILE}")')
     readings = note.get('readings')
-    if not name:
+    if by_number:
+        words_of_the_book = [word for word in lettered(book).split() if len(word) > 2]
+        if 'name' in note:
+            found.append(f'"notes" ({kind}): the note has "name", the name the print letters for its bird, or "number", the number of a '
+                         f'plate that letters no name of a bird, and not both')
+        elif not PLATE_NUMBER.fullmatch(number):
+            found.append(f'"notes" ({kind}): "number" is {note["number"]!r}: the plate\'s number in the words the print letters it in, '
+                         f'which end with a Roman number ("Plate XXXV")')
+        elif not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+            found.append(f'"notes" ({kind}): "readings", the print\'s lettering of its number as each of two readers read it: two readings')
+        elif text(readings[0]) != text(readings[1]):
+            found.append(f'"notes" ({kind}): the two readings of the plate\'s number differ ({readings[0]!r} and {readings[1]!r}): the note is '
+                         f'for a number that two readers read alike')
+        elif lettered(number) not in lettered(readings[0]):
+            found.append(f'"notes" ({kind}): the two readings do not hold {number!r}: the credit gives the number as both readers read it')
+        elif not any(lettered(number) in lettered(words) for words in on_the_plate):
+            found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {number!r}: the number '
+                         f'the credit gives is one the record quotes as read on the plate')
+        elif any(of_the_card(words) for words in [readings[0]] + on_the_plate):
+            own = next(of_the_card(words) for words in [readings[0]] + on_the_plate if of_the_card(words))
+            found.append(f'"notes" ({kind}): the print\'s lettering holds {own!r}, a name of the card itself, and the note is for a print '
+                         f'that letters no name of a bird: leave the note out')
+        elif any(holds_name(words, word) for words in [readings[0]] + on_the_plate for word in words_of_the_book):
+            word = next(word for words in [readings[0]] + on_the_plate for word in words_of_the_book if holds_name(words, word))
+            found.append(f'"notes" ({kind}): the print\'s lettering holds {word!r}, a word of {book!r}, the name the book gives the bird: a '
+                         f'print that letters that name has "name" and not "number"')
+    elif not name:
         found.append(f'"notes" ({kind}): "name", the name the print letters for its bird, which the credit gives')
     elif not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
         found.append(f'"notes" ({kind}): "readings", the print\'s lettering of the name as each of two readers read it: two readings')
@@ -2198,6 +2266,11 @@ def book_other_file_problems(record, note, kinds):
     others = [quote for quote in quotes if not of_the_book(quote)]
     pages = sorted({text(quote.get('in')) for quote in others})
     own_pages = (text((record.get('scan') or {}).get('page')), text((record.get('source') or {}).get('page')))
+    # the second form: one passage of the other page's own text in the place of its two fields
+    passages = [quote for quote in others if quote.get('passage') is True]
+    by_passage = by_number and bool(passages)
+    numbered = next((have for have in (number_in(quote['words'], number) for quote in in_the_book if holds_name(quote['words'], book)) if have), None) \
+        if by_number and PLATE_NUMBER.fullmatch(number) and book else None
     if unquoted or not scientific or not book or not from_a_book(record):
         pass
     elif not in_the_book:
@@ -2209,10 +2282,30 @@ def book_other_file_problems(record, note, kinds):
         own = next(of_the_card(quote['words']) for quote in in_the_book if of_the_card(quote['words']))
         found.append(f'"notes" ({kind}): the words quoted from the plate\'s own book hold {own!r}, a name of the card itself: the book '
                      f'ties the plate, and the note is "{NAME_TIE_BOOK}" or is left out')
+    elif by_number and PLATE_NUMBER.fullmatch(number) and not numbered:
+        found.append(f'"notes" ({kind}): the words quoted from the plate\'s own book that hold {book!r} do not hold the plate\'s number '
+                     f'{number!r}, letter for letter or with ONE letter that is no letter of a Roman number in the place of one: the number '
+                     f'is what ties the leaf to the book\'s words, and a number that differs by a letter of a Roman number is another plate\'s')
+    elif numbered and numbered[1] == 'one letter' and machine != numbered[0]:
+        found.append(f'"notes" ({kind}): the words quoted from the plate\'s own book have the plate\'s number as {numbered[0]!r}, with one '
+                     f'letter that is no letter of a Roman number: the note holds both as they stand, "number" and "machine": {numbered[0]!r}')
+    elif numbered and numbered[1] == 'same' and 'machine' in note:
+        found.append(f'"notes" ({kind}): "machine" is {note["machine"]!r}, and the words quoted from the plate\'s own book have the '
+                     f'plate\'s number letter for letter: leave the field out')
     elif len(pages) != 1 or not COMMONS_PAGE.fullmatch(pages[0]) or pages[0] in own_pages:
         found.append(f'"notes" ({kind}): the words quoted from another page ("in") are of the page of ONE other file of {COMMONS}, '
                      f'and not of the plate\'s own page, of its book\'s page or of any other page')
-    elif not all(text(quote.get('field')) for quote in others):
+    elif by_passage and (len(others) != 1 or 'field' in others[0]):
+        found.append(f'"notes" ({kind}): the page of the other file is quoted by ONE passage of its own text ("passage": true, and no '
+                     f'"field"), which holds both names, or by its two fields, and not by both')
+    elif by_passage and not (holds_name(others[0]['words'], scientific) and holds_name(others[0]['words'], older or book)):
+        lacks = scientific if not holds_name(others[0]['words'], scientific) else (older or book)
+        found.append(f'"notes" ({kind}): the passage quoted from the page of the other file does not hold {lacks!r} as a whole name: one '
+                     f'passage of that page holds the name the book gives the bird and the card\'s scientific name, or it ties nothing')
+    elif any(quote.get('passage') is not None for quote in others) and not by_passage:
+        found.append(f'"notes" ({kind}): "passage" is for a note with "number": a print that letters a name is tied by the two fields of '
+                     f'the other file\'s page, each with its field ("field"), and "passage" is true or is left out')
+    elif not by_passage and not all(text(quote.get('field')) for quote in others):
         found.append(f'"notes" ({kind}): the words quoted from the page of the other file are the words of fields of that page, each '
                      f'with its field ("field") beside the page\'s address ("in")')
     elif not any(holds_name(quote['words'], scientific) for quote in others):
@@ -2235,9 +2328,10 @@ def book_other_file_problems(record, note, kinds):
     if ANOTHER_BIRD in kinds:
         found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") is '
                      f'tied to the card by no name')
-    if set(note) - {'kind', 'name', 'readings', 'book', 'older', 'quotes'}:
-        found.append(f'"notes" ({kind}): the kind, "name", "readings", "book", "quotes" and, where the page of the other file spells the '
-                     f'book\'s name with a last "i" against "ii", "older", and nothing else')
+    if set(note) - {'kind', 'name', 'readings', 'book', 'older', 'quotes'} - ({'number', 'machine'} if by_number else set()):
+        found.append(f'"notes" ({kind}): the kind, "name" (or, for a plate that letters no name of a bird, "number", with "machine" where '
+                     f'the book\'s text has the number with one other letter), "readings", "book", "quotes" and, where the page of the other '
+                     f'file spells the book\'s name with a last "i" against "ii", "older", and nothing else')
     return found
 
 
@@ -2948,7 +3042,9 @@ def notes_credit(record):
               # the name of the second book whose species word is the card's, beside the lettered name that this book ties
               **({'older': note['older'].strip()} if note['kind'] == NAME_TIE_OTHER_BOOK else {}),
               # the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
-              **({'book': note['book'].strip(), **({'older': note['older'].strip()} if text(note.get('older')) else {})}
+              # (a plate that letters no name of a bird gives its number in the place of a lettered name)
+              **({**({'number': note['number'].strip()} if 'number' in note else {}),
+                  'book': note['book'].strip(), **({'older': note['older'].strip()} if text(note.get('older')) else {})}
                  if note['kind'] == NAME_TIE_BOOK_OTHER_FILE else {})}
              for note in notes_of(record)]
     return notes or None

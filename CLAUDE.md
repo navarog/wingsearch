@@ -2167,6 +2167,24 @@ a field that the fetched page of the other file does not have,
 or has with other words,
 is refused,
 and so are words that the text of the plate's book does not hold.
+It runs the import on that kind's second form,
+for a leaf that letters only its number,
+on the made-up leaf of a book:
+which passes with the number and the book's name in its credit,
+by the two fields of the other page and by one passage of it,
+also where the book's text has the number with one letter that is no letter of a Roman number and the note holds both,
+and where the page spells the book's name with a last "i" against "ii",
+and is refused with a passage that lacks the card's scientific name or the book's name,
+with words of the book whose number differs by a letter of a Roman number or by two letters or that have no number,
+without the number as the text has it where the two differ and with it where they are alike,
+with a print whose lettering holds a word of the book's name or the card's English name,
+with two readings of the number that differ,
+with a number that the record does not quote as read on the plate or that is no Roman number,
+with a name beside the number,
+with a passage beside a field,
+with a passage on a print that letters a name,
+and with a sentence typed into it.
+It runs `check-fetched.py` on a folder it makes with such a note: a passage that the fetched page of the other file has only as a category is refused.
 It runs the import on the kind for a bird's age that rests on its plumage alone,
 on the made-up leaf of a book:
 which passes with the age in its credit,
@@ -17163,6 +17181,28 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   That the page's older name is the card's bird stays a judgement of the page quoted, written down in the note.
   Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_OTHER_FILE` and its second wording `NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **That kind has a second form, for a leaf that letters no name of a bird, only its number** (answered on 14 December 2026).
+  The note then has the plate's number in the words the print letters it in (`number`) in the place of a lettered name,
+  as two readings give it alike and as the record quotes it from the plate,
+  and the words the record quotes from the plate hold no word of the book's name.
+  The words quoted from the plate's own book hold that number beside the name the book gives the bird:
+  letter for letter,
+  capitals aside,
+  or with one letter that is no letter of a Roman number in the place of one,
+  which is what a machine makes of a worn letter.
+  The note then holds the number as the text has it as well (`machine`).
+  A number that differs by a letter of a Roman number, or by two letters, is another plate's and is refused.
+  The page of the one other file is quoted by its two fields or by one passage of its own text (`"passage": true`) that holds the book's name,
+  by the same rule of spelling,
+  and the card's scientific name.
+  `check-fetched.py` holds such a passage to the page's own words, outside its categories and its lists of the pages that use the file.
+  The credit's sentence says that the plate letters no name of a bird and gives its number,
+  gives the name that the text of its own book has for the bird of that plate,
+  and says that the page of another file gives that name as an older name of the bird it names by the card's scientific name,
+  and that the tie rests on that one page.
+  It calls the number no name, and says neither that the two files show the same plate nor anything of a list of names.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER` and its second wording `NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED` in `plates.service.ts`).
+  No plate came in with the form itself.
   **One kind says a bird's age where nothing but its plumage tells it** (a plate that shows only the young bird is shown where its picture is good and its credit says what it shows:
   answered on 12 December 2026).
   `age-from-plumage`:

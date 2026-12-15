@@ -2758,7 +2758,9 @@ that is no name of the card either, and for which no text of a book and no page 
 both names: the page of one other file of Wikimedia Commons gives the book's name as an older name
 of the bird and the card's scientific name as its name today (`name-tie-book-other-file`; its sentence
 has a second wording for a page that spells the book's name with one letter more or less at its
-end). "How a name is tied", below, has it.
+end). The kind has a second form for a leaf that letters no name of a bird, only its number: the
+number, in the print's own words, stands in the lettered name's place, and the book's words hold
+it beside the name they give the bird. "How a name is tied", below, has both.
 
 *A name on a print from a book that only a second book ties.* A leaf of a book whose print letters
 a name that is no name of its card today, where the card's scientific name as it is written today
@@ -2798,7 +2800,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-other-file` | its caption is no name of the card's bird; a name is written by hand on its mount, and the page of another file of Wikimedia Commons sets that name equal to the card's scientific name | the hand-written name as each of two readers read it, the names the file's own page gives the plate, and the words of the other file's page that hold the hand-written name and the card's scientific name, quoted | "The print's caption is no name of this card's bird. A name written by hand on its mount, …, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: …." |
 | `maker-lettered-not-named` | it letters, in a line two readers read alike, somebody who had a hand in it, whom no fetched page names and the credit does not name | the line as each of two readings gives it, what its word says that one did (`did`), and the page's words for the one the credit names, as the record quotes them for its artist | "The print letters "…" for its …. No page that was read names that one, and the credit names the one the page of this plate gives.", with the line as it was read and what its word says that one did |
 | `race-not-told` | the card's bird is a race, the print letters the species alone, and nothing that was read says which race it shows | the name the print letters as each of two readings gives it, and nothing else | "The print letters the species alone, …, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.", with the name of the species |
-| `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too |
+| `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too. In the kind's second form, for a leaf that letters no name of a bird, only its number (`number` in the place of `name`): "The plate letters no name of a bird, only its number, …. The text of its own book names the bird of that plate ….", and then the same words on the other page |
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
@@ -3528,6 +3530,67 @@ The page of the other file is a `file` row of the fetch table, without a card, a
 the Internet Archive", above), and fails on a quote of a page that is no row of the table. The
 two wordings of the sentence are rows of the translators' sheets that no language has translated.
 No plate came in with the kind itself.
+
+**The kind's second form: a leaf that letters no name of a bird, only its number** (answered on 14
+December 2026). The plates of a report can be lettered with their number and nothing of the bird:
+"Birds" and "Plate XXXV". Put in the place of a lettered name, such words would make the credit's
+sentence call a plate's number a name. And what ties such a leaf to the words of its book is the
+number: the text names the bird with the number of its plate. So the note has `number` in the place
+of `name`:
+
+```json
+"notes": [{ "kind": "name-tie-book-other-file", "number": "Plate XXXV",
+            "readings": ["Birds——Plate XXXV", "Birds——Plate XXXV"],
+            "book": "Sialia arctica", "machine": "PLATE XXXY",
+            "quotes": [{ "in": "https://ia801608.us.archive.org/7/items/reportsofexplora10unit/reportsofexplora10unit_hocr_searchtext.txt.gz",
+                         "words": "(10.) SIALIA ARCTICA, Swainson, (p. 224.)—Arctic Bluebird. PLATE XXXY." },
+                       { "in": "https://commons.wikimedia.org/wiki/File:Sialia_arctica.jpg", "passage": true,
+                         "words": "Sialia arctica. Arctic Bluebird. (Modern nomenclature, Sialia currucoides, Mountain Bluebird)" }] }]
+```
+
+`number` is the plate's number in the words the print letters it in, which end with a Roman
+number. `readings` are the print's lettering of it as each of two readers read it: the two are
+the same and hold the number, and the record quotes the number under `read.name`, marked
+`"on": "plate"`. The words the record quotes from the plate hold no word of the book's name: a
+print that letters that name is the first form's. `book` is the name the plate's own book gives
+the bird of that plate, as in the first form, and the book's quoted words that hold it **hold the
+plate's number too**.
+
+**The number.** The book's words have the number as the note gives it, letter for letter,
+capitals aside; or with ONE letter otherwise, where the letter that stands in its place is no
+letter of a Roman number (I, V, X, L, C, D, M): what a machine made of a worn letter, as "PLATE
+XXXY" for the print's "Plate XXXV". The note then holds both as they stand, `number` and
+`machine`, the number as the text has it. Any other difference is refused: a number that differs
+by a letter of a Roman number is another plate's, and so is one that differs by two letters. The
+import has the comparison once, beside the one for the spelling (`number_in()`).
+
+**The other page** is quoted by its two fields, as in the first form, or by ONE passage of its
+own text (`"passage": true`, and no `field`) that holds the book's name, by the rule of the
+spelling above, and the card's scientific name: a page without a table of information says both
+in one sentence of its description. `check-fetched.py` holds such a passage to the page's own
+words: it stands on the fetched page of that file outside its categories and its lists of the
+pages that use the file.
+
+The credit's sentence says that the plate letters no name of a bird and gives its number, gives
+the name that the text of its own book has for the bird of that plate, and says, in the first
+form's words, that the page of another file gives that name as an older name of the bird it names
+by the card's scientific name, and that the tie rests on that one page. It calls the number no
+name. It does not say that the two files show the same plate, and it says nothing of a list of
+names. It does not say either how the book's text has the number: the plate's row of its table
+in this guide does.
+
+The import refuses the form wherever it refuses the first (the two readings are here the readings
+of the number); with a name beside the number; with a number that does not end with a Roman
+number, that the readings do not hold or that the record does not quote as read on the plate;
+where the print's lettering holds a word of the book's name, or the card's scientific or English
+name; where the book's quoted words that hold the book's name lack the number by the rule above;
+without `machine` where the text has the number with one other letter, and with it where the text
+has the print's; with a passage beside a field, or with more than one; where the passage lacks
+the card's scientific name or a whole name that is the book's; and with a passage on a note that
+has a `name`. A book whose words hold one word of the card's English name, and not that name, is
+not refused for it: the refusal of a book that names the card's bird asks for the name whole, in
+both forms. The form's two sentences are rows of the translators' sheets that no language has
+translated. No plate came in with the form itself.
 
 **`name-tie-other-book`: a name on a print from a book that only a second book ties** (answered on
 14 December 2026). A leaf of a book can letter a name that is no name of its card's bird today,

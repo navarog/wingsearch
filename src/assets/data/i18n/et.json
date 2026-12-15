@@ -16393,6 +16393,12 @@
     },
     "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book.": {
       "Translated": null
+    },
+    "The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page.": {
+      "Translated": null
+    },
+    "The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book's name by one letter at its end, as an older name of the bird it names by this card's scientific name; the tie rests on that one page.": {
+      "Translated": null
     }
   },
   "parameters": {

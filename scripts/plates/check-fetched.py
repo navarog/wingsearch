@@ -104,6 +104,9 @@ A note on an older name of a print from a book that the page of another file tie
 that stand somewhere on the page are not enough for it either: each quoted field has to be a row of
 the table of information on the fetched page of that file, with the quoted words as its value. The
 tie rests on which field holds which name.
+Where such a note is for a leaf that letters only its number, it may quote ONE passage of the other
+page's own text in the place of the two fields ("passage": true): the passage stands on the fetched
+page of that file outside its categories and its lists of the pages that use the file.
 The other kind of a file's own page says that the page's own words give the plate the card's
 scientific name ("name-tie-page"), and for that kind the words the note quotes from a field of the
 page have to stand on the fetched page outside its categories and outside its two lists of the
@@ -478,12 +481,22 @@ def main():
     # answered on 14 December 2026) quotes fields of that page: each is a row of the table of information on the fetched
     # page of the other file, and the quoted words are that field's value. Words that stand elsewhere on the page do not
     # say which name the page gives as the older one and which as today's.
-    of_fields = 0
+    of_fields = of_passages = 0
     for key, record in records.items():
         for note in record.get('notes') or []:
             if not isinstance(note, dict) or note.get('kind') != 'name-tie-book-other-file':
                 continue
             for entry in note.get('quotes') or []:
+                if isinstance(entry, dict) and 'in' in entry and entry.get('passage') is True and by_address.get(entry['in']) is not None:
+                    # One passage of the other page's own text (the kind's second form, for a leaf that letters only its
+                    # number): it stands among the page's own words, and not only in a category or in the title of a
+                    # page that uses the file.
+                    of_passages += 1
+                    if squash(str(entry.get('words', ''))) not in squash(page_words(own_words(by_address[entry['in']].read_bytes()))):
+                        problems.append(f'{key} notes (name-tie-book-other-file): the passage {entry.get("words")!r} does not stand among the own '
+                                        f'words of the fetched page of the other file (its text outside its categories and its lists of the pages '
+                                        f'that use the file): the note quotes one passage of that page as it stands ({entry["in"]})')
+                    continue
                 if not isinstance(entry, dict) or 'in' not in entry or 'field' not in entry:
                     continue
                 path = by_address.get(entry['in'])
@@ -686,7 +699,8 @@ def main():
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')
           + (f' {unnamed} pages of plates that letter a maker whom the credit does not name do not name that maker.' if unnamed else '')
-          + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else ''))
+          + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else '')
+          + (f' {of_passages} passages that notes quote from the page of another file for a name\'s tie stand among that page\'s own words.' if of_passages else ''))
 
 
 if __name__ == '__main__':
