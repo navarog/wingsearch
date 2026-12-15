@@ -36,6 +36,7 @@ import {
   NOTE_YEAR_IN_A_SPAN,
   NOTE_MAKER_BY_SIGNATURE,
   NOTE_DEDICATION_BESIDE_GROUND,
+  NOTE_LICENCE_VERSION_DESCRIBED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1301,6 +1302,34 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a licence that the page's box and the review state while the description names another version
+      // (answered on 14 December 2026).
+      describe('a licence whose other version the description names', () => {
+        const described: PlateNote = { kind: 'licence-version-described', stated: 'CC BY 2.0', described: 'CC BY 4.0' }
+        const told = 'The page of this plate states CC BY 2.0 in its licence box, and the review of the file there says that this '
+          + 'licence was confirmed at the place the file came from. The description that came with the file names another version, '
+          + 'CC BY 4.0. This credit gives the licence of the box and of the review.'
+
+        it('says what the box states, what the review says, what the description names and which the credit gives', () => {
+          expect(groundFacts(noted(described), english)).toEqual([told])
+          expect(NOTE_LICENCE_VERSION_DESCRIBED.match(/\{\w+\}/g)).toEqual(['{stated}', '{described}'])
+          expect(told).toMatch(/This credit gives the licence of the box and of the review/)
+        })
+
+        it('does not say which of the two versions was meant', () => {
+          expect(NOTE_LICENCE_VERSION_DESCRIBED).not.toMatch(/meant|right|wrong|mistake|error|in fact/i)
+        })
+
+        it('puts the two licences where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (translated: string) =>
+            groundFacts(noted(described), words => words === NOTE_LICENCE_VERSION_DESCRIBED ? translated : words)
+
+          expect(into('Beschreibung: {described}; Kasten: {stated}.')).toEqual(['Beschreibung: CC BY 4.0; Kasten: CC BY 2.0.'])
+          expect(into('Kasten: {stated}.')).toEqual([told])
+          expect(into('Beschreibung: {described}.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1501,7 +1530,7 @@ describe('historical plates', () => {
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
           'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature',
-          'dedication-beside-ground']
+          'dedication-beside-ground', 'licence-version-described']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

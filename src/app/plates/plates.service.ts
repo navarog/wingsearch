@@ -137,6 +137,7 @@ export type PlateNote =
   | { kind: 'year-in-a-span', from: string, to: string, who: string }
   | { kind: 'maker-by-signature', name: string }
   | { kind: 'dedication-beside-ground', holder: string }
+  | { kind: 'licence-version-described', stated: string, described: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -567,6 +568,17 @@ export const NOTE_MAKER_BY_SIGNATURE = phrase('The page of this plate names no o
 export const NOTE_DEDICATION_BESIDE_GROUND = phrase('The page of this plate states a dedication to the public domain (CC0) by {holder}, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives.')
 
 /**
+ * A licence that the page's box and the review state while the description names another version
+ * (answered on 14 December 2026). The page of the plate states the licence in its licence box
+ * ({stated}), the review of the upload says that this licence was confirmed at the place the file
+ * came from, and the description that came with the file names another version ({described}). The
+ * credit gives the licence of the box and of the review, and the sentence says so; it does not say
+ * which of the two the scan's maker meant.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_LICENCE_VERSION_DESCRIBED = phrase('The page of this plate states {stated} in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, {described}. This credit gives the licence of the box and of the review.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -640,6 +652,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'year-in-a-span': return { text: NOTE_YEAR_IN_A_SPAN, place: '{from}', fill: note.from, second: { place: '{to}', fill: note.to }, third: { place: '{who}', fill: note.who } }
     case 'maker-by-signature': return { text: NOTE_MAKER_BY_SIGNATURE, place: '{name}', fill: note.name }
     case 'dedication-beside-ground': return { text: NOTE_DEDICATION_BESIDE_GROUND, place: '{holder}', fill: note.holder }
+    // eslint-disable-next-line max-len
+    case 'licence-version-described': return { text: NOTE_LICENCE_VERSION_DESCRIBED, place: '{stated}', fill: note.stated, second: { place: '{described}', fill: note.described } }
     default: return null
   }
 }

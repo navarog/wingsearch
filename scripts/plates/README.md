@@ -2859,6 +2859,12 @@ plate whose page states that the institution the file comes from has dedicated i
 domain (CC0), where the plate stands on a ground of its own: the credit says whose dedication the
 page states and that the plate does not stand on it (`dedication-beside-ground`).
 
+*A licence whose other version the description names* (answered on 14 December 2026). A plate
+whose page states a licence in its licence box, which the review of the upload confirms, while the
+description that came with the file names another version of that licence: the credit gives the
+licence of the box and of the review, and says what the description names
+(`licence-version-described`).
+
 *A year that the page gives only as a span* (answered on 14 December 2026). A plate whose page
 dates the print only between two years, the bracket of a collection for one, where nothing that
 was read gives the one year: the credit shows "before" the year that the page gives for the death
@@ -2913,6 +2919,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `year-in-a-span` | its page dates the print only between two years, nothing that was read gives the one year, and the credit shows "before" the year that the page gives for the death of one it names as an artist | the words of the page's date field, as the record quotes them, the page's words for that year of death, as the record quotes them under `read.died`, and whose year it is, a name of the credit's first line | "The page of this plate dates the print only between 1700 and 1880, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of George Edwards, whom it names as an artist." |
 | `maker-by-signature` | a file of Wikimedia Commons whose page names no one who drew the picture, while the drawing itself is signed; the page of one person at Wikimedia Commons is the page of the one of that name whom the credit names | the words of the page's artist field, which name nobody; the one word of the signature that names the maker, as each of two readers read it; and the words of that person's page for who the person was and for the year of death, as the record quotes them under `read.died` | "The page of this plate names no one who drew it. The drawing is signed Raalten, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death." |
 | `dedication-beside-ground` | its page states a dedication to the public domain (CC0) by the institution the file comes from, and the plate stands on a ground of its own and not on that dedication | the institution, and the words of the plate's own page that state the dedication and name whose it is, each quoted with its field; and, where the page has them, its words on what its tag does not say | "The page of this plate states a dedication to the public domain (CC0) by Naturalis Biodiversity Center, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives." |
+| `licence-version-described` | its page states a licence in its licence box, the review of the upload says that this licence was confirmed at the place the file came from, and the description that came with the file names another version of the same licence | the licence the description names, with its version; and four passages of the plate's own page, each with its field: the words of the licence box, the words of the review, the words of the description that name the other version, and the name the author field gives | "The page of this plate states CC BY 2.0 in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, CC BY 4.0. This credit gives the licence of the box and of the review." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3432,6 +3439,42 @@ record with a licence; where the quoted words hold no dedication or do not name 
 a quote of another page; and with anything else in it. `check-fetched.py` finds the quoted words
 on the fetched page. The sentence is a row of the translators' sheets that no language has
 translated. No plate came in with the kind itself.
+
+**`licence-version-described`: the description names another version of the licence than the
+page's box and the review** (answered on 14 December 2026). A file that came from an account at
+another site can bring a description with it that names a licence in running words. Where that
+is another version of the licence that the page states in its licence box and that the review of
+the upload confirms, the record's licence is the box's and the review's, the credit gives that
+one, and a note says what the description names:
+
+```json
+"notes": [{ "kind": "licence-version-described", "described": "<the licence the description names, with its version>",
+            "quotes": [{ "field": "Licensing", "words": "<the words of the licence box>" },
+                       { "field": "Flickr review", "words": "<the words of the review of the upload>" },
+                       { "field": "Description", "words": "<the words of the description that name the other version>" },
+                       { "field": "Author", "words": "<the name the author field gives>" }] }]
+```
+
+The four quotes are of the plate's own page, one each, with their fields. The words of the box
+state the record's licence with its version; the words of the review say that this licence was
+confirmed; the words of the description name one licence of the same name in another version,
+which is `described`; and the author field's words name whom the record's licence asks to be
+named. The credit's sentence says the four things in that order and that the credit gives the
+licence of the box and of the review. **It does not say which of the two the scan's maker
+meant**, and nothing of what else the description offers. Which licence a credit gives is a value
+of the record and is not moved by a note: "A page with more than one offer", above, is about what
+a page states in its tags, and did not change.
+
+The import refuses the note on a record without a licence; where the box's quoted words state
+another licence than the record's; where the review's do not say that the record's licence was
+confirmed; where the description's quoted words name no licence with its version, the version of
+the box, more than one other version, a licence of another name than the box's (two licences of
+different names on one page do not say clearly which one the plate is under, and such a plate
+stays out) or a licence with NC or ND; where `described` is another licence than those words
+name; where the author field's words do not name the licence's author; with fewer or more than
+the four quotes, or with words of another page; and with anything else in it. `check-fetched.py`
+finds the quoted words on the fetched page. The sentence is a row of the translators' sheets that
+no language has translated. No plate came in with the kind itself.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the

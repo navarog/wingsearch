@@ -135,7 +135,12 @@ signature that both of two readers read, and that page's words for who the perso
 the year of death). And one kind is for a dedication to the public domain that the page
 states for the institution the file comes from, beside the plate's own ground (answered on
 14 December 2026): the plate does not stand on that dedication, and its credit says so
-("dedication-beside-ground": the page's words that state the dedication and by whom). The
+("dedication-beside-ground": the page's words that state the dedication and by whom). And one
+kind is for a licence that the page states in its licence box and the review of the upload
+confirms, while the description that came with the file names another version of it (answered on
+14 December 2026): the credit gives the box's and the review's, and says what the description
+names ("licence-version-described": the words of the box, of the review and of the description,
+and the name the author field gives). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1787,7 +1792,19 @@ PERSON_PAGE = re.compile(r'https://commons\.wikimedia\.org/wiki/(?:Category|Crea
 DEDICATION_BESIDE_GROUND = 'dedication-beside-ground'
 # The words by which a page states a dedication to the public domain.
 DEDICATION = re.compile(r'\bCC0\b|public domain dedication|dedicated (?:the|this) work to the public domain', re.I)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND)
+# A licence that the page's box and the review state while the description names another version (answered on
+# 14 December 2026). The page of a file states the licence in its licence box, and the review of the upload says that
+# this licence was confirmed at the place the file came from; the description that came with the file names, in
+# running words, another version of the same licence. The credit gives the licence of the box and of the review,
+# which is the record's, and its note says what the description names ("described": the licence the description
+# names, with its version). The note quotes four things from the plate's own page, each with its field: the words of
+# the licence box, the words of the review, the words of the description that name the other version, and the name
+# the author field gives. It does not say which of the two the scan's maker meant. A description that names a
+# licence of another name, or one with NC or ND, is no matter for a note: such a page does not say clearly which
+# licence the plate is under, and the plate stays out.
+LICENCE_VERSION_DESCRIBED = 'licence-version-described'
+DESCRIPTION_FIELD = re.compile(r'\bDescription\b', re.I)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED)
 # The kinds of note on a year: a record has the first alone, and the last two stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -3160,6 +3177,75 @@ def dedication_problems(record, note, kinds):
     return found
 
 
+def licence_described_problems(record, note):
+    """A note on a licence that the page's box and the review state while the description names another version
+    (LICENCE_VERSION_DESCRIBED, answered on 14 December 2026).
+
+    The record has a licence, which its credit gives. The note quotes four things from the plate's own page, one
+    each, with their fields: the words of the licence box, which state the record's licence with its version; the
+    words of the review of the upload, which say that this licence was confirmed; the words of the description
+    that name another version of the same licence ("described" is that licence, with its version); and the name the
+    author field gives, which is whom the record's licence asks to be named. A description that names no licence,
+    the box's own version, a licence of another name or one with NC or ND is refused."""
+    kind, found = note['kind'], []
+    licence = record.get('licence')
+    if not isinstance(licence, dict) or not text(licence.get('name')) or not text(licence.get('version')):
+        return [f'"notes" ({kind}): the note is for a record with a licence ("licence"), which the credit gives: it says that the '
+                f'description names another version than the licence of the page\'s box and of the review']
+    mine = [licence['name'].strip(), licence['version'].strip()]
+    described = text(note.get('described'))
+    if not described:
+        found.append(f'"notes" ({kind}): "described", the licence that the description names, with its version (as "CC BY 4.0")')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    field = lambda quote: text(quote.get('field'))
+    review = [quote['words'] for quote in quotes if REVIEW_FIELD.search(field(quote))]
+    box = [quote['words'] for quote in quotes if LICENCE_BOX_FIELD.search(field(quote)) and not REVIEW_FIELD.search(field(quote))]
+    told = [quote['words'] for quote in quotes if DESCRIPTION_FIELD.search(field(quote))]
+    author = [quote['words'] for quote in quotes if AUTHOR_FIELD.search(field(quote))]
+    if unquoted:
+        pass
+    elif (not all(field(quote) and 'in' not in quote for quote in quotes)
+          or [len(box), len(review), len(told), len(author), len(quotes)] != [1, 1, 1, 1, 4]):
+        found.append(f'"notes" ({kind}): four quotes of the plate\'s own page, one each, with their fields: the words of its licence '
+                     f'box ("field": "Licensing"), the words of the review of the upload ("Flickr review"), the words of the '
+                     f'description that name another version ("Description"), and the name its author field gives ("Author")')
+    else:
+        if licences_in(box[0]) != [mine]:
+            found.append(f'"notes" ({kind}): the words quoted from the licence box state '
+                         f'{", ".join(map(title, licences_in(box[0]))) or "no licence with its version"}, and the record\'s licence is '
+                         f'{title(mine)}: the credit gives the licence of the box')
+        if not WAS_CONFIRMED.search(review[0]) or licences_in(review[0]) != [mine]:
+            found.append(f'"notes" ({kind}): the words quoted from the review do not say that {title(mine)} was confirmed')
+        named = licences_in(told[0])
+        if not named or any(other[1] is None for other in named):
+            found.append(f'"notes" ({kind}): the description\'s quoted words name no licence with its version: the note quotes the '
+                         f'words that name another version than the box\'s')
+        elif any(kept_out(other) for other in named):
+            found.append(f'"notes" ({kind}): the description\'s quoted words name {", ".join(map(title, named))}. A licence that keeps '
+                         f'commercial use back (NC) or allows no changed picture (ND) stays out of the pack, and a page that names '
+                         f'one beside its licence does not say clearly which one the plate is under')
+        elif any(other[0] != mine[0] for other in named):
+            found.append(f'"notes" ({kind}): the description\'s quoted words name {", ".join(map(title, named))}, a licence of another '
+                         f'name than the box\'s {title(mine)}. Two licences of different names on one page do not say clearly which '
+                         f'one the plate is under, and such a plate stays out of the pack')
+        elif mine in named:
+            found.append(f'"notes" ({kind}): the description\'s quoted words name {title(mine)}, the version of the box: the note is '
+                         f'for a description that names another version')
+        elif len(named) != 1:
+            found.append(f'"notes" ({kind}): the description\'s quoted words name {", ".join(map(title, named))}: the note quotes the '
+                         f'words that name one other version')
+        elif described and described != title(named[0]):
+            found.append(f'"notes" ({kind}): "described" is {described!r}, and the description\'s quoted words name {title(named[0])}')
+        if not names(author[0], licence.get('author', '').strip()):
+            found.append(f'"notes" ({kind}): the words quoted from the author field do not name {text(licence.get("author"))}, whom the '
+                         f'record says the licence asks to be named')
+    if set(note) - {'kind', 'described', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "described" and "quotes", and nothing else')
+    return found
+
+
 def embedded_quotes(note):
     """The quotes of a note that are rows of the table of the file's embedded data on the plate's own page: each
     with the field EMBEDDED_FIELD, the row's name ("row") and the row's value as its words."""
@@ -3672,6 +3758,9 @@ def notes_problems(record):
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
+        elif kind == LICENCE_VERSION_DESCRIBED:
+            # The words of the licence box, of the review and of the description that names another version, on a record with a licence.
+            found += licence_described_problems(record, note)
         elif kind == DEDICATION_BESIDE_GROUND:
             # The page's words that state a dedication to the public domain and whose it is, on a plate that stands on a ground of its own.
             found += dedication_problems(record, note, kinds)
@@ -3759,7 +3848,8 @@ def notes_credit(record):
     the lettered name, the second name of that list and the other species that the page of the scan names. A year
     that the page gives only as a span gives the span's two years and the one whose year of death the credit shows.
     A maker whom the drawing's own signature names gives the word of the signature that both readings give. A
-    dedication by the holder beside the plate's own ground gives the holder."""
+    dedication by the holder beside the plate's own ground gives the holder. A licence whose other version the
+    description names gives the licence of the page's box and of the review, and the one the description names."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -3782,6 +3872,9 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
               **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
+              # the licence of the page's box and of the review, which is the record's, and the one the description names
+              **({'stated': title([record['licence']['name'].strip(), record['licence']['version'].strip()]), 'described': note['described'].strip()}
+                 if note['kind'] == LICENCE_VERSION_DESCRIBED else {}),
               # the two years of the span that the page's date field gives, and the one whose year of death the credit shows
               **({'from': span_of(note)[0], 'to': span_of(note)[1], 'who': note['who'].strip()} if note['kind'] == YEAR_IN_A_SPAN else {}),
               # the second name of the catalogue's list, and the other species that the page of the scan names for the print

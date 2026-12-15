@@ -214,12 +214,12 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
     'maker-lettered-not-named': 'line', 'race-not-told': 'name', 'name-tie-book-other-file': 'name', 'name-word-unsure': 'word',
-    'name-tie-other-book': 'name', 'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder' }
+    'name-tie-other-book': 'name', 'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder', 'licence-version-described': 'stated' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -256,6 +256,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'file-data-software' ? { rows: note.quotes.filter(quote => quote.field === 'embedded data').map(quote => `${quote.row}: ${quote.words}`).join('; ') } : {}),
     // the two years of the span that the page's date field gives, and the one whose year of death the credit shows
     ...(note.kind === 'year-in-a-span' ? { from: note.quotes[0].words.match(/\d{4}/g)[0], to: note.quotes[0].words.match(/\d{4}/g)[1], who: note.who } : {}),
+    // the licence of the page's box and of the review, which is the record's, and the one the description names
+    ...(note.kind === 'licence-version-described' ? { stated: `${plate.licence.name} ${plate.licence.version}`, described: note.described } : {}),
     // the second name of a printed catalogue's list, and the other species that the page of the scan names for the print
     ...(note.kind === 'name-tie-catalogue' ? { first: note.first, other: note.other } : {}),
     // the age that the plumage shows, where neither the print nor its page says it
@@ -4217,6 +4219,7 @@ const NOTE_SENTENCES = {
     'year-in-a-span': ['NOTE_YEAR_IN_A_SPAN', 'The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.'],
     'maker-by-signature': ['NOTE_MAKER_BY_SIGNATURE', 'The page of this plate names no one who drew it. The drawing is signed {name}, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death.'],
     'dedication-beside-ground': ['NOTE_DEDICATION_BESIDE_GROUND', 'The page of this plate states a dedication to the public domain (CC0) by {holder}, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives.'],
+    'licence-version-described': ['NOTE_LICENCE_VERSION_DESCRIBED', 'The page of this plate states {stated} in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, {described}. This credit gives the licence of the box and of the review.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4236,7 +4239,8 @@ const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = 'The plate letters no name of a bird.
 // for what the line's word says that one did; and an older name that the page of another file ties, for the name the
 // plate's own book gives the bird.
 const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'], 'maker-lettered-not-named': ['did', 'note.did'], 'name-tie-book-other-file': ['book', 'note.book'],
-    'name-tie-other-book': ['older', 'note.older'], 'name-tie-catalogue': ['first', 'note.first'], 'year-in-a-span': ['to', 'note.to'] }
+    'name-tie-other-book': ['older', 'note.older'], 'name-tie-catalogue': ['first', 'note.first'], 'year-in-a-span': ['to', 'note.to'],
+    'licence-version-described': ['described', 'note.described'] }
 // The kinds whose first wording has a third place: a name that a printed catalogue's list ties, for the other
 // species that the page of the scan names for the print; and a year that the page gives only as a span, for the one
 // whose year of death the credit shows.
@@ -4362,10 +4366,11 @@ test('a note of a credit has one form for every kind: its kind and what the kind
     await onTheMadeUpPlate(async ({ tried, refused, pictures, whole }) => {
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-            'name-tie-catalogue', 'maker-by-signature'],
+            'name-tie-catalogue', 'maker-by-signature', 'licence-version-described'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
-            + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too')
+            + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
+            + 'and the licence whose other version a description names, which is for a record with a licence')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -7059,6 +7064,78 @@ test('a plate on its own ground passes beside a licence that its page\'s box sta
     }
 })
 
+// A licence that the page's box and the review state while the description names another version (answered on
+// 14 December 2026). The description that came with a file can name, in running words, another version of the
+// licence than the page's licence box states and the review of the upload confirms. The credit gives the box's and
+// the review's, which is the record's, and the note says what the description names: it quotes the words of the box,
+// of the review and of the description, and the name the author field gives, each from the plate's own page, and
+// "described" is the licence the description names. The note does not say which of the two the scan's maker meant.
+// A description that names a licence of another name, or one with NC or ND, is no matter for a note: such a page does
+// not say clearly which licence the plate is under. Built on the made-up record of the test above.
+test('a credit says that the description names another version of the licence than the page\'s box and the review, and gives the box\'s', needsPython, async () => {
+    const KIND = 'licence-version-described'
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const REVIEW = 'was confirmed to be licensed under the terms of the cc-by-2.0'
+    const DESCRIBED = 'Free download under CC Attribution ( CC BY 4.0). Please credit the artist and example-scans.example.'
+    const confirmed = { ...structuredClone(SPEAKS_AS_HOLDER_RECORD), picture: pinned(flat) }
+    confirmed.scan.by = 'Example Scans'
+    confirmed.licence = { name: 'CC BY', version: '2.0', url: LICENCES['CC BY 2.0'].url, author: 'Example Scans', confirmed: 'review' }
+    confirmed.read.scanBy = [{ field: 'Author', words: 'Example Scans' }]
+    confirmed.read.licence = [{ field: 'Licensing', words: sentenceOf('CC BY', '2.0') }, { field: 'Flickr review', words: REVIEW }]
+    confirmed.read.licenceAuthor = [{ field: 'Author', words: 'Example Scans' }]
+    confirmed.pageSays.licence = 'CC-BY-2.0'
+    const note = { kind: KIND, described: 'CC BY 4.0', quotes: [{ field: 'Licensing', words: sentenceOf('CC BY', '2.0') }, { field: 'Flickr review', words: REVIEW },
+        { field: 'Description', words: DESCRIBED }, { field: 'Author', words: 'Example Scans' }] }
+    const tried = change => { const plate = structuredClone(confirmed); plate.notes = [structuredClone(note)]; change(plate.notes[0], plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    try {
+        const plate = { ...structuredClone(confirmed), notes: [note] }
+        const run = await runImport({ [LICENSED_ID]: plate }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        const credit = run.written.credits[LICENSED_ID]
+        assert.deepEqual(credit.notes, [{ kind: KIND, stated: 'CC BY 2.0', described: 'CC BY 4.0' }])
+        assert.deepEqual(noteCredit(note, plate), credit.notes[0])
+        // The licence of the credit is the box's and the review's, whatever the description names.
+        assert.deepEqual([credit.licence.name, credit.licence.version, credit.licence.url], ['CC BY', '2.0', LICENCES['CC BY 2.0'].url])
+        const say = words => new RegExp(`"notes" \\(licence-version-described\\): ${words}`)
+        const refused = [
+            // And the rule can fail.
+            ['a description that names the box\'s version', change => { change.quotes[2].words = DESCRIBED.replace('4.0', '2.0'); change.described = 'CC BY 2.0' },
+                say('the description\'s quoted words name CC BY 2\\.0, the version of the box: the note is for a description that names another version')],
+            ['the kind on a record without a licence', (change, record) => {
+                delete record.licence; delete record.read.licence; delete record.read.licenceAuthor
+                record.pageSays.licence = 'PD-old-100'
+            }, say('the note is for a record with a licence \\("licence"\\), which the credit gives')],
+            ['a description that names CC BY-SA', change => { change.quotes[2].words = DESCRIBED.replace('CC BY 4.0', 'CC BY-SA 4.0'); change.described = 'CC BY-SA 4.0' },
+                say('the description\'s quoted words name CC BY-SA 4\\.0, a licence of another name than the box\'s CC BY 2\\.0\\. Two licences of different names on one page do not say clearly which one the plate is under, and such a plate stays out of the pack')],
+            ['a description that names CC BY-NC', change => { change.quotes[2].words = DESCRIBED.replace('CC BY 4.0', 'CC BY-NC 4.0'); change.described = 'CC BY-NC 4.0' },
+                say('the description\'s quoted words name CC BY-NC 4\\.0\\. A licence that keeps commercial use back \\(NC\\) or allows no changed picture \\(ND\\) stays out of the pack')],
+            ['a description that names no licence', change => { change.quotes[2].words = 'Free download. Please credit the artist.' },
+                say('the description\'s quoted words name no licence with its version: the note quotes the words that name another version than the box\'s')],
+            ['a box whose licence is not the record\'s', change => { change.quotes[0].words = sentenceOf('CC BY', '3.0') },
+                say('the words quoted from the licence box state CC BY 3\\.0, and the record\'s licence is CC BY 2\\.0: the credit gives the licence of the box')],
+            ['a review that does not confirm the record\'s licence', change => { change.quotes[1].words = REVIEW.replace('2.0', '4.0') },
+                say('the words quoted from the review do not say that CC BY 2\\.0 was confirmed')],
+            ['another licence under "described" than the description names', change => { change.described = 'CC BY 3.0' },
+                say('"described" is \'CC BY 3\\.0\', and the description\'s quoted words name CC BY 4\\.0')],
+            ['no "described"', change => { delete change.described }, say('"described", the licence that the description names, with its version')],
+            ['an author field that does not name whom the licence asks to be named', change => { change.quotes[3].words = 'Somebody Else' },
+                say('the words quoted from the author field do not name Example Scans, whom the record says the licence asks to be named')],
+            ['without the review\'s words', change => { change.quotes.splice(1, 1) }, say('four quotes of the plate\'s own page, one each, with their fields')],
+            ['words of another page', change => { change.quotes[2] = { in: 'https://pictures.example/file/another', words: DESCRIBED } }, say('four quotes of the plate\'s own page, one each, with their fields')],
+            ['a sentence typed into the note', change => { change.sentence = 'The scan\'s maker meant the newer version.' }, say('the kind, "described" and "quotes", and nothing else')],
+            ['nothing quoted', change => { delete change.quotes }, say('"quotes", the words of a fetched page the note rests on')],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
 // A page that speaks as the holder of the file (answered on 10 December 2026). The licence stands in the words "I,
 // the copyright holder of this work", the page names that holder only as the account that put the file there, and
 // the plate itself is in the public domain on a ground the record shows, by years or words that were read. The
@@ -7588,7 +7665,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

@@ -2402,6 +2402,20 @@ with words of another page,
 with a sentence typed into it,
 with nothing quoted,
 and twice in a record.
+It runs the import on the kind for a licence whose other version the description names,
+on the made-up record of a plate whose licence its page's box states and the review of the upload confirms:
+which passes with the licence of the box and the one the description names in its credit,
+and is refused with a description that names the box's version,
+on a record without a licence,
+with a description that names CC BY-SA or CC BY-NC or no licence,
+with a box whose licence is not the record's,
+with a review that does not confirm the record's licence,
+with another licence under `described` than the description names or with none,
+with an author field that does not name whom the licence asks to be named,
+without the review's words,
+with words of another page,
+with a sentence typed into it,
+and with nothing quoted.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17719,6 +17733,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   where the quoted words hold no dedication or do not name the holder,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DEDICATION_BESIDE_GROUND` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a licence whose other version the description names.**
+  `licence-version-described`:
+  the page of the plate states a licence in its licence box,
+  the review of the upload says that this licence was confirmed at the place the file came from,
+  and the description that came with the file names another version of the same licence;
+  the note has the licence the description names (`described`) and four passages of the plate's own page,
+  each with its field:
+  the words of the licence box,
+  the words of the review,
+  the words of the description that name the other version,
+  and the name the author field gives;
+  the credit's sentence says what the box states,
+  what the review says,
+  what the description names,
+  and that the credit gives the licence of the box and of the review.
+  It does not say which of the two the scan's maker meant.
+  The import refuses the note on a record without a licence,
+  where the box's licence is not the record's,
+  where the description's quoted words name no licence,
+  the box's version,
+  a licence of another name or one with NC or ND,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_LICENCE_VERSION_DESCRIBED` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
