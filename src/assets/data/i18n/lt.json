@@ -15926,6 +15926,9 @@
     },
     "The plate letters this bird {name} and no scientific name. What ties it to this card's bird is one category: the page that Wikimedia Commons, which volunteers write, has for a picture of this same leaf of the book is filed under this card's scientific name. Nothing in print that was read gives the bird this card's name.": {
       "Translated": null
+    },
+    "Beside the line that names who drew it, the print has small lettering where such a print names its {craft}. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.": {
+      "Translated": null
     }
   },
   "parameters": {

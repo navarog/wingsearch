@@ -4029,6 +4029,27 @@ information in which the quoted words stand, and the page is a `file` row of the
 plate's own page files it. What the import does not hold: that the lettered bird is the card's
 bird. That is the judgement of whoever filed the page, and the credit says that it is one
 category and nothing in print.
+**`maker-line-unread` has a second form, for the line of who engraved a print beside a line that
+was read** (answered on 14 December 2026). The kind's sentence says that the credit names the one
+its page gives. A print can have two small lines under its picture: the one that names who drew
+it was read, the record quotes it and the credit names that one; the other, where such a print
+names who engraved it or put it on stone, could not be read for certain. No page gives the
+credit's maker then, and the note says whose line it is in the place of what a page says:
+
+```json
+"read": { "artist": [{ "on": "plate", "words": "<the line that says who drew the print, as it was read>" }] },
+"notes": [{ "kind": "maker-line-unread", "where": "<where on the print the other line stands, in plain words>",
+            "readings": ["<what the first reader made of it, in plain words and with no name>", "<the same, of the second>"],
+            "craft": "<engraver or lithographer>" }]
+```
+
+The credit says: "Beside the line that names who drew it, the print has small lettering where such a print names its engraver. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate."
+The import refuses the form on a record that quotes no line of the print with a word for drawing
+or painting (del., pinx.); where the credit names another than the one that line letters; with
+a `role` or quoted words, which are the first form's; with a name in a reading, as in the first
+form: a name that was not read for certain is given nowhere; and on a ground that rests on who
+made the plate (`artist`, `died-by-1955`), where everyone the print letters as its maker is
+counted and a maker whose name was not read cannot be.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

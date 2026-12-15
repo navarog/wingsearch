@@ -22,7 +22,7 @@ import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
   SHOWS_FEMALE,
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
-  NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
+  NOTE_MAKER_LINE_UNREAD, NOTE_MAKER_LINE_UNREAD_BESIDE, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND, NOTE_YEAR_OF_THE_WORK_LETTERED,
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
@@ -734,6 +734,26 @@ describe('historical plates', () => {
           expect(groundFacts(noted(unread), english)).toEqual([told.unread])
           expect(groundFacts(noted({ kind: 'maker-line-unread', role: 'artist' }), english)[0])
             .toMatch(/so the credit names the artist its page gives\.$/)
+        })
+
+        // The kind's second form (answered on 14 December 2026): the line that could not be read is the engraver's or
+        // the lithographer's, beside a line that was read and names who drew the plate, whom the credit names.
+        it('says that a second line, of who engraved the print, could not be read, and that the credit names who drew it', () => {
+          const beside: PlateNote = { kind: 'maker-line-unread', craft: 'engraver' }
+          const toldSo = 'Beside the line that names who drew it, the print has small lettering where such a print names its engraver. '
+            + 'The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.'
+          expect(groundFacts(noted(beside), english)).toEqual([toldSo])
+          expect(toldSo).not.toMatch(/its page gives/)
+          expect(NOTE_MAKER_LINE_UNREAD_BESIDE.match(/\{\w+\}/g)).toEqual(['{craft}'])
+          expect(groundFacts(noted({ kind: 'maker-line-unread', craft: 'lithographer' }), english)[0])
+            .toMatch(/where such a print names its lithographer\. /)
+          const into = (translated: string) =>
+            groundFacts(noted(beside), words => words === NOTE_MAKER_LINE_UNREAD_BESIDE ? translated : words)
+          expect(into('Die Zeile ({craft}) war nicht zu lesen.')).toEqual(['Die Zeile (engraver) war nicht zu lesen.'])
+          expect(into('Die Zeile war nicht zu lesen.')).toEqual([toldSo])
+          // The first wording's translation is not used for this one: each is a row of its own.
+          const first = (words: string) => words === NOTE_MAKER_LINE_UNREAD ? 'Die Seite nennt: {role}.' : words
+          expect(groundFacts(noted(beside), first)).toEqual([toldSo])
         })
 
         it('says that the sheet letters a male and a female and that nothing says which the picture shows', () => {

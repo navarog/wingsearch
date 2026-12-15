@@ -2432,6 +2432,21 @@ It runs `check-fetched.py` on a folder it makes with such a note:
 a quoted category that the fetched page of the other file is not filed under is refused,
 and so are a Source whose words the page's field does not hold and a page without that field.
 It holds a row of another file's page to being quoted by a note of that kind as well, and the fetch table to having the row.
+It runs the import on the second form of the kind for a maker's line of which nothing could be read,
+on the made-up plate that stands on its year and its place:
+which passes with whose line it is in its credit,
+for an engraver's line beside a line that says who drew the print and for a lithographer's beside a line that says who painted it,
+and is refused on a record that quotes no line of the print for who drew it,
+on one whose line says who put it on stone,
+where the credit names another than the one that line letters,
+with a line of another kind,
+with what a page says,
+with a name in a reading,
+with one reading,
+without a place,
+beside the note for a line of which a piece was read,
+with a sentence typed into it,
+and on the ground of the artist's year.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17792,6 +17807,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   That the lettered bird is the card's bird stays the judgement of whoever filed that page, and the credit says that the tie is one category.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_FILE_CATEGORY` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **The kind for a maker's line of which nothing could be read has a second form** (answered on 14 December 2026), for a print with two small lines under its picture.
+  The line that names who drew the plate was read,
+  the record quotes it and the credit names that one;
+  the other line,
+  where such a print names who engraved it or put it on stone,
+  could not be read for certain.
+  The kind's first sentence says that the credit names the one its page gives,
+  which is not so of such a plate:
+  the note then says whose line it is (`craft`: `engraver` or `lithographer`) in the place of what a page says,
+  and quotes no page;
+  the import writes `craft` into the credit,
+  and the sentence,
+  in a second wording,
+  says that the print has small lettering where such a print names that one,
+  that the name in it could not be read for certain and is not given,
+  and that the credit names only the one who drew the plate.
+  The import refuses the form on a record that quotes no line of the print with a word for drawing or painting,
+  where the credit names another than the one that line letters,
+  with a `role` or quoted words,
+  with a name in a reading,
+  and on a ground that rests on who made the plate (`artist`, `died-by-1955`):
+  a maker whose name was not read cannot be counted there.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_UNREAD_BESIDE` in `plates.service.ts`).
+  No plate came in with the form itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

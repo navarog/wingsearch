@@ -69,7 +69,9 @@ export interface PlateLicence {
  * Three kinds came on 13 December 2026. `sex-not-told`: the sheet letters a male and a female, and
  * nothing that was read says which of the two the picture shows. `maker-line-unread`: the print
  * has a line where such a print names its maker, of which nothing could be read, so the credit
- * names whom the page names, and `role` is what the page says that one is. `name-tie-older`: the
+ * names whom the page names, and `role` is what the page says that one is; in the kind's second
+ * form (answered on 14 December 2026) the line is the engraver's or the lithographer's, beside a
+ * line that was read and names who drew the plate, and `craft` says whose it is. `name-tie-older`: the
  * print letters a name that is in no list that was read (the credit gives it as `printedName`);
  * the plate's own page gives it an older name, `older`, which Wikispecies lists for the card's
  * bird; and `another` is there where Wikispecies says that the older name was also used for
@@ -140,7 +142,7 @@ export type PlateNote =
   | { kind: 'sex-from-plumage' }
   | { kind: 'sex-not-told' }
   | { kind: 'maker-unsure', role: string }
-  | { kind: 'maker-line-unread', role: string }
+  | { kind: 'maker-line-unread', role?: string, craft?: string }
   | { kind: 'year-not-known' }
   | { kind: 'name-tie-list', name: string, listed?: string }
   | { kind: 'name-tie-page', name: string }
@@ -386,6 +388,14 @@ export const NOTE_SEX_NOT_TOLD =
   phrase('The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.')
 export const NOTE_MAKER_LINE_UNREAD =
   phrase('The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.')
+/**
+ * The second wording of that kind (answered on 14 December 2026), for a print whose line on who
+ * drew it was read: the lettering that could not be read is a second line, where such a print
+ * names who engraved it or put it on stone, and the word for that one goes where the braces are.
+ * The credit names the one the print letters as having drawn the plate, and no page.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_LINE_UNREAD_BESIDE = phrase('Beside the line that names who drew it, the print has small lettering where such a print names its {craft}. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.')
 /**
  * How a name is tied, where the plate letters another name than the card's: the name the plate
  * letters goes where the braces are, and each sentence says what ties that name to the card's
@@ -637,6 +647,8 @@ type NoteSentence = { text: string, place?: string, fill?: string, second?: Note
 const noteSentence = (note: PlateNote): NoteSentence | null => {
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
+  if (note.kind === 'maker-line-unread' && note.craft !== undefined)
+    return { text: NOTE_MAKER_LINE_UNREAD_BESIDE, place: '{craft}', fill: note.craft }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   if (note.kind === 'name-tie-inferred' && note.another)

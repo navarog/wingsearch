@@ -93,6 +93,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.',
     'The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.',
     'The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.',
+    'Beside the line that names who drew it, the print has small lettering where such a print names its {craft}. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.',
     'The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
     'The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.',
     'The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.',
