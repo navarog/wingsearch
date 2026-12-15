@@ -1328,3 +1328,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 530	rendition	https://ia800709.us.archive.org/BookReader/BookReaderImages.php?id=birdsAustraliav7Goul&itemPath=%2F29%2Fitems%2FbirdsAustraliav7Goul&server=ia800709.us.archive.org&page=n123_w960.jpg	2026-12-04T17:39:01Z	776212	dc231c416d186eb5013296929be081ad05e5c50507ef91bdc1f0f5eb1f38d339
 699	page	https://commons.wikimedia.org/wiki/File:SpermophilaKeulemans.jpg	2026-12-11T20:23:11Z	94690	f01eed2f4697e500cc71f5dc86de61fe18e8b9aff68acb59ec821eb77b88e9ba
 699	rendition	https://upload.wikimedia.org/wikipedia/commons/0/03/SpermophilaKeulemans.jpg	2026-12-05T02:34:45Z	183904	a93c9cab62367244d9381437df38880c9588468acb84bb2a11c9f915daee5f28
+2005	page	https://commons.wikimedia.org/wiki/File:MonographTrochi3Goul_0136.jpg	2026-12-11T20:23:52Z	99441	bfc4b7e9177a9d9e7892b1321ed02b4efbc38c40c12395c6bf92db28f783b349
+2005	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/MonographTrochi3Goul_0136.jpg/1920px-MonographTrochi3Goul_0136.jpg	2026-12-12T01:03:43Z	598244	a4a842034ad023350aa7d875fbe5f07b13d53b1ef1d624f33e8eb227beb09129
