@@ -37,7 +37,7 @@ interface Framed { id: number, name: string, box: number[], tall: number, faint?
 const WIDEST: Framed[] = [
   { id: 660, name: 'Plain Chachalaca', box: [73, 206, 355, 129], tall: 40 },
   { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
-  { id: 531, name: 'New Zealand Fairy Tern', box: [73, 201, 355, 140], tall: 40 },
+  { id: 530, name: 'New Zealand Fairy Tern', box: [73, 201, 355, 140], tall: 40 },
 ]
 // The seventh widest, and the widest that was not edited after the cut.
 // The tests of a credit or of boxes that arrive late open its page.
