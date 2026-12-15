@@ -3,6 +3,8 @@
 
     python3 -I scripts/bird-side/test_check.py            every fault; exit 1 when one is not found
     python3 -I scripts/bird-side/test_check.py --list     the faults, without running them
+    python3 -I scripts/bird-side/test_check.py --part 2/3            the second of three shares of the faults
+    python3 -I scripts/bird-side/test_check.py --list --part 2/3     that share's faults, without running them
 
 A fault is a change to one or two files of the repository that take-in.py wrote, made in memory (pieces.Repo): no
 file on the disk is changed. Every such change is found by the hash of its file, which is the first thing check.py
@@ -29,7 +31,14 @@ read for the status, and its measure and its faults are tried on the page of eac
 wordings are read from the build when the test runs. For each such page a measure says the other side of its
 faults: the page as the build makes it is named for nothing but its hashes.
 
-`npm run test:data` runs this (test/bird-side.test.mjs). Standard library only. No request.
+A share is for a run that is one of several, side by side: fault number i of the list, counted from 0, is of
+share i mod n + 1. So the shares of one n hold every fault once, each in the list's order, whatever the list
+holds, and a fault that is added to the list changes no line of a share. The measures are not shared: every share
+tries all of them, and tries the test's own measure once, on its first fault that changes one statement. What is
+no share (`--part 0/3`, `--part 4/3`, `--part x`) ends with 2 and plants nothing. Without `--part` the list is whole.
+
+`npm run test:data` runs this (test/bird-side.test.mjs), and the workflow's job bird-pages runs it as the shares
+its matrix names (test/ci-bird-pages-parts.test.mjs holds them to the list). Standard library only. No request.
 """
 import html
 import json
@@ -2468,11 +2477,35 @@ MEASURES += (
 )
 
 
+def share(argv):
+    """The share that `--part k/n` names, as (k, n), and None without the option. What is no share is a ValueError
+    with the words that were given: anything but two whole numbers with 1 <= k <= n, the option twice, or the
+    option written another way (`--part=2/3`), which would otherwise be read as no option and plant the whole list."""
+    given = [a for a in argv if a.startswith('--part')]
+    if not given:
+        return None
+    value = argv[argv.index('--part') + 1] if given == ['--part'] and argv.index('--part') + 1 < len(argv) else None
+    numbers = re.fullmatch(r'([1-9][0-9]*)/([1-9][0-9]*)', value or '')
+    if not numbers or int(numbers.group(1)) > int(numbers.group(2)):
+        raise ValueError(' '.join(given + [value or '']).strip())
+    return int(numbers.group(1)), int(numbers.group(2))
+
+
 def main(argv):
+    try:
+        part = share(argv)
+    except ValueError as e:
+        print('test_check: --part takes k/n, two whole numbers with 1 <= k <= n (--part 2/3 is the second of three shares), and was given “%s”' % e)
+        return 2
+    # A share's faults: every n-th fault of the list from the k-th, in the list's order. Without a share, the list.
+    faults = FAULTS if part is None else tuple(fault for i, fault in enumerate(FAULTS) if i % part[1] == part[0] - 1)
     if '--list' in argv:
-        for words, kinds, _ in FAULTS:
+        for words, kinds, _ in faults:
             print('%s  [%s]' % (words, ', '.join(kinds)))
         return 0
+    if part:
+        print('test_check: share %d of %d: %d of the list’s %d faults (fault number i of the list, counted from 0, is of share i mod %d + 1), '
+              'and every measure' % (part[0], part[1], len(faults), len(FAULTS), part[1]))
     off = [words for words, right in MEASURES if not (right() if callable(right) else right)]
     if off:
         print('test_check: a measure of the check is not what it should be:')
@@ -2490,7 +2523,7 @@ def main(argv):
             print('  [%s] %s' % (kind, words))
         return 1
     missed, placed, measured = 0, 0, None
-    for words, kinds, plant in FAULTS:
+    for words, kinds, plant in faults:
         try:
             slug, changed, where = (plant() + (None,))[:3]
         except CannotPlant as e:
@@ -2513,7 +2546,7 @@ def main(argv):
         if measured is None and where and where.strip(' :') in {r['fact'] for r in rows(facts(slug))[1]}:
             other = next(r['fact'] for r in rows(facts(slug))[1] if r['fact'] != where.strip(' :') and where.strip(' :') not in r['fact'])
             measured = (words, where.strip(' :'), other, not named(said, kinds, ' %s ' % other) and not named(said, kinds, ' %s:' % other))
-    print('test_check: %d faults planted, %d found%s' % (len(FAULTS), len(FAULTS) - missed, '' if not missed else ', %d NOT FOUND' % missed))
+    print('test_check: %d faults planted, %d found%s' % (len(faults), len(faults) - missed, '' if not missed else ', %d NOT FOUND' % missed))
     print('test_check: %d of them are known by their place too (a statement, a text or a file), the others by their kind on their bird' % placed)
     if not measured:
         print('test_check: THE MEASURE WAS NOT TRIED: no fault changes one statement')
