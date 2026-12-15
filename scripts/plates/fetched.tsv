@@ -1329,3 +1329,4 @@ card_id	what	address	log_time_utc	bytes	sha256
 228	rendition	https://ia600108.us.archive.org/BookReader/BookReaderImages.php?id=illustrationsofo01jard&itemPath=%2F0%2Fitems%2Fillustrationsofo01jard&server=ia600108.us.archive.org&page=n208_w960.jpg	2026-12-12T11:21:20Z	136655	e95964eaaa59d809138ca0f266df8f8d650cf21f6d5c4868bad7630966fc5c1c
 -	book	https://archive.org/metadata/illustrationsofo01jard	2026-12-12T04:08:04Z	77975	6eff2e367ea1454f3fced523f9803c27132c5d06603238629fc2ef19d475343e
 -	species	https://species.wikimedia.org/wiki/Pipilo_maculatus	2026-12-12T17:37:25Z	86615	cca2db560b170318c12f0ac882319b5b0e421e5c17530f35ba0b05d4c69b410b
+159	rendition	https://ia600106.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr03audu&itemPath=%2F1%2Fitems%2Fbirdsofamericafr03audu&server=ia600106.us.archive.org&page=n168_w960.jpg	2026-12-11T23:35:39Z	192254	5791fca0cb0d2ea58a5432e6a8c2b55e067248ba95bccb7e4b2db326e035e265
