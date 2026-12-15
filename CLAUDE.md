@@ -4992,8 +4992,8 @@ With 711 birds one machine took 22 and a half minutes over the file on 15 Dec 20
 With 711 birds the job took 20 min 37 s on the run of pull request 292 on 15 Dec 2026.
 With 711 birds the job took 20 min 4 s on the push of that change to master on 15 Dec 2026.
 With 713 birds one machine took 32 and a half minutes over the file on 15 Dec 2026,
-more than the 22 and a half with 711:
-the two were not measured under the same load,
+with the three more things the checks take,
+where the 22 and a half with 711 were measured with the checks of before,
 and no run of the workflow has timed the job with 713.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
