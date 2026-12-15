@@ -1357,3 +1357,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 458	page	https://commons.wikimedia.org/wiki/File:Phasianus_argus(Great_argus).jpg	2026-12-12T01:12:13Z	111640	b46e67df18bac711ebe92b728d717c17323cd9167208efa8b180b970ebbf475b
 458	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Phasianus_argus%28Great_argus%29.jpg/960px-Phasianus_argus%28Great_argus%29.jpg	2026-12-12T01:12:19Z	403586	63189b129b0178614c133d7dd5f78ac84cf885b8fb2810e150c5c57bfeaaa899
 -	species	https://species.wikimedia.org/wiki/Argusianus_argus	2026-12-12T10:41:03Z	85102	9ed68f1ab3de69c4834bf46f896f50a983f8fa0a30b24d161112bc464266f1ae
+460	page	https://commons.wikimedia.org/wiki/File:Cuvier-21_Drongo_%C3%A0_raquettes_et_Phibalure_%C3%A0_queue_fourchue.jpg	2026-12-11T23:45:54Z	102356	3e3a842098c6970757582c719e1156427acbd56d583865c81aa10f983f75649a
+460	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Cuvier-21_Drongo_%C3%A0_raquettes_et_Phibalure_%C3%A0_queue_fourchue.jpg/960px-Cuvier-21_Drongo_%C3%A0_raquettes_et_Phibalure_%C3%A0_queue_fourchue.jpg	2026-12-09T15:52:43Z	123189	91903765589086029900dda65601051fbeda3003a2ec800025176d634bcf256e
