@@ -190,7 +190,10 @@ export class ViewAddressService {
   private asked = questionIn(this.bar.search())
   /** Back or Forward reached an entry with another question; said once the router has settled. */
   private otherQuestion = false
-  /** Back or Forward is what moves the router: the entry it reaches shows its own view. */
+  /**
+   * Back or Forward began the navigation the router is on, as the router says of each when it sets
+   * out: the entry it reaches shows its own view.
+   */
   private byHistory = false
   /** Where the list stood when the router last set out from a page that has the list. */
   private stood: ListPlace | null = null
@@ -227,8 +230,9 @@ export class ViewAddressService {
     // at the entry they leave. From the list, where the list stands is noted; from the daily
     // puzzle, what its entry keeps of the list that was left for it.
     this.router.events.pipe(filter(event => event instanceof NavigationStart)).subscribe((event: NavigationStart) => {
-      if (event.navigationTrigger === 'imperative')
-        this.byHistory = false
+      // Asked of the navigation itself, and not noted when the history moves: the router follows a
+      // step of the history a task later, and an older navigation can end between the two.
+      this.byHistory = event.navigationTrigger !== 'imperative'
       if (isDailyUrl(this.routerUrl))
         this.kept = this.byHistory ? null : this.bar.left()
       else
@@ -253,7 +257,6 @@ export class ViewAddressService {
           this.acrossThePuzzle(from)
           this.seeList()
         }
-        this.byHistory = false
         this.write('replace')
         if (this.otherQuestion && this.onRulesPage())
           this.questionMovedTo.next(this.asked)
@@ -370,7 +373,6 @@ export class ViewAddressService {
 
   private read() {
     const before = this.view
-    this.byHistory = true
     this.view = fromParams(this.bar.search(), this.home)
     this.lastControl = null
     // Read here, before the router has moved: by the time it says which page this is, the question

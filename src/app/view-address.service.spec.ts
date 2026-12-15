@@ -1094,6 +1094,28 @@ describe('ViewAddressService', () => {
         expect(bar.entries).toEqual([LEFT, '', LEFT])
       })
 
+      it('stays on the puzzle\'s entry when the router follows two steps of the history late, the older one ending in between', () => {
+        const address = leftForThePuzzle()
+        goes('/')
+        // A search more on the list that came back, which is an entry more.
+        address.show(changed(address, view => view.query.main = 'owl'))
+        expect(bar.entries).toEqual([LEFT, '', LEFT, '?find=owl&nest=platform'])
+
+        // Back twice in a hurry: the address bar is at the puzzle's entry before the router has followed the first step.
+        bar.back()
+        bar.back()
+        // The router follows the first step now. It is at the list's address already, so it goes nowhere.
+        routerEvents.next(new NavigationSkipped(++step, '/', ''))
+        // And then the second, to the puzzle.
+        routerEvents.next(new NavigationStart(++step, '/birdle', 'popstate'))
+        routerEvents.next(new NavigationEnd(step, '/birdle', '/birdle'))
+        expect(bar.left().search).withContext('what the puzzle\'s entry keeps').toBe(LEFT)
+
+        goes('/')
+
+        expect(address.current.query.main).toBe('heron')
+      })
+
       it('is nothing for a page view that opens on the puzzle: the door leads to the plain list', () => {
         const address = opened('', '/birdle')
 
