@@ -110,7 +110,9 @@ A note on an older name of a print from a book that the page of another file tie
 ("name-tie-book-other-file", answered on 14 December 2026) quotes fields of that other page, and words
 that stand somewhere on the page are not enough for it either: each quoted field has to be a row of
 the table of information on the fetched page of that file, with the quoted words as its value. The
-tie rests on which field holds which name.
+tie rests on which field holds which name, and that is the import's to hold, by the fields' names:
+the book's name stands in a field whose name says that it gives an older name, and the card's
+scientific name in another field that says no such thing.
 Where such a note is for a leaf that letters only its number, it may quote ONE passage of the other
 page's own text in the place of the two fields ("passage": true): the passage stands on the fetched
 page of that file outside its categories and its lists of the pages that use the file.
