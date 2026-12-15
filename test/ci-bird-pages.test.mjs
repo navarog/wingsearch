@@ -242,8 +242,9 @@ function limitProblems(text, guide) {
   else if (limit !== String(LIMIT))
     found.push(`"${name}" has "timeout-minutes: ${limit}", and its limit is ${LIMIT} minutes: a new limit is changed in three places, ${FILE}, ${GUIDE} and this test`)
 
-  // 6b. The guide says it once, with the workflow's number. A sentence may be broken over two lines there.
-  const said = [...guide.replace(/\s+/g, ' ').matchAll(/the job's limit of (\S+) minutes/g)].map(match => match[1])
+  // 6b. The guide says it once, with the workflow's number. A sentence may be broken over two lines there,
+  // and may begin with these words.
+  const said = [...guide.replace(/\s+/g, ' ').matchAll(/the job['’]s limit of (\d+) minutes/gi)].map(match => match[1])
   if (said.length !== 1)
     found.push(`${GUIDE} must say "the job's limit of N minutes" in one place, and here it says it in ${said.length || 'none'}${said.length ? ` (of ${said.join(' and of ')} minutes)` : ''}: the words are for the limit of "${name}" and for no other`)
   // The guide waits for the workflow: a workflow with another number, or with none, has its own line above.
@@ -284,7 +285,8 @@ test('the check on the job’s limit finds what it is there for', () => {
   one(limitProblems(changed(without, own, `${own}        timeout-minutes: ${LIMIT}\n`), guide), /on the job itself, and here only a step has one/)
   // The guide's words a second time, with another number and with the same; and not at all.
   one(limitProblems(workflow, `${guide}\nElsewhere the job's limit of ${other} minutes is said again.\n`), new RegExp(`in one place, and here it says it in 2 \\(of ${LIMIT} and of ${other} minutes\\)`))
-  one(limitProblems(workflow, `${guide}\nElsewhere the job's limit of ${LIMIT} minutes is said again.\n`), /in one place, and here it says it in 2 /)
+  // The second time at a sentence's head, with the other apostrophe.
+  one(limitProblems(workflow, `${guide}\nThe job’s limit of ${LIMIT} minutes is said again.\n`), /in one place, and here it says it in 2 /)
   one(limitProblems(workflow, changed(guide, sentence, 'the limit')), /in one place, and here it says it in none:/)
 
   // No fault: the sentence broken where the guide's lines may be broken, and a comment behind the number.
