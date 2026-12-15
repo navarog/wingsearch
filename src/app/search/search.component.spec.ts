@@ -3700,6 +3700,13 @@ describe('SearchComponent, the filters\' frame', () => {
 
     it('move nothing for a language that is picked, for the bird display, for a scroll or for a step back', async () => {
       const form = made(true)
+      // The page the specs run in stands where the spec before left it, and the specs run in an
+      // order of chance. Left below the place where the list begins, the page was brought up by the
+      // form at the press that follows, as the form is made to do, and the last statement failed.
+      // Measured on 15 Dec 2026: in 100 of 100 runs right after the spec of Escape in a wide window,
+      // which leaves the keyboard on a tile far down the filters, with 900px above the form, as the
+      // runner's list of results is late in a whole run. So the page is put at its top first.
+      document.documentElement.scrollTop = 0
       // A filter pressed at the page's top, which is an entry to step back from.
       await press(power())
       const searches = () => (TestBed.inject(MockStore).dispatch as jasmine.Spy).calls.allArgs()
