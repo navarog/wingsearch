@@ -1363,3 +1363,4 @@ card_id	what	address	log_time_utc	bytes	sha256
 481	page	https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeVSnow_Goose.jpg	2026-12-12T02:03:30Z	85241	acce47c1a716568fdfec404ed447c83af04afacc42b6d09dc0e09aa5c2e45d2a
 481	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/GouldBirdsEuropeVSnow_Goose.jpg/960px-GouldBirdsEuropeVSnow_Goose.jpg	2026-12-12T02:03:35Z	86353	f14f87efb0c39083eb6b8225c9b863988cb2e3a61d7ec5a4a37d1847ee4ae799
 -	species	https://species.wikimedia.org/wiki/Anser_caerulescens	2026-12-12T02:06:20Z	100643	d90e5d9662d5bdfb2a63c49c5783aa1113bc1b1d224127d43be9e35a56b7d689
+578	rendition	https://ia600508.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr06audu&itemPath=%2F14%2Fitems%2Fbirdsofamericafr06audu&server=ia600508.us.archive.org&page=n379_w960.jpg	2026-12-04T17:27:33Z	238683	37d62b4b17f3fbbce046f68675f4945491759f79181c542645a80f2c8708c229

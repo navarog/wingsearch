@@ -2855,11 +2855,11 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.notEqual(stale, guide)
     assert.equal(notTakenProblems(stale).length, 14)
     assert.match(notTakenProblems(stale).join('\n'), /the Masked Lapwing's plate is in the list and came into the pack later, and the sentence does not say so/)
-    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
+    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's, the Purple Heron's and the Blue-Winged Teal's, came", "the Purple Heron's and the Blue-Winged Teal's, came")).join('\n'),
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
-    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
+    assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's, the Purple Heron's and the Blue-Winged Teal's, came", "the Plains-Wanderer's, the Greylag Goose's, the Purple Heron's and the Blue-Winged Teal's, came")).join('\n'),
         /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
-    assert.match(notTakenProblems(guide.replace('(five of them, the California Scrub-Jay', '(six of them, the California Scrub-Jay')).join('\n'), /"six of them" came into the pack later, and 5 did/)
+    assert.match(notTakenProblems(guide.replace('(six of them, the California Scrub-Jay', '(seven of them, the California Scrub-Jay')).join('\n'), /"seven of them" came into the pack later, and 6 did/)
     // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
     // another reason did not, and the sentence then has to say that its bird got a record that is held back.
     const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
@@ -2868,7 +2868,7 @@ test('the guide says of every plate that was not taken with its batch and came i
     const told = notTakenProblems(guide, everything, other).join('\n')
     assert.match(told, /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
     assert.match(told, /the Plains-Wanderer's plate is in the list and its bird got a record later that is held back, and the sentence does not say so/)
-    assert.match(told, /"five of them" came into the pack later, and 4 did/)
+    assert.match(told, /"six of them" came into the pack later, and 5 did/)
     // The same for the first plate that each sentence names as one that came in, whichever plates those are: the
     // trial reads them from the guide and types no card, so it holds while one of them is itself out for a look.
     const firstNamed = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)].flatMap(([, head, list]) => {
