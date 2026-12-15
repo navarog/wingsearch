@@ -105,7 +105,13 @@ a print from a book that letters a name which only a second book ties (answered 
 December 2026): that book lists the plate by its own work under a heading with the lettered
 name, beside a name whose species word is the card's, and the card's name as it is written
 today stands in neither book ("name-tie-other-book": the lettered name, as two readers read
-it alike; that other name; and the words of the one other book that hold the three). The
+it alike; that other name; and the words of the one other book that hold the three). And one kind is
+for a title that was read only in pieces, on a file whose own page names no bird (answered on
+14 December 2026): the title under the picture spells the card's scientific name, two readings
+doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in
+full ("name-tie-pieces": the title as each of two readers read it, each doubted letter in square
+brackets; the pieces that both give letter for letter, in their order; and the other page's
+words that give the card's scientific name, with its words for its source). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1575,10 +1581,24 @@ NAME_WORD_UNSURE = 'name-word-unsure'
 # stands in the quoted words, the tie is plain and another kind says it. That the listed plate is this plate, and
 # that the older name is the card's bird, stay judgements of the words quoted, written down in the note.
 NAME_TIE_OTHER_BOOK = 'name-tie-other-book'
+# A title read only in pieces, on a file whose own page names no bird (answered on 14 December 2026). The file is
+# the scan of a whole volume, and its page at Wikimedia Commons names no bird in any field. The title under the
+# picture spells the card's scientific name, and two readings doubt some of its letters. A credit gives no letter
+# that was read with a doubt, so the note holds the title as each of the two readings gives it, each doubted letter
+# in square brackets as the reading marks it ("readings"); the pieces that both give letter for letter, in their
+# order ("pieces"); and words of the page of ONE other file of Wikimedia Commons, each with its field, that give
+# the card's scientific name, with that page's words for its source. The pieces stand in the card's scientific
+# name, in order, and hold more than half of its letters. It is none of NAME_TIES: its sentence gives the pieces
+# and no name, and it does not say that the two files show one plate.
+NAME_TIE_PIECES = 'name-tie-pieces'
+# A letter that a reading doubts: the reading sets it in square brackets.
+DOUBTED = re.compile(r'\[[^\]]*\]')
+# A piece of a title: words of letters alone.
+PIECE = re.compile(r'[^\W\d_]+(?: [^\W\d_]+)*')
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2553,6 +2573,104 @@ def other_book_problems(record, note, kinds):
     return found
 
 
+def certain(reading):
+    """What a reading gives for certain, as lettered() compares it: each doubted letter, which the reading sets in
+    square brackets, is a break, so that no piece of the certain letters reaches across one."""
+    return ' | '.join(lettered(run) for run in DOUBTED.split(text(reading)))
+
+
+def in_order(pieces, words):
+    """Whether the pieces stand in the words one after the other, none over another."""
+    at = 0
+    for piece in pieces:
+        at = words.find(piece, at)
+        if at < 0:
+            return False
+        at += len(piece)
+    return True
+
+
+def name_pieces_problems(record, note, kinds):
+    """A note on a title that was read only in pieces (NAME_TIE_PIECES, answered on 14 December 2026), on a file of
+    Wikimedia Commons whose own page names no bird. "readings" is the title under the picture as each of two readers
+    read it, each doubted letter in square brackets, as the reading marks it. "pieces" are the pieces that both
+    readings give letter for letter, in their order: each stands in both readings outside the brackets, and no piece
+    holds a letter that a reading doubts. The pieces stand in the card's scientific name, one after the other,
+    capitals aside, and together hold more than half of its letters; the record quotes them as read on the plate,
+    with " / " between them ("read.name"). "quotes" are words of the page of ONE other file of Wikimedia Commons,
+    each with its field: words that give the card's scientific name, and that page's words for its source (the field
+    "Source"). The credit gives the pieces and the source, and no letter that was doubted. That the other file shows
+    this plate is said nowhere: it stays a judgement of the words quoted, written down in the note."""
+    kind, found = note['kind'], []
+    scientific = text(record.get('scientific'))
+    named = [entry for entry in (record.get('read') or {}).get('name') or [] if isinstance(entry, dict)]
+    on_the_plate = [text(entry.get('words')) for entry in named if entry.get('on') == 'plate']
+    letters = lambda words: len(re.findall(r'[^\W\d_]', words))
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS} whose own page names no bird; a plate from a book is tied '
+                     f'by its book ("{NAME_TIE_BOOK}", "{NAME_TIE_UNLETTERED}") or by a list of names ("{NAME_TIE_LIST}")')
+    of_the_page = [entry for entry in named if entry.get('on') is None and entry.get('in') is None]
+    if of_the_page:
+        found.append(f'"notes" ({kind}): "read.name" quotes words of the file\'s own page ({text(of_the_page[0].get("words"))!r}): the note is '
+                     f'for a file whose page names no bird; a page that names its bird ties the plate itself or has a note on the name it gives')
+    readings, pieces = note.get('readings'), note.get('pieces')
+    two = isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)
+    if not two:
+        found.append(f'"notes" ({kind}): "readings", the title as each of two readers read it, each doubted letter in square brackets: two readings')
+    listed = isinstance(pieces, list) and bool(pieces) and all(PIECE.fullmatch(text(piece)) for piece in pieces)
+    if not listed:
+        found.append(f'"notes" ({kind}): "pieces", the pieces of the title that both readings give letter for letter, in their order: '
+                     f'a list of pieces, each of letters alone')
+    if two and listed and scientific:
+        given = [lettered(piece) for piece in pieces]
+        doubted = next((reading for reading in readings if not in_order(given, certain(reading))), None)
+        if doubted is not None:
+            found.append(f'"notes" ({kind}): the pieces ({", ".join(text(piece) for piece in pieces)}) do not stand in the reading {doubted!r} '
+                         f'letter for letter, one after the other and outside its square brackets: a piece holds no letter that a reading doubts')
+        elif not in_order(given, lettered(scientific)):
+            found.append(f'"notes" ({kind}): the pieces ({", ".join(text(piece) for piece in pieces)}) do not stand in {scientific}, the '
+                         f'card\'s scientific name, one after the other: a piece that is not in the name, or pieces out of their order, tie '
+                         f'no title to the card')
+        elif 2 * sum(letters(piece) for piece in given) <= letters(scientific):
+            found.append(f'"notes" ({kind}): the pieces hold {sum(letters(piece) for piece in given)} of the {letters(scientific)} letters of '
+                         f'{scientific}: the pieces together hold more than half of the name\'s letters, or the title is not shown to be the name')
+        elif ' / '.join(text(piece) for piece in pieces) not in on_the_plate:
+            found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that is the pieces with " / " between '
+                         f'them ({" / ".join(text(piece) for piece in pieces)!r}): the record quotes the title as the note gives it, in its pieces')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and scientific:
+        quotes = note_quotes(note)
+        own_page = text((record.get('scan') or {}).get('page'))
+        pages = sorted({text(quote.get('in')) for quote in quotes})
+        if any('in' not in quote for quote in quotes) or len(pages) != 1 or not COMMONS_PAGE.fullmatch(pages[0]) or pages[0] == own_page:
+            found.append(f'"notes" ({kind}): the words quoted are of the page of ONE other file of {COMMONS} ("in"), and not of the '
+                         f'plate\'s own page or of any other page')
+        elif not all(text(quote.get('field')) for quote in quotes):
+            found.append(f'"notes" ({kind}): each of the words quoted from the page of the other file has its field ("field")')
+        elif not any(quote['field'] != SOURCE_FIELD and holds_name(quote['words'], scientific) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the page of the other file hold {scientific}, the card\'s scientific '
+                         f'name: the credit says that the name in full is from that page')
+        elif not any(quote['field'] == SOURCE_FIELD for quote in quotes):
+            found.append(f'"notes" ({kind}): the note also quotes what the page of the other file gives as its source (the field '
+                         f'"{SOURCE_FIELD}"): the credit says where that page says its file is from')
+    if 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the credit says one thing of the plate\'s name: this note, which says what ties the name, or '
+                     f'"{"printedName" if "printedName" in record else "nameOfAnother"}", and not both')
+    beside = [other for other in NAME_TIES + (NAME_TIE_OLDER,) + NAME_TIES_BY_ANOTHER_PAGE + (NAME_TIE_BOOK_OTHER_FILE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK)
+              if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note on how the plate\'s name is tied; the kind '
+                     f'says what the tie rests on')
+    if ANOTHER_BIRD in kinds:
+        found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") is '
+                     f'tied to the card by no name')
+    if set(note) - {'kind', 'readings', 'pieces', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "pieces" and "quotes", and nothing else: a letter that was read with a doubt '
+                     f'is given nowhere but in a reading, in its square brackets')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -2953,6 +3071,9 @@ def notes_problems(record):
         elif kind == NAME_WORD_UNSURE:
             # The one word of the lettered name that was read for certain, as two readings give it, and the page's words that give the card's name.
             found += name_word_unsure_problems(record, note, kinds)
+        elif kind == NAME_TIE_PIECES:
+            # The title as two readings give it, the pieces both give letter for letter, and the other file's page that gives the name in full.
+            found += name_pieces_problems(record, note, kinds)
         elif kind == AGE_FROM_PLUMAGE:
             # The age that the plumage shows, the print's lettering as two readings give it, and the page's words that name the bird.
             found += age_from_plumage_problems(record, note, kinds)
@@ -3017,7 +3138,8 @@ def notes_credit(record):
     of names ties gives the list's spelling beside the lettered name, where the two differ by that letter. An age that
     rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
-    name of that book whose species word is the card's."""
+    name of that book whose species word is the card's. A title that was read only in pieces gives the pieces, as
+    one text with " … " between them, and what the page of the other file gives as its source."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -3039,6 +3161,11 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the name of the species, which the print letters alone, on the card of a race
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
+              # the pieces of a title that both readings give letter for letter, and the source the other file's page gives
+              # (the pieces go into the credit as one text, with " … " between them, where the letters stand that were not read for certain)
+              **({'pieces': ' … '.join(piece.strip() for piece in note['pieces']),
+                  'source': next(quote['words'].strip() for quote in note_quotes(note) if quote.get('field') == SOURCE_FIELD)}
+                 if note['kind'] == NAME_TIE_PIECES else {}),
               # the name of the second book whose species word is the card's, beside the lettered name that this book ties
               **({'older': note['older'].strip()} if note['kind'] == NAME_TIE_OTHER_BOOK else {}),
               # the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"

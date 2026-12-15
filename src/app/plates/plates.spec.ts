@@ -30,6 +30,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
+  NOTE_NAME_TIE_PIECES,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1151,6 +1152,33 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a title that was read only in pieces, on a file whose own page names no bird (answered on 14 December 2026).
+      describe('a title that was read only in pieces', () => {
+        const noteOfIt: PlateNote =
+          { kind: 'name-tie-pieces', pieces: 'CE … HALOPTERUS PEND … LI … ER', source: 'The Ibis, ser. 1, vol. 1' }
+        const told = 'The title under the picture was read only in part: CE … HALOPTERUS PEND … LI … ER. '
+          + 'The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons'
+          + ', which volunteers write; that page gives its source as The Ibis, ser. 1, vol. 1.'
+
+        it('gives the pieces and the other page\'s source, and no name in full', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_PIECES.match(/\{\w+\}/g)).toEqual(['{pieces}', '{source}'])
+          // It does not say that the two files show one plate, and it spells no name: the pieces are all it has of the title.
+          expect(told).not.toMatch(/same (?:plate|print|picture)|one (?:plate|print)|Cephalopterus penduliger/i)
+        })
+
+        it('puts both where a language\'s own sentence has their places', () => {
+          const german = 'Quelle der anderen Datei: {source}. Gelesen wurde vom Titel nur: {pieces}.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_PIECES ? german : words))
+            .toEqual(['Quelle der anderen Datei: The Ibis, ser. 1, vol. 1. Gelesen wurde vom Titel nur: CE … HALOPTERUS PEND … LI … ER.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the two places', () => {
+          const lost = 'Gelesen wurde vom Titel nur: {pieces}.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_PIECES ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1349,7 +1377,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

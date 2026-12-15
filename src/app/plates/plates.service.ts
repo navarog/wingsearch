@@ -104,6 +104,11 @@ export interface PlateLicence {
  * with one letter more or less at its end, and is the page's spelling. In the kind's second form
  * the print letters no name of a bird, only its number: the note has `number`, the number in the
  * print's own words, and no `name`.
+ * `name-tie-pieces` (answered on 14 December 2026) is for a file whose own page names no bird: the
+ * title under the picture spells this card's scientific name, and two readings doubt some of its
+ * letters. `pieces` are the pieces that both readings give letter for letter, in their order,
+ * with ` … ` where a doubted letter stands, and `source` is what the page of one other file of
+ * Wikimedia Commons, which gives the name in full, gives as its own source.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -131,6 +136,7 @@ export type PlateNote =
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
+  | { kind: 'name-tie-pieces', pieces: string, source: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -496,6 +502,15 @@ export const NOTE_NAME_WORD_UNSURE = phrase('The plate letters this bird {word} 
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_OTHER_BOOK = phrase('The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.')
+/**
+ * A title that was read only in pieces (answered on 14 December 2026), on a file whose own page
+ * names no bird. The pieces that both readings give letter for letter go where the first braces
+ * are, and what the page of the other file gives as its source where the second are. The
+ * sentence spells no letter that was read with a doubt, and it does not say that the two files
+ * show one plate: it says where the name in full is from, and what that page says of itself.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_PIECES = phrase('The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -563,6 +578,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-word-unsure': return { text: NOTE_NAME_WORD_UNSURE, place: '{word}', fill: note.word }
     // eslint-disable-next-line max-len
     case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
+    // eslint-disable-next-line max-len
+    case 'name-tie-pieces': return { text: NOTE_NAME_TIE_PIECES, place: '{pieces}', fill: note.pieces, second: { place: '{source}', fill: note.source } }
     default: return null
   }
 }

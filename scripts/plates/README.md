@@ -2772,6 +2772,12 @@ a name that is no name of its card today, where the card's scientific name as it
 stands neither in the plate's own book nor in the book that ties it: one other book lists the plate
 by its own work under a heading with the lettered name, beside a name whose species word is the
 card's (`name-tie-other-book`). "How a name is tied", below, has it.
+*A title read only in pieces, on a file whose page names no bird.* A file of Wikimedia Commons that
+is the scan of a whole volume, so that its own page names no bird, and whose title under the
+picture spells the card's scientific name with letters that two readings doubt: the credit gives
+the pieces that both readings give letter for letter and says that the name in full is from the
+page of one other file, with what that page gives as its source (`name-tie-pieces`). "How a name
+is tied", below, has it.
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2809,6 +2815,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
+| `name-tie-pieces` | a file of Wikimedia Commons whose own page names no bird; the title under the picture spells the card's scientific name, two readings doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in full | the title as each of two readers read it, each doubted letter in square brackets; the pieces that both give letter for letter, in their order, which stand in the card's scientific name and hold more than half of its letters; and words of the other file's page, each with its field, that give the card's scientific name, with that page's words for its source | "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3462,7 +3469,7 @@ page of the other file a `file` row, each without a card, with its address, the 
 request, its size and its SHA-256, like every row. `test/plates.test.mjs` takes a `category` row
 only for a page of a category of Wikimedia Commons that a note `name-tie-page-name` quotes, and a
 `file` row only for a file page of Wikimedia Commons that is no plate's own and that a note
-`name-tie-other-file` or a note `name-tie-book-other-file` (below) quotes; it fails on such a note
+`name-tie-other-file`, `name-tie-book-other-file` or `name-tie-pieces` (below) quotes; it fails on such a note
 whose other page is no row of the kind its kind names. A file found by the bird's name whose record has a note of either kind has no line
 under `species` in `decisions.json`: the note says the tie, and the test holds the file to it. No
 plate came in with the two kinds themselves.
@@ -3644,6 +3651,52 @@ another note on how a name is tied, beside `race-not-told`, `name-word-unsure`, 
 fetched text of the second book. `test/plates.test.mjs` fails on such a note whose text is no
 `book` row of the fetch table. The sentence is a row of the translators' sheets that no language
 has translated. No plate came in with the kind itself.
+**`name-tie-pieces`: a title read only in pieces, on a file whose page names no bird** (answered on
+14 December 2026). A plate can be cut from the scan of a whole volume. The page of such a file at
+Wikimedia Commons is the page of the volume and names no bird, in a field, a sentence or a
+category, so no words of it can be quoted for the card's name. The title under the picture can
+spell the card's scientific name and still not be quoted whole: where two readings doubt a
+letter of it, a credit gives no letter that was read with a doubt. The note holds what was read
+for certain, and the page of one other file that gives the name in full:
+
+```json
+"read": { "name": [{ "on": "plate", "words": "<the pieces, with \" / \" between them>" }] },
+"notes": [{ "kind": "name-tie-pieces",
+            "readings": ["<the title, as the first reader read it, each doubted letter in square brackets>", "<the same, as the second read it>"],
+            "pieces": ["<a piece that both readings give letter for letter>", "<the next piece>"],
+            "quotes": [{ "in": "<the address of the other file's page>", "field": "Description", "words": "<words of it that give the card's scientific name>" },
+                       { "in": "<the same address>", "field": "Source", "words": "<what that page gives as its source>" }] }]
+```
+
+`readings` are the title as each of two readers read it, apart, each doubted letter in square
+brackets as the reading marks it. `pieces` are the pieces that both give letter for letter, in
+their order: each stands in both readings outside the brackets, so no piece holds a letter that
+a reading doubts. The import holds the pieces to the card's scientific name, in which they stand
+one after the other, capitals aside, and of whose letters they hold more than half; and to the
+record, which quotes them as read on the plate with " / " between them and quotes no words of
+its own page for the name. `quotes` are words of the page of ONE other file of Wikimedia
+Commons, each with its field: words that give the card's scientific name, and that page's words
+for its source (the field "Source"). That page is a `file` row of the fetch table.
+
+The credit's sentence says that the title was read only in part and gives the pieces, with a
+mark of omission where a doubted letter stands; it says that the page of the scan names no bird
+and that the name in full is from the page of another file, with what that page gives as its
+source. **It spells no doubted letter, and it does not say that the two files show one plate:**
+that stays a judgement of the words quoted, written down in the note.
+
+The import refuses the note on a plate from a book; on a record that quotes words of its own
+page for the name; with one reading; with a piece that is not letters alone, that does not stand
+in both readings outside their square brackets, or that holds a letter a reading doubts; with
+pieces that do not stand in the card's scientific name one after the other, or that hold half of
+its letters or fewer; with pieces that the record does not quote as read on the plate; with
+words of the plate's own page, of two other pages, or of a page that is no file page of
+Wikimedia Commons; with words of the other page that lack their field or the card's scientific
+name; without that page's words for its source; beside another note on how a name is tied,
+beside `printedName`, `nameOfAnother` or `another-bird`; and with anything else in it, the title
+in full among it. `check-fetched.py` finds the quoted words on the fetched page of the other
+file, and `test/plates.test.mjs` fails on such a note whose other page is no `file` row of the
+fetch table. The sentence is a row of the translators' sheets that no language has translated.
+No plate came in with the kind itself.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

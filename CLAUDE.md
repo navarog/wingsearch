@@ -2239,6 +2239,30 @@ beside the kind for a tie through a list,
 beside the kind for a tie through the plate's own book and beside the name the plate prints,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the kind for a title that was read only in pieces,
+on a file of the pack that was found by the bird's name,
+changed so that its own page names no bird:
+which passes with the pieces and the other page's source in its credit,
+and is refused with a piece that is not in the card's scientific name,
+with pieces out of their order,
+with pieces that hold less than half of the name,
+with a piece that holds a letter one reading or both doubt,
+with the title in full as one piece,
+with one reading,
+with a piece that is not letters alone,
+with pieces that the record does not quote as read on the plate,
+on a record whose own page names a bird,
+with words of the other page that lack the card's scientific name or have it in the source alone,
+without the other page's words for its source,
+with words of the plate's own page,
+with the plate's own page or two pages as the other file's,
+with words without their field,
+with nothing quoted,
+beside the name the plate prints,
+beside another note on how a name is tied,
+with the title in full typed into it,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17291,6 +17315,38 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The text of the second book is a `book` row of the fetch table, and `test/plates.test.mjs` fails on such a note whose text is a row of another kind.
   A plate with the note keeps its line under `species`, which says what the tie rests on as the note does.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_BOOK` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a title that was read only in pieces, on a file whose own page names no bird.**
+  `name-tie-pieces`:
+  the file is the scan of a whole volume,
+  and its page at Wikimedia Commons names no bird;
+  the title under the picture spells the card's scientific name,
+  and two readings doubt some of its letters;
+  the page of one other file of Wikimedia Commons gives the name in full;
+  the note has the title as each of the two readings gives it,
+  each doubted letter in square brackets,
+  the pieces that both give letter for letter,
+  in their order,
+  and words of the other file's page,
+  each with its field,
+  that give the card's scientific name,
+  with that page's words for its source;
+  the credit's sentence gives the pieces and that source,
+  says that the page of the scan names no bird and that the name in full is from the page of another file.
+  **It spells no letter that was read with a doubt, and it does not say that the two files show one plate.**
+  The import holds the pieces to both readings,
+  outside their square brackets,
+  to the card's scientific name,
+  in which they stand one after the other and of whose letters they hold more than half,
+  and to what the record quotes as read on the plate.
+  It refuses the note on a plate from a book,
+  on a record that quotes words of its own page for the name,
+  with words of another page than the one other file's or without their field,
+  where the other page's words lack the card's scientific name or its source,
+  beside another note on how a name is tied or beside the name the plate prints,
+  and with anything else in it.
+  The page of the other file is a `file` row of the fetch table, which `test/plates.test.mjs` takes where a note of this kind quotes it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_PIECES` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
