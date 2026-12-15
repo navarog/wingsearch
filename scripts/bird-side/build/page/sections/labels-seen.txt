@@ -84,6 +84,7 @@ A 1903 book’s figure.
 A 1903 book’s measure.
 A 1903 book’s words fill this map. Canada and the main part of the United States are filled whole, for the book’s words on where the bird breeds; its “Temperate N. Am.” adds no fill beside them. The first line below names only the south of Canada and the east of the United States. Of South America, also filled whole, the second line names only the north.
 A 1903 book’s words, for the American form.
+A 1903 book’s words, of its form mexicanus.
 A 1903 book’s words.
 A 1903 book’s words. It adds that two broods are often reared.
 A 1903 book’s “extent”:
@@ -3509,6 +3510,7 @@ Pyrenees: breeds above
 Páramo birds, dry season: as low as
 Raising the young
 Range
+Range and habitat
 Range and migration
 Range it could lose if it gets 3 °C warmer
 Rare or missing above
@@ -3685,6 +3687,7 @@ South America is filled from a book of 1888–89; sentences of Wikipedia’s add
 South America is filled from a book of 1903. The rest is filled for sentences of Wikipedia’s: Central America with Mexico, the South and the Northeast of the United States, and Ohio. The United States is filled in these parts only. The book’s “S. Atlantic and Gulf States” are no area of the map; the South is filled whole for Wikipedia’s words instead. Massachusetts and Maine, where the 1903 book had the bird only straggling, are filled with the Northeast. Not filled: Indiana, Illinois, Iowa and Kansas, which the book names with Ohio as how far the bird goes up the Mississippi Valley; South Dakota, where the book has it casually; the Pacific side, where the book says it is not authenticated; and the Midwest as a whole, of which Wikipedia names the southernmost regions. South America is filled whole; the first line below takes the range only as far as Uruguay, central Chile and Peru.
 South America is filled whole from a book of 1888–89, the Andes and all of Argentina included, where the lines below say less; the Falkland Islands, where the bird is a vagrant, are not set apart from it. Sentences of Wikipedia’s add Panama, the only part of Central America that is filled, and Trinidad and Tobago, which the bird visits regularly without breeding. The book’s North America is not filled: there the article has another species, the great blue heron, which it calls the cocoi’s North American counterpart. The book’s pampas have no area on the map.
 South America, Argentina, Paraguay, Bolivia and Brazil are filled from a book of 1888–89; Puerto Rico, the Dominican Republic, Cuba and Florida from sentences of Wikipedia’s. South America is filled whole, though the first line below has the bird in most of it, not all; Puerto Rico and Florida whole, though the sentences name Puerto Rico’s mainland and Florida’s south. The United States outside Florida, and the Caribbean as a whole, are not filled: the article has the bird there only as recorded. Patagonia, Chupat and Buenos Aires are not drawn by themselves.
+South America’s eight lands are filled for one sentence of Wikipedia’s on the scarlet flycatcher, each whole, though the first line below names only parts of most. Arizona, Mexico and Lower California, which a 1903 book names for its form mexicanus, are not filled: they lie far from the lands the article gives this page’s bird, and the page does not fill a far land for an old book’s words alone. Utah and Guatemala, ends of the book’s stretch, stay unfilled too.
 South America’s largest heron
 South America’s tallest flier
 South Asia: expected, about
@@ -4219,6 +4222,7 @@ The first two rows are Wikipedia’s: a large sample of birds weighed in winter 
 The fishing bird
 The fishing dive
 The five-syllable coo
+The flame-coloured head
 The flashing tail
 The fledgling period
 The flight south, at its longest
@@ -5080,6 +5084,7 @@ Total length in an 1865 book:
 Total length in an 1873 book
 Total length in an 1888 book
 Total length, in an 1865 book
+Travel and voice
 Travelled in one day of migration
 Tree species whose seeds it helps spread, at least
 Trinidad is filled from a book of 1921; Tobago, Guyana, Brazil, Bolivia, Peru, Ecuador, Colombia and Venezuela for a sentence of Wikipedia’s, each whole. South America is not filled as a whole: the first line below speaks of its north. Wyoming and France, named under Fun facts for fossils, are no places of the living bird.
