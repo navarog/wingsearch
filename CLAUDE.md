@@ -15780,7 +15780,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the test fails on a record of that file,
   on a line that names no file and on a card of the first import that comes this way.
   The Black-Necked Stilt's plate (card 39) is the first that came in so.
-  Three more came in so on 14 December 2026: the Korimako's (card 301), the Little Pied Cormorant's (card 307) and the Rifleman's (card 537).
+  Three more came in so on 15 December 2026: the Korimako's (card 301), the Little Pied Cormorant's (card 307) and the Rifleman's (card 537).
   The Rifleman's line under `drop` names its dropped file, under `file`, since that day.
 - **A plate from a book at the Internet Archive** has the same record, read from other files.
   The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
