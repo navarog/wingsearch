@@ -6,6 +6,7 @@ import { tryFanArtFilter } from './store/fan-art-filter'
 import { LANGUAGES, Language } from './store/languages'
 import { tryRulesPage } from './store/rules-page'
 import { AddressView, defaultQuery } from './store/view-address'
+import { ListPlaceService } from './list-place'
 import { FakeAddressBar } from './view-address.fake'
 import { ADDRESS_BAR, BROWSER_LANGUAGES, SITE_LANGUAGES, ViewAddressService } from './view-address.service'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
@@ -961,6 +962,306 @@ describe('ViewAddressService', () => {
 
       expect(bar.search()).toBe('')
       expect(address.current.query.main).toBe('')
+    })
+
+    // Since December 2026 a door of the band that leads from the puzzle back to the list shows the
+    // list as it was left: the view, kept on the puzzle's own entry, and the place, handed to the
+    // list that is drawn. Before, both doors led to the plain list. The browser tests walk it
+    // (e2e/filters-kept-across-birdle.spec.ts).
+    describe('and the list that was left for it', () => {
+      const LEFT = '?find=heron&nest=platform'
+      const PLACE = { y: 1200, cards: 60, filters: false }
+      let step: number
+      let places: ListPlaceService
+
+      beforeEach(() => step = 0)
+
+      /** The router goes somewhere by a link or a door of the site: it sets out, adds an entry of its own and arrives. */
+      const goes = (url: string) => {
+        routerEvents.next(new NavigationStart(++step, url, 'imperative'))
+        bar.routerWrites('')
+        routerEvents.next(new NavigationEnd(step, url, url))
+      }
+      /** Back or Forward: the address bar is at another entry, and the router follows. */
+      const moves = (by: 'back' | 'forward', url: string) => {
+        bar[by]()
+        routerEvents.next(new NavigationStart(++step, url, 'popstate'))
+        routerEvents.next(new NavigationEnd(step, url, url))
+      }
+      /** A page opened at `path` with `search`, and the router arrived there. */
+      const opened = (search = '', path = '/') => {
+        const address = open(search, path)
+        places = TestBed.inject(ListPlaceService)
+        routerEvents.next(new NavigationStart(++step, path, 'imperative'))
+        routerEvents.next(new NavigationEnd(step, path, path))
+        return address
+      }
+      /** The list is on the page and says where it stands; what is handed back takes it off the page. */
+      const listDrawn = (place = PLACE) => places.says(() => place)
+      /** A list with a view, left for the puzzle by its door. */
+      const leftForThePuzzle = (search = LEFT) => {
+        const address = opened(search)
+        const gone = listDrawn()
+        goes('/birdle')
+        gone()
+        bar.writes.length = 0
+        return address
+      }
+      const plain = { query: defaultQuery(), language: 'en' }
+
+      it('comes back when the router arrives at the list by a door, and is written on that entry in place', () => {
+        const address = leftForThePuzzle()
+
+        goes('/')
+
+        expect(address.current.query.main).toBe('heron')
+        expect(address.current.query.nest).toEqual({ bowl: false, cavity: false, ground: false, none: false, platform: true, wild: false })
+        expect(bar.entries).toEqual([LEFT, '', LEFT])
+        expect(bar.writes).withContext('one write, in place of the entry the router made').toEqual([['replace', LEFT]])
+      })
+
+      it('comes back whole: the sets and the language of a link\'s view, and no cookie is written', () => {
+        const link = '?habitat=wetland&expansion=base,european&promo=uk&lang=de'
+        const address = opened(link)
+        const left = address.current
+        const gone = listDrawn()
+        goes('/birdle')
+        gone()
+
+        goes('/')
+
+        expect(address.current).toEqual(left)
+        expect(address.current.language).toBe('de')
+        expect(address.current.query.expansion).toEqual({ core: true, european: true, oceania: false, asia: false, americas: false })
+        expect(bar.search()).toBe(link)
+        expect(cookieJar).toEqual({})
+      })
+
+      it('leaves the puzzle\'s address plain: what was left is kept on the puzzle\'s entry, and `current` there is the plain view', () => {
+        const address = leftForThePuzzle()
+
+        expect(bar.entries).toEqual([LEFT, ''])
+        expect(bar.writes).withContext('nothing is written to the puzzle\'s address').toEqual([])
+        expect(bar.left()).toEqual({ search: LEFT, place: PLACE })
+        expect(bar.kept).withContext('the list\'s own entry keeps nothing of it').toEqual([null, { search: LEFT, place: PLACE }])
+        expect(address.current).toEqual(plain)
+      })
+
+      it('is not what Back and Forward show: the entry they reach has its own view', () => {
+        const address = leftForThePuzzle()
+        goes('/')
+        // The list that came back is given another view in place, as a change of language is written.
+        address.show(changed(address, view => view.query.main = 'owl'), false)
+        expect(bar.entries).toEqual([LEFT, '', '?find=owl&nest=platform'])
+
+        moves('back', '/birdle')
+        expect(address.current).toEqual(plain)
+        moves('forward', '/')
+        expect(address.current.query.main).withContext('Forward: the entry\'s own view, not the one that was left').toBe('owl')
+        moves('back', '/birdle')
+        moves('back', '/')
+        expect(address.current.query.main).withContext('Back to the list\'s first entry').toBe('heron')
+        expect(bar.entries).toEqual([LEFT, '', '?find=owl&nest=platform'])
+      })
+
+      it('is the one the puzzle\'s entry was reached with, where two could be meant', () => {
+        const address = leftForThePuzzle()
+        goes('/')
+        address.show(changed(address, view => view.query.main = 'owl'), false)
+        moves('back', '/birdle')
+
+        goes('/')
+
+        expect(address.current.query.main).toBe('heron')
+        expect(bar.entries).toEqual([LEFT, '', LEFT])
+      })
+
+      it('is nothing for a page view that opens on the puzzle: the door leads to the plain list', () => {
+        const address = opened('', '/birdle')
+
+        goes('/')
+
+        expect(address.current).toEqual(plain)
+        expect(bar.search()).toBe('')
+        expect(bar.writes).toEqual([])
+        expect(places.again()).toBeNull()
+      })
+
+      it('is nothing beside an address: a page that opens on the list with a query shows that query', () => {
+        const address = opened('?find=owl')
+
+        expect(address.current.query.main).toBe('owl')
+        expect(places.again()).toBeNull()
+      })
+
+      it('comes back after a reload on the puzzle: the service made anew takes what the entry keeps', () => {
+        const address = open('', '/birdle')
+        places = TestBed.inject(ListPlaceService)
+        // The entry as a browser hands it back after a reload: it kept what was left.
+        bar.keep({ search: LEFT, place: PLACE })
+        routerEvents.next(new NavigationStart(++step, '/birdle', 'imperative'))
+        routerEvents.next(new NavigationEnd(step, '/birdle', '/birdle'))
+        expect(address.current).toEqual(plain)
+        expect(bar.search()).toBe('')
+
+        goes('/')
+
+        expect(address.current.query.main).toBe('heron')
+        expect(bar.search()).toBe(LEFT)
+        expect(places.again()).toEqual({ ...PLACE, language: 'en' })
+      })
+
+      it('is not lost by Birdle\'s own door pressed on the puzzle, where the router has nothing to do', () => {
+        const address = leftForThePuzzle()
+        routerEvents.next(new NavigationStart(++step, '/birdle', 'imperative'))
+        routerEvents.next(new NavigationSkipped(step, '/birdle', ''))
+        expect(bar.left()).toEqual({ search: LEFT, place: PLACE })
+
+        goes('/')
+
+        expect(address.current.query.main).toBe('heron')
+      })
+
+      it('is the view of the list under a card, when the puzzle is reached from a card over a filtered list', () => {
+        const address = opened(LEFT)
+        const gone = listDrawn({ y: 640, cards: 40, filters: true })
+        goes('/card/182')
+        expect(bar.search()).toBe(LEFT)
+        goes('/birdle')
+        gone()
+        expect(bar.left()).toEqual({ search: LEFT, place: { y: 640, cards: 40, filters: true } })
+
+        goes('/')
+
+        expect(address.current.query.main).toBe('heron')
+        expect(bar.search()).withContext('the list, and no card').toBe(LEFT)
+        expect(places.again()).toEqual({ y: 640, cards: 40, filters: true, language: 'en' })
+      })
+
+      it('is nothing for a card that lies over the puzzle: its entry keeps nothing, and a link in it leads to a card over the plain list', () => {
+        const address = leftForThePuzzle()
+        // The puzzle's page adds an entry of its own for a guessed bird's card, at the puzzle's address.
+        bar.routerWrites('')
+        expect(bar.left()).toBeNull()
+
+        goes('/card/403')
+
+        expect(address.current).toEqual(plain)
+        expect(bar.search()).toBe('')
+        expect(places.again()).toBeNull()
+      })
+
+      it('is kept as the address had it, so a language that is held back is given up as on any list that is seen, and no cookie is written', () => {
+        // German as a language that has shipped with a printed edition behind it, and a browser that asks for it.
+        languages = LANGUAGES.map(one => one.code === 'de' ? { ...one, state: 'shipped' as const, edition: 'Feuerland' } : one)
+        browser = ['de-DE', 'en']
+        const moved: AddressView[] = []
+        // The page view opens on a card over a filtered list: the browser's language is held back.
+        const address = opened('?habitat=wetland', '/card/182')
+        const form = address.moved.subscribe(view => moved.push(view))
+        expect(address.current.language).toBe('en')
+        goes('/birdle')
+        form.unsubscribe()
+
+        goes('/')
+        expect(address.current.language).withContext('the form is not drawn yet: nothing is given up').toBe('en')
+        address.moved.subscribe(view => moved.push(view))
+
+        expect(moved.map(view => view.language)).toEqual(['de'])
+        expect(moved[0].query.stats.habitat).toEqual(address.current.query.stats.habitat)
+        expect(address.current.language).toBe('de')
+        expect(address.current.query.stats.habitat.wetland).toBe(1)
+        expect(bar.search()).toBe('?habitat=wetland')
+        expect(cookieJar).toEqual({})
+      })
+
+      it('tells the form nothing through `moved`: the form that is drawn anew takes the view as it takes any', () => {
+        const moved: AddressView[] = []
+        const address = opened(LEFT)
+        const form = address.moved.subscribe(view => moved.push(view))
+        const gone = listDrawn()
+        goes('/birdle')
+        form.unsubscribe()
+        gone()
+
+        goes('/')
+        address.moved.subscribe(view => moved.push(view))
+
+        expect(moved).toEqual([])
+        expect(address.current.query.main).toBe('heron')
+      })
+
+      it('leads to the plain list where the browser refuses to keep it', () => {
+        const address = opened(LEFT)
+        bar.keep = () => { throw new Error('refused') }
+        goes('/birdle')
+
+        goes('/')
+
+        expect(address.current).toEqual(plain)
+      })
+
+      describe('the place', () => {
+        it('is noted when the list is left for the puzzle by its door, and kept with the view', () => {
+          leftForThePuzzle()
+
+          expect(bar.left().place).toEqual(PLACE)
+        })
+
+        it('is handed to the list that is drawn after a door, once, with the language of the view', () => {
+          leftForThePuzzle()
+
+          goes('/')
+
+          expect(places.again()).toEqual({ ...PLACE, language: 'en' })
+          expect(places.again()).toBeNull()
+        })
+
+        it('is never handed at an entry that Back or Forward reaches', () => {
+          leftForThePuzzle()
+
+          moves('back', '/')
+          expect(places.again()).withContext('Back to the list\'s first entry').toBeNull()
+
+          moves('forward', '/birdle')
+          goes('/')
+          moves('back', '/birdle')
+          moves('forward', '/')
+          expect(places.again()).withContext('Forward to the list\'s second entry').toBeNull()
+        })
+
+        it('is not handed to a list that is drawn later for another reason', () => {
+          leftForThePuzzle()
+          goes('/')
+
+          goes('/card/182')
+          goes('/')
+
+          expect(places.again()).toBeNull()
+        })
+
+        it('is none where no list was on the page: the view comes back, and the list stands as a list that is drawn anew', () => {
+          const address = opened(LEFT)
+          goes('/birdle')
+          expect(bar.left()).toEqual({ search: LEFT, place: null })
+
+          goes('/')
+
+          expect(address.current.query.main).toBe('heron')
+          expect(places.again()).toBeNull()
+        })
+
+        it('is not noted when Forward leads to the puzzle: the entry keeps what it was reached with', () => {
+          leftForThePuzzle()
+          moves('back', '/')
+          const gone = listDrawn({ y: 5, cards: 18, filters: true })
+
+          moves('forward', '/birdle')
+          gone()
+
+          expect(bar.left()).toEqual({ search: LEFT, place: PLACE })
+        })
+      })
     })
   })
 

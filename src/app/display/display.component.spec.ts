@@ -4,15 +4,17 @@ import { Store } from '@ngrx/store'
 import { MatDialog } from '@angular/material/dialog'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { BehaviorSubject, NEVER, Subject, of } from 'rxjs'
-import { DisplayComponent, HOME_TITLE } from './display.component'
+import { DisplayComponent, HOME_TITLE, PLACE_HELD_FOR } from './display.component'
 import { selectCard } from '../store/router'
 import { tryRulesPage } from '../store/rules-page'
 import { RouterTestingModule } from '@angular/router/testing'
-import { ApplicationRef, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ApplicationRef, ElementRef, NO_ERRORS_SCHEMA, signal } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
-import { scroll } from '../store/app.actions'
+import { changeLanguage, resetLanguage, scroll } from '../store/app.actions'
+import { ListPlaceService } from '../list-place'
+import { SearchComponent } from '../search/search.component'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard, BonusCard, RulingCard } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
@@ -801,6 +803,249 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
       fixture.componentInstance.onScroll()
       expect(scrolls(dispatch)).toEqual([jasmine.objectContaining({ across: 4 })])
       expect(scrolls(dispatch)[0].rowOnly).toBeUndefined()
+    })
+  })
+})
+
+// The list is taken off the page while the daily puzzle is shown, and drawn anew afterwards. A
+// list that was left for the puzzle and that a door of the band leads back to stands again where
+// it stood (ListPlaceService): the cards that were drawn, the place on the page, the filters shown
+// or hidden, in the language of its view. When, is ViewAddressService's (its spec); the browser
+// tests walk it (e2e/filters-kept-across-birdle.spec.ts).
+describe('DisplayComponent, the place of the list across the daily puzzle', () => {
+  let fixture: ComponentFixture<DisplayComponent>
+  let store: MockStore
+  let places: ListPlaceService
+  let dispatch: jasmine.Spy
+  let scrolled: jasmine.Spy
+  let tall: HTMLElement
+  /** The search form the list is drawn in, as far as the list looks at it: whether the filters are shown. */
+  let form: { filtersOpen: ReturnType<typeof signal<boolean>> }
+  const all = [...initialState.displayedCards, ...initialState.displayedCardsHidden] as (BirdCard | BonusCard)[]
+  const BACK = { y: 900, cards: 40, filters: false, language: 'en' }
+
+  /**
+   * What the list asked the store for so as to stand again: the cards that were drawn, as what a row of that
+   * many cards lacks. (The list also makes its last row whole by itself, by the cards that stand across.)
+   */
+  const scrolls = (cards = BACK.cards) => dispatch.calls.allArgs().map(([action]) => action)
+    .filter(action => action.type === scroll().type && action.across === cards)
+  const languages = () => dispatch.calls.allArgs().map(([action]) => action)
+    .filter(action => action.type === changeLanguage.type || action.type === resetLanguage.type)
+  /** The store shows these cards of the list, and the page is drawn. */
+  const show = (shown: number, app: Partial<AppState> = {}) => {
+    store.setState({ app: { ...initialState, displayedCards: all.slice(0, shown), displayedCardsHidden: all.slice(shown), ...app } })
+    fixture.detectChanges()
+    TestBed.inject(ApplicationRef).tick()
+  }
+  /** The list is drawn anew: with the place it is to stand at again, where one was handed over. */
+  const drawn = (back: typeof BACK | null = null, app: Partial<AppState> = {}) => {
+    store.setState({ app: { ...initialState, ...app } })
+    places.comesBack(back)
+    dispatch = jasmine.isSpy(store.dispatch) ? store.dispatch as jasmine.Spy : spyOn(store, 'dispatch')
+    dispatch.calls.reset()
+    fixture = TestBed.createComponent(DisplayComponent)
+    show(18, app)
+  }
+
+  beforeEach(() => {
+    form = { filtersOpen: signal(true) }
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [DisplayComponent, ...WORDS],
+      providers: [
+        TranslatePipe,
+        provideMockStore({ initialState: { app: initialState } }),
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
+        { provide: SearchComponent, useValue: form },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    store = TestBed.inject(MockStore)
+    store.overrideSelector(selectCard, undefined)
+    places = TestBed.inject(ListPlaceService)
+    // The spec's page is as long as a list of many cards: long enough to stand 900px down.
+    tall = document.body.appendChild(document.createElement('div'))
+    tall.style.height = `${window.innerHeight + 3000}px`
+    scrolled = spyOn(window, 'scrollTo')
+  })
+
+  afterEach(() => {
+    fixture?.destroy()
+    tall.remove()
+    document.documentElement.classList.remove('cdk-global-scrollblock')
+    document.documentElement.style.removeProperty('top')
+  })
+
+  describe('says where it stands', () => {
+    it('for as long as it is on the page: how far down the page, how many cards are drawn, and whether the filters are shown', () => {
+      drawn()
+      show(40)
+      spyOnProperty(window, 'scrollY').and.returnValue(1234.4)
+
+      expect(places.now()).toEqual({ y: 1234, cards: 40, filters: true })
+      form.filtersOpen.set(false)
+      expect(places.now()).toEqual({ y: 1234, cards: 40, filters: false })
+
+      fixture.destroy()
+      expect(places.now()).withContext('the list is off the page').toBeNull()
+    })
+
+    it('behind a card\'s page, where the dialog holds the list at the window\'s top and keeps its place as an offset', () => {
+      drawn()
+      document.documentElement.classList.add('cdk-global-scrollblock')
+      document.documentElement.style.top = '-777px'
+
+      expect(places.now().y).toBe(777)
+    })
+
+    it('by its cards and not its rulings', () => {
+      const ruling = { CardType: 'Ruling', id: '20200101', name: 'Action', text: 'A ruling.', source: 'European Expansion', cards: [] }
+      drawn()
+      store.setState({ app: { ...initialState, displayedCards: [ruling, ...all.slice(0, 20)], displayedCardsHidden: all.slice(20) } })
+      fixture.detectChanges()
+
+      expect(places.now().cards).toBe(20)
+    })
+  })
+
+  describe('stands again where it stood', () => {
+    it('asks for exactly the cards that were drawn, in one step, and brings the page to its place once they are drawn', () => {
+      drawn(BACK)
+
+      expect(scrolls()).toEqual([jasmine.objectContaining({ across: 40, rowOnly: true })])
+      expect(scrolled).withContext('the cards are not there yet').not.toHaveBeenCalled()
+
+      show(40)
+      expect(scrolls().length).withContext('the cards are there: nothing more is asked for').toBe(1)
+      expect(scrolled).toHaveBeenCalledWith(0, 900)
+    })
+
+    it('does not bring the page to a place that the page is not long enough for', () => {
+      tall.style.height = '0'
+      drawn({ ...BACK, y: 100_000 })
+      show(40)
+
+      expect(scrolled).not.toHaveBeenCalled()
+    })
+
+    it('leaves a list that was left at its top with its first cards as it is drawn', () => {
+      drawn({ ...BACK, y: 0, cards: 18 })
+
+      expect(scrolls(18)).toEqual([])
+      expect(scrolled).not.toHaveBeenCalled()
+    })
+
+    it('with a list shorter than it was, stands with all the cards there are', () => {
+      store.setState({ app: { ...initialState } })
+      places.comesBack({ ...BACK, cards: 4000 })
+      dispatch = spyOn(store, 'dispatch')
+      fixture = TestBed.createComponent(DisplayComponent)
+      store.setState({ app: { ...initialState, displayedCards: all, displayedCardsHidden: [] } })
+      fixture.detectChanges()
+      TestBed.inject(ApplicationRef).tick()
+
+      expect(scrolls(4000)).toEqual([])
+      expect(scrolled).toHaveBeenCalledWith(0, 900)
+    })
+
+    it('with the filters shown or hidden as they were left, before the list is first laid out', () => {
+      drawn(BACK)
+      expect(form.filtersOpen()).toBe(false)
+      fixture.destroy()
+
+      form.filtersOpen.set(false)
+      drawn({ ...BACK, filters: true })
+      expect(form.filtersOpen()).toBe(true)
+    })
+
+    it('is brought there again when the list begins anew meanwhile, as it does when a language\'s file arrives', () => {
+      drawn(BACK)
+      show(40)
+      scrolled.calls.reset()
+
+      show(18)
+      expect(scrolls().length).toBe(2)
+      show(40)
+      expect(scrolled).toHaveBeenCalledWith(0, 900)
+    })
+
+    it('is let go when the visitor touches the page or presses a key: the list is theirs', () => {
+      for (const touch of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
+        drawn(BACK)
+        show(40)
+        scrolled.calls.reset()
+        dispatch.calls.reset()
+
+        window.dispatchEvent(new Event(touch))
+        show(18)
+        show(40)
+
+        expect(scrolls()).withContext(touch).toEqual([])
+        expect(scrolled).withContext(touch).not.toHaveBeenCalled()
+        fixture.destroy()
+      }
+    })
+
+    it('is let go by itself after a while, and with the list', () => {
+      jasmine.clock().install()
+      try {
+        drawn(BACK)
+        show(40)
+        scrolled.calls.reset()
+        dispatch.calls.reset()
+        jasmine.clock().tick(PLACE_HELD_FOR - 1)
+        show(18)
+        expect(scrolls().length).withContext('still held').toBe(1)
+
+        dispatch.calls.reset()
+        jasmine.clock().tick(1)
+        show(17)
+        expect(scrolls()).withContext('let go').toEqual([])
+      } finally {
+        jasmine.clock().uninstall()
+      }
+    })
+
+    it('asks for nothing and moves nothing where no place was handed over: a list that is drawn anew stands at its top', () => {
+      drawn()
+      show(40)
+
+      expect(scrolls()).toEqual([])
+      expect(scrolled).not.toHaveBeenCalled()
+      expect(languages()).toEqual([])
+      expect(form.filtersOpen()).toBe(true)
+    })
+
+    it('takes the place once: the list that is drawn after it stands as a list that is drawn anew', () => {
+      drawn(BACK)
+      fixture.destroy()
+      fixture = TestBed.createComponent(DisplayComponent)
+      dispatch.calls.reset()
+      show(18)
+
+      expect(scrolls()).toEqual([])
+    })
+  })
+
+  describe('in the language of its view', () => {
+    it('asks for that language where the page shows another, with the sets of the view', () => {
+      const query = { ...initialState.query, expansion: { ...initialState.query.expansion, oceania: false } }
+      drawn({ ...BACK, language: 'de' }, { query })
+
+      expect(languages()).toEqual([changeLanguage({ language: 'de', expansion: query.expansion, promoPack: query.promoPack })])
+    })
+
+    it('asks for English where the page shows another language', () => {
+      drawn({ ...BACK, language: 'en' }, { language: 'de' })
+
+      expect(languages()).toEqual([resetLanguage({ expansion: initialState.query.expansion })])
+    })
+
+    it('asks for nothing where the page shows it', () => {
+      drawn({ ...BACK, language: 'de' }, { language: 'de' })
+
+      expect(languages()).toEqual([])
     })
   })
 })
