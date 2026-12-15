@@ -5109,11 +5109,12 @@ and the file reads the variable in one line and gives the skip to exactly its te
 With 568 birds it does,
 by those times:
 20 and a half minutes on one machine,
-which is half the job's limit of 40 minutes,
+which is about a third of the job's limit of 60 minutes,
 where the slowest shard is expected to take 8 to 10 and a half,
 and on a push to master,
 which runs no shard,
 it is the job the deploy waits for.
+That limit stands since 15 Dec 2026 and was 40 minutes until then: it is for a stuck or a very slow run, and was set against the slowest run of the workflow read that day, 27 min 50 s with 713 birds.
 The check has not been cut.
 The workflow's own runs have timed the job since: on the two runs of 11 Dec 2026 that were read it took 11 min 50 s and 10 min 21 s with 568 birds, where the build job took 7 min 18 s and 6 min 47 s.
 With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,

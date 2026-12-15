@@ -155,7 +155,10 @@ jobs:
   # browser shard does, the check is what to cut, by bird.
   bird-pages:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # The limit is for a stuck or a very slow run, which is cancelled when it reaches it. It is
+    # 60 since 15 Dec 2026 and was 40: the slowest run read that day took 27m 50s with 713 birds.
+    # CLAUDE.md gives the number too, and test/ci-bird-pages.test.mjs holds the two to each other.
+    timeout-minutes: 60
     # It runs the PR's own checks, and only needs to read the repository.
     permissions:
       contents: read
