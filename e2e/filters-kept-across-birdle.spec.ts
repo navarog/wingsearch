@@ -270,13 +270,18 @@ test('after a reload on Birdle the list is as it was left, and the puzzle\'s ent
   await page.reload()
   await onThePuzzle(page)
   // What is kept, and where: on the entry of the history, and nowhere a visitor's device keeps things.
-  const kept = await page.evaluate(() => ({ state: history.state, session: Object.keys(sessionStorage), local: Object.keys(localStorage) }))
+  const kept = await page.evaluate(() => ({ state: history.state, session: Object.keys(sessionStorage) }))
   expect(kept.state.listLeft, 'what the puzzle\'s entry keeps of the list').toEqual({
     search: left.query, place: { y: left.y, cards: left.drawn, filters: left.shown },
   })
   expect(kept.session, 'the tab\'s own storage').toEqual([])
-  expect(kept.local, 'the browser\'s storage: the puzzle\'s own entry and nothing else').toEqual(['wingsearch.daily'])
   expect(await context.cookies(), 'cookies').toEqual([])
+  // The browser's storage holds the puzzle's own entry and nothing else. The puzzle writes that entry
+  // when the browser tells it that its sheet has closed, which is after the sheet has gone from sight.
+  await expect.poll(() => page.evaluate(() => Object.keys(localStorage)), 'the browser\'s storage: the puzzle\'s own entry and nothing else')
+    .toEqual(['wingsearch.daily'])
+  expect(await page.evaluate(() => localStorage.getItem('wingsearch.daily')), 'the puzzle\'s own entry holds nothing of the list')
+    .not.toMatch(/find|wetland|listLeft/)
 
   await backBy(page, cardsDoor(page))
   await asLeft(page, left, 'after a reload on the puzzle and "Cards"')
