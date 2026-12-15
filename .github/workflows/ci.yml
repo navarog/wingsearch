@@ -147,13 +147,13 @@ jobs:
   # job alone.
   #
   # They were one job at first, which ran their file whole, and that job was the longer of the
-  # two: on the runs of six pull requests of 15 Dec 2026 it took 17m 29s to 27m 50s, where the
-  # build job took 9m 1s to 12m 22s. That time is not in the number of pages. One machine's
-  # times of the four scripts on 15 Dec 2026, each alone and the four side by side: the pages
-  # against their record with the build's own tests of the map 3m 2s, the way in 4m 49s, the
-  # measure of a map's pixels 10s, and the planted faults 23m 59s, three quarters of the sum:
-  # each of the 231 faults runs the check anew, about 6 seconds a fault there. The list of
-  # faults had grown, more than the birds.
+  # two: on the runs of six pull requests that were read on 15 Dec 2026 it took 17m 29s to
+  # 27m 50s, where the build job took 9m 1s to 12m 22s. Most of that time is the planted
+  # faults. One machine's times of the four scripts on 15 Dec 2026, each alone and the four
+  # side by side: the pages against their record with the build's own tests of the map 3m 2s,
+  # the way in 4m 49s, the measure of a map's pixels 10s, and the planted faults 23m 59s,
+  # three quarters of the sum: each of the 231 faults runs the check anew, about 6 seconds a
+  # fault there.
   #
   # So the job is cut along the file's own tests and along the list of faults, not along the
   # birds, and runs as the parts of the matrix below, side by side. The part `others` runs
@@ -168,8 +168,11 @@ jobs:
   # test/ci-bird-pages.test.mjs holds those two to each other. They are plain Python and Node
   # with no package, so nothing is installed.
   #
-  # When a part of the faults takes longer than the build job does, add a share: the number of
-  # shares is the list below and nothing else (for four, faults-1-of-4 to faults-4-of-4).
+  # No run of the workflow has timed a part. On one machine the parts took 8m 38s (`others`)
+  # and 9m 16s to 9m 18s (the shares), side by side on 15 Dec 2026, where the four scripts took
+  # 32m together. When a part of the faults takes longer than the build job does, add a share:
+  # the number of shares is the list below and nothing else (for four, faults-1-of-4 to
+  # faults-4-of-4).
   bird-pages:
     runs-on: ubuntu-latest
     # The limit is for a stuck or a very slow run, which is cancelled when it reaches it. It is
