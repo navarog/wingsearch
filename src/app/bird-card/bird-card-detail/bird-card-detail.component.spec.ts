@@ -1716,11 +1716,14 @@ describe('BirdCardDetailComponent', () => {
       2000: { artist: 'B. Engraver', year: 'c. 1800', source: 'Wikimedia Commons', page: `${SCAN}_2.jpg`, ground: 'before-1870' },
     } }
 
-    // The pack the site ships, and a bird it has no plate for.
+    // The pack the site ships, and a bird it has no plate for: the spec's own, because a bird of the
+    // data that has none today can get one tomorrow. It is a whole row of the card data under an id
+    // and a name that no card has.
     it('is left out where the site has none, and nothing is asked for', () => {
-      const booby = byName('Abbott\'s Booby')
-      expect(hasPlate(booby.id)).toBeFalse()
-      const el = open(booby)
+      const bare: BirdCard = { ...birds[0], id: 900001, 'Common name': 'A bird that no pack has' }
+      expect(birds.some(card => card.id === bare.id)).toBeFalse()
+      expect(hasPlate(bare.id)).toBeFalse()
+      const el = open(bare)
 
       expect(el.querySelector('app-page-plate')).toBeNull()
       expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
