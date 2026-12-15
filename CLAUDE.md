@@ -8731,6 +8731,14 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `test_take_in.py` plants a file of each of those kinds among the files that are taken,
   and a page's picture and a folder of sources where neither list speaks,
   and requires each refusal.
+  **The build's list of people is taken**: `build/tools/in/people.json` and a file a person in the folder beside it, the makers and writers with the year of death of each.
+  The build reads it where the record of a book's leaf names who signed the account on it, for the signer's name in the credit of a passage of that leaf.
+  Without it the check, which loads the build, stops as soon as a record of a leaf names a signer.
+  A hand-over is asked for the list once the repository holds a file of it (`ONCE_KEPT` in the tool):
+  until a hand-over has brought it,
+  the repository's own pages,
+  given out again,
+  are a hand-over without it.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   A translation of a text of a part is no sentence of the site's own:
   it is shown only in the place of a text that the take-in wrote,
@@ -8761,6 +8769,15 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a page says "The game card prints no nest type.",
   which the check takes from the build's page module (`sections.CARD_PRINTS_NO_NEST`) and never writes itself.
   Pages of hummingbird cards say it, and the check holds every other such fact to the card's own word.
+  A line of the page's own can rest on a value of the card as well, alone or beside a sentence of Wikipedia's: its row of the record is of the kind `say` on the source `card`.
+  The check asks nothing of such a line's words, which a second reader read as it read every line of the page's own.
+  It holds the row to a value of the card that it reads in the site's card data,
+  the nest type or the name and no other,
+  to the passage that the build writes for that value as the card data has it today,
+  and to being the card's alone;
+  and it holds the page to the card's block in the line's box and to the card's line among its sources.
+  A row on another value of the card, and a row on the card of any other kind, is refused by name.
+  `test_check.py` makes a page with such a line in memory, of a page that shows the card's own word, with the card's block written by the generator's own writer of a box.
   The status is Wikidata's: a page has one line of the record for it, read from Wikidata, and says what the status means.
   Where Wikidata's item gives a bird no status with a reference, the build writes none, and the page says so in the build's fixed words, in the one tile its generator writes for such a page.
   The check takes a page without a status in that form and in no other.
@@ -8780,6 +8797,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   by the generator's own lines,
   and holds the form,
   the fixed words and the name of an "i" that the check reads the tile by to those lines.
+  It makes the page once for each wording in which the build says what was read for the status (`NO_STATUS_LOOKED`),
+  read from the repository's copy of the build when the test runs,
+  and tries its measure and every fault of such a page on the page of each wording.
   A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
   by the build's own module of it:
   which fact stands in which part,
