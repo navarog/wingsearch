@@ -646,9 +646,43 @@ a choice that is kept,
 a language the address names and a pick followed on every page,
 filters alone and a search text,
 and a reload off the list.
+It also holds the list that was left for the daily puzzle (see "View in the address"):
+the view coming back when the router arrives at the list by a door,
+whole and written in place,
+a visitor's own plain list coming back plain,
+with the sets and the language they keep,
+the puzzle's entry staying plain and keeping what was left,
+Back and Forward showing the entry's own view,
+the view the puzzle's entry was reached with where two could be meant,
+also when the router follows two steps of the history late,
+nothing for a page that opens on the puzzle or by an address,
+a reload on the puzzle,
+Birdle's own door,
+a card over a filtered list and a card over the puzzle,
+a language that is held back,
+a browser that refuses to keep it,
+and the place:
+noted at a door,
+handed to the list once,
+and never at an entry that Back or Forward reaches.
+`src/app/list-place.spec.ts` holds what the service and the list hand each other of the place,
+and `src/app/display/display.component.spec.ts` the list to saying where it stands and to standing there again:
+exactly what was drawn,
+its rulings among it where the list shows them,
+the page at its place once it is that long,
+and once,
+so that a scroll that no wheel,
+touch,
+pointer or key began stays where it went,
+the filters as they were left,
+the view's language asked for where the page shows another,
+a list that begins anew brought there once more until the visitor touches the page,
+and nothing where no place was handed over.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
+what the daily puzzle's entry keeps of the list that was left for it,
+which is carried as the mark is and is on no other entry,
 and Back,
 Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
@@ -3982,7 +4016,7 @@ the band above the puzzle against the band above the list at 1280,
 the same doors in the same places,
 each a finger's height,
 with Birdle's door as the one that says it is the page a visitor is on and nothing of the list under the band;
-"Cards" leading from the puzzle to the list at the site's own address,
+"Cards" leading from the puzzle to the list as it was left for the puzzle,
 Back bringing the game back as it was left,
 and the puzzle's page having no link of its own;
 no page having the large name,
@@ -4022,6 +4056,40 @@ where the bar's edge is two pixels heavier by an outline that no other mode has;
 every text of the puzzle and of its three sheets standing out from its ground,
 the marks of the tiles' states on their bands among them;
 and the band above the puzzle in German and in Japanese at three sizes.
+`e2e/filters-kept-across-birdle.spec.ts` holds the list that a door of the band leads back to from Birdle (see "View in the address"):
+a search typed and four filters pressed,
+to Birdle by its door and back by "Cards" and by the site's name,
+with the list as it was left and one entry more;
+a view from a link in its own sets and language,
+with no cookie written;
+the same after a reload on the puzzle,
+with what was left on the puzzle's entry of the history and in no storage;
+Back and Forward entry by entry;
+two lists left for two entries of the puzzle,
+where a door shows the one its own entry was reached with;
+a link with a query and a puzzle that an address opened,
+which lead to that link's list and to the plain list at its top;
+the list's address after the way back,
+loaded again and in a second browser;
+Birdle's door out of reach under a card's page;
+the count,
+which is told the doors' names and nothing of a filter or a search again,
+for a view that was pressed and for one that an address brought;
+a letter typed after the way back as one step;
+the bird display;
+and the place:
+a list that was scrolled far and left from the band,
+with every card that was drawn,
+a list left from far down by a click that moves nothing,
+which a script's scroll and then a wheel move on from once it has come back,
+after a reload on the puzzle too,
+and a filter pressed there,
+which shows its result from the first card,
+a list that shows its rulings among the cards,
+left among the rulings and among the cards after them,
+the filters shown or hidden as they were left,
+and the top wherever nothing was left.
+`e2e/new-version.spec.ts` holds the same list after the page's own load for a new version on the puzzle.
 `e2e/search-field-outline.spec.ts` holds the search field to one outline,
 its pill's (the same section):
 with the caret in the field,
@@ -4979,7 +5047,7 @@ A pull request then runs the browser smoke tests against that build in a job of 
 and gets the visual comparison against its base;
 a push to master runs neither,
 and a run that is started by hand has the browser tests and no comparison (below).
-The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job on every run (below).
+The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job on every run, as four parts side by side (below).
 The browser tests run as shards,
 side by side:
 the job's `shard` list says how many,
@@ -5098,25 +5166,41 @@ which no run of the workflow has timed.
 They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
 The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
 at which the file skips those checks and says where they run;
-the job `bird-pages` runs the file whole,
-with nothing set.
+the job `bird-pages` runs the file by itself,
+as four parts side by side (below).
 `test/ci-bird-pages.test.mjs` holds the two to each other:
 one job runs the file by itself,
 the variable is set on the build job's data step and nowhere else,
 nothing lets that job pass red or skip its step,
 the deploy needs it,
-and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
-**When that job takes longer than the slowest shard, the check is what to cut, by bird.**
-With 568 birds it does,
-by those times:
-20 and a half minutes on one machine,
-which is about a third of the job's limit of 60 minutes,
-where the slowest shard is expected to take 8 to 10 and a half,
-and on a push to master,
-which runs no shard,
-it is the job the deploy waits for.
+the file reads the variable in one line and gives the skip to exactly its tests that run a script,
+and the job has a limit of its own,
+the number of minutes that this guide gives in one place.
+**The job runs as four parts, side by side, and what is cut is the list of planted faults, not the birds.**
+It was one job until December 2026, and on a push to master, which runs no shard, it was the job the deploy waited for.
+On the runs of six pull requests that were read on 15 Dec 2026 it took 17 min 29 s to 27 min 50 s, where the build job took 9 min 1 s to 12 min 22 s.
+A measure of 15 Dec 2026, on one machine with the four scripts side by side, showed where that time goes.
+The pages against their record, with the build's own tests of the map, took 3 min 2 s, the way in 4 min 49 s and the measure of a map's pixels 10 s.
+The planted faults took 23 min 59 s, three quarters of the sum: each of the 231 faults runs the check anew, about 6 seconds a fault on that machine.
+So the job has a matrix of one key, `part`, and its step hands the file its part in `BIRD_SIDE_PART`.
+The part `others` runs every test of the file that runs a script but the test of the planted faults.
+Each part `faults-k-of-n` runs that test on share k of n of the script's list (`test_check.py --part k/n`), with all the script's measures.
+Fault number i of the list, counted from 0, is of share i mod n + 1, so a new page or a new fault changes no line of the parts.
+The tests that run no script run in every part, and with no part set the file runs whole, as on a desk.
+A part that the file does not know is red before a script starts.
+**No check is cut**: every test that runs a script runs in exactly one kind of part, and every fault in exactly one share.
+`test/ci-bird-pages-parts.test.mjs` holds the workflow, the file and the script to that.
+The matrix's list is `others` once and every share of one number, a red part cancels no other, and nothing takes a part out or holds one back.
+The variable is set on the job's step, from the matrix, and nowhere else, and the step has no limit of its own.
+Each test of the file that runs a script names its kind of part in its first line, and no other test names one.
+Run as each part with a stand-in for Python, the file starts the scripts of that part's kind and no other, and given a part it does not know it starts none.
+The script's shares hold every fault of its list once, in the list's order, and the deploy needs the job by its name, so it waits for every part.
+Each part has the job's limit of 60 minutes.
 That limit stands since 15 Dec 2026 and was 40 minutes until then: it is for a stuck or a very slow run, and was set against the slowest run of the workflow read that day, 27 min 50 s with 713 birds.
-The check has not been cut.
+That run was of the job as one, and no run of the workflow has timed a part, so the number was left as it is.
+On one machine the four parts took 8 min 38 s (`others`) and 9 min 16 s to 9 min 18 s (the shares), side by side on 15 Dec 2026, where the file's four scripts took 32 minutes together.
+**When a part of the faults takes longer than the build job, add a share**: the number of shares is the matrix's list and nothing else.
+The lines that follow are of the job as one job, as it was before the parts.
 The workflow's own runs have timed the job since: on the two runs of 11 Dec 2026 that were read it took 11 min 50 s and 10 min 21 s with 568 birds, where the build job took 7 min 18 s and 6 min 47 s.
 With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,
 less than the 20 and a half with 568:
@@ -5148,7 +5232,7 @@ and the `deploy` job needs the build job and the job `bird-pages` and no shard:
 a job that needs a skipped job is skipped with it,
 so a deploy that needed the shards would never run.
 On master the `deploy` job runs as soon as those two jobs have passed,
-so **a push to master goes live some minutes later** (the job `bird-pages`, which is the longer of the two, then the deploy):
+so **a push to master goes live some minutes later** (the build job and the four parts of the job `bird-pages`, whichever ends last, then the deploy):
 nothing in the workflow waits for an approval.
 **The browser tests of a change are those of its pull request, and a pull request is merged when they are green, on a head that holds master.**
 Nothing after the merge runs a browser test: a pull request that is merged with a red shard, or before its shards have ended, is deployed all the same.
@@ -5177,18 +5261,23 @@ and the push that merged it took 22 min 47 s more to the deploy's end:
 21 min 12 s to its last shard's end,
 then the deploy,
 which took 1 min 31 s.
-By that push's times a push without the shards comes to about 12 minutes, the 10 min 21 s of the job `bird-pages` and the deploy, which no run of the workflow has timed.
+By that push's times a push without the shards came to about 12 minutes,
+the 10 min 21 s of the job `bird-pages`,
+which was one job then,
+and the deploy,
+which no run of the workflow had timed when it was reckoned.
 **The shards' times above are for jobs that run side by side.**
 Once the build job has passed,
-the run of a pull request has 142 jobs that want a machine at once,
+the run of a pull request has 145 jobs that want a machine at once,
 the 140 shards,
-the job `bird-pages` and the visual comparison,
-where it had 40 with thirty-eight shards and 20 with nineteen;
-a run that is started by hand has 141,
-the shards and the job `bird-pages`;
-and a push to master has one,
-the job `bird-pages`,
-where it had 141 while it ran the shards.
+the four parts of the job `bird-pages` and the visual comparison,
+where it had 142 while that job was one job,
+40 with thirty-eight shards and 20 with nineteen;
+a run that is started by hand has 144,
+the shards and the four parts of the job `bird-pages`;
+and a push to master has four,
+the parts of the job `bird-pages`,
+where it had one while that job was one job and 141 while it ran the shards.
 On those two runs of 11 Dec 2026, of 143 jobs each, at most 40 jobs were at work at once: shards wait for a machine, and the last of them ends that much later.
 By the reckoned times above and a minute's set-up a shard,
 with twenty machines at once the last of a hundred and forty shards would end about 31 minutes after the build job and the last of thirty-eight about 34;
@@ -7939,6 +8028,7 @@ or the card before this one.
   `ownHistory.replace` keeps what the entry had,
   and the entry a visit starts on has none.
   A browser keeps an entry's state, so a card that is loaded again is still what it was, and so is one reached by Back or Forward.
+  The daily puzzle's entry keeps one thing more in its state, in the same way: the list that was left for it (see "View in the address").
   It is read at the moment of the wish.
   A count of the app's own navigations would be lost by a reload.
 - **A step back that is not heard of within a second ends at the list** (`NOWHERE_AFTER`):
@@ -10095,10 +10185,36 @@ Nothing is added for it on screen.
   A link with filters alone opens in the reader's language, since the four name-based bonus cards score on the names printed on the reader's own cards.
   The picture pack is not in the address.
 - **The count without cookies is not told the view**: it is never handed an address (see "The count without cookies").
+- **The daily puzzle's address is plain, and a door of the band leads back from it to the list as it was left** (asked on 15 December 2026).
+  The puzzle's address is the one people share, and it carries nothing of the list.
+  Until December 2026 the service forgot the view there, so the door "Cards" and the link with the site's name led to the plain list, and only the browser's Back showed the list as it was left.
+  Now the service keeps what was left on the puzzle's own entry of the history, when the router arrives there from the list by a door: the list's query as the address had it, and where the list stood.
+  When the router comes away from that entry by a door, the view is read from that query as an address is read, and is written on the list's new entry, in place.
+  So it is what a reload of the list at that address would show this visitor, a reload there keeps it, and the address copied there shows the same list.
+  **The place comes back with the view**, at the list's own address: the cards that were drawn, the place on the page, and the filters shown or hidden.
+  The list says where it stands while it is on the page and stands there again, once, when it is drawn anew (`ListPlaceService` in `src/app/list-place.ts`, and `DisplayComponent`).
+  It asks the store for exactly what was drawn, and brings the page to its place once the page is that long.
+  **What was drawn is the list's cards and, where the list shows its rulings, the rulings before them.**
+  The first page of such a list is rulings alone, and the store takes what a row of cards lacks: so the list takes whole pages until a card is drawn, and then what it lacks.
+  Where the page shows another language than the view's, as after a reload on the puzzle, the list asks for the view's.
+  **The page is brought to its place once each time the list has become as whole as it was left, and at no other pass.**
+  What scrolls the page afterwards is the visitor's, also where no wheel, touch, pointer or key began it: a screen reader that moves on down the list, a find in the page.
+  A list that begins anew when a language's file arrives is made whole and brought there once more, until the visitor touches the page or presses a key, eight seconds at the most (`PLACE_HELD_FOR`).
+  **A press on a door brings the page to the door first, and the doors are in the band at the page's top.**
+  So a visitor leaves the list from there, with every card that was drawn, and the place far down the page is kept for whatever leaves the list from down there.
+  **Back and Forward are as they were**: every entry shows its own view, and the list they reach is drawn anew, at its top, with its first cards.
+  **An address wins**: a page that an address opens shows that address's view, and a puzzle that an address opened keeps nothing, so its doors lead to the plain list at its top.
+  A card that lies over the puzzle is an entry of its own and keeps nothing: a ruling's link in it leads to a card over the plain list, as before.
+  Where two views could be meant (the list, the puzzle, the list changed, two steps back to the puzzle),
+  it is the one the puzzle's entry was reached with:
+  a reload on the puzzle never changes what "Cards" shows.
+  Nothing is counted for the list that comes back but the door's own name.
+  **Nothing new is kept on a visitor's device**: the view was in the tab's history before, in the address of the list's own entry, and what the puzzle's entry keeps is gone with the tab.
 - **Everything the site writes to the address goes through the browser's own two functions**,
   taken when the bundle loads (`ownHistory` in [src/app/browser-history.ts](src/app/browser-history.ts)):
   the view (`ADDRESS_BAR`) and the router's `/card/<id>` and `/` (`SitePlatformLocation`, provided as `PlatformLocation` in `app.module.ts`).
   That is where an entry of the history gets the mark a card is left by (see "Leaving a card").
+  It is also where the daily puzzle's entry keeps the list that was left for it (`ownHistory.keepList`), which `ownHistory.replace` carries as it carries the mark.
   **Do not call `history.pushState` or `history.replaceState` anywhere else.**
 
 ### The daily puzzle, Birdle (`/birdle`)
@@ -10147,11 +10263,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Above the puzzle Birdle's door says that it is the page a visitor is on (`aria-current="page"`, filled, as "Cards" is above the list), and "Cards" does not.
   A press on Birdle's door there leaves the address and the game as they are and brings the page to its top.
   **"Cards" leads from the puzzle to the list,
-  at the site's own address**:
-  the list as the plain address shows it to that visitor,
-  at its top,
-  whatever the list was searched for before the puzzle was opened.
-  Back brings the game back as it was left, and one more step back the list as it was left for the puzzle.
+  and the list is as it was left for the puzzle** (since December 2026; until then it was the plain list, at its top):
+  the search,
+  every filter,
+  the sets and the language of that view,
+  the cards that were drawn,
+  the place on the page and the filters shown or hidden (see "View in the address").
+  A puzzle that no list was left for, as one that an address opened, leads to the plain list at its top.
+  Back brings the game back as it was left, and one more step back the list's first entry as it was left for the puzzle.
   The puzzle's page has no link of its own: until December 2026 its head began with "← All cards", and that link, its arrow and its row of the sheets are gone.
   The link with the site's name, in a window from 1024px, leads to the list as well.
   The search row and the filters are the list's and are not drawn above the puzzle;
@@ -10664,7 +10783,8 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   **The link with the site's name and the door "Cards" lead to the list's own address.**
   On the list the router is at that address already, whatever is searched for and filtered, because the view is no part of what the router routes on (see "View in the address").
   So a press there takes nothing of the visitor's search or filters away and writes nothing to the address: it brings the page to its top.
-  Above the puzzle the two lead from Birdle to the list, which is then the list of the plain address, at its top, and Back brings the game back.
+  Above the puzzle the two lead from Birdle to the list, which is then the list as it was left for the puzzle, and Back brings the game back.
+  Where no list was left for the puzzle it is the list of the plain address, at its top (see "View in the address").
   From a card's page or the rules question page the band is behind a dialog and cannot be pressed.
 - **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.
   It holds the field, in a pill, inside an element with `role="search"`.
@@ -10736,6 +10856,7 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
+  One way remembers it: a door of the band that leads back from the daily puzzle shows the list with its filters as they were left (see "View in the address").
   - **From 1080px of window** (`FILTERS_BESIDE` in `src/app/search/filters-beside.ts`,
     a file that imports nothing,
     so that the browser tests read the number) the open filters are a sidebar 320px wide at the list's left.
