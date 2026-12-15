@@ -2326,6 +2326,21 @@ with a heading that the text does not have,
 on a page of the scan whose field "New Latin name" or whose category of another species the note does not quote,
 with a quoted category that the page is not filed under,
 and with a quote of a page that is no row of the table.
+It runs the import on the kind for a year that the page gives only as a span,
+on the made-up leaf of a book:
+which passes with the span's two years and the one whose year of death the credit shows in its credit,
+under a date that says "before" that year,
+and is refused where the quoted words do not hold the credit's year,
+with a single year written into the record in the place of "before" a year,
+with words of the date field that do not hold two years or that the record does not quote,
+with a year of death that the record does not read for that one,
+with someone whom the credit does not name,
+with the span quoted from the page of another file,
+with one quote or with nothing quoted,
+beside the note that no year is known and beside the kind for a volume's year,
+with a sentence typed into it,
+twice in a record,
+and on a ground that rests on the year.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17523,6 +17538,33 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` holds every page such a note quotes to a `book` or a `species` row of the fetch table,
   and the record to a line under `species` that says that the last step rests on Wikispecies.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a year that the page gives only as a span.**
+  `year-in-a-span`:
+  the date field of the plate's page dates the print only between two years,
+  the bracket of a collection for one,
+  and nothing that was read gives the one year;
+  the credit shows "before" a year,
+  which is the year that the page gives for the death of one it names as an artist;
+  the note quotes both from the plate's own page:
+  the words of the date field,
+  as the record quotes them under `read.date`,
+  and the words that give that year of death,
+  as the record quotes them under `read.died`,
+  and says whose year it is (`who`, a name of the credit's first line);
+  the credit's sentence says that the page dates the print only between the two years,
+  that the one year is not known,
+  and that the year in the credit is no year of the print but the year the page gives for that one's death.
+  It is neither the note that no year is known, which gives no year, nor the note for the date of a volume, an edition or a whole work, which a collection's bracket is not.
+  The import takes the note only on a ground that does not rest on the year,
+  and refuses it on a record whose date is not "before" one year,
+  where the quoted words of the date field do not hold two years or are not the words the record quotes,
+  where the other quoted words do not hold the year the credit shows,
+  where `read.died` has no entry for that one with that year and those words,
+  beside another note on a year,
+  and with a sentence typed into it.
+  **The kind is allowed and never asked for.**
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_IN_A_SPAN` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

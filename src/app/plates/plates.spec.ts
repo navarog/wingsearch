@@ -33,6 +33,7 @@ import {
   NOTE_YEAR_WITH_FILE_TIME,
   NOTE_FILE_DATA_SOFTWARE,
   NOTE_NAME_TIE_CATALOGUE,
+  NOTE_YEAR_IN_A_SPAN,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1232,6 +1233,27 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a year that the page gives only as a span (answered on 14 December 2026).
+      describe('a year that the page gives only as a span', () => {
+        const span: PlateNote = { kind: 'year-in-a-span', from: '1800', to: '1899', who: 'Ann Example' }
+        const told = 'The page of this plate dates the print only between 1800 and 1899, and the one year is not known. The year in this '
+          + 'credit is no year of the print: it is the year the page gives for the death of Ann Example, whom it names as an artist.'
+
+        it('says the span, that the one year is not known, and what the year in the credit is', () => {
+          expect(groundFacts(noted(span), english)).toEqual([told])
+          expect(NOTE_YEAR_IN_A_SPAN.match(/\{\w+\}/g)).toEqual(['{from}', '{to}', '{who}'])
+          expect(told).toMatch(/no year of the print/)
+        })
+
+        it('puts the two years and the name where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (translated: string) => groundFacts(noted(span), words => words === NOTE_YEAR_IN_A_SPAN ? translated : words)
+
+          expect(into('Tod von {who}; Druck zwischen {from} und {to}.')).toEqual(['Tod von Ann Example; Druck zwischen 1800 und 1899.'])
+          expect(into('Druck zwischen {from} und {to}.')).toEqual([told])
+          expect(into('Tod von {who}; Druck nach {from}.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1431,7 +1453,7 @@ describe('historical plates', () => {
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
-          'year-with-file-time', 'file-data-software', 'name-tie-catalogue']
+          'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

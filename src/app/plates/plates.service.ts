@@ -134,6 +134,7 @@ export type PlateNote =
   | { kind: 'year-with-file-time' }
   | { kind: 'file-data-software', rows: string }
   | { kind: 'name-tie-catalogue', name: string, first: string, other: string }
+  | { kind: 'year-in-a-span', from: string, to: string, who: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -534,6 +535,16 @@ export const NOTE_FILE_DATA_SOFTWARE =
 export const NOTE_NAME_TIE_CATALOGUE = phrase('The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card\'s species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.')
 
 /**
+ * A year that the page gives only as a span (answered on 14 December 2026). The date field of the
+ * plate's page dates the print between two years ({from}, {to}), and nothing that was read gives
+ * the one year. The credit's first line then shows "before" a year, which is the year the page
+ * gives for the death of one it names as an artist ({who}). The sentence says so; it does not call
+ * that year a year of the print.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_IN_A_SPAN = phrase('The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -603,6 +614,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'file-data-software': return { text: NOTE_FILE_DATA_SOFTWARE, place: '{rows}', fill: note.rows }
     // eslint-disable-next-line max-len
     case 'name-tie-catalogue': return { text: NOTE_NAME_TIE_CATALOGUE, place: '{name}', fill: note.name, second: { place: '{first}', fill: note.first }, third: { place: '{other}', fill: note.other } }
+    // eslint-disable-next-line max-len
+    case 'year-in-a-span': return { text: NOTE_YEAR_IN_A_SPAN, place: '{from}', fill: note.from, second: { place: '{to}', fill: note.to }, third: { place: '{who}', fill: note.who } }
     default: return null
   }
 }

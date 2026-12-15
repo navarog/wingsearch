@@ -214,12 +214,12 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
     'maker-lettered-not-named': 'line', 'race-not-told': 'name', 'name-tie-book-other-file': 'name', 'name-word-unsure': 'word',
-    'name-tie-other-book': 'name', 'file-data-software': 'rows', 'name-tie-catalogue': 'name' }
+    'name-tie-other-book': 'name', 'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -254,6 +254,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'name-tie-book-other-file' ? { ...(note.number !== undefined ? { number: note.number } : {}), book: note.book, ...(note.older ? { older: note.older } : {}) } : {}),
     // the rows of the file's embedded data that the note quotes, each by its name and its value, and nothing of the file history
     ...(note.kind === 'file-data-software' ? { rows: note.quotes.filter(quote => quote.field === 'embedded data').map(quote => `${quote.row}: ${quote.words}`).join('; ') } : {}),
+    // the two years of the span that the page's date field gives, and the one whose year of death the credit shows
+    ...(note.kind === 'year-in-a-span' ? { from: note.quotes[0].words.match(/\d{4}/g)[0], to: note.quotes[0].words.match(/\d{4}/g)[1], who: note.who } : {}),
     // the second name of a printed catalogue's list, and the other species that the page of the scan names for the print
     ...(note.kind === 'name-tie-catalogue' ? { first: note.first, other: note.other } : {}),
     // the age that the plumage shows, where neither the print nor its page says it
@@ -4078,6 +4080,10 @@ const MADE_UP_NOTES = {
     'file-data-software': { kind: 'file-data-software',
         quotes: [{ field: 'embedded data', row: 'Software used', words: 'A Photo Editor 10.0' }, { field: 'embedded data', row: 'File change date and time', words: '13:50, 23 November 2022' },
             { field: 'file history', words: 'Uploaded a work by Ann Example with UploadWizard' }] },
+    // A year that the page gives only as a span: the words of the page's date field, as the record quotes them, the
+    // page's words for the year of death that the credit shows after "before", and whose year that is.
+    'year-in-a-span': { kind: 'year-in-a-span', who: 'Ann Example',
+        quotes: [{ field: 'date', words: 'between 1800 and 1899' }, { field: 'creator', words: 'Example, Ann, 1815-1890' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4128,6 +4134,13 @@ const MADE_UP_NOTE_RECORD = {
     'year-with-file-time': plate => { plate.read.date = [{ field: 'date', words: '23 November 1862, 13:48:33' }] },
     // The record says nothing of a second version of its file and quotes no change.
     'file-data-software': () => {},
+    // The record gives no year of the print: its date is "before" the year of death it reads for the one who drew the
+    // plate, and it quotes the span of the date field and the words that give that year.
+    'year-in-a-span': plate => {
+        plate.date = 'before 1890'
+        plate.read.date = [{ field: 'date', words: 'between 1800 and 1899' }, { field: 'creator', words: 'Example, Ann, 1815-1890' }]
+        plate.pageSays.date = 'between 1800 and 1899'
+    },
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4182,6 +4195,7 @@ const NOTE_SENTENCES = {
     'year-with-file-time': ['NOTE_YEAR_WITH_FILE_TIME', 'The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate\'s own year was read nowhere else.'],
     'file-data-software': ['NOTE_FILE_DATA_SOFTWARE', 'The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.'],
     'name-tie-catalogue': ['NOTE_NAME_TIE_CATALOGUE', 'The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card\'s species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.'],
+    'year-in-a-span': ['NOTE_YEAR_IN_A_SPAN', 'The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4201,10 +4215,11 @@ const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = 'The plate letters no name of a bird.
 // for what the line's word says that one did; and an older name that the page of another file ties, for the name the
 // plate's own book gives the bird.
 const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'], 'maker-lettered-not-named': ['did', 'note.did'], 'name-tie-book-other-file': ['book', 'note.book'],
-    'name-tie-other-book': ['older', 'note.older'], 'name-tie-catalogue': ['first', 'note.first'] }
-// The one kind whose first wording has a third place: a name that a printed catalogue's list ties, for the other
-// species that the page of the scan names for the print.
-const NOTE_THIRD_PLACE = { 'name-tie-catalogue': ['other', 'note.other'] }
+    'name-tie-other-book': ['older', 'note.older'], 'name-tie-catalogue': ['first', 'note.first'], 'year-in-a-span': ['to', 'note.to'] }
+// The kinds whose first wording has a third place: a name that a printed catalogue's list ties, for the other
+// species that the page of the scan names for the print; and a year that the page gives only as a span, for the one
+// whose year of death the credit shows.
+const NOTE_THIRD_PLACE = { 'name-tie-catalogue': ['other', 'note.other'], 'year-in-a-span': ['who', 'note.who'] }
 // An older name that the page of another file ties has a second wording, with a third place: for a page that spells
 // the book's name with a last "i" against "ii", whose spelling the site puts in.
 const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'
@@ -4334,7 +4349,9 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
             assert.equal(run.code, 0, `${kind}: ${run.stderr}`)
-            const credit = { ...MADE_UP_CREDIT, ...(kind === 'year-not-known' ? { year: 'year not known' } : {}), notes: [noteCredit(MADE_UP_NOTES[kind])] }
+            // (a year that is not known, and a year that the page gives only as a span, stand where the year stands)
+            const year = { 'year-not-known': 'year not known', 'year-in-a-span': 'before 1890' }[kind]
+            const credit = { ...MADE_UP_CREDIT, ...(year ? { year } : {}), notes: [noteCredit(MADE_UP_NOTES[kind])] }
             assert.deepEqual(run.written.credits, { [MADE_UP_ID]: credit }, kind)
         }
         // More than one note: each is in the credit, in the record's order.
@@ -6407,6 +6424,63 @@ test('a note says that a printed catalogue\'s list ties the name the print lette
     assert.deepEqual(Object.keys(everything).filter(key => noteOf(everything[key], KIND) && noteOf(everything[key], 'another-bird')), [])
 })
 
+// A year that the page gives only as a span (answered on 14 December 2026). The date field of a plate's page can date
+// the print only between two years, the bracket of a collection for one, while no fetched page and no lettering gives
+// the one year. The credit then shows "before" a year, and that year is no year of the print: it is the year that the
+// page gives for the death of one it names as an artist. The note quotes both from the plate's own page, each with
+// its field: the words of the date field, which hold the span's two years and are the words the record quotes under
+// "read.date", and the words that give that year of death, which are the words the record quotes for it under
+// "read.died"; "who" is that one, a name of the credit's first line. The credit is given the two years and the name.
+// The note is none of the base's notes on a year: "year-not-known" says that no year is known and gives none, and
+// "year-of-the-work" says that the date is that of a volume, an edition or a whole work, which a collection's bracket
+// is not. It is taken only on a ground that does not rest on the year of the plate. Allowed, and never asked for.
+test('a credit says that its page dates the print only between two years, and what the year in the credit is', needsPython, async () => {
+    const KIND = 'year-in-a-span'
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        const taken = await tried(withNote(KIND))
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.equal(taken.written.credits[MADE_UP_ID].year, 'before 1890')
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, from: '1800', to: '1899', who: 'Ann Example' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), taken.written.credits[MADE_UP_ID].notes[0])
+        const say = words => new RegExp(`"notes" \\(year-in-a-span\\): ${words}`)
+        await refused([
+            // And the rule can fail.
+            ['a credit\'s year that the quoted words do not hold', withNote(KIND, note => { note.quotes[1].words = 'Example, Ann, 1815-1889' }),
+                say("the words quoted from the field 'creator' \\('Example, Ann, 1815-1889'\\) do not hold 1890, the year the credit shows: the note quotes the page's words for that year")],
+            ['a single year written into the record in the place of "before" a year', withNote(KIND, (note, plate) => { plate.date = '1890' }),
+                /"date": the date is '1890', and the note is for a credit that shows "before" one year, the year the page gives for the death of one it names as an artist: a year of the print itself is not known, and none is written/],
+            ['a span whose two years the quoted words do not hold', withNote(KIND, (note, plate) => { note.quotes[0].words = 'in the nineteenth century'; plate.read.date[0].words = 'in the nineteenth century' }),
+                say("the words quoted from the date field \\('in the nineteenth century'\\) do not hold two years, the earlier first")],
+            ['a date field that holds one year', withNote(KIND, (note, plate) => { note.quotes[0].words = '1862'; plate.read.date[0].words = '1862' }),
+                say("the words quoted from the date field \\('1862'\\) do not hold two years, the earlier first")],
+            ['words of the date field that the record does not quote', withNote(KIND, note => { note.quotes[0].words = 'between 1800 and 1900' }),
+                say("the words quoted from the date field \\('between 1800 and 1900'\\) are not words the record quotes from that field under \"read\\.date\"")],
+            ['a year of death that the record does not read for that one', withNote(KIND, (note, plate) => { plate.read.died[0].died = 1889 }),
+                say('"read\\.died" has no entry for Ann Example with the year 1890 and the words \'Example, Ann, 1815-1890\'')],
+            ['someone whom the credit does not name', withNote(KIND, note => { note.who = 'Bea Example' }),
+                say('"who", the one whose year of death the credit shows, a name of the credit\'s first line \\(Ann Example\\)')],
+            ['the span quoted from the page of another file', withNote(KIND, note => { note.quotes[0] = { in: MADE_UP_OTHER_FILE, words: 'between 1800 and 1899' } }),
+                say('two quotes of the plate\'s own page, each with its field \\("field"\\): the words of its date field, which give the span, and the words of another field that give the year the credit shows')],
+            ['one quote', withNote(KIND, note => { note.quotes.pop() }), say('two quotes of the plate\'s own page, each with its field')],
+            ['the kind beside the note that no year is known', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['year-not-known'])) },
+                say('one note on the plate\'s year: beside "year-not-known" this note is left out')],
+            ['the kind beside the kind for a volume\'s year', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['year-of-the-work'])) },
+                say('one note on the plate\'s year: beside "year-of-the-work" this note is left out')],
+            ['a sentence typed into the note', withNote(KIND, note => { note.sentence = 'The print is of about 1750.' }), say('the kind, "who" and "quotes", and nothing else')],
+            ['nothing quoted', withNote(KIND, note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+    // A ground that rests on the year of the plate: the made-up plate that stands on the year and the place of its book.
+    await onTheMadeUpPlate(async ({ refused }) => {
+        await refused([
+            ['the kind on a ground that rests on the year', plate => {
+                plate.notes = [{ kind: KIND, who: plate.artist, quotes: [{ field: 'date', words: 'between 1900 and 1930' }, { field: 'creator', words: 'a made-up line with 1918' }] }]
+            }, /"ground": the ground us-before-1929 rests on the year of the plate, and the note says that the page dates the print only between two years and that the one year is not known: such a plate stands on a ground that does not rest on the year \(artist, cc0\) or on a licence alone/],
+        ])
+    }, MADE_UP_FACTS_RECORD)
+})
+
 // "year-not-known": no fetched page and no lettering gives the plate's year. The record then says "year not known"
 // where the year stands, quotes no year, and has this note with what was read for the year, named; it stands on a
 // ground that does not rest on the plate's year, or on a licence alone. The credit says "year not known" in the
@@ -7212,7 +7286,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'], ['{first}', '{name}', '{other}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

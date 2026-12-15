@@ -2811,6 +2811,11 @@ those of the data stored in the file, which the page shows in its table of the f
 data: only the year is the page's word for the plate, and nothing else that was read gives the
 plate's year (`year-with-file-time`). It is the first kind that quotes a row of that table.
 
+*A year that the page gives only as a span* (answered on 14 December 2026). A plate whose page
+dates the print only between two years, the bracket of a collection for one, where nothing that
+was read gives the one year: the credit shows "before" the year that the page gives for the death
+of one it names as an artist, and says what that year is (`year-in-a-span`).
+
 *A file whose embedded data name an image editor while its page says nothing of a change*
 (answered on 13 December 2026). A file whose page shows, in its table of the file's embedded data,
 a row that names a program, with a time of the file's change or a keyword beside it, while no
@@ -2857,6 +2862,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `year-with-file-time` | its page gives one year together with a day and an hour that are those of the data stored in the file, and nothing else that was read gives the plate's year | the words of the page's date field, as the record quotes them, and the row of the page's table of the file's embedded data that gives when the data were made, quoted | "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else." |
 | `file-data-software` | the data stored in its file name a program, an image editor for one, and its page lists one version of the file and says nothing of a change to the picture | the row of the page's table of the file's embedded data that names the software and, where the record quotes them, rows that give a time and a row of keywords, each quoted by its name and its value; and, where it quotes that, the comment of the file's one version | "The page of this plate shows data stored in the picture file (…) and says nothing of a change to the picture." |
 | `name-tie-catalogue` | a file of Wikimedia Commons whose print letters a name that is no name of its card; one printed catalogue has a name of the print in one list of names with a second name, which Wikispecies gives as the name the card's species was first described under; and the page of the scan names another species for the print | the name the print letters, as each of two readers read it, alike; the second name of the catalogue's list; the other species that the page of the scan names; the heading of the list and the heading that follows it; and the words of the catalogue's scan, of the page of Wikispecies and of the plate's own page, each quoted | "The plate letters this bird Le Butor de Wilson. A printed catalogue of bird names has a name of this print in one list of names with Ardea minor, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, Ixobrychus exilis. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
+| `year-in-a-span` | its page dates the print only between two years, nothing that was read gives the one year, and the credit shows "before" the year that the page gives for the death of one it names as an artist | the words of the page's date field, as the record quotes them, the page's words for that year of death, as the record quotes them under `read.died`, and whose year it is, a name of the credit's first line | "The page of this plate dates the print only between 1700 and 1880, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of George Edwards, whom it names as an artist." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3304,6 +3310,45 @@ one version; the page has no field "Other versions"; and the quoted comment stan
 history's one entry. **The kind is allowed and never asked for**: other plates of the pack are of
 files whose embedded data name a program, no test asks the note of them, and none of them has it.
 No plate came in with the kind itself.
+
+**`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
+2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the
+bracket that a collection gives to the whole set of prints a scan is from. Where no fetched page
+and no lettering gives the one year, the credit shows "before" a year, and that year is no year
+of the print: it is the year that the page gives for the death of one it names as an artist.
+Neither of the notes on a year that the pack had says this without bending a word.
+`year-not-known` says that no year is known and puts those words where the year stands, and here a
+year is said. `year-of-the-work` says that the date is that of the volume, the edition or the
+whole work the plate is from, and a collection's bracket is none of the three. So the note is a
+kind of its own:
+
+```json
+"notes": [{ "kind": "year-in-a-span", "who": "<the one whose year of death the credit shows>",
+            "quotes": [{ "field": "Date", "words": "<the words of the page's date field, which hold the two years>" },
+                       { "field": "<another field of the page>", "words": "<its words that hold the year the credit shows>" }] }]
+```
+
+Both quotes are of the plate's own page, each with its field. The first has the words of the
+date field, which hold two years, the earlier first, and are the words the record quotes from
+that field under `read.date`. The second has the words that hold the year the credit shows after
+"before"; they are the words the record quotes under `read.died` for `who`, with that year, and
+`who` is a name of the credit's first line. The import writes the span's two years and the name
+into the plate's credit, and the credit's sentence says that the page dates the print only
+between the two years, that the one year is not known, and that the year in the credit is no year
+of the print but the year the page gives for that one's death.
+
+The import refuses the note on a ground that rests on the year of the plate (every ground but
+`artist` and `cc0`); on a record whose date is not "before" one year, a single year written into
+the record for one; where the quoted words of the date field do not hold two years or are not
+words the record quotes from that field; where the other quoted words do not hold the year the
+credit shows; where `who` is no name of the credit's first line, or `read.died` has no entry for
+that one with that year and those words; with a quote of another page, or with one quote;
+beside another note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`,
+`year-with-file-time`); and with anything else in it. `check-fetched.py` finds the quoted words
+on the fetched page. **The kind is allowed and never asked for**: other plates of the pack have a
+date that says "before" a year, no test asks the note of them, and none of them has it. The
+sentence is a row of the translators' sheets that no language has translated. No plate came in
+with the kind itself.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
 

@@ -122,7 +122,12 @@ in the text of its scan, has a name of the print in one list of names with a sec
 page Wikispecies has for the card's scientific name gives that second name as the name the
 species was first described under; and the page of the scan names another species for the print
 ("name-tie-catalogue": the lettered name as two readers read it alike, the second name, the
-other species, the two headings between which the list stands, and every word quoted). The
+other species, the two headings between which the list stands, and every word quoted). And one
+kind is for a year that the page gives only as a span (answered on 14 December 2026): the date
+field of the plate's page dates the print between two years, the one year is not known, and the
+credit shows "before" the year that the page gives for the death of one it names as an artist
+("year-in-a-span": the words of the date field, the words of the page that give that year of
+death, and whose it is). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1650,9 +1655,22 @@ NAME_TIE_CATALOGUE = 'name-tie-catalogue'
 SCAN_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+(?:_djvu\.txt|_hocr_searchtext\.txt\.gz)')
 # The word by which Wikispecies marks the name a species was first described under.
 PROTONYM = 'protonym'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE)
-# The kinds of note on a year: a record has the first alone, and the last stands beside none of the others.
-NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME)
+# A year that the page gives only as a span (answered on 14 December 2026). The date field of the plate's own page
+# dates the print between two years, a collection's bracket for one, and no fetched page and no lettering gives
+# the one year. The credit then shows "before <year>", and that year is no year of the print: it is the year that the
+# page gives for the death of one it names as an artist. The note quotes both from the plate's own page: the words of
+# the date field, which hold the span's two years and which the record quotes under "read.date", and the words of
+# another field that hold the credit's year, which are the words the record quotes for that one's year of death
+# ("read.died"); "who" is that one, a name of the credit's first line. The credit is given the span's two years and
+# the name. The note is not "year-not-known" (a year is said) and not "year-of-the-work" (the span is no date of a
+# volume, an edition or a work). It is taken only on a ground that does not rest on the year of the plate. The note
+# is allowed and never asked for.
+YEAR_IN_A_SPAN = 'year-in-a-span'
+# The date of a credit that gives no year of the plate, only a year before which it was made.
+BEFORE_A_YEAR = re.compile(r'before (\d{4})')
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN)
+# The kinds of note on a year: a record has the first alone, and the last two stand beside none of the others.
+NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2756,6 +2774,74 @@ def catalogue_tie_problems(record, note, kinds):
     return found
 
 
+def span_of(note):
+    """The two years of the span that a note on a year in a span quotes from the date field of the plate's own page,
+    as texts, the earlier first; None where the quoted words of that field do not hold exactly two years, or hold
+    them the other way round."""
+    dated = [quote for quote in note_quotes(note) if in_the_date_field(quote)]
+    years = years_of(dated[0].get('words')) if len(dated) == 1 else []
+    return tuple(years) if len(years) == 2 and int(years[0]) < int(years[1]) else None
+
+
+def year_in_a_span_problems(record, note, kinds):
+    """A note on a year that the page gives only as a span (YEAR_IN_A_SPAN, answered on 14 December 2026).
+
+    The note has two quotes of the plate's own page, each with its field: the words of the date field, which hold
+    the span's two years and are words the record quotes under "read.date"; and the words of another field that hold
+    the year the credit shows after "before", which are the words the record quotes for the year of death of "who"
+    ("read.died"). "who" is a name of the credit's first line. The credit's sentence says that the page dates the
+    print only between the two years, that the one year is not known, and what the year in the credit is: the year
+    the page gives for that one's death. It does not call that year a year of the print."""
+    kind, found = note['kind'], []
+    who, date = text(note.get('who')), text(record.get('date'))
+    before = BEFORE_A_YEAR.fullmatch(date)
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    dated = [quote for quote in quotes if in_the_date_field(quote)]
+    elsewhere = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote and not in_the_date_field(quote)]
+    read = record.get('read') or {}
+    read_date = [text(entry.get('words')) for entry in read.get('date') or [] if isinstance(entry, dict) and in_the_date_field(entry)]
+    deaths = [entry for entry in read.get('died') or [] if isinstance(entry, dict)]
+    beside = [other for other in NOTES_ON_A_YEAR if other != kind and other in kinds]
+    if beside or date == YEAR_NOT_KNOWN:
+        found.append(f'"notes" ({kind}): one note on the plate\'s year: beside "{beside[0] if beside else YEAR_NOT_KNOWN_NOTE}" this note is left '
+                     f'out. A record that says that no year is known gives no year, and this note is for a credit that gives one: the year '
+                     f'before which the print was made')
+    elif unquoted:
+        pass
+    elif len(quotes) != 2 or len(dated) != 1 or len(elsewhere) != 1:
+        found.append(f'"notes" ({kind}): two quotes of the plate\'s own page, each with its field ("field"): the words of its date field, '
+                     f'which give the span, and the words of another field that give the year the credit shows')
+    elif span_of(note) is None:
+        found.append(f'"notes" ({kind}): the words quoted from the date field ({dated[0]["words"]!r}) do not hold two years, the earlier '
+                     f'first: the note is for a page that dates the print only between two years, and quotes both')
+    elif dated[0]['words'] not in read_date:
+        found.append(f'"notes" ({kind}): the words quoted from the date field ({dated[0]["words"]!r}) are not words the record quotes from '
+                     f'that field under "read.date": the note quotes the page\'s date as the record does')
+    elif not before:
+        found.append(f'"date": the date is {date!r}, and the note is for a credit that shows "before" one year, the year the page gives '
+                     f'for the death of one it names as an artist: a year of the print itself is not known, and none is written')
+    elif before.group(1) not in years_of(elsewhere[0]['words']):
+        found.append(f'"notes" ({kind}): the words quoted from the field {elsewhere[0]["field"]!r} ({elsewhere[0]["words"]!r}) do not hold '
+                     f'{before.group(1)}, the year the credit shows: the note quotes the page\'s words for that year')
+    elif not who or who not in (drew(record) or []):
+        found.append(f'"notes" ({kind}): "who", the one whose year of death the credit shows, a name of the credit\'s first line '
+                     f'({text(record.get("artist"))})')
+    elif not any(text(entry.get('who')) == who and str(entry.get('died')) == before.group(1) and text(entry.get('words')) == elsewhere[0]['words']
+                 for entry in deaths):
+        found.append(f'"notes" ({kind}): "read.died" has no entry for {who} with the year {before.group(1)} and the words '
+                     f'{elsewhere[0]["words"]!r}: the year in the credit is the year of death that the record reads for that one, in '
+                     f'the words it quotes')
+    if rests_on_the_year(record):
+        found.append(f'"ground": the ground {record.get("ground")} rests on the year of the plate, and the note says that the page dates the '
+                     f'print only between two years and that the one year is not known: such a plate stands on a ground that does not '
+                     f'rest on the year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
+    if set(note) - {'kind', 'who', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "who" and "quotes", and nothing else')
+    return found
+
+
 def embedded_quotes(note):
     """The quotes of a note that are rows of the table of the file's embedded data on the plate's own page: each
     with the field EMBEDDED_FIELD, the row's name ("row") and the row's value as its words."""
@@ -3268,6 +3354,9 @@ def notes_problems(record):
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
+        elif kind == YEAR_IN_A_SPAN:
+            # The words of the page's date field, which give a span, and the page's words for the year of death that the credit shows.
+            found += year_in_a_span_problems(record, note, kinds)
         elif kind == NAME_TIE_CATALOGUE:
             # The lettered name, the second name of a printed catalogue's list, the words of Wikispecies for it, and what the page of the scan names.
             found += catalogue_tie_problems(record, note, kinds)
@@ -3343,7 +3432,8 @@ def notes_credit(record):
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
     name of that book whose species word is the card's. A file whose embedded data name a program gives the rows
     the note quotes of those data, each by its name and its value. A name that a printed catalogue's list ties gives
-    the lettered name, the second name of that list and the other species that the page of the scan names."""
+    the lettered name, the second name of that list and the other species that the page of the scan names. A year
+    that the page gives only as a span gives the span's two years and the one whose year of death the credit shows."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -3365,6 +3455,8 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
               **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
+              # the two years of the span that the page's date field gives, and the one whose year of death the credit shows
+              **({'from': span_of(note)[0], 'to': span_of(note)[1], 'who': note['who'].strip()} if note['kind'] == YEAR_IN_A_SPAN else {}),
               # the second name of the catalogue's list, and the other species that the page of the scan names for the print
               **({'first': note['first'].strip(), 'other': note['other'].strip()} if note['kind'] == NAME_TIE_CATALOGUE else {}),
               # the name of the species, which the print letters alone, on the card of a race
