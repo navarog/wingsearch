@@ -477,6 +477,25 @@ describe('NewVersion', () => {
     const STORES = [
       'ngsw:/a-folder/:db:control', 'ngsw:/a-folder/:1:assets:app:cache', 'ngsw:/another/:db:control', 'wingsearch:language-files:spec',
     ]
+    /** The most a spec with the real clock waits for a page's load. No sleep: the wait ends when the load comes. */
+    const LOADS_WITHIN = 3_000
+    /**
+     * The page that was made last loads itself anew: what a spec with the real clock goes on at. The
+     * load is written into the page's own list, as the page's own stand-in writes it. A load that
+     * never comes is told by the spec's statements: the wait is given up after `LOADS_WITHIN`, which
+     * is inside the runner's five seconds for a spec.
+     */
+    const loads = () => {
+      const own = atReload
+      let bound: ReturnType<typeof setTimeout>
+      return new Promise<void>(done => {
+        reload.and.callFake(() => {
+          own.push(sessionStorage.getItem(KEPT_KEY))
+          done()
+        })
+        bound = setTimeout(done, LOADS_WITHIN)
+      }).finally(() => clearTimeout(bound))
+    }
 
     afterEach(async () => {
       for (const name of STORES)
@@ -501,7 +520,14 @@ describe('NewVersion', () => {
       lost()
       await settle()
       page()
+      // What the page does now ends with its load, and it does it in the browser's real Cache Storage:
+      // how long that takes is the machine's. A fixed 300 ms stood here for it. Measured on 15 Dec
+      // 2026: the load came 2 ms after the trouble in the mean of 200 runs, and after 338 ms in one of
+      // 200 runs on two processors that twelve busy loops shared, which the 300 ms did not wait for.
+      const loaded = loads()
       lost()
+      await loaded
+      // Once more, and not twice: a second load within 300 ms of the first is still seen.
       await new Promise(done => setTimeout(done, 300))
 
       expect(unregister).toHaveBeenCalledTimes(1)
