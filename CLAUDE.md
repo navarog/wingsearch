@@ -2357,6 +2357,7 @@ and holds the list of the cards that may carry the note for another bird to card
 It runs `check-fetched.py` on a folder it makes with such a note:
 which passes where every word quoted from the catalogue stands between the note's two headings in the made-up text of the catalogue's scan and the made-up page of the scan names no other species than the note quotes,
 and is refused with a quoted name that stands under the next heading,
+with a later heading given as the one that follows and a name quoted from under the heading that stands between the two,
 with a heading that the text does not have,
 on a page of the scan whose field "New Latin name" or whose category of another species the note does not quote,
 with a quoted category that the page is not filed under,

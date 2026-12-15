@@ -5796,6 +5796,14 @@ test('the words that tie a name are on the fetched pages, and a category a note 
             new RegExp(`^${id} notes \\(name-tie-catalogue\\): the text of the catalogue's scan does not have the heading '2\\. Botaurus stellaris\\.' `, 'm'))
         assert.match(onTheCatalogue(tiedSo(note => { note.next = '5. Botaurus minutus.' })).stderr,
             new RegExp(`^${id} notes \\(name-tie-catalogue\\): the text of the catalogue's scan does not have the heading '5\\. Botaurus minutus\\.' after the heading '3\\. Botaurus mugitans\\.' `, 'm'))
+        // a later heading typed as "next", with a name quoted from under the heading that stands between the two: the
+        // quoted words would then come from under two headings, and the note says that they stand in one list;
+        const LONGER = [...LIST, '5. Botaurus minutus.', 'Ardea minuta, Linn. Syst. Nat. i. p. 240']
+        const underTwo = onTheCatalogue(tiedSo(note => { note.next = LONGER[5]; note.quotes[1].words = LIST[4] }), scanPage(), LONGER)
+        assert.notEqual(underTwo.status, 0, 'a list quoted from under two headings went unnoticed')
+        assert.match(underTwo.stderr, new RegExp(`^${id} notes \\(name-tie-catalogue\\): between the heading '3\\. Botaurus mugitans\\.' and the heading '5\\. Botaurus minutus\\.' `
+            + 'the text of the catalogue\'s scan has another heading of the list\'s numbered form, \'4\\. Botaurus exilis\\.\': "next" is the heading that follows the list\'s own', 'm'))
+        assert.equal(onTheCatalogue(tiedSo(), scanPage(), LONGER).status, 0, 'the note with the heading that follows was refused on a catalogue with a third heading')
         // a page of the scan that names another species for the print, in its field and by a category, which the note does not quote;
         const silent = onTheCatalogue(tiedSo(note => { note.quotes = note.quotes.filter(quote => quote.field === undefined) }))
         assert.notEqual(silent.status, 0, 'what the page of the scan names for the print went unquoted')

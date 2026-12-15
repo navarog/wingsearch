@@ -501,7 +501,9 @@ def main():
 
     # A note on a name that a printed catalogue's list of names ties ("name-tie-catalogue", answered on 14 December
     # 2026). Its catalogue's words stand in one list: between the heading the note gives and the heading that follows
-    # it, in the text of the catalogue's scan. And what the fetched page of the scan names for the print is quoted by
+    # it, in the text of the catalogue's scan. "next" is held to being that heading: where the list's heading is a
+    # number, a full stop and a name of two words, no other heading of that form with the same first word stands
+    # between the two (with a later heading typed as "next", names from under two headings would pass). And what the fetched page of the scan names for the print is quoted by
     # the note: its field "New Latin name" and a category that names a species before a bracket, where either is
     # another name than the card's scientific name; a category the note quotes is one the page is filed under.
     lists = named_by_pages = 0
@@ -533,6 +535,16 @@ def main():
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): {stray!r} does not stand between the heading {note.get("heading")!r} '
                                     f'and the heading {note.get("next")!r} in the text of the catalogue\'s scan: the note says that the '
                                     f'catalogue has its names in one list of names, and every quoted word of it stands in that list ({address})')
+                numbered = re.match(r'\s*\d+\.\s*([^\W\d_]+)\s', str(note.get('heading', '')))
+                if numbered and between:
+                    form = re.compile(r'(\d+)\.(' + re.escape(numbered.group(1)) + r')([^\W\d_]+)\.')
+                    held = [part for part in between if all(words in part for words in wanted)] or between
+                    others = sorted({f'{other.group(1)}. {other.group(2)} {other.group(3)}.' for part in held for other in form.finditer(part[len(heading):])})
+                    if others:
+                        problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): between the heading {note.get("heading")!r} and the heading '
+                                        f'{note.get("next")!r} the text of the catalogue\'s scan has another heading of the list\'s numbered form, '
+                                        f'{", ".join(repr(other) for other in others)}: "next" is the heading that follows the list\'s own, so that every '
+                                        f'quoted word of the catalogue stands in one list of names ({address})')
             path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
             address = record['fetched']['page']['address']
             if path is None or not address.startswith(COMMONS_FILE):

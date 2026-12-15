@@ -4161,7 +4161,10 @@ hold `first` as a whole name. Of the page Wikispecies has for the card's scienti
 plate's own page, each with its field: among them words of a field that is no category that hold
 `other`. `heading` and `next` are the heading of the list and the heading that follows it, as the
 text of the scan has them: every word quoted from the catalogue stands between the two, which is
-what "one list of names" in the sentence rests on.
+what "one list of names" in the sentence rests on. `check-fetched.py` holds `next` to being the
+heading that follows: where the list's heading is a number, a full stop and a name of two words,
+no other heading of that form with the same first word may stand between the two in the text of
+the scan. For a heading of another form that is for whoever writes the record.
 
 The credit's sentence says, in this order: what the print letters; that a printed catalogue has a
 name of the print in one list of names with the second name, which Wikispecies gives as the name
