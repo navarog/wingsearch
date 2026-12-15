@@ -5047,7 +5047,7 @@ A pull request then runs the browser smoke tests against that build in a job of 
 and gets the visual comparison against its base;
 a push to master runs neither,
 and a run that is started by hand has the browser tests and no comparison (below).
-The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job on every run (below).
+The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job on every run, as four parts side by side (below).
 The browser tests run as shards,
 side by side:
 the job's `shard` list says how many,
@@ -5165,25 +5165,41 @@ which no run of the workflow has timed.
 They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
 The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
 at which the file skips those checks and says where they run;
-the job `bird-pages` runs the file whole,
-with nothing set.
+the job `bird-pages` runs the file by itself,
+as four parts side by side (below).
 `test/ci-bird-pages.test.mjs` holds the two to each other:
 one job runs the file by itself,
 the variable is set on the build job's data step and nowhere else,
 nothing lets that job pass red or skip its step,
 the deploy needs it,
-and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
-**When that job takes longer than the slowest shard, the check is what to cut, by bird.**
-With 568 birds it does,
-by those times:
-20 and a half minutes on one machine,
-which is about a third of the job's limit of 60 minutes,
-where the slowest shard is expected to take 8 to 10 and a half,
-and on a push to master,
-which runs no shard,
-it is the job the deploy waits for.
+the file reads the variable in one line and gives the skip to exactly its tests that run a script,
+and the job has a limit of its own,
+the number of minutes that this guide gives in one place.
+**The job runs as four parts, side by side, and what is cut is the list of planted faults, not the birds.**
+It was one job until December 2026, and on a push to master, which runs no shard, it was the job the deploy waited for.
+On the runs of six pull requests that were read on 15 Dec 2026 it took 17 min 29 s to 27 min 50 s, where the build job took 9 min 1 s to 12 min 22 s.
+A measure of 15 Dec 2026, on one machine with the four scripts side by side, showed where that time goes.
+The pages against their record, with the build's own tests of the map, took 3 min 2 s, the way in 4 min 49 s and the measure of a map's pixels 10 s.
+The planted faults took 23 min 59 s, three quarters of the sum: each of the 231 faults runs the check anew, about 6 seconds a fault on that machine.
+So the job has a matrix of one key, `part`, and its step hands the file its part in `BIRD_SIDE_PART`.
+The part `others` runs every test of the file that runs a script but the test of the planted faults.
+Each part `faults-k-of-n` runs that test on share k of n of the script's list (`test_check.py --part k/n`), with all the script's measures.
+Fault number i of the list, counted from 0, is of share i mod n + 1, so a new page or a new fault changes no line of the parts.
+The tests that run no script run in every part, and with no part set the file runs whole, as on a desk.
+A part that the file does not know is red before a script starts.
+**No check is cut**: every test that runs a script runs in exactly one kind of part, and every fault in exactly one share.
+`test/ci-bird-pages-parts.test.mjs` holds the workflow, the file and the script to that.
+The matrix's list is `others` once and every share of one number, a red part cancels no other, and nothing takes a part out or holds one back.
+The variable is set on the job's step, from the matrix, and nowhere else, and the step has no limit of its own.
+Each test of the file that runs a script names its kind of part in its first line, and no other test names one.
+Run as each part with a stand-in for Python, the file starts the scripts of that part's kind and no other, and given a part it does not know it starts none.
+The script's shares hold every fault of its list once, in the list's order, and the deploy needs the job by its name, so it waits for every part.
+Each part has the job's limit of 60 minutes.
 That limit stands since 15 Dec 2026 and was 40 minutes until then: it is for a stuck or a very slow run, and was set against the slowest run of the workflow read that day, 27 min 50 s with 713 birds.
-The check has not been cut.
+That run was of the job as one, and no run of the workflow has timed a part, so the number was left as it is.
+On one machine the four parts took 8 min 38 s (`others`) and 9 min 16 s to 9 min 18 s (the shares), side by side on 15 Dec 2026, where the file's four scripts took 32 minutes together.
+**When a part of the faults takes longer than the build job, add a share**: the number of shares is the matrix's list and nothing else.
+The lines that follow are of the job as one job, as it was before the parts.
 The workflow's own runs have timed the job since: on the two runs of 11 Dec 2026 that were read it took 11 min 50 s and 10 min 21 s with 568 birds, where the build job took 7 min 18 s and 6 min 47 s.
 With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,
 less than the 20 and a half with 568:
@@ -5211,7 +5227,7 @@ and the `deploy` job needs the build job and the job `bird-pages` and no shard:
 a job that needs a skipped job is skipped with it,
 so a deploy that needed the shards would never run.
 On master the `deploy` job runs as soon as those two jobs have passed,
-so **a push to master goes live some minutes later** (the job `bird-pages`, which is the longer of the two, then the deploy):
+so **a push to master goes live some minutes later** (the build job and the four parts of the job `bird-pages`, whichever ends last, then the deploy):
 nothing in the workflow waits for an approval.
 **The browser tests of a change are those of its pull request, and a pull request is merged when they are green, on a head that holds master.**
 Nothing after the merge runs a browser test: a pull request that is merged with a red shard, or before its shards have ended, is deployed all the same.
@@ -5240,18 +5256,23 @@ and the push that merged it took 22 min 47 s more to the deploy's end:
 21 min 12 s to its last shard's end,
 then the deploy,
 which took 1 min 31 s.
-By that push's times a push without the shards comes to about 12 minutes, the 10 min 21 s of the job `bird-pages` and the deploy, which no run of the workflow has timed.
+By that push's times a push without the shards came to about 12 minutes,
+the 10 min 21 s of the job `bird-pages`,
+which was one job then,
+and the deploy,
+which no run of the workflow had timed when it was reckoned.
 **The shards' times above are for jobs that run side by side.**
 Once the build job has passed,
-the run of a pull request has 142 jobs that want a machine at once,
+the run of a pull request has 145 jobs that want a machine at once,
 the 140 shards,
-the job `bird-pages` and the visual comparison,
-where it had 40 with thirty-eight shards and 20 with nineteen;
-a run that is started by hand has 141,
-the shards and the job `bird-pages`;
-and a push to master has one,
-the job `bird-pages`,
-where it had 141 while it ran the shards.
+the four parts of the job `bird-pages` and the visual comparison,
+where it had 142 while that job was one job,
+40 with thirty-eight shards and 20 with nineteen;
+a run that is started by hand has 144,
+the shards and the four parts of the job `bird-pages`;
+and a push to master has four,
+the parts of the job `bird-pages`,
+where it had one while that job was one job and 141 while it ran the shards.
 On those two runs of 11 Dec 2026, of 143 jobs each, at most 40 jobs were at work at once: shards wait for a machine, and the last of them ends that much later.
 By the reckoned times above and a minute's set-up a shard,
 with twenty machines at once the last of a hundred and forty shards would end about 31 minutes after the build job and the last of thirty-eight about 34;
