@@ -649,6 +649,8 @@ and a reload off the list.
 It also holds the list that was left for the daily puzzle (see "View in the address"):
 the view coming back when the router arrives at the list by a door,
 whole and written in place,
+a visitor's own plain list coming back plain,
+with the sets and the language they keep,
 the puzzle's entry staying plain and keeping what was left,
 Back and Forward showing the entry's own view,
 the view the puzzle's entry was reached with where two could be meant,
@@ -4057,19 +4059,23 @@ with no cookie written;
 the same after a reload on the puzzle,
 with what was left on the puzzle's entry of the history and in no storage;
 Back and Forward entry by entry;
+two lists left for two entries of the puzzle,
+where a door shows the one its own entry was reached with;
 a link with a query and a puzzle that an address opened,
 which lead to that link's list and to the plain list at its top;
 the list's address after the way back,
 loaded again and in a second browser;
 Birdle's door out of reach under a card's page;
 the count,
-which is told the doors' names and nothing of a filter or a search again;
+which is told the doors' names and nothing of a filter or a search again,
+for a view that was pressed and for one that an address brought;
 a letter typed after the way back as one step;
 the bird display;
 and the place:
 a list that was scrolled far and left from the band,
 with every card that was drawn,
 a list left from far down by a click that moves nothing,
+which a wheel moves on from once it has come back,
 after a reload on the puzzle too,
 the filters shown or hidden as they were left,
 and the top wherever nothing was left.

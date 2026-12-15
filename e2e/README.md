@@ -4733,6 +4733,13 @@ read before the press,
 a list that was scrolled down would be noted at a place it was not left at.
 So one story scrolls far, comes back up to the band and presses Birdle's door where it stands, 24px down the page, with every card that was drawn.
 And one leaves the list from far down by a click that a script hands the door, which moves nothing: no control of the site leaves the list from there, and the story holds the place for whatever will.
+Once that list has come back, the story scrolls on with a wheel and holds the page to staying where the wheel left it: the place is held only until the visitor's first touch.
+**A story scrolls its list a page of cards at a time, by a script, and waits for the cards each scroll brings** (`scrollDownTo`).
+Cards that are on their way when the list is left are in the list's count and not yet on the page,
+so the list comes back a page longer than the test read;
+and a wheel's scroll arrives after the wheel's event,
+on a page that the test has gone on with.
+The story then leaves the list from two windows' heights above its end, out of the reach in which a list takes cards.
 The other stories:
 a link's view with its own sets and language,
 with no cookie written,
@@ -4743,6 +4750,8 @@ with what was left on the puzzle's entry of the history and nothing of it in a c
 Back and Forward entry by entry,
 a filter changed after the way back as one step,
 and a letter typed there as one step;
+two lists left for two entries of the puzzle,
+where "Cards" on the first puzzle shows the first list and Back shows every entry's own;
 a link with another query in the tab that left a view,
 a puzzle opened by its address,
 and "Cards" pressed on the list itself,
@@ -4754,7 +4763,9 @@ which is why the rule for a card over a filtered list is held by the unit spec a
 the bird display as the visitor's cookie has it;
 and,
 under the published name with the count's stand-in,
-that the doors say their own names and no name of a filter or of a search is said again.
+that the doors say their own names and no name of a filter or of a search is said again,
+for a view whose filters were pressed and for a view that an address brought,
+of which the count was told nothing before.
 On the base before the change the stories of the list as it was left are red,
 and the ones of what must not change are green:
 Back from the list a door led to,
