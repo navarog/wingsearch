@@ -2405,6 +2405,33 @@ with words of another page,
 beside the note for a maker's line that could not be read and beside the note for one that was not read for certain,
 with a name typed into it,
 and twice in a record.
+It runs the import on the kind for a name that one category of the page of another file of the same leaf ties,
+on the made-up leaf of a book:
+which passes with the lettered name in its credit,
+also where the category has a word in brackets after the name and where the Source names the leaf by its page of the book,
+and is refused with a category of another species or of a wider group,
+with no category,
+with a Source that names another book,
+a book whose name only begins as the record's or another leaf,
+with no Source,
+with another field of the other page,
+with the plate's own leaf,
+two pages or the page of a category as the other page,
+with nothing quoted,
+on a record whose book gives the card's name,
+on a print that letters the card's English name,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+beside the kind for a tie through a list and beside the kind for a book's name that another file's page ties,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+a quoted category that the fetched page of the other file is not filed under is refused,
+and so are a Source whose words the page's field does not hold and a page without that field.
+It holds a row of another file's page to being quoted by a note of that kind as well, and the fetch table to having the row.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17733,6 +17760,37 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a name in the note,
   and the note beside `maker-unsure` or `maker-line-unread`.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_INITIALS_NOT_READ` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One kind of 15 December 2026 is for a name that one category of the page of another file of the same leaf ties** (such a tie may be shown where the credit says what it rests on:
+  answered on 15 December 2026).
+  `name-tie-other-file-category`:
+  the leaf of a book letters a name that is no name of the card,
+  as two readings give it alike,
+  and no words that the record quotes for the bird's name give one;
+  Wikimedia Commons has a page for a file that is a picture of this same leaf,
+  whose Source names the record's book and the leaf,
+  and one category of that page is the card's scientific name;
+  the note has the lettered name,
+  the two readings,
+  and that page's Source and category,
+  each with the page's address and its field;
+  the credit's sentence gives the lettered name,
+  says that one category of a page that volunteers write,
+  for a picture of the same leaf,
+  ties it,
+  and that nothing in print that was read gives the bird the card's name.
+  The kind for a category, `name-tie-category`, is for a file's own page and is not bent to this.
+  The import refuses the note on a file of Wikimedia Commons,
+  where the print or words the record quotes for the bird's name hold a name of the card,
+  where the Source's words do not name the record's book or name another leaf,
+  where no quoted category is the card's scientific name,
+  with another field or another page,
+  and beside another note on how a name is tied.
+  `check-fetched.py` holds the quoted category to the categories the fetched page of the other file is filed under and the quoted Source to a field of that page in which the words stand;
+  the page is a `file` row of the fetch table,
+  which `test/plates.test.mjs` takes where a note of this kind quotes it.
+  That the lettered bird is the card's bird stays the judgement of whoever filed that page, and the credit says that the tie is one category.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_FILE_CATEGORY` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

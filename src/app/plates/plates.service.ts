@@ -130,6 +130,9 @@ export interface PlateLicence {
  * `initials-not-read` (answered on 14 December 2026) is for a print that bears small initials which
  * two readings do not give alike: `where` says in plain words where on the print they stand, and
  * no letter of them is given.
+ * `name-tie-other-file-category` (answered on 15 December 2026) is for a leaf of a book that letters
+ * an English name, `name`, and no scientific name: one category of the page that Wikimedia Commons
+ * has for a picture of the same leaf ties it to the card's bird, and nothing in print that was read.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -164,6 +167,7 @@ export type PlateNote =
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
   | { kind: 'name-tie-inferred', name: string, another?: string }
   | { kind: 'initials-not-read', where: string }
+  | { kind: 'name-tie-other-file-category', name: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -602,6 +606,14 @@ export const NOTE_NAME_TIE_INFERRED_ALSO = phrase('The plate letters this bird {
  */
 // eslint-disable-next-line max-len
 export const NOTE_INITIALS_NOT_READ = phrase('The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known.')
+/**
+ * A name that one category of the page of another file of the same leaf ties (answered on
+ * 15 December 2026), for a leaf of a book. The name the print letters goes where the braces are.
+ * The sentence says that the tie is one category of a page that volunteers write, for a picture of
+ * the same leaf, and that nothing in print that was read gives the bird the card's name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_OTHER_FILE_CATEGORY = phrase('The plate letters this bird {name} and no scientific name. What ties it to this card\'s bird is one category: the page that Wikimedia Commons, which volunteers write, has for a picture of this same leaf of the book is filed under this card\'s scientific name. Nothing in print that was read gives the bird this card\'s name.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -686,6 +698,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'drawer-not-lettered': return { text: NOTE_DRAWER_NOT_LETTERED, place: '{did}', fill: note.did }
     case 'name-tie-inferred': return { text: NOTE_NAME_TIE_INFERRED, place: '{name}', fill: note.name }
     case 'initials-not-read': return { text: NOTE_INITIALS_NOT_READ, place: '{where}', fill: note.where }
+    case 'name-tie-other-file-category': return { text: NOTE_NAME_TIE_OTHER_FILE_CATEGORY, place: '{name}', fill: note.name }
     default: return null
   }
 }

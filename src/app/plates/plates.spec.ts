@@ -37,6 +37,7 @@ import {
   NOTE_DRAWER_NOT_LETTERED, NOTE_DRAWER_NOT_LETTERED_COLOURED,
   NOTE_NAME_TIE_INFERRED, NOTE_NAME_TIE_INFERRED_ALSO,
   NOTE_INITIALS_NOT_READ,
+  NOTE_NAME_TIE_OTHER_FILE_CATEGORY,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1389,6 +1390,33 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a name that one category of the page of another file of the same leaf ties (answered on 15 December 2026).
+      describe('a name that one category of the page of another file of the same leaf ties', () => {
+        const noteOfIt: PlateNote = { kind: 'name-tie-other-file-category', name: 'Cinereous Lark of Falklands Islands' }
+        const told = 'The plate letters this bird Cinereous Lark of Falklands Islands and no scientific name. '
+          + 'What ties it to this card\'s bird is one category: the page that Wikimedia Commons, which volunteers write, '
+          + 'has for a picture of this same leaf of the book is filed under this card\'s scientific name. '
+          + 'Nothing in print that was read gives the bird this card\'s name.'
+
+        it('gives the lettered name, and says that one category of a page ties it and nothing in print', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_OTHER_FILE_CATEGORY.match(/\{\w+\}/g)).toEqual(['{name}'])
+          // It does not say that the plate's own page files it, or that a book gives the name.
+          expect(told).not.toMatch(/page of this plate|its own book/)
+        })
+
+        it('puts the name where a language\'s own sentence has its place', () => {
+          const german = 'Die Tafel nennt {name}; nur eine Kategorie verbindet ihn mit dem Vogel.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_OTHER_FILE_CATEGORY ? german : words))
+            .toEqual(['Die Tafel nennt Cinereous Lark of Falklands Islands; nur eine Kategorie verbindet ihn mit dem Vogel.'])
+        })
+
+        it('is the English sentence where a translation has lost the place', () => {
+          const lost = (words: string) => words === NOTE_NAME_TIE_OTHER_FILE_CATEGORY ? 'Nur eine Kategorie.' : words
+          expect(groundFacts(noted(noteOfIt), lost)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1593,7 +1621,8 @@ describe('historical plates', () => {
           'maker-years-by-name',
           'drawer-not-lettered',
           'name-tie-inferred',
-          'initials-not-read']
+          'initials-not-read',
+          'name-tie-other-file-category']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -443,7 +443,9 @@ def main():
     # filed under, whole: the file's own page, or the page of a category, which lists its own categories at its foot.
     for key, record in records.items():
         for note in record.get('notes') or []:
-            if not isinstance(note, dict) or note.get('kind') != 'name-tie-page-name':
+            # (and the one category that a note on a name tied by the page of another file of the same leaf quotes from
+            # that page, "name-tie-other-file-category", answered on 15 December 2026)
+            if not isinstance(note, dict) or note.get('kind') not in ('name-tie-page-name', 'name-tie-other-file-category'):
                 continue
             for entry in note.get('quotes') or []:
                 if not isinstance(entry, dict) or entry.get('field') != 'category':
@@ -454,7 +456,11 @@ def main():
                     continue    # the missing file, or the page that is no row of the table, is named elsewhere
                 filed += 1
                 under = categories(path.read_bytes())
-                if entry.get('words') not in under:
+                if entry.get('words') not in under and note['kind'] == 'name-tie-other-file-category':
+                    problems.append(f'{key} notes (name-tie-other-file-category): {entry.get("words")!r} is no category the fetched page is filed '
+                                    f'under ({"; ".join(under) or "it names none"}): the note says that one category of the page of another file ties '
+                                    f'the plate to the card\'s bird, and quotes the category as that page names it ({address})')
+                elif entry.get('words') not in under:
                     problems.append(f'{key} notes (name-tie-page-name): {entry.get("words")!r} is no category the fetched page is filed under '
                                     f'({"; ".join(under) or "it names none"}): the note says that categories tie the name the file\'s page gives to '
                                     f'the card\'s bird, and quotes each category as its page names it ({address})')
@@ -514,6 +520,29 @@ def main():
                 elif not any(squash(str(entry.get('words', ''))) == squash(value) for value in values):
                     problems.append(f'{key} notes (name-tie-book-other-file): the field {entry["field"]!r} of the fetched page holds '
                                     f'{"; ".join(values)!r} and not {entry.get("words")!r}: the note quotes each field of the other file\'s page as it stands ({entry["in"]})')
+
+    # A note on a name that one category of the page of another file of the same leaf ties
+    # ("name-tie-other-file-category", answered on 15 December 2026) quotes that page's Source, which says what the
+    # file is a picture of: it is a row of the table of information on the fetched page, and the quoted words stand in
+    # that field's value. The page's category is held above, with the other quoted categories.
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-other-file-category':
+                continue
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict) or 'in' not in entry or entry.get('field') in (None, 'category'):
+                    continue
+                path = by_address.get(entry['in'])
+                if path is None:
+                    continue    # the missing file, or the page that is no row of the table, is named elsewhere
+                of_fields += 1
+                values = [value for name, value in info_fields(path.read_bytes()) if name == entry['field']]
+                if not values:
+                    problems.append(f'{key} notes (name-tie-other-file-category): the table of information on the fetched page has no field '
+                                    f'{entry["field"]!r}: the note quotes the field in which the page of the other file says what it is a picture of ({entry["in"]})')
+                elif not any(squash(str(entry.get('words', ''))) in squash(value) for value in values):
+                    problems.append(f'{key} notes (name-tie-other-file-category): the field {entry["field"]!r} of the fetched page holds '
+                                    f'{"; ".join(values)!r}, in which {entry.get("words")!r} does not stand: the note quotes words of that field as they stand ({entry["in"]})')
 
     # A note on a maker whom the print letters and the credit does not name ("maker-lettered-not-named", answered on
     # 14 December 2026) says that no fetched page names that one. The plate's own fetched page is read for the name:
