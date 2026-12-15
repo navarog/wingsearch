@@ -1867,6 +1867,319 @@ MEASURES += (
 )
 
 
+# ---- a line of the page's own that rests on a value of the game card ----
+# The build lets a line of a page name a value of the card among its grounds (page/sections.py: a spec's line says
+# "on": ["card:nest"]). The line is a sentence in the page's own words, read by a second reader like every other; its
+# row of the record is of the kind `say` on the source `card`, the line's box holds the card's block, and the sources
+# at the page's end have the card's line. No page of the repository need have such a line: one is made here, in
+# memory, of a page that shows the card's own word. The line's words are this test's own and say nothing of a bird.
+# The card's block is written by the generator itself: its own writer of a box (page/sections.py, passage_html), run
+# on a stand-in that holds a card and nothing else. The row has, where the generator writes fixed words, the words of
+# the page's own row of the card's own word, which the generator wrote; the tile and the box around the block are
+# written as the generator writes those of every line. Where the line rests on a sentence of Wikipedia's as well, the
+# sentence is one the page already rests on, with its row and its block as the page has them.
+
+A_LINE_ON_THE_CARD = 'Made up for this test: this line of the page’s own names the game card among its grounds.'
+ON_THE_CARD = 'cardline'
+THE_CARDS_COLUMN = {'nest': 'Nest type', 'common': 'Common name', 'points': 'Victory points'}      # the site's card data, by the build's name of a value
+THE_CARD_AMONG_THE_SOURCES = r'<li><span data-label>[^<]*</span> <span data-source="card">Read from ([^<]*)\.</span></li>'
+# The names by which the check knows the generator's words for the card. A check that has none of them knows no line of
+# the page's own on the card, and the measures below say so.
+THE_CHECKS_WORDS_FOR_THE_CARD = ('CARD_VALUES', 'CARD_PASSAGE', 'CARD_BOOK', 'CARD_BLOCK', 'CARD_AMONG_THE_SOURCES')
+A_BOX = (r'<div popover id="%s" class="pop" aria-label="[^"]*"><button type="button" class="shut" popovertarget="%s" popovertargetaction="hide" data-label>Close</button>'
+         r'(.*)</div>')
+_ON_THE_CARD = {}
+
+
+def a_stand_in(card):
+    """A bird of the build's that holds a card and nothing else: what the generator's writer of a box needs for the
+    card's block, and its writers of a fixed word and of a marked text (page/sections.py: passage_html, L, T)."""
+    sections = check.build().sections
+    bird = sections.SBird.__new__(sections.SBird)
+    bird.name, bird.data, bird.relabel, bird.labels, bird.texts = 'made up for this test', {'card': card}, {}, set(), []
+    return bird
+
+
+def the_generators_block(key, value, read_from):
+    """The card's block in the box of a line that rests on a value of the card, as the generator writes it."""
+    return a_stand_in({key: value, 'from': read_from}).passage_html('card:' + key)
+
+
+def boxes_of(d):
+    """{id: the box} of the file the site is given."""
+    return {re.match(r'<div popover id="([^"]+)"', b).group(1): b for b in re.split(r'(?=<div popover id=")', d['boxes']) if b}
+
+
+def a_page_with_a_line_on_the_card(key='nest', beside_wikipedia=False):
+    """(slug, the changed files, what it was made with) of a page with a line of its own that rests on a value of the
+    card, made in memory as said above: on the card alone, or, after a sentence of Wikipedia's that the page already
+    rests on, on that sentence and the card. What it was made with: the line's name in the record, its entry, the
+    card's value, the passage, where the card's values were read, the card's block and the line's box."""
+    if (key, beside_wikipedia) in _ON_THE_CARD:
+        slug, changed, made = _ON_THE_CARD[(key, beside_wikipedia)]
+        return slug, dict(changed), dict(made)
+    E, entry, fact, shown = html.escape, 'card:' + key, ON_THE_CARD, A_LINE_ON_THE_CARD
+    for slug in BIRDS:
+        card, d = CARDS.get(NAME[slug]), doc(slug)
+        f_head, f_rows = rows(facts(slug))
+        own = [r for r in f_rows if r['source_kind'] == 'card']
+        sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+        among = re.findall(THE_CARD_AMONG_THE_SOURCES, sources.group(0)) if sources else []
+        # a page that shows the card's own word once, and names the card among its sources: the generator wrote both
+        if (card is None or card.get(THE_CARDS_COLUMN[key]) is None or len(own) != 1 or own[0]['kind'] != 'card' or len(among) != 1
+                or not own[0]['book'].endswith(html.unescape(among[0])) or any(r['fact'] == fact for r in f_rows)):
+            continue
+        boxes, beside, its_block = boxes_of(d), None, ''
+        if beside_wikipedia:
+            for r in f_rows:        # a line that rests on one sentence of Wikipedia's, whose box holds that sentence's block and nothing else
+                box = re.fullmatch(A_BOX % ((re.escape('p-%s-%s' % (slug, r['fact'])),) * 2), boxes.get('p-%s-%s' % (slug, r['fact']), ''), re.S)
+                if (WIKIPEDIA_LINE(r) and sum(1 for x in f_rows if x['fact'] == r['fact']) == 1 and box
+                        and box.group(1).count(' data-of="') == 1 and ' data-source="wikipedia" data-of="%s"' % E(r['entry']) in box.group(1)):
+                    beside, its_block = r, box.group(1)
+                    break
+            if beside is None:
+                continue
+        part_of_it = (beside or own[0])['part']
+        section = re.search(A_STANDING_SECTION % part_of_it, d['part'], re.S)
+        if section and d['part'].count(section.group(0)) == 1:
+            break
+    else:
+        raise CannotPlant('no page shows the card’s own word once and names the card among its sources%s, to give a line that rests on the card'
+                          % (', and has a line that rests on one sentence of Wikipedia’s' if beside_wikipedia else ''))
+    value, read_from = card[THE_CARDS_COLUMN[key]], html.unescape(among[0])
+    block = the_generators_block(key, value, read_from)
+    passage = html.unescape(re.search(r' data-passage="%s">([^<]*)<' % re.escape(E(entry)), block).group(1))
+    box_id, name = 'p-%s-%s' % (slug, fact), E(check.name_of_an_i(shown))
+    tile = ('<div class="sx-tile sx-l"><p class="sx-line"><span class="st" data-fact="%s">%s</span><span class="tie"> <button type="button" class="i" '
+            'popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>i</span></button></span></p></div>' % (fact, E(shown), box_id, name))
+    box = ('<div popover id="%s" class="pop" aria-label="%s"><button type="button" class="shut" popovertarget="%s" popovertargetaction="hide" data-label>Close</button>'
+           '%s%s</div>' % (box_id, name, box_id, its_block, block))
+    d['part'] = d['part'].replace(section.group(0), section.group(0)[:-len('</section>')] + tile + '</section>', 1)
+    d['boxes'] += box
+    d['labels'] = pieces.fixed_words(REPO.approved_words(), d['part'], d['boxes'])
+    read = 'true (round %s)' % A_ROUND_OF_THIS_TEST
+    on_the_card = dict(dict.fromkeys(f_head, ''), bird=NAME[slug], page='sections/%s.html' % slug, section=(beside or own[0])['section'], fact=fact, kind='say',
+                       shown=shown, passage_no='1 of 1', entry=entry, passage=passage, book=own[0]['book'], note=own[0]['note'], part=part_of_it,
+                       source_kind='card', second_reader=read)
+    lines = [on_the_card] if beside is None else [dict(beside, fact=fact, shown=shown, passage_no='1 of 2', second_reader=read), dict(on_the_card, passage_no='2 of 2')]
+    t_head, t_rows = rows(texts(slug))
+    for mark, of, text in (('data-passage', entry, passage), ('data-source', 'card', 'From %s.' % read_from)):
+        if not any((r['mark'], r['key'], r['text']) == (mark, of, text) for r in t_rows):
+            t_rows.append(dict(zip(t_head, ('sections/%s.html' % slug, mark, of, text, 'made up for this test'))))
+    changed = {app(slug): as_file(d), facts(slug): as_tsv(f_head, f_rows + lines), texts(slug): as_tsv(t_head, t_rows)}
+    changed.update(with_a_reading(slug, {'bird': NAME[slug], 'fact': fact, 'kind': 'say', 'round': A_ROUND_OF_THIS_TEST, 'verdict': 'true', 'line': shown,
+                                         'key_sha256': '0' * 64, 'note': 'made up for this test'}))
+    made = {'fact': fact, 'entry': entry, 'key': key, 'value': value, 'passage': passage, 'read from': read_from, 'block': block, 'box': box}
+    _ON_THE_CARD[(key, beside_wikipedia)] = (slug, changed, made)
+    return a_page_with_a_line_on_the_card(key, beside_wikipedia)
+
+
+def with_a_text(slug, changed, mark, key, text):
+    """The files of a page changed in memory, with one more line among the record's texts."""
+    head, lines = lines_in(changed, texts(slug))
+    return dict(changed, **{texts(slug): as_tsv(head, lines + [dict(zip(head, ('sections/%s.html' % slug, mark, key, text, 'made up for this test')))])})
+
+
+def the_line_on_the_card(words):
+    """How a finding names the made-up line: by its name in the record, by what it rests on, and by what is wrong."""
+    return 'the line %s: %s' % (ON_THE_CARD, words)
+
+
+def f_cards_line_value_changed_in_the_record_and_the_box():
+    """Another value than the card data has, in the record's passage, in the line's box and in the record's text of the
+    box alike: the three agree with each other, and not with the site's card data."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    other = 'platform' if str(made['value']) != 'platform' else 'bowl'
+    block = the_generators_block(made['key'], other, made['read from'])
+    passage = html.unescape(re.search(r' data-passage="[^"]*">([^<]*)<', block).group(1))
+    changed = on_the_made_page(slug, changed, made['box'], made['box'].replace(made['block'], block), key='boxes')
+    changed = in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(passage=passage))
+    return slug, with_a_text(slug, changed, 'data-passage', made['entry'], passage), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and the record’s passage is not what the build writes for that value' % made['entry'])
+
+
+def f_cards_line_rests_on_a_value_the_check_does_not_read():
+    """The line rests on another value of the card, one the build's card data may hold and the check does not read in
+    the site's: in the record's entry and passage, in the line's box and in the record's text of the box alike."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    key = 'points'
+    value = CARDS[NAME[slug]].get(THE_CARDS_COLUMN[key])
+    if value is None:
+        raise CannotPlant('the card of %s has no “%s”' % (slug, THE_CARDS_COLUMN[key]))
+    block = the_generators_block(key, value, made['read from'])
+    passage = html.unescape(re.search(r' data-passage="[^"]*">([^<]*)<', block).group(1))
+    changed = on_the_made_page(slug, changed, made['box'], made['box'].replace(made['block'], block), key='boxes')
+    changed = in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(entry='card:' + key, passage=passage))
+    return slug, with_a_text(slug, changed, 'data-passage', 'card:' + key, passage), \
+        the_line_on_the_card('a line of the page’s own rests on “card:%s”, which is no value of the card that this check reads' % key)
+
+
+def f_cards_line_without_the_cards_block():
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, on_the_made_page(slug, changed, made['box'], made['box'].replace(made['block'], ''), key='boxes'), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and its box does not hold the game card’s block' % made['entry'])
+
+
+def f_cards_line_without_the_card_among_the_sources():
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    line = re.search(THE_CARD_AMONG_THE_SOURCES, json.loads(changed[app(slug)])['part'])
+    return slug, on_the_made_page(slug, changed, line.group(0), ''), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and the sources at the page’s end do not have the game card’s line' % made['entry'])
+
+
+def f_cards_line_of_another_kind():
+    """A row on the card that is neither the card's own word nor a line of the page's own: a book's figure, by its kind."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(kind='number')), \
+        the_line_on_the_card('a row of the kind “number” rests on the game card (%s)' % made['entry'])
+
+
+def f_cards_line_said_to_be_a_books():
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(book='A History of Birds Made Up For This Test, volume 1')), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and its row of the record is not the game card’s alone' % made['entry'])
+
+
+def f_cards_line_with_a_licence_and_an_address():
+    """The row keeps what a row of Wikipedia's keeps, a licence and an address, beside the card's `book`."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(licence='CC BY-SA 4.0', scan='https://en.wikipedia.org/w/index.php?title=Bird&oldid=1')), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and its row of the record is not the game card’s alone' % made['entry'])
+
+
+def f_cards_line_that_no_second_reader_read():
+    """The line is the page's own, whatever it rests on: without a reading of its present words it is named as every
+    line of the page's own is, by the readings."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    files = {}
+    for rel in changed:
+        if rel == check.READINGS or rel.startswith(check.READINGS_FOLDER + '/'):
+            data = json.loads(changed[rel])
+            data['readings'] = [x for x in data['readings'] if not (x['bird'] == NAME[slug] and x['fact'] == ON_THE_CARD)]
+            files[rel] = as_file(data)
+    if not files:
+        raise CannotPlant('the made-up page has no reading of its line')
+    return slug, dict(changed, **files), 'the line %s has no reading of round %s on the words it has today' % (ON_THE_CARD, A_ROUND_OF_THIS_TEST)
+
+
+CARDS_LINE_FAULTS = (
+    ('the card, a line of the page’s own: another value than the card data has, in the record’s passage and in the line’s box alike', ('source',),
+     f_cards_line_value_changed_in_the_record_and_the_box),
+    ('the card, a line of the page’s own: it rests on a value of the card that the check does not read (card:points), in the record and in the box alike', ('source',),
+     f_cards_line_rests_on_a_value_the_check_does_not_read),
+    ('the card, a line of the page’s own: the card’s block taken out of the line’s box', ('source',), f_cards_line_without_the_cards_block),
+    ('the card, a line of the page’s own: the card’s line taken out of the sources at the page’s end', ('source',), f_cards_line_without_the_card_among_the_sources),
+    ('the card, a line of the page’s own: its row of the record given another kind (a book’s figure)', ('source',), f_cards_line_of_another_kind),
+    ('the card, a line of the page’s own: its row of the record names a book where it names the card', ('source',), f_cards_line_said_to_be_a_books),
+    ('the card, a line of the page’s own: its row of the record keeps a licence and an address', ('source',), f_cards_line_with_a_licence_and_an_address),
+)
+FAULTS += CARDS_LINE_FAULTS + (
+    ('the card, a line of the page’s own: no second reader read it on the words it has today', ('reading',), f_cards_line_that_no_second_reader_read),
+)
+
+
+def a_line_on_the_card_is_taken(key='nest', beside_wikipedia=False):
+    """The other side of the faults above: a page with a line of its own that rests on a value of the card, with the
+    line's row, its box, the card's line among the sources and a reading, is named for nothing but its hashes."""
+    def taken():
+        slug, changed, _ = a_page_with_a_line_on_the_card(key, beside_wikipedia)
+        return not beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
+    return taken
+
+
+def the_cards_block_is_read_by_the_generators_own_lines():
+    """The words by which the check knows a line that rests on the card are the generator's. The card's block in a box
+    is what the generator's own writer of a box makes of a card (run here on a stand-in, for a value with a sign that
+    is escaped in markup); the card's line among the sources is what its writers of a fixed word and of a marked text
+    make of the line of the generator that writes it; and the record's passage and the beginning of its `book` are
+    what the generator's line of the record has, as Python reads the file."""
+    import ast
+    if not all(hasattr(check, name) for name in THE_CHECKS_WORDS_FOR_THE_CARD):
+        return False
+    E, sections = html.escape, check.build().sections
+    key, value, read_from = 'nest', 'a nest & “made up”', 'a place <made up> for this test'
+    block = check.CARD_BLOCK % (E('card:' + key), E(check.CARD_PASSAGE % (key, value)), E('card:' + key), E(read_from))
+    tree = ast.parse(REPO.text('%s/page/sections.py' % pieces.BUILD))
+    # the generator's line among the sources: '<li>%s %s</li>' % (self.L(CARD_LINE), self.T('data-source', 'card', 'Read from %s.' % …, …))
+    among = [n for n in ast.walk(tree) if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Mod) and isinstance(n.right, ast.Tuple)
+             and [ast.unparse(e) for e in n.right.elts[:1]] == ['self.L(CARD_LINE)']]
+    if len(among) != 1 or not isinstance(among[0].left, ast.Constant) or len(among[0].right.elts) != 2 or not isinstance(among[0].right.elts[1], ast.Call):
+        return False
+    its_text = among[0].right.elts[1]
+    if ast.unparse(its_text.func) != 'self.T' or [ast.unparse(a) for a in its_text.args[:2]] != ["'data-source'", "'card'"] or its_text.keywords:
+        return False
+    read = its_text.args[2]
+    if not (isinstance(read, ast.BinOp) and isinstance(read.op, ast.Mod) and isinstance(read.left, ast.Constant) and ast.unparse(read.right) == "self.data['card']['from']"):
+        return False
+    stand_in = a_stand_in({key: value, 'from': read_from})
+    line = among[0].left.value % (stand_in.L(sections.CARD_LINE), stand_in.T('data-source', 'card', read.left.value % read_from, ''))
+    # the generator's line of the record for a row on the card: row.update(passage=…, book=…, source_kind='card', note=…)
+    rows_ = [{k.arg: ast.unparse(k.value) for k in n.keywords} for n in ast.walk(tree)
+             if isinstance(n, ast.Call) and ast.unparse(n.func) == 'row.update' and any(k.arg == 'source_kind' and ast.unparse(k.value) == "'card'" for k in n.keywords)]
+    return (the_generators_block(key, value, read_from) == block and line == check.CARD_AMONG_THE_SOURCES % (E(sections.CARD_LINE), E(read_from))
+            and len(rows_) == 1 and rows_[0].get('passage') == repr(check.CARD_PASSAGE) + " % (e['key'], e['value'])"
+            and rows_[0].get('book') == repr(check.CARD_BOOK) + " + bird.data['card']['from']")
+
+
+def the_cards_block_stands_on_the_pages_as_the_check_knows_it():
+    """On the repository's own pages: every row of the record on the card has the passage that the check makes of the
+    site's card data; the box of its statement holds the card's block as the check knows it, and the sources at the
+    page's end the card's line. (Every such row is the card's own word, whose box the same line of the generator
+    writes; a page with a line of its own on the card is held to the same by the check itself.)"""
+    if not all(hasattr(check, name) for name in THE_CHECKS_WORDS_FOR_THE_CARD):
+        return False
+    E, checked = html.escape, 0
+    line = check.build().sections.CARD_LINE
+    for slug in BIRDS:
+        own = [r for r in rows(facts(slug))[1] if r['source_kind'] == 'card']
+        if not own:
+            continue
+        d = doc(slug)
+        boxes = boxes_of(d)
+        sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+        for r in own:
+            column = check.CARD_VALUES.get(r['entry'])
+            if column is None or NAME[slug] not in CARDS or not r['book'].startswith(check.CARD_BOOK):
+                return False
+            passage, read_from = check.CARD_PASSAGE % (r['entry'][len('card:'):], CARDS[NAME[slug]][column]), r['book'][len(check.CARD_BOOK):]
+            if (r['passage'] != passage or check.CARD_BLOCK % (E(r['entry']), E(passage), E(r['entry']), E(read_from)) not in boxes.get('p-%s-%s' % (slug, r['fact']), '')
+                    or not sources or check.CARD_AMONG_THE_SOURCES % (E(line), E(read_from)) not in sources.group(0)):
+                return False
+            checked += 1
+    return checked > 0
+
+
+def no_finding_prints_the_line_on_the_card():
+    """What the check says of a line of the page's own that rests on the card names what it rests on and never prints
+    the line: of each fault above the rule is asked as it can be asked of any row, with the page's boxes, its sources
+    and the bird's card (Check.cards_line), and what it says holds none of the line's words."""
+    checker = check.Check(REPO)
+    if not hasattr(checker, 'cards_line'):
+        return False
+    for _, _, plant in CARDS_LINE_FAULTS:
+        slug, changed, _ = plant()
+        d = json.loads(changed[app(slug)])
+        sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+        said = [words for r in lines_in(changed, facts(slug))[1] if r['fact'] == ON_THE_CARD and r['source_kind'] == 'card'
+                for words in checker.cards_line(r, boxes_of(d), sources.group(0) if sources else '', CARDS.get(NAME[slug]))]
+        if not said or any(piece in words for words in said for piece in (A_LINE_ON_THE_CARD, A_LINE_ON_THE_CARD[:30], A_LINE_ON_THE_CARD[-30:])):
+            return False
+    return True
+
+
+MEASURES += (
+    ('a page with a line of its own that rests on the game card alone (card:nest), with the line’s row of the record, its box, the card’s line among '
+     'the sources and a reading, is named for nothing but its hashes', a_line_on_the_card_is_taken()),
+    ('so is a page with a line of its own that rests on the card’s name (card:common) and, before it, on a sentence of Wikipedia’s that the page already rests on',
+     a_line_on_the_card_is_taken('common', beside_wikipedia=True)),
+    ('the check knows the card’s block in a box and the card’s line among the sources by what the generator’s own writers make of them, and the record’s '
+     'passage and `book` by the generator’s line of the record', the_cards_block_is_read_by_the_generators_own_lines),
+    ('on the repository’s own pages every row on the card has the passage the check makes of the site’s card data, its box the card’s block and the '
+     'sources the card’s line, as the check knows them', the_cards_block_stands_on_the_pages_as_the_check_knows_it),
+    ('what the check says of a line of the page’s own that rests on the card names the line and prints none of its words', no_finding_prints_the_line_on_the_card),
+)
+
+
 # ---- an address that carries its own content, and the same letters as a plain word ----
 # “data:” begins an address that carries its own content, and “data” before a colon is also a plain word of a sentence
 # (a book's “the following data: …”). The check looks for it where a browser can take it for an address: in the value

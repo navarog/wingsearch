@@ -111,6 +111,22 @@ NAMED_BY_ITS_FIRST = 7
 AN_ITEM_AS_IT_STOOD = r'https://www\.wikidata\.org/w/index\.php\?title=(Q\d+)&amp;oldid=\d+'
 A_DAY = r'\d{1,2} [A-Z][a-z]+ \d{4}'
 
+# A line of the page's own that rests on a value of the game card (its row of the record is of the kind `say`, on the
+# source `card`). The values of the card that such a line may rest on, each with the column of the site's card data that
+# holds it: the two that this check can read there, and no other.
+CARD_VALUES = {'card:nest': 'Nest type', 'card:common': 'Common name'}
+# What the build's generator writes for a value of the card (page/sections.py): the passage of the record and of the
+# line's box (the value's key, which is the entry without “card:”, and the value); how the record's `book` begins, and
+# what follows it there, which is where the card's values were read; the card's block in the box of a line that rests on
+# it (the entry, the passage, the entry, where the values were read); and the card's line among the page's sources (the
+# build's fixed words for it, sections.CARD_LINE, and where the values were read). test_check.py holds each to the
+# generator's own lines, and the two last to the pages of the repository.
+CARD_PASSAGE = 'The card prints: %s: %s.'
+CARD_BOOK = 'The game card, from '
+CARD_BLOCK = ('<p class="kicker" data-label>The game card</p><p class="looked" data-passage="%s">%s</p>'
+              '<p class="src"><span data-source="card" data-of="%s">From %s.</span></p>')
+CARD_AMONG_THE_SOURCES = '<li><span data-label>%s</span> <span data-source="card">Read from %s.</span></li>'
+
 # The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
 # framework's own cleaner, so this list is the gate: anything else stops the check.
 TAGS = {'a', 'b', 'blockquote', 'button', 'circle', 'div', 'figcaption', 'figure', 'footer', 'g', 'h2', 'i', 'img', 'li', 'main',
@@ -442,6 +458,56 @@ class Check:
             return fixed
         return str(value)
 
+    def cards_line(self, row, the_boxes, sources_part, card):
+        """What is wrong with a row of the record that rests on the game card and is not the card's own word: a list of
+        sentences, empty where nothing is. Asked of one row, with the page's boxes ({id: the box}), its part of the
+        sources and the bird's card as the site's data has it, so that it can be asked of a page that is not in the
+        repository.
+
+        Such a row is a line of the page's own (the kind `say`): a sentence in the page's words that names a value of
+        the card among its grounds. Nothing is asked of the line's words here: that they say no more than their grounds
+        is a second reader's to say, and the readings hold every line of the page's own to a reading on the words it
+        has today, this one among them. What is held is the ground:
+
+          the value    the row's entry is a value of the card that this check reads in the site's card data
+                       (CARD_VALUES), and the row's passage is what the build writes for that value as the card data has
+                       it today. A card whose value changed since the line was read is named: the line then rests on a
+                       word the card no longer prints;
+          the row      it is the card's and nothing else's: its `book` begins as the build writes it for the card, and it
+                       keeps no licence, no address and no revision;
+          the page     the line's own box holds the card's block as the build writes it, with the entry, the passage and
+                       where the card's values were read, and the sources at the page's end have the card's line.
+
+        A row on another value of the card, and a row on the card of another kind than `say`, is refused by name. What
+        else the line rests on (a sentence of Wikipedia's beside the card) has rows of its own, held by their kinds'
+        rules. No finding prints the line's words."""
+        E, entry = html.escape, row['entry']
+        if row['kind'] != 'say':
+            return ['a row of the kind “%s” rests on the game card (%s); on the card rest the card’s own word (the kind “card”) and a line of the '
+                    'page’s own (the kind “say”), and nothing else' % (row['kind'], entry)]
+        if entry not in CARD_VALUES:
+            return ['a line of the page’s own rests on “%s”, which is no value of the card that this check reads in the site’s card data (it reads %s)'
+                    % (entry, ', '.join(sorted(CARD_VALUES)))]
+        value = None if card is None else card.get(CARD_VALUES[entry])
+        if value is None:
+            return ['a line of the page’s own rests on “%s”, and the site’s card data has no “%s” for this bird' % (entry, CARD_VALUES[entry])]
+        said, rests = [], 'a line of the page’s own rests on “%s”, and ' % entry
+        passage = CARD_PASSAGE % (entry[len('card:'):], value)
+        if row['passage'] != passage:
+            said.append(rests + 'the record’s passage is not what the build writes for that value as the site’s card data has it today (“%s”: “%s”)'
+                        % (CARD_VALUES[entry], value))
+        if not row['book'].startswith(CARD_BOOK) or row['licence'] or row['scan'] or row['source_revision']:
+            return said + [rests + 'its row of the record is not the game card’s alone: a `book` that begins “%s”, and no licence, address or revision'
+                           % CARD_BOOK.strip()]
+        read_from = row['book'][len(CARD_BOOK):]
+        slug = row['page'][len('sections/'):-len('.html')]
+        if CARD_BLOCK % (E(entry), E(passage), E(entry), E(read_from)) not in the_boxes.get('p-%s-%s' % (slug, row['fact']), ''):
+            said.append(rests + 'its box does not hold the game card’s block as the build writes it: the entry, what the site’s card data has today (“%s”) '
+                        'and where the card’s values were read' % value)
+        if CARD_AMONG_THE_SOURCES % (E(self.sections.CARD_LINE), E(read_from)) not in sources_part:
+            said.append(rests + 'the sources at the page’s end do not have the game card’s line, with where the card’s values were read')
+        return said
+
     def readings(self):
         repo, out = self.repo, []
         for rel in [READINGS] + [r for r in repo.files(READINGS_FOLDER) if r.endswith('.json')]:
@@ -616,13 +682,18 @@ class Check:
                     wrong('source', '%s: a value of Wikidata’s without its revision or its licence' % who)
                 elif html.escape(r['scan']) not in sources_part:
                     wrong('source', '%s: the sources at the end do not link the revision of Wikidata’s item' % who)
-            elif kind == 'card':
+            elif kind == 'card' and r['kind'] == 'card':
+                # the card's own word: what the page shows is what the card prints
                 card = cards.get(name)
                 value = {'card:nest': (card or {}).get('Nest type')}.get(r['entry'])
                 printed = None if card is None or value is None else self.printed(card, r['entry'], value)
                 if printed is None or printed.lower() != r['shown'].lower():
                     wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”%s' % (
                         who, r['shown'], value, '' if printed in (None, str(value)) else ', and of such a card a page says “%s”' % printed))
+            elif kind == 'card':
+                # a line of the page's own that rests on a value of the card, and every other row on the card
+                for words in self.cards_line(r, the_boxes, sources_part, cards.get(name)):
+                    wrong('source', '%s: %s' % (who, words))
             elif kind == 'dataset':
                 # A fact of two cells has two lines, and its statement is looked at once: at the first of its lines that
                 # is of this kind, wherever that line stands among the statement's lines. Looked at only where the
