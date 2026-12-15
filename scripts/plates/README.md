@@ -3360,9 +3360,10 @@ page lists one version of the file and no sentence of it says that the picture w
 
 `quotes` are of the plate's own page. The row that names the software is always among them. Beside
 it the note may quote rows that give a time ("Date and time of data generation", "Date and time of
-digitizing", "File change date and time") and a row of keywords ("Keywords", "Other Keywords"),
+digitizing", "File change date and time") and the row of keywords ("Keywords"),
 each once, and no other row; and one quote of the file history, the comment of the file's one
-version. The credit's sentence gives the quoted rows, each by its name and its value in the page's
+version. The row of keywords is a list on the page: the note quotes one keyword of it, and
+`check-fetched.py` finds that keyword as one whole item of the list. The credit's sentence gives the quoted rows, each by its name and its value in the page's
 own words, in the note's order, and says that the page says nothing of a change to the picture.
 **It says no more: not that the picture was changed, and not that it was not; not what the program
 was used for, not what a keyword says was done, and nothing of a look at the picture.** A note that

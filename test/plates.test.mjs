@@ -6358,11 +6358,11 @@ test('a note says what the embedded data of a file name, a program among it, whe
         assert.deepEqual(alone.written.credits[MADE_UP_ID].notes, [{ kind: KIND, rows: SOFTWARE }])
         // With a keyword and with the time of the data's making: each row in the note's order, in its own words.
         const more = await tried(withNote(KIND, note => {
-            note.quotes.splice(1, 0, { field: 'embedded data', row: 'Other Keywords', words: 'retouch' }, { field: 'embedded data', row: 'Date and time of data generation', words: '13:48, 23 November 2022' })
+            note.quotes.splice(1, 0, { field: 'embedded data', row: 'Keywords', words: 'retouch' }, { field: 'embedded data', row: 'Date and time of data generation', words: '13:48, 23 November 2022' })
         }))
         assert.equal(more.code, 0, more.stderr)
         assert.deepEqual(more.written.credits[MADE_UP_ID].notes,
-            [{ kind: KIND, rows: `${SOFTWARE}; Other Keywords: retouch; Date and time of data generation: 13:48, 23 November 2022; ${CHANGED}` }])
+            [{ kind: KIND, rows: `${SOFTWARE}; Keywords: retouch; Date and time of data generation: 13:48, 23 November 2022; ${CHANGED}` }])
         // It stands beside the note on a year that the page gives with the day and the hour of the file's own data.
         const withTheYear = await tried(plate => { withNote('year-with-file-time')(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) })
         assert.equal(withTheYear.code, 0, withTheYear.stderr)
@@ -6374,7 +6374,7 @@ test('a note says what the embedded data of a file name, a program among it, whe
             ['quoted rows that name no software', withNote(KIND, note => { note.quotes.shift() }),
                 /"notes" \(file-data-software\): no quoted row names software \("row": "Software used"\): the note is for a file whose embedded data name a program, and quotes that row/],
             ['a row that is neither the software\'s, a time\'s nor a keyword\'s', withNote(KIND, note => { note.quotes.push({ field: 'embedded data', row: 'Orientation', words: 'Normal' }) }),
-                /"notes" \(file-data-software\): "row" is 'Orientation': beside the row that names the software the note quotes rows that give a time \(Date and time of data generation, Date and time of digitizing, File change date and time\) and keywords \(Keywords, Other Keywords\), and no other row/],
+                /"notes" \(file-data-software\): "row" is 'Orientation': beside the row that names the software the note quotes rows that give a time \(Date and time of data generation, Date and time of digitizing, File change date and time\) and keywords \(Keywords\), and no other row/],
             ['a row quoted twice', withNote(KIND, note => { note.quotes.push(structuredClone(note.quotes[0])) }),
                 /"notes" \(file-data-software\): a row of the file's embedded data is quoted twice: each row once/],
             ['a row quoted from the page of another file', withNote(KIND, note => { note.quotes[0] = { in: MADE_UP_OTHER_FILE, row: 'Software used', words: 'A Photo Editor 10.0' } }), rowsAlone],
@@ -8246,11 +8246,15 @@ test('a record that says nothing of a second version of its file is refused when
         // A record with the note for a file whose embedded data name a program while its page says nothing of a change
         // ("file-data-software") is held to that page: the file history lists one version, the page has no field "Other
         // versions", every quoted row is a row of the table, and the comment the note quotes of the file's one version
-        // stands in the file history's entry.
+        // stands in the file history's entry. The row "Keywords" holds a list on such a page, and the keyword that the
+        // note quotes is one whole item of it.
         const SOFT = ['Software used', 'A Photo Editor 10.0']
         const software = (...more) => [{ kind: 'file-data-software', quotes: [{ field: 'embedded data', row: SOFT[0], words: SOFT[1] }, ...more] }]
-        const unchangedPage = withANote(filePage(1, true, table([SOFT, ['Other Keywords', 'retouch']])),
-            software({ field: 'embedded data', row: 'Other Keywords', words: 'retouch' }, { field: 'file history', words: 'higher resolution, color, brightness' }))
+        const listed = (...items) => `<ul>${items.map(item => `<li>${escaped(item)}</li>`).join('\n')}</ul>`
+        const tableWithKeywords = (...items) => table([SOFT]).replace('</tbody>', `\n<tr class="exif-keywords"><th>Keywords</th><td>${listed(...items)}</td></tr></tbody>`)
+        const KEYWORD = { field: 'embedded data', row: 'Keywords', words: 'retouch' }
+        const unchangedPage = withANote(filePage(1, true, tableWithKeywords('#print', 'Other Keywords', 'retouch')),
+            software(KEYWORD, { field: 'file history', words: 'higher resolution, color, brightness' }))
         assert.equal(unchangedPage.status, 0, unchangedPage.stderr)
         assert.match(unchangedPage.stdout, / 2 rows of embedded data that notes quote are rows of the tables on their pages\. 1 pages of files whose embedded data name a program list one version and have no field of other versions\./)
         // And the rule can fail: a page that lists two versions of the file, with the record saying so or not;
@@ -8263,8 +8267,12 @@ test('a record that says nothing of a second version of its file is refused when
         assert.match(withANote(filePage(1, true, field + table([SOFT])), software()).stderr,
             new RegExp(`^${id} notes \\(file-data-software\\): the fetched page has a field "Other versions": the note is for a file whose page lists one version `
                 + 'and says nothing of a change .*\\n1 problem\\(s\\)\\.\\n$'))
-        // a quoted keyword that is no row of the page's table, and a row of the software with another value;
-        assert.match(withANote(filePage(1, true, table([SOFT])), software({ field: 'embedded data', row: 'Other Keywords', words: 'retouch' })).stderr,
+        // a quoted keyword on a page whose table has no row of keywords, one that is only a part of an item of the
+        // row's list, the name of the row that an item of the list gives, and a row of the software with another value;
+        const NO_KEYWORD = /notes \(file-data-software\): the row 'Keywords' of the table of the file's embedded data on the fetched page has no keyword 'retouch'/
+        assert.match(withANote(filePage(1, true, table([SOFT])), software(KEYWORD)).stderr, NO_KEYWORD)
+        assert.match(withANote(filePage(1, true, tableWithKeywords('#print', 'retouched by hand')), software(KEYWORD)).stderr, NO_KEYWORD)
+        assert.match(withANote(filePage(1, true, tableWithKeywords('Other Keywords', 'retouch')), software({ field: 'embedded data', row: 'Other Keywords', words: 'retouch' })).stderr,
             /notes \(file-data-software\): the table of the file's embedded data on the fetched page has no row 'Other Keywords' that says 'retouch'/)
         assert.match(withANote(filePage(1, true, table([['Software used', 'Another Program']])), software()).stderr,
             /notes \(file-data-software\): the table of the file's embedded data on the fetched page has no row 'Software used' that says 'A Photo Editor 10\.0'/)

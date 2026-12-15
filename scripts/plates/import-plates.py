@@ -1658,16 +1658,18 @@ HOUR_OF_A_DATE = re.compile(r'\b(\d{1,2}):(\d{2})(?::\d{2})?\b')
 # change to the picture, and no more: not that the picture was changed, and not that it was not. The note quotes,
 # each from the plate's own page: the row of the table of the file's embedded data that names the software
 # (SOFTWARE_ROW), always; beside it rows that give a time (DATA_TIME_ROWS: when the data were made, when the file
-# was changed) and a row of keywords (KEYWORD_ROWS), where the record quotes them; and, where it quotes that, the
+# was changed) and the row of keywords (KEYWORD_ROWS), where the record quotes them; and, where it quotes that, the
 # comment of the file's one version in the file history (HISTORY_FIELD). The credit is given the quoted rows, each
-# by its name and its value as the page shows them, and nothing of the file history. The note is for a page that
+# by its name and its value as the page shows them, and nothing of the file history. The row of keywords is a list on
+# the page, and the note quotes one keyword of it: the credit is given the row's name and that keyword, and
+# the check of the fetched files holds the keyword to being one item of the list. The note is for a page that
 # lists one version of the file and has no field of other versions: a file that was uploaded again, or whose page
 # says what was changed, has the record's own account of that ("pageSays.versions", "pageSays.turned",
 # "pageSays.changed"), and this note does not stand beside it. The note is allowed and never asked for.
 FILE_DATA_SOFTWARE = 'file-data-software'
 SOFTWARE_ROW = 'Software used'
 DATA_TIME_ROWS = DATA_MADE_ROWS + ('File change date and time',)
-KEYWORD_ROWS = ('Keywords', 'Other Keywords')
+KEYWORD_ROWS = ('Keywords',)
 # The field by which a note quotes the comment of a version in the file history of the plate's own page.
 HISTORY_FIELD = 'file history'
 NAME_TIE_PAGE_NAME = 'name-tie-page-name'

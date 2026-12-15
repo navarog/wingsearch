@@ -63,7 +63,8 @@ held back, so that the import's rule cannot be passed by leaving such a row out 
 A note can quote a row of that table too (a quote with the field "embedded data" and the row's
 name under "row": a year that the page gives with the day and the hour of the file's own data):
 this script finds the row in the table of the fetched page, by its name and its value, and not
-merely its words somewhere on the page. A record with the note for a file whose embedded data name
+merely its words somewhere on the page. The row "Keywords" holds a list, and a note quotes one
+keyword of it: this script finds that keyword as one whole item of the row's list. A record with the note for a file whose embedded data name
 a program while its page says nothing of a change ("file-data-software") is held to that page: its
 file history lists one version, it has no field "Other versions", and the comment of the version
 that the note quotes (the field "file history") stands in the file history's one entry.
@@ -283,6 +284,9 @@ EMBEDDED_FIELD = 'embedded data'
 # which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
 FILE_DATA_SOFTWARE = 'file-data-software'
 HISTORY_FIELD = 'file history'
+# The row of that table that holds the keywords of the file's data, as the import has it (KEYWORD_ROWS there). Its
+# cell is a list, and a note quotes one keyword of it.
+KEYWORDS_ROW = 'Keywords'
 
 
 def embedded_rows(raw):
@@ -294,6 +298,22 @@ def embedded_rows(raw):
     rows = re.findall(r'(?is)<tr\b[^>]*>\s*<th\b[^>]*>(.*?)</th\s*>\s*<td\b[^>]*>(.*?)</td\s*>\s*</tr\s*>', table.group(1)) if table else []
     words = lambda cell: ' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', cell)).split())
     return [(words(name), words(value)) for name, value in rows]
+
+
+def keywords(raw):
+    """The keywords that the row "Keywords" of the table of the file's embedded data holds on a file page of Wikimedia
+    Commons: the items of the list in its cell, or the cell's words where it holds no list; each with single spaces."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    table = re.search(r'(?is)<table\b[^>]*\bid="mw(?:_|&#95;)metadata"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    rows = re.findall(r'(?is)<tr\b[^>]*>\s*<th\b[^>]*>(.*?)</th\s*>\s*<td\b[^>]*>(.*?)</td\s*>\s*</tr\s*>', table.group(1)) if table else []
+    words = lambda cell: ' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', cell)).split())
+    found = []
+    for name, value in rows:
+        if words(name) == KEYWORDS_ROW:
+            items = re.findall(r'(?is)<li\b[^>]*>(.*?)</li\s*>', value)
+            found += [words(item) for item in items] if items else [words(value)]
+    return [item for item in found if item]
 
 
 def image_size(raw):
@@ -753,13 +773,18 @@ def main():
                     problems.append(f'{key} pageSays.embedded: the table of the file\'s embedded data on the fetched page has no row '
                                     f'{name!r} that says {value!r} ({address})')
         # A row of the table that a note quotes (the field "embedded data", the row's name under "row") is a row of
-        # the table on the fetched page, by its name and its value.
+        # the table on the fetched page, by its name and its value. Of the row of keywords, whose cell is a list, a
+        # note quotes one keyword: it is one whole item of that list.
         for note in record.get('notes') or []:
             for entry in (note.get('quotes') or []) if isinstance(note, dict) else []:
                 if not isinstance(entry, dict) or entry.get('field') != EMBEDDED_FIELD or 'in' in entry:
                     continue
                 note_rows += 1
-                if (squash(str(entry.get('row', ''))), squash(str(entry.get('words', '')))) not in on_the_page:
+                if squash(str(entry.get('row', ''))) == squash(KEYWORDS_ROW):
+                    if squash(str(entry.get('words', ''))) not in {squash(item) for item in keywords(by_address[address].read_bytes())}:
+                        problems.append(f'{key} notes ({note.get("kind")}): the row {KEYWORDS_ROW!r} of the table of the file\'s embedded '
+                                        f'data on the fetched page has no keyword {entry.get("words")!r} ({address})')
+                elif (squash(str(entry.get('row', ''))), squash(str(entry.get('words', '')))) not in on_the_page:
                     problems.append(f'{key} notes ({note.get("kind")}): the table of the file\'s embedded data on the fetched page has no row '
                                     f'{entry.get("row")!r} that says {entry.get("words")!r} ({address})')
         # A record with the note for a file whose embedded data name a program is of a page that says nothing of a
