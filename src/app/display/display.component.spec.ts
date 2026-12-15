@@ -907,7 +907,8 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
 
     it('by everything it has drawn: its cards, and the rulings that stand before them', () => {
       drawn()
-      store.setState({ app: { ...initialState, displayedCards: [...rulings(3), ...all.slice(0, 20)], displayedCardsHidden: all.slice(20) } })
+      const displayedCards = [...rulings(3), ...all.slice(0, 20)]
+      store.setState({ app: { ...initialState, displayedCards, displayedCardsHidden: all.slice(20) } })
       fixture.detectChanges()
 
       expect(places.now().cards).toBe(23)
@@ -947,7 +948,7 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
       expect(scrolled.calls.count()).withContext('and not at the pass after it').toBe(1)
     })
 
-    it('brings the page there once, and not at a later pass: what scrolls the page with no wheel, touch, pointer or key is the visitor\'s', () => {
+    it('brings the page there once, not at a later pass: what scrolls it with no wheel, touch, pointer or key is the visitor\'s', () => {
       drawn(BACK)
       show(40)
       expect(scrolled).toHaveBeenCalledWith(0, 900)
@@ -984,14 +985,16 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
       const asked = dispatch.calls.allArgs().map(([action]) => action).filter(action => action.type === scroll().type)
       expect(asked.filter(action => !action.rowOnly)).withContext('whole pages, while nothing but rulings is drawn')
         .toEqual([scroll(), scroll(), scroll()])
-      expect(asked.filter(action => action.rowOnly && action.across === 40).length).withContext('what the list lacks, by its cards').toBeGreaterThan(0)
+      expect(asked.filter(action => action.rowOnly && action.across === 40).length).withContext('what the list lacks, by its cards')
+        .toBeGreaterThan(0)
       expect(scrolled).toHaveBeenCalledWith(0, 900)
     })
 
     it('left among its rulings, with no card drawn, takes the pages of rulings it had', () => {
       const list = [...rulings(57), ...all]
       drawn({ ...BACK, cards: 54 }, { displayedCards: list.slice(0, 18), displayedCardsHidden: list.slice(18) })
-      const pages = () => dispatch.calls.allArgs().map(([action]) => action).filter(action => action.type === scroll().type && !action.rowOnly)
+      const pages = () => dispatch.calls.allArgs().map(([action]) => action)
+        .filter(action => action.type === scroll().type && !action.rowOnly)
       expect(pages()).toEqual([scroll()])
       expect(scrolled).not.toHaveBeenCalled()
 
