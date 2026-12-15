@@ -21,6 +21,10 @@
 //    has failed is held by ci-browser-shards.test.mjs.)
 // 5. The test file reads the variable in one line, skips for that one value, and gives the skip to
 //    exactly its tests that run Python; nothing else under test/ or scripts/bird-side reads it.
+// 6. That job has a limit of its own, `timeout-minutes` on the job itself, of LIMIT minutes, and
+//    CLAUDE.md says "the job's limit of N minutes" in one place, with the workflow's number. A run
+//    that reaches the limit is cancelled, and the job takes longer with every bird: the limit is a
+//    number that was reckoned, and what the guide says of it has to be true of the workflow.
 //
 // The workflow follows a fixed layout (two-space indents, jobs under `jobs:`, steps as `- ` items
 // six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs.
@@ -34,6 +38,10 @@ const COMMAND = `node --test ${TESTS}`
 const VARIABLE = 'BIRD_SIDE_RECORD'
 const VALUE = 'in-its-own-job'
 const DATA = 'npm run test:data'
+const GUIDE = 'CLAUDE.md'
+// The limit of the job that runs the file, in minutes. A new limit is changed in three places: the
+// workflow's job, the guide's sentence ("the job's limit of N minutes") and here.
+const LIMIT = 60
 
 const indentOf = line => line.match(/^ */)[0].length
 
@@ -67,6 +75,7 @@ function jobsOf(text) {
         : under('needs', 4).map(line => line.trim().replace(/^- /, '')),
       if: value('if'),
       continueOnError: value('continue-on-error'),
+      limit: value('timeout-minutes'),
       steps,
       // The job without its steps: its own keys, an `env:` of the job among them.
       own: own.slice(0, Math.max(0, own.findIndex(line => /^ {4}steps:/.test(line)))).join('\n'),
@@ -212,4 +221,73 @@ test('the check on the part’s own job finds what it is there for', () => {
   assert.match(needs, /\bbird-pages\b/)
   one(needs, needs.replace(/bird-pages, |, bird-pages/, ''), /"deploy" must need "bird-pages"/)
   one('uses: actions/deploy-pages@v4', 'run: npx gh-pages -d dist/wingsearch', /no job deploys with actions\/deploy-pages/)
+})
+
+/** What is wrong with the limit of the part's own job, in the workflow and in the guide; an empty list when nothing is. */
+function limitProblems(text, guide) {
+  const jobs = jobsOf(text)
+  const found = []
+  // Which job it is, is point 1's to say.
+  const naming = Object.keys(jobs).filter(job => jobs[job].steps.some(step => commands(step).includes(TESTS)))
+  if (naming.length !== 1) return [`one job runs ${TESTS} by itself, and its limit is the one meant: here it is ${naming.length ? naming.join(' and ') : 'none'}`]
+  const [name] = naming
+  const job = jobs[name]
+
+  // 6a. The limit is the job's own, and it is the number this test names.
+  const limit = job.limit?.replace(/\s+#.*$/, '')
+  if (limit === undefined)
+    found.push(job.steps.some(step => key(step, 'timeout-minutes'))
+      ? `"${name}" must have "timeout-minutes" on the job itself, and here only a step has one: a step's limit is not the job's, which is the one the guide gives`
+      : `"${name}" must have "timeout-minutes" on the job itself: without one a run that hangs is cancelled only after GitHub's six hours`)
+  else if (limit !== String(LIMIT))
+    found.push(`"${name}" has "timeout-minutes: ${limit}", and its limit is ${LIMIT} minutes: a new limit is changed in three places, ${FILE}, ${GUIDE} and this test`)
+
+  // 6b. The guide says it once, with the workflow's number. A sentence may be broken over two lines there.
+  const said = [...guide.replace(/\s+/g, ' ').matchAll(/the job's limit of (\S+) minutes/g)].map(match => match[1])
+  if (said.length !== 1)
+    found.push(`${GUIDE} must say "the job's limit of N minutes" in one place, and here it says it in ${said.length || 'none'}${said.length ? ` (of ${said.join(' and of ')} minutes)` : ''}: the words are for the limit of "${name}" and for no other`)
+  // The guide waits for the workflow: a workflow with another number, or with none, has its own line above.
+  else if (limit === String(LIMIT) && said[0] !== limit)
+    found.push(`${GUIDE} says "the job's limit of ${said[0]} minutes", and ${FILE} gives "${name}" ${limit}`)
+  return found
+}
+
+const guide = readFileSync(GUIDE, 'utf8')
+
+test('the job of the part about the bird has its limit on the job itself, and the guide gives that number in one place', () => {
+  assert.deepEqual(limitProblems(workflow, guide), [])
+})
+
+test('the check on the job’s limit finds what it is there for', () => {
+  // Each change is made to the workflow or to the guide as it is, and must be found, alone.
+  const changed = (text, from, to) => {
+    const next = text.replace(from, to)
+    assert.ok(next !== text, `nothing to change: ${from}`)
+    return next
+  }
+  const one = (found, pattern) => {
+    assert.equal(found.length, 1, found.join('\n'))
+    assert.match(found[0], pattern)
+  }
+  const other = LIMIT - 20
+  const number = /^( {2}bird-pages:\n(?: {4}.*\n)*? {4}timeout-minutes: )\d+$/m
+  const line = /^( {2}bird-pages:\n(?: {4}.*\n)*?) {4}timeout-minutes: \d+\n/m
+  const sentence = /(the\s+job's\s+limit\s+of\s+)\d+(\s+minutes)/
+  const own = workflow.match(/^ {6}- name: .*\n {8}run: node --test test\/bird-side\.test\.mjs\n/m)[0]
+
+  // Another number in the workflow than the guide gives, and another in the guide than the workflow has.
+  one(limitProblems(changed(workflow, number, `$1${other}`), guide), new RegExp(`has "timeout-minutes: ${other}", and its limit is ${LIMIT} minutes`))
+  one(limitProblems(workflow, changed(guide, sentence, `$1${other}$2`)), new RegExp(`says "the job's limit of ${other} minutes", and \\S+ gives "bird-pages" ${LIMIT}$`))
+  // The limit taken off the job, and the limit on the job's step alone.
+  const without = changed(workflow, line, '$1')
+  one(limitProblems(without, guide), /must have "timeout-minutes" on the job itself: without one/)
+  one(limitProblems(changed(without, own, `${own}        timeout-minutes: ${LIMIT}\n`), guide), /on the job itself, and here only a step has one/)
+  // The guide's words a second time, with another number and with the same; and not at all.
+  one(limitProblems(workflow, `${guide}\nElsewhere the job's limit of ${other} minutes is said again.\n`), new RegExp(`in one place, and here it says it in 2 \\(of ${LIMIT} and of ${other} minutes\\)`))
+  one(limitProblems(workflow, `${guide}\nElsewhere the job's limit of ${LIMIT} minutes is said again.\n`), /in one place, and here it says it in 2 /)
+  one(limitProblems(workflow, changed(guide, sentence, 'the limit')), /in one place, and here it says it in none:/)
+
+  // No fault: the sentence broken where the guide's lines may be broken, and a comment behind the number.
+  assert.deepEqual(limitProblems(workflow, changed(guide, /(the job's limit) (of) (\d+) (minutes)/, '$1\n$2\n$3\n$4')), [])
+  assert.deepEqual(limitProblems(changed(workflow, number, `$1${LIMIT}  # minutes`), guide), [])
 })
