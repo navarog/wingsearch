@@ -1,0 +1,296 @@
+{
+ "about": "The people whose work is on the page: how the book names them, the year they died, where that year was read and under what licence that source stands, and the time (UTC) it was read. `by` matches the words a data file gives for a transcribed writer. Nobody is looked up by a search: a record is asked for by its id, or by the title of its page. pages_read = every page of Wikidata, Wikipedia and Wikimedia Commons that was read for these years, with the time (UTC).",
+ "people": {
+  "coues": {
+   "name": "Elliott Coues",
+   "named": "the author; “E. C.” in “Ad. nat. del. E. C.” under his own drawings",
+   "died": 1899,
+   "source": "the Internet Archive's record of the item keytonorthameric01coue, field creator: “Coues, Elliott, 1842-1899”",
+   "url": "https://archive.org/metadata/keytonorthameric01coue",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:04:35Z"
+  },
+  "fuertes": {
+   "name": "Louis Agassiz Fuertes",
+   "named": "“L. A. Fuertes” in Coues’s captions and in the pictures; “Louis Agassiz Fuertes” in the publisher’s preface of 1903 (vol. 1, p. iv) and in the signature on Beal’s Plate IV",
+   "died": 1927,
+   "source": "Wikidata, item Q1871480 (Louis Agassiz Fuertes), date of death (P570): 22 August 1927",
+   "url": "https://www.wikidata.org/wiki/Q1871480",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:24:33Z"
+  },
+  "sheppard": {
+   "name": "Edwin Sheppard",
+   "named": "“Sheppard del.” in Coues’s captions; “Mr. Edwin Sheppard” in his preface of 1884 (vol. 1, p. xxix); “Edwin Sheppard” in the signature of fig. 625",
+   "died": 1904,
+   "source": "Wikidata, item Q47035191 (Edwin Sheppard, “American painter and draughtsperson”), date of death (P570): 1904",
+   "url": "https://www.wikidata.org/wiki/Q47035191",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:26:36Z",
+   "note": "the id is the one on the page of Wikimedia Commons’ category “Edwin Sheppard” (read 2026-12-04T19:26:15Z). That Coues’s Sheppard is this man rests on the name, the trade and the years; no source read says it in so many words. The Archive’s record of D. G. Elliot’s book of 1869 has “Sheppard, Edwin L., -1904, artist”"
+  },
+  "nichols": {
+   "name": "Henry Hobart Nichols Sr.",
+   "named": "“Nichols sc.” in Coues’s captions; “Mr. H. H. Nichols” in his preface of 1884 (vol. 1, p. xxix)",
+   "died": 1886,
+   "source": "Wikidata, item Q62985621 (Henry Hobart Nichols Sr., “American artist (1816-1886)”, also known as “H. H. Nichols”, wood engraver, died in Washington, D.C.), date of death (P570): 16 March 1886",
+   "url": "https://www.wikidata.org/wiki/Q62985621",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:27:10Z",
+   "note": "the id was reached from the English Wikipedia’s article “Hobart Nichols” on his son (“Nichols’ father, Hobart Nichols Sr., was a noted wood engraver”; read 2026-12-04T19:26:47Z; CC BY-SA 4.0) and the son’s item Q18911817, statement “father” (read 19:27:03Z). That Coues’s engraver is this man rests on the initials, the trade, the town and the years"
+  },
+  "elliot": {
+   "name": "Daniel Giraud Elliot",
+   "named": "“D. G. Elliot” in the signature and the caption of Coues’s fig. 625",
+   "died": 1915,
+   "source": "Wikidata, item Q383324 (Daniel Giraud Elliot), date of death (P570): 22 December 1915",
+   "url": "https://www.wikidata.org/wiki/Q383324",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:26:05Z"
+  },
+  "white": {
+   "name": "George G. White",
+   "named": "“Geo. G. White, del.” below Cassin’s plate 2",
+   "died": 1898,
+   "source": "the Internet Archive's record of the item illustrationsofb00cass, field creator: “White, George G. (George Gorgas), d. 1898, ill”",
+   "url": "https://archive.org/metadata/illustrationsofb00cass",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:05:00Z"
+  },
+  "hitchcock": {
+   "name": "William E. Hitchcock",
+   "named": "“Drawn on stone by W. E. Hitchcock” below Cassin’s plate 2",
+   "died": 1880,
+   "died_as_given": "approximately 1880",
+   "source": "the Internet Archive's record of the item viviparousquadr2audu, field creator: “Hitchcock, William E.,approximately 1823-approximately 1880,lithographer”",
+   "url": "https://archive.org/metadata/viviparousquadr2audu",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:32:28Z",
+   "note": "a cataloguer’s estimate, in the record of another book he drew on stone (Audubon and Bachman’s Quadrupeds); the record of Cassin’s book names him without years. The plate was published in 1853 to 1855"
+  },
+  "bowen": {
+   "name": "John T. Bowen",
+   "named": "“Lith. Printed & Col’d by J. T. Bowen, Philad.” below Cassin’s plate 2",
+   "died": 1856,
+   "died_as_given": "1856?",
+   "source": "the Internet Archive's record of the item illustrationsofb00cass, field creator: “Bowen, John T., ca. 1801-1856?, lithographer”",
+   "url": "https://archive.org/metadata/illustrationsofb00cass",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:05:00Z",
+   "note": "the question mark is the record’s. The plate was published in 1853 to 1855"
+  },
+  "saunders": {
+   "name": "Howard Saunders",
+   "named": "the author",
+   "died": 1907,
+   "source": "the Internet Archive's record of the item illustratedmanua00saun, field creator: “Saunders, Howard, 1835-1907”",
+   "url": "https://archive.org/metadata/illustratedmanua00saun",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:04:42Z"
+  },
+  "gould": {
+   "name": "John Gould",
+   "named": "the author",
+   "died": 1881,
+   "source": "the Internet Archive's record of the item handbooktobirdso01gou, field creator: “Gould, John, 1804-1881”",
+   "url": "https://archive.org/metadata/handbooktobirdso01gou",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:04:45Z"
+  },
+  "buller": {
+   "name": "Walter Lawry Buller",
+   "named": "the author",
+   "died": 1906,
+   "source": "the Internet Archive's record of the item historyofbirdsof00bull, field creator: “Buller, Walter Lawry, Sir, 1838-1906”",
+   "url": "https://archive.org/metadata/historyofbirdsof00bull",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:04:49Z"
+  },
+  "potts": {
+   "name": "Thomas Henry Potts",
+   "named": "“Mr. Potts”; “Mr. Thomas H. Potts, of Ohinitahi, Canterbury” (Buller, p. 4)",
+   "died": 1888,
+   "by": [
+    "T. H. Potts"
+   ],
+   "source": "Wikidata, item Q978054 (Thomas Potts), date of death (P570): 27 July 1888",
+   "url": "https://www.wikidata.org/wiki/Q978054",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:26:41Z",
+   "note": "the id is the one on the English Wikipedia’s article “Thomas Potts (naturalist)” (“Potts owned Ohinetahi”; read 2026-12-04T19:26:10Z; CC BY-SA 4.0)"
+  },
+  "mcgregor": {
+   "name": "Richard C. McGregor",
+   "named": "the author",
+   "died": 1936,
+   "source": "the Internet Archive's record of the item manualofphilippi00mcgr, field creator: “McGregor, Richard C. (Richard Crittenden), 1871-1936”",
+   "url": "https://archive.org/metadata/manualofphilippi00mcgr",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:04:52Z"
+  },
+  "grant": {
+   "name": "William Robert Ogilvie-Grant",
+   "named": "“Grant”: McGregor’s synonymy gives “Grant, Cat. Birds Brit. Mus. (1893), 22, 344” (p. 14); Coues cites the same volume as Ogilvie-Grant’s (vol. 2, p. 728)",
+   "died": 1924,
+   "by": [
+    "Grant"
+   ],
+   "source": "Wikidata, item Q1349942 (William Robert Ogilvie-Grant), date of death (P570): 26 July 1924",
+   "url": "https://www.wikidata.org/wiki/Q1349942",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:26:00Z",
+   "note": "the id is the one on the English Wikipedia’s article “William Robert Ogilvie-Grant” (read 2026-12-04T19:24:53Z; CC BY-SA 4.0). McGregor never writes the full name: the step rests on the catalogue volume and its year"
+  },
+  "blanford": {
+   "name": "William Thomas Blanford",
+   "named": "the author; “W. T. Blanford” on the title page",
+   "died": 1905,
+   "source": "Wikidata, item Q545038 (William Thomas Blanford), date of death (P570): 23 June 1905",
+   "url": "https://www.wikidata.org/wiki/Q545038",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:25:49Z",
+   "note": "the id is the one on the English Wikipedia’s article “William Thomas Blanford” (“the editor of a major series on The Fauna of British India”; read 2026-12-04T19:24:43Z; CC BY-SA 4.0)"
+  },
+  "cassin": {
+   "name": "John Cassin",
+   "named": "the author",
+   "died": 1869,
+   "source": "the Internet Archive's record of the item illustrationsofb00cass, field creator: “Cassin, John, 1813-1869”",
+   "url": "https://archive.org/metadata/illustrationsofb00cass",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:05:00Z"
+  },
+  "heermann": {
+   "name": "Adolphus Lewis Heermann",
+   "named": "“Dr. A. L. Heermann of Philadelphia” (Cassin, p. 8); “Adolphus L. Heermann, M. D., of Philadelphia” (p. 28)",
+   "died": 1865,
+   "by": [
+    "Dr A. L. Heermann"
+   ],
+   "source": "Wikidata, item Q2824945 (Adolphus Lewis Heermann), date of death (P570): 27 September 1865",
+   "url": "https://www.wikidata.org/wiki/Q2824945",
+   "licence": "CC0 1.0",
+   "read": "2026-12-04T19:25:55Z",
+   "note": "the id is the one on the English Wikipedia’s article “Adolphus Lewis Heermann” (read 2026-12-04T19:24:48Z; CC BY-SA 4.0)"
+  },
+  "beal": {
+   "name": "F. E. L. Beal",
+   "named": "the author",
+   "died": 1916,
+   "source": "the Internet Archive's record of the item foodofwoodpecker37beal, field creator: “Beal, F. E. L. (Foster Ellenborough Lascelles), 1840-1916”",
+   "url": "https://archive.org/metadata/foodofwoodpecker37beal",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:05:03Z"
+  },
+  "ridgway": {
+   "name": "Robert Ridgway",
+   "named": "the author",
+   "died": 1929,
+   "source": "the Internet Archive's record of the item cu31924022528081, field creator: “Ridgway, Robert, 1850-1929”",
+   "url": "https://archive.org/metadata/cu31924022528081",
+   "licence": "a catalogue record; no licence is stated for it",
+   "read": "2026-12-04T19:05:07Z"
+  }
+ },
+ "not_found": [
+  {
+   "who": "who drew and who cut the two wood-engravings of Saunders 1899 (pp. 181 and 225)",
+   "tried": "the title page; the preface of this second edition (it names G. E. Lodge and C. Whymper for other cuts and not for these two); the text of the two pages; the two cuts themselves, enlarged: no name or monogram was read. The first edition and its preface are not among the files read"
+  },
+  {
+   "who": "who drew Coues’s fig. 460 (“From Brehm”)",
+   "tried": "Coues’s preface of 1884 (the cuts “were secured by my publishers from Brehm’s ‘Thierleben’”; it names no edition and no draughtsman); the caption; the cut itself, enlarged: strokes in the ground at the lower left that could be a signature or grass, not read as a name"
+  },
+  {
+   "who": "Miss Ruth G. Collette, to whom Ridgway’s preface of 1914 credits the outline drawings of the volume, “except those previously published”",
+   "tried": "the volume (preface, list of figures, the plate); the Archive’s record of the item; no page of Wikipedia or Wikidata was asked for, because no title or id for her is known and no search is made. Her death year was not found, and the picture cut from her plate was taken off the page"
+  }
+ ],
+ "pages_read": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q1871480",
+   "read": "2026-12-04T19:24:33Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q657063",
+   "read": "2026-12-04T19:24:38Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/William_Thomas_Blanford",
+   "read": "2026-12-04T19:24:43Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Adolphus_Lewis_Heermann",
+   "read": "2026-12-04T19:24:48Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/William_Robert_Ogilvie-Grant",
+   "read": "2026-12-04T19:24:53Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Daniel_Giraud_Elliot",
+   "read": "2026-12-04T19:24:58Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q545038",
+   "read": "2026-12-04T19:25:49Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q2824945",
+   "read": "2026-12-04T19:25:55Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q1349942",
+   "read": "2026-12-04T19:26:00Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q383324",
+   "read": "2026-12-04T19:26:05Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Thomas_Potts_(naturalist)",
+   "read": "2026-12-04T19:26:10Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Edwin_Sheppard",
+   "read": "2026-12-04T19:26:15Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q47035191",
+   "read": "2026-12-04T19:26:36Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q978054",
+   "read": "2026-12-04T19:26:41Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hobart_Nichols",
+   "read": "2026-12-04T19:26:47Z",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18911817",
+   "read": "2026-12-04T19:27:03Z",
+   "licence": "CC0 1.0"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q62985621",
+   "read": "2026-12-04T19:27:10Z",
+   "licence": "CC0 1.0"
+  }
+ ]
+}
