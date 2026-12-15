@@ -6,7 +6,7 @@ import { HummingbirdCardComponent } from './hummingbird-card/hummingbird-card.co
 import { IconizePipe } from './iconize.pipe'
 import { NEAR_THE_SCREEN, NearScreen } from './near-screen'
 import { initialState } from './store/app.reducer'
-import { BirdCard, isBirdCard } from './store/app.interfaces'
+import { BirdCard, isBirdCard, isHummingbirdCard } from './store/app.interfaces'
 import { displayFor, hasPlate } from './store/asset-packs'
 import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
@@ -172,7 +172,9 @@ describe('a card of the list and its bird\'s picture', () => {
   })
 
   describe('the card', () => {
-    const card = (name: string): BirdCard => initialState.birdCards.find(bird => bird['Common name'] === name)
+    // A card that has a plate is the first of its kind that the card data holds.
+    const plated = (kind: 'bird' | 'hummingbird'): BirdCard => initialState.birdCards
+      .find(bird => (kind === 'bird' ? isBirdCard(bird) : isHummingbirdCard(bird)) && hasPlate(bird.id))
     const art = (el: HTMLElement) => el.querySelector<HTMLElement>('.content-wrapper').style.backgroundImage
     // The display of a visitor who has chosen nothing: the plate where the bird has one.
     const chosen = displayFor('')
@@ -197,11 +199,9 @@ describe('a card of the list and its bird\'s picture', () => {
       return art(fixture.nativeElement).includes(picture)
     }, `the card to paint ${picture}`)
 
-    for (const [kind, component, name] of [
-      ['bird', BirdCardComponent, 'American Robin'], ['hummingbird', HummingbirdCardComponent, 'Amethyst Woodstar'],
-    ] as const) {
+    for (const [kind, component] of [['bird', BirdCardComponent], ['hummingbird', HummingbirdCardComponent]] as const) {
       it(`of a ${kind} far down the list paints no bird, and paints its plate once the list is scrolled near it`, async () => {
-        const bird = card(name)
+        const bird = plated(kind)
         const fixture = draw(component, bird, 6, true)
         await frames(5)
         fixture.detectChanges()
@@ -220,7 +220,7 @@ describe('a card of the list and its bird\'s picture', () => {
       })
 
       it(`of a ${kind} in the list's first screen paints its bird in the turn it is drawn in, without a scroll`, async () => {
-        const bird = card(name)
+        const bird = plated(kind)
         const fixture = draw(component, bird, 0.3, true)
 
         // No frame and no timer has passed: the first screen's pictures are asked for with the rest of what the page draws.
@@ -232,7 +232,7 @@ describe('a card of the list and its bird\'s picture', () => {
 
       // The card of a bird's page, of the puzzle's reveal and of a link's preview picture.
       it(`of a ${kind} that is not the list's paints its bird at once, wherever it stands`, () => {
-        const bird = card(name)
+        const bird = plated(kind)
         const fixture = draw(component, bird, 6, false)
 
         expect(art(fixture.nativeElement)).toContain(`assets/cards/birds-plates/${bird.id}.webp`)
@@ -252,17 +252,17 @@ describe('a card of the list and its bird\'s picture', () => {
     })
 
     it('follows a change of the display once it paints, and waits no second time', async () => {
-      const robin = card('American Robin')
-      const fixture = draw(BirdCardComponent, robin, 0.3, true)
-      await shown(fixture, `assets/cards/birds-plates/${robin.id}.webp`)
+      const bird = plated('bird')
+      const fixture = draw(BirdCardComponent, bird, 0.3, true)
+      await shown(fixture, `assets/cards/birds-plates/${bird.id}.webp`)
 
       TestBed.inject(MockStore).setState({ app: { ...initialState, assetPack: 'silhouette' } })
       fixture.detectChanges()
-      expect(art(fixture.nativeElement)).toContain(`assets/cards/birds/${robin.id}.webp`)
+      expect(art(fixture.nativeElement)).toContain(`assets/cards/birds/${bird.id}.webp`)
     })
 
     it('ends its wait when it is taken out of the list before it was near', async () => {
-      const fixture = draw(BirdCardComponent, card('American Robin'), 6, true)
+      const fixture = draw(BirdCardComponent, plated('bird'), 6, true)
       const end = spyOn(fixture.componentInstance as unknown as { endWait: () => void }, 'endWait').and.callThrough()
 
       fixture.destroy()
