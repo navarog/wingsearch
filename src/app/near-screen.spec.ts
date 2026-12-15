@@ -6,8 +6,8 @@ import { HummingbirdCardComponent } from './hummingbird-card/hummingbird-card.co
 import { IconizePipe } from './iconize.pipe'
 import { NEAR_THE_SCREEN, NearScreen } from './near-screen'
 import { initialState } from './store/app.reducer'
-import { BirdCard } from './store/app.interfaces'
-import { displayFor } from './store/asset-packs'
+import { BirdCard, isBirdCard } from './store/app.interfaces'
+import { displayFor, hasPlate } from './store/asset-packs'
 import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
 
@@ -240,10 +240,15 @@ describe('a card of the list and its bird\'s picture', () => {
     }
 
     it('keeps the silhouette, when it is near, for a bird that has no plate', async () => {
-      const booby = card('Abbott\'s Booby')
-      const fixture = draw(BirdCardComponent, booby, 0.3, true)
+      // The bird without a plate is the spec's own: a bird of the data that has none today can get
+      // one tomorrow. It is a whole row of the card data under an id and a name that no card has.
+      const birds = initialState.birdCards.filter(isBirdCard)
+      const bare: BirdCard = { ...birds[0], id: 900001, 'Common name': 'A bird that no pack has' }
+      expect(hasPlate(bare.id)).toBe(false)
+      expect(initialState.birdCards.some(other => other.id === bare.id)).toBe(false)
+      const fixture = draw(BirdCardComponent, bare, 0.3, true)
 
-      await shown(fixture, `assets/cards/birds/${booby.id}.webp`)
+      await shown(fixture, `assets/cards/birds/${bare.id}.webp`)
     })
 
     it('follows a change of the display once it paints, and waits no second time', async () => {
