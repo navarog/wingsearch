@@ -21,6 +21,14 @@ test tries its own measure once: the first fault, asked for at another statement
 The faults are planted where the pages have the thing they change, looked up when the test runs: none names a
 bird, so a newer hand-over is tested by the same list. A fault that cannot be planted on any page fails.
 
+Where no page of the repository need have the thing, a page with it is made in memory, of a page that is there and
+in the generator's own lines, read from the repository's copy of the build: a part that is not written, a line of
+an open data set, a Range without a map, a page that shows no status, a line of the page's own that rests on a
+value of the game card. A page that shows no status is made once for each wording in which the build says what was
+read for the status, and its measure and its faults are tried on the page of each wording, named with it: the
+wordings are read from the build when the test runs. For each such page a measure says the other side of its
+faults: the page as the build makes it is named for nothing but its hashes.
+
 `npm run test:data` runs this (test/bird-side.test.mjs). Standard library only. No request.
 """
 import html
@@ -1404,12 +1412,19 @@ MEASURES = (
 # page, with the item, its address as it stood and the day as the page's own box of the status has them; the status's
 # box gives way to the note's; the record gets the note's line, its text and a reading of it; and the lines of the
 # record whose statement or text went with the status are taken out, read by the build's own reader of a page.
+#
+# What was read for the status is said in one of the build's wordings, by what the pinned item has: no statement of a
+# status, one that names no source, or none but of a rank that is not to be used (page/sections.py, NO_STATUS_LOOKED;
+# the generator picks one in wd_status). The wordings are read from the repository's copy of the build when the test
+# runs, and none is typed here: the page is made once for each, and the measure and every fault below are tried on
+# the page of each wording, named with it. A wording that a newer build brings is tried by the same list.
 
 NO_STATUS_FACT = 'nostatus'
 THE_STATUS_TILE = r'<div class="sx-tile sx-status" data-status="[^"]*">.*?</div>'
 THE_TILE_BEGINS, THE_I_BEGINS = '<div class="sx-tile sx-status" data-status="none">', '<span class="tie">'
 ITS_ITEM = r'<a href="(https://www\.wikidata\.org/w/index\.php\?title=(Q\d+)&amp;oldid=\d+)" data-label>([^<]*)</a>'
-_WITHOUT_A_STATUS = []
+_WITHOUT_A_STATUS = {}
+WORDINGS = tuple(check.build().sections.NO_STATUS_LOOKED)
 
 
 def the_generators_line(file, begins):
@@ -1422,12 +1437,13 @@ def the_generators_line(file, begins):
     return ast.literal_eval(found[0])
 
 
-def a_page_without_a_status():
-    """(slug, the changed files, what it was made with) of a page that shows no status, made in memory as said above.
-    What it was made with: the tile, the note's box, the item, the row of the status that left the record, the tile and
-    the box of the status that left the page."""
-    if _WITHOUT_A_STATUS:
-        slug, changed, made = _WITHOUT_A_STATUS[0]
+def a_page_without_a_status(wording):
+    """(slug, the changed files, what it was made with) of a page that shows no status, made in memory as said above,
+    with what was read for it said in one of the build's wordings. What it was made with: the tile, the note's box,
+    the item, what was read, the row of the status that left the record, the tile and the box of the status that
+    left the page."""
+    if wording in _WITHOUT_A_STATUS:
+        slug, changed, made = _WITHOUT_A_STATUS[wording]
         return slug, dict(changed), dict(made)
     sections, E = check.build().sections, html.escape
     tile_line, i_line = the_generators_line('sections.py', THE_TILE_BEGINS), the_generators_line('make.py', THE_I_BEGINS)
@@ -1451,7 +1467,7 @@ def a_page_without_a_status():
     else:
         raise CannotPlant('no page shows a status in a tile of its own, with its box, to make a page without a status of')
     fact, item = NO_STATUS_FACT, link.group(2)
-    looked = sections.NO_STATUS_LOOKED['none'] % (item, day.group(1))
+    looked = sections.NO_STATUS_LOOKED[wording] % (item, day.group(1))
     words = sections.NO_STATUS.split()
     box_id, name = 'p-%s-%s' % (slug, fact), E('Where this is from: ' + ' '.join(words[:7]) + ('…' if len(words) > 7 else ''))      # page/make.py, info
     note = '<span class="st" data-fact="%s">%s</span>%s' % (fact, E(sections.NO_STATUS), i_line % (box_id, name, 'i'))
@@ -1471,8 +1487,20 @@ def a_page_without_a_status():
     changed = {app(slug): as_file(d), facts(slug): as_tsv(f_head, [r for r in f_rows if r is not status[0]] + [line]), texts(slug): as_tsv(t_head, t_rows + [text])}
     changed.update(with_a_reading(slug, reading))
     made = {'tile': tile, 'box': its_box, 'item': item, 'looked': looked, 'status': status[0], 'its tile': tiles[0], 'its box': box[0]}
-    _WITHOUT_A_STATUS.append((slug, pruned_to_the_page(slug, changed), made))
-    return a_page_without_a_status()
+    _WITHOUT_A_STATUS[wording] = (slug, pruned_to_the_page(slug, changed), made)
+    return a_page_without_a_status(wording)
+
+
+def in_other_words(looked):
+    """What was read for a status, in words that are not the build's: the words of its wording, after the item and the
+    day, with one word of them changed. Written from the wording, whichever it is; the outcome is no wording of the
+    build's."""
+    before, colon, after = looked.partition(': ')
+    now = before + colon + after.replace('statement', 'entry', 1)
+    wordings = check.build().sections.NO_STATUS_LOOKED.values()
+    if now == looked or any(re.fullmatch(check.as_pattern(words, r'Q\d+', check.A_DAY), now) for words in wordings):
+        raise CannotPlant('the build’s words for what was read have no word that this test changes, or are another wording of the build’s when it is changed')
+    return now
 
 
 def lines_in(changed, rel):
@@ -1501,31 +1529,31 @@ def in_the_made_record(slug, changed, fact, change, rel=None):
     return dict(changed, **{rel: as_tsv(head, lines)})
 
 
-def f_no_status_and_a_status_in_the_record():
-    slug, changed, made = a_page_without_a_status()
+def f_no_status_and_a_status_in_the_record(wording):
+    slug, changed, made = a_page_without_a_status(wording)
     head, lines = lines_in(changed, facts(slug))
     return slug, dict(changed, **{facts(slug): as_tsv(head, lines + [made['status']])}), 'a status, read from Wikidata, and a line in the build’s words that Wikidata gives none'
 
 
-def f_no_status_tile_and_the_status_in_the_record():
+def f_no_status_tile_and_the_status_in_the_record(wording):
     """The page shows the tile that says none, and the record still has the status and no line that none was found."""
-    slug, changed, made = a_page_without_a_status()
+    slug, changed, made = a_page_without_a_status(wording)
     head, lines = lines_in(changed, facts(slug))
     kept = as_tsv(head, [r for r in lines if r['fact'] != NO_STATUS_FACT] + [made['status']])
     return slug, dict(changed, **{facts(slug): kept}), 'the page says that Wikidata gives no status with a reference, and its record has the status'
 
 
-def f_a_status_and_the_tile_that_says_none():
+def f_a_status_and_the_tile_that_says_none(wording):
     """A page that shows its status, as the repository has it, and beside it the tile that says that Wikidata gives none."""
-    slug, _, made = a_page_without_a_status()
+    slug, _, made = a_page_without_a_status(wording)
     d = doc(slug)
     d['part'] = d['part'].replace(made['its tile'], made['its tile'] + made['tile'])
     d['boxes'] += made['box']
     return slug, {app(slug): as_file(d)}, 'the page says that Wikidata gives no status with a reference, and its record has the status'
 
 
-def f_neither_a_status_nor_the_words_that_none_was_found():
-    slug, changed, made = a_page_without_a_status()
+def f_neither_a_status_nor_the_words_that_none_was_found(wording):
+    slug, changed, made = a_page_without_a_status(wording)
     changed = on_the_made_page(slug, on_the_made_page(slug, changed, made['tile'], ''), made['box'], '', key='boxes')
     for rel, name in ((facts(slug), 'fact'), (texts(slug), 'key')):
         head, lines = lines_in(changed, rel)
@@ -1533,43 +1561,43 @@ def f_neither_a_status_nor_the_words_that_none_was_found():
     return slug, changed, 'not one status, read from Wikidata, and no line in the build’s words that Wikidata gives none'
 
 
-def f_no_status_words_changed_on_both():
+def f_no_status_words_changed_on_both(wording):
     """Words near the build's, on the page and in the record alike: they are not the build's, so the page says nothing of a status."""
-    slug, changed, _ = a_page_without_a_status()
+    slug, changed, _ = a_page_without_a_status(wording)
     was, now = check.build().sections.NO_STATUS, 'Wikidata gives no status.'
     changed = on_the_made_page(slug, changed, 'data-fact="%s">%s</span>' % (NO_STATUS_FACT, html.escape(was)), 'data-fact="%s">%s</span>' % (NO_STATUS_FACT, now))
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(shown=now)), 'not one status, read from Wikidata, and no line in the build’s words that Wikidata gives none'
 
 
-def f_no_status_words_changed_on_the_page():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_words_changed_on_the_page(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     was = 'data-fact="%s">%s</span>' % (NO_STATUS_FACT, html.escape(check.build().sections.NO_STATUS))
     return slug, on_the_made_page(slug, changed, was, 'data-fact="%s">Wikidata gives no status.</span>' % NO_STATUS_FACT), 'the tile does not say in the build’s words that Wikidata gives none (%s)' % NO_STATUS_FACT
 
 
-def f_no_status_without_where_it_was_looked_for():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_without_where_it_was_looked_for(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     line = '<span data-label>%s</span> ' % html.escape(check.build().sections.NO_STATUS_FROM)
     return slug, on_the_made_page(slug, changed, line, ''), 'the tile does not say that it was looked for on Wikidata alone'
 
 
-def f_no_status_links_another_item():
-    slug, changed, made = a_page_without_a_status()
+def f_no_status_links_another_item(wording):
+    slug, changed, made = a_page_without_a_status(wording)
     other = 'Q%d' % (int(made['item'][1:]) + 1)
     link = re.search(ITS_ITEM, made['tile']).group(0)
     return slug, on_the_made_page(slug, changed, link, link.replace('title=%s&amp;' % made['item'], 'title=%s&amp;' % other)), 'does not link the item the record says was read (%s)' % made['item']
 
 
-def f_no_status_another_item_in_the_record():
-    slug, changed, made = a_page_without_a_status()
+def f_no_status_another_item_in_the_record(wording):
+    slug, changed, made = a_page_without_a_status(wording)
     other = 'Q%d' % (int(made['item'][1:]) + 1)
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(note=r['note'].replace('item %s,' % made['item'], 'item %s,' % other))), \
         'does not link the item the record says was read (%s)' % other
 
 
-def f_no_status_and_a_line_that_states_one():
+def f_no_status_and_a_line_that_states_one(wording):
     """A line of the page's own, on the page and in the record alike, given words that state a status."""
-    slug, changed, _ = a_page_without_a_status()
+    slug, changed, _ = a_page_without_a_status(wording)
     part = json.loads(changed[app(slug)])['part']
     lines = lines_in(changed, facts(slug))[1]
     for r in lines:
@@ -1583,52 +1611,50 @@ def f_no_status_and_a_line_that_states_one():
     return slug, in_the_made_record(slug, changed, r['fact'], lambda x: x.update(shown=now)), 'no status: the line %s of the page states a status' % r['fact']
 
 
-def f_no_status_a_second_line_of_the_record():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_a_second_line_of_the_record(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     head, lines = lines_in(changed, facts(slug))
     again = dict(next(r for r in lines if r['fact'] == NO_STATUS_FACT), fact=NO_STATUS_FACT + '-again')
     return slug, dict(changed, **{facts(slug): as_tsv(head, lines + [again])}), 'no status: not one line of the record, in the Conservation part, that none was found'
 
 
-def f_no_status_line_in_another_part():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_line_in_another_part(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(part='sources')), 'no status: not one line of the record, in the Conservation part, that none was found'
 
 
-def f_no_status_tile_marked_with_a_status():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_tile_marked_with_a_status(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     return slug, on_the_made_page(slug, changed, THE_TILE_BEGINS, THE_TILE_BEGINS.replace('"none"', '"least concern"')), 'has not one tile of the status, marked “none”'
 
 
-def f_no_status_and_what_a_status_means():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_and_what_a_status_means(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     sections = check.build().sections
     line = '<p class="whose"><span data-label>%s</span>' % html.escape(sections.NO_STATUS_FROM)
     means = '<p class="sx-means"><span data-label>%s</span></p>' % html.escape(sections.STATUS_MEANS['least concern'])
     return slug, on_the_made_page(slug, changed, line, means + line), 'the page says what a status means'
 
 
-def f_no_status_and_more_in_the_tile():
+def f_no_status_and_more_in_the_tile(wording):
     """A line more in the tile, of fixed words that the pages' list approves: the tile is the build's lines and nothing else."""
-    slug, changed, made = a_page_without_a_status()
+    slug, changed, made = a_page_without_a_status(wording)
     title = re.search(r'<p class="kicker" data-label>[^<]*</p>', made['tile']).group(0)
     line = '<p class="whose"><span data-label>%s</span>' % html.escape(check.build().sections.NO_STATUS_FROM)
     return slug, on_the_made_page(slug, changed, line, title.replace('class="kicker"', 'class="sx-statusword"') + line), 'the tile is not written as the build writes it'
 
 
-def f_no_status_and_an_i_named_by_other_words():
+def f_no_status_and_an_i_named_by_other_words(wording):
     """The “i” of the note is named, for a screen reader, by other words than the note's own."""
-    slug, changed, made = a_page_without_a_status()
+    slug, changed, made = a_page_without_a_status(wording)
     name = re.search(r'<button type="button" class="i" popovertarget="[^"]*" aria-label="([^"]*)">', made['tile'])
     return slug, on_the_made_page(slug, changed, name.group(0), name.group(0).replace(name.group(1), 'Where this is from: Endangered')), 'the tile is not written as the build writes it'
 
 
-def f_no_status_and_a_box_that_says_other_words():
+def f_no_status_and_a_box_that_says_other_words(wording):
     """What was read for it, changed in the note's box and in the record's text of the box alike, and not in the record's line."""
-    slug, changed, made = a_page_without_a_status()
-    now = made['looked'].replace('it has no statement', 'it has a statement')
-    if now == made['looked']:
-        raise CannotPlant('the build’s words for what was read are not the words this test changes')
+    slug, changed, made = a_page_without_a_status(wording)
+    now = in_other_words(made['looked'])
     changed = on_the_made_page(slug, changed, '>%s</p>' % html.escape(made['looked']), '>%s</p>' % html.escape(now), key='boxes')
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(text=now), rel=texts(slug)), \
         'no status: no box of the page says what the line %s of the record says was read for it' % NO_STATUS_FACT
@@ -1641,8 +1667,8 @@ def a_tile_without_a_mark(made, opens='<div class="sx-tile sx-status">'):
 
 def a_second_tile(opens, in_the_box=False):
     """A fault: such a tile after the tile that says none, or in the note's box; its tag written in one way or another."""
-    def plant():
-        slug, changed, made = a_page_without_a_status()
+    def plant(wording):
+        slug, changed, made = a_page_without_a_status(wording)
         if in_the_box:
             changed = on_the_made_page(slug, changed, made['box'], made['box'][:-len('</div>')] + a_tile_without_a_mark(made, opens) + '</div>', key='boxes')
         else:
@@ -1654,8 +1680,8 @@ def a_second_tile(opens, in_the_box=False):
 def the_tile_in_another_part(leaving=lambda made: ''):
     """A fault: the tile that says none stands in another part than the Conservation part, as that part's first thing;
     where it stood, nothing is left, or what the fault leaves there."""
-    def plant():
-        slug, changed, made = a_page_without_a_status()
+    def plant(wording):
+        slug, changed, made = a_page_without_a_status(wording)
         other = re.search(r'<section class="part[^"]*" id="(?!conservation")[a-z]+"[^>]*>', json.loads(changed[app(slug)])['part'])
         if not other:
             raise CannotPlant('the made-up page has no part but its Conservation part')
@@ -1666,8 +1692,8 @@ def the_tile_in_another_part(leaving=lambda made: ''):
 
 def an_i_named(name):
     """A fault: the “i” of the note is named by a beginning of the note's words, by none of them, or by more than them."""
-    def plant():
-        slug, changed, made = a_page_without_a_status()
+    def plant(wording):
+        slug, changed, made = a_page_without_a_status(wording)
         was = re.search(r'<button type="button" class="i" popovertarget="[^"]*" aria-label="([^"]*)">', made['tile'])
         if html.escape(name) == was.group(1):
             raise CannotPlant('the “i” of the made-up page is named so already')
@@ -1678,8 +1704,8 @@ def an_i_named(name):
 def in_the_tile(place, word='Close'):
     """A fault: a fixed word of the tile gives way to another fixed word of the pages' list, one that this page shows
     elsewhere, so that the page's list of its fixed words stays what it is and the tile alone can say it."""
-    def plant():
-        slug, changed, made = a_page_without_a_status()
+    def plant(wording):
+        slug, changed, made = a_page_without_a_status(wording)
         was = [m for m in re.finditer(place, made['tile'])]
         if len(was) != 1 or 'data-label>%s</' % word not in made['box'] or was[0].group(1) == word:
             raise CannotPlant('the tile does not hold such a fixed word once, or the page does not show the word “%s” elsewhere' % word)
@@ -1688,30 +1714,28 @@ def in_the_tile(place, word='Close'):
     return plant
 
 
-def f_no_status_and_what_was_read_in_other_words():
+def f_no_status_and_what_was_read_in_other_words(wording):
     """What was read for it in words that are not the build's, in the record's line, in the record's text of the box and
     in the box alike: the three agree, and the record's line is held to the build's words."""
-    slug, changed, made = a_page_without_a_status()
-    now = made['looked'].replace('it has no statement', 'it holds no statement')
-    if now == made['looked']:
-        raise CannotPlant('the build’s words for what was read are not the words this test changes')
+    slug, changed, made = a_page_without_a_status(wording)
+    now = in_other_words(made['looked'])
     changed = on_the_made_page(slug, changed, '>%s</p>' % html.escape(made['looked']), '>%s</p>' % html.escape(now), key='boxes')
     changed = in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(text=now), rel=texts(slug))
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(note=r['note'].replace(made['looked'], now))), \
         'no status: the line %s of the record does not say in the build’s words what was read for one' % NO_STATUS_FACT
 
 
-def f_no_status_note_begins_in_other_words():
+def f_no_status_note_begins_in_other_words(wording):
     """The record's note has the build's words for what was read, after other words than the record's for a thing not found."""
-    slug, changed, made = a_page_without_a_status()
+    slug, changed, made = a_page_without_a_status(wording)
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(note='it was looked for; read for it: %s' % made['looked'])), \
         'no status: the line %s of the record does not say in the build’s words what was read for one' % NO_STATUS_FACT
 
 
 def a_line_on_a_status(words):
     """A fault: a line in fixed words of the build's about a status that was read, written into the tile that says none."""
-    def plant():
-        slug, changed, _ = a_page_without_a_status()
+    def plant(wording):
+        slug, changed, _ = a_page_without_a_status(wording)
         sections = check.build().sections
         line = '<p class="whose"><span data-label>%s</span>' % html.escape(sections.NO_STATUS_FROM)
         return slug, on_the_made_page(slug, changed, line, '<p class="sx-also"><span data-label>%s</span></p>' % html.escape(words(sections)) + line), 'the page says what a status means'
@@ -1721,8 +1745,8 @@ def a_line_on_a_status(words):
 def a_status_and(more):
     """A fault: a page that shows its status, as the repository has it, and in the tile of its status one thing of a
     page that shows none."""
-    def plant():
-        slug, _, made = a_page_without_a_status()
+    def plant(wording):
+        slug, _, made = a_page_without_a_status(wording)
         d = doc(slug)
         now = more(made['its tile'], check.build().sections)
         if now == made['its tile']:
@@ -1732,14 +1756,14 @@ def a_status_and(more):
     return plant
 
 
-def f_no_status_line_read_from_wikidata():
-    slug, changed, _ = a_page_without_a_status()
+def f_no_status_line_read_from_wikidata(wording):
+    slug, changed, _ = a_page_without_a_status(wording)
     return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(source_kind='wikidata')), 'no status: not one line of the record, in the Conservation part, that none was found'
 
 
-def f_no_status_and_the_year_of_a_status():
+def f_no_status_and_the_year_of_a_status(wording):
     """The line that gives the year of a status, as the page had it in its status's tile, written into the tile that says none."""
-    slug, changed, made = a_page_without_a_status()
+    slug, changed, made = a_page_without_a_status(wording)
     year = re.search(r'<span data-wd="wd:P141:year">[^<]*</span>', made['its tile'])
     line = '<p class="whose"><span data-label>%s</span>' % html.escape(check.build().sections.NO_STATUS_FROM)
     if not year:
@@ -1747,10 +1771,10 @@ def f_no_status_and_the_year_of_a_status():
     return slug, on_the_made_page(slug, changed, line, '<p class="whose">%s</p>' % year.group(0) + line), 'the page says what a status means, where one was read or of which year it is'
 
 
-def f_no_status_and_a_tie_of_a_status():
+def f_no_status_and_a_tie_of_a_status(wording):
     """The line that says where a status was read, tied to Wikidata's statement of one, as the page had it in the box of
     its status, written into the note's box."""
-    slug, changed, made = a_page_without_a_status()
+    slug, changed, made = a_page_without_a_status(wording)
     tie = re.search(r'<span data-source="wikidata" data-of="wd:P141">[^<]*</span>', made['its box'])
     if not tie:
         raise CannotPlant('the box of the status that the made-up page lost has no line tied to Wikidata’s statement')
@@ -1758,11 +1782,11 @@ def f_no_status_and_a_tie_of_a_status():
         'the page says what a status means, where one was read or of which year it is'
 
 
-def a_page_without_a_status_is_taken():
+def a_page_without_a_status_is_taken(wording):
     """The other side of the faults below: a page that says in the build's words, in the tile the generator writes for
     it, that Wikidata gives no status with a reference, with the note's line of the record and no line of a status,
     is named for nothing but its hashes."""
-    slug, changed, _ = a_page_without_a_status()
+    slug, changed, _ = a_page_without_a_status(wording)
     return not beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
 
 
@@ -1799,64 +1823,90 @@ def the_tiles_fixed_words_are_the_generators():
             and filled('make.py', check.THE_I_OF_A_NOTE) == ['pid', 'E(name)', 'self._label(%r)' % check.THE_I])
 
 
-FAULTS += (
-    ('Wikidata, no status: the record has the line that none was found and a status as well', ('source',), f_no_status_and_a_status_in_the_record),
-    ('Wikidata, no status: the page shows the tile that says none, and the record has the status and no line that none was found', ('source',),
+def the_pages_of_the_wordings_differ_in_what_was_read_alone():
+    """The build has one wording or more, and the page made for each is the page made for the first with other words
+    for what was read: in the record's note, in the record's text of the note's box, in the box and in the reading, and
+    in no other place. Each says the words of its own wording."""
+    sections = check.build().sections
+    if not WORDINGS or len(set(sections.NO_STATUS_LOOKED.values())) != len(WORDINGS):
+        return False
+    slug, first, made = a_page_without_a_status(WORDINGS[0])
+    for wording in WORDINGS:
+        its_slug, changed, its = a_page_without_a_status(wording)
+        said = re.fullmatch(check.as_pattern(sections.NO_STATUS_LOOKED[wording], r'Q\d+', check.A_DAY), its['looked'])
+        if its_slug != slug or not said or sorted(changed) != sorted(first):
+            return False
+        if any(changed[rel].replace(its['looked'], made['looked']).replace(html.escape(its['looked']), html.escape(made['looked'])) != first[rel] for rel in first):
+            return False
+    return True
+
+
+# The faults of a page that shows no status: what is planted, the kinds of finding that must name it, and how, for the
+# page of one wording.
+NO_STATUS_FAULTS = (
+    ('the record has the line that none was found and a status as well', ('source',), f_no_status_and_a_status_in_the_record),
+    ('the page shows the tile that says none, and the record has the status and no line that none was found', ('source',),
      f_no_status_tile_and_the_status_in_the_record),
-    ('Wikidata, no status: a page that shows its status, with the tile that says none beside it', ('source',), f_a_status_and_the_tile_that_says_none),
-    ('Wikidata, no status: a page that shows its status, and the tile of the status is marked “none”', ('source',),
+    ('a page that shows its status, with the tile that says none beside it', ('source',), f_a_status_and_the_tile_that_says_none),
+    ('a page that shows its status, and the tile of the status is marked “none”', ('source',),
      a_status_and(lambda tile, sections: re.sub(r'data-status="[^"]*"', 'data-status="none"', tile, count=1))),
-    ('Wikidata, no status: a page that shows its status, and in the tile the words that Wikidata gives none', ('source',),
+    ('a page that shows its status, and in the tile the words that Wikidata gives none', ('source',),
      a_status_and(lambda tile, sections: tile.replace('<p class="whose">', '<p class="sx-also">%s</p><p class="whose">' % html.escape(sections.NO_STATUS), 1))),
-    ('Wikidata, no status: a page that shows its status, and in the tile the line that it was looked for on Wikidata alone', ('source',),
+    ('a page that shows its status, and in the tile the line that it was looked for on Wikidata alone', ('source',),
      a_status_and(lambda tile, sections: tile.replace('<p class="whose">', '<p class="sx-also"><span data-label>%s</span></p><p class="whose">' % html.escape(sections.NO_STATUS_FROM), 1))),
-    ('Wikidata, no status: neither a status nor the words that none was found', ('source',), f_neither_a_status_nor_the_words_that_none_was_found),
-    ('Wikidata, no status: the words that none was found changed on the page and in the record alike', ('source',), f_no_status_words_changed_on_both),
-    ('Wikidata, no status: the words that none was found changed in the tile', ('source',), f_no_status_words_changed_on_the_page),
-    ('Wikidata, no status: the line that it was looked for on Wikidata alone taken out of the tile', ('source',), f_no_status_without_where_it_was_looked_for),
-    ('Wikidata, no status: the tile links another item than the line of the record names', ('source',), f_no_status_links_another_item),
-    ('Wikidata, no status: another item named in the line of the record', ('source',), f_no_status_another_item_in_the_record),
-    ('Wikidata, no status: a line of the page’s own states a status', ('source',), f_no_status_and_a_line_that_states_one),
-    ('Wikidata, no status: a second line of the record that none was found', ('source',), f_no_status_a_second_line_of_the_record),
-    ('Wikidata, no status: the line that none was found stands in another part of the record', ('source',), f_no_status_line_in_another_part),
-    ('Wikidata, no status: the tile marked with a status', ('source',), f_no_status_tile_marked_with_a_status),
-    ('Wikidata, no status: a line on what a status means written into the tile', ('source',), f_no_status_and_what_a_status_means),
-    ('Wikidata, no status: a line more in the tile, of words the pages’ list approves', ('source',), f_no_status_and_more_in_the_tile),
-    ('Wikidata, no status: the “i” of the note named by other words than the note’s', ('source',), f_no_status_and_an_i_named_by_other_words),
-    ('Wikidata, no status: the note’s box says other words than the line of the record says were read', ('source',), f_no_status_and_a_box_that_says_other_words),
-    ('Wikidata, no status: what was read for it in other words than the build’s, in the record’s line, its text of the box and the box alike', ('source',),
+    ('neither a status nor the words that none was found', ('source',), f_neither_a_status_nor_the_words_that_none_was_found),
+    ('the words that none was found changed on the page and in the record alike', ('source',), f_no_status_words_changed_on_both),
+    ('the words that none was found changed in the tile', ('source',), f_no_status_words_changed_on_the_page),
+    ('the line that it was looked for on Wikidata alone taken out of the tile', ('source',), f_no_status_without_where_it_was_looked_for),
+    ('the tile links another item than the line of the record names', ('source',), f_no_status_links_another_item),
+    ('another item named in the line of the record', ('source',), f_no_status_another_item_in_the_record),
+    ('a line of the page’s own states a status', ('source',), f_no_status_and_a_line_that_states_one),
+    ('a second line of the record that none was found', ('source',), f_no_status_a_second_line_of_the_record),
+    ('the line that none was found stands in another part of the record', ('source',), f_no_status_line_in_another_part),
+    ('the tile marked with a status', ('source',), f_no_status_tile_marked_with_a_status),
+    ('a line on what a status means written into the tile', ('source',), f_no_status_and_what_a_status_means),
+    ('a line more in the tile, of words the pages’ list approves', ('source',), f_no_status_and_more_in_the_tile),
+    ('the “i” of the note named by other words than the note’s', ('source',), f_no_status_and_an_i_named_by_other_words),
+    ('the note’s box says other words than the line of the record says were read', ('source',), f_no_status_and_a_box_that_says_other_words),
+    ('what was read for it in other words than the build’s, in the record’s line, its text of the box and the box alike', ('source',),
      f_no_status_and_what_was_read_in_other_words),
-    ('Wikidata, no status: the record’s note has the build’s words for what was read after another beginning than the record’s', ('source',),
+    ('the record’s note has the build’s words for what was read after another beginning than the record’s', ('source',),
      f_no_status_note_begins_in_other_words),
-    ('Wikidata, no status: the line that none was found is said to be read from Wikidata', ('source',), f_no_status_line_read_from_wikidata),
-    ('Wikidata, no status: a second tile of the status after the tile, without a mark', ('source',), a_second_tile('<div class="sx-tile sx-status">')),
-    ('Wikidata, no status: such a second tile with another attribute', ('source',), a_second_tile('<div class="sx-tile sx-status" data-status-was="endangered">')),
-    ('Wikidata, no status: such a second tile with its classes in another order', ('source',), a_second_tile('<div class="sx-status sx-tile">')),
-    ('Wikidata, no status: such a second tile with its classes in other quotes', ('source',), a_second_tile("<div class='sx-tile sx-status'>")),
-    ('Wikidata, no status: such a second tile in the note’s box', ('source',), a_second_tile('<div class="sx-tile sx-status">', in_the_box=True)),
-    ('Wikidata, no status: the tile stands in another part than the Conservation part', ('source',), the_tile_in_another_part()),
-    ('Wikidata, no status: the tile stands in another part, and a tile without a mark is left in the Conservation part', ('source',),
+    ('the line that none was found is said to be read from Wikidata', ('source',), f_no_status_line_read_from_wikidata),
+    ('a second tile of the status after the tile, without a mark', ('source',), a_second_tile('<div class="sx-tile sx-status">')),
+    ('such a second tile with another attribute', ('source',), a_second_tile('<div class="sx-tile sx-status" data-status-was="endangered">')),
+    ('such a second tile with its classes in another order', ('source',), a_second_tile('<div class="sx-status sx-tile">')),
+    ('such a second tile with its classes in other quotes', ('source',), a_second_tile("<div class='sx-tile sx-status'>")),
+    ('such a second tile in the note’s box', ('source',), a_second_tile('<div class="sx-tile sx-status">', in_the_box=True)),
+    ('the tile stands in another part than the Conservation part', ('source',), the_tile_in_another_part()),
+    ('the tile stands in another part, and a tile without a mark is left in the Conservation part', ('source',),
      the_tile_in_another_part(a_tile_without_a_mark)),
-    ('Wikidata, no status: the “i” of the note named by the first letter of the note’s words', ('source',), an_i_named('Where this is from: W')),
-    ('Wikidata, no status: the “i” named by the note’s first three words', ('source',), an_i_named('Where this is from: Wikidata gives no')),
-    ('Wikidata, no status: the “i” named by the note’s first four words and “…”', ('source',), an_i_named('Where this is from: Wikidata gives no status…')),
-    ('Wikidata, no status: the “i” named by “…” alone', ('source',), an_i_named('Where this is from: …')),
-    ('Wikidata, no status: the “i” named by the note’s words and “…” after them', ('source',), an_i_named('Where this is from: Wikidata gives no status with a reference.…')),
-    ('Wikidata, no status: the tile’s small title is another fixed word of the page', ('source',),
+    ('the “i” of the note named by the first letter of the note’s words', ('source',), an_i_named('Where this is from: W')),
+    ('the “i” named by the note’s first three words', ('source',), an_i_named('Where this is from: Wikidata gives no')),
+    ('the “i” named by the note’s first four words and “…”', ('source',), an_i_named('Where this is from: Wikidata gives no status…')),
+    ('the “i” named by “…” alone', ('source',), an_i_named('Where this is from: …')),
+    ('the “i” named by the note’s words and “…” after them', ('source',), an_i_named('Where this is from: Wikidata gives no status with a reference.…')),
+    ('the tile’s small title is another fixed word of the page', ('source',),
      in_the_tile(r'<p class="kicker" data-label>([^<]*)</p>')),
-    ('Wikidata, no status: the words of the tile’s link are another fixed word of the page', ('source',), in_the_tile(r'<a href="[^"]*" data-label>([^<]*)</a>')),
-    ('Wikidata, no status: the letter of the tile’s “i” is another fixed word of the page', ('source',),
+    ('the words of the tile’s link are another fixed word of the page', ('source',), in_the_tile(r'<a href="[^"]*" data-label>([^<]*)</a>')),
+    ('the letter of the tile’s “i” is another fixed word of the page', ('source',),
      in_the_tile(r'<span aria-hidden="true" data-label>([^<]*)</span>')),
-    ('Wikidata, no status: the line that a status was read from Wikidata alone written into the tile', ('source',), a_line_on_a_status(lambda sections: sections.STATUS_FROM)),
-    ('Wikidata, no status: the line of a status’s box that it was read from Wikidata alone written into the tile', ('source',),
+    ('the line that a status was read from Wikidata alone written into the tile', ('source',), a_line_on_a_status(lambda sections: sections.STATUS_FROM)),
+    ('the line of a status’s box that it was read from Wikidata alone written into the tile', ('source',),
      a_line_on_a_status(lambda sections: sections.STATUS_READ_NOTE)),
-    ('Wikidata, no status: the small title of what Wikipedia’s article says of a status written into the tile', ('source',), a_line_on_a_status(lambda sections: sections.STATUS_ALSO)),
-    ('Wikidata, no status: the line that gives the year of a status written into the tile', ('source',), f_no_status_and_the_year_of_a_status),
-    ('Wikidata, no status: a line tied to Wikidata’s statement of a status written into the note’s box', ('source',), f_no_status_and_a_tie_of_a_status),
+    ('the small title of what Wikipedia’s article says of a status written into the tile', ('source',), a_line_on_a_status(lambda sections: sections.STATUS_ALSO)),
+    ('the line that gives the year of a status written into the tile', ('source',), f_no_status_and_the_year_of_a_status),
+    ('a line tied to Wikidata’s statement of a status written into the note’s box', ('source',), f_no_status_and_a_tie_of_a_status),
 )
-MEASURES += (
+FAULTS += tuple(('Wikidata, no status, said in the wording “%s”: %s' % (wording, words), kinds, (lambda plant=plant, wording=wording: plant(wording)))
+                for wording in WORDINGS for words, kinds, plant in NO_STATUS_FAULTS)
+MEASURES += tuple(
     ('a page that says in the build’s fixed words, in the tile the generator writes for it, that Wikidata gives no status with a reference, with the '
-     'note’s line of the record and no line of a status, is named for nothing but its hashes', a_page_without_a_status_is_taken),
+     'note’s line of the record and no line of a status, is named for nothing but its hashes: what was read for it said in the wording “%s”' % wording,
+     (lambda wording=wording: a_page_without_a_status_is_taken(wording))) for wording in WORDINGS)
+MEASURES += (
+    ('the wordings are the build’s own, read from the repository’s copy of the generator: there is one or more, and the pages made for them differ '
+     'in what their record and their box say was read, and in nothing else', the_pages_of_the_wordings_differ_in_what_was_read_alone),
     ('the check reads that tile, and the “i” in it, by the lines of the repository’s copy of the generator', the_tile_is_read_by_the_generators_own_lines),
     ('and it knows the tile’s small title, the words of its link and the letter of an “i” by what that generator fills the two lines with', the_tiles_fixed_words_are_the_generators),
     ('it names an “i” as the generator’s own line names one: by the first seven words of its statement, and “…” only where there are more',
@@ -1864,6 +1914,319 @@ MEASURES += (
     ('the elements of a class are counted as a browser’s reader finds them: in whichever order and quotes the classes are written, on any tag',
      check.elements_of('<div class="a b"><p class=\'b a\'>x</p><i CLASS="B">x</i><b class="ab">x</b><u class=b>x</u><s>class="b"</s></div>', 'b')
      == ['<div class="a b">', "<p class='b a'>", '<i CLASS="B">', '<u class=b>']),
+)
+
+
+# ---- a line of the page's own that rests on a value of the game card ----
+# The build lets a line of a page name a value of the card among its grounds (page/sections.py: a spec's line says
+# "on": ["card:nest"]). The line is a sentence in the page's own words, read by a second reader like every other; its
+# row of the record is of the kind `say` on the source `card`, the line's box holds the card's block, and the sources
+# at the page's end have the card's line. No page of the repository need have such a line: one is made here, in
+# memory, of a page that shows the card's own word. The line's words are this test's own and say nothing of a bird.
+# The card's block is written by the generator itself: its own writer of a box (page/sections.py, passage_html), run
+# on a stand-in that holds a card and nothing else. The row has, where the generator writes fixed words, the words of
+# the page's own row of the card's own word, which the generator wrote; the tile and the box around the block are
+# written as the generator writes those of every line. Where the line rests on a sentence of Wikipedia's as well, the
+# sentence is one the page already rests on, with its row and its block as the page has them.
+
+A_LINE_ON_THE_CARD = 'Made up for this test: this line of the page’s own names the game card among its grounds.'
+ON_THE_CARD = 'cardline'
+THE_CARDS_COLUMN = {'nest': 'Nest type', 'common': 'Common name', 'points': 'Victory points'}      # the site's card data, by the build's name of a value
+THE_CARD_AMONG_THE_SOURCES = r'<li><span data-label>[^<]*</span> <span data-source="card">Read from ([^<]*)\.</span></li>'
+# The names by which the check knows the generator's words for the card. A check that has none of them knows no line of
+# the page's own on the card, and the measures below say so.
+THE_CHECKS_WORDS_FOR_THE_CARD = ('CARD_VALUES', 'CARD_PASSAGE', 'CARD_BOOK', 'CARD_BLOCK', 'CARD_AMONG_THE_SOURCES')
+A_BOX = (r'<div popover id="%s" class="pop" aria-label="[^"]*"><button type="button" class="shut" popovertarget="%s" popovertargetaction="hide" data-label>Close</button>'
+         r'(.*)</div>')
+_ON_THE_CARD = {}
+
+
+def a_stand_in(card):
+    """A bird of the build's that holds a card and nothing else: what the generator's writer of a box needs for the
+    card's block, and its writers of a fixed word and of a marked text (page/sections.py: passage_html, L, T)."""
+    sections = check.build().sections
+    bird = sections.SBird.__new__(sections.SBird)
+    bird.name, bird.data, bird.relabel, bird.labels, bird.texts = 'made up for this test', {'card': card}, {}, set(), []
+    return bird
+
+
+def the_generators_block(key, value, read_from):
+    """The card's block in the box of a line that rests on a value of the card, as the generator writes it."""
+    return a_stand_in({key: value, 'from': read_from}).passage_html('card:' + key)
+
+
+def boxes_of(d):
+    """{id: the box} of the file the site is given."""
+    return {re.match(r'<div popover id="([^"]+)"', b).group(1): b for b in re.split(r'(?=<div popover id=")', d['boxes']) if b}
+
+
+def a_page_with_a_line_on_the_card(key='nest', beside_wikipedia=False):
+    """(slug, the changed files, what it was made with) of a page with a line of its own that rests on a value of the
+    card, made in memory as said above: on the card alone, or, after a sentence of Wikipedia's that the page already
+    rests on, on that sentence and the card. What it was made with: the line's name in the record, its entry, the
+    card's value, the passage, where the card's values were read, the card's block and the line's box."""
+    if (key, beside_wikipedia) in _ON_THE_CARD:
+        slug, changed, made = _ON_THE_CARD[(key, beside_wikipedia)]
+        return slug, dict(changed), dict(made)
+    E, entry, fact, shown = html.escape, 'card:' + key, ON_THE_CARD, A_LINE_ON_THE_CARD
+    for slug in BIRDS:
+        card, d = CARDS.get(NAME[slug]), doc(slug)
+        f_head, f_rows = rows(facts(slug))
+        own = [r for r in f_rows if r['source_kind'] == 'card']
+        sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+        among = re.findall(THE_CARD_AMONG_THE_SOURCES, sources.group(0)) if sources else []
+        # a page that shows the card's own word once, and names the card among its sources: the generator wrote both
+        if (card is None or card.get(THE_CARDS_COLUMN[key]) is None or len(own) != 1 or own[0]['kind'] != 'card' or len(among) != 1
+                or not own[0]['book'].endswith(html.unescape(among[0])) or any(r['fact'] == fact for r in f_rows)):
+            continue
+        boxes, beside, its_block = boxes_of(d), None, ''
+        if beside_wikipedia:
+            for r in f_rows:        # a line that rests on one sentence of Wikipedia's, whose box holds that sentence's block and nothing else
+                box = re.fullmatch(A_BOX % ((re.escape('p-%s-%s' % (slug, r['fact'])),) * 2), boxes.get('p-%s-%s' % (slug, r['fact']), ''), re.S)
+                if (WIKIPEDIA_LINE(r) and sum(1 for x in f_rows if x['fact'] == r['fact']) == 1 and box
+                        and box.group(1).count(' data-of="') == 1 and ' data-source="wikipedia" data-of="%s"' % E(r['entry']) in box.group(1)):
+                    beside, its_block = r, box.group(1)
+                    break
+            if beside is None:
+                continue
+        part_of_it = (beside or own[0])['part']
+        section = re.search(A_STANDING_SECTION % part_of_it, d['part'], re.S)
+        if section and d['part'].count(section.group(0)) == 1:
+            break
+    else:
+        raise CannotPlant('no page shows the card’s own word once and names the card among its sources%s, to give a line that rests on the card'
+                          % (', and has a line that rests on one sentence of Wikipedia’s' if beside_wikipedia else ''))
+    value, read_from = card[THE_CARDS_COLUMN[key]], html.unescape(among[0])
+    block = the_generators_block(key, value, read_from)
+    passage = html.unescape(re.search(r' data-passage="%s">([^<]*)<' % re.escape(E(entry)), block).group(1))
+    box_id, name = 'p-%s-%s' % (slug, fact), E(check.name_of_an_i(shown))
+    tile = ('<div class="sx-tile sx-l"><p class="sx-line"><span class="st" data-fact="%s">%s</span><span class="tie"> <button type="button" class="i" '
+            'popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>i</span></button></span></p></div>' % (fact, E(shown), box_id, name))
+    box = ('<div popover id="%s" class="pop" aria-label="%s"><button type="button" class="shut" popovertarget="%s" popovertargetaction="hide" data-label>Close</button>'
+           '%s%s</div>' % (box_id, name, box_id, its_block, block))
+    d['part'] = d['part'].replace(section.group(0), section.group(0)[:-len('</section>')] + tile + '</section>', 1)
+    d['boxes'] += box
+    d['labels'] = pieces.fixed_words(REPO.approved_words(), d['part'], d['boxes'])
+    read = 'true (round %s)' % A_ROUND_OF_THIS_TEST
+    on_the_card = dict(dict.fromkeys(f_head, ''), bird=NAME[slug], page='sections/%s.html' % slug, section=(beside or own[0])['section'], fact=fact, kind='say',
+                       shown=shown, passage_no='1 of 1', entry=entry, passage=passage, book=own[0]['book'], note=own[0]['note'], part=part_of_it,
+                       source_kind='card', second_reader=read)
+    lines = [on_the_card] if beside is None else [dict(beside, fact=fact, shown=shown, passage_no='1 of 2', second_reader=read), dict(on_the_card, passage_no='2 of 2')]
+    t_head, t_rows = rows(texts(slug))
+    for mark, of, text in (('data-passage', entry, passage), ('data-source', 'card', 'From %s.' % read_from)):
+        if not any((r['mark'], r['key'], r['text']) == (mark, of, text) for r in t_rows):
+            t_rows.append(dict(zip(t_head, ('sections/%s.html' % slug, mark, of, text, 'made up for this test'))))
+    changed = {app(slug): as_file(d), facts(slug): as_tsv(f_head, f_rows + lines), texts(slug): as_tsv(t_head, t_rows)}
+    changed.update(with_a_reading(slug, {'bird': NAME[slug], 'fact': fact, 'kind': 'say', 'round': A_ROUND_OF_THIS_TEST, 'verdict': 'true', 'line': shown,
+                                         'key_sha256': '0' * 64, 'note': 'made up for this test'}))
+    made = {'fact': fact, 'entry': entry, 'key': key, 'value': value, 'passage': passage, 'read from': read_from, 'block': block, 'box': box}
+    _ON_THE_CARD[(key, beside_wikipedia)] = (slug, changed, made)
+    return a_page_with_a_line_on_the_card(key, beside_wikipedia)
+
+
+def with_a_text(slug, changed, mark, key, text):
+    """The files of a page changed in memory, with one more line among the record's texts."""
+    head, lines = lines_in(changed, texts(slug))
+    return dict(changed, **{texts(slug): as_tsv(head, lines + [dict(zip(head, ('sections/%s.html' % slug, mark, key, text, 'made up for this test')))])})
+
+
+def the_line_on_the_card(words):
+    """How a finding names the made-up line: by its name in the record, by what it rests on, and by what is wrong."""
+    return 'the line %s: %s' % (ON_THE_CARD, words)
+
+
+def f_cards_line_value_changed_in_the_record_and_the_box():
+    """Another value than the card data has, in the record's passage, in the line's box and in the record's text of the
+    box alike: the three agree with each other, and not with the site's card data."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    other = 'platform' if str(made['value']) != 'platform' else 'bowl'
+    block = the_generators_block(made['key'], other, made['read from'])
+    passage = html.unescape(re.search(r' data-passage="[^"]*">([^<]*)<', block).group(1))
+    changed = on_the_made_page(slug, changed, made['box'], made['box'].replace(made['block'], block), key='boxes')
+    changed = in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(passage=passage))
+    return slug, with_a_text(slug, changed, 'data-passage', made['entry'], passage), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and the record’s passage is not what the build writes for that value' % made['entry'])
+
+
+def f_cards_line_rests_on_a_value_the_check_does_not_read():
+    """The line rests on another value of the card, one the build's card data may hold and the check does not read in
+    the site's: in the record's entry and passage, in the line's box and in the record's text of the box alike."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    key = 'points'
+    value = CARDS[NAME[slug]].get(THE_CARDS_COLUMN[key])
+    if value is None:
+        raise CannotPlant('the card of %s has no “%s”' % (slug, THE_CARDS_COLUMN[key]))
+    block = the_generators_block(key, value, made['read from'])
+    passage = html.unescape(re.search(r' data-passage="[^"]*">([^<]*)<', block).group(1))
+    changed = on_the_made_page(slug, changed, made['box'], made['box'].replace(made['block'], block), key='boxes')
+    changed = in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(entry='card:' + key, passage=passage))
+    return slug, with_a_text(slug, changed, 'data-passage', 'card:' + key, passage), \
+        the_line_on_the_card('a line of the page’s own rests on “card:%s”, which is no value of the card that this check reads' % key)
+
+
+def f_cards_line_without_the_cards_block():
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, on_the_made_page(slug, changed, made['box'], made['box'].replace(made['block'], ''), key='boxes'), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and its box does not hold the game card’s block' % made['entry'])
+
+
+def f_cards_line_without_the_card_among_the_sources():
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    line = re.search(THE_CARD_AMONG_THE_SOURCES, json.loads(changed[app(slug)])['part'])
+    return slug, on_the_made_page(slug, changed, line.group(0), ''), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and the sources at the page’s end do not have the game card’s line' % made['entry'])
+
+
+def f_cards_line_of_another_kind():
+    """A row on the card that is neither the card's own word nor a line of the page's own: a book's figure, by its kind."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(kind='number')), \
+        the_line_on_the_card('a row of the kind “number” rests on the game card (%s)' % made['entry'])
+
+
+def f_cards_line_said_to_be_a_books():
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(book='A History of Birds Made Up For This Test, volume 1')), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and its row of the record is not the game card’s alone' % made['entry'])
+
+
+def f_cards_line_with_a_licence_and_an_address():
+    """The row keeps what a row of Wikipedia's keeps, a licence and an address, beside the card's `book`."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    return slug, in_the_made_record(slug, changed, ON_THE_CARD, lambda r: r.update(licence='CC BY-SA 4.0', scan='https://en.wikipedia.org/w/index.php?title=Bird&oldid=1')), \
+        the_line_on_the_card('a line of the page’s own rests on “%s”, and its row of the record is not the game card’s alone' % made['entry'])
+
+
+def f_cards_line_that_no_second_reader_read():
+    """The line is the page's own, whatever it rests on: without a reading of its present words it is named as every
+    line of the page's own is, by the readings."""
+    slug, changed, made = a_page_with_a_line_on_the_card()
+    files = {}
+    for rel in changed:
+        if rel == check.READINGS or rel.startswith(check.READINGS_FOLDER + '/'):
+            data = json.loads(changed[rel])
+            data['readings'] = [x for x in data['readings'] if not (x['bird'] == NAME[slug] and x['fact'] == ON_THE_CARD)]
+            files[rel] = as_file(data)
+    if not files:
+        raise CannotPlant('the made-up page has no reading of its line')
+    return slug, dict(changed, **files), 'the line %s has no reading of round %s on the words it has today' % (ON_THE_CARD, A_ROUND_OF_THIS_TEST)
+
+
+CARDS_LINE_FAULTS = (
+    ('the card, a line of the page’s own: another value than the card data has, in the record’s passage and in the line’s box alike', ('source',),
+     f_cards_line_value_changed_in_the_record_and_the_box),
+    ('the card, a line of the page’s own: it rests on a value of the card that the check does not read (card:points), in the record and in the box alike', ('source',),
+     f_cards_line_rests_on_a_value_the_check_does_not_read),
+    ('the card, a line of the page’s own: the card’s block taken out of the line’s box', ('source',), f_cards_line_without_the_cards_block),
+    ('the card, a line of the page’s own: the card’s line taken out of the sources at the page’s end', ('source',), f_cards_line_without_the_card_among_the_sources),
+    ('the card, a line of the page’s own: its row of the record given another kind (a book’s figure)', ('source',), f_cards_line_of_another_kind),
+    ('the card, a line of the page’s own: its row of the record names a book where it names the card', ('source',), f_cards_line_said_to_be_a_books),
+    ('the card, a line of the page’s own: its row of the record keeps a licence and an address', ('source',), f_cards_line_with_a_licence_and_an_address),
+)
+FAULTS += CARDS_LINE_FAULTS + (
+    ('the card, a line of the page’s own: no second reader read it on the words it has today', ('reading',), f_cards_line_that_no_second_reader_read),
+)
+
+
+def a_line_on_the_card_is_taken(key='nest', beside_wikipedia=False):
+    """The other side of the faults above: a page with a line of its own that rests on a value of the card, with the
+    line's row, its box, the card's line among the sources and a reading, is named for nothing but its hashes."""
+    def taken():
+        slug, changed, _ = a_page_with_a_line_on_the_card(key, beside_wikipedia)
+        return not beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
+    return taken
+
+
+def the_cards_block_is_read_by_the_generators_own_lines():
+    """The words by which the check knows a line that rests on the card are the generator's. The card's block in a box
+    is what the generator's own writer of a box makes of a card (run here on a stand-in, for a value with a sign that
+    is escaped in markup); the card's line among the sources is what its writers of a fixed word and of a marked text
+    make of the line of the generator that writes it; and the record's passage and the beginning of its `book` are
+    what the generator's line of the record has, as Python reads the file."""
+    import ast
+    if not all(hasattr(check, name) for name in THE_CHECKS_WORDS_FOR_THE_CARD):
+        return False
+    E, sections = html.escape, check.build().sections
+    key, value, read_from = 'nest', 'a nest & “made up”', 'a place <made up> for this test'
+    block = check.CARD_BLOCK % (E('card:' + key), E(check.CARD_PASSAGE % (key, value)), E('card:' + key), E(read_from))
+    tree = ast.parse(REPO.text('%s/page/sections.py' % pieces.BUILD))
+    # the generator's line among the sources: '<li>%s %s</li>' % (self.L(CARD_LINE), self.T('data-source', 'card', 'Read from %s.' % …, …))
+    among = [n for n in ast.walk(tree) if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Mod) and isinstance(n.right, ast.Tuple)
+             and [ast.unparse(e) for e in n.right.elts[:1]] == ['self.L(CARD_LINE)']]
+    if len(among) != 1 or not isinstance(among[0].left, ast.Constant) or len(among[0].right.elts) != 2 or not isinstance(among[0].right.elts[1], ast.Call):
+        return False
+    its_text = among[0].right.elts[1]
+    if ast.unparse(its_text.func) != 'self.T' or [ast.unparse(a) for a in its_text.args[:2]] != ["'data-source'", "'card'"] or its_text.keywords:
+        return False
+    read = its_text.args[2]
+    if not (isinstance(read, ast.BinOp) and isinstance(read.op, ast.Mod) and isinstance(read.left, ast.Constant) and ast.unparse(read.right) == "self.data['card']['from']"):
+        return False
+    stand_in = a_stand_in({key: value, 'from': read_from})
+    line = among[0].left.value % (stand_in.L(sections.CARD_LINE), stand_in.T('data-source', 'card', read.left.value % read_from, ''))
+    # the generator's line of the record for a row on the card: row.update(passage=…, book=…, source_kind='card', note=…)
+    rows_ = [{k.arg: ast.unparse(k.value) for k in n.keywords} for n in ast.walk(tree)
+             if isinstance(n, ast.Call) and ast.unparse(n.func) == 'row.update' and any(k.arg == 'source_kind' and ast.unparse(k.value) == "'card'" for k in n.keywords)]
+    return (the_generators_block(key, value, read_from) == block and line == check.CARD_AMONG_THE_SOURCES % (E(sections.CARD_LINE), E(read_from))
+            and len(rows_) == 1 and rows_[0].get('passage') == repr(check.CARD_PASSAGE) + " % (e['key'], e['value'])"
+            and rows_[0].get('book') == repr(check.CARD_BOOK) + " + bird.data['card']['from']")
+
+
+def the_cards_block_stands_on_the_pages_as_the_check_knows_it():
+    """On the repository's own pages: every row of the record on the card has the passage that the check makes of the
+    site's card data; the box of its statement holds the card's block as the check knows it, and the sources at the
+    page's end the card's line. (Every such row is the card's own word, whose box the same line of the generator
+    writes; a page with a line of its own on the card is held to the same by the check itself.)"""
+    if not all(hasattr(check, name) for name in THE_CHECKS_WORDS_FOR_THE_CARD):
+        return False
+    E, checked = html.escape, 0
+    line = check.build().sections.CARD_LINE
+    for slug in BIRDS:
+        own = [r for r in rows(facts(slug))[1] if r['source_kind'] == 'card']
+        if not own:
+            continue
+        d = doc(slug)
+        boxes = boxes_of(d)
+        sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+        for r in own:
+            column = check.CARD_VALUES.get(r['entry'])
+            if column is None or NAME[slug] not in CARDS or not r['book'].startswith(check.CARD_BOOK):
+                return False
+            passage, read_from = check.CARD_PASSAGE % (r['entry'][len('card:'):], CARDS[NAME[slug]][column]), r['book'][len(check.CARD_BOOK):]
+            if (r['passage'] != passage or check.CARD_BLOCK % (E(r['entry']), E(passage), E(r['entry']), E(read_from)) not in boxes.get('p-%s-%s' % (slug, r['fact']), '')
+                    or not sources or check.CARD_AMONG_THE_SOURCES % (E(line), E(read_from)) not in sources.group(0)):
+                return False
+            checked += 1
+    return checked > 0
+
+
+def no_finding_prints_the_line_on_the_card():
+    """What the check says of a line of the page's own that rests on the card names what it rests on and never prints
+    the line: of each fault above the rule is asked as it can be asked of any row, with the page's boxes, its sources
+    and the bird's card (Check.cards_line), and what it says holds none of the line's words."""
+    checker = check.Check(REPO)
+    if not hasattr(checker, 'cards_line'):
+        return False
+    for _, _, plant in CARDS_LINE_FAULTS:
+        slug, changed, _ = plant()
+        d = json.loads(changed[app(slug)])
+        sources = re.search(r'<section class="part p-sources.*?</section>', d['part'], re.S)
+        said = [words for r in lines_in(changed, facts(slug))[1] if r['fact'] == ON_THE_CARD and r['source_kind'] == 'card'
+                for words in checker.cards_line(r, boxes_of(d), sources.group(0) if sources else '', CARDS.get(NAME[slug]))]
+        if not said or any(piece in words for words in said for piece in (A_LINE_ON_THE_CARD, A_LINE_ON_THE_CARD[:30], A_LINE_ON_THE_CARD[-30:])):
+            return False
+    return True
+
+
+MEASURES += (
+    ('a page with a line of its own that rests on the game card alone (card:nest), with the line’s row of the record, its box, the card’s line among '
+     'the sources and a reading, is named for nothing but its hashes', a_line_on_the_card_is_taken()),
+    ('so is a page with a line of its own that rests on the card’s name (card:common) and, before it, on a sentence of Wikipedia’s that the page already rests on',
+     a_line_on_the_card_is_taken('common', beside_wikipedia=True)),
+    ('the check knows the card’s block in a box and the card’s line among the sources by what the generator’s own writers make of them, and the record’s '
+     'passage and `book` by the generator’s line of the record', the_cards_block_is_read_by_the_generators_own_lines),
+    ('on the repository’s own pages every row on the card has the passage the check makes of the site’s card data, its box the card’s block and the '
+     'sources the card’s line, as the check knows them', the_cards_block_stands_on_the_pages_as_the_check_knows_it),
+    ('what the check says of a line of the page’s own that rests on the card names the line and prints none of its words', no_finding_prints_the_line_on_the_card),
 )
 
 

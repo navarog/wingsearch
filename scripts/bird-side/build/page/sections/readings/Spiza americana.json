@@ -1,0 +1,848 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spiza americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It sings out in the open, from a perch in a field. The song has a sharp start and a buzzing end.",
+   "key_sha256": "38bc6a905fafed8234343a920b19c5b9c02cba6aa97dbfe6d9d3a7cfe236156e",
+   "note": "The source says 'From an open […]' the song is 'a […]'. The line carries both the perch and the sharp start with a buzzing end.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the wing it gives a low, buzzing call that sounds electric.",
+   "key_sha256": "70687f2059808af925d916d3ac4e77a14c63d23f14227878f772ea2c26cb2ce7",
+   "note": "The source says 'In flight, they […].' The line keeps 'low', 'buzzing' and 'electric', and 'sounds electric' fits the quoted word.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A small bird that migrates and eats seeds, it belongs to the family Cardinalidae.",
+   "key_sha256": "f22d40da0674ca89f659ff40914c3556fc269c4386c8f231ef6b98e7cb3866ac",
+   "note": "The source says 'a small seed […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: 140–160 mm",
+   "key_sha256": "11e56945263338041a2a05d030c98570637293fd8589652ba840347cd72fe44e",
+   "note": "The source gives 'length is ... (140–160 mm)'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "span",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wings spread: 250–260 mm",
+   "key_sha256": "fdec40a027866264087a4689e4a87ce1ba4358eef04254ea549affe2f3066bf8",
+   "note": "The source gives 'wingspan is ... (250–260 mm)'. 'Wings spread' names the wingspan correctly, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How heavy: 26–40 g",
+   "key_sha256": "d011de4da7f3578f9f15fd37edacd039bd64f349444f099291bb64f6d0bf723d",
+   "note": "The source gives 'weight is 0.9 […])'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Look for a big, pale bill and a yellow line above each eye. It is brownish above, with black streaks on its back; the wings are dark, with a rust-coloured patch on each shoulder, and the underside is light.",
+   "key_sha256": "0f5b57ae28745bfa7694e0d02cbcd2b6dfe2362f28bb650720873aefb84a35f2",
+   "note": "Each feature matches the source: 'large, pale bill', 'yellow line over […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A grown male wears grey on crown and cheeks, yellow on the breast and a black patch on the throat.",
+   "key_sha256": "e7b2c857ce50daf51c1a097975182fe08c0008e22de32a87d7f682cdb6272dfc",
+   "note": "The source says 'Adult males have […].' The line says this of the grown male only, as the source does.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It hunts for its food in fields or down on the ground. Mostly that food is seeds and insects.",
+   "key_sha256": "5be614e5ddc96cbf1fa0a649ff5946660a08e106203cc1efca50fa42c05a2e95",
+   "note": "The source says 'forage on the […]' and 'mainly eat insects […]'. The line keeps 'mainly' as 'Mostly'; swapping the order of seeds and insects is harmless.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Except in the nesting season, feeding is usually done in flocks.",
+   "key_sha256": "75fa440821869afc3122ebaca38ae57eb31b406395f2f93018395c633ed2eb22",
+   "note": "The source says 'Outside of the […].' The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In some regions farmers count it a pest, because a flock can eat a great deal of the grain they grow.",
+   "key_sha256": "6f9732d17983b364991505c5d26d826a9cad6d61d8317a1720d58e13672c966f",
+   "note": "The line keeps 'in some regions' and 'flocks can consume […]', in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The nest is near the ground, in thick grass or a small shrub, or as high as 91–122 cm up in a bush or a tree.",
+   "key_sha256": "3673a96fe692b565166e0bcf45467fa11c7b290db01672bb308001bd3ff31038",
+   "note": "The source says 'near the ground […]'. 'As high as' keeps the 'up to', and the metric figures match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1903 book puts the nest in a low bush, or on the ground.",
+   "key_sha256": "4abd31e0efdeb60c21a5b895ea80cabb4c14989d0dbf5d5594a39d8d02ddf6ea",
+   "note": "Coues 1903 says 'Nest on the ground […] a low bush'. The source is a book and the year 1903 is shown in the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: normally plain greenish-white, rarely speckled.",
+   "key_sha256": "49af7da4a03a96f5519b9f2fa83efea6d2a23d7556bd9078d639c1c40f5ae0b9",
+   "note": "Coues 1903 says 'normally plain greenish-white, rarely speckled', word for word.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male may have as many as six mates. Several males win none at all, and most win just one or two.",
+   "key_sha256": "8f8d6bf6395abe990b2aeaeb2fcd5dc928a4e4ed0c2a36bfbe730f8755ffa6f2",
+   "note": "'May have up […]' is kept, hedges included.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Few songbirds are truly polygynous like this: one male, several mates.",
+   "key_sha256": "6d962777a377d3f57a91f6117b2f8491e16a79b9ac562cf760c39eeb88a04dbb",
+   "note": "The source says the birds 'are thus among […]', and the mates sentence shows one male with several mates.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Partners stay together only to raise one brood. A male left without a mate gets another try the next summer, if he lives that long.",
+   "key_sha256": "9ad506e157ffef7b9098a64d63a70ff30f3154d7ebda2e0788fbfe6e1c6269fe",
+   "note": "The source says 'if such bachelors […]' and 'partners only stay […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It comes rather late to its breeding range: the first birds only in May, and most not until early June.",
+   "key_sha256": "058e61979a43c28962b9e5c7d38d04cd324b5fd84939b33dbb0bda4ae218adf4",
+   "note": "The source says 'rather late, with […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "By about early August it is off again to its winter quarters.",
+   "key_sha256": "4193c8fa74288ba2a3be1e0087e824009a94e99f8bfbfc78b8dcf16bcecb973f",
+   "note": "The source says 'leave for winter […]'. 'By about' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern U. S.”, and Ontario whole, though the book names its south. South America is filled whole.",
+   "key_sha256": "1688c384d52546520cd3e02e3b1ea3e02f8668c92af93f42b82be17981d83fa1",
+   "note": "The legend shows United States (main part; T14: without Alaska and Hawaii) for 'Eastern U. S.', Ontario whole for 'southern Ontario' (allowed by T13), and South America (T15) for the book's 'Central and even South America', so the line says truly what is drawn. The T2 entry is not the owner's ruling; I judged by it all the same, and I took T9 as not touching South America, since the book names it as the bird's winter range.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It breeds in fields and on prairie grassland, in the Midwest of the United States.",
+   "key_sha256": "df5ac2be274b2bd235a034701091e7b26c6da21116022cb9beefb9dec0a192b3",
+   "note": "The grounds say \"breeds on the […] its breeding habitat is […]\". Placing the fields in the US Midwest is narrower than the grounds, not more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1903 book found it abundant in the fertile parts of the eastern United States.",
+   "key_sha256": "5873d9758f19740bbeafd4d695ba56f8068edd400b6e3bd1d45f809cb208b9e7",
+   "note": "Coues, Key to North American Birds, 1903, says \"abundant in fertile portions of the Eastern U. S.\", so the book and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "After the breeding season it leaves in large flocks for the south of Mexico, for Central America and for the north of South America.",
+   "key_sha256": "368b34d5865faef83870b089599258cd74e1cf9d7bd0828beb76504bcb184cf1",
+   "note": "The grounds say \"migrates in large […]\" following the breeding season.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its numbers often go up and down, sometimes so much that its range changes noticeably.",
+   "key_sha256": "b4b9b59c4cef23f8ab2384a0209fd3264716e5e77e0da8090143b5e52794d6f0",
+   "note": "\"Frequently fluctuate in […]\" carries \"often go up and down\" and \"sometimes so much\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "con3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Early in the 1800s it spread east from the tallgrass prairies and settled in the mid-Atlantic states and New England. After 1850 its range shrank, and about the end of that century the eastern population disappeared.",
+   "key_sha256": "ae5d1df39ed0571aaa9c9ec63d4a7d348f7aa878ba4effd5dc0d10ad298db671",
+   "note": "The grounds say it \"spread eastward from […], established \"a population in […]\", saw its \"range decreased\" after 1850, and the population \"disappeared around the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Changes in how people used the land probably lay behind both its coming and its going.",
+   "key_sha256": "718bf14ed72f3703b43a0998420bc0bda4a906d08546d6ce52870c111b87c7ab",
+   "note": "\"Both appearance and […]\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "con4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1903 book found it rare east of the Alleghanies by then, and absent from many places by the Atlantic where it used to be common.",
+   "key_sha256": "27adfbdb6225be43ebd188d8f51972c7396a83a59f388029a4d97d8c3c2444ad",
+   "note": "Coues 1903 says \"rare E. of the Alleghanies, and absent from many Atlantic localities where it used to be common\", which \"of late years\" supports as \"by then\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Of its group of related birds in the family, the dickcissel alone has no blue structural colours in its plumage.",
+   "key_sha256": "cc2e22a80340a490428c9395419aa836ceb9aac6e922179f738dbd54abc6396b",
+   "note": "The grounds say \"Spiza is the […]\", among the group of Cardinalidae named.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A breeding male, with head and breast at their brightest, resembles an eastern meadowlark. Females and young birds look somewhat like house sparrows.",
+   "key_sha256": "7d5182eeb6793448a10287f6f44b5e2df92df5e7770d6a36afe533646a580635",
+   "note": "The pattern is \"especially […]\", and females and juveniles are \"somewhat similar […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789 and called it Emberiza americana.",
+   "key_sha256": "c04f1d754addf14611b01d91d6a9a7424b1e50262ba94e0952ca7513e1f35661",
+   "note": "The grounds say \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "His account rested on a “black-throated bunting” which Thomas Pennant, a Welsh naturalist, had described and pictured in 1785.",
+   "key_sha256": "7752f4d9f41186c6531dc81dfa07b27eff070e67fae3e1cf8b17038de09c4f39",
+   "note": "The grounds say Gmelin based his […] Pennant's \"black-throated bunting\", \"described and illustrated […]\", and call Pennant \"the Welsh naturalist\". Leaving out Arctic Zoology is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1903 book still names it the Black-throated Bunting, and explains americana as Latin for “of America”.",
+   "key_sha256": "5641e734f4b7609eddc83db07f340267a993841739ced408540222e9eaac9679",
+   "note": "Coues's Key, 1903, gives \"S. america'na. (Lat., of America.) Black-throated Bunting.\" The year and the kind of source match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Ancient Greek, “spiza” was a word for a common kind of finch, which people now take to be a chaffinch.",
+   "key_sha256": "6ba13582703207aabedc531033bcaad98aa900d404d8b671b7ea41d6a69f0b15",
+   "note": "The line keeps \"the Ancient Greek […]\", hedge included.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The words under the pictures are Wikipedia’s.",
+   "key_sha256": "58d549ef74c674e73397a0d41860b7ff87d47d17a3601dd24a023b5364d53921",
+   "note": "The picture under \"insects\" is a scarab beetle, held as a stand-in. Both words come from Wikipedia's \"They mainly eat […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “N. to Massachusetts”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird goes, not a land it fills.",
+   "key_sha256": "26d7e7b6d073dc7b54490616fdda4c5f12c9c57776dde6cd95d86067020bb751",
+   "note": "\"N. to Massachusetts\" is a limit of the range (\"N. to\"), not a place of the bird. By T2 and T1, words that are no place are not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “W. to Kansas, Nebraska, Colorado, and S. W. even to Arizona”, and the map does not draw it: limits (“W. to”, “S. W. even to”): the book says how far west and south-west the bird goes.",
+   "key_sha256": "f93ea5ea9518b79b0f437e72e026166cff031a95a3b8ead51c6d25011a6b226d",
+   "note": "\"W. to … and S. W. even to Arizona\" are limits of the range, so they are not drawn. The line describes them rightly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “scarcely reaching the N. border of the U. S. anywhere, except in the region of the Great Lakes”, and the map does not draw it: a limit, told by a border, and a region of lakes for which the map’s set has no area.",
+   "key_sha256": "fc644bd4bc13397e756ae1797605c419030402615b183a919a9ad57f37717098",
+   "note": "\"scarcely reaching the N. border … except in the region of the Great Lakes\" is a limit told by a border, plus a lake region. The grounds give no area of the map's set for that region.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “rare E. of the Alleghanies”, and the map does not draw it: a direction from a range of mountains; no area of the map’s set has that name.",
+   "key_sha256": "42ae67766764fa191bcfbb5a606425f1ad4336195b4202275fa9e6e29d225cc2",
+   "note": "\"rare E. of the Alleghanies\" is a direction from a range of mountains, not a named land. T3 (rare lands are filled) needs a land, so it does not apply.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “absent from many Atlantic localities where it used to be common, as in the District of Columbia”, and the map does not draw it: the book says the bird is missing there; the District is not filled for these words, though it lies inside the United States, which the map fills.",
+   "key_sha256": "3b585af0e5a88061eaa3787b37037706cbefb092f9ae078de7fd230a065ef213",
+   "note": "The book says the bird is \"absent from many Atlantic localities … as in the District of Columbia\". The line rightly says the District is not filled for these words while the United States (main part) is filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "The United States, Ontario and South America are filled from a book of 1903; Central America and Mexico for sentences of Wikipedia’s, which name only the south of Mexico. The lines below name less than the map fills: the Midwest, for breeding, and the north of South America.",
+   "key_sha256": "15d0f5f2a569f43228ef496acafe63f4d7f7dd8e7a929a02c33fc4eaf43188bf",
+   "note": "The map holds Lives: Ontario, Breeds: United States (main part) and Winters: South America, Central America and Mexico, and the line rightly says Wikipedia names only southern Mexico. But the book's words are only \"extends into southern Ontario\", Ontario is filled whole, and the line does not say so, although T12 asks the line under the map to say which part was filled whole.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeds throughout its U. S. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2cf400db1dddcc30fa56e318df6b3b16c385345e3e632fb46e9d7dd39f504d18",
+   "note": "The book says the bird is \"abundant in fertile portions of the Eastern U. S.\" and \"breeds throughout its U. S. range\", so Breeds fits. Entry T2 draws \"Eastern U. S.\" as the United States (main part); it is not the owner's ruling, but I judged by it. The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “where it extends into southern Ontario”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "83f5d201c62937308d8841da097b80e22adbcbb0a862edff39bd4850e3534c6e",
+   "note": "\"where it extends into southern Ontario\" says the bird is found in Ontario, so Lives fits. The book means only the south of Ontario; the rule and T11 allow filling the land whole.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “winters wholly extralimital, in Central and even South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6399a59b0bbd156cde145aefed5cb81404222dfd996c419b68e4bc9cca43833e",
+   "note": "\"winters wholly extralimital, in Central and even South America\" names South America as a place where the bird winters, so Winters fits. The book's words cover the whole continent. T8 does not apply, since Wikipedia also names northern South America.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2619fb0611726de7734f7d9cfe5f22c95f79697dc4109fedbd6d740dc55f78b5",
+   "note": "\"winters in Central America\" names the region as a wintering place. Entry T13 fills the seven lands from Belize to Panama without Mexico; it is not the owner's ruling, but I judged by it.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "227cf411aa391432041153016d4369a53be303690f5efbc39fad780827b67e8b",
+   "note": "The sentence says only that \"the species migrates […]\" after breeding. That is the end of a journey, the kind of words the rule sets apart (\"migrating in winter to …\"), and it does not plainly say the bird winters there. Filling Mexico whole for the part \"southern\" is allowed by T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "14521e9dff5c7f31eec3ba5247c5afed032f3572d0d07afd4f8362fb8e0af288",
+   "note": "The block under the label is Wikipedia's own sentence on the song: \"this bird's song […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Dick, dick, cissel",
+   "key_sha256": "0cd384c9047307a43310a73f4877f22434711e243ae137b9873cd0ad0a3cc6ee",
+   "note": "The title echoes \"a sharp dick […]\", which the part shows. It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "756353bd62f38081c202ca41a65a64c76773260298dd188831c4c662c6b8f742",
+   "note": "\"Their length is … (140–160 mm)\" matches the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "5acc18fb83400d32e59b8322bed776306d91beec91ee6686e4744028b61a7963",
+   "note": "\"wingspan is … (250–260 mm)\": \"Its wings, spread\" is a plain word for the wingspan, not for the wing alone.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its weight, on Wikipedia",
+   "key_sha256": "70a1c3811812284d7e6a7f6f5170f1fc757f4a443e8f18f96691a3a7ca39bda4",
+   "note": "\"weight is 0.9 […])\" is Wikipedia's sentence and matches the figure shown.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "806ac2e35cfd85e395fdd3bbf247f75f3094f8abb50626068eeb0ae34b5f13eb",
+   "note": "Wikidata gives mass 28.5 gram, marked male organism, with the role adult weight. \"A grown male, on Wikidata\" claims no more than that.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "c5808c426d22a51d703a0d9e1c7843e0a3b13d6c52515cf5b0cb4f8b93327522",
+   "note": "Wikidata gives mass 25.2 gram, marked female organism, with the role adult weight. The label matches.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a4521846275d887b54d483b2d80364cadeff9bb2a8c84873271177ee9d90ac7d",
+   "note": "The title stands over length, wingspan, weight, Wikidata's adult weights and the plumage description. \"Size and look\" fairly names all of these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "f6fbf9ccdcabad45073f7148455c2e2aec462c6c035db11bcc80f121bad73e5b",
+   "note": "Coues says \"Nest on the ground […] a low bush; eggs 4–5\". The number of eggs laid in the nest is the clutch, so the name claims nothing beyond the source.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The words of a 1903 book.",
+   "key_sha256": "bea54d75d9efd14c158579935cf1b7da583d7c76020889063d473291e7a93d3e",
+   "note": "The figure comes from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 447. That is a book of 1903, as the line says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\". The words before it claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0aac1d4ff30ce154d4c2bb8150a2717ae82ba365b2d9219d72de99fdf91bd0e9",
+   "note": "The title stands over the range, breeding and wintering words of Coues (1903) and Wikipedia, and over the map. \"Where it lives\" is a plain title for range matter and adds no place, time or claim of its own.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "15007",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern U. S.”, and Ontario whole, though the book names its south. South America is filled whole.",
+   "key_sha256": "1c7ca44ea61c48bf691e2ad53de722a9670f3cd1e1c202edca93914c9401b720",
+   "note": "The line matches the map. The United States (main part) is filled for “Eastern U. S.”, without Alaska and Hawaii (T14), and Ontario is filled whole for “southern Ontario”, as T6, T7 and T13 allow. South America is filled whole for “even South America” (T15). The “Eastern U. S.” fill rests on T2, which is not the owner's ruling; I judged by it all the same.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "15007",
+   "verdict": "true",
+   "line": "The United States, Ontario and South America are filled from a book of 1903, Ontario whole, though the book names only its south; Central America for a sentence of Wikipedia’s. Mexico is not filled: the second line below has the flocks leave for its south after breeding, and a land that is named only as the end of a journey is left plain. The lines below name less than the map fills: the Midwest, for breeding, and the north of South America.",
+   "key_sha256": "b8d388394d56f0b4bd4fc5fce38f217cf7283cdaa7204904fb1c9e20633c61ce",
+   "note": "The 1903 book (Coues) carries the United States, Ontario (“southern Ontario”, filled whole) and South America. Central America rests on Wikipedia's “winters in Central America”. Mexico is named only in “migrates in large […]”, the end of a journey, which is not drawn; the lines' “Midwest” and “north of South America” are indeed less than the map fills.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spiza americana",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "15007",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0cd4f33d71b6381e6e4547e3eb979a54a53876b7d066b5cfb3a0f799318b8053",
+   "note": "“Where it lives” is a plain title over the range lines, the map and its legend (breeding, wintering, the Ontario range). It claims nothing beyond what stands under it.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s2",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "range1",
+    "range1",
+    "habitat1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

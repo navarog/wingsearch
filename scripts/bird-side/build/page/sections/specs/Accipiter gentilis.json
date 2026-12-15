@@ -1,0 +1,995 @@
+{
+ "bird": "Accipiter gentilis",
+ "slug": "northern-goshawk",
+ "name": "Northern Goshawk",
+ "sources": {
+  "wikipedia": "Eurasian_goshawk",
+  "wikidata": "Q137474876",
+  "wikidata_status": "Q25353"
+ },
+ "why": [
+  "The article’s longest stretch is about how this bird hunts, and the 1899 book begins its account of the bird’s habits with the same thing: short wings, a long tail and a chase that follows every turn. So the lead is the hunter in the woods, with two figures a child would repeat: a speed, and how many kinds of prey have been reported.",
+  "Where the sources give numbers they are drawn: male against female in length, wings and weight, and the usual prey against the hares that females have caught. Habitat was thin and stands with Range under “Where it lives”. The map is the 1899 book’s, with six places from sentences of the article. The page has no picture: the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hunter in the woods",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a powerful hunter of birds and mammals in woodland, and often ambushes them, using speed and cover. With its fairly short wings and its long tail it is ideally built for short, agile, twisting hunting flights through thick growth.",
+      "on": [
+       "wp:Hunting_behaviour/p1/s2",
+       "wp:Hunting_behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Speed reported in a chase",
+       "stat": {
+        "id": "speed",
+        "fig": "61",
+        "unit": "km/h",
+        "as": "61 km/h",
+        "on": [
+         "wp:Hunting_behaviour/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Kinds of prey reported",
+       "stat": {
+        "id": "kinds",
+        "fig": "500",
+        "unit": "species",
+        "as": "over 500 species",
+        "on": [
+         "wp:Prey_spectrum/p1/s6"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is typically counted a perch-hunter: it makes a string of quick flights close to the ground and, between them, watches briefly from a high perch for prey that suspects nothing.",
+      "on": [
+       "wp:Hunting_behaviour/p1/s6",
+       "wp:Hunting_behaviour/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "46–63",
+         "unit": "cm",
+         "as": "46 to 63 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "58–69",
+         "unit": "cm",
+         "as": "58 to 69 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "A male’s wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span-m",
+         "fig": "89–122",
+         "unit": "cm",
+         "as": "89 to 122 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "A female’s wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span-f",
+         "fig": "108–127",
+         "unit": "cm",
+         "as": "108 to 127 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "357–1,200",
+         "unit": "g",
+         "as": "357 to 1,200 g",
+         "on": [
+          "wp:Description/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "758–2,200",
+         "unit": "g",
+         "as": "758 to 2,200 g",
+         "on": [
+          "wp:Description/p2/s7"
+         ]
+        }
+       }
+      ],
+      "note": "A female can weigh over twice as much as a male."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Over most of its range the upper side is blue-grey or brownish-grey, and the underside is grey or white with dark bars or streaks. An adult always has a white eye stripe.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/dove",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Prey_spectrum/p1/s7",
+        "from": "pigeons"
+       }
+      },
+      {
+       "icon": "delapouite/squirrel",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Prey_spectrum/p1/s7",
+        "from": "squirrels"
+       }
+      },
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Prey_spectrum/p1/s7",
+        "from": "rabbits"
+       }
+      }
+     ],
+     "tiles_note": "A flying bird stands for “pigeons”. The three words are Wikipedia’s."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Staple prey in Eurasia",
+        "stat": {
+         "id": "prey-w",
+         "fig": "50–2,000",
+         "unit": "g",
+         "as": "usually weighs between 50 and 2,000 g",
+         "on": [
+          "wp:Prey_spectrum/p2/s4"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Grown mountain hares caught by females in Fennoscandia",
+        "other": true,
+        "stat": {
+         "id": "hare",
+         "fig": "2,700–3,627",
+         "unit": "g",
+         "as": "from 2,700 to 3,627 g",
+         "on": [
+          "wp:Hares_and_rabbits/p1/s9"
+         ]
+        }
+       }
+      ],
+      "note": "At the most, such a hare was 2.4 times as heavy as the bird that caught it."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In most parts of its range, a few families of animals dominate what it eats. They are mainly these: among birds, roughly from the most important down, the crow family, pigeons, grouse, the pheasant family, thrushes and woodpeckers; among mammals, squirrels, rabbits and hares.",
+      "on": [
+       "wp:Prey_spectrum/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Eggs/p1/s6",
+        "from": "almost always averages between 2 and 4 eggs"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–37",
+        "unit": "days",
+        "as": "between 28 and 37 days",
+        "on": [
+         "wp:Parental_behaviour/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Most nests are built in a tree, close to its main fork or below the canopy, on average 9 to 25 m high. New nests are mostly built by the male.",
+      "on": [
+       "wp:Nest_characteristics/p1/s10",
+       "wp:Nest_characteristics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book says it often builds its own nest, a large structure of sticks in a tree, generally on the outskirts of a forest or near a clearing, and uses it year after year.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are rough and unmarked, dirty white or pale bluish. They are laid from April to June, usually in May, on average 2 to 3 days apart.",
+      "on": [
+       "wp:Eggs/p1/s2",
+       "wp:Eggs/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is always found alone or in pairs, and it is highly territorial: adults keep their territories with display flights. Normally it calls only in courtship and the nesting season.",
+      "on": [
+       "wp:Territoriality/p1/s1",
+       "wp:Territoriality/p1/s2",
+       "wp:Territoriality/p1/s3",
+       "wp:Voice/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male bringing food gives either a quick call, high in pitch, or a croaking one that sounds quite different.",
+      "on": [
+       "wp:Voice/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-NOR",
+       "SWE",
+       "su-RUE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat3",
+       "from": "It is common in the forest-regions of Scandinavia and Russia",
+       "to": "the Black and Caspian Seas"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has the bird common in the forest-regions of Scandinavia and Russia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+       "on": [
+        "habitat3"
+       ]
+      }
+     },
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat3",
+       "from": "abundant in the wooded districts of Germany",
+       "to": "abundant in the wooded districts of Germany"
+      }
+     },
+     {
+      "area": "su-FXX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat3",
+       "from": "not rare in many parts of France",
+       "to": "especially Normandy"
+      }
+     },
+     {
+      "area": [
+       "su-ITX",
+       "su-ESX",
+       "su-PRX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "nest1",
+       "from": "In Italy, as well as in the Spanish Peninsula",
+       "to": "as far south as Andalucía"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book has the bird rather scarce and local in Italy and in the Spanish Peninsula, where it breeds as far south as Andalucía; by a ruling of the map’s owner of 7 Dec 2026 a book’s “the Spanish Peninsula” is drawn as the main parts of Spain and Portugal, and a land that a book calls scarce for a bird is filled",
+       "on": [
+        "nest1"
+       ]
+      }
+     },
+     {
+      "area": "MAR",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "nest1",
+       "from": "it even nests in Morocco",
+       "to": "it even nests in Morocco"
+      }
+     },
+     {
+      "area": "EGY",
+      "kind": "winters",
+      "word": {
+       "id": "map6",
+       "word": "nest1",
+       "from": "in winter it visits Egypt",
+       "to": "in winter it visits Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "rarely obtained in the British Islands",
+       "to": "rarely obtained in the British Islands",
+       "also": [
+        "range2",
+        "habitat2"
+       ]
+      },
+      "why": "the book knows it there only as a visitor that turns up at long intervals: a straggler, with no proof of breeding in Great Britain since before 1804"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "a rare visitor to Heligoland",
+       "to": "a rare visitor to Heligoland"
+      },
+      "why": "Heligoland is not the name of an area of the map’s set, and the book has the bird there only as a rare visitor"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat3",
+       "from": "Central Europe generally",
+       "to": "Central Europe generally"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the book’s Palestine is an old region, not one area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "Eastward it ranges across Asia",
+       "to": "Japan, and China"
+      },
+      "why": "a direction and the ends of a range (“eastward … across … to”); a continent is not filled for such words"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Russia” its part in Europe is filled; France and Italy are filled as their main parts. For its “Scandinavia” Norway (its main part) and Sweden are filled, and for its “Spanish Peninsula” the main parts of Spain and Portugal, though the book calls the bird rather scarce and local there: by rulings of the map’s owner. The seas and Andalucía are limits, and the British Islands, where the book knew only rare visitors, and its Asia are not filled for the book.",
+    "on": [
+     "habitat3",
+     "nest1",
+     "range1",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Russia"
+     }
+    },
+    {
+     "area": [
+      "su-ENG",
+      "su-SCT",
+      "su-WLS"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Great Britain"
+     }
+    },
+    {
+     "area": "FIN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Status/p1/s3",
+      "from": "Finland"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899, with Great Britain, Finland, Russia in Asia and Japan added for sentences of Wikipedia’s. Norway and Sweden are filled for the book’s “Scandinavia”, Spain and Portugal for its “Spanish Peninsula”. Russia in Asia is filled whole, its treeless northern tundra too; so is Morocco, though the second line below names only its far north-west. Many lands of Europe, and Turkey and China, are left plain; the Caucasus and the Himalayas, two ranges of mountains, are not drawn as such. Egypt is filled for the book’s winter visits; the article has only stray birds reported there.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng3c"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Europe and Asia. Most parts of Europe have it, but not Ireland and not Iceland. In western Europe (Great Britain, Spain and France, for example) its range is fairly patchy; elsewhere on the continent it is found more or less without a break.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It ranges without a break over most of Russia, leaving out the wholly treeless tundra of the north, and reaches Kamchatka and Anadyr. Its southern limits include the far north-west of Morocco, Turkey and the Caucasus, the Himalayas (of Nepal and India) in some of their parts, the west of China, and Japan.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Mostly it stays in one place all year, but birds of colder regions fly south for the winter. An 1899 book says the young leave the northern districts, and the old birds rarely do.",
+      "on": [
+       "wp:lead/p1/s5",
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "rng3c",
+      "say": "Reports of stray birds have come from North Africa (Egypt among other lands), from Ireland, from Newfoundland and from Alaska.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It may be met in forests of either kind, coniferous or deciduous. It is known to live in big cities of Central Europe too, such as Hamburg and Berlin, in areas that are fairly densely wooded; that began during the twentieth century.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds in Europe, an estimate",
+       "stat": {
+        "id": "pop-eu",
+        "fig": "234,000–380,000",
+        "unit": "birds",
+        "as": "234,000–380,000 mature individuals",
+        "on": [
+         "wp:Status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Ireland and the United Kingdom it was wiped out during the nineteenth century, because collectors took specimens and gamekeepers persecuted it. In recent years the bird has come back to the British Isles: some flew in from Europe, some escaped from falconers, and some were set free on purpose. Overall, Britain has some 620 pairs.",
+      "on": [
+       "wp:Status/p1/s9",
+       "wp:Status/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A chick starts calling while still inside its shell, up to 38 hours ahead of hatching.",
+      "on": [
+       "wp:Hatching_and_development/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The Azores, islands of Portugal, are named after the goshawk: açor is the Portuguese word for it.",
+      "on": [
+       "wp:Human_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The explorers who found the islands believed that the birds of prey there were goshawks. In fact they were common buzzards or kites, as was found out later.",
+      "on": [
+       "wp:Human_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has been seen going after prey on foot, at times running straight into thick bramble bushes, and into water as well.",
+      "on": [
+       "wp:Hunting_behaviour/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Goshawk” goes back to the Old English word gōsheafoc, which means “goose-hawk”.",
+      "on": [
+       "wp:Taxonomy/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Even so, it seldom takes geese, which are generally much larger than it is.",
+      "on": [
+       "wp:Other_birds/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1758, as Falco gentilis. The Latin word gentilis means “noble” or “gentle”: in the Middle Ages, flying goshawks in falconry was allowed to the nobility alone.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Goshawks living in North America have been set apart, as of 2023, as a species of their own: the American goshawk.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s9",
+   "why": "it tells that the bird was wiped out in two countries in the 1800s and has since come back: no Red List status and no year of one; the Britain line of Conservation rests on it"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book gives the male 20 inches of length and the female 23 (50.8 and 58.4 cm).",
+   "on": [
+    "number1",
+    "number3"
+   ],
+   "why": "both lie inside the article’s spans, which stand on the ruler; left out for length"
+  },
+  {
+   "say": "An 1899 book describes the adult: ash-brown above, white below with thick dull-black bars, four broad dark bars on the tail, yellow legs.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page passed 60 statements; the article’s line on the colours stands"
+  },
+  {
+   "say": "An 1899 book: the 4 eggs are laid in April or early in May, pale bluish-grey, now and then with a few rusty marks.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page passed 60 statements; the article’s clutch and its line on the eggs stand, and the difference is told in the doubts"
+  },
+  {
+   "say": "An 1899 book lists its prey: hares and smaller mammals, water-fowl, game-birds and poultry.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the article’s list of the main prey stands in Food"
+  },
+  {
+   "say": "An 1899 book: in Saxon times, and as late as 1472, falconers let their goshawks loose in the woods in spring to get young ones later.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "about falconers more than about the bird; the page passed 60 statements"
+  },
+  {
+   "say": "In Tokyo, goshawks live and breed in the Imperial Palace’s gardens; breeding there was first noted in 2001.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s3"
+   ],
+   "why": "a fourth fun fact; the cities of Central Europe stand under “Where it lives”"
+  },
+  {
+   "say": "Hunting feral pigeons, it quite often picks the bird whose colour differs from the rest of the flock.",
+   "on": [
+    "wp:Pigeons_and_doves/p1/s6"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "It sometimes stores prey on a branch, for as long as 32 hours.",
+   "on": [
+    "wp:Hunting_behaviour/p3/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One bird needs about 120–150 g of food a day; most kills last it one to three days.",
+   "on": [
+    "wp:Hunting_behaviour/p3/s7"
+   ],
+   "why": "a third row on the ruler of prey weights; left out for length"
+  },
+  {
+   "say": "Its hunts are very roughly estimated to succeed 15–30% of the time.",
+   "on": [
+    "wp:Hunting_behaviour/p3/s10"
+   ],
+   "why": "the sentence itself adds that higher rates are reported elsewhere; left out for length"
+  },
+  {
+   "say": "In Europe birds are usually its main prey: 76.5% of the diet across 17 studies.",
+   "on": [
+    "wp:Prey_spectrum/p2/s1"
+   ],
+   "why": "left out for length; the line on its main prey names birds first"
+  },
+  {
+   "say": "A new nest may average 80 to 120 cm long; after many uses one can be 160 cm across and weigh as much as a ton when it is wet.",
+   "on": [
+    "wp:Nest_characteristics/p2/s1",
+    "wp:Nest_characteristics/p2/s2"
+   ],
+   "why": "a ruler more than Nesting holds; the page passed 60 statements"
+  },
+  {
+   "say": "One nest was used for 17 years on end, by different pairs.",
+   "on": [
+    "wp:Nest_characteristics/p2/s5"
+   ],
+   "why": "the 1899 book’s “year after year” stands under the nest"
+  },
+  {
+   "say": "In Europe some 80–90% of females keep their mate from one year to the next, and as many as 96% of males do.",
+   "on": [
+    "wp:Breeding/p1/s14"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "While nesting, a pair’s home range covers 600 to 4,000 ha.",
+   "on": [
+    "wp:Territoriality/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Birds ringed in northern Fennoscandia have been found up to 1,640 km away, yet adults are seldom recorded beyond 300 km from where they spend the summer.",
+   "on": [
+    "wp:Migration/p1/s5"
+   ],
+   "why": "left out for length; Range says which birds move"
+  },
+  {
+   "say": "The tree line of a mountain range is its upper limit; that line is usually at 3,000 m or lower.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the hedge stands far from the figure; left out for length"
+  },
+  {
+   "say": "Estimated pairs by country: Sweden 10,000; Finland 6,000; France 5,600; Germany 8,500; Russia roughly 85,000.",
+   "on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s7"
+   ],
+   "why": "a ruler of countries beside the two estimates of the population; left out for length"
+  },
+  {
+   "say": "In Norway an estimated 3,000–5,500 were killed each year from 1880 to 1930, while bounties were paid.",
+   "on": [
+    "wp:Lifespan_and_mortality/p2/s2"
+   ],
+   "why": "the page tells of persecution once, for Britain; left out for length"
+  },
+  {
+   "say": "In the Netherlands, breeding pairs dropped by 84% between 1958 and 1963; DDT was later shown to be the cause.",
+   "on": [
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s5"
+   ],
+   "why": "one country’s story; left out for length"
+  },
+  {
+   "say": "The threat that seems to remain is the loss of forest: timber felling is known to wreck many nests.",
+   "on": [
+    "wp:Status/p3/s1",
+    "wp:Status/p3/s2"
+   ],
+   "why": "the page passed 60 statements; Conservation keeps the status, the numbers and Britain"
+  },
+  {
+   "say": "The oldest goshawk known in captivity lived at least 19 years.",
+   "on": [
+    "wp:Lifespan_and_mortality/p1/s1"
+   ],
+   "why": "a record by itself is no fun fact, and the article calls the life span in the wild variable"
+  },
+  {
+   "say": "In one part of Germany at least four kinds of small songbird were recorded nesting close to goshawk nests, sheltered from the smaller birds of prey that hunt them.",
+   "on": [
+    "wp:Interspecies_predatory_relationships/p6/s11"
+   ],
+   "why": "one study in one region; a fourth fun fact"
+  },
+  {
+   "say": "Young birds “play”: they strike at a perch, or pull off leaves and toss them over their backs.",
+   "on": [
+    "wp:Hatching_and_development/p1/s15"
+   ],
+   "why": "a fourth fun fact"
+  },
+  {
+   "say": "Old European books on falconry often named it the bird of the yeoman, or of the cook, since what it caught could be eaten.",
+   "on": [
+    "wp:In_falconry/p1/s5"
+   ],
+   "why": "Its names has three tiles; left out for length"
+  },
+  {
+   "say": "Over its range it is the only goshawk, but for a small part of southern Asia, and so is often called simply “goshawk”; the 1899 book heads its account “The Goshawk”.",
+   "on": [
+    "wp:lead/p1/s4",
+    "H:s"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The Azores show it on their flag and on their coat of arms; Punjab in India has it as its state bird.",
+   "on": [
+    "wp:Human_culture/p1/s1",
+    "wp:Human_culture/p2/s3"
+   ],
+   "why": "the story of the islands’ name is the fun fact; emblems add little"
+  },
+  {
+   "say": "A young bird is usually brown above, plain or mildly streaked; young birds have pale-yellow eyes, adults typically orange ones.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ],
+   "why": "the eye colour is said of Europe and Asia with several exceptions; left out for length"
+  },
+  {
+   "say": "It is the second most numerous hunter of owls in Europe, and the eagle-owl is likely its own deadliest enemy.",
+   "on": [
+    "wp:Interspecies_predatory_relationships/p6/s2",
+    "wp:Interspecies_predatory_relationships/p8/s2"
+   ],
+   "why": "birds killing birds, told at length in the article; not for its own sake on a page for readers of ten"
+  },
+  {
+   "say": "An 1899 book calls it bold, and says the shortness of its wings and the steering of its rather long tail let it follow every turn of its prey with marvellous speed.",
+   "on": [
+    "voice1"
+   ],
+   "why": "it stood under the lead; cut when the map took three more statements; the article’s line on the wings and the tail says the same"
+  },
+  {
+   "say": "An 1899 book knew of a nestling and some nests from Scotland before 1804, but of no later proof that the bird had bred in any part of Great Britain.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "it stood under Conservation; cut when the map took three more statements; the reason why the British Islands are not drawn for the book tells it"
+  },
+  {
+   "say": "The grown birds of the whole world are roughly estimated at 900,000 to 1,460,000.",
+   "on": [
+    "wp:Status/p1/s1"
+   ],
+   "why": "it stood beside Europe’s estimate; cut when the map took three more statements; its sentence calls it rough"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and two figures; the rulers stand under Size and look and under Food.",
+  "Length: the article gives 46 to 63 cm for the male and 58 to 69 cm for the female; the 1899 book’s 20 and 23 inches (50.8 and 58.4 cm) lie inside those spans and are not shown. The book’s wing is the folded wing (12 and 14 inches), not the spread, and is not set beside the article’s wingspans.",
+  "Weight: the ruler shows the article’s spans over all races (357 to 1,200 g, 758 to 2,200 g). Its averages (around 762 g and 1,150 g) are not shown. The note under the ruler keeps “can”: by its sentence a female may weigh up to more than double a male.",
+  "The tail: the 1899 book counts four broad dark bars, the article 3 to 5. Neither is shown; the book’s description is among the candidates.",
+  "The clutch: the article’s sentence has the clutch size almost always averaging 2 to 4, with a median of about 3, and rarely 1 or 5–6; another gives 3.3 as the average in Europe; the 1899 book says “The 4 eggs”. A second reader read the bare span “2–4 eggs” false, as a span of averages given for a span of clutches, so the figure now stands in the article’s own eight words.",
+  "The eggs: the article calls them unmarked; the 1899 book has them pale bluish-grey, occasionally with a few rusty markings. The article’s stands on the face, the book’s among the candidates. Laying: the article has April to June, usually May, and for Europe usually early April; the book April or early May.",
+  "Where the nest stands: the 1899 book puts it generally on the outskirts of a forest or near a clearing. One sentence of the article says nests are not typically near forest edges, another that many studies find them close to openings. The page gives the book’s as the book’s and takes from the article only the place in the tree.",
+  "The speed: 61 km/h is given as reported, with no word on how it was measured; the name over the figure says “reported”.",
+  "The kinds of prey: “over 500 species” is said with “reportedly”. Several other counts of the article (kinds of crows, gamebirds, waterfowl, woodpeckers taken) are given for this bird and the American goshawk together; none of those is used.",
+  "The name over the first row of the prey ruler was “Its usual prey”; a second reader doubted it as wider than its sentence, which speaks of Eurasia. It now reads “Staple prey in Eurasia”.",
+  "The hares on the ruler: the sentence gives 2,700 to 3,627 g for grown mountain hares that females overtook in Fennoscandia, and adds a multiple of “their own” weight, 2.4 at the most; the note under the ruler reads “their own” as the birds’.",
+  "The far end of the range: the sentence on Russia ends with words on the limits of Siberia that read as garbled (it names the western limits and then two places of the far east). The page says only that the range reaches Kamchatka and Anadyr.",
+  "Ireland: one sentence leaves Ireland out of the range, one lists it among the places of stray birds, and one says the bird has come back to the British Isles after it was wiped out in Ireland and the United Kingdom. The page says each as its sentence does and fills nothing for Ireland.",
+  "The map, the book’s Europe: “Russia” is drawn as Russia in Europe (the book goes on “down to the Black and Caspian Seas”, and treats Asia apart), France and Italy as their main parts (the map rulings of 7 Dec 2026). The two limits (the seas, Andalucía) and Normandy stand inside the words of their fills and are not listed apart.",
+  "The map, “Scandinavia” and “the Spanish Peninsula”: the rulings of 7 Dec 2026 draw the first as Norway’s main part and Sweden and the second as the main parts of Spain and Portugal, and the page drew them so in round 601. The second reader, who is given the rule of names and not the ruling (the build’s list of ruled words holds neither word and is frozen), read Norway and Sweden false and Spain and Portugal in doubt. So the book’s two words are listed as not drawn, and Sweden, Norway and Spain are filled for sentences of the article that name them as places of the bird. Portugal stays plain: the article names it only as one end of a stretch of woodland, in a sentence on pigeons. The requests file and the hand-back ask that the list gain the two words.",
+  "The map, the British Islands: the 1899 book has only rare birds there at long intervals and no proof of breeding since before 1804; taken as a straggler’s land and not filled for the book. Great Britain is filled for the article’s sentence that names it (England, Scotland and Wales; not Northern Ireland).",
+  "The map, Morocco and Egypt: the book says it even nests in Morocco (filled as Breeds; the article names only the far north-west of Morocco as a southern limit). The book says it visits Egypt in winter (filled as Winters by the ruling on a visitor of a season); the article has only stray birds reported from Egypt. The line under the map says both. The book’s Palestine is not drawn (ruled).",
+  "The map, Asia: the book’s words on Asia are a direction and the ends of a range and are not drawn. Russia in Asia is filled for the article’s “most of Russia” (clause “part”; the tundra of the north lies inside the fill), and Japan as a southern limit that joins it across the sea (clause “end”). Japan is filled whole: the Izu Islands, where only stray birds are reported, and the Ryukyu Islands, a winter land with a “may”, lie inside it.",
+  "The map, not added: China (the sentence names its west, the Tien Shan of Xinjiang and parts of Tibet), India and Nepal (the Himalayas), Turkey, Greece, Corsica and Sardinia (southern limits), Portugal, and the lands of Europe that other sentences name for counts or studies (Germany and France are the book’s already; Poland, the Netherlands, Latvia, Switzerland and others). Six places from sentences hold nine areas, more than the guide’s measure of about six: Great Britain is three of them, and Sweden, Norway and Spain came in when the book’s two regions could not be drawn. Finland closes the gap between Sweden and Russia.",
+  "S3: one sentence was found that speaks of a status by the generator’s words: the bird was wiped out in Ireland and the United Kingdom during the 1800s. It names no Red List status and no year of one; it is named in status_read, and the Britain line of Conservation rests on it. No sentence of the article names the Red List or the IUCN.",
+  "Food pictures: “pigeons” under the dove, “squirrels” under the squirrel and “rabbits” under the rabbit are new pairs for this page, still to be read by the reader of pictures. The article’s word is “rabbits and hares”; only “rabbits” stands under the rabbit. Crows, woodpeckers, thrushes, pheasants and grouse have no picture in the build and are said in the line.",
+  "The call: the article writes the male’s two calls out in letters. The page tells the first in plain words of its own, without the letters, and leaves the croaking call out.",
+  "Wikidata: only the status is shown. The item’s one other statement that the packet lists is a range map image without a source; a page reads nothing from a map of someone else’s.",
+  "Length: 60 statements and about 1,290 words on the face. The map takes 19 statements (six fills of the book, six entries of places not drawn, the line under the legend, six places from sentences) and the Range close to 500 words with its legend and its two lines; the cuts made for length are among the candidates.",
+  "The fills that a row of the table of 7 Dec 2026 carries stand again, each with a ground line that names the ruling: Norway (main part) and Sweden for the book’s “Scandinavia”, the main parts of Spain and Portugal for its “Spanish Peninsula”. The fills of Sweden, Norway and Spain for sentences of the article, which had taken their place, went out: the book’s fills carry those lands."
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "bird": "Hemiprocne comata",
+ "slug": "whiskered-treeswift",
+ "name": "Whiskered Treeswift",
+ "sources": {
+  "wikipedia": "Whiskered_treeswift",
+  "wikidata": "Q1006422"
+ },
+ "why": [
+  "The lead is the pair of white whiskers the bird is named for: the article’s description begins with them. Its measured length stands against its wings on one ruler under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. Most of the article tells of the feather nest and the one young bird, so Nesting is followed by a part on growing up; the article has nothing on threats, so the forests the bird lives in stand with the status as one part."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Its whiskers, its genus, its family",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Long white “whiskers” mark its face: one above the eye and one below.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "On a male, the upper whisker starts at the forehead and reaches back past the nape of the neck.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Of the four species in the genus Hemiprocne, this one is the smallest.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The family it belongs to is called Hemiprocnidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14–16",
+        "unit": "cm",
+        "as": "usually 14-16cm",
+        "on": [
+         "wp:Nesting/p1/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Its wings, usually",
+       "stat": {
+        "id": "wing",
+        "fig": "13",
+        "unit": "cm",
+        "as": "13cm",
+        "on": [
+         "wp:Nesting/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "wing",
+        "label": "Its wings",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It wears a shaggy crest, and its tail is deeply forked. Its bill is black, its eyes dark brown and its legs a purplish brown.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The two sexes look much the same, but the female has no chestnut on the ear.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s throat and tail are dark metallic blue, and so are parts of his wings and the rest of his head. His ear is chestnut.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The lower belly is white; the upper belly, the breast and the back are bronze-olive.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Nesting/p2/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A parent that is not sitting on the egg also uses its free time to hunt insects.",
+      "on": [
+       "wp:Nesting/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The mother comes back to the nest and brings up the food she has found, into the upturned head of her chick.",
+      "on": [
+       "wp:Nesting/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days the egg is sat on, it is thought",
+       "stat": {
+        "id": "incub",
+        "fig": "14–20",
+        "unit": "days",
+        "as": "14-20 days",
+        "on": [
+         "wp:Nesting/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest has been seen to be made of small feathers. They are shaped into a cup with saliva.",
+      "on": [
+       "wp:Nesting/p1/s2",
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A nest is usually just big enough for a single egg.",
+      "on": [
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "These birds are known to build on twigs in the tops of tall trees. They tend to place the nest several metres above the crowns of the forest.",
+      "on": [
+       "wp:Nesting/p1/s6",
+       "wp:Nesting/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "The egg is kept warm by both parents in turn; the female tends to do the larger share.",
+      "on": [
+       "wp:Nesting/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "egg1b",
+      "say": "The bird that is not sitting usually stays perched close to the nest, ready to take over or to protect the egg.",
+      "on": [
+       "wp:Nesting/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Growing up",
+   "tiles": [
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A newly hatched chick is described as blind and naked, with greyish skin.",
+      "on": [
+       "wp:Nesting/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "What is left of the egg after hatching is taken out of the small nest.",
+      "on": [
+       "wp:Nesting/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "grow1",
+      "say": "From the age of two weeks the young bird is typically on its own for longer stretches. Its parents then rest further up in the same tree.",
+      "on": [
+       "wp:Nesting/p3/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Days old when it looks much like its parents",
+       "stat": {
+        "id": "like",
+        "fig": "28",
+        "unit": "days",
+        "as": "28 days",
+        "on": [
+         "wp:Nesting/p3/s7"
+        ]
+       },
+       "whose": "For its food it still depends on the grown birds."
+      },
+      {
+       "kicker": "Weeks until it is fairly independent",
+       "stat": {
+        "id": "indep",
+        "fig": "8",
+        "unit": "weeks",
+        "as": "8 weeks",
+        "on": [
+         "wp:Nesting/p3/s8"
+        ]
+       },
+       "whose": "Even then it stays close to its parents’ territory."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "leave1",
+      "say": "Within one more week it has usually left its parents’ territory.",
+      "on": [
+       "wp:Nesting/p3/s8",
+       "wp:Nesting/p3/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Myanmar"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Thailand"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Malaysia"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Singapore"
+     }
+    },
+    {
+     "area": "BRN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Brunei"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Philippines"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "All seven countries are filled whole. The sentence gives only their names and does not say where in each land the bird lives.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. It names seven countries as places of the bird and no part of any of them, so each is filled whole. The line below names the same seven countries.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Seven countries have it: Myanmar, Thailand, Malaysia, Singapore, Brunei, Indonesia and the Philippines.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Its status and its forests",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural homes are forests in tropical or subtropical lands.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "There are three kinds: moist lowland forest, mangrove forest and moist forest in the mountains.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Feathers of other birds go into the nest too. In one study, the birds were seen adding a pigeon’s feather.",
+      "on": [
+       "wp:Nesting/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "As the young bird grows, it ends up too big for its nest.",
+      "on": [
+       "wp:Nesting/p3/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "After the young bird has gone, the nest stays fixed to its twig above the forest’s crowns for many more weeks.",
+      "on": [
+       "wp:Nesting/p3/s9"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "What the plumage of a young bird looks like is not known.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the article itself says later that a young bird of four weeks is much like its parents; the two do not sit easily together, and the page shows the second with its figure"
+  },
+  {
+   "say": "Each of the shorter flight feathers of the wing carries a big spot of white on its inner side.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the sentence names the feathers and their side by words a child does not know, and the page’s own words for them would rest on nothing a second reader is given"
+  },
+  {
+   "say": "The article calls the whiskers unique.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "one word of a clipped description; it does not say among which birds"
+  },
+  {
+   "say": "The skin between a male’s eye and bill is black.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the sentence’s word for that spot is a birdwatcher’s word; left out for plainness"
+  },
+  {
+   "say": "The bird off the egg guards it when animals that look for food are near.",
+   "on": [
+    "wp:Nesting/p2/s2"
+   ],
+   "why": "the sentence’s word for those animals is unclear; the page says only that the bird is ready to protect the egg"
+  },
+  {
+   "say": "The feathers of the nest are small because the birds are small.",
+   "on": [
+    "wp:Nesting/p1/s2"
+   ],
+   "why": "a reason the article gives in passing; the page tells what the nest is made of"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "stands": true,
+   "none": "a count of the eggs in a clutch. Wikipedia says only what a nest usually has room for, a single egg; a line under Nesting tells that.",
+   "looked": "Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: one sentence says that a nest is usually of a size for one egg, and gives no count of the eggs laid; the other sentences speak of “the egg”. Wikidata, item Q1006422, as it stood on 1 September 2026: a litter size of 1, whose only source is a work that this site links and never copies."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: no sentence gives a weight. Wikidata, item Q1006422, as it stood on 1 September 2026: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: no sentence gives one; one sentence gives the wings as 13 cm and does not call that a span. Wikidata, item Q1006422, as it stood on 1 September 2026: no wingspan."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Whiskered treeswift”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q1006422, as it stood on 1 September 2026: the status alone."
+  }
+ ],
+ "doubts": [
+  "The size word: the article’s description begins with the word “Medium”, while its opening calls the bird the smallest of its genus. The page shows the measured length and the rank in the genus, and not the word.",
+  "The wings: the article gives 13 cm for the wings in the sentence of the length and does not say what was measured (most likely the folded wing). The page shows the figure under the plain name “Its wings”. The card prints a wingspan of 35 cm; a page shows only the card’s nest, so that figure is not shown, and the sources say that no wingspan was found.",
+  "The clutch: no sentence gives a count of eggs as such. One says what a nest usually has room for, and every other sentence speaks of “the egg”. The page first showed that sentence’s own words under the name of the clutch; a second reader in round 601 would not pass the name, since the grounds give no clutch. So the page tells the nest’s room for one egg in a line, and the sources say that a count of the clutch is not shown. Wikidata’s litter size of 1 cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The days on the egg are hedged in the article by words that a figure’s hedge cannot carry; the name over the figure says “it is thought”.",
+  "The description is clipped. What follows the word “Male” up to the blue parts is told as the male’s; the colours of back, breast and belly stand in a sentence that names no sex and are told of the bird; the opening of the description calls the sexes similar.",
+  "The young bird: the article calls it by several names in turn (one for a bird just hatched, one for a bird in the nest, one for a bird that can fly) without saying when one becomes the other. The page says chick or young bird throughout.",
+  "The article says that the plumage of young birds is not known, and also that a young bird of 28 days is much like its parents. The page shows the second and keeps the first among the candidates.",
+  "Conservation: the article has no sentence on threats, numbers or a status. The status is of the Red List’s edition 2021.3, as Wikidata holds it. Habitat has no part of its own: its one sentence stands with the status under one title.",
+  "The map rests on one sentence alone, which names seven countries one after the other as places of the bird: Myanmar, Thailand, Malaysia, Singapore, Brunei, Indonesia and the Philippines. Each is filled whole as “lives”, by the clause “named”. That is one more than the six or so areas a map should keep to: the sentence names all seven alike, and leaving one out would need a reason the sentence does not give. Indonesia, the Philippines and Myanmar are large on the map, and the sentence does not say where in them the bird lives; the line under the legend says so.",
+  "The food picture: a beetle stands for “insects”, a pair that a reader of pictures has already held. The article names no other food."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,825 @@
+{
+ "bird": "Athene cunicularia",
+ "slug": "burrowing-owl",
+ "name": "Burrowing Owl",
+ "sources": {
+  "wikipedia": "Burrowing_owl",
+  "wikidata": "Q467068"
+ },
+ "why": [
+  "The bird is known for where it lives: in a hole in the ground that another animal dug. So the lead is the burrow, with the bird measured against its own wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The map takes more room than on most pages (the book speaks of four kinds of the bird in different lands, and the article names provinces, states and a continent), so the other parts are kept short. The 1893 book stands beside the article where it has something of its own: the bow, the eggs, the winter, its name for the bird, and a food on which the two do not agree."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Its home is a burrow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A small, long-legged owl of open country in North America and South America. It keeps mainly to the ground, though it can fly.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "19–28",
+         "unit": "cm",
+         "as": "19–28 cm",
+         "on": [
+          "wp:Description/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "50.8–61",
+         "unit": "cm",
+         "as": "50.8–61 cm",
+         "on": [
+          "wp:Description/p3/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It nests and roosts in burrows. Despite its name it does not often dig them: it takes over holes that prairie dogs, ground squirrels, foxes, American badgers and others dug and left.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size2",
+      "say": "It weighs 140–240 g. An average grown bird is slightly bigger than an American robin.",
+      "on": [
+       "wp:Description/p3/s4",
+       "wp:Description/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It has bright eyes, no ear tufts, a white “chin” patch and prominent white eyebrows. A grown bird’s head and wings are brown, spotted with white.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Typically it lives in grassland, rangeland, farmland, desert, or any other dry, open place with low plants.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Slightly tolerant of people, it often nests near homes, farms and roads.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "large insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p4/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “large insects”, a rat for “rodents”, cherries for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small rodents and large insects are its main food. Unlike other owls it also eats fruits and seeds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5",
+       "wp:Food_and_feeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts from a perch, and sometimes chases prey on foot.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Though ground squirrels are often its close neighbours, it rarely preys on them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1893 book has it feed on ground squirrels, grown and young, and on young prairie dogs.",
+      "on": [
+       "food5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–12",
+        "unit": "eggs",
+        "as": "four to 12 eggs",
+        "on": [
+         "wp:Breeding/p4/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1893 book:",
+        "stat": {
+         "id": "clutch-book",
+         "quote": "nest15",
+         "from": "usually five to eight in number",
+         "to": "usually five to eight in number"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "3–4",
+        "unit": "weeks",
+        "as": "3–4 weeks",
+        "on": [
+         "wp:Breeding/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Every day or two the female adds an egg until the clutch is full, usually 9 eggs. Then she broods, and her mate brings her food.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a burrow. Where none is to be had, the owls may dig one, if the ground is neither hard nor rocky.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Unlike most owls it is often active by day, though it tends to avoid the midday heat. It hunts mostly around sunrise and sunset.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bow",
+      "say": "An 1893 book tells how it bows: so low that its throat nearly touches the ground.",
+      "on": [
+       "habits7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "stay",
+      "say": "It stays all year over most of its range. An 1893 book has it migrate in winter in the northern part of its range.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "ARG",
+       "CHL",
+       "PRY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range9",
+       "from": "inhabiting the Argentine Republic, Chile, Paraguay",
+       "to": "inhabiting the Argentine Republic, Chile, Paraguay"
+      }
+     },
+     {
+      "area": [
+       "US-FL",
+       "BHS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "inhabits Florida and the adjacent Bahama Islands",
+       "to": "inhabits Florida and the adjacent Bahama Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "Several insular races inhabit the West Indies",
+       "to": "Several insular races inhabit the West Indies"
+      },
+      "why": "a wide group of islands, named as a whole; the book goes on to name the islands themselves, one by one"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis",
+       "to": "Speotyto c. guadeloupensis is found on the islands of Guadeloupe and Nevis"
+      },
+      "why": "two islands that the book gives to one island race, which it calls Speotyto c. guadeloupensis; the map keeps the words and fills nothing for them"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "Speotyto c. amaura on Antigua",
+       "to": "Speotyto c. amaura on Antigua"
+      },
+      "why": "the island that the book gives to another island race, which it calls Speotyto c. amaura; the map keeps the words and fills nothing for it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "Speotyto c. dominicensis on Santo Domingo",
+       "to": "Speotyto c. dominicensis on Santo Domingo"
+      },
+      "why": "an island’s name, given for one island race; the passage does not say which land the island belongs to"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat3",
+       "from": "The North American form",
+       "to": "and Texas"
+      },
+      "why": "a region of plains in the west of a continent, told by its limits (“from … south to …”, “east to …”): the words name no single land, and the names in them are ends of the range, not places of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina, Chile and Paraguay are each filled whole, though the book puts its typical form in southern South America. Not drawn: the West Indies as a whole; Guadeloupe, Nevis and Antigua, the islands of two island races; Santo Domingo; and the plains of its North American form with their limits.",
+    "on": [
+     "range9",
+     "range2",
+     "range3",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-AB",
+      "CA-BC",
+      "CA-MB",
+      "CA-SK"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "British Columbia, Alberta, Saskatchewan, Manitoba"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "US-AZ",
+      "US-CO",
+      "US-TX",
+      "US-NM",
+      "US-CA"
+     ],
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Colorado, Arizona, New Mexico, Texas and California"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from an 1893 book and from sentences of Wikipedia’s. For the book, Argentina, Chile and Paraguay are filled whole, though it puts its typical form in southern South America. For Wikipedia’s sentences, South America is filled whole, though its sentence leaves out the dense inner Amazon rainforest and the Andes’ highest ranges; four provinces of Canada are filled whole, though their sentence names their southern portions; five states are filled whole, though their sentence speaks of areas of them. Canada is not filled whole: its sentence names four provinces, and the map fills those. Panama is not filled: its sentence names western Panama only as the end of the range. The Caribbean is not filled whole: the sentence speaks of only some of its islands. Nor are the West Indies: the book goes on to name the islands themselves. Of those islands, Guadeloupe, Nevis and Antigua are not drawn: the book gives them to two island races, and the lines below name none of the three. One of those lines says that two of the bird’s subspecies have died out; it does not say which two. Santo Domingo is not drawn: the passage does not say which land the island belongs to. The plains of the book’s North American form are not drawn; Guatemala, Dakota, Nebraska, Kansas and Indian Territory, which the book names as ends of that range, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd4",
+     "nd5",
+     "nd2",
+     "nd3",
+     "mapw1",
+     "mapw2",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the south of four provinces of western Canada, all through Mexico, to western Panama.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is known from every country of South America, and is fairly common there; only the dense inner rainforest of the Amazon and the Andes’ highest ranges are left out.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It also lives all across Florida, and on some islands of the Caribbean.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Wikipedia counts 18 subspecies; two of them have died out.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Canada it is endangered, and in Mexico threatened.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In North America it is declining, mainly through loss of habitat and programs to control prairie dogs.",
+      "on": [
+       "wp:Dependency_on_burrowing_animals/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When threatened it retreats into its burrow and makes rattling, hissing sounds much like a rattlesnake’s.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is known to lay the dung of large plant-eating mammals around its burrow, to draw dung beetles: a steady supply of food.",
+      "on": [
+       "wp:Food_and_feeding/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Juan Ignacio Molina, a Spanish naturalist, formally described it in 1782 as Strix cunicularia.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1893 book heads its account “Burrowing Owl” and calls the North American form Speotyto cunicularia hypogæa. Wikipedia’s article gives Athene cunicularia.",
+      "on": [
+       "H:s",
+       "habitat3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "listings by three states of the United States, not the Red List, and no year; not shown"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s5",
+   "why": "the same status as Wikidata’s, least concern, and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s8",
+   "why": "a rank given by another body, NatureServe, not a Red List status; no year"
+  },
+  {
+   "on": "wp:California_Endangered_Species_Act_Listing_Petition/p1/s1",
+   "why": "a petition of March 2024 for a listing under a law of California, for five of the western form’s populations: no Red List status"
+  },
+  {
+   "on": "wp:California_Endangered_Species_Act_Listing_Petition/p2/s1",
+   "why": "what that petition asks for under California’s law, for populations in parts of the state: no Red List status of the bird"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1893 book names woodchucks, wolves, skunks, armadillos and, in South America, viscachas among the mammals whose deserted burrows it uses; land tortoises and the larger lizards too.",
+   "on": [
+    "habitat7",
+    "habitat6"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "An 1893 book gives its length as 9 to 11 inches and its “extent” as 22.50 to 23.50 inches.",
+   "on": [
+    "size5"
+   ],
+   "why": "both lie inside or close to the article’s spans, which stand on the ruler; left out for length"
+  },
+  {
+   "say": "Wikidata has a wingspan of 595 millimetres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "inside the article’s span of 50.8–61 cm, which stands on the ruler"
+  },
+  {
+   "say": "An 1893 book calls it a bird of the treeless, grassy plains and deserts.",
+   "on": [
+    "habitat6"
+   ],
+   "why": "the article’s line on open, dry country says as much; left out for length"
+  },
+  {
+   "say": "Roughly one third of its varied diet is invertebrates, and two thirds small vertebrates.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Of fruit it likes best that of the tasajillo and of other cacti.",
+   "on": [
+    "wp:Food_and_feeding/p4/s1"
+   ],
+   "why": "the line on food says fruits and seeds; left out for length"
+  },
+  {
+   "say": "An 1893 book has it destroy immense numbers of noxious insects and mice, with scorpions and centipedes, and rarely molest the smaller insect-eating birds.",
+   "on": [
+    "food27"
+   ],
+   "why": "the book’s line on ground squirrels stands; left out for length"
+  },
+  {
+   "say": "An 1893 book gives a Captain Bendire’s view: about three weeks on the eggs, with both birds helping to hatch them.",
+   "on": [
+    "nest30"
+   ],
+   "why": "left out for length; the difference from the article (the female broods, for 3–4 weeks) is told under doubts"
+  },
+  {
+   "say": "They gather many kinds of things to line the nest; the commonest is the dung of mammals, usually that of cattle.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the fun fact on dung beetles already tells of dung; left out for length"
+  },
+  {
+   "say": "In North America nesting starts late in March or in April; an 1893 book has the young at the mouth of the hole in the latter part of May.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "nest30"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "At four weeks old the young can fly a short way; for 1–3 months more the parents help to feed them.",
+   "on": [
+    "wp:Breeding/p4/s4",
+    "wp:Breeding/p4/s5"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "An 1893 book calls it strictly a bird of twilight and of day, with sight as keen and hearing as acute as any hawk’s.",
+   "on": [
+    "habits6"
+   ],
+   "why": "the article’s line on day, sunrise and sunset stands; left out for length"
+  },
+  {
+   "say": "After the bow, an 1893 book has it stand bolt upright and still for a moment; then come sideways movements of the head, with more bows and nods.",
+   "on": [
+    "habits7"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Now and then pairs nest in loose colonies; a male occasionally has two mates.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "A wild bird can reach 9 years or more; a captive one, over 10.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Breeders of Canada and of the northern United States usually go south for the winter, as far as Mexico and the southern United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the book’s line on the winter stands in its place. This sentence names Canada and the United States, which the map fills only in parts, and the north and the south of the United States, which are no areas of the map: the line under the map would have to speak of each"
+  },
+  {
+   "say": "Grown males look paler than females: they spend more daylight outside the burrow, and the sun bleaches their feathers.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "a third fun fact; left out for length"
+  },
+  {
+   "say": "The rattling is suggested to be mimicry; an 1893 book has the likeness to a rattlesnake on a Captain Bendire’s word.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "voice7"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Its decline has been shown to go with that of prairie dogs, whose alarm calls also warn the owls of predators.",
+   "on": [
+    "wp:Dependency_on_burrowing_animals/p1/s4",
+    "wp:Dependency_on_burrowing_animals/p1/s16"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "In many Neotropical countries it is widespread and common in open country, sometimes even in the parks and fields of cities; near the Amazon rainforest it spreads as forest is cleared.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Its species name comes from a Latin word, cunicularius, for a “miner” or “burrower”; today most authorities put it with the little owls, in the genus Athene.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Molina’s specimen was collected in Chile.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Its subspecies differ little in looks.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "left out for length; that Wikipedia counts 18 subspecies, two of them extinct, now stands in the Range (rng3b)"
+  },
+  {
+   "say": "In the Dominican Republic a study found that invertebrates were a little over half of what the owls ate there, and other birds more than a quarter.",
+   "on": [
+    "wp:Food_and_feeding/p1/s8"
+   ],
+   "why": "one study in one land; the Dominican Republic is not filled on the map (see doubts), and a line that names it would need a word under the map"
+  },
+  {
+   "say": "On Clarion Island, which has no mammals for it to catch, crickets and the fruit of prickly pears are essentially all it feeds on.",
+   "on": [
+    "wp:Food_and_feeding/p4/s2"
+   ],
+   "why": "one small island, which the map cannot show by itself; left out for length"
+  },
+  {
+   "say": "A treaty act on migratory birds protects it in Mexico, the United States and Canada; it also stands in Appendix II of CITES.",
+   "on": [
+    "wp:Status_and_conservation/p1/s6",
+    "wp:Status_and_conservation/p1/s7"
+   ],
+   "why": "left out for length: the map’s legend and its two lines take some 370 words of the face"
+  },
+  {
+   "say": "Colorado and Florida each count it as threatened, and California as a species of special concern.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "listings by single states: at most an ordinary line, and left out for length; the sentence is named in status_read"
+  },
+  {
+   "say": "Without burrowing animals it would lose nearly everything that makes a place fit and safe to live in.",
+   "on": [
+    "wp:Dependency_on_burrowing_animals/p1/s17"
+   ],
+   "why": "read “true” in round 601, then taken out for length when the line under the map had to grow"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book’s part. The book (Fisher, 1893) speaks of several forms, and each fill rests on words that hold the land’s own name: the Argentine Republic, Chile and Paraguay for its “typical form” (Argentina, Chile whole, Paraguay); Florida and the Bahama Islands for an isolated race (Florida, The Bahamas). Both are listed under “Lives”. Chile is the whole land and not its main part, as the guide says where a book names no far part by itself. Guadeloupe, Nevis and Antigua, which the book gives to two island races, were filled at first (Guadeloupe, Saint Kitts and Nevis, Antigua’s main part) and are not drawn since the review of 8 Dec 2026: see the last doubt.",
+  "“The West Indies” is not drawn as a whole: the book goes on to name the islands. Read as an older name of the area “Caribbean” it would fill that whole area for the book; I took the narrower reading (parts named, parts filled) and was not sure.",
+  "“Santo Domingo” is not drawn. In 1893 the name could mean the whole island, which two lands of the map share today, or one of the two; by the guide an island that two lands share is not filled. The reason shown on the page keeps to what the passage itself shows (an island’s name; no land named with it), because a reader is given only the passage. The article names the Dominican Republic once, for a study of the owls’ food: in passing, so no fill rests on it.",
+  "The book’s range of the North American form (“the plains region of the western part of the continent”, with “from British Columbia south to Guatemala” and “east to Dakota, Nebraska, Kansas, Indian Territory, and Texas”) is not drawn: a wide region told by its ends, of the kind of the ruled row “Asia down to the Himalayas”, and the names after “from … to” and “east to” are limits. I was not sure whether the words are rather of the kind of the rows for a region of North America named as a whole (which would draw Canada and the United States); no fill was tried on that row, because Canada and the United States can rest on sentences that hold their own names or their parts’ names.",
+  "The map, the article’s part: British Columbia, Alberta, Saskatchewan and Manitoba (one sentence names them; clause “part”, since it speaks of their southern portions); Mexico (“named”); five states (California, Texas, New Mexico, Arizona, Colorado) as “All year” (a sentence on resident populations in areas of them; clause “part”); South America (clause “part”: a sentence gives the bird to every country of the continent, with two exceptions that are no areas of the map, so the continent is filled whole for the part the sentence names). That is eleven areas in four places, more than the six the guide asks to keep to; the provinces and the states are what the rule of parts asks for.",
+  "South America is filled whole for the sentence although the book’s fill of three of its lands lies inside it. The generator refuses a sentence’s fill that covers the whole of a book’s fill; it did not refuse this one, because the book’s fill holds Chile as the whole land, which reaches beyond the continent’s area (its far islands). Had the three lands been written as three fills, or Chile as its main part, I expect it would have refused. I kept the fill because the sentence names the continent outright and such a land is filled whole; the one who reads this may rule otherwise, and the map would then show Argentina, Chile and Paraguay alone in the south.",
+  "Canada and the United States are filled in parts only, by the rule of parts (a land of which a sentence names parts that the set has is filled in those parts, also where another sentence names the land alone): Canada in four provinces; the United States in Florida (the book) and five states (a sentence). Other sentences name Canada whole and the north and south of the United States (migration), and Canada and Mexico (a listing). I was not sure whether the note on a land’s part (a part the set lacks fills the land whole) should fill the United States whole for its north and south; I held to the parts. The map therefore shows no state between the provinces and Colorado, though the bird breeds there by the article.",
+  "Panama: the sentence ends the northern range in the west of Panama. The fill was read “doubt” twice (round 601 by the clause “end”, round 602 by the clause “part”: a reader could not tell whether the range takes Panama in or only reaches it), and was taken out. The line under the map says Panama is not filled. The lands between Mexico and Panama are named by no sentence; Guatemala is only a limit in the book. So the map is plain from Mexico’s southern edge to South America.",
+  "North America is named in the lead and in Conservation and is filled only in parts. A clause that said so under the map was read “doubt” in round 603 (no ground of that line names North America as a range) and was taken out; the line now speaks of Canada alone.",
+  "Lands that sentences name in passing and that are not filled for them: Colombia (two birds examined in a park), Brazil and its state São Paulo (prey), Clarion Island, Nebraska and Montana (programs against prairie dogs), the Bahamas and other islands (fossils), the Dominican Republic (a food study). A sentence on the range south of the Amazon names the south of Brazil, Tierra del Fuego and Patagonia; all lie inside the continent that is filled.",
+  "The island races. The article says in one sentence that two of its 18 subspecies are extinct, without saying which; its list of subspecies is not among the sentences a page may cite. The second reader read that list (tools/wikipedia_read.py, rest) on 8 Dec 2026: it marks the race of Antigua and of Saint Kitts and Nevis (amaura) as extinct about 1905, and the race of Guadeloupe and Marie-Galante (guadeloupensis) as extinct about 1890. Those are the 1893 book’s islands. So the three island fills were taken out; the islands stand among the places not drawn, and the line under the map says that the book gives them to two island races, that no line of the page names them, and that a line (rng3b) has two subspecies as died out. The page cannot say outright that these two races are the extinct ones: no sentence says so, and a line may rest only on sentences.",
+  "Size: the article has 19–28 cm of length, 50.8–61 cm across the wings and 140–240 g; the 1893 book 9 to 11 inches and an “extent” of 22.50 to 23.50 inches; Wikidata a wingspan of 595 mm with a source of its own; the card 53 cm. Only the article’s figures are shown: the others lie inside or close to its spans, and the book’s inches stand under candidates.",
+  "The clutch: the article gives 4–12 eggs, 9 as a rule; the book usually five to eight, with sets of eleven taken. Both are shown, the book’s words under the article’s figure.",
+  "Brooding: the article has the female sit, for 3–4 weeks, and the male bring food; the book gives a Captain Bendire’s opinion that both birds help and that it takes about three weeks. Only the article’s is shown; the book’s line is under candidates.",
+  "Ground squirrels: the article says the owl rarely preys on them though it often lives near them; the 1893 book says it feeds on them, grown and young, and on young prairie dogs. Both are shown, the book’s as the book’s.",
+  "The winter: the article has birds of Canada and of the northern United States usually go south, and the bird stay all year in most of its range; the book has it migratory in winter in the northern part of its range and resident elsewhere. The page gives the article’s “most of its range” and the book’s words; the sentence with the lands is under candidates.",
+  "S3: the sentence on Canada (endangered there) and Mexico (threatened there) stands beside Wikidata’s status as the article’s. Five sentences are in status_read: the listings of three states, the Red List’s same status without a year, NatureServe’s rank, and two on a petition under California’s law. The sentences on a treaty act and on CITES state no status and are not named there.",
+  "Food pictures: the three pairs (a beetle for large insects, a rat for rodents, cherries for fruits) were all read before, each as a stand-in, and the line under the pictures names them. The words are the article’s.",
+  "Length: 47 statements and 978 words on the face, above the 900 aimed at. The Range alone has 434 of them (the legend with six places, the line under it and the line under the map); the other parts come to 544, and 28 facts stand under candidates.",
+  "The readings: round 601 read 57 items (55 true, 2 doubt). The fun fact on the rattling was reworded once (“backs into” said more than “retreats”). The line under the map was read “true” in 601, changed when Panama went, read “doubt” in 603 (North America) and in 604 (it listed what is filled whole for the sentences and not for the book), and “true” in 605 as it stands."
+ ]
+}

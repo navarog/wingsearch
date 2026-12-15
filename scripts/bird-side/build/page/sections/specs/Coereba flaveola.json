@@ -1,0 +1,668 @@
+{
+ "bird": "Coereba flaveola",
+ "slug": "bananaquit",
+ "name": "Bananaquit",
+ "sources": {
+  "wikipedia": "Bananaquit",
+  "wikidata": "Q228125"
+ },
+ "why": [
+  "What the article tells most plainly of this bird is that people call it the sugar bird, and how easily it lives beside them: so the lead is the sugar bowl and the garden. The tools it feeds with (bill and tongue) stand under Food; the hole it makes in a flower stands under Behaviour.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled from sentences alone. The article has no voice and no wingspan and says little of how the bird fares, so Conservation is short; the page is as thin as the article there and is not padded."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sugar bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small, lively bird feeds on nectar, and its nickname is the sugar bird.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It got that name because it is so fond of bowls and bird feeders with sugar in them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Putting out sugar like this is a common way to attract these birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A garden is a place it comes to often, and it may turn very tame.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–13",
+        "unit": "cm",
+        "as": "10 to 13 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5.5–19",
+        "unit": "g",
+        "as": "5.5 to 19 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look0",
+      "say": "Today 41 subspecies are recognised. They are not all quite the same size.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look0b",
+      "say": "They do not all look alike either. On Cozumel and in the Bahamas, the upper chest and the throat are very pale grey or white.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most subspecies are dark grey above, almost black, with a black crown, black sides to the head and a bold white eye stripe. Their throat is grey; chest, belly and rump are yellow.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A male and a female look alike. Young birds are duller, and often their eyebrows and throat are partly yellow.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of open and half-open country. Gardens and parks are among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is rare or missing in deserts and in thick forests, such as big stretches of the Amazon rainforest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Rare or missing above",
+       "stat": {
+        "id": "alt",
+        "fig": "2,000",
+        "unit": "m",
+        "as": "above 2,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar from flowers, mistletoe flowers among them. Its bill is slender and curved, which suits that work.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Its tongue is like a paddle in shape, and the paddle part is extremely long.",
+      "on": [
+       "wp:Description/p5/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s5",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s6",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s6",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "Berries are among the fruits it eats. Ants and flies are two of the small insects it sometimes eats."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats fruit too: ripe bananas, the fruits of mistletoe and other berries.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It has been watched making a hole in a fruit with its beak, to get at the sweet juice.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Sometimes it eats small insects as well, with their larvae, and spiders and other little arthropods.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "up to three eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a ball and has a lining. The way in is a hole in the side.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Only the female sits on the eggs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "They breed all year round and go on building new nests the whole year.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It cannot hover the way a hummingbird does, so it has to perch while it feeds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Sometimes it pierces a flower from the side and takes the nectar, but does not pollinate the plant. This is called nectar robbing.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is known for how well it can get used to the places where people live.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "tropical South America"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "ruled": "Central America",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Taxonomy/p3/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2m",
+      "wpw": "wp:Taxonomy/p3/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "ABW",
+      "AIA",
+      "ATG",
+      "BHS",
+      "BLM",
+      "BRB",
+      "CUW",
+      "CYM",
+      "DMA",
+      "DOM",
+      "su-MTQ",
+      "su-GLP",
+      "GRD",
+      "HTI",
+      "JAM",
+      "KNA",
+      "LCA",
+      "MAF",
+      "MSR",
+      "su-NLY",
+      "PRI",
+      "SXM",
+      "TCA",
+      "TTO",
+      "VCT",
+      "VGB",
+      "VIR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "the West Indies, except for Cuba"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole, though its sentence names only the tropical part. Mexico is filled whole too, though one sentence lets the range reach north only as far as Mexico’s south. The West Indies are drawn as island lands one by one, and Cuba is not among them.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Taxonomy/p3/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. South America is filled whole, though the first line below names only its tropical part; Mexico is filled whole, though that line names only its south. The islands of the West Indies are filled without Cuba, where the bird is missing. Florida, where the last line below has birds of the Bahamas as rare visitors, is not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw2m",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year. Its home is tropical South America; northwards it reaches the Caribbean and the south of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the West Indies it lives everywhere except on Cuba.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Florida gets a rare visit from birds of the Bahamas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "As a rule it is a common bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Frogs are known to use its nests. The common coquí is one such frog.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It may build its nest in something people have made: a garden trellis, say, or a lampshade.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On some little islands near Venezuela’s north coast the birds are blackish all over. On Grenada and Saint Vincent there are two kinds: birds with the usual colours, and blackish ones.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name comes from its yellow colour and from quit, an English word for small perching birds (passerines) of tropical America. Grassquit and orangequit have it too.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Elsewhere the article ties the name to the ripe bananas that it eats.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described it for science in 1758 and called it Certhia flaveola.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The second word of its scientific name goes back to flavus, which in Latin means yellow or golden.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In 1809 Louis Pierre Vieillot gave it a genus of its own, Coereba.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Where that name comes from is uncertain. It may be from Güirá, a Tupi name of a little bird that is black and yellow.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It now belongs to the tanagers, and shares a subfamily of that family with Darwin’s finches.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Before DNA could be read, it was unclear which birds were its relatives. It was put with the warblers of the New World, or with the buntings and that region’s sparrows, or in a family of its own.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On islands of the Caribbean Sea the pink gape usually shows very plainly.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "“gape” is a word a child of ten does not know, and a gloss of it would rest on nothing in hand"
+  },
+  {
+   "say": "On La Tortuga Island the birds have a white forehead.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "one subspecies of 41; the pale throats of the Bahamas and Cozumel stand for the island forms"
+  },
+  {
+   "say": "Its colours depend strongly on differences in one receptor of the body.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the receptor’s name means nothing to a child, and the sentence does not say how it works"
+  },
+  {
+   "say": "Feeding on nectar is probably something this bird came to by itself; its tongue and the flowers it feeds at have grown to fit each other.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "a thought about evolution that the article gives in two short hedged sentences; too hard to say truly in a child’s words"
+  },
+  {
+   "say": "Linnaeus worked from older accounts of a black and yellow bird, one of them with a picture of 1751.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "four men’s names; left out for length"
+  },
+  {
+   "say": "Studies found three groups among its subspecies, and in 2010 two of them were proposed as species of their own; whether any island form should be one is still unclear.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "a fine point of classing that is not settled; the sentence on the three groups carries one fill of the map"
+  },
+  {
+   "say": "The subspecies of Hispaniola is named for bananas too.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "a subspecies’ Latin name; the line on the bananas in Its names says what matters"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Bananaquit”, the revision of 18 November 2026: it gives a length and a weight and no wingspan. Wikidata, item Q228125: no wingspan among its statements."
+  }
+ ],
+ "doubts": [
+  "The name: the article’s opening derives it from the yellow colour and the word quit; a sentence on food says the common name is from the ripe bananas the bird eats. The page tells both, each with its sentence.",
+  "The nest: the card prints “bowl”; the article describes a ball with a hole in its side. Both are shown, the card’s as the card’s.",
+  "The clutch is the article’s (up to three). Wikidata’s “litter size” of 3 cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "Wikidata’s only mass for this bird is 1.44 gram, marked “birth weight”: not the weight of a grown bird, and the item does not say whether an egg or a chick is meant. It is not shown; the weight on the page is the article’s.",
+  "The wingspan: the card prints 19 cm, but a page shows only the card’s nest; neither the article nor the item has one, so the sources say “not found”.",
+  "The second word of the name: the article explains the form flaveolus, while the name is flaveola; the page says only that the second word goes back to flavus.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article states no status; it calls the bird common in general, which the page tells in a line.",
+  "The map rests on sentences alone: four places, all of the kind “lives”. South America (clause “part”): the range sentence says tropical South America, a part the set does not have, so by the ruling of 7 Dec 2026 on such parts the land is filled whole and the line under the map says which part is named; the area is the continent, the smallest that holds the name, and it takes in the Falkland Islands and the Galápagos, which no sentence names. Central America and Mexico (clause “named”, two places on one sentence): the sentence on the three groups of subspecies has one group in Central America and in Mexico outside Quintana Roo, another in Quintana Roo, so all Mexico is named. Central America is filled as the seven lands from Belize to Panama, as its row of the map’s list of such words has it; the set’s own area of that name holds Mexico too, so Mexico stands as a place of its own. The West Indies without Cuba (clause “named”): one sentence has the bird all through the West Indies and takes Cuba out; the place lists every land of the set’s Caribbean but Cuba, 27 areas under one name.",
+  "Why the West Indies are one place with a list: the generator takes a land out of a fill (“not here”) only where a book’s map fills it, and this page has no book. Filling the set’s Caribbean whole would paint Cuba, where the article says the bird is missing; so the place names the lands one by one and leaves Cuba out. The range sentence’s own word, the Caribbean, is not used for the fill for the same reason.",
+  "The kind: the range sentence calls the bird resident, which would be “all year” for South America; the other three places rest on sentences that say only that the bird is found there or comes from there. One map in two colours would show a difference the article does not make, so all four are “lives”, and the line under the map says that the bird stays all year.",
+  "Mexico: the range sentence takes the bird north only to southern Mexico; the sentence on the groups names Mexico with no limit. The map fills Mexico whole, and the line under it says that the range line names the south only.",
+  "Not filled: Florida (the article has only rare visits there, by Bahama birds: strays, not birds that live there; the ruling that a land a source calls rare is filled was read as not reaching a land with rare visits). Named in sentences and lying inside a fill, with no place of their own: the Bahamas, Jamaica, the Cayman Islands, Puerto Rico, Grenada, Saint Vincent, Hispaniola (Haiti and the Dominican Republic), Venezuela, Quintana Roo; Cozumel, La Tortuga, San Andrés, Providencia and the Lesser Antilles are no areas of the set.",
+  "The map fills South America whole though a sentence says the bird is rare or missing in deserts, in dense forest such as much of the Amazon, and above 2,000 m: these are no areas of the set and cannot be taken out.",
+  "The ruler: no two figures of the article share a unit (a length in cm, a weight in g, a height in m, a clutch), and the checker wants a bar on a page that shows figures. The weight stands on a ruler by itself, where its wide span can be seen; nothing was added to give it a second row.",
+  "The food pictures: the build holds no picture of nectar, the bird’s main food, and none of a banana; both are said in lines. The three pictures (a raspberry for berries, an ant, a fly) are pairs a reader of pictures has already held.",
+  "“Perching birds” in the line on the name is this page’s plain word for passerines; the article’s word is kept in brackets."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,109 @@
+{
+ "bird": "Tringa semipalmata",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Temperate North America at large",
+   "fact": "map1",
+   "why": "“Temperate North America at large” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole. The United States stands under “Breeds”, for the book’s words on its U. S. range",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "but chiefly U. S.; breeding throughout its U. S. range",
+   "fact": "map2"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the West Indies and South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "the West Indies and South America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to 56° at least in the interior",
+   "why": "a limit (“N. to”) on a line of latitude: how far north the book has the bird, not a land with a name",
+   "fact": "nd1"
+  },
+  {
+   "words": "rarely and locally on the Atlantic coast beyond New Jersey; resident in the Southern States",
+   "why": "a limit on a coast (“beyond New Jersey”: past that state breeding becomes rare), and a group of states told by a direction (“Southern”), not a land that the book names; the United States is filled already, as “Breeds”",
+   "fact": "nd2"
+  },
+  {
+   "words": "not common on the Atlantic coast beyond Massachusetts",
+   "why": "a limit (“beyond”) on a coast: the book says past which state the bird is no longer common",
+   "fact": "nd4"
+  },
+  {
+   "words": "in winter also migrating to the West Indies",
+   "why": "the end of a winter journey (“migrating to”): the book says where the bird goes in winter, and such words fill no land. The Caribbean is marked “Winters” for a sentence of Wikipedia’s",
+   "fact": "map3"
+  },
+  {
+   "words": "South America",
+   "why": "the end of the same winter journey, named next in the book: such words fill no land. South America is marked “Winters” for a sentence of Wikipedia’s",
+   "fact": "map3b"
+  }
+ ]
+}

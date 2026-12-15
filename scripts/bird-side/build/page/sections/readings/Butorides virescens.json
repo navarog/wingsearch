@@ -1,0 +1,961 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Butorides virescens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Only a few kinds of bird are known to use tools, and the green heron is one of them. It fishes with bait.",
+   "key_sha256": "820c1a61481f186f2197d2752030df07e3c4f4daa2acc272e80bb72c418ad7ca",
+   "note": "'one of the […]' and 'commonly use bread […]' carry both sentences.",
+   "rests_on": [
+    "wp:Tool_use/p1/s1",
+    "wp:Tool_use/p1/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "For bait it commonly takes a crust of bread, an insect or some other thing, and drops it on the water. When a fish comes for the bait, the heron grabs the fish and eats it.",
+   "key_sha256": "89d8a9f97d0acb0e4660f507279a56190eacad684d238ecbca039b30dc133b00",
+   "note": "Keeps 'commonly' and the three kinds of bait. 'dropped onto the […]' and 'When a fish […]' carry the rest; 'comes for' is a plainer wording of 'takes'.",
+   "rests_on": [
+    "wp:Tool_use/p1/s2",
+    "wp:Tool_use/p1/s3",
+    "wp:Tool_use/p1/s4"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It has been seen with mayflies it had caught, with feathers and with bread as a lure on top of the water.",
+   "key_sha256": "2d62ffb52fab53f377d83d47a13dbe41b23b71067420e4f250578dc02da102c6",
+   "note": "'observed using captured […]' matches the line.",
+   "rests_on": [
+    "wp:Ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It typically hunts by waiting. It stands still, on the shore or out in the shallows, or it perches on a branch until prey comes.",
+   "key_sha256": "1fd38d6decde20e40569f9e56b633e9851a19dc19b9fe8ae6c5c98d85c24bfce",
+   "note": "Keeps 'typically'. 'stand still […]' matches the line.",
+   "rests_on": [
+    "wp:Ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It can also hover for a moment to make a catch.",
+   "key_sha256": "2540672e34ff171bf4388382e5c1145372aefa6c3b458d8469b17da1cc944799",
+   "note": "'able to hover […]' matches the line.",
+   "rests_on": [
+    "wp:Ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Day or night is all the same to it: it shows no special liking for either, and often hunts in both.",
+   "key_sha256": "790cdd5eef3add03f60e57fca17c65bcc5e42327a72d3d64edc85aade6b8ca52",
+   "note": "'do not exhibit […]' matches the line, and 'often' is kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "10001",
+   "verdict": "true",
+   "line": "How long: about 44 cm",
+   "key_sha256": "fbcd8b7ea21b30c41f721aa2836df0585bc6c4bcfebee4d19f09aeaf9766a0eb",
+   "note": "'adult body length […]' gives the same figure, unit and hedge, and it is a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A grown bird wears a glossy cap of greenish black. Its back has a greenish shimmer, its neck is chestnut with white lines running down its front, its underparts are grey and its short legs yellow.",
+   "key_sha256": "f6a2451c804839513eb3bbf112d048b0f8ef961a08a9d362a00103c740b8f505",
+   "note": "Leaving out the wings is allowed. The rest matches 'glossy, greenish-black […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "shape",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It often keeps its neck pulled in tight against its body. Its dark bill ends in a long, sharp point.",
+   "key_sha256": "c16587688047f4899ff785adb162248690c6b4d2c0cca399f31c0cd2717412ba",
+   "note": "'The neck is […]' and 'The bill is […]' match the line, and 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "wings1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Green herons that migrate have longer wings than those that stay in one place all year.",
+   "key_sha256": "5d1f40934d2c4a1efdeae89fa2f3a0d66cd2236154336e437a6761f2ec177dc5",
+   "note": "'Migratory populations are […]' carries the line. Leaving out the remark on subspecies is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A grown female tends to be the smaller bird, and her feathers are duller and lighter than a male’s, above all in breeding time.",
+   "key_sha256": "3849162b27a98ed10c835f4dad1aadc3954c307162ca983c2ce74eb37a8c5615",
+   "note": "Matches 'Female adults tend […]'; the hedge 'tend to' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It lives and looks for food on the land beside rivers, in wetlands, and at ponds and lakes. Canals and ditches that people have made suit it too.",
+   "key_sha256": "1bdc973ed5d64a8c2560d82a038b3ea7e773f43a6393e5b7febe8b2fd68666af",
+   "note": "Matches 'habitat and foraging area ... includes riparian zones […]'; 'land beside rivers' is a plain rendering of riparian zones.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Green herons living on a shore go by the tides and their rhythm.",
+   "key_sha256": "7d8e7c2ffbd8ce83c419645c4c2684b284d0c253b979bec29d16322775a65888",
+   "note": "Restates 'Shore-living individuals […].'",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "For its nest it picks a patch of forest or swamp, and a spot above water or among plants that grow close to it.",
+   "key_sha256": "5a617373848367e164b8395b2c86978bd9957008e3958004bc7237f499aaf277",
+   "note": "Matches 'They nest in […]'; 'plants that grow close to it' renders 'plants near water'.",
+   "rests_on": [
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Its main food is small fish, frogs and arthropods that live in water. Yet it may take any animal it can catch, with a backbone or without.",
+   "key_sha256": "5b62af3055d787e47e93d398cded62211813d16a0fc035ccafc1258abb7a3a0c",
+   "note": "Keeps 'mainly' and 'may take any […]'; 'arthropods that live in water' renders 'aquatic arthropods'.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "That can be a mouse, a lizard, a snake, a tadpole, a spider, a crayfish, a dragonfly, an earthworm or a leech.",
+   "key_sha256": "fd7f865fa5fc1a754ccb7d9f014f5b83f592625d8c3caf938e83eefcb89e9853",
+   "note": "Every animal named (mice, lizards, snakes, tadpoles, spiders, crayfish, dragonflies, earthworms, leeches) is in the 'including' list, and 'can be' keeps the 'may take' hedge.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Among the many kinds of fish it eats are eels, perch, catfish, sunfish and minnows. In towns it takes goldfish as well.",
+   "key_sha256": "8c57edbe879be547d57af2f1d7877e8ed6f76df17bc1f9773881e468408632a4",
+   "note": "Matches 'Some of the […]'; 'Among' keeps the 'some', and 'towns' renders 'urban areas'.",
+   "rests_on": [
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "food3",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It will not put up with other birds where it feeds, not even with other green herons, and it is not seen hunting in groups.",
+   "key_sha256": "7d0874fe2a795cedb2b50cdfb2adf9dfff5aaa7efde07ef703b115b30008171f",
+   "note": "Matches 'intolerant of other […]'.",
+   "rests_on": [
+    "wp:Ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–6 eggs",
+   "key_sha256": "7cea2dd614eaecec86781dcb037064522c23142cf76217a348e635319f7132b2",
+   "note": "The figure is the sentence's: 'The clutch is […]', with the hedge 'usually' kept.",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 19–21 days",
+   "key_sha256": "b634add40bb30ef8fc8e52b4d49bb61a2f46bea0e32b02b5343b94c27182b962",
+   "note": "The figure is the sentence's: 'both parents incubate […]', with the hedge 'about' kept, and incubation is what the name 'Days the eggs are sat on' says.",
+   "rests_on": [
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "10001",
+   "verdict": "true",
+   "line": "How high some nests are: up to 20 m",
+   "key_sha256": "0d84e872236f535e90c51c4cf3b2735e91affa3ded3a874785794fb3f5cb9d66",
+   "note": "The sentence says \"some nests built […]\". The name, the number, the unit and the hedge \"up to\" all match.",
+   "rests_on": [
+    "wp:Ecology/p4/s5"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Young sometimes start leaving the nest: 16 days",
+   "key_sha256": "677e4eb18043c649e83bf54e564c0c40c5885716b49895fe00711f470824a076",
+   "note": "The sentence says \"The young sometimes […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Fully fledged, able to look after itself: 30–35 days",
+   "key_sha256": "2a84341fc3e9e144a964e84ac15461b69174b50598b35441363cbe206ed621e4",
+   "note": "The sentence says \"not fully fledged […]\". The span and the name match.",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "For a nest it builds a platform out of sticks: often up in a shrub or a tree, sometimes down on the ground. Trees are liked best, and a height of several metres is more usual than 20.",
+   "key_sha256": "bf8c5966c4573f497d76807064d3c4e789596f58d76988501f7b9fa69a64e1de",
+   "note": "The grounds say \"platform of sticks […]\" and \"Locations in trees […]\". The line keeps the hedges and adds nothing.",
+   "rests_on": [
+    "wp:Ecology/p4/s4",
+    "wp:Ecology/p4/s5"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A 1903 book calls the nest a platform of twigs, roughly made as a rule, though neatly made ones occur.",
+   "key_sha256": "c6374667b73ff7179de778ea35033354a9b289d491afb70c6efe9307cce37ba1",
+   "note": "Coues 1903 says \"Nest a platform of twigs… rude as a rule, though neatly made nests occur\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "The eggs are pale green. They are laid two days apart, though the second may come as much as six days after the first.",
+   "key_sha256": "c60f38ea8fc7cce55c64f16f2dfaab5126c7cb22a90743d0c1be24aef0eeceb7",
+   "note": "The sentence says \"pale green eggs […])\". Leaving out the clutch size is no fault, and \"as much as\" keeps \"up to\".",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, and both feed the young. They feed them less often as the young get close to fledging.",
+   "key_sha256": "b8dd025fbce6331ebe5115f093ae9632b229227a94e93bfc6117aedd0ce6e796",
+   "note": "The grounds say \"both parents incubate… and feed the […]\" and \"The frequency of […]\".",
+   "rests_on": [
+    "wp:Ecology/p5/s2",
+    "wp:Ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "It gives strings of quieter calls, and one call that comes suddenly and loudly.",
+   "key_sha256": "ca1847233ae9ed685bf3058883405b03634a63fc281b5fdc40f1f2811de0009d",
+   "note": "The sentence says \"a loud and […]\". The line is a plain rewording of this.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A courting male calls with his bill wide open. In flight he beats his wings noisily and calls again, and sometimes he calls to the female before he lands again.",
+   "key_sha256": "b6f0d4ceee3826d2f926cf4baf1f9a619dea07d02b54766296c83b88c49573f6",
+   "note": "The sentence says \"raah-rahh call […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "court1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Pairs form on the breeding grounds, once the males have put on an intense courtship display. The male chooses where to nest, and he flies noisily in front of her, the feathers of his head and neck puffed up.",
+   "key_sha256": "e317ec0db94e88e2efb752bb4e62e846f5afcec1fe05731e55c41919dcef76e3",
+   "note": "The sentence says \"pairs form in […]\". The line adds nothing, though its \"her\" has no named female before it.",
+   "rests_on": [
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "colony",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Only rarely do large numbers of them gather to nest in one heronry.",
+   "key_sha256": "9ff2399104978549e549f91f23c5dacb1b38ef01820c59b207edc5bc67bcf2fb",
+   "note": "\"Rarely, large numbers […]\" carries \"Only rarely do large numbers of them gather to nest in one heronry\". The rarity hedge is kept.",
+   "rests_on": [
+    "wp:Ecology/p4/s6"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "colony-b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A 1903 book has it breed sometimes in heronries with larger species, often by itself in pairs.",
+   "key_sha256": "9567d3df9f743dff6cda73c9fbf4ac9f6ec2a4ba0e5ea95695a4006359b27e09",
+   "note": "Coues's Key, 1903, p. 881: \"Breeds anywhere in its range, sometimes in heronries with larger species, often by itself in pairs.\" The line matches this, with the right kind of source and year.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "which",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "doubt",
+   "line": "The United States, Ontario and Manitoba are each filled whole as breeding lands. The South of the United States and the Caribbean (for the book’s West Indies) are marked “All year”. For the book’s Central America and northern South America nothing is filled: “About this map” says why.",
+   "key_sha256": "ba69dcc32e801f842f9add606e9c3b2d9697c32042f28fe675f86a9aa6dcf6d9",
+   "note": "The US, Ontario, Manitoba (Breeds), the South and the Caribbean (All year) match the legend and the book (T5, T13–T15). But \"for the book's Central America … nothing is filled\" can be read as saying no Central American land is filled, while Panama is filled under Lives from Wikipedia. Leaving the book's \"Central America\" unfilled also departs from the T2 entry, which I judged by although it is not the owner's ruling. T8 does not cover this, since the article also names Central America. What \"About this map\" says cannot be checked from the grounds.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "This small heron is a bird of two parts of the world: North America and Central America.",
+   "key_sha256": "ca127d4ce6c0f7f3a892ec435d707291893d81b1dddfd3e02fd4cfbb83f47a6e",
+   "note": "\"a small heron […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Green herons of North America’s Pacific coast may stray out as far as Hawaii.",
+   "key_sha256": "3fde7c34a523d1da6536510bdace666471148781519460d2d00dc84c8cedcc1b",
+   "note": "\"Individuals from the […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p6/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Green herons of the north move to their breeding grounds in March and April. In September they start back for their winter quarters; by late October they are gone from every region that is not their home all year round.",
+   "key_sha256": "1066cb7d6b466830f6489a0e5d048db203e8cd1f68041434f737196042a56bb2",
+   "note": "\"The northern population […]\" carries the first sentence. \"migration to the […]\" carries the second; the line restates it faithfully.",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Where green herons do not migrate, they leave their territories when the breeding season is over and roam the region. They may return to last year’s breeding place or not: that depends on whether their roaming led them to better habitat.",
+   "key_sha256": "df518202dae747b224c5f93e756ca542768889d12a3f77ae045b2a2109fca896",
+   "note": "\"abandon their territories […]\" and \"may or may […]\" carry the line.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "status",
+   "kind": "none",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q498228, as it stood on 25 November 2026: it has no statement “IUCN conservation status”.",
+   "key_sha256": "550445d80026537ca1bcf9df0d0343e59beb912dec4c23b66d3e8d80ca6a59d0",
+   "note": "Wikidata Q498228, revision 2574786014 (last changed 25 November 2026), lists no P141 statement. The article box's \"Least Concern (IUCN 3.1)\" is the article's, not Wikidata's, so the line is right."
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Its journey north, at least, has not shifted with global warming so far: the birds arrive on their breeding grounds at the same time of year as a century ago.",
+   "key_sha256": "5f3351d8f774aef8b45460d2df469161679331b789c6e197eeb4e2a6e1985ce2",
+   "note": "\"At least the […].\" A century is 100 years.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A 1903 book calls it abundant in summer in the United States and a little beyond.",
+   "key_sha256": "2ccb34b85afd5c3fb0dd289c4be81cfb2122e97df997e3ab8a0d3c3c06bb2d49",
+   "note": "Coues's Key, 1903, p. 881: \"U. S. and a little beyond (Ontario, Manitoba), abundant in summer\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "doubt",
+   "line": "Very rarely a green heron strays as far as western Europe. A sighting of 2018, in Pembrokeshire, was just the second on record for Wales.",
+   "key_sha256": "669bec53a5e120a8eb9e5051872283efd75bf6fa41d4e2257f72d0029f70082c",
+   "note": "The grounds say birds of the […]\". \"Very rarely\" strengthens that hedge. The Pembrokeshire 2018 sighting as \"only the second […]\" is carried.",
+   "rests_on": [
+    "wp:Taxonomy/p6/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Where its range slightly overlaps the striated heron’s (central Panama, and Trinidad and Tobago) the two close relatives breed with each other. Their hybrids look in between, and are generally greyer below than a typical green heron.",
+   "key_sha256": "4251cda7ad2ae03dfaf5413088336474caca9969256779d8b6280a955069a9cc",
+   "note": "The grounds say \"overlaps slightly in range\" in Trinidad and […] central Panama, \"hybridizes with it\", and hybrids are \"intermediate\" and \"generally grayer below […]\". All of the line is carried.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Fossils of an extinct heron of long ago were found in Florida. It might have been the green heron’s ancestor: in the fossil record, the living bird seems to take its place.",
+   "key_sha256": "b215a9a879b3361c6fe1ae03dd035f383b7c183aeb4667736b5f326c19ab0f99",
+   "note": "The grounds give \"Early Pleistocene B […]\" and \"seems to replace […]\". The hedges \"might\" and \"seems\" are kept, and \"of long ago\" is a plain rendering of Early Pleistocene.",
+   "rests_on": [
+    "wp:Taxonomy/p7/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Butorides is made of the Middle English word butor, “bittern”, and an Ancient Greek ending that means “resembling”. The Latin word virescens means “greenish”.",
+   "key_sha256": "25fa66c154e4462c0e2283c7ba54ef49030c70d2a38862ad215ef2df8c1e5fb9",
+   "note": "The grounds give \"Middle English butor […]'\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A 1903 book translates virescens as “growing green”.",
+   "key_sha256": "1b6fea921172658c0ce98f7af7711463eb5a365c0bc700ef4e5e0109b27614fc",
+   "note": "The grounds read \"(Lat. virescens, growing green.)\" in Coues, Key to North American Birds, 1903. The kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "For a long time it and the striated heron, its sister species, were counted as one species. Together the two went by the name “green-backed heron”.",
+   "key_sha256": "01141e71806327c073e60ecde6267a8fbe8455a5c541edcd43677206590fa5a2",
+   "note": "The grounds say \"long considered conspecific […]'\". The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Green Heron” and gives two nicknames beside it: “Fly-up-the-creek” and “Chalk-line”.",
+   "key_sha256": "5e473a3a0c843ef332437773e594a0ae9a1f73815ad5a6f1e82324a08b2a9e71",
+   "note": "Coues, 1903, gives \"Green Heron. Fly-up-the-creek. Chalk-line.\" These are two further names beside the heading, which the same page elsewhere calls nicknames.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Its writer calls the nicknames ridiculous, and the bird a very pretty and engaging little heron.",
+   "key_sha256": "d833c15374bdf32118059687e55a70df5684a72bce4829e23c8e293be625383d",
+   "note": "The grounds read \"a very pretty and engaging little Heron, in spite of the ridiculous nicknames\". The line matches.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Green heron”, the revision of 18 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 881: none. Wikidata, item Q498228, as it stood on 25 November 2026: no mass.",
+   "key_sha256": "26a3c9bc14e265cae278032cbe4bf38e4dd1d0ce1b325872c31d1ad92d1dced4",
+   "note": "The article has the weight only in the list under Description (\"Weight: 240 g (8.5 oz)\"), not in any sentence. The Coues passages give no weight, and the Wikidata file lists no mass statement."
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Not shown: the spread of its wings. Wikipedia gives a wingspan only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Green heron”, the revision of 18 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 881: “extent about 25.00”, with no unit named beside it. Wikidata, item Q498228, as it stood on 25 November 2026: no wingspan.",
+   "key_sha256": "8ded27167fad7aecf91d83014bbaf4b76e77930a938af0fa16849d4ae213f0a9",
+   "note": "The article has the wingspan only in the list under Description (\"Wingspan: 64–68 cm\"). Coues gives \"extent about 25.00\" with no unit beside it, and the Wikidata file lists no wingspan statement."
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Green heron”, the revision of 18 November 2026: no sentence names a threat or says whether its numbers rise or fall; one says that its journey north has not shifted with global warming. Wikidata, item Q498228, as it stood on 25 November 2026: nothing on either. Coues, 1903, vol. 2, p. 881: it calls the bird abundant in summer, and names no threat.",
+   "key_sha256": "3fc62dfbddbaa1bfc835d1e04a3618db8b2154d986c6fa7089576bc4848d95b9",
+   "note": "No sentence, list, table or box line of the article names a threat or a trend. The box gives only 'Least Concern (IUCN 3.1)', which is a status, not a threat. Ecology/p2/s3 does say 'the northward migration […]', and Coues says 'abundant in summer', as the line reports."
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10001",
+   "verdict": "doubt",
+   "line": "The book names “Central and northern South America”, and the map does not draw it: two regions, each told by where it lies (“Central”, “northern”), and not single lands; the book names none of the lands that lie in them.",
+   "key_sha256": "21bf990a3e8b5aa67cc12ab3b1a552fe6c93c7db4e2775cc3f9d7df9d08f6595",
+   "note": "The book's 'Central and northern South America' can as well be read as 'Central [America] and northern South America'. Central America is a named region, not one told only by where it lies, so the line's reason for not drawing it is not clearly carried. 'The book names none of the lands that lie in them' is true.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10001",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903, but for Panama, which is filled whole for a sentence of Wikipedia’s that names its centre. North America and Central America, named in the first line below, are filled only in part: Mexico and the lands between it and Panama are left plain. The United States is filled whole for the book’s “U. S.”, Alaska and Hawaii with it, though the small line below says that green herons may only stray out to Hawaii. The book’s words for Central America and northern South America fill nothing.",
+   "key_sha256": "f0545efca6cde3c01be99cd8ed7d2f681b5053f7c4332f31919253abe6cbe495",
+   "note": "The map's own text bears out each claim: Lives Panama for 'central Panama'; Breeds United States, Ontario, Manitoba; All year South and Caribbean; and 'Named in the book, not drawn: Central and northern South America'. Mexico and Belize to Costa Rica are therefore plain, T12 puts Alaska and Hawaii in the filled US, and 'may only stray out to Hawaii' keeps the source's 'may ... stray as far […]'.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Taxonomy/p5/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p6/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S. and a little beyond (Ontario, Manitoba)”. The legend’s word rests on: “Breeds anywhere in its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "03983776fc595d6f553c680acb9a4bea2918ebfc0ff20638666c982f093fdd3b",
+   "note": "'U. S. ... abundant in summer' with 'Breeds anywhere in its range' carries Breeds for the area. Filling it whole (with Alaska and Hawaii, per T12) is what T4 and the rule ask, even where the book means only a part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S. and a little beyond (Ontario, Manitoba)”. The legend’s word rests on: “Breeds anywhere in its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a9402883ee6b1000f83bdf38c985354f24094826006d474a18c376998466464",
+   "note": "'a little beyond (Ontario, Manitoba), abundant in summer' names Ontario as a place of the bird, and 'Breeds anywhere in its range' carries Breeds. The book likely means only the south of Ontario; under the rule that is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the map the area “Manitoba” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S. and a little beyond (Ontario, Manitoba)”. The legend’s word rests on: “Breeds anywhere in its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aa84bf365f98664068071fb130118d0f6b1a88b3779ccc9da534b589e1ec3822",
+   "note": "'a little beyond (Ontario, Manitoba), abundant in summer' names Manitoba as a place of the bird, and 'Breeds anywhere in its range' carries Breeds. The book means only a part of Manitoba; under the rule that is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in the South, and beyond in the West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1a85f1e4e1d1fc15b1ef0a7b0e5103e710a32440389716b67c2007d9789c55ef",
+   "note": "'resident in the South' names the US South and says the bird stays there the whole year, which carries All year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “All year”, for these words of the book: “resident in the South, and beyond in the West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "224e7834da9564d636b790beea1f76aa6e188700e941865fa598e1fa426f3767",
+   "note": "'resident ... beyond in the West Indies' says the bird stays the year round in the West Indies, which is the same land as the Caribbean islands listed. That carries All year for the area filled whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “central Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "78239341b049dd248dc78f2a07836a931a50f483cc240ba861ad821596b2bc3d",
+   "note": "'in central Panama […] ... striated heron' says the bird lives in central Panama. T11 allows a named part to fill the land whole, with the line under the map saying so.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Fishing with bait",
+   "key_sha256": "11ac26358679dd39b4a313ccea05c367f7381f69f20cfbb27d3cbd9515ac84f8",
+   "note": "The title is borne out by 'one of the […]' and the 'bait-fish' sentence. It claims nothing more of the lines on still-hunting and hovering that stand with it.",
+   "rests_on": [
+    "wp:Tool_use/p1/s1",
+    "wp:Tool_use/p1/s2",
+    "wp:Tool_use/p1/s2",
+    "wp:Tool_use/p1/s3",
+    "wp:Tool_use/p1/s4",
+    "wp:Ecology/p1/s9",
+    "wp:Ecology/p1/s7",
+    "wp:Ecology/p1/s8",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "112d3e3ada666dbf2efb7c7376cc9031779140d4c638235b098020c7bcb1f71d",
+   "note": "Everything under the title concerns size or appearance: the 44 cm body length, the cap, back, neck, underparts, legs, neck posture, bill, the longer wings of migratory birds, and the smaller, duller females. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p2/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10001",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "ad40b27f6cb95e674da846259edda6a8a9580496d8677aa89a585a1604fa7818",
+   "note": "The quotation is cited to Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 881. So it is a book and 1903 is the right year, and it says 'eggs 3-6'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "6e1d2537bdf46b9a2b42c3bb1ae51ae21e6135c99a80fd487fd4ca795efc9349",
+   "note": "The row gives the incubation span, 'both parents incubate […]'. 'On the eggs' fairly names the time the parents sit on the eggs and claims nothing more.",
+   "rests_on": [
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d82735523923f5f3a5f569cd235e6ded25fc57c6516847a409fc5ed9e46e40bd",
+   "note": "The lines under it cover calls (kyow, kuk), courtship calls and display, pair formation, nest-site choice and colonial nesting. Both behaviour and voice are present, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Ecology/p4/s2",
+    "wp:Ecology/p4/s6",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "which",
+   "kind": "say",
+   "round": "10002",
+   "verdict": "true",
+   "line": "The United States, Ontario and Manitoba are each filled whole as breeding lands. The South of the United States and the Caribbean (for the book’s West Indies) are marked “All year”. For the book’s words “Central and northern South America” nothing is filled: they are listed as named in the book and not drawn. Panama is filled for Wikipedia’s words, not for the book’s.",
+   "key_sha256": "4a46f4926d5b079f279e2c82d47c6c0aa28a1b038d1dfb31bbd42c263235f2c8",
+   "note": "The legend and map text match the line. Breeds fills United States of America, Ontario and Manitoba; All year fills South (United States of America) and Caribbean for the book's 'resident in the South, and beyond in the West Indies'; 'Central and northern South America' is named in the book and not drawn; Lives fills Panama for Wikipedia's 'central Panama'. Filling whole follows T4.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10002",
+   "verdict": "true",
+   "line": "In western Europe a green heron is a rare stray. A sighting of 2018, in Pembrokeshire, was just the second on record for Wales.",
+   "key_sha256": "4030554b06b852393e9a2c13777bc31967e60599bcfe1e5ed6ef4e14be4b529b",
+   "note": "The source says the nominate subspecies are 'rare vagrants […]' and that 'a sighting in […]'. The line keeps 'rare', the year, the place and 'second'; dropping the subspecies name only leaves something out.",
+   "rests_on": [
+    "wp:Taxonomy/p6/s1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10002",
+   "verdict": "doubt",
+   "line": "The book names “Central and northern South America”, and the map does not draw it: the words can be read in two ways, as Central America with the north of South America or as the middle and the north of South America, and the book names none of the lands that lie there.",
+   "key_sha256": "0ba9cbdfcd861f892cb70311a922bbcdb4890d240f23e0f0f846baa29d5ef578",
+   "note": "The book's 'Central and northern South America' can indeed be read two ways, and it names no single land there. But T15, an entry of those who wrote the pages that the owner has not ruled (I judged by it all the same), draws 'Central America' as seven lands from Belize to Panama, and the book gives these words as a place of the bird ('beyond in ... Central and northern South America'). So leaving them undrawn for the reason the note gives sits uneasily with that entry.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10003",
+   "verdict": "doubt",
+   "line": "The book names “Central and northern South America”, and the map does not draw it: the book does not write Central America in full, and its “Central” may mean that region or the middle of South America; either way it names none of the lands that lie there.",
+   "key_sha256": "ec0b8c0995863afae5b4521fd660eae47dc982c761351b3ecd25953c176ae637",
+   "note": "The book says the bird is 'resident … beyond in the West Indies and Central and northern South America', and the capital 'Central' most naturally reads as Central America, given as a place where the bird lives. T2 has an entry for these words that fills the seven lands from Belize to Panama, so the line's reason that the words 'name none of the lands' sits against that entry. I judged by T2 although it is not the owner's ruling; the short form of the words leaves its use open, and 'northern South America' unfilled is in line with T11.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "14007",
+   "verdict": "false",
+   "line": "The book names “Central and northern South America”, and the map does not draw it: the book writes “Central” alone and joins it to “northern South America”; the seven lands from Belize to Panama are filled where a source writes “Central America”, which the book does not write here, and neither “Central” by itself nor “northern South America” is the name of an area of the map.",
+   "key_sha256": "e1c41204e00dbc209b70726a87ee3edbe277319499323a620538a7db47fbd639",
+   "note": "In “resident … beyond in the West Indies and Central and northern South America”, “Central” is a shortened “Central America”, which the book gives as a place where the bird is resident. So the line misstates the source when it says the book does not write “Central America” and that “Central” stands alone; the entry T2 for “Central America” would cover these words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "14008",
+   "verdict": "true",
+   "line": "The book names “Central and northern South America”, and the map does not draw it: the book’s “Central” is short for Central America, so the words name two regions where it has the bird resident: Central America and the north of South America. The map shows less here than the book says. The seven lands from Belize to Panama, which are filled where a source gives Central America as a place of a bird, are left unfilled on this page, and of the north of South America the book names no single land.",
+   "key_sha256": "d09892304dd183500686ca28e31723fce7d3f4f68d0351c481bc34b5ef59dc72",
+   "note": "The book's words “resident in the South, and beyond in the West Indies and Central and northern South America” give Central America and the north of South America as places where the bird is resident, as the line says, and the book names no single land of northern South America. The line says plainly that the seven lands of the T2 entry (a reading, not the owner's ruling, by which I judged) are left unfilled and that the map shows less than the book; per T1 and T8 (a far land named only by an old book is not filled) that is not a false statement about the map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Butorides virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "14016",
+   "verdict": "true",
+   "line": "The book names “Central and northern South America”, and the map does not draw it: the book’s “Central” is short for Central America, so the words name two regions where it has the bird resident: Central America and the north of South America. Where a source gives Central America as a place of a bird, the seven lands from Belize to Panama are filled. This page fills none of them for these words, so its map shows less here than the book says. Of the north of South America the book names no single land.",
+   "key_sha256": "7ba006fcc7be22bf80278e83b08e18f14149a624fdecb9b1e894f3422479b686",
+   "note": "Coues writes \"resident in the South, and beyond in the West Indies and Central and northern South America\", so the line rightly reads \"Central\" as Central America and the north of South America, names no single land for the latter, and says the map shows less here. The seven-land fill it states is T2's entry, which is a writers' reading the owner has not ruled; I judged by it all the same, and per T1 a map that leaves these words unfilled, with the line saying so, is not at fault.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

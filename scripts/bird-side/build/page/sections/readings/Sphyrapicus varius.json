@@ -1,0 +1,1069 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "This woodpecker drills holes through the bark of trees to feed on their sap. In late summer and all through autumn, sap is the food it chooses first.",
+   "key_sha256": "ae4adc6ce002e7af0805ba82f87b121a3d5c6ff51e28526d78b5094fbc3a76e1",
+   "note": "The holes are 'drilled through the […]' and give 'phloem sap'. 'Sap is the […]' in late summer and throughout autumn matches 'the food it chooses first'; dropping 'Northern Hemisphere' only leaves a detail out.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Feeding/p5/s3",
+    "wp:Feeding/p5/s5",
+    "wp:Feeding/p5/s6",
+    "wp:Feeding/p5/s7",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Before it feeds steadily on a tree, it tries it out with bands of holes in level rows, near a live branch. If the tree is photosynthesizing, it adds feeding holes about half a centimetre above the first bands. Those stand in columns.",
+   "key_sha256": "aac85538f54edc558af57fe8eff09dc21faca138bc7397f5c7b0b1f99e11bf8b",
+   "note": "Matches 'exploratory bands near […]', 'horizontal rows', 'about 0.5 centimetres above the primary bands' and 'These form columns', with the hedge 'about' kept.",
+   "rests_on": [
+    "wp:Feeding/p5/s1",
+    "wp:Feeding/p5/s2",
+    "wp:Feeding/p5/s3",
+    "wp:Feeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Each hole starts as an oval lying sideways. Then the bird makes it taller, so that it gives more sap, but just for a few days.",
+   "key_sha256": "de80343d7dc8fbafedd5c75c2d43d936f60f4c02d51740e4e5774f6c468142f0",
+   "note": "Matches 'an oval elongated horizontally' and 'enlarging it vertically […]'.",
+   "rests_on": [
+    "wp:Feeding/p5/s5",
+    "wp:Feeding/p5/s6"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its feeding can injure trees and draw insects to them, so it is sometimes counted a pest. Heavy feeding has been recorded as a cause of trees dying.",
+   "key_sha256": "89d24464d35b279d2f1ad6bbd16049a9b54bbe318e9ffe677178486845df5c86",
+   "note": "Keeps 'can injure trees […]' and 'sometimes considered a pest'. 'Intensive feeding has […]' is carried.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s1",
+    "wp:Damage_to_trees/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "die1",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Betula populifolia: 67%",
+   "key_sha256": "1d8dd2bbf9b83f842164cbf505e7c941158aa127b10001d38dc00410dcf87192",
+   "note": "The grounds give 'a mortality of […]' among trees injured by sapsuckers in the USDA study. The species name claims nothing more.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "die2",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Betula papyrifera: 51%",
+   "key_sha256": "5ee04c23dffacabf327590c210e02c41f5bf53e58bd2d6d680f3b1265cd5ee07",
+   "note": "The grounds give '51% for B. papyrifera' in the same USDA study of injured trees.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "die3",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Acer rubrum: 40%",
+   "key_sha256": "4ec187bbaae0f1a8706754d3690c649c73efca41600886e8dcccb09cc68b9319",
+   "note": "The grounds give '40% for Acer rubrum' in the same USDA study of injured trees.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "die4",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Picea rubens: 3%",
+   "key_sha256": "6f58314f5699a1b22d9c45f53701cccb1c8614b03ab3da0d3ac6492c7a990cd9",
+   "note": "The grounds say 'only 3% of […]' of the injured trees 'succumbed to their wounds'.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "die5",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Tsuga canadensis: 1%",
+   "key_sha256": "7848254b8fdce93ac43fc9291a5f54a986ff7f31de1241641c97cb6781c1e3dc",
+   "note": "The grounds say '1% of Tsuga canadensis' of the injured trees 'succumbed to their wounds'.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: about 19–21 cm",
+   "key_sha256": "0c5e10387ba7c555c6192ab49d09f34b5b83a607cc3e14c356f46d86874d5136",
+   "note": "The grounds give 'a length of […]'. 'About' keeps the hedge 'around', and the unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wings spread: 34–40 cm",
+   "key_sha256": "a9f0ed7c9c4eb0aee45d841915b4c577840141cc4542bafa2387a55d8a4b867f",
+   "note": "The source gives a 'wingspan that […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy: 35–62 g",
+   "key_sha256": "3cc33671dcc212be16d560c48def157b3ad554a8ded0df93d3241faa3694227a",
+   "note": "The source says the weight 'can range anywhere […]', and the line gives that range with the right unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A male’s forehead is bright red, a female’s a lighter red. Chin and throat tell the sexes apart: they are red on a male and white on a female.",
+   "key_sha256": "5d15ae574b82723d4c580c150ad2c0a6dc65f0e27ee21e9bcc2126f6d3caea1a",
+   "note": "The source has 'bright red in […]' and 'white in the […]'. The omitted 'very occasionally yellow' is a permitted leaving-out.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Below the pale breast, the underparts have a yellow tinge, which turns whiter lower down.",
+   "key_sha256": "ba89ec243a485f2dd13eacef672f73ead35ab4996e2e6366558372f3063d0cba",
+   "note": "The source says the underparts, 'excluding […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book says the bird is known in any plumage “by its yellowness” and by a broad white wing-bar.",
+   "key_sha256": "93042a7b297a88f2a54b2865f9a2df2d9814c244adac428fc23ca34b72dd1500",
+   "note": "Coues, Key to North American Birds, 1903, p. 591, says 'in any plumage the bird is recognized by its yellowness … and broad white wing-bar'. The source kind and year are right.",
+   "rests_on": [
+    "yellow"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "At breeding time it generally lives in forest, deciduous or mixed coniferous, up to 2,000 metres high.",
+   "key_sha256": "c561847f0517f671e800bc635065d32451eb7268218e6d253cb305efba09f7c2",
+   "note": "The source says 'generally found in […]'. The hedge 'generally' and the figure are both kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Outside the breeding season it usually lives in forests, but it sometimes uses forest edges, open woodland and half-open country.",
+   "key_sha256": "49d989b179a5337f73c6a1c60d69888d8e75316ccf85855e13015ba301fd63f3",
+   "note": "The source says 'usually inhabits forests […]'. The hedges 'usually' and 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Most of what it eats is tree sap, nuts, fruits and arthropods. Those are usually beetles and ants, young or grown, or else Lepidoptera or Odonata.",
+   "key_sha256": "8c131c1abec615de115d787d28f8f62dfa152e1f80ff33ca1036aa56df68b664",
+   "note": "The source says 'Arthropods, tree sap […] diet, and prey 'usually' Lepidoptera, Odonata, or the young and […]. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the nesting season, about half of what the adults eat is insects. Fruit is eaten mainly from October to February, buds in spring, and berries now and then.",
+   "key_sha256": "62ab883f9e1b2fc29c81bd66cc9a886b1921ab29f8405f4727340150ea41b931",
+   "note": "The source has 'about half the […] buds in the Northern […]. All hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From trees it takes cambium and bast as well; a 1903 book explains cambium as “soft inner bark”. Cambium is eaten all year, but mostly in winter and spring.",
+   "key_sha256": "f068b6958c8a2ea479417002927511a628aec446a454cab69f358d37732693c1",
+   "note": "The source has 'takes bast and […]', and Coues 1903 writes 'soft inner bark (cambium)', which glosses the word even though it is said of the genus. 'Taken throughout the […] … winter and spring' is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s2",
+    "g_food",
+    "wp:Feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–7 eggs",
+   "key_sha256": "5001f8050adb369cdf6f5913e14665845435f78ef6f58df8d5629dbbcb8f1a74",
+   "note": "\"lays a clutch […]\" matches 4–7 eggs.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–13 days",
+   "key_sha256": "437afd1a46c80215803139d67926a5256ec5964605ffaacf0d23c2d825cba766",
+   "note": "\"the 10 to […]\" matches the line's figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days to leaving the nest: 25–29 days",
+   "key_sha256": "5483d84ae34bd0dd54b74ea594b44930c5f1a3244cf42bfd668978acfd92336c",
+   "note": "\"After 25 to […]\" carries the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "dig",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Digging the hole: about 15–28 days",
+   "key_sha256": "ec50bf0f009e3fd8022e70c6b3e8d2e997c19d4644e26bba5614c8bc4079b5b1",
+   "note": "\"Excavation takes about […]\": the line keeps both the span and the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest is a large hole dug in a deciduous tree that is alive, often one with rotten heartwood. A tree that suits may be used again.",
+   "key_sha256": "9aa7e4306a11d82c19c554bdce4d6eba11cd0cae520d5740f2f3663b86952e6c",
+   "note": "The line follows the sentence closely: \"large cavity excavated […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The male does most of the digging. The hole is usually 3 to 14 metres above the ground, but can be as low as 2 metres or as high as 20.",
+   "key_sha256": "3b67e2d78e48c9ad4240a6396637c911902d4ebdacaa3cf8185fe14cfd70b4c0",
+   "note": "\"done mostly by […]\" carries the first claim. \"anywhere from 2 […] ... usually ... between heights of […]\" carries the heights, with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are white, with no spots, and measure about 24 millimetres by 17. Clutches are larger in the north of the range.",
+   "key_sha256": "2a3181fb5a347a048272adbb4292521b482032f7f1c60185a261af07e3e7bccd",
+   "note": "\"white and spotless […]\" carries the eggs. \"clutches being larger […]\" carries the last sentence.",
+   "rests_on": [
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "drum1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It drums on things that ring loudly; the trees it picks for drumming are dead ones. A drum starts as fast bursts and grows more drawn out. A burst usually lasts from 1.5 to 5 seconds.",
+   "key_sha256": "39596e4ccf7f0c4d5be62610c79c3566aa03e2ffa2a40cc17824f05cacbec4ff",
+   "note": "\"drums on materials […]\" carry the first claims. \"The bursts usually […]\" carries the last, with \"usually\" kept.",
+   "rests_on": [
+    "wp:Vocalizations_and_communication/p2/s1",
+    "wp:Vocalizations_and_communication/p2/s4",
+    "wp:Vocalizations_and_communication/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "call1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "When breeding begins, a sapsucker, usually the male, gives nasal calls that carry a long way. It does so to draw its mate to different spots in its territory.",
+   "key_sha256": "8007d745c5a720542001b74600f1790bda1e55f8b5717235bee24754438bd10c",
+   "note": "\"usually the male […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Vocalizations_and_communication/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "alarm",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "When alarmed it gives a soft mew, and the greater the threat, the hoarser and louder the mew. In a conflict its call is shrill.",
+   "key_sha256": "80e7e292f7345a8681283f0a176183cbe13b63c774674b9c5b643c5fdfd42fd6",
+   "note": "\"soft mew call […]\" carries the alarm call. \"During a conflict […]'\" carries the conflict call.",
+   "rests_on": [
+    "wp:Vocalizations_and_communication/p1/s4",
+    "wp:Vocalizations_and_communication/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It nests in pairs and is monogamous; male and female both work on the nest. The male usually reaches the nesting grounds about a week ahead of the female.",
+   "key_sha256": "ae7ae3b72d16b8ffd2e2e889de0ca9cf5ba6536d3724914f616a62fa3002d05e",
+   "note": "Matches \"monogamous, and nests […]\" and \"usually arrives … about one week […]\", with both hedges kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "The United States without Alaska and Hawaii is filled whole for the book’s “most U. S. localities”: more land than the book’s words cover. The book has the bird in eastern North America, and in the United States west to the Dakotas, Nebraska, Kansas, Indian Territory and Texas. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "7ed9a11e62be6c35d52a17b9180c92abbd9ade424a2d914af541ad7102f7325e",
+   "note": "The line rightly says the whole of the United States (main part) is filled for \"most U. S. localities\", more than those words cover. But it calls the map's list \"places the book names that are not drawn\", and that list includes \"Eastern N. Am\", which entry T2 (owner, 7 Dec 2026) rules is drawn as Canada and the United States (main part), both of which are filled.",
+   "rests_on": [
+    "range",
+    "nest"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is found across Canada, in eastern Alaska and in the north-east of the United States; Canada and that north-east are where it breeds.",
+   "key_sha256": "6e2e44249afdc3d14fc3a25e3a886bd5733364265e5c50ed55c9d2f5202af98d",
+   "note": "Matches \"found across Canada […]\" and \"breeds in Canada […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For the winter these birds go to Central America, the West Indies and the eastern United States.",
+   "key_sha256": "9b69276982dfaf4bc90d0ba3a5d3713d78171004ddd6fb16af70c9b486ecccc2",
+   "note": "Matches \"winter in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its numbers are going down, but there are still many: it is common across its range, which is large, roughly 7,830,000 square kilometres.",
+   "key_sha256": "424fffe8abc798852e2b606b5b6b8ce7fd64cc41aec46323caa2990c789b5a69",
+   "note": "\"decreasing population\", \"large range of […]\" and \"common in its range\" are carried; \"roughly\" keeps the hedge \"about\", and dropping the note that it is hard to see outside breeding is an allowed omission.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "United States law protects it under its Migratory Bird Treaty Act: without a permit, nobody may take, kill or keep one.",
+   "key_sha256": "c854e01f36c80c1e9f25f5df53e2f6142f48ad188aad25b200c40a391b837330",
+   "note": "Matches \"protected under the […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The chicks’ main food is insects. Now and then an insect gets a coating of tree sap before a chick eats it.",
+   "key_sha256": "bf2c116ce4085bcd311e9280d8ccfc21d422979f4b5c03a3523160fb3cac93e2",
+   "note": "Matches \"primary food is […]\"; \"now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is usually the hungriest chick that calls for food; the others join in only once a parent has come to the nest. That way the hungriest is fed first.",
+   "key_sha256": "b4442cc0d5c76b826cee1505bb7e80626092b094c82afd9bff7dd9d4a4cfbf54",
+   "note": "Matches \"usually done by […]\" and \"the hungriest chick […]\"; \"usually\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s4",
+    "wp:Feeding/p3/s5",
+    "wp:Feeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From 100 metres off, or farther, the begging can still be heard.",
+   "key_sha256": "17c9f8a7d927ad260ca96cd2f8095124baf8aeb691752db3cfdc60c662c72cf8",
+   "note": "Matches \"can be heard […]\".",
+   "rests_on": [
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book says its tongue can be put out only about a third of an inch beyond the bill.",
+   "key_sha256": "089704f1c6b3d928ba698afcf2481af9a979a0f4eb3c0269761d511c9756e458",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"the tongue is protrusible only about ⅓ inch beyond bill\"; the line keeps \"about\" and \"only\".",
+   "rests_on": [
+    "tongue"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The word varius in its scientific name is Latin and means “various”, “diverse” or “variegated”.",
+   "key_sha256": "baa93b82c228ddd5f93aac3f032801d5eb53f7a97faf0a014644b9f7200d3915",
+   "note": "The ground says the epithet varius is […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book translates it “variegated” and gives the bird three names: Yellow-bellied Woodpecker, Red-throated Sapsucker and Squealer.",
+   "key_sha256": "bffda2cf32cc3a4f193311a63c60d3fa859e379b227e194d8b2c23858911ab8b",
+   "note": "Coues 1903, p. 591 gives \"Lat. varius, variegated\" and the names Yellow-bellied Woodpecker, Red-throated Sapsucker and Squealer.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book calls its genus the “Sap-sucking Woodpeckers” and says that, of the several small species commonly called “sapsuckers”, they alone deserve the name.",
+   "key_sha256": "231d078f6837142ec7008263d44924044cef4cb1793e2b50764057c4bd4108ba",
+   "note": "Coues 1903, p. 590 gives the genus as \"Sap-sucking Woodpeckers\" and says \"Of the several small species commonly called 'sapsuckers,' they alone deserve the name.\" The line rightly speaks of the genus, not of this bird alone.",
+   "rests_on": [
+    "H:g",
+    "g_name"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Of the trees that sapsuckers had injured, this share died, in a forest study by the USDA. Each row is one kind of tree, named as the article names it. Of the last two kinds the study says “only”.",
+   "key_sha256": "38f3981836f04a4f5c28fd2f77563602d3f0acd42931df623157cea3ad028cf5",
+   "note": "The USDA study of trees injured by sapsuckers gives a mortality of 67%, 51% and 40%, and \"only 3% of […]\" succumbed. The rows and the \"only\" match the grounds.",
+   "rests_on": [
+    "wp:Damage_to_trees/p1/s6",
+    "wp:Damage_to_trees/p1/s6",
+    "wp:Damage_to_trees/p1/s6",
+    "wp:Damage_to_trees/p1/s8",
+    "wp:Damage_to_trees/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "This page turns the 1903 book’s measures into centimetres. Its bird is a little longer than Wikipedia’s, and the two wingspans overlap.",
+   "key_sha256": "1032e90ffa8634b9a0045e209024f67ba75390b4b6f4258c354a9daf461fb4c1",
+   "note": "The cm figures match 8.25–8.75 and 15.00–16.00 if these are inches, but the grounds show no unit for the book's figures. Given that, \"a little longer\" (21.0–22.2 against 19–21 cm) and the overlapping wingspans (38.1–40.6 against 34–40 cm) are right.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "length",
+    "wp:Description/p1/s2",
+    "extent"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles” and a cherry for “fruits”. Tree sap, one of its main foods, has no picture here. The three words are Wikipedia’s.",
+   "key_sha256": "4a62fe1f369fa5334c7162f36495eadce1002c7dd2d91f0067633ec604a385d7",
+   "note": "The beetle and cherry pictures are marked as stand-ins. Tree sap is among the foods that \"compose the majority […] ... diet\" and has no picture. The words ants, beetles and fruits are the article's.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "false",
+   "line": "The book names “Eastern N. Am.”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "9d7f1023d3b15fefbff596212dcb7ac4e4029b1043c2f055066f1685af3f7ec6",
+   "note": "T2 is an owner's entry: \"Eastern N. Am.\" is drawn as Canada and the United States (main part), and here the book gives it as the bird's range (\"Eastern N. Am., common in most U. S. localities\"). Saying the map does not draw it, and that no area of the set has that name, goes against T2.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “in the interior N. to 61° or farther, N. W. to the borders of British Columbia; in the U. S. west to the Dakotas, Nebraska, Kansas, Indian Territory, and Texas”, and the map does not draw it: limits (“N. to …”, “N. W. to the borders of …”, “west to …”): how far north, north-west and west the book has the bird; the states it names as the western limit lie inside the United States without Alaska and Hawaii, which is filled.",
+   "key_sha256": "c2b0e3cac41675d8c77841806978f50d1886c8a2629132782fe0dfe1fed967d3",
+   "note": "\"N. to 61°\", \"N. W. to the borders of British Columbia\" and \"west to the Dakotas … Texas\" are limits of the range, which are not drawn. These states lie in the United States (main part), which T13 shows as filled apart from Alaska and Hawaii.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “S. in winter from Virginia to Central Am. and the West Indies”, and the map does not draw it: limits of the winter range (“from … to …”): the book names these lands as the two ends between which the bird winters.",
+   "key_sha256": "c766e39299d22bb9b895af752d38a38ee8c7233e56d932d4c7e6cbb281b00ca9",
+   "note": "\"S. in winter from Virginia to Central Am. and the West Indies\" gives the two ends of the winter range. Such limit words are not drawn, as T2 and the instructions say, and the line describes them rightly.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “accidental in Greenland”, and the map does not draw it: the book has it there only by accident, as a straggler.",
+   "key_sha256": "a357f281c256af62d9a21a403bd80805e90ce85c23a46382856af7043cda66de",
+   "note": "\"accidental in Greenland\" makes the bird a straggler there, and T3 says a land stays unfilled where the source says \"accidental\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “S. in the mountains of North Carolina and Tennessee”, and the map does not draw it: a limit told by a direction and by mountains: how far south the book has it breeding; both states lie inside the United States without Alaska and Hawaii, which is filled.",
+   "key_sha256": "9dac2f1edf4f7076939493b42a6544f22276d2716904888e10df174403f8c5f1",
+   "note": "Coues gives \"breeds … S. in the mountains of North Carolina and Tennessee\" as a southern limit of breeding. Such limits are not drawn, and both states lie in the filled United States (main part).",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii is filled whole from a book of 1903; the lines below name only its north-east and, for the winter, its east. Alaska is marked for words of Wikipedia’s and filled whole, though the first line below names only its east. Sentences of Wikipedia’s also add Canada and the north-east of the United States as breeding lands, and the Caribbean and Central America as winter lands.",
+   "key_sha256": "8f1dfbf9a35b6e96442b8b68173030c63b34a28802cc6f9da3411a75417f3c01",
+   "note": "The book's \"common in most U. S. localities\" fills the main part (T12). The lines below name only the northeast, and the eastern United States for winter. Wikipedia's \"eastern Alaska\" is filled whole as T11 allows, and the line says so. Wikipedia's breeding (\"Canada and the […]\") and winter (\"West Indies and […]\") lands are stated correctly.",
+   "rests_on": [
+    "range",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in most U. S. localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0fdae612488fe3da2257d9f0e9c5da412e3b0c5cde9417e48beab2ab42ffec2f",
+   "note": "\"common in most U. S. localities, as either summer resident or migratory\" names the United States as a place of the bird. The book means only part of it, which is no fault under the rule. A migratory visitor filled under Lives is no fault by T3, and the filled area holds only the main part.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “Northeast (United States of America)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada and the northeastern United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "12a9506b091dfacbae6046243fd6eafb89c1b352bf0d6c80c4c5de002f2f33aa",
+   "note": "\"breeds in Canada […]\" carries Breeds for Canada and for the Northeast area. That area holds New England, New York, New Jersey and Pennsylvania (T13).",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "false",
+   "line": "On the map the areas “Caribbean” and “Central America” are filled and listed under “Winters”, for these words of Wikipedia’s: “West Indies and […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0b9164df80191a2cda965f4b22207b40a23e56d8b8f7cb211730a165e299ec8b",
+   "note": "\"winter in … West Indies and […]\" carries the Caribbean. But the filled area \"Central America\" holds Mexico (T15), which the sentence does not name. This goes against the entry T17 (a reading by the writers, not the owner's ruling, judged by all the same), which fills only the seven lands from Belize to Panama.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "062cb176ab63a6a0d28544f1d4cc60233a077ceddd386be273faaab2d7587fdd",
+   "note": "\"found across Canada […]\" names a part of Alaska as a place of the bird. T11 allows filling the land whole for a named part, and the line under the map says that only the east is named.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "48e079e82ed142f72fbd7077afd82e4d636c7b4c6ed0aede9f5c09ffbac5ea8f",
+   "note": "The sentence says \"considered to be […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Holes drilled for sap",
+   "key_sha256": "706054af20c9c3b60572229c0efaaf68e6b70b8af57310891cbb600d2150710f",
+   "note": "The grounds say it drills holes through bark and phloem to feed on sap, which is its \"primary food of choice\" in late summer and autumn.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Feeding/p5/s3",
+    "wp:Feeding/p5/s5",
+    "wp:Feeding/p5/s6",
+    "wp:Feeding/p5/s7",
+    "wp:Feeding/p2/s6",
+    "wp:Feeding/p5/s1",
+    "wp:Feeding/p5/s2",
+    "wp:Feeding/p5/s3",
+    "wp:Feeding/p5/s4",
+    "wp:Feeding/p5/s5",
+    "wp:Feeding/p5/s6",
+    "wp:Damage_to_trees/p1/s1",
+    "wp:Damage_to_trees/p1/s2",
+    "wp:Damage_to_trees/p1/s6",
+    "wp:Damage_to_trees/p1/s6",
+    "wp:Damage_to_trees/p1/s6",
+    "wp:Damage_to_trees/p1/s8",
+    "wp:Damage_to_trees/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On average 50.3 grams.",
+   "key_sha256": "076d9cf3497a23a38845b5839e36a8e2a007e88276a3c3864051373836d61fd2",
+   "note": "The sentence says \"an average weight […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d823058bba0df68bfa174cd8ff9e1e5b5b2ed54b139d3c33f4bb31aa4032427e",
+   "note": "The sentence says \"a length of […]\", so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "680388d880000db9bc15d52ae414927130334fdf9839f1292a9a16fbca92a1d9",
+   "note": "Coues 1903 gives \"Length 8.25–8.75\" (inches). That converts to 21.0–22.2 cm, so the row name and the year match.",
+   "rests_on": [
+    "length"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "251ee830cd221b71d8616d0117d0cc5e2a844bc343915fde8098c464bb9ed84f",
+   "note": "The sentence says \"has a wingspan […]\", so \"Its wings, spread\" names the figure correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings spread, in a 1903 book",
+   "key_sha256": "ba7596ee61aa26e892602154b27524dd8d8739606599dbcbcad29aabf1b00b88",
+   "note": "Coues 1903 gives \"extent 15.00–16.00\" (inches), which is 38.1–40.6 cm. In that book \"extent\" is the spread of the wings, so the row name and the year fit.",
+   "rests_on": [
+    "extent"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5a594fcc13438721033681470a24134d94aad6d418bc341b763a571e73c05f9f",
+   "note": "The title stands over length, wingspan, weight and plumage (forehead, throat and underpart colours, Coues's \"by its yellowness\"). All of that is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "length",
+    "extent",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s8",
+    "yellow"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "4470e95b4ee6d6a9963a3f00a4bc1905f0415ac21572d99c5169c9978a51ef81",
+   "note": "The words introduce \"eggs 5–7\", which is from Coues, Key to North American Birds, 1903. The kind of source and the year are right.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "45d94291ee23d075e105387c5e246638285e5ecf6d964ea8c2e12fb2a8a50d5b",
+   "note": "The sentence says \"during the 10 […]\", so \"Sitting on the eggs\" correctly names the 10–13 days.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Young in the nest",
+   "key_sha256": "0c55861a5d8d6ab964c0ca119477fb3a55f23a93efdb963515b967d60971e478",
+   "note": "The sentence says \"After 25 to […]\", so the 25–29 days are the young's time in the nest.",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label says only that the card gives the nest as this.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a436094b87d0d489eb13fcea7344a593bfd185a04151ed3f52f9bf0db507d168",
+   "note": "The title stands over drumming, calls (nasal calls, alarm mew, \"quarr\") and pair nesting. These are behaviour and voice, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalizations_and_communication/p2/s1",
+    "wp:Vocalizations_and_communication/p2/s4",
+    "wp:Vocalizations_and_communication/p2/s2",
+    "wp:Vocalizations_and_communication/p1/s1",
+    "wp:Vocalizations_and_communication/p1/s4",
+    "wp:Vocalizations_and_communication/p1/s5",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "which",
+   "kind": "say",
+   "round": "15009",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii is filled whole for the book’s “most U. S. localities”: more land than the book’s words cover. The book has the bird in eastern North America, and in the United States west to the Dakotas, Nebraska, Kansas, Indian Territory and Texas. “About this map” lists the book’s words that no fill of the map rests on.",
+   "key_sha256": "f403562c7a88a956404d75f1e51ad239c8f3b38244abd310a5d233073a76a2d7",
+   "note": "The book says \"common in most U. S. localities\", so filling the whole main part of the United States is more than its words cover, and the line says so. The book's other words (\"Eastern N. Am.\", \"in the U. S. west to the Dakotas…\") appear in the map's list \"Named in the book, not drawn\", which matches the line's account of \"About this map\".",
+   "rests_on": [
+    "range",
+    "nest"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "15009",
+   "verdict": "true",
+   "line": "The 1903 book gives its two measures as bare numbers; this page reads them as inches and shows them in centimetres. Read so, its bird is a little longer than Wikipedia’s, and the two wingspans overlap.",
+   "key_sha256": "06283e09946cb48e0e2d114f30863c230cedf11ab857e6115b93ab920a912b96",
+   "note": "Coues gives \"Length 8.25–8.75\" and \"extent 15.00–16.00\" as bare numbers; read as inches they are 21.0–22.2 cm and 38.1–40.6 cm. That is a little longer than Wikipedia's 19–21 cm, and the spans overlap Wikipedia's 34–40 cm wingspan between 38.1 and 40 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "length",
+    "wp:Description/p1/s2",
+    "extent"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "15009",
+   "verdict": "true",
+   "line": "The book names “Eastern N. Am.”, and the map does not draw it: no fill rests on these words. The lands they stand for, Canada and the main part of the United States, are filled already: the United States for the book’s “common in most U. S. localities”, Canada for a sentence of Wikipedia’s.",
+   "key_sha256": "2b74ded880aa6b2e9615517a943e025814fd8c701075865f7cebd49d3e54a1e9",
+   "note": "The map lists \"Eastern N. Am\" as named in the book and not drawn. T2's entry draws these words as Canada and the United States (main part), and both are filled: the United States for \"common in most U. S. localities\" and Canada under Breeds for Wikipedia's \"breeds in Canada […]\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "15009",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii is filled whole from a book of 1903; the lines below name only its north-east and, for the winter, its east. Alaska is marked for words of Wikipedia’s and filled whole, though the first line below names only its east. Sentences of Wikipedia’s also add Canada and the north-east of the United States as breeding lands, and the Caribbean and Central America as winter lands.",
+   "key_sha256": "4e0428f6d15018496bffa9bcede567dafdfdc52aa4dc09d271155bde636eb37a",
+   "note": "Each claim matches the grounds. The lines below name only \"the northeastern United States\" and, for winter, \"the eastern United States\". Alaska is filled whole although Wikipedia says \"eastern Alaska\", which T13 allows when the line says which. The breeding lands (Canada and the north-east) and winter lands (West Indies and […]) are as Wikipedia's sentences give them.",
+   "rests_on": [
+    "range",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "15009",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "b6fa12c0097240f0ea48308ebe207f5742492dfd54f1cd86e5b4d81cba63e7eb",
+   "note": "\"These birds winter […]\" names Central America as a winter place without a hedge. T3's entry fills the seven lands from Belize to Panama; I judged by that entry, which is a reading by the writers and not the owner's ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sphyrapicus varius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "15009",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "894910701743654848c696dd269ba9de0e3afeda90cd04514dceef4bea635eb3",
+   "note": "\"These birds winter in … West Indies\" names the West Indies as a winter place without a hedge. The \"Caribbean\" area (T16) holds the islands of the West Indies, so the fill under Winters matches the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "bird": "Tringa semipalmata",
+ "slug": "willet",
+ "name": "Willet",
+ "sources": {
+  "wikipedia": "Willet",
+  "wikidata": "Q831611"
+ },
+ "why": [
+  "The lead is the song that gave the bird its name: the article derives “willet” from the territorial song, and the 1903 book’s list of names is full of spellings of that cry and calls the bird noisy. The book’s account has no picture that may be shown, so the page opens with its lead.",
+  "Where the sources give numbers they are drawn: the weight with Wikidata’s two figures for the sexes, the size of the nest scrape, the count of willets. The article tells of an eastern and a western willet and says they were split into two species in 2026; every line that speaks of one of the two says which. On the map Canada and the United States are the 1903 book’s; the winter lands rest on a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for its own song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The willet is named after the sound of its territorial song, which is loud and piercing.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book lists “Will-willet”, “Pill-willet”, “Pill-will-willet” and “Bill-Willie” among its names.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it a wary, restless and noisy bird. When its breeding places are invaded, the book says, its shrill cries go on without a stop and alarm the whole neighbourhood.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "31–41",
+        "unit": "cm",
+        "as": "31–41 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "ext"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "200–330",
+        "unit": "g",
+        "as": "200–330 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A willet’s weight"
+       },
+       {
+        "label": "A grown male, on Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Wikidata gives one figure for each sex; the female’s is the higher."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is grey on top, with a white rump; the underside is white. A narrow whitish ring round the eye helps to give it a spectacled look. Breeding birds show brown bars on the upperparts; others are plainer.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On the ground a willet is known by its grey legs and its bill: shortish, heavy and straight. In flight a broad white band on the wing stands out against black, and the bird then resembles a godwit.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book says it is known at a glance by its “white-mirrored black-lined wings and blue legs”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The eastern and the western willet breed in very different places. The eastern one breeds in saltmarshes on the coast. The western one breeds inland: in freshwater marshes of the prairies, in sloughs and potholes and other wetlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter both are birds of the coast. They are found on rocky shores and sandy ones, on mudflats and in marshes by the sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book has it breed in fresh or salt marshes, by pairs or in small companies, and calls its nest “a slight affair in a tussock of grass or reeds just out of the water”.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "fiddler crabs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "On the coast small fiddler crabs are a favourite prey. Clams, worms, mole crabs and other invertebrates are eaten too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Willets find food in more than one way. Walking at a steady pace, they peck prey up from the ground. They also push the sensitive bill into mud or silt, and may stalk bigger prey where the water is shallow.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "For prey that moves about more, such as fish and water insects, a willet hunts in the water itself, and will wade in up to its belly.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "eggs 3–4",
+        "to": "eggs 3–4"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–29",
+        "unit": "days",
+        "as": "22–29 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest the birds scrape out a shallow hollow with their feet and breast. Western willets put it among grass near the water’s edge; eastern willets in saltmarsh or on sand dunes.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest, across",
+        "stat": {
+         "id": "nest-w",
+         "fig": "15",
+         "unit": "cm",
+         "as": "15 cm across",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The nest’s depth",
+        "other": true,
+        "stat": {
+         "id": "nest-d",
+         "fig": "5",
+         "unit": "cm",
+         "as": "5 cm deep",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the eggs; the male tends to take the night. The female leaves the territory before the young can fly, and the male alone looks after them through roughly their last two weeks before they fly.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book describes the eggs: brownish, buffy-olive or clay-coloured, boldly spotted and splashed with shades of umber-brown.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Willets hold territories both where they breed and where they winter. Even so, breeding birds gather in loose colonies and wintering birds in loose groups.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male defends the territory against other willets. He challenges a neighbour with a ritual walk along the border the two share, and often that ends in a fight.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Breeding birds answer a predator with a repeated, staccato call. A willet crossing another’s territory gives a distinct call, and migrating willets use that call to keep in contact.",
+      "on": [
+       "wp:Voice/p1/s2",
+       "wp:Voice/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "Temperate North America at large",
+       "to": "Temperate North America at large"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "“Temperate North America at large” names no land of the map’s set. By a ruling of 7 Dec 2026 for this page’s maps, Canada and the main part of the United States are filled for such words, each whole. The United States stands under “Breeds”, for the book’s words on its U. S. range",
+       "on": [
+        "range4"
+       ]
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "but chiefly U. S.; breeding throughout its U. S. range",
+       "to": "but chiefly U. S.; breeding throughout its U. S. range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "N. to 56° at least in the interior",
+       "to": "N. to 56° at least in the interior"
+      },
+      "why": "a limit (“N. to”) on a line of latitude: how far north the book has the bird, not a land with a name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "rarely and locally on the Atlantic coast beyond New Jersey",
+       "to": "resident in the Southern States"
+      },
+      "why": "a limit on a coast (“beyond New Jersey”: past that state breeding becomes rare), and a group of states told by a direction (“Southern”), not a land that the book names; the United States is filled already, as “Breeds”"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "not common on the Atlantic coast beyond Massachusetts",
+       "to": "not common on the Atlantic coast beyond Massachusetts"
+      },
+      "why": "a limit (“beyond”) on a coast: the book says past which state the bird is no longer common"
+     },
+     {
+      "word": {
+       "id": "map3",
+       "word": "range4",
+       "from": "in winter also migrating to the West Indies",
+       "to": "in winter also migrating to the West Indies"
+      },
+      "why": "the end of a winter journey (“migrating to”): the book says where the bird goes in winter, and such words fill no land. The Caribbean is marked “Winters” for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "map3b",
+       "word": "range4",
+       "from": "South America",
+       "to": "South America"
+      },
+      "why": "the end of the same winter journey, named next in the book: such words fill no land. South America is marked “Winters” for a sentence of Wikipedia’s"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Temperate North America at large” the map fills Canada and the main part of the United States, each whole: more land than the book means. In the book the “West Indies” stand where a winter journey ends, and “South America” too: those words fill nothing, and both lands are marked for a sentence of Wikipedia’s. “About this map” lists the book’s words that no fill of the map rests on.",
+    "on": [
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": [
+      "sub-caribbean",
+      "con-south-america"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "the West Indies and South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada and the main part of the United States are filled from a book of 1903, each whole; the Caribbean, South America and the seven lands of Central America are marked “Winters” for a sentence of Wikipedia’s. The first line below says more than the map shows: it has the bird breed in the West Indies too, where the map says only “Winters”, and winter in the south of North America, which the map does not mark as a winter land. Mexico is not filled: no line below names it. No “All year” is drawn for the book’s “resident in the Southern States”. The lands of Europe in the last line are not filled: the bird is only a very rare vagrant there. The United States is drawn without Alaska and Hawaii, which no line below names.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw2",
+     "map3b",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the West Indies and in North America. In winter it is found in South America, the West Indies, Central America and the south of North America.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book has it over temperate North America at large, north to latitude 56° at least in the interior, but chiefly in the United States. It calls the bird resident in the Southern States, and has it also migrate in winter to the West Indies, and to South America.",
+      "on": [
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Europe sees a willet only as a vagrant, and very rarely. There are records from Finland, Norway, France, mainland Portugal and the Azores.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The willet is also considered a species that risks becoming endangered or threatened if no action is taken to conserve it.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In parts of its range the willet remains a common bird, although it seems to have declined since the 1960s.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1918 law (its name: Migratory Bird Treaty Act) shielded the willet from heavy hunting for food, and its numbers could climb back to where they stand today.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "All of North America’s willets",
+       "stat": {
+        "id": "pop",
+        "fig": "250,000",
+        "unit": "birds",
+        "as": "250,000 willets",
+        "on": [
+         "wp:Conservation/p1/s6"
+        ]
+       },
+       "whose": "The count from the western flyway was 150,000; in the eastern it was 90,000."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Willets can be killed by flying into power lines that cross the wetlands where they breed. The western willet is threatened where native grasslands are converted and wetlands drained to make way for farming.",
+      "on": [
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Western willets winter in the east too, so the eastern willets are probably far fewer than the 90,000 counted there.",
+      "on": [
+       "wp:Conservation/p1/s7",
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Thanks to a sensitive bill, willets are able to hunt by night and by day alike.",
+      "on": [
+       "wp:Food_and_feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a pair looks for a place to nest, it is normally the male who leads the way through the territory and scrapes out trial nests there; the female looks them over until she picks the site.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A female whose nest lies among grass may pull stalks of grass over it, to hide it.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, formally described the willet in 1789 and named it Scolopax semipalmata. He worked from the “semipalmated snipe”, a New York bird that John Latham and Thomas Pennant had each described in 1785.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Semipalmata is built from two Latin pieces: palmatus, which means “palmate”, and semi-, “half” or “small”.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book translates semipalmata as “half-webbed”. Among the bird’s English names it lists “Humility”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Wikipedia’s article tells of an eastern and a western willet. Formerly the two were accepted as subspecies of one bird; since a split in October 2026 they are treated as separate species.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The article’s first sentence also calls this bird the saltmarsh willet.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Eastern willets sing the song at a higher pitch and repeat it faster than western ones.",
+   "on": [
+    "wp:Voice/p1/s1"
+   ],
+   "why": "the page ran long; the lead keeps to the song and the name it gave"
+  },
+  {
+   "say": "The female is a little larger than the male; their plumage is much the same.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the ruler of the weights shows Wikidata’s higher figure for the female"
+  },
+  {
+   "say": "Among the “shanks” of its genus, Tringa, it is the largest.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2"
+   ],
+   "why": "needs the genus and the word “shanks” explained; the figures say how big it is"
+  },
+  {
+   "say": "The lesser yellowlegs, a far smaller bird, is its nearest relative.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "about another bird as much as this one; the page ran long"
+  },
+  {
+   "say": "Fence posts, trees and rocks often serve willets as perches.",
+   "on": [
+    "wp:Food_and_feeding/p1/s9"
+   ],
+   "why": "the page ran long; Habitat keeps the breeding places and the winter coast"
+  },
+  {
+   "say": "Once in a while a willet is known to eat some plant material as well.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps the prey and the ways of hunting"
+  },
+  {
+   "say": "On their breeding grounds western willets were recorded taking beetles of three families, spiders and fish; in winter crabs, clams, worms, mussels and whelks. Eastern willets eat mainly prey of the sea coast.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5",
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "lists of prey with their scientific names; the first Food line names the main kinds"
+  },
+  {
+   "say": "The nest may get a lining of fine grass and small pebbles; on bare ground the grass may be fetched from some way off.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; Nesting keeps the scrape and its size"
+  },
+  {
+   "say": "A pair may stay together for a long time and use one territory again in later breeding seasons.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; three fun facts stand already"
+  },
+  {
+   "say": "A displaying willet in flight holds its wings stiff and curved downwards; displaying on the ground it shows off the pattern under its wings.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps the territory and the calls"
+  },
+  {
+   "say": "Willets are normally on the watch. In a saltmarsh the alarm is called first by the birds nearer its landward edge; some birds may be approached all the same.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s3"
+   ],
+   "why": "the page ran long; the lead has the 1903 book’s wary and noisy bird"
+  },
+  {
+   "say": "Birds that are not breeding have alarm calls of their own.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "two calls are written out already; more would be a list"
+  },
+  {
+   "say": "It used to be placed in the genus Catoptrophorus, which Bonaparte introduced for it in 1827, and came to Tringa in 2006 after a molecular study.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "genus names are hard for a child of ten, and the page ran long"
+  },
+  {
+   "say": "The genus name Tringa goes back to a wading bird that Aristotle mentioned.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "about the genus and another bird, not about the willet"
+  },
+  {
+   "say": "The split into two species rests on differences in where the two live, how they behave, how they are built and their genes.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the line on the split says what a child needs; the page ran long"
+  },
+  {
+   "say": "The Portuguese bird of 29 April 2009, found near Lisbon, had the marks of the eastern form.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "one stray bird; the line on Europe names the lands"
+  },
+  {
+   "say": "Building on the coast of California has locally spoiled winter habitat of the western willet.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "the page ran long; the line on threats keeps the grasslands and the wetlands"
+  },
+  {
+   "say": "A 1903 book describes the downy chick: brownish-grey marked with dusky above, whitish below, a dusky spot before the eye and two dusky streaks behind it.",
+   "on": [
+    "chicks1"
+   ],
+   "why": "the page ran long; Nesting is full"
+  },
+  {
+   "say": "A 1903 book: in summer the upper parts are ashy, speckled more or less with blackish.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the article’s line on the look says as much in plainer words"
+  },
+  {
+   "say": "A 1903 book: bill dark, legs bluish.",
+   "on": [
+    "soft1"
+   ],
+   "why": "the same book’s “blue legs” stand in the quotation under the look"
+  },
+  {
+   "say": "A 1903 book gives the wing, the tail, the bill, the tarsus, the middle toe and the size of the eggs in bare figures.",
+   "on": [
+    "size1",
+    "nest3"
+   ],
+   "why": "the book writes these figures without a unit; only the length and the extent are proved as inches"
+  },
+  {
+   "say": "A 1903 book: on the Atlantic coast it breeds only rarely and locally beyond New Jersey, and is not common beyond Massachusetts.",
+   "on": [
+    "range4"
+   ],
+   "why": "two limits on a coast; “About this map” lists them, and Range is full"
+  },
+  {
+   "say": "A 1903 book lists more names: Semipalmated Tattler, Semipalmated Snipe, Duck-snipe, Spanish Plover, Stone Curlew, Pied-winged Curlew.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a list of names; the lead has those made from the cry, and Its names has “Humility”"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The two forms: the article opens with “saltmarsh willet or willet” for Tringa semipalmata and says that the two former subspecies were split into two species in October 2026, yet most of its sentences still speak of willets at large, or of an eastern and a western form side by side. The page follows each sentence: a line names the eastern or the western willet where its sentence does, and says “willet” where the sentence does. A reader should know that a line on “willets” may be true of both forms.",
+  "The range in the article’s opening is still that of both forms together (Central America and the south of North America as winter lands). A list in the article, which is no sentence and cannot be cited, gives this bird the Atlantic and Gulf coasts from the south of Newfoundland, with the Caribbean islands, and has it winter in the West Indies and on the east coast of South America; it gives the prairies and the Pacific coasts to the western bird and says this bird has very few winter records in the United States. The first Range line and the fill of Central America rest on the opening’s sentence as it stands.",
+  "The book: the 1903 account stands under “S. semipalmata” and its range takes in the interior north to 56°, the land of the western bird. The book’s next entry (not among the proved passages; seen in the text layer only) is a “Western Willet” as a subspecies, of which the book says that neither its characters nor its range seem well founded. So the book’s willet took in both forms.",
+  "The map, Canada and the United States: the book’s “Temperate North America at large” is of the kind of “Temperate N. Am.”, which a ruling of 7 Dec 2026 fills as Canada and the United States (main part). Canada is listed under “Lives”; the United States under “Breeds” for the book’s breeding throughout its U. S. range. Ruling C of that day was weighed (a land is not filled for the book where the article says the bird of that land is counted apart): the article’s list gives the prairies of Canada to the western bird but has this bird breed from the south of Newfoundland along the Atlantic coast of the United States, so both lands hold this bird too and are filled.",
+  "The map, the Southern States: the book’s “resident in the Southern States” is not drawn. It names a group of states by a direction; and the article has western willets winter in the east and (in its list) very few winter records of this bird in the United States, so an “All year” there would be drawn for birds now counted apart (ruling C). The words stand in a Range line and in “About this map”. The map’s set has a region “South” of the United States; it was not taken for the book’s words.",
+  "The map, the winter lands: the book’s “West Indies” stand where a winter journey ends (“migrating”), and its “South America” too; such words fill no land, and they stand in “About this map”. The Caribbean (read as the land of the “West Indies”, as on earlier pages) and South America are filled as “Winters” for the article’s opening sentence, which names both as winter lands. The article also has the bird breed in the West Indies; the map says “Winters” and the line under it says so.",
+  "The map, Central America: marked “Winters” for the article’s opening, as the seven lands from Belize and Guatemala to Panama, as earlier pages draw it; Mexico is not filled, since no source names it (the article says only “southern North America”, a part of a continent told by a direction).",
+  "The map, lands left out: Finland, Norway, France, Portugal and the Azores (very rare vagrants); Alaska and Hawaii (no source names them; the United States is drawn as its main part by the ruling of 7 Dec 2026); New Jersey and Massachusetts (limits on a coast in the book); California (the article names it only for winter habitat of the western bird that was spoiled locally); New York (named for the bird that was first described, in passing).",
+  "The legs: the article calls them grey, the 1903 book bluish and, in the passage quoted, blue. Both are shown under Size and look.",
+  "The length: Wikipedia has 31–41 cm; the book’s about 16 inches is 40.6 cm, at the top of that span. Wikipedia’s stands on the face, the book’s behind its “i”. The spread of the wings is the book’s alone (about 28 inches, 71.1 cm): the article gives none, Wikidata’s 61 rests on a work this site links and never copies, and the card prints 66.",
+  "The weight: Wikipedia’s 200–330 g stands on the face; Wikidata’s 273 g for a male and 301.4 g for a female (both from one study of body sizes) lie inside it and are drawn beside it on one ruler.",
+  "The clutch: only the book gives one (“eggs 3–4”); the article’s sentences name no number of eggs.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. One sentence of the article counts the bird as one that could become threatened, and names no list and no year; it is shown beside the status as the article’s. The article’s box, which is no sentence, also says Least Concern.",
+  "The count: the article’s sentence gives 250,000 for North America, with 150,000 for the western flyway; for the eastern one it gives 90,000. The two parts make 240,000. The figures are shown as the sentence has them.",
+  "Food pictures: the crab under “fiddler crabs” is a new pair that no reader of pictures has held yet; the beetle under “insects” was read as a stand-in on earlier pages and is named as one.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and the wingspan (its source is a work this site links and never copies).",
+  "Length: the first build had 66 statements; lines were merged or moved to the candidates to come to 58. The page now has 60: the winter lands rest on a sentence of the article, and the book’s words for them stand under the map as two entries. The map with its legend and its two lines takes a large share of the words on the face."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "it tells what threatens the western form and its winter habitat: a threat, no Red List status of the bird and no year"
+  }
+ ]
+}

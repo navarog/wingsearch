@@ -1,0 +1,991 @@
+{
+ "bird": "Sphyrapicus varius",
+ "slug": "yellow-bellied-sapsucker",
+ "name": "Yellow-Bellied Sapsucker",
+ "sources": {
+  "wikipedia": "Yellow-bellied_sapsucker",
+  "wikidata": "Q934735"
+ },
+ "why": [
+  "The lead is the sap holes: Wikipedia tells how the bird drills them, in what order, and what its feeding does to trees, with a forest study’s shares of the injured trees that died. A child can look for the rows of holes on a tree.",
+  "Where the sources give numbers they are drawn: the dead trees on a ruler of shares, the length and the spread wings beside the 1903 book’s measures, and the days of digging, sitting and growing up on one ruler. The map is the 1903 book’s United States, with Alaska, Canada, the north-east, Central America and the West Indies from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Holes drilled for sap",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This woodpecker drills holes through the bark of trees to feed on their sap. In late summer and all through autumn, sap is the food it chooses first.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Feeding/p5/s3",
+       "wp:Feeding/p5/s5",
+       "wp:Feeding/p5/s6",
+       "wp:Feeding/p5/s7",
+       "wp:Feeding/p2/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Before it feeds steadily on a tree, it tries it out with bands of holes in level rows, near a live branch. If the tree is photosynthesizing, it adds feeding holes about half a centimetre above the first bands. Those stand in columns.",
+      "on": [
+       "wp:Feeding/p5/s1",
+       "wp:Feeding/p5/s2",
+       "wp:Feeding/p5/s3",
+       "wp:Feeding/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Each hole starts as an oval lying sideways. Then the bird makes it taller, so that it gives more sap, but just for a few days.",
+      "on": [
+       "wp:Feeding/p5/s5",
+       "wp:Feeding/p5/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its feeding can injure trees and draw insects to them, so it is sometimes counted a pest. Heavy feeding has been recorded as a cause of trees dying.",
+      "on": [
+       "wp:Damage_to_trees/p1/s1",
+       "wp:Damage_to_trees/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Betula populifolia",
+        "stat": {
+         "id": "die1",
+         "fig": "67",
+         "unit": "%",
+         "as": "67%",
+         "on": [
+          "wp:Damage_to_trees/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Betula papyrifera",
+        "stat": {
+         "id": "die2",
+         "fig": "51",
+         "unit": "%",
+         "as": "51%",
+         "on": [
+          "wp:Damage_to_trees/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Acer rubrum",
+        "stat": {
+         "id": "die3",
+         "fig": "40",
+         "unit": "%",
+         "as": "40%",
+         "on": [
+          "wp:Damage_to_trees/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Picea rubens",
+        "other": true,
+        "stat": {
+         "id": "die4",
+         "fig": "3",
+         "unit": "%",
+         "as": "only 3%",
+         "on": [
+          "wp:Damage_to_trees/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Tsuga canadensis",
+        "other": true,
+        "stat": {
+         "id": "die5",
+         "fig": "1",
+         "unit": "%",
+         "as": "1%",
+         "on": [
+          "wp:Damage_to_trees/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "Of the trees that sapsuckers had injured, this share died, in a forest study by the USDA. Each row is one kind of tree, named as the article names it. Of the last two kinds the study says “only”."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–21",
+        "unit": "cm",
+        "as": "around 19 to 21 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "34–40",
+        "unit": "cm",
+        "as": "34 to 40 centimetres",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "35–62",
+        "unit": "g",
+        "as": "35 to 62 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "whose": "On average 50.3 grams."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "length"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings spread, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "span-book",
+         "number": "extent"
+        }
+       }
+      ],
+      "note": "The 1903 book gives its two measures as bare numbers; this page reads them as inches and shows them in centimetres. Read so, its bird is a little longer than Wikipedia’s, and the two wingspans overlap."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s forehead is bright red, a female’s a lighter red. Chin and throat tell the sexes apart: they are red on a male and white on a female.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Below the pale breast, the underparts have a yellow tinge, which turns whiter lower down.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book says the bird is known in any plumage “by its yellowness” and by a broad white wing-bar.",
+      "on": [
+       "yellow"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "At breeding time it generally lives in forest, deciduous or mixed coniferous, up to 2,000 metres high.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Outside the breeding season it usually lives in forests, but it sometimes uses forest edges, open woodland and half-open country.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles” and a cherry for “fruits”. Tree sap, one of its main foods, has no picture here. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is tree sap, nuts, fruits and arthropods. Those are usually beetles and ants, young or grown, or else Lepidoptera or Odonata.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the nesting season, about half of what the adults eat is insects. Fruit is eaten mainly from October to February, buds in spring, and berries now and then.",
+      "on": [
+       "wp:Feeding/p2/s5",
+       "wp:Feeding/p2/s8",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "From trees it takes cambium and bast as well; a 1903 book explains cambium as “soft inner bark”. Cambium is eaten all year, but mostly in winter and spring.",
+      "on": [
+       "wp:Feeding/p2/s2",
+       "g_food",
+       "wp:Feeding/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–7",
+        "unit": "eggs",
+        "as": "four to seven eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest",
+         "from": "eggs 5–7",
+         "to": "eggs 5–7"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–13",
+        "unit": "days",
+        "as": "10 to 13 day",
+        "on": [
+         "wp:Breeding/p5/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days to leaving the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "25–29",
+        "unit": "days",
+        "as": "25 to 29 days",
+        "on": [
+         "wp:Breeding/p5/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Digging the hole",
+        "stat": {
+         "id": "dig",
+         "fig": "15–28",
+         "unit": "days",
+         "as": "about 15 to 28 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Young in the nest",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a large hole dug in a deciduous tree that is alive, often one with rotten heartwood. A tree that suits may be used again.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The male does most of the digging. The hole is usually 3 to 14 metres above the ground, but can be as low as 2 metres or as high as 20.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, with no spots, and measure about 24 millimetres by 17. Clutches are larger in the north of the range.",
+      "on": [
+       "wp:Breeding/p5/s2",
+       "wp:Breeding/p5/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "drum1",
+      "say": "It drums on things that ring loudly; the trees it picks for drumming are dead ones. A drum starts as fast bursts and grows more drawn out. A burst usually lasts from 1.5 to 5 seconds.",
+      "on": [
+       "wp:Vocalizations_and_communication/p2/s1",
+       "wp:Vocalizations_and_communication/p2/s4",
+       "wp:Vocalizations_and_communication/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "When breeding begins, a sapsucker, usually the male, gives nasal calls that carry a long way. It does so to draw its mate to different spots in its territory.",
+      "on": [
+       "wp:Vocalizations_and_communication/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "alarm",
+      "say": "When alarmed it gives a soft mew, and the greater the threat, the hoarser and louder the mew. In a conflict its call is shrill.",
+      "on": [
+       "wp:Vocalizations_and_communication/p1/s4",
+       "wp:Vocalizations_and_communication/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "It nests in pairs and is monogamous; male and female both work on the nest. The male usually reaches the nesting grounds about a week ahead of the female.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "common in most U. S. localities",
+       "to": "common in most U. S. localities"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": "no fill rests on these words. The lands they stand for, Canada and the main part of the United States, are filled already: the United States for the book’s “common in most U. S. localities”, Canada for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "in the interior N. to 61° or farther",
+       "to": "and Texas"
+      },
+      "why": "limits (“N. to …”, “N. W. to the borders of …”, “west to …”): how far north, north-west and west the book has the bird; the states it names as the western limit lie inside the United States without Alaska and Hawaii, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "S. in winter from Virginia",
+       "to": "the West Indies"
+      },
+      "why": "limits of the winter range (“from … to …”): the book names these lands as the two ends between which the bird winters"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "accidental in Greenland",
+       "to": "accidental in Greenland"
+      },
+      "why": "the book has it there only by accident, as a straggler"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest",
+       "from": "S. in the mountains of North Carolina and Tennessee",
+       "to": "S. in the mountains of North Carolina and Tennessee"
+      },
+      "why": "a limit told by a direction and by mountains: how far south the book has it breeding; both states lie inside the United States without Alaska and Hawaii, which is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States without Alaska and Hawaii is filled whole for the book’s “most U. S. localities”: more land than the book’s words cover. The book has the bird in eastern North America, and in the United States west to the Dakotas, Nebraska, Kansas, Indian Territory and Texas. “About this map” lists the book’s words that no fill of the map rests on.",
+    "on": [
+     "range",
+     "nest"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "US-region-northeast"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Canada",
+      "to": "northeastern United States"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "ruled": "Central America",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2w",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "West Indies"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States without Alaska and Hawaii is filled whole from a book of 1903; the lines below name only its north-east and, for the winter, its east. Alaska is marked for words of Wikipedia’s and filled whole, though the first line below names only its east. Sentences of Wikipedia’s also add Canada and the north-east of the United States as breeding lands, and the Caribbean and Central America as winter lands.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw2w",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across Canada, in eastern Alaska and in the north-east of the United States; Canada and that north-east are where it breeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter these birds go to Central America, the West Indies and the eastern United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down, but there are still many: it is common across its range, which is large, roughly 7,830,000 square kilometres.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s2",
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "United States law protects it under its Migratory Bird Treaty Act: without a permit, nobody may take, kill or keep one.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The chicks’ main food is insects. Now and then an insect gets a coating of tree sap before a chick eats it.",
+      "on": [
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is usually the hungriest chick that calls for food; the others join in only once a parent has come to the nest. That way the hungriest is fed first.",
+      "on": [
+       "wp:Feeding/p3/s4",
+       "wp:Feeding/p3/s5",
+       "wp:Feeding/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "From 100 metres off, or farther, the begging can still be heard.",
+      "on": [
+       "wp:Feeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says its tongue can be put out only about a third of an inch beyond the bill.",
+      "on": [
+       "tongue"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word varius in its scientific name is Latin and means “various”, “diverse” or “variegated”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book translates it “variegated” and gives the bird three names: Yellow-bellied Woodpecker, Red-throated Sapsucker and Squealer.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book calls its genus the “Sap-sucking Woodpeckers” and says that, of the several small species commonly called “sapsuckers”, they alone deserve the name.",
+      "on": [
+       "H:g",
+       "g_name"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book calls it the true Sapsucker, the one that injures the orchardist.",
+   "on": [
+    "true"
+   ],
+   "why": "the lead tells the harm to trees from the article, with numbers; Its names keeps the book’s line on which birds deserve the name"
+  },
+  {
+   "say": "A 1903 book has the crown crimson, with a black border all round.",
+   "on": [
+    "look"
+   ],
+   "why": "the page stood at sixty statements; the look keeps the red forehead and throat from the article"
+  },
+  {
+   "say": "White and black stripes run along the side of the head and down the neck.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ],
+   "why": "fine detail of the plumage; the look has two lines already"
+  },
+  {
+   "say": "A young bird is dark olive-brown overall, with buff stripes on its head.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page stood at sixty statements"
+  },
+  {
+   "say": "The red-naped sapsucker differs by its red nape; the hairy woodpecker lacks red on crown and throat.",
+   "on": [
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s2"
+   ],
+   "why": "about other birds; the page keeps to this one"
+  },
+  {
+   "say": "Larger trees in clearings, pastures and suburbs are visited too, and palm groves now and then.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page stood at sixty statements; Habitat keeps the forests and the heights"
+  },
+  {
+   "say": "A ruler of heights above the sea, one row for the breeding season and two for the rest of the year.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "a figure rests on one sentence, and the second sentence names its season only as “this time”; the heights were told in a line instead, which is the next candidate"
+  },
+  {
+   "say": "During that time it lives anywhere from sea level to 3,200 metres up, in some areas even 3,400; normally it stays between 900 and 3,000 metres.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "read true in round 601 and shown until the place for Alaska took the page past sixty statements; moved here then, as the guide asks"
+  },
+  {
+   "say": "In the breeding season it prefers the sap of four trees, which the article gives by their scientific names.",
+   "on": [
+    "wp:Feeding/p4/s1"
+   ],
+   "why": "the sources give no English names for them; the lead’s ruler already asks a child to read five such names"
+  },
+  {
+   "say": "Wintering in the southern Appalachians, it takes sap from many kinds of tree and slightly prefers eastern hemlock and shortleaf pine.",
+   "on": [
+    "wp:Feeding/p2/s9"
+   ],
+   "why": "the page stood at sixty statements"
+  },
+  {
+   "say": "Conifers are its usual feeding trees through winter and spring; bast is then likely the food that matters most.",
+   "on": [
+    "wp:Feeding/p4/s3",
+    "wp:Feeding/p5/s8"
+   ],
+   "why": "Food has four tiles"
+  },
+  {
+   "say": "As a rule it looks for food alone; small groups form now and then in winter.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the page stood at sixty statements"
+  },
+  {
+   "say": "A young bird that has left the nest lives on insects its parents bring and on sap from holes the parents drill.",
+   "on": [
+    "wp:Feeding/p3/s7"
+   ],
+   "why": "the page stood at sixty statements; the first line to add if one is freed"
+  },
+  {
+   "say": "It especially likes to nest in one kind of poplar whose trunk carries the conks of a fungus.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "scientific names of a tree and a fungus, with no English names in the sources"
+  },
+  {
+   "say": "Two studies measured how thick the trunks of nest trees are.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "trunk widths from two studies that do not agree; hard to make plain for a child"
+  },
+  {
+   "say": "Brooding lasts 8 to 10 days, and the eggs lie bare for roughly 16% of the sitting time.",
+   "on": [
+    "wp:Breeding/p5/s7",
+    "wp:Breeding/p5/s5"
+   ],
+   "why": "cut from the ruler of days when the page stood at sixty statements"
+  },
+  {
+   "say": "A territory reaches from the nest some 46 to 137 metres out.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page stood at sixty statements"
+  },
+  {
+   "say": "A pair dances with bobbing heads and half-opened wings, and touches bills.",
+   "on": [
+    "wp:Breeding/p4/s4",
+    "wp:Breeding/p4/s5"
+   ],
+   "why": "the page stood at sixty statements; Behaviour has four tiles"
+  },
+  {
+   "say": "Raccoons can kill adults and nestlings, above all at a nest that is low or shallow; snakes rob nests too.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Predators_and_parasites/p2/s4"
+   ],
+   "why": "the page stood at sixty statements"
+  },
+  {
+   "say": "A tree may die of girdling: its bark is badly hurt in a ring all round the trunk.",
+   "on": [
+    "wp:Damage_to_trees/p1/s3"
+   ],
+   "why": "the lead has four tiles; its ruler shows how many trees died"
+  },
+  {
+   "say": "Its genetic diversity is low, roughly half of what most birds have.",
+   "on": [
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "hard for a child of ten, and the page stood at sixty statements"
+  },
+  {
+   "say": "Very rarely a stray bird has reached Ireland and Great Britain.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page stood at sixty statements; the two lands are not filled on the map either (a hedge)"
+  },
+  {
+   "say": "Mark Catesby described and drew it between 1729 and 1732; Carl Linnaeus named it Picus varius in 1766; Spencer Baird set up its genus in 1858.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page stood at sixty statements; Its names keeps the meaning of the name and the book’s old names"
+  },
+  {
+   "say": "A 1903 book says the eggs are mostly laid late in May and early in June.",
+   "on": [
+    "nest"
+   ],
+   "why": "the page stood at sixty statements"
+  },
+  {
+   "say": "A 1903 book calls its hyoid bones the shortest of any North American species, and says of the genus that the tongue’s tip is obtuse and brushy.",
+   "on": [
+    "tongue",
+    "g_tongue"
+   ],
+   "why": "the fun fact keeps the tongue itself; the brushy tip is said of the genus, not of this bird alone"
+  },
+  {
+   "say": "A 1903 book says the birds of its genus feed much on fruits and insects, and on sap and soft inner bark as well.",
+   "on": [
+    "g_food"
+   ],
+   "why": "said of the genus; Food rests on the article, and the book’s words for cambium are quoted there"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives around 19 to 21 cm, the 1903 book 8.25–8.75 inches, which is 21.0–22.2 cm: the book’s span begins where Wikipedia’s ends. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s stands beside it on the ruler, and the note under the ruler says that the book’s bird is a little longer. The passage names no unit: the note says that the book gives bare numbers, which the page reads as inches and shows in centimetres.",
+  "The wingspan: Wikipedia’s 34 to 40 cm stands on the face; the 1903 book’s extent of 15.00–16.00 inches (38.1–40.6 cm) overlaps it and stands on the ruler. The card prints 41 cm, which is not shown.",
+  "The weight: Wikipedia’s span of 35 to 62 g is the figure, and its average of 50.3 g stands in a small line under it. Wikidata has two masses of the best rank, 50.3 g marked as adult weight and 3.4 g marked as birth weight, both from one paper on body sizes; the first is the same as the article’s average. Neither is shown as Wikidata’s: the first would say the average a second time.",
+  "The clutch: Wikipedia has four to seven eggs, the 1903 book 5–7. Both are shown.",
+  "The egg’s size: Wikipedia’s millimetres are said in a line. The book’s “about 0.87 × 0.67” has no unit in the passage and is not shown.",
+  "Laying and season: the 1903 book has the eggs mostly laid late in May and early in June; the article gives the breeding season as April to July. Neither is on the face; the book’s is among the candidates.",
+  "The trees on the lead’s ruler stand under their scientific names, as the article gives them; the article cuts the genus of the second to its first letter, and the row spells it out. The sources in hand give no English names for the five, so the page gives none. The article brings the first three in as an example of kinds that die easily, and the last two as kinds that seldom do.",
+  "“Only” before the 3%: the generator knows no such hedge, so the word is kept in how the figure is written (behind the “i”) and in the note under the ruler, which says it of both of the last rows, as the sentence does.",
+  "Photosynthesizing: the article’s word for the tree that gets feeding holes is kept; the sources do not explain it, and the page cannot.",
+  "Bast and cambium: the article names both and explains neither. The 1903 book’s words for cambium, soft inner bark, are quoted; they stand in its account of the genus. Bast is left unexplained.",
+  "Lepidoptera and Odonata: kept as the article names them; the sources give no English names.",
+  "Food pictures: ants (fits), a flying beetle for beetles and a cherry for fruits (stand-ins); all three pairs were read before this page. Tree sap, the food the bird is named for, has no picture in the build; the note under the pictures says so.",
+  "The heights outside the breeding season: the article’s sentence names its season only as “this time”; it follows two sentences on the non-breeding season, and a line that cited those with it was read true. A ruler of heights was weighed and not drawn for that reason. The line itself was moved to the candidates when the place for Alaska took the page past sixty statements; Habitat keeps the height of the breeding season.",
+  "The call: the article writes four calls out inside quotation marks, with a footnote to another work; the page shows none of them. A line of the page’s own tells who calls so, when and what for.",
+  "The map, the United States: the book’s “most U. S. localities” fills the United States without Alaska and Hawaii (the main part of the map’s set), as on every landed page that rests on this book: the book names Alaska by itself where it means it. A first form of this page filled the whole country, Alaska and Hawaii with it; the lines at the map were worded anew and read again. The book’s own words are of eastern North America, west in the United States to the Dakotas, Nebraska, Kansas, Indian Territory and Texas; the line under the legend says that the fill is more land than those words cover (a first wording without that was doubted in round 601). The kind is “Lives”: the book calls the bird a summer resident or a migrant there, and says it breeds in the greater part of its range without naming a land.",
+  "The map, the book’s winter lands: Virginia, Central America and the West Indies stand in the book after “from” and “to”, as ends of the winter range, and are not drawn from the book. The Caribbean and Central America are filled as “Winters” for the article’s sentence, which names both lands outright (clause “named”): the Caribbean as a place of its own, Central America as the seven lands from Belize to Panama, as its row of the map’s list of such words has it. The area of the map’s set named Central America holds Mexico, which neither source names; it is not used, and Mexico stays plain.",
+  "The map, Canada and the north-east: filled as “Breeds” for the article’s opening sentence (clause “named”). The map’s set has a group of states called the Northeast, and the sentence’s words are read as that land, as an earlier page read the southern United States as the set’s South. The book has the bird breeding south in the mountains of North Carolina and Tennessee; that is a limit told by a direction and by mountains, and is not drawn.",
+  "The map, Alaska: filled as “Lives” for the article’s sentence that has the bird found in eastern Alaska (clause “part”: the land is filled whole for its east), as a landed page marks Alaska for words of Wikipedia’s. The book’s fill does not reach Alaska. The place was added on the second correction; between the two corrections Alaska stood plain and the line under the map said so. That line now says that Alaska is filled whole though the line below it names only the east.",
+  "The map, not added: the eastern United States as a winter land (no area of the set has that name); Ireland and Great Britain (a very rare vagrant); South Carolina (the type locality of the name, not a place said of the bird); Greenland (accidental, in the book).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year; it adds that the numbers are falling, which the line under the status tells.",
+  "The law: the article calls the bird listed as well as protected by that Act; the page says “protects” and leaves “listed” out, so that no line reads like a status.",
+  "The size of the range: the article writes the unit out in words, which the generator does not read as a figure’s unit, so the range is told in a line and is no figure.",
+  "The tongue: the 1903 book writes the length as a fraction of an inch; the page says “a third of an inch” in words and gives no metric figure, since the measure stands inside a quotation.",
+  "The book spells the genus Sphyropicus; the page quotes only the book’s English name for the genus. Two lines rest on the book’s account of the genus and say so: the words for cambium, and the line on which birds deserve the name “sapsucker”.",
+  "The lead: the sap holes are taken as what the bird is known for; the article’s opening only calls it a middle-sized woodpecker and says where it breeds. The yellow underparts, which gave it its name, stand under Size and look.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the two masses (above), and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 61 statements and about 1,270 words on the face, above the guide’s aim; the map with its legend and lines, three rulers and the fixed lines take a large part. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}
