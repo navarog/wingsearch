@@ -1138,7 +1138,7 @@ describe('ViewAddressService', () => {
         expect(places.again()).toEqual({ y: 640, cards: 40, filters: true, language: 'en' })
       })
 
-      it('is nothing for a card that lies over the puzzle, whose entry keeps nothing: a link in it leads to a card over the plain list', () => {
+      it('is nothing for a card that lies over the puzzle, whose entry keeps nothing: a link in it leads to the plain list', () => {
         const address = leftForThePuzzle()
         // The puzzle's page adds an entry of its own for a guessed bird's card, at the puzzle's address.
         bar.routerWrites('')
