@@ -2369,6 +2369,26 @@ beside the note for a print without a maker's line,
 beside the note for a line that could not be read,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the kind for a name that a category and inferred data tie,
+on a file of the pack that was found by the bird's name,
+changed so that its page gives the card's scientific name in a category and in a row of structured data alone:
+which passes with the lettered name in its credit,
+and with the other bird where the note names one,
+and is refused with a category without the card's scientific name,
+with data that does not name the card's bird or does not say that it was inferred,
+with a quote of another field,
+on a record that quotes a description with the card's scientific name,
+with another bird that the data's words do not hold or that is the card's own,
+with words of Wikispecies,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+beside the note for a name the page gives and beside the note for a tie by a category,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on the made-up leaf of a book.
+It runs `check-fetched.py` on a made-up file page with such a note: a quoted category that the page is not filed under is refused, and so are words of the structured data that the page does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17634,6 +17654,35 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with words of another page,
   and beside the notes for a print that letters no maker or whose maker's line was not read.
   Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_DRAWER_NOT_LETTERED` and its second wording `NOTE_DRAWER_NOT_LETTERED_COLOURED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a name that a category and inferred data tie.**
+  `name-tie-inferred`:
+  a file of Wikimedia Commons letters another name than its card's,
+  as two readings give it alike;
+  no sentence and no description of its own page gives the card's scientific name;
+  a category of the page holds that name,
+  and a row of the page's structured data names the card's bird and says of itself that it was inferred;
+  the note has the lettered name,
+  the two readings,
+  the category and the data's words,
+  each with its field,
+  and,
+  where the same data names another bird under the lettered name,
+  that bird (`another`);
+  the credit's sentence gives the lettered name,
+  says that the page files the print under the card's bird and that its structured data,
+  which says of itself that it was inferred,
+  says that it shows that bird,
+  and that no page that was read says in a sentence that the lettered name is the card's bird.
+  Where the note names another bird, the sentence, in a second wording, says that the same data also names that bird under the lettered name.
+  The note `name-tie-page` is not the kind for such a file: its sentence says that the page gives the plate the card's scientific name, and a row that a program inferred is less than that.
+  The import refuses the note on a leaf of a book,
+  where no category quoted holds the card's scientific name,
+  where the data's words do not name the card's bird or do not say that they were inferred,
+  where another field is quoted or the record quotes a description that gives the card's scientific name,
+  with words of another page,
+  and beside another note on how a name is tied.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_INFERRED` and its second wording `NOTE_NAME_TIE_INFERRED_ALSO` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

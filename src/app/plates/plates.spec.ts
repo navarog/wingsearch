@@ -35,6 +35,7 @@ import {
   NOTE_NAME_TIE_BOOK_LIST,
   NOTE_MAKER_YEARS_BY_NAME,
   NOTE_DRAWER_NOT_LETTERED, NOTE_DRAWER_NOT_LETTERED_COLOURED,
+  NOTE_NAME_TIE_INFERRED, NOTE_NAME_TIE_INFERRED_ALSO,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1323,6 +1324,45 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a name that a category and inferred data tie (answered on 14 December 2026).
+      describe('a name that a category and inferred data tie', () => {
+        const noteOfIt: PlateNote = { kind: 'name-tie-inferred', name: 'Ardea Maguari' }
+        const told = 'The plate letters this bird Ardea Maguari. The page of this plate files it under this card\'s bird, and its '
+          + 'structured data, which says of itself that it was inferred, says that it shows that bird; '
+          + 'no page that was read says in a sentence that the lettered name is this card\'s bird.'
+
+        it('gives the lettered name, and says what ties it and that no sentence says the tie', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_INFERRED.match(/\{\w+\}/g)).toEqual(['{name}'])
+          // It does not say that the page gives the name in its own words, or that only a category ties the plate.
+          expect(told).not.toMatch(/gives it this card|only a category/)
+        })
+
+        it('puts the name where a language\'s own sentence has its place', () => {
+          const german = 'Die Tafel trägt den Namen {name}; nur abgeleitete Daten verbinden ihn mit dem Vogel der Karte.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_INFERRED ? german : words))
+            .toEqual(['Die Tafel trägt den Namen Ardea Maguari; nur abgeleitete Daten verbinden ihn mit dem Vogel der Karte.'])
+        })
+
+        it('is the English sentence where a translation has lost the place', () => {
+          const lost = (words: string) => words === NOTE_NAME_TIE_INFERRED ? 'Nur abgeleitete Daten.' : words
+          expect(groundFacts(noted(noteOfIt), lost)).toEqual([told])
+        })
+
+        it('says that the same data also names another bird under the lettered name, where the note names one', () => {
+          const also: PlateNote = { kind: 'name-tie-inferred', name: 'Ardea Maguari', another: 'Maguari Stork' }
+          const toldSo = told.replace('; no page that was read',
+            '; the same data also names another bird, Maguari Stork, under the lettered name, and no page that was read')
+          expect(groundFacts(noted(also), english)).toEqual([toldSo])
+          expect(NOTE_NAME_TIE_INFERRED_ALSO.match(/\{\w+\}/g)).toEqual(['{name}', '{another}'])
+          // The first wording's translation is not used for this one, and a translation that has lost a place is not used.
+          const first = (words: string) => words === NOTE_NAME_TIE_INFERRED ? 'Die Tafel trägt {name}.' : words
+          expect(groundFacts(noted(also), first)).toEqual([toldSo])
+          const lost = (words: string) => words === NOTE_NAME_TIE_INFERRED_ALSO ? 'Die Tafel trägt {name}.' : words
+          expect(groundFacts(noted(also), lost)).toEqual([toldSo])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1525,7 +1565,8 @@ describe('historical plates', () => {
           'maker-from-other-file',
           'name-tie-book-list',
           'maker-years-by-name',
-          'drawer-not-lettered']
+          'drawer-not-lettered',
+          'name-tie-inferred']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

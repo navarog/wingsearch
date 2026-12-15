@@ -417,21 +417,23 @@ def main():
 
     # A note that says that only a category of the file's page ties the plate to the card's bird quotes the category,
     # and each quoted category is one the fetched page is filed under, whole: not words that stand somewhere on it.
+    # So is the category that a note on a name tied by a category and inferred data quotes ("name-tie-inferred",
+    # answered on 14 December 2026) beside the words of the page's structured data, which are looked up as every quote is.
     filed = 0
     for key, record in records.items():
         for note in record.get('notes') or []:
-            if not isinstance(note, dict) or note.get('kind') != 'name-tie-category':
+            if not isinstance(note, dict) or note.get('kind') not in ('name-tie-category', 'name-tie-inferred'):
                 continue
             path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
             if path is None:
                 continue    # the missing file is named above
             under = categories(path.read_bytes())
             for entry in note.get('quotes') or []:
-                if not isinstance(entry, dict):
+                if not isinstance(entry, dict) or (note['kind'] == 'name-tie-inferred' and entry.get('field') != 'category'):
                     continue
                 filed += 1
                 if entry.get('words') not in under:
-                    problems.append(f'{key} notes (name-tie-category): {entry.get("words")!r} is no category the fetched page is filed under '
+                    problems.append(f'{key} notes ({note["kind"]}): {entry.get("words")!r} is no category the fetched page is filed under '
                                     f'({"; ".join(under) or "it names none"}): the note says that a category ties the plate to the card\'s bird, '
                                     f'and quotes the category as the page names it ({record["fetched"]["page"]["address"]})')
 

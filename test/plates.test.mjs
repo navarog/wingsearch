@@ -219,7 +219,7 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // gives as its source; the note holds what two readers made of the print's line, of which neither read a letter).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -229,7 +229,8 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'maker-from-other-file': 'source',
     'name-tie-book-list': 'name',
     'maker-years-by-name': 'name',
-    'drawer-not-lettered': 'did' }
+    'drawer-not-lettered': 'did',
+    'name-tie-inferred': 'name' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -276,7 +277,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // what the line's word says the lettered one did, beside the lettered name
     ...(note.kind === 'maker-years-by-name' ? { did: note.did } : {}),
     // that the print was coloured, where words quoted with the note say so
-    ...(note.kind === 'drawer-not-lettered' && (note.quotes ?? []).some(quote => /\bcolou?red\b|\bcolou?ring\b|\bcolori[ée]e?s?\b|\bkoloriert\b/i.test(quote.words)) ? { coloured: true } : {}) })
+    ...(note.kind === 'drawer-not-lettered' && (note.quotes ?? []).some(quote => /\bcolou?red\b|\bcolou?ring\b|\bcolori[ée]e?s?\b|\bkoloriert\b/i.test(quote.words)) ? { coloured: true } : {}),
+    // the other bird that the same structured data names under the lettered name, where the note has one
+    ...(note.kind === 'name-tie-inferred' && note.another ? { another: note.another } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -4274,6 +4277,7 @@ const NOTE_SENTENCES = {
     'name-tie-book-list': ['NOTE_NAME_TIE_BOOK_LIST', 'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.'],
     'maker-years-by-name': ['NOTE_MAKER_YEARS_BY_NAME', 'The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate\'s book says that the two are one person.'],
     'drawer-not-lettered': ['NOTE_DRAWER_NOT_LETTERED', 'The plate letters its {did} and nobody as having drawn it; who drew the picture is not said.'],
+    'name-tie-inferred': ['NOTE_NAME_TIE_INFERRED', 'The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card\'s bird.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4281,6 +4285,9 @@ const NOTE_NAME_TIE_OLDER_ALSO = 'The page of this plate names it {older}, which
 // A maker whom the print does not letter has a second wording too, without a place: for a note that gives no role,
 // because the page names the one the credit names and does not say what they did.
 const NOTE_MAKER_NOT_LETTERED_UNSAID = 'No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.'
+// A name that a category and inferred data tie has a second wording, with a second place: for a note that names
+// another bird which the same structured data names under the lettered name (answered on 14 December 2026).
+const NOTE_NAME_TIE_INFERRED_ALSO = 'The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card\'s bird.'
 // A print that letters who put it on stone or engraved it, and nobody as having drawn it, has a second wording, with
 // the same place: for a note whose quoted words say that the print was coloured (answered on 14 December 2026).
 const NOTE_DRAWER_NOT_LETTERED_COLOURED = 'The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.'
@@ -4347,6 +4354,15 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         'the site does not say a maker whom the print does not letter with its second wording where the note gives no role')
     assert.ok(NOTE_MAKER_NOT_LETTERED_UNSAID.startsWith(NOTE_SENTENCES['maker-not-lettered'][1].split(',')[0]) && !NOTE_MAKER_NOT_LETTERED_UNSAID.includes('{'),
         'the second wording begins as the first and has no place')
+    // The second wording of a name that a category and inferred data tie: a string of the pack with both places, written
+    // in one piece, and the site says it for a note that names another bird. It is the first wording with what the same
+    // data says of that bird in it.
+    assert.ok(strings.includes(NOTE_NAME_TIE_INFERRED_ALSO), 'the second wording of a name that a category and inferred data tie is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_INFERRED_ALSO = phrase('${NOTE_NAME_TIE_INFERRED_ALSO.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_INFERRED_ALSO is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-inferred\' && note.another)\n    return { text: NOTE_NAME_TIE_INFERRED_ALSO, place: \'{name}\', fill: note.name, second: { place: \'{another}\', fill: note.another } }'),
+        'the site does not say a name that a category and inferred data tie with its second wording where the note names another bird')
+    assert.equal(NOTE_NAME_TIE_INFERRED_ALSO, NOTE_SENTENCES['name-tie-inferred'][1].replace('; no page that was read', '; the same data also names another bird, {another}, under the lettered name, and no page that was read'),
+        'the second wording is the first with what the same data says of another bird in it')
     // The second wording of a print that letters who put it on stone or engraved it: a string of the pack with the same
     // place, written in one piece, and the site says it for a note that says that the print was coloured. It is the
     // first wording with who coloured the print said beside who drew the picture.
@@ -4439,7 +4455,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
 
     await onTheMadeUpPlate(async ({ tried, refused, pictures, whole }) => {
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
-        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file'],
+        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three have a test of their own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
@@ -5577,6 +5593,92 @@ test('a note says that a print letters who put it on stone or engraved it, and n
     })
 })
 
+// A name that a category and inferred data tie (answered on 14 December 2026). A file of Wikimedia Commons letters
+// another name than its card's. No sentence and no description of its own page gives the card's scientific name: a
+// category of the page holds it, and a row of the page's structured data names the card's bird and says of itself
+// that it was inferred. The note for a name the page gives would say that the page gives the name in its own words,
+// which is more than such a row is, and the note for a tie by a category that only a category ties the plate, which
+// is less. The note quotes the category and the data's words, and names the other bird that the same data names
+// under the lettered name, where it names one. Shown on a file of the pack that was found by the bird's name, changed.
+test('a note says that a category and inferred data tie the name a print letters, where no sentence of its page does', needsPython, async () => {
+    const KIND = 'name-tie-inferred'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const id = foundByName.find(key => key in plates && !everything[key].notes && !everything[key].printedName && !everything[key].nameOfAnother && everything[key].scientific.split(' ').length === 2)
+    assert.ok(id, 'no file of the pack to try the kind on')
+    const { scientific, bird } = everything[id]
+    const inferred = 'Reference based on heuristic : inferred from Flickr tags object stated in reference as :'
+    const category = { field: 'category', words: `${scientific} (illustrations)` }
+    const data = { field: 'Structured data, depicts', words: `depicts ${bird} ${inferred} ${scientific} Made-Up Stork ${inferred} Ardea minor` }
+    const note = { kind: KIND, name: 'Ardea Minor', readings: ['ARDEA Minor .', 'ARDEA Minor .'], quotes: [category, data] }
+    // The record as such a file's: the print letters another name, and the page gives the card's name in a category and in
+    // its structured data alone.
+    const shape = plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA Minor .' }, structuredClone(data), structuredClone(category)] }
+    const onAFile = (change = () => {}) => runImport(changed(id, plate => { shape(plate); plate.notes = [structuredClone(note)]; change(plate.notes[0], plate) }), { mode: [] })
+    // In its form it passes, and the credit has the lettered name.
+    const taken = await onAFile()
+    assert.equal(taken.code, 0, taken.stderr)
+    assert.deepEqual(taken.written.credits[id].notes, [{ kind: KIND, name: 'Ardea Minor' }])
+    assert.deepEqual(noteCredit(note, everything[id]), taken.written.credits[id].notes[0])
+    // With the other bird that the same data names under the lettered name, the credit has that bird as well.
+    const also = await onAFile(given => { given.another = 'Made-Up Stork' })
+    assert.equal(also.code, 0, also.stderr)
+    assert.deepEqual(also.written.credits[id].notes, [{ kind: KIND, name: 'Ardea Minor', another: 'Made-Up Stork' }])
+    assert.deepEqual(noteCredit({ ...note, another: 'Made-Up Stork' }, everything[id]), also.written.credits[id].notes[0])
+    // The data may name the card's bird by its English name alone.
+    assert.equal((await onAFile((given, plate) => { given.quotes[1].words = `depicts ${bird} Reference based on heuristic : inferred from Flickr tags`; plate.read.name[1].words = given.quotes[1].words })).code, 0)
+    const refused = async list => {
+        const runs = await Promise.all(list.map(([, change]) => onAFile(change)))
+        list.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    }
+    await refused([
+        // The category holds the card's scientific name, and the data names the card's bird and says that it was inferred.
+        ['a category without the card\'s scientific name', given => { given.quotes[0].words = 'Passer domesticus (illustrations)' },
+            say('no category quoted gives the card\'s scientific name, .+: a category of another bird ties nothing to the card\'s')],
+        ['no category quoted', given => { given.quotes.shift() }, say('no category quoted gives the card\'s scientific name')],
+        ['data that does not name the card\'s bird', given => { given.quotes[1].words = `depicts Made-Up Stork ${inferred} Ardea minor` },
+            say('no words quoted from the page\'s structured data name the card\'s bird \\(.+\\): where only a category ties the plate, the note is "name-tie-category"')],
+        ['data that does not say that it was inferred', given => { given.quotes[1].words = `depicts ${bird} object stated in reference as : ${scientific}` },
+            say('the words quoted from the page\'s structured data do not say that they were inferred: the note is for a row of that data that says so of itself, and the credit says it')],
+        // No sentence and no description of the page gives the card's scientific name: that is the kind for a name the page gives.
+        ['a quote of another field', given => { given.quotes.push({ field: 'Description', words: `A plate of ${scientific}` }) },
+            say('the note quotes categories of the file\'s page \\("field": "category"\\) and its structured data \\(a field that begins "Structured data"\\), and no other field \\(\'Description\'\\): where a sentence or a description of the page gives the card\'s scientific name, the note is "name-tie-page"')],
+        ['a record that quotes a description with the card\'s scientific name', (given, plate) => { plate.read.name.push({ field: 'Description', words: `A plate of ${scientific}` }) },
+            say('the record quotes words of the file\'s page that give the card\'s scientific name in the field Description \\("read\\.name"\\), so a sentence of the page gives it: the note is "name-tie-page"')],
+        // The other bird is one the same data names, and no name of the card.
+        ['another bird that the data\'s words do not hold', given => { given.another = 'Black Stork' },
+            say('the words quoted from the page\'s structured data do not hold \'Black Stork\': the credit names the other bird as the data names it')],
+        ['the card\'s own bird as the other bird', given => { given.another = bird }, say('"another" is .+, which is a name of the card\'s own bird: the field is for another bird')],
+        ['an empty other bird', given => { given.another = '' }, say('"another", the other bird that the same data names under the lettered name, in words; where the data names none, leave it out')],
+        // The words are of the file's own page: Wikispecies is no page of this note.
+        ['words of Wikispecies', given => { given.quotes.push({ in: `https://species.wikimedia.org/wiki/${scientific.replaceAll(' ', '_')}`, words: `${scientific} Linnaeus, 1766` }) },
+            say('the words quoted are of the file\'s own page, each with its field \\("field"\\), and of no other page: Wikispecies, or the page of another file, is not what this note rests on')],
+        ['nothing quoted', given => { delete given.quotes }, say('"quotes", the words of a fetched page the note rests on')],
+        // The name is the one the print letters, as two readings give it alike and as the record quotes it; it is no name of the card.
+        ['two readings that differ', given => { given.readings[1] = 'ARDEA Miner .' }, say('the two readings of the lettered name differ')],
+        ['one reading', given => { given.readings.pop() }, say('"readings", the print\'s lettering of the name as each of two readers read it: two readings')],
+        ['a name that the record does not quote as read on the plate', (given, plate) => { plate.read.name[0].words = 'Tab. XC .' }, say('"read.name" quotes no lettering of the plate \\("on": "plate"\\) that holds \'Ardea Minor\'')],
+        ['a print that letters the card\'s own name', (given, plate) => { given.name = scientific; given.readings = [scientific, scientific]; plate.read.name[0].words = scientific }, say('the print\'s lettering holds .+, a name of the card itself')],
+        // One note on how the plate's name is tied, and nothing typed into it.
+        ['the kind beside the note for a name the page gives', (given, plate) => { plate.notes.push({ kind: 'name-tie-page', name: 'Ardea Minor', readings: ['ARDEA Minor .', 'ARDEA Minor .'], quotes: [structuredClone(data)] }) },
+            say('one note on how the plate\'s name is tied: beside "name-tie-page" this note is left out')],
+        ['the kind beside the note for a tie by a category', (given, plate) => { plate.notes.push({ kind: 'name-tie-category', name: 'Ardea Minor', readings: ['ARDEA Minor .', 'ARDEA Minor .'], quotes: [structuredClone(category)] }) },
+            say('one note on how the plate\'s name is tied: beside "name-tie-category" this note is left out')],
+        ['the kind beside the name the plate prints', (given, plate) => { plate.printedName = 'Ardea Minor' }, say('the credit says one thing of the plate\'s name: this note, which says what ties the name, or "printedName", and not both')],
+        ['a sentence typed into the note', given => { given.sentence = 'The lettered name is this card\'s bird.' }, say('the kind, "name", "readings", "quotes" and, where the same data names another bird, "another", and nothing else')],
+        ['the kind twice in a record', (given, plate) => { plate.notes.push(structuredClone(note)) }, /"notes": one note of a kind/],
+    ])
+    // On a leaf of a book the kind is refused: a book ties its plate, or a list of names does.
+    await onTheMadeUpPlate(async ({ refused: refusedThere }) => {
+        const there = { ...structuredClone(note), quotes: [{ field: 'category', words: `${MADE_UP_RECORD.scientific} (illustrations)` },
+            { field: 'Structured data, depicts', words: `depicts ${MADE_UP_RECORD.bird} ${inferred} ${MADE_UP_RECORD.scientific}` }] }
+        await refusedThere([['the kind on a leaf of a book', plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA Minor .' }]; plate.notes = [there] },
+            say('the note is for a file of Wikimedia Commons, whose own page files the print and has structured data; a plate from a book is tied by its book \\("name-tie-book"\\) or by a list of names \\("name-tie-list"\\)')]])
+    })
+})
+
 // A lettered name of which one word was not read for certain (answered on 14 December 2026). The print letters a name
 // of two words under the bird. The first is the first word of the card's scientific name, as two readings give it
 // alike; the second was not read for certain, and a credit gives no name that was not read for certain. So the note
@@ -6202,6 +6304,28 @@ test('the words that tie a name are on the fetched pages, and a category a note 
         hidden.fetched.rendition.sha256 = sha256(rendition)
         assert.match(check(id, hidden, [[id, 'rendition', hidden.fetched.rendition.address, rendition], [id, 'page', hidden.fetched.page.address, page]]).stderr,
             new RegExp(`^${id} notes \\(name-tie-category\\): 'Files from a made-up collection' is no category the fetched page is filed under`))
+
+        // A name that a category and inferred data tie (answered on 14 December 2026): the note quotes a category of the
+        // file's own page beside a row of its structured data. The category is held the same way, and the data's words
+        // are looked up on the page as every quoted word is.
+        const inferredData = `depicts ${plate.bird} Reference based on heuristic : inferred from Flickr tags object stated in reference as : ${plate.scientific}`
+        const inferredSo = structuredClone(plate)
+        inferredSo.notes = [{ kind: 'name-tie-inferred', name: lettersAnother(id), readings: [lettersAnother(id), lettersAnother(id)],
+            quotes: [{ field: 'category', words: category }, { field: 'Structured data, depicts', words: inferredData }] }]
+        const ofInferred = filedPage => {
+            inferredSo.fetched.page.sha256 = sha256(filedPage)
+            inferredSo.fetched.rendition.sha256 = sha256(rendition)
+            return check(id, inferredSo, [[id, 'rendition', inferredSo.fetched.rendition.address, rendition], [id, 'page', inferredSo.fetched.page.address, filedPage]])
+        }
+        const inferredFiled = ofInferred(filePage(['Birds in art', category], `<p>${escaped(inferredData)}</p>`))
+        assert.equal(inferredFiled.status, 0, inferredFiled.stderr)
+        assert.match(inferredFiled.stdout, / 1 categories that notes quote for a name's tie are categories their pages are filed under\.$/m)
+        const inferredElsewhere = ofInferred(filePage(['Birds in art'], `<p>${escaped(category)}</p><p>${escaped(inferredData)}</p>`))
+        assert.notEqual(inferredElsewhere.status, 0, 'a category the page is not filed under went unnoticed in a note on inferred data')
+        assert.match(inferredElsewhere.stderr, new RegExp(`^${id} notes \\(name-tie-inferred\\): '${category.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}' is no category the fetched page is filed under \\(Birds in art\\): `, 'm'))
+        // The data's words are words of the fetched page, or the note is refused as every quote is.
+        const inferredUnsaid = ofInferred(filePage(['Birds in art', category]))
+        assert.notEqual(inferredUnsaid.status, 0, 'structured data that the fetched page does not hold went unnoticed')
 
         // The other kind of a file's own page says more: that the page's own words give the card's scientific name. The
         // field beside a quote of a file's page is typed and nothing reads it, so the words themselves are held: they
@@ -7520,7 +7644,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

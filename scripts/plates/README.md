@@ -2812,6 +2812,11 @@ the two are one person (`maker-years-by-name`).
 credit names the lettered one and says that who drew the picture is not said; where words
 quoted with the note say that the print was coloured, it says that who coloured it is not said
 either (`drawer-not-lettered`).
+*A name that a category and inferred data tie.* A file of Wikimedia Commons that letters another
+name than its card's, whose page gives the card's scientific name in no sentence and in no
+description: a category of the page and a row of its structured data, which says of itself that
+it was inferred, tie the plate, and the credit says exactly that, with the other bird that the
+same data names under the lettered name where it names one (`name-tie-inferred`).
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2854,6 +2859,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-book-list` | a leaf of a book letters a name that is no name of the card; the plate's account in its own book gives the bird an earlier name; and the page of Wikispecies for the card's scientific name lists that earlier name, letter for letter, capitals aside | the lettered name, as two readings give it alike; the earlier name; words of a text of the plate's own book, as a machine read them, that hold the lettered name (the heading of the plate's account) and that hold the earlier name; and words of that page of Wikispecies that hold the earlier name | "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name." |
 | `maker-years-by-name` | a leaf of a book, on a ground that rests on its makers, letters its maker in a short form; the credit names a person in full; and the year of death the ground counts is that of one person's page at Wikimedia Commons, which lists the lettered form as another name | the print's line as each of two readers read it, alike but for a space; the lettered name; what the line's word says that one did; the heading of the person's page, with the credit's name and the year of death; and that page's other names, which hold the lettered name | "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person." |
 | `drawer-not-lettered` | the print letters who put it on stone or engraved it, in a line that two readings give alike but for a space, and no line of it has a word for drawing or painting; the credit names the lettered one | the print's line as each of two readers read it; what the line's word says that one did (lithographer or engraver); and, where there are any, words of the plate's own page or record or of its own book, which may say that the print was coloured | "The plate letters its {did} and nobody as having drawn it; who drew the picture is not said."; where quoted words say that the print was coloured: "The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said." |
+| `name-tie-inferred` | a file of Wikimedia Commons letters another name than its card's; no sentence and no description of its own page gives the card's scientific name; a category of the page holds that name, and a row of the page's structured data names the card's bird and says of itself that it was inferred | the lettered name, as two readings give it alike; the category; the structured data's words, which name the card's bird and say that they were inferred; and, where the same data names another bird under the lettered name, that bird as the data names it | "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card's bird."; where the same data names another bird: "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card's bird." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3922,6 +3928,35 @@ wrong change, named:** a sentence that says that the lettered one drew the pictu
 book's authors call that one their artist in the account of another plate. Such words may be
 quoted with the note, and are not in the sentence. What the import does not hold: that the
 print has no other line of a maker than the one quoted; that is for whoever reads the print.
+**`name-tie-inferred`: a name that a category and inferred data tie** (answered on 14 December
+2026). The structured data of a file's page can say that the print depicts the card's bird in a
+row that says of itself how it came about: "inferred from Flickr tags", by a name-matching
+service. `name-tie-page` takes such a row, because it is a field of the page that is no category,
+and its sentence then says that the page of the plate gives it the card's scientific name, which
+is more than such a row is; `name-tie-category` says that only a category ties the plate, which
+is less. The kind for exactly this says both:
+
+```json
+"read": { "name": [{ "on": "plate", "words": "<the name as it is lettered>" }] },
+"notes": [{ "kind": "name-tie-inferred", "name": "<the lettered name>",
+            "readings": ["<the lettering as the first reader read it>", "<the same, of the second>"],
+            "quotes": [{ "field": "category", "words": "<the category with the card's scientific name>" },
+                       { "field": "Structured data, depicts", "words": "<the row that names the card's bird, with its own words on how it was inferred>" }],
+            "another": "<another bird that the same data names under the lettered name, where it names one>" }]
+```
+
+The credit says: "The plate letters this bird Ardea Maguari. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, Maguari Stork, under the lettered name, and no page that was read says in a sentence that the lettered name is this card's bird."
+Without `another` the sentence has no clause on another bird. The import refuses the note on a
+leaf of a book; where the two readings differ; where no category quoted holds the card's
+scientific name; where the structured data's quoted words do not name the card's bird, or do not
+say that they were inferred; where a field that is neither is quoted, or the record quotes words
+of the page that give the card's scientific name in such a field (the note is then
+`name-tie-page`); where the data's words do not hold the other bird the note names; with words
+of another page (Wikispecies is no page of this note); and beside another note on how a name is
+tied. That the card's bird is the bird of the print stays what the category and the inferred row
+say: no page that was read says it in a sentence, and the credit says so. `check-fetched.py`
+holds the quoted category to the categories the fetched page is filed under, as for
+`name-tie-category`, and finds the data's words on the page like every quote.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

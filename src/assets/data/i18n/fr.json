@@ -14992,6 +14992,12 @@
     },
     "The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card's bird.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -124,6 +124,9 @@ export interface PlateLicence {
  * `drawer-not-lettered` (answered on 14 December 2026) is for a print that letters who put it on
  * stone or engraved it, and nobody as having drawn it: `did` is what the line's word says that
  * one did, and `coloured` is there where quoted words say that the print was coloured.
+ * `name-tie-inferred` (answered on 14 December 2026) is for a file whose page ties the lettered
+ * name, `name`, to the card's bird by a category and by structured data that says of itself that
+ * it was inferred; `another` is another bird that the same data names under the lettered name.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -156,6 +159,7 @@ export type PlateNote =
   | { kind: 'name-tie-book-list', name: string, earlier: string }
   | { kind: 'maker-years-by-name', name: string, did: string }
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
+  | { kind: 'name-tie-inferred', name: string, another?: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -573,6 +577,20 @@ export const NOTE_DRAWER_NOT_LETTERED = phrase('The plate letters its {did} and 
  */
 // eslint-disable-next-line max-len
 export const NOTE_DRAWER_NOT_LETTERED_COLOURED = phrase('The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.')
+/**
+ * A name that a category and inferred data tie (answered on 14 December 2026), for a file of
+ * Wikimedia Commons. The name the plate letters goes where the braces are. The sentence says that
+ * the page files the print under the card's bird, that its structured data says so and says of
+ * itself that it was inferred, and that no page that was read says the tie in a sentence.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_INFERRED = phrase('The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card\'s bird.')
+/**
+ * The same for a note that names another bird: the same structured data names that bird under
+ * the lettered name. Its name, as the data has it, goes where the second braces are.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_INFERRED_ALSO = phrase('The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card\'s bird.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -598,6 +616,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
+  if (note.kind === 'name-tie-inferred' && note.another)
+    return { text: NOTE_NAME_TIE_INFERRED_ALSO, place: '{name}', fill: note.name, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'drawer-not-lettered' && note.coloured)
     return { text: NOTE_DRAWER_NOT_LETTERED_COLOURED, place: '{did}', fill: note.did }
   if (note.kind === 'year-of-the-work' && note.lettered)
@@ -653,6 +673,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'maker-years-by-name': return { text: NOTE_MAKER_YEARS_BY_NAME, place: '{name}', fill: note.name, second: { place: '{did}', fill: note.did } }
     case 'drawer-not-lettered': return { text: NOTE_DRAWER_NOT_LETTERED, place: '{did}', fill: note.did }
+    case 'name-tie-inferred': return { text: NOTE_NAME_TIE_INFERRED, place: '{name}', fill: note.name }
     default: return null
   }
 }
