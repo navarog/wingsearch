@@ -1349,3 +1349,8 @@ card_id	what	address	log_time_utc	bytes	sha256
 647	page	https://commons.wikimedia.org/wiki/File:Ibis_(IA_ibis11brit).pdf	2026-12-10T03:40:20Z	111363	77467f340a54a761bebc0f0365cbe9c1635db426c3c0e6c560927b9ae423306b
 647	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ibis_%28IA_ibis11brit%29.pdf/page139-960px-Ibis_%28IA_ibis11brit%29.pdf.jpg	2026-12-10T03:42:44Z	192664	d6a7172b746d45f182511de7a00b6b2369858980be7ffae541acdd667bcc5116
 -	file	https://commons.wikimedia.org/wiki/File:Cephalopterus_penduligerIbisV1-1859-p003AA.jpg	2026-12-04T17:12:10Z	119318	2d9d9de114ced2317c64bc5d786a2a02362f0af2d0cf9230cce2a508920e317f
+691	rendition	https://ia600605.us.archive.org/BookReader/BookReaderImages.php?id=Exoticornitholo00Scla&itemPath=%2F5%2Fitems%2FExoticornitholo00Scla&server=ia600605.us.archive.org&page=n388_w960.jpg	2026-12-04T18:28:39Z	244590	0ef78894dba97f7da8fe4618bc220b98e38a706759c65266911ee7d382727756
+-	book	https://archive.org/metadata/Exoticornitholo00Scla	2026-12-09T21:19:30Z	75865	81bbc4644ac8073844d677e240a229cdd72e41e5624a8e4454cb4db7d6e4b60d
+-	book	https://ia600605.us.archive.org/5/items/Exoticornitholo00Scla/Exoticornitholo00Scla_hocr_searchtext.txt.gz	2026-12-04T17:52:02Z	154405	e65b089bb59f226466bd9deaea3cd0db100cd74ea039740e8afcdbadb40802b9
+-	person	https://commons.wikimedia.org/wiki/Creator:Joseph_Smit	2026-12-12T00:48:58Z	80492	c9af99c8d89dc11aa338d45fe49c5c418afeac4661b81d92c391a57e11510f65
+-	species	https://species.wikimedia.org/wiki/Rollandia_microptera	2026-12-11T23:20:37Z	82621	fdd9c5f57547ca2bb698c2a724b09bb0f5ff4891ca1cdfb8a71cca665091b9f9
