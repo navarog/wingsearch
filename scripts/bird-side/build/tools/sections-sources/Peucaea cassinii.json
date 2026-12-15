@@ -1,0 +1,26 @@
+{
+ "bird": "Peucaea cassinii",
+ "files": {
+  "sections/wikipedia/Cassin%27s_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Cassin%27s_sparrow",
+   "fetched": "2026-12-08T00:09:12Z",
+   "bytes": 253673,
+   "sha256": "2b665abf2125832bf6e5f8579e0877de3531b68454cac1a3943fc2c21cfa19b4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q2229803.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2229803.json",
+   "fetched": "2026-12-05T02:39:35Z",
+   "bytes": 105653,
+   "sha256": "8444cf2e133322d450c3dec09ea47dd8291d6b493d38668f30b5fb20b72f2d7d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2229803.html": {
+   "url": "https://www.wikidata.org/wiki/Q2229803",
+   "fetched": "2026-12-08T00:09:22Z",
+   "bytes": 393234,
+   "sha256": "bd866453abab1ba25a1ca607d8d3bf8b575698f5439b508dbabe6b8a505330d8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

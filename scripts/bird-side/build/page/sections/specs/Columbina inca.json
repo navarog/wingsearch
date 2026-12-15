@@ -1,0 +1,562 @@
+{
+ "bird": "Columbina inca",
+ "slug": "inca-dove",
+ "name": "Inca Dove",
+ "sources": {
+  "wikipedia": "Inca_dove",
+  "wikidata": "Q680708"
+ },
+ "why": [
+  "The lead is the look: Wikipedia has the body covered in feathers like a pattern of scales, and the 1869 book, whose account is nearly all plumage, tells how each feather is edged. The page has no picture, because the packet names no figure of the book; it opens with the lead and, right under it, the ruler of the bird’s length against its wings.",
+  "Numbers are drawn where the sources give them: the length against the spread wings, and a winter pyramid against a flock. Habitat and food stand as one part, since one sentence of the article carries both; the voice stands with Behaviour. The article is short, so the page may show only 19 of Wikipedia’s own words: they go to the figures and to one food word."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Feathers like scales",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Inca dove is a small, slender dove of the New World. Its grey-brown body is covered in feathers that look like a pattern of scales.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1869 book says of the male: his head is light grey, and each feather there has a dark brown edge. The whole upper part is reddish brown, and every feather has a black edge.",
+      "on": [
+       "look2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The female is like the male, the 1869 book says, but without the red on the breast.",
+      "on": [
+       "look4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its long, square tail is edged with white feathers. They may flare out when the bird flies.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1869 book lists the tail feathers: the middle ones like the back, the next three black, then two with white tips, and the outer one white with black at its base.",
+      "on": [
+       "look3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Under the wings it is reddish, as other ground doves are.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "An 1869 book gives it a blackish-brown bill and red feet.",
+      "on": [
+       "look3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16.5–23",
+        "unit": "cm",
+        "as": "16.5–23 cm",
+        "on": [
+         "wp:lead/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30–58",
+        "unit": "g",
+        "as": "30–58 g",
+        "on": [
+         "wp:lead/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, on average",
+       "stat": {
+        "id": "span",
+        "fig": "28.5",
+        "unit": "cm",
+        "as": "28.5 cm",
+        "on": [
+         "wp:lead/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings spread, on average",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings spread, at the most",
+        "kind": "span",
+        "stat": {
+         "id": "spanmax",
+         "fig": "32",
+         "unit": "cm",
+         "as": "32 cm",
+         "on": [
+          "wp:lead/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of the ground. It forms flocks in deserts, in scrubland and on farmed land.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may be found in towns too, where it feeds on the seeds of grasses.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "There it also makes use of water that is easy to come by, where farmland and suburbs are watered.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "“Seeds” is Wikipedia’s word; its sentence says they are the seeds of grass."
+    }
+   ],
+   "with": [
+    "food"
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is mostly built in a tree or a shrub.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The article gives an average diameter of about 5 centimetres, without naming what is measured.",
+      "on": [
+       "wp:Nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The male collects material for the nest and offers it to the female. She collects some herself as well.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "A nest is made of twigs, leaves, grass and the stalks of weeds. The droppings of the brood make it stronger.",
+      "on": [
+       "wp:Nesting/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest3b",
+      "say": "Often one nest is used many times over.",
+      "on": [
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter Inca doves roost huddled together in the shape of a pyramid. The pyramid helps them keep their body heat.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A pyramid can hold this many or more",
+        "stat": {
+         "id": "pyr",
+         "fig": "10",
+         "unit": "birds",
+         "as": "10 or more birds",
+         "on": [
+          "wp:Behavior/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A flock can grow to",
+        "other": true,
+        "stat": {
+         "id": "flock",
+         "fig": "100",
+         "unit": "birds",
+         "as": "up to 100 birds",
+         "on": [
+          "wp:Behavior/p1/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Inca doves often gather in flocks away from their own territories.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The song is a strong cooing. People have written it down in different ways.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A dove may sing from a tree or a wire, or from some other perch that is high and in the open: a television aerial, for one.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-central-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a native of Mexico, Guatemala",
+       "to": "other parts of Central America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "has lately been procured at Laredo, Texas",
+       "to": "has lately been procured at Laredo, Texas"
+      },
+      "why": "the book does not call the bird a native of Texas; it says only that the bird had lately been got at one town there, Laredo"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Central America is filled whole for the book’s words; beyond Mexico and Guatemala the book says only “other parts” of it. Texas, where the book names one town, Laredo, is not drawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1869 and shows Central America alone, whole: the book names Mexico, Guatemala and “other parts” of it. The American Southwest, the northern end in the first line below, is a part of the United States; it is not drawn. Texas, of which the book names a single town, and Florida, whose doves the second line below calls escaped or set free and not known to breed, are not filled either.",
+    "of": [
+     "map1",
+     "nd1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The Inca dove lives from the American Southwest south as far as Costa Rica.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Florida, Inca doves escaped in the past, or were set free on purpose. There is no sign that they breed there; they may last only because birds keep escaping or being set free.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1869 book calls it a native of Mexico, Guatemala and other parts of Central America, and says it had lately been got at Laredo, in Texas.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where the habitat suits it, the Inca dove is often common, even abundant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "For the past few decades its range has been growing, both to the north and to the south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The Inca Empire gave this dove its name, yet the bird lives nowhere in the lands that empire once held.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When an Inca dove takes off, its wings make a quiet rattling noise that one can tell it by.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1869 a bird book said that no naturalist who had got this dove in its native country had recorded anything about its habits.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The 1869 book’s writer was happy to give the first pictures of the bird, drawn from specimens got at Laredo, Texas.",
+      "on": [
+       "range2",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the Mexican dove.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "René Lesson, a French surgeon and naturalist, was the first to describe the species, in 1847.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1869 book heads its account “Little Dove”, under the Latin name Scardafella inca.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Wikipedia’s article writes the scientific name as Columbina inca.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1869 book calls the species a tiny representative of the Wild Pigeon.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article writes the song out in letters, in three ways.",
+   "on": [
+    "wp:Voice/p1/s1"
+   ],
+   "why": "the page tells the song in plain words and writes no call out in letters"
+  },
+  {
+   "say": "An 1869 book: a Dr. H. B. Butcher got the bird at Laredo and sent many specimens to the Smithsonian Institution.",
+   "on": [
+    "range1"
+   ],
+   "why": "names of people of 1869; the fun fact keeps to the first pictures and the place"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays in a clutch.",
+   "looked": "Wikipedia, “Inca dove”, the revision of 17 October 2026: no sentence gives a number of eggs, and nothing else in the article does. Elliot, 1869, vol. 2, the unnumbered page of the bird’s account: none. Wikidata, item Q680708, as it stood on 14 November 2026: no clutch."
+  }
+ ],
+ "doubts": [
+  "The lead: the scaled look is taken as what the bird is known for, since both sources carry it. The winter pyramid, which a child may like better, stands under Behaviour with a ruler of its own.",
+  "The wingspan: Wikipedia gives an average (28.5 cm) and a largest (32 cm); both stand on the ruler, each named for what it is. The game card prints 28; a card’s figure is not shown.",
+  "The nest’s width: the article’s sentence on the diameter does not say what is measured; it follows the sentence on the nests. A first wording said the nest is about 5 cm across, and a second reader doubted that the sentence carries it. The line now says what the sentence says and that it names no thing; it stands under the line on the nest and rests on that one sentence.",
+  "Wikidata’s only mass is 3.4 gram, marked “birth weight”, from a paper on body sizes. It is not shown: the item does not say whether a bird’s “birth weight” is the egg’s or the hatched chick’s. The grown bird’s weight is Wikipedia’s.",
+  "The clutch: no source in hand gives a number of eggs, and the note in the sources says so. Nesting therefore has no line on the eggs.",
+  "The breast: the 1869 book says the female lacks the red of the breast. The passages kept from the book do not themselves describe the male’s breast, and the article names no red breast.",
+  "“Rufous brown” in the 1869 book is written on the page as reddish brown.",
+  "The Wild Pigeon: the book’s passage does not say which pigeon it means by that name; the page repeats the name and explains nothing.",
+  "The names: the book’s Scardafella inca and the article’s Columbina inca are both shown, each as its source writes it. No source in hand says when or why the name changed.",
+  "The song: of the three written forms the article gives, the page shows one.",
+  "The map, Central America: the book’s “other parts of Central America” fills the set’s area of that name whole (the rule of names: a part fills the area). The set’s Central America holds Mexico, and it runs on to Panama, beyond Costa Rica, which the article gives as the southern end. Mexico and Guatemala are not filled as lands of their own: the one fill covers them.",
+  "The map, the United States: the article gives the American Southwest as the northern end of the range. The map’s set has no area of that name. The main part of the United States was filled whole for these words twice: first by the clause “part”, as earlier pages fill it for a book’s “Eastern U. S.”, and on 8 Dec 2026 by the clause “end”, as the land named as an end of the range where it meets the filled Mexico. Each time the fill was doubted when it was held against the sentence: the Southwest is one region of the United States and not the land as a whole, the sentence gives it as a limit of the range, and a part fills an area only for a book’s words. Both fills were taken out, and no third way was tried. The line under the map says that these words are not drawn; the map shows less than the first line of Range says.",
+  "The map, Texas: the book says the bird had lately been got at Laredo, Texas. That is read as a land named for one district, which the guide’s rule of names does not fill. A second reader doubted a first wording of the reason (the rule as the reader is given it fills a land for a part); the reason now says what the book says: a native of the lands before, and in Texas lately got at one town.",
+  "The map, Florida: named in a line of Range for doves that escaped or were set free and are not known to breed; a land named for such a cut-off population is not filled.",
+  "The article says twice, in two sentences that are nearly the same, that the range is growing; the page says it once, under Conservation.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Wikipedia’s own words: 19 of the 19 the page may show (how the figures are written 18, “seeds” 1).",
+  "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

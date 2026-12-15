@@ -1,0 +1,25 @@
+{
+ "bird": "Petroica traversi",
+ "fills": [
+  {
+   "area": "su-NZC",
+   "kind": "lives",
+   "words": "the Chatham Islands",
+   "fact": "map1",
+   "why": "“being confined exclusively to Mangare”",
+   "why_fact": "map1w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the present bird is not found either on the main island or on its satellite, Pitt Island, being confined exclusively to Mangare",
+   "why": "the book says that, as far as it knew, the bird is missing from the main island and from Pitt Island; Mangare, its only home, is a single island of the same group",
+   "fact": "nd1"
+  },
+  {
+   "words": "about 450 miles eastward of New Zealand",
+   "why": "a distance and a direction: the book says where the Chatham Islands lie, not that the bird is found in New Zealand",
+   "fact": "nd2"
+  }
+ ]
+}

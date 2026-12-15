@@ -1,0 +1,766 @@
+{
+ "bird": "Luscinia svecica",
+ "slug": "bluethroat",
+ "name": "Bluethroat",
+ "sources": {
+  "wikipedia": "Bluethroat",
+  "wikidata": "Q26578"
+ },
+ "why": [
+  "The lead is the male’s throat, the mark the bird is named for: the article gives its blue, its black and brick-red bands and its red or white spot, and the 1899 book sorts the bird into forms by that spot.",
+  "The article is short (25 sentences), so the old book carries much of the page: the food, the nest and eggs, the song, and the records from Britain. Those records stand with Conservation, because Wikidata gives no status with a reference and no source in hand tells of a threat. The map is the book’s (five lands of Europe for the names it gives, and Norway, Sweden and Russia in Asia for its “Scandinavia” and “Siberia”), with Alaska and the Iberian Peninsula added for sentences of the article."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf151",
+  "alt": "An old black-and-white engraving of two small birds among leafy twigs. The nearer one perches on a thin branch and is seen from the side, with its tail raised, a thin pointed bill, a pale stripe above the eye and a dark band across the breast; the one behind it shows no such band.",
+  "credit": "From Saunders, 1899, p. 35, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blue throat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male bluethroat has a throat of vivid, glossy blue. Below the blue there is usually a narrow band of black, and below that a broad band of brick red.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Often the blue also has a spot at its centre, and the spot is either red or white.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book describes two forms, perhaps three. The first, of Arctic and sub-Arctic Europe and Asia, has a red spot; the second, which breeds south of the Baltic, has a white one.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the book’s third and rarer form the blue has no spot. Raised, its feathers show white at their bases, and so the book thinks it probably a development of the white-spotted form.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "However different the males look, recent studies of their genes found the forms to vary only a little, and confirm that all are one species.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Its size",
+       "stat": {
+        "id": "len",
+        "fig": "13–14",
+        "unit": "cm",
+        "as": "13–14 cm",
+        "on": [
+         "wp:lead/p2/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its size"
+       },
+       {
+        "label": "Wing of a grown male, Arctic form, in an 1899 book",
+        "stat": {
+         "id": "wing",
+         "number": "number2"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The upper side is plain brown, all but the tail. That is brown too, but its outer corners are black, and it has red patches at the sides of its base.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A strong white stripe runs above the eye.",
+      "on": [
+       "wp:lead/p2/s3",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female usually has only a blackish crescent, with very little blue, on a throat and breast that are otherwise cream. Older females can develop plumage more like a male’s.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The young, newly out of the nest, wear dark brown freckles and spots above and below. A few weeks on they moult, and in first-winter plumage males and females alike look like grown females.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it chooses wet birch woods or swamps full of bushes.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Czechia a cut-off population breeds high up in the north of the Carpathian Mountains. Another subspecies lives low down in the same area; height and way of life keep the two apart.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book lists its food: insects, mosquitoes above all, and their larvae, with earthworms and small seeds. Wikipedia too calls it an insect-eater.",
+      "on": [
+       "food1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "5–6 eggs",
+        "to": "5–6 eggs"
+       },
+       "whose": "From an 1899 book."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a tussock, or low down in a thick bush.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book says the nest is like the Redbreast’s and is placed in the side of a hummock among swampy thickets.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The same book has the eggs laid about the middle of June. They are pale olive, with minute rufous (reddish) spots.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour, voice and moult",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male’s song is varied, and he imitates a great deal.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "The call is the typical sound of a chat.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1899 book says the cock is often bold and easy to see, while the female skulks in the undergrowth and is very seldom seen.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the moult takes",
+        "stat": {
+         "id": "moult",
+         "fig": "40–45",
+         "unit": "days",
+         "as": "40–45 days",
+         "on": [
+          "wp:lead/p2/s6"
+         ]
+        }
+       }
+      ],
+      "note": "The birds moult from July, when breeding is done, and finish before they migrate."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-FXX",
+       "BEL",
+       "su-NLD",
+       "DEU",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "breeding in France, Belgium, Holland, Germany, Western Russia",
+       "to": "breeding in France, Belgium, Holland, Germany, Western Russia"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "range3",
+       "from": "breeds in the northern portions of Scandinavia",
+       "to": "breeds in the northern portions of Scandinavia"
+      },
+      "why": {
+       "id": "map5w",
+       "say": "the book has the red-spotted form breed in the northern portions of Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+       "on": [
+        "range3"
+       ]
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "range3",
+       "from": "Siberia as far as Kamchatka",
+       "to": "Siberia as far as Kamchatka"
+      },
+      "why": {
+       "id": "map6w",
+       "say": "the book has the red-spotted form breed in Siberia, as far as Kamchatka; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia",
+       "on": [
+        "range3"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "the elevated Pamir region",
+       "to": "the elevated Pamir region"
+      },
+      "why": "a high mountain region, and not the name of one area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "Arabia and North-eastern Africa",
+       "to": "Arabia and North-eastern Africa"
+      },
+      "why": "no area of the map’s set has either name, and the second is a part of a continent told by a direction"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "From Egypt westward",
+       "to": "South-western Europe"
+      },
+      "why": "a starting point with a direction (“from … westward”), and parts of two continents told by directions; no area of the map’s set has such a name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest2",
+       "from": "as far south and east as Armenia and Afghanistan",
+       "to": "as far south and east as Armenia and Afghanistan"
+      },
+      "why": "the two ends of the range (“as far … as”), not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest1",
+       "from": "Arctic and sub-Arctic Europe and Asia",
+       "to": "south of the Baltic"
+      },
+      "why": "belts of two continents told by their climate, and a direction from a sea; no area of the map’s set has such a name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range1",
+       "from": "recorded in England at irregular intervals",
+       "to": "recorded in England at irregular intervals",
+       "also": [
+        "habits1"
+       ]
+      },
+      "why": "records of birds on passage, made “at irregular intervals”, mostly in autumn and in two autumns in numbers: no word of the map’s legend stands for such records, and no land is marked for them. Norfolk, the county the book names, is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "range2",
+       "from": "Five are recorded from Scotland",
+       "to": "Not yet obtained in Ireland"
+      },
+      "why": "the book has five records in all from Scotland, and says it had not yet been obtained in Ireland"
+     },
+     {
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "migrating to China, India",
+       "to": "migrating to China, India"
+      },
+      "why": "the end of a journey (“migrating to”): the book names these lands as where the red-spotted form migrates to, and such words fill no land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each area is filled whole; of Russia the book names the north and the west, and its part in Europe is drawn. Holland is drawn as the Netherlands. For the book’s “Scandinavia”, of which it names the northern portions, Norway (its main part) and Sweden are filled, and for its “Siberia” Russia in Asia: both by rulings of the map’s owner. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range3",
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": [
+      "su-ESX",
+      "su-PRX"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "the Iberian Peninsula"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899; Alaska (the sentence names its west) and Spain and Portugal, for the Iberian Peninsula, are added for sentences of Wikipedia’s. Norway and Sweden are filled for the book’s “Scandinavia” and Russia in Asia for its “Siberia”. The book’s Pamir region, Arabia and North-eastern Africa fill nothing, and neither do China and India, which the book names as where the red-spotted form migrates to. Africa’s northern half, southern Asia, and the breeding lands in the rest of Europe and the Palearctic are left plain.",
+    "of": [
+     "map2",
+     "map4",
+     "nd2",
+     "nd3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "map5",
+     "map6"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a migrant that breeds in Europe, and also across the Palearctic. It has a foothold in the west of Alaska too.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its winter lands are the Iberian Peninsula, Africa’s northern half and southern Asia, the Indian subcontinent among other parts.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book has the red-spotted form breeding in the north of Scandinavia and Russia, in the high Pamir region and in Siberia as far as Kamchatka, and migrating to China, India, Arabia and North-eastern Africa.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and old records",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book says the Arctic form had been recorded in England since 1826, at irregular intervals: generally on the autumn migration, and sparingly in spring.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Five were on record from Scotland, the book goes on, and none had yet been obtained in Ireland.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Two groups of bluethroats that breed in the same area of Czechia go separate ways for the winter: the birds from high in the mountains fly to India, the low-level birds to Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "After the summer moult a male’s new feathers end in pale tips, and these hide the pattern on his throat.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Late in winter and early in spring the tips wear away, and the feathers’ brighter bases show. In spring and summer he is at his brightest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says the song, heard in the Arctic summer when there is no night, is described as rivalling the Nightingale’s in richness. It ends with a metallic sound.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758. He named it Motacilla svecica.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Swedish” is what svecica means; the word is Modern Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it is one of four species in the genus Luscinia. Thomas Forster, an English naturalist, introduced that genus in 1817.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "It belongs to the family of Old World flycatchers. The bluethroat and other small European flycatchers like it are often called chats.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "An 1899 book names two of its forms the Red-spotted Bluethroat and the White-spotted Bluethroat.",
+      "on": [
+       "range3",
+       "nest2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The IOC currently accepts eleven subspecies, but Shirihai only seven.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "two counts by authorities that the article does not explain; the lead keeps to the forms a reader can see, and the page is long"
+  },
+  {
+   "say": "Where and how they breed differs a good deal from one subspecies to the next.",
+   "on": [
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "the sentence says that they differ and not how; nothing a child could picture"
+  },
+  {
+   "say": "Linnaeus gave Alpine Europe as the type locality; in 1910 Ernst Hartert, a German ornithologist, narrowed it to Sweden and Lapland.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "“type locality” would need explaining, and the sources in hand do not explain it"
+  },
+  {
+   "say": "Females, and young birds, cannot at present be told to subspecies by their plumage, but for the females most like males; careful measuring picks out females of one small and one large subspecies.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "a note for those who ring birds, not for a child of ten"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements as ·75 by ·55 of an inch.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a measure in the book’s inches that may stand only in the book’s own words; left out for length"
+  },
+  {
+   "say": "An 1899 book says that in its habits the Bluethroat is more like the Redbreast than the Redstart.",
+   "on": [
+    "habits2"
+   ],
+   "why": "a comparison with two other birds that the page does not describe"
+  },
+  {
+   "say": "An 1899 book: the white-spotted form appears from Egypt westward, predominates in North-western Africa and South-western Europe, and breeds from France to Western Russia, and as far as Armenia and Afghanistan.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the map’s legend shows the book’s own words for the lands it fills, and “About this map” lists the rest; the third line of Range tells the red-spotted form’s lands, which the map cannot draw"
+  },
+  {
+   "say": "The 1899 book’s heading gives the scientific name as Cyanécula suécia.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a name of that time, as the heading prints it; Its names keeps the book’s names for two forms"
+  },
+  {
+   "say": "An 1899 book describes a grown male of the Arctic form in full: clove-brown above, bright bay at the base of the tail, the throat ultramarine blue with a large spot of red bay, and bands of black, white and bay below the blue.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s lines on the look say much the same in plainer words; the book’s white stripe above the eye is cited beside the article’s"
+  },
+  {
+   "say": "Wikidata gives its daily rhythm as diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number, and the word is no word for a child of ten"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Bluethroat”, the revision of 18 November 2026: nothing in it gives a weight. Wikidata, item Q26578, as it stood on 7 December 2026: no mass. Saunders, 1899, pp. 35–36: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Bluethroat”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q26578, as it stood on 7 December 2026: nothing on either. Saunders, 1899, pp. 35–36: records of visits to Britain, and nothing on either."
+  }
+ ],
+ "doubts": [
+  "The status: Wikidata’s item has the status “least concern” and names no source for it, so the page shows no status and says so in the status’s place. No sentence of the article speaks of a status; status_read is empty.",
+  "Conservation: no source in hand tells of a threat or of numbers rising or falling (a note says so). The part holds the 1899 book’s records from Britain and is titled “Conservation and old records”; they are records of visits, not of how the bird fares.",
+  "The size: the article’s sentence gives 13–14 cm as the bird’s size beside the robin’s. A second reader would not take the name “How long” for it, so the figure and its row of the ruler are named “Its size”. The 1899 book’s length of a male of the Arctic form, 5·3 inches (13.5 cm), lies inside the span and stands behind the “i”.",
+  "The wingspan: the article has none. Wikidata’s 22 cm (its source: the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 22 as well.",
+  "The clutch: only the 1899 book has one (5–6 eggs); it stands as the figure, in the book’s words.",
+  "The forms: the 1899 book counts two forms and perhaps three, by the spot on the throat; the article has eleven subspecies by one authority and seven by another, and says that studies of the genes confirm one species. The page tells the book’s forms as the book’s.",
+  "The map, Scandinavia and Siberia: the ruling of 7 Dec 2026 draws “Scandinavia” as Norway’s main part and Sweden, and “Siberia” as Russia in Asia. Both are filled for the book’s words, each with a ground in the page’s own words, and the line under the map names the two fills. No sentence of the article names Norway, Sweden or Russia as a place of the bird (Sweden stands only in the sentence on the type locality), so these fills rest on the book alone.",
+  "The map, Russia: the book’s “Western Russia” fills Russia in Europe; its “northern portions of Scandinavia and Russia”, beside a Siberia named apart, mean the same part. Russia in Asia is filled for the book’s “Siberia”.",
+  "The map, the winter lands of the book: “migrating to China, India” tells where a journey ends and fills no land; the words stand in “About this map”. The article has the bird winter in southern Asia, the Indian subcontinent among others: a part of a continent, and no land of the set by its name, so India is not filled for it either; the line under the map says that southern Asia is left plain.",
+  "The map, the Iberian Peninsula: the article’s winter sentence names it; Spain and Portugal are filled as their main parts, one place with two areas, as a name that holds two areas of the set. The second reader read it true.",
+  "The map, Alaska: the article’s foothold in western Alaska fills Alaska whole by the clause “part”, and the line under the map names the west. The book says only that the bird has crossed there. Russia in Asia, filled for the book’s “Siberia”, is the fill nearest to it.",
+  "The map, Europe: the article’s breeding sentence names Europe, and the set has the continent as an area. A fill of Europe for that sentence was tried in a build and refused: it would paint over the whole of the book’s fill of five lands of Europe, and the book’s fill stands. So Europe beyond those five lands is not filled for that sentence (Norway and Sweden are filled for the book’s “Scandinavia”, Spain and Portugal for the article’s winter sentence), and the line under the map says that the breeding lands in the rest of Europe are left plain.",
+  "The map, not filled from the article: Africa’s northern half and southern Asia. Each is a part of a continent named by the continent: no country or state is named outright, and the set’s regions called Northern Africa and Southern Asia are not what the sentence names. The answer of 7 Dec 2026 on a part that the set lacks speaks of lands such as Brazil and is not widened here to a continent filled whole; the line under the map says that both are left plain. Africa as a whole stands once more in the sentence on the Carpathian birds, as the winter home of the other subspecies: named beside the point of that sentence, and not filled. Czechia is named for a disjunct population, and Sweden and Lapland for the type locality, in passing: not filled.",
+  "The map, the British Islands: the book has the Arctic form in England at irregular intervals on migration, in two autumns in numbers, merely resting; five records from Scotland; none from Ireland. None is filled: no kind of the legend fits a bird of passage that comes at irregular intervals. The records are told under Conservation.",
+  "Food pictures: “insects” under the beetle (a stand-in) and “seeds” under the grain were read before. The build holds a picture named for a mosquito in amber; no reader has held it against the book’s “mosquitoes”, and the writer opens no picture but the book’s figure, so the mosquitoes are told in the line.",
+  "The egg colour: the book’s “rufous” stands with “reddish” in brackets after it.",
+  "The Palearctic is named and not explained: no source in hand explains it.",
+  "The card prints that the name svecica comes from the male’s colours matching the Swedish flag. No source in hand says so (the article says only that the word means “Swedish”), and a page shows nothing of the card but the nest.",
+  "Not used from Wikidata: the range map image (a file of someone else’s, and without a source of its own) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: the figure at the head of the book’s account (leaf 151, printed page 35), two birds, no lettering read on the cut and no maker named. The description says only what the cut shows and names neither bird’s sex.",
+  "Length: 60 statements and about 1,240 words on the face, above the guide’s aim. The part Range, with the map’s legend and the lines under the map, has 385 of them; the facts cut for length are among the candidates.",
+  "The fills that a row of the table of 7 Dec 2026 carries stand again, each with a ground line that names the ruling: Norway (main part) and Sweden for the book’s “Scandinavia”, Russia in Asia for its “Siberia”. The two small lines on the visitors to England (the flocks of 1883 and 1884; the young birds that stayed to rest) went out to keep the page at 60 statements or fewer."
+ ]
+}

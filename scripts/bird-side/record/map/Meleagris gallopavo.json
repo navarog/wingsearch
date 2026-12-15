@@ -1,0 +1,112 @@
+{
+ "bird": "Meleagris gallopavo",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Wild in western Texas, Colorado, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-CO",
+   "kind": "lives",
+   "words": "Wild in western Texas, Colorado, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NM",
+   "kind": "lives",
+   "words": "Wild in western Texas, Colorado, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Wild in western Texas, Colorado, New Mexico, Arizona",
+   "fact": "map1"
+  },
+  {
+   "area": "US-KS",
+   "kind": "lives",
+   "words": "become rare in Kansas and Missouri",
+   "fact": "map2"
+  },
+  {
+   "area": "US-MO",
+   "kind": "lives",
+   "words": "become rare in Kansas and Missouri",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "northwestern portions of Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "Ontario",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-MB",
+   "kind": "lives",
+   "words": "Southeastern Manitoba",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-QC",
+   "kind": "lives",
+   "words": "Southwestern Quebec",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ME",
+   "kind": "lives",
+   "words": "Maine",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "Florida peninsula",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OK",
+   "kind": "lives",
+   "words": "Oklahoma",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "and southward",
+   "why": "a direction; it names no land",
+   "fact": "nd1"
+  },
+  {
+   "words": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas … formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska",
+   "why": "the book gives the east of the United States as the bird’s range, under the words “Eastern U. S.”, and narrows it by limits (“from …”, “S. to …”, “W. to …”, “S. W. to …”). Where a source gives “Eastern U. S.” as a place of a bird, the main part of the United States is filled whole. This page does not fill it for these words, so its map shows less here than the book says. Ontario is named only as an end the range starts from; then comes a range the book calls former, and three states it says the bird was lately gone from",
+   "fact": "nd2"
+  },
+  {
+   "words": "still abundant in the Indian Territory",
+   "why": "a name of the book’s time; no area of the map’s set is called so",
+   "fact": "nd3"
+  },
+  {
+   "words": "The present northern limits of distribution include some portions of Pennsylvania, Ohio, Indiana, Illinois, probably southern Ontario, Michigan, Wisconsin, and Minnesota",
+   "why": "the book gives these as the northern limits of the range, some portions of each: they tell how far north the range reaches and are no places of their own; southern Ontario comes with a “probably”",
+   "fact": "nd4"
+  }
+ ]
+}

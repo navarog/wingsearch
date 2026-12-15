@@ -1,0 +1,811 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is known for its looks: strong red legs, blue-purple feathers and a striking red shield on the front of its head.",
+   "key_sha256": "0e486d5babe5b47d18da598fe482d83c7cc85832fb347e42595225d28b05c704",
+   "note": "The ground says it is 'renowned for […]'. The line says no more.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The shield is a signal of rank: the larger the shield, the higher a bird stands in its group.",
+   "key_sha256": "c9ed27bf1c54b959d5967b9ad42b8f30aa33eb8cd299fb124195fdb99584079f",
+   "note": "The grounds say 'larger shields indicate […]' and give a 'linear dominance […] carries 'the higher a bird stands in its group'.",
+   "rests_on": [
+    "wp:Territoriality_and_dominance/p1/s6",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "For Māori, red stood for power and nobility. With its red legs and beak, the bird was highly esteemed and kept as a chiefly pet.",
+   "key_sha256": "ee4c58bff1113880aa3a418bb481ae6faf78eba4d365f136e245bc1f46acb279",
+   "note": "The ground says red was 'associated […]', and the bird was […]'.",
+   "rests_on": [
+    "wp:New_Zealand/p2/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How tall it stands: about 51 cm",
+   "key_sha256": "8760a3e0ca9d1b9f1c43f978fa3644c2a3ce930e0ab685894b2956c185f99b41",
+   "note": "The ground says 'standing about 51 […]'. The name, the number, the unit and the hedge 'about' all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A long-legged bird in dark feathers: black above, purple on throat and breast, white under the tail. The large bill is bright red.",
+   "key_sha256": "71ce9d1cfdfe7533da71ff515e77d8f9ff12ade5476cc7ea4a012c63256d7c8c",
+   "note": "The grounds give 'long-legged', 'dark plumage, black […]', 'contrasting white undertail', 'throat and breast […]' and 'large, bright red bill'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1865 book adds that the iris of the eye is bright orange-red, and that the female is coloured like the male but somewhat smaller.",
+   "key_sha256": "46a465d80b73414f133e8f4716b322dba0306c2e07396295cf6805cd5cde0b8b",
+   "note": "Gould's Handbook of 1865 gives 'irides bright orange-red' and 'The sexes do not differ in colouring, but the female is somewhat smaller than the male'. The kind of source and the year are right.",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "You often find it in low, wet country such as marshes and swamps. In New Zealand it has also taken to pastures, farmland and road verges.",
+   "key_sha256": "8053222e3d385a8b39af5b87038c7c6539a3250ec8d7a0506f5f83c2822fe548",
+   "note": "The grounds say 'often found in […]', with the habitat 'expanded to include […]' through landscape changes in […]. They add 'In New Zealand ... pastures, crops ... road verges'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "road1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is often seen at roadsides where a wetland or a drainage ditch is near.",
+   "key_sha256": "c8ac1647d949ca1d06241d1534e47377b9864325d4f9a27db8cd0f99aef109c5",
+   "note": "The ground says 'often seen on […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Roadside_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Mostly it eats plants: leaves, shoots, stems and seeds of clover, rushes, sedges and grasses. It adds animals, mainly ones without a backbone.",
+   "key_sha256": "8ae136d93ccdd46d957c1a13cf0465977f3d8052e95c4bd3e8361f738c19f6ae",
+   "note": "The grounds say 'Primarily, they consume […]' and 'supplementing ... with animal matter […]'. The hedges are kept as 'mostly' and 'mainly'.",
+   "rests_on": [
+    "wp:Feeding_and_foraging/p1/s2",
+    "wp:Feeding_and_foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "prey1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It has been seen to take other birds’ eggs and young, from stilt eggs and ducklings to the cygnets of black swans.",
+   "key_sha256": "389e699a98433928bb378afe23f0f30f9e65a720d44fe2eef7dddd57f4ad323e",
+   "note": "The ground says 'have been observed […] ... pied stilt eggs ... pāteke and mallard ducklings ... black swan eggs […]'. 'Has been seen' keeps the sense of 'observed'.",
+   "rests_on": [
+    "wp:Feeding_and_foraging/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "book1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1865 book has it go out early in the morning and towards evening, to look for snails, insects, grain and other plant food.",
+   "key_sha256": "12741d9687ed2e551b2ac75ef8d5247aaac6ff892fc165e8171b934557750d94",
+   "note": "Gould's 1865 Handbook says 'Early in the morning, and on the approach of evening, it sallies forth over the land in search of food, which consists of snails, insects, grain, and various vegetable substances.' The line keeps this, and the book and year match the grounds.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "inc-typ",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs laid after steady sitting began: usually 23–27 days",
+   "key_sha256": "f11b491d88988f9b7f2ad214320b4c00d64eb8b23e3f059f28f02abcedddab44",
+   "note": "The source says 'typically lasting between […]'. The span, the unit and the hedge ('typically' as 'usually') all match.",
+   "rests_on": [
+    "wp:Parental_care/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "inc-early",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Earlier eggs may take […]",
+   "key_sha256": "28d6fc6a0d63726be4d61969a2b899948239945392ceffd9b2a7d06ef190aedc",
+   "note": "The source says 'earlier-laid eggs […]'. The line keeps both 'may' and 'up to'.",
+   "rests_on": [
+    "wp:Parental_care/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Several nests are built; males make ‘trial’ nests roughly a month ahead of laying. In the end one is picked for the eggs, or now and then two.",
+   "key_sha256": "a043854c78cb99e9dc70997bd91d18f700c0f84c8cff03bfc076295903be19b1",
+   "note": "The line matches 'build multiple nests', 'males being responsible […]' and 'one nest is […]'. 'Roughly' keeps 'about' and 'now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "New Zealand’s birds typically hide the nest deep inside a raupō clump.",
+   "key_sha256": "ce4d1042b6a80a5bc03431e9a327f004700c6f94009a1eed5cde7e9b90d11048",
+   "note": "The source says 'In New Zealand […]'. 'Deep inside' is a plain rewording of 'well hidden in […]', and 'typically' is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The breeding females of a group all lay in one nest and share the care, which is rare among birds. Each female’s eggs have their own colour and size.",
+   "key_sha256": "c37cad1f62e39a89fade3446a61f546e5a1486dd4aa24e41ddcb5206a3323054",
+   "note": "The line rests on 'These females lay […]' and 'Each female's eggs […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A chick feeds itself from around two days old, but adults bring much of its food until it is about two months old.",
+   "key_sha256": "ceb150f86929ce43db3bbd336f5e5ae2fcbc3b57fc92c7bf999ee214beeae099",
+   "note": "The source says chicks 'begin to […]'. The line keeps both 'around' and 'about'.",
+   "rests_on": [
+    "wp:Parental_care/p2/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "grp",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Birds in a group: usually 3–9 birds",
+   "key_sha256": "b1f6276d41d7e1046f20798bb41b9ad2f420bb21b926a1c746b1567a61e29616",
+   "note": "The source says groups 'typically consist […]'. The span matches, 'usually' keeps 'typically', and the figure is named as the size of a group.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "help1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It often breeds in a group, not a pair. Males and females alike help to defend the territory, to nest and to raise chicks.",
+   "key_sha256": "bb80e3d43344a1eea63296d71dc161b78e4e1878a1ce9ee0e9c9080ebd38435e",
+   "note": "The source says the birds 'often […]' and that groups include 'both males and […]'. 'Often' is kept.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "harrier1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "When a harrier or another predator threatens, they draw into a tight, alert group with harsh alarm calls; some may fly up at it.",
+   "key_sha256": "143084468a99ea14857508dc9c2e948787b5779dc81a31fd1e7c9a28f835ef7e",
+   "note": "The source says 'When threatened by […]'. 'Some' and 'may' are kept.",
+   "rests_on": [
+    "wp:Territoriality_and_dominance/p2/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "harrier1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The adults screech a warning, and the chicks scatter and hide among the plants.",
+   "key_sha256": "d12821459fdd3a977e5940d20f9265e1eea0227018b54ff2e7637a450e31f192",
+   "note": "\"adult swamphens screech […]\" carries the line. Leaving out the predator setting is an omission, not a fault.",
+   "rests_on": [
+    "wp:Territoriality_and_dominance/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "run1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its large feet carry it over swampy ground without sinking, and it is known as a swift runner.",
+   "key_sha256": "8abaca141ed6725ac3ce58863c090c84355d94d89f46fee288ab2e64991a7dd9",
+   "note": "\"large feet allow […]\" carry the line.",
+   "rests_on": [
+    "wp:Habitat/p1/s5",
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "run1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1865 book: it runs for the thickest cover when someone comes near, and flies only when hard pressed.",
+   "key_sha256": "d2bb9d18613f85b444523caabe95b819027dfc76e787ae8199c78d4f4670bc6f",
+   "note": "Gould 1865 (Handbook, p. 321) says it runs \"on the approach of an intruder, making for the thickest covert\" and flies \"only when hard-pressed\". The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Tasmania and the mainland of Australia are each filled whole, though the book gives the bird only “the greater part of the continent”. South Australia and New South Wales are filled as well, for the book’s specimens. Port Essington is not drawn.",
+   "key_sha256": "ff2d08fa0759bfbd2f572f91349570daeaea9bd2b829e113b991f354e0dc172d",
+   "note": "The map's own words list Tasmania and Australia (main part) as Lives, which T11 allows for a named part. South Australia and New South Wales are filled for \"examples procured in South Australia and New South Wales\", and Port Essington is listed as named in the book, not drawn. The line says nothing of the map that is not so.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It lives in Oceania: in Papua New Guinea, eastern Indonesia (the Moluccas, the Aru and Kai Islands), mainland Australia and New Zealand.",
+   "key_sha256": "c1d1cd4efebcc21ab5dcf8fa2dfcdcae246036d10ed27009a246430a16e88545",
+   "note": "\"found in Oceania […]\" and \"occurs in mainland Australia\" carry the line. The lands it leaves out are omissions.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nz-1000",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Thought to have come, years ago: about 1,000 years",
+   "key_sha256": "23d32b36497f791a4e37a047ca46c392180351a1d856f1d53cae1b4cf6c51cd1",
+   "note": "\"is thought to […]\": the hedges \"thought\" and \"about\" are kept, and the figure is the sentence's.",
+   "rests_on": [
+    "wp:In_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nz-500",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "By fossil evidence, years ago: about 500 years",
+   "key_sha256": "0acb4bbbfd0d89f17e932ddd741a5c1b19c32e8a86eb196603a284e54c8d9ca1",
+   "note": "\"fossil evidence indicates […]\": the figure and its hedge match. The name leaves out \"colonisation\" and New Zealand but claims nothing more.",
+   "rests_on": [
+    "wp:Taxonomy_and_phylogeny/p3/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "status",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q27074640, as it stood on 4 December 2026: it has no statement “IUCN conservation status”.",
+   "key_sha256": "993c951fde5d6e6042b34fae35985e129b3bf165de581c0412872365cacbd7a0",
+   "note": "Wikidata Q27074640 revision 2577730106 has no P141 statement. The article's box shows \"Least Concern (IUCN 2.3)\", but the line speaks only of Wikidata, which is correct."
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In Australia and New Zealand its numbers have grown, because people have made new lakes and ponds.",
+   "key_sha256": "814699b21cc3411b3cac0c58899877a5d63c2d0945ebd681c775d587d7de1290",
+   "note": "\"populations have expanded […] carries the line.",
+   "rests_on": [
+    "wp:Hunting_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "New Zealand protects it as a native gamebird: hunters need a licence, and may shoot it only in the duck shooting season.",
+   "key_sha256": "b1252d419d508c3447668f4e4990c5cf71d0beb5c85a969666e06ee013ed0b5f",
+   "note": "\"protected as native […]\" carries the line. \"Shoot\" for \"hunted\" is plainer wording.",
+   "rests_on": [
+    "wp:Hunting_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A dead swamphen once lay on L’Esperance Rock, which is tiny and all alone. The nearest settled swamphens were more than 200 km away. So these birds can fly far over the sea.",
+   "key_sha256": "b63dd98d74ce539e5968d6ddbdbd5fb8fe184035a93f1ac493c05a2736f270ec",
+   "note": "The grounds say \"a dead bird […]\" and \"This demonstrates the […].\" The line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Dispersal/p1/s2",
+    "wp:Dispersal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1865 book passes on what a Dr. Bennett told its writer of one tame bird: it always took its maize, or any vegetable, in its foot and held it so until all was eaten.",
+   "key_sha256": "c9526c2362e8abd19988d4e566a66450b5bad161c5d566d991e11075003db6dd",
+   "note": "Gould, 1865, p. 322 has \"Dr. Bennett … informs me that one he had seen domesticated\" and \"invariably seizes maize, or any vegetable it intends eating, in the palm of the foot, holding it in that manner until it be devoured\". \"Always\" fairly renders \"invariably\", and the kind of source and the year are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "East coast Māori believe their ancestors brought the bird to New Zealand on the vessel Horouta; west coast tribes tied to the Aotea say theirs brought it on the Aotea.",
+   "key_sha256": "480545896229dbf6fd3cc23f4e7ea92fe9db26aa4da229f31a848d3c57a9e7fe",
+   "note": "The east-coast belief about the Horouta and the claim of the west coast tribes […]\" that they \"introduced the swamphen … to the land […]\" are both carried. Leaving out the kiore and karaka is an allowed omission.",
+   "rests_on": [
+    "wp:In_New_Zealand/p1/s2",
+    "wp:In_New_Zealand/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Pūkeko is its common name in New Zealand; it is also called the Australasian swamphen.",
+   "key_sha256": "70b9166f15b7fde7cfaeb0325aedcf3a8fd0d1ac6f49fd7a194dc773f09bae7f",
+   "note": "The grounds say \"The Australasian swamphen … commonly known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Samoa calls it manuali'i: literally, “chiefly bird”.",
+   "key_sha256": "acc1b98d47d63f10b1a32edfd892564b3a0959d0b21f74c3144ab9955ac5e500",
+   "note": "The grounds say \"In Samoa, the […]\\\")\".",
+   "rests_on": [
+    "wp:Samoa/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1865 book calls it the Black-backed Porphyrio, and writes down an Aboriginal name for it: Ar-ra-weid-bit.",
+   "key_sha256": "f8978396d9577de4cfc880b3f6d6001af3b0c607cd1ea1e8074e92b8e16efc1f",
+   "note": "Gould, 1865, p. 321 has \"Black-backed Porphyrio\" and \"Ar-ra-weid-bit, Aborigines of Port Essington\". The book and year match the line.",
+   "rests_on": [
+    "H:s",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A Māori saying gives “pūkeko ears” to anyone who is stubborn.",
+   "key_sha256": "c7dce045076c330a6620438073b3455b31a8a092a0a7b97e245504f24f7236e4",
+   "note": "The grounds say \"a stubborn person […])\" in Māori proverbs. The line's \"anyone who is stubborn\" is a plain rewording.",
+   "rests_on": [
+    "wp:New_Zealand/p2/s6"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Australasian swamphen”, the revision of 22 November 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q27074640 (revision 2577730106): no mass among the statements read. Gould, 1865, vol. 2, pp. 321–322: none.",
+   "key_sha256": "da72f6e9712bdcdd117440b3bab6e790a852b21908dbf503a67d8fcb1e2d5bb4",
+   "note": "I found no weight in any sentence, list, caption or the box of the article. The Wikidata file lists no mass statement, and none of the Gould passages gives a weight."
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Australasian swamphen”, the revision of 22 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q27074640 (revision 2577730106): no wingspan among the statements read. Gould, 1865, vol. 2, pp. 321–322: none.",
+   "key_sha256": "4a12dc00e1d5dba420b90fe1fe38d28c0f960310342934f515adf2e9539df374",
+   "note": "The article gives only a height (\"about 51 cm tall\") and no wingspan in any part. The Wikidata file and the Gould passages have none either."
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Not shown: how many eggs make a clutch. Wikipedia’s article speaks of clutches that several females lay into together, and gives no number of eggs. Read for it: Wikipedia, “Australasian swamphen”, the revision of 22 November 2026: three sentences have the word “clutch” (two under Breeding, one under Parental care); none says how many eggs a clutch holds, and no list, table, caption or box gives a number. Gould, 1865, vol. 2, pp. 321–322: nothing on eggs. Wikidata, item Q27074640 (revision 2577730106): nothing on eggs among the statements read.",
+   "key_sha256": "dd6a57d23ab3c808a92318b2511f94d728755430e76b3f60a9c4e99bcf56cf93",
+   "note": "\"Clutch\" stands in three sentences: Breeding/p1/s2, Breeding/p2/s2 and Parental_care/p1/s5. None of them, and no list, caption or the box, gives a number of eggs. The Gould passages say nothing of eggs and the Wikidata file has no litter size, so the line's account is correct."
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1865 book’s.",
+   "key_sha256": "bfad822e795874465422445fa2fbda37ffbd14d70b44e7de9a8b153da9cc4ece",
+   "note": "Gould 1865 gives the food as \"snails, insects, grain\", so both words are the book's. The beetle picture is judged a stand-in for \"insects\", which is what the line says.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days until an egg hatches; a study of 1980 found an average of around 25.",
+   "key_sha256": "b2a335f4d75c212ac5f2dd760d38fa33acd0d1d5b16208337692d82a650352fd",
+   "note": "The article says \"A 1980 study […]\". The line keeps the year, the figure and the hedge \"around\".",
+   "rests_on": [
+    "wp:Parental_care/p1/s2",
+    "wp:Parental_care/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Port Essington”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d1d4d6edfffd518edc1ad88a7ed9c0deabad3e2317f3b0fc7f18951cfbd2986e",
+   "note": "\"Port Essington\" is named only as a place where specimens came from. It is not the name of any area in the map's set, so leaving it undrawn is consistent with T7 and T10.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “the banks of the Derwent above Bridgewater”, and the map does not draw it: banks of a water in Tasmania, not a land of their own; no area of the map’s set has either name.",
+   "key_sha256": "b9be4ddda724c19c383595bd1217e85fce2e921dd81da7739ab164011809ebbd",
+   "note": "\"on the banks of the Derwent above Bridgewater\" is a river bank inside Tasmania. Neither \"Derwent\" nor \"Bridgewater\" is the name of an area in the set, and Tasmania is filled for other words of the book.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “the lagoons between Kangaroo Point and Clarence Plains”, and the map does not draw it: lagoons between two places in Tasmania; no area of the map’s set has either name.",
+   "key_sha256": "b217c70862102d9c3303b460255d2c28c8fc3d430e6462c50992f71b1be9eaa8",
+   "note": "\"the lagoons between Kangaroo Point and Clarence Plains\" are lagoons between two places in Tasmania, as the line says. Neither name is an area of the set.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “on the Tamar for ten miles below Launceston”, and the map does not draw it: a stretch of ten miles inside Tasmania, not a land of its own.",
+   "key_sha256": "0db8d404c4c4bcbdf573153ef7e5edf26afcd1a109cfa02d1bde7f1d430b6003",
+   "note": "\"on the Tamar for ten miles below Launceston\" is a stretch of river inside Tasmania, not a land of its own, so it is rightly not drawn.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Tasmania and the mainland of Australia are filled from a book of 1865, South Australia and New South Wales also for its specimens; the other lands for sentences of Wikipedia’s. The mainland is filled whole, though the book gives the bird only the greater part of it. Of Indonesia only the Moluccas are filled; the Aru and Kai Islands have no fill of their own. Samoa, named below only for a name of the bird, is not filled; nor is L’Esperance Rock, where one dead bird was found.",
+   "key_sha256": "99e4a467a24584de26efee2c0437479135e910fe13f6d9d51fe8f965c8ab610d",
+   "note": "The book fills Tasmania and \"the greater part of the continent\", and SA and NSW from \"examples procured\". The other lands come from Wikipedia sentences, the whole-land fill follows T4 and T5, and Maluku and Maluku Utara are filled with no separate Aru or Kai fill. Samoa (a name only) and L'Esperance Rock (one dead bird) are rightly unfilled. The line does not mention the Kermadecs, but it makes no claim to cover every land, so I did not count that as a fault.",
+   "rests_on": [
+    "habitat1",
+    "voice1",
+    "habitat1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Samoa/p1/s1",
+    "wp:Dispersal/p1/s2",
+    "wp:Dispersal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "When the bird reached New Zealand: two sentences of the article, which do not agree.",
+   "key_sha256": "3a101f8915f973d0ee533efe0fc485ea420fe786ad0e77c22b80262df40e39be",
+   "note": "One sentence says \"self-introduced from […]\". The other says \"fossil evidence indicates […]\". These are two sentences that disagree, as the line says.",
+   "rests_on": [
+    "wp:In_New_Zealand/p1/s1",
+    "wp:Taxonomy_and_phylogeny/p3/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “universally distributed over Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9867162182944ddef984912dc9be8d0fb006c882a401b3999ee5f9295b4ec8e9",
+   "note": "\"universally distributed over Tasmania\" names the area and says the bird is found there, which carries a fill under \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the greater part of the continent of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "76b6ecafa14f36e919584b65685d9a77abfc19fdc4282c9d05b03aa1ae3420f7",
+   "note": "\"the greater part of the continent of Australia\" names the mainland as a place of the bird. The page's rule and T4 allow a whole fill where the book means only a part, and Tasmania is named separately (T12). Here the book's words cover only \"the greater part\" of the mainland.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “examples procured in South Australia and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "421df4877d4366d3958a231332e233d1addf8fd4290f19364429ff051784c8e6",
+   "note": "Gould's 'examples procured in South Australia' says specimens were taken there, so the bird is found there, which carries 'Lives'. It is a named area, not a limit or a straggler, and filling it whole follows T4.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “examples procured in South Australia and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51ab3ecfceb1f04584a2f3ffef13a3811a21ceeb87c915cd2e67fdef4b1900e4",
+   "note": "Gould's 'examples procured in ... New South Wales' says specimens were taken there, so the bird is found there, which carries 'Lives'. Filling it whole follows T4.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the areas “North Island (New Zealand)” and “South Island (New Zealand)” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand's main islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4430167ae704dffdc2a6fc35d9ac02cb29dd325445b90bef528533671a8005c8",
+   "note": "'It is also […]' names the North and South Islands as places of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chatham”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3970cb23475a58466795b8f81ad6a8a57e40b52b668cfaddf15bce0da74ef66c",
+   "note": "'found ... in the Chatham […]' names the Chatham Islands as a place of the bird. Under T5 and T11 the named part is filled alone.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Papua New Guinea” is filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d7215e554374698c4b6fad07bda15a2f46440d25fbb75db741e66ad80540f26a",
+   "note": "'occurs ... in Papua New Guinea' names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the areas “Maluku” and “Maluku Utara” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Moluccas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "44fc3158962bd84e25ab177a34a03af68c4a5b895754f485f620647759245c56",
+   "note": "'occurs in ... the Moluccas' names the land, which holds both Maluku and Maluku Utara. By the 6 Dec 2026 ruling a name that holds two areas fills both.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "74023ef63e45ab4ba4ae5dfe3fd58d6bc31de9034596bcf405dd55df9fd2c578",
+   "note": "The sentence speaks of a status: the Palau subspecies 'has been considered endangered'. That is enough for this kind of line, and the page states none from it.",
+   "rests_on": [
+    "wp:Hunting_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The red shield",
+   "key_sha256": "cee1f0daaa8577597d0378b3a74615f7b8c32a126dd864ff27a667bba17d6245",
+   "note": "The section speaks of the 'striking red frontal […] of the shield as a signal […]. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Territoriality_and_dominance/p1/s6",
+    "wp:lead/p3/s3",
+    "wp:New_Zealand/p2/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "de43e83e45e98656a0422a0200f1df32a2bb0bd21fa36d4932ac9b1d2e3811f9",
+   "note": "Under the title stand the size ('standing about 51 […]', hedge kept) and the plumage and bill. Gould 1865 gives 'irides bright orange-red' and 'female is somewhat smaller'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Porphyrio melanotus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

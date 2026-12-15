@@ -1,0 +1,992 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gavia immer",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "This loon fishes like an expert: it dives after its prey and catches it under water.",
+   "key_sha256": "9b51ad582a9d0e6572e9070951b6cf4f71120cfdb3394102036e8eca3624f7d2",
+   "note": "\"an expert fisher […]\" carries the line; leaving out the depth is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "dive-usual",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A normal dive: 4–10 m",
+   "key_sha256": "70d9cc278b1a372986a784feceb8532f193a1bea856941d8a167c62c176fcf51",
+   "note": "\"It normally dives […]\": the figure, unit and span match, and \"normal\" keeps the hedge \"normally\".",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "dive-60",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Dives as deep as […]",
+   "key_sha256": "408f305e43e85556f039b02a49320b42f78434f03c59134f4b1587bb3999e2c5",
+   "note": "\"diving as deep […]\" matches the name and figure. The other sentence's 70 m is a separate item and not this ground.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "dive-deep",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Dives on record: up to 70 m",
+   "key_sha256": "cf36e5b9dc691a6462914f52d5364c7a79aa4ea4334d3e8905e272ef9c5f1a85",
+   "note": "\"has been recorded […]\": \"on record\" and \"up to\" are both kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Most flying birds have hollow, air-filled bones that keep them light. A number of the loon’s bones are solid, which adds weight and helps it dive.",
+   "key_sha256": "c2c258d87f48f6dd23ea983d667ae0afbecce9ae14e917eae259eb2f36016ac6",
+   "note": "\"a number of […]\" carries both sentences, and \"most\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A dive lasts 42 seconds on average. The longest time under water is about one minute.",
+   "key_sha256": "1dddb75dd70f8f5f04171faf04b1ae74bae17cbc468c74e9e84b546c39176984",
+   "note": "\"The average diving […]\": the figures and the hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: 66–91 cm",
+   "key_sha256": "e717f807aef388c7c235769a7fd22f992ecda03fb2fea9a2f3a92e926831bfdb",
+   "note": "\"can range from […] ... in length\" for the adult. The figure is the length, as named.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "span",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wings spread: 127–147 cm",
+   "key_sha256": "3cf9b738eb0733e91b18d499d0a91723cc7d6604f54cc22018b51c326b136023",
+   "note": "\"a 127 to […] ... wingspan\": the figure is the wingspan, not the wing, so the name fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How heavy: 2.2–7.6 kg",
+   "key_sha256": "625da61e90331e1e887a166ed7e9af574ab6d46d698ccf48c1cdb03d0216884c",
+   "note": "\"Its weight can […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A breeding adult’s head and neck are black, with a sheen of green, purple or blue; the eyes are red. The upper side is blackish with small white spots, the underside pure white but for some black under the tail.",
+   "key_sha256": "8f21fcefe58783dbd997102a538ea4f5630c7f4c61bc5cfd388edaa4075ac760",
+   "note": "The line rests on \"black head and […]\", \"red eyes\", \"upperparts are blackish ... small white spots\" and \"underparts are pure […]\". \"Under the tail\" is a plain gloss of undertail coverts and vent. The eyes sentence does not itself name breeding adults, but it stands in that description.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "fish",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Fish in its diet: about 80%",
+   "key_sha256": "2cb263754386747683386887eb47d985b6831e2b05a6a9072faad356177a7e5e",
+   "note": "The ground says 'about 80% of […]', and the line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It hunts fish up to 26 cm long. In fresh water these are mainly bass, perch, pike, sunfish and trout.",
+   "key_sha256": "d57df1b93a8aea242de93fdf1cf7d2dfb474a235d3ffb3fd42424d0c608ebfec",
+   "note": "'Up to 26 cm' matches 'fish of up […]'. The freshwater list matches 'freshwater diet primarily […]', and 'mainly' keeps the sense of 'primarily'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In a book of 1840–44, Audubon says the loon usually swallows its food under water; when it brings up a shell-fish or “a crustaceous animal”, it munches that for a while before swallowing it.",
+   "key_sha256": "ae9d67a609f88dd238b1cbd48980ed4faa81c78671648c66b1f52ebb550c5e56",
+   "note": "This follows 'usually swallows its food under the water, unless when it happens to bring up a shell-fish or a crustaceous animal, which it munches for awhile'. The source is Audubon's Birds of America, vol. 7, 1840–44.",
+   "rests_on": [
+    "food11"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The eggs are olive-brown with dark brown spots, about 88 mm long and 55 mm wide. Both parents sit on them, for about 28 days.",
+   "key_sha256": "3b95c0dc3abfc92077c4dac8a2630ad42c760d9906ca9bd000f4b85023b586e6",
+   "note": "The ground gives 'olive-brown oval […]', 'about 88 mm long and 55 mm wide', and incubation 'jointly by male […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Both parents build the nest: a mound of dead marsh grass and other plants, about 56 cm wide, on a lake’s plant-grown shore.",
+   "key_sha256": "6adcb7e6447070a315a41c66f8ba086a09b95df6656b7104eec5f9a6ee440e3c",
+   "note": "The ground says 'both sexes contribute […]'. It also says 'about 56 cm wide', 'dead marsh grasses […]'. Leaving out the lake size is only an omission.",
+   "rests_on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In a book of 1840–44, Audubon calls the nest bulky; in Maine, he says, some loons place it on hillocks of weeds and mud made by the musk-rat.",
+   "key_sha256": "1765e5a2e80e4eba5ede6e7d7b6a2bc765be022a3fb83c8d680bd9e4143d4ba9",
+   "note": "Audubon, 1840–44, p. 284 says the nest 'is bulky'. He also says 'Some of those which breed in the State of Maine, place it on the hillocks of weeds and mud prepared by the musk-rat'.",
+   "rests_on": [
+    "nest9",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Within hours of hatching, chicks start leaving the nest with their parents. They swim close by and sometimes ride on a parent’s back.",
+   "key_sha256": "ac4b32eb43240e393093cd84980d23f3ff30c8e256ca89aadb6d9d16794d46d5",
+   "note": "This follows 'Within hours of […]', and keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On land the loon is clumsy, because its legs sit far back on the body; the strong muscles of its pelvis are made for swimming, not for walking. It slides on its belly and pushes itself along with its legs.",
+   "key_sha256": "08d361304168399ac65a1e195f85c9a5abcbeb13fb96eb55ec8d671cbfbc833c",
+   "note": "The ground says the loon is 'ungainly on […]'. It gives the cause as 'legs being positioned […]' and 'pelvic muscles are […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In a book of 1840–44, Audubon tells of a female that left her eggs and made for the water “in a scrambling and sliding manner, pushing herself along the ground”.",
+   "key_sha256": "3bcc8a02b4f0c3ca22a9782de0ac59bcf5de438a7b5a40e39611f74ba518ecd8",
+   "note": "Audubon, 1840–44, p. 285 says the sitting female 'makes at once for the water, in a scrambling and sliding manner, pushing herself along the ground'. The quote is word for word.",
+   "rests_on": [
+    "nest12"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its most common calls are the hoot, the tremolo, the wail and the yodel, each with a message of its own. The short, wavering tremolo often signals alarm or distress.",
+   "key_sha256": "d4d20edf7e4104ebba793b1a06ca68bf3b79bbaacd1f2afc01ea7d3c2fdd8210",
+   "note": "The four most common calls and 'Each of these […]' match the ground. 'Short, wavering' and 'often uses this […]' match too, and the line keeps 'often'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p2/s1",
+    "wp:Vocalizations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The wail is long, with as many as three notes; people often liken it to a wolf’s howl. With it a loon tells others where it is.",
+   "key_sha256": "aea457de043330de57281588441c24702cf02fb384a158381a7a97436b20226a",
+   "note": "Grounds: \"a long call […]\" and \"to communicate its […]\". The line's \"as many as three\" keeps \"up to\", and \"often\" is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p4/s1",
+    "wp:Vocalizations/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "voice3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The wail is loud.",
+   "key_sha256": "144cb8174f6a1890d589a1f7c8d450768f5dde66d336b0bd62b0749a95500f61",
+   "note": "The sentence after the wail sentence reads \"It is a […]…\". Its \"It\" is the wail just named, so the wail is loud.",
+   "rests_on": [
+    "wp:Vocalizations/p4/s1",
+    "wp:Vocalizations/p4/s4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The United States (main part) is drawn as a winter land; the book also has the loon breeding in parts of it, “from Maryland to Maine”, and of these only Maine is marked. Europe is filled whole. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "01bbee327c6a27766afcc31cad1bd63f08469786a9fbb9e9de5a627a518f41fe",
+   "note": "The map lists United States (main part) under Winters and Maine under Breeds. The book has \"from Maryland to Maine\", and that phrase stands under \"Named in the book, not drawn\". Europe is filled as one area (T13, under T6). The list of what the book names and the map does not draw is shown.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "habitat3",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Most loons spend the breeding season on lakes and on other waterways: in Iceland, in the south of Greenland, in Canada, and in the north of the United States, Alaska included. Svalbard has small numbers of breeding loons.",
+   "key_sha256": "88c1d1258ad5eb9d03dba15b2ecb2a836222176670f462ea06d332561d81b5b4",
+   "note": "Grounds: \"most common loons […]\", with \"(including Alaska)\". Also \"Small numbers breed […]\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A lake must be big enough for taking off, and must hold plenty of small fish.",
+   "key_sha256": "0f2cacfdf3198ed5776f27d113f9f5629beaf39ebd4bee32ba43a595b9400cca",
+   "note": "Grounds: \"large enough for […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In winter loons are found on both of North America’s coasts, south to Mexico, and on Europe’s Atlantic coast.",
+   "key_sha256": "8d5be4703b9111b136043820e887e163b666923f0794f248391e19e10ca1d845",
+   "note": "Grounds: \"winter on both […]\". The line only leaves out the northern limits.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Least concern, a rating it has held since 1998.",
+   "key_sha256": "0c237b6b51819cacb7f64703374ecdcce37d5d0004b5e269b441ad3b66e0a9c8",
+   "note": "Grounds: \"Since 1998, the […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its population: 612,000–640,000 birds",
+   "key_sha256": "4bba5230f8c4b970cced604f74d53a617373502977116c88d5c49303ef75b0da",
+   "note": "Grounds: \"a large population […]\". The number and span match, and \"individuals\" are birds.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Acid rain and pollution harm the loon. So do mercury from industrial waste and lead from fishing sinkers, above all sinkers about as big as the grit stones loons swallow.",
+   "key_sha256": "46430bac5a5a9028b58be61439624e97c0734df36168e78da44950b22d40a771",
+   "note": "Grounds: \"adversely affected by […]\".",
+   "rests_on": [
+    "wp:Breeding_range_decline/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "con3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On some lakes people have set out floating platforms for loons to nest on, to lessen the harm of changing water levels.",
+   "key_sha256": "51e4c8b9ca7f187b5b9be28ca2c10482b03b2c9f9aa407ed9fe6ec8c9e31fd00",
+   "note": "Grounds: \"artificial floating nesting […]\". The line leaves out \"due to dams\", which is allowed.",
+   "rests_on": [
+    "wp:Breeding_range_decline/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "“Call-up-a-storm” is an old New England name for the loon: its noisy cries were supposed to foretell stormy weather.",
+   "key_sha256": "ba9b56135a85f9010b04f418bb2129ceeb1f43dc86a45559b6425206d67f0744",
+   "note": "The grounds say \"An old colloquial […].\" \"Were supposed to\" keeps the hedge of \"supposedly\".",
+   "rests_on": [
+    "wp:Folklore/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In a book of 1840–44, Audubon calls it an absurd notion that the bird’s plaintive cries are a sure sign of violent storms.",
+   "key_sha256": "14d9e8cffcae08fd929bc01ca54c95b32c0ac20447b611c8dfb94bcec4cd6c46",
+   "note": "Audubon, The Birds of America vol. 7, 1840–44, p. 283, writes \"There is an absurd notion ... that its plaintive cries are a sure indication of violent storms.\" The kind of source and its years are right.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The loon is on Canada’s one-dollar coin, which is known as the “loonie”.",
+   "key_sha256": "f51340011160775ee0e6475b7653b878b595ccc416b09eccc1ff8ba82777b4ec",
+   "note": "The grounds say \"appears on Canadian […]\". The line leaves out the $20 bills, which is allowed.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "By one estimate, a pair of loons with two chicks eats 423 kilograms of fish in the five months and a half it spends on its breeding territory.",
+   "key_sha256": "adca7def3e4de0fbea834ee41727ee81cae740058692d961b86378f68d4a1387",
+   "note": "The grounds say \"have been estimated […].\" \"By one estimate\" keeps the hedge, and the figure and span match.",
+   "rests_on": [
+    "wp:Breeding/p5/s13"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Eurasia the bird’s other name is the great northern diver.",
+   "key_sha256": "62a81fd2c4b153a9753937d13c95860f486f4ce35cd63111fa9cdbbdbff971df",
+   "note": "The grounds say \"also known as […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “Great Northern Diver or Loon”; Loon, Audubon says there, is what the bird is generally called in the United States.",
+   "key_sha256": "720bdef4ab7467e302a2f8d4b64bef3d0a7aed702282046b096d8c38a611dc17",
+   "note": "The heading is \"GREAT NORTHERN DIVER OR LOON\", and the book says \"The Loon, as this interesting species of Diver is generally called in the United States\" (Audubon, 1840–44, p. 282).",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "“Diver”, the European name, is for the way it dives to catch fish. “Loon”, the North American name, may come from lómr, an Old Norse word that refers to the bird’s call.",
+   "key_sha256": "8bd9ec19db2db8769b559a3c15a78ae6656b5c362944b6d2cd2b0d2b1bc8a997",
+   "note": "The grounds say \"diver\" \"comes from […]\". They say \"loon\" \"may be derived […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The two greatest depths come from two different sentences of the article.",
+   "key_sha256": "fff0b8e585efa59fcfb1e7f1db02e44ebb61be5e3d126cbc9216e44bfd649639",
+   "note": "The 60 m comes from \"diving as deep […]\". The 70 m comes from \"recorded to dive […]\". These are two different sentences, as the line says.",
+   "rests_on": [
+    "wp:Feeding/p2/s5",
+    "wp:Behaviour/p1/s1",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “from Maryland to Maine”, and the map does not draw it: a limit (“from … to”): the two ends of where the book has it breeding in the United States.",
+   "key_sha256": "7a3462667c8b8d55c5e66de4c3b7ccae3045dcc657fbec57653cd283a218a26f",
+   "note": "\"breeds in various parts of the United States, from Maryland to Maine\": \"from Maryland to Maine\" is a limit of the breeding range, and such words are not drawn. Leaving them out goes against no ruling (T1); the United States main part is filled on its own (T12).",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “along the whole of our Atlantic coast, from Maine to the extremity of Florida, and from thence to the mouths of the Mississippi, and the shores of Texas, about Galveston Island”, and the map does not draw it: a coast, traced by its ends (“from … to”, “from thence to”); the shores of Texas, the last of them, are named for one district.",
+   "key_sha256": "bab1ca677fe81d939af709bc09e00f5985483454bda3d5a90752e6d7613b8074",
+   "note": "The words trace a coast by its ends (\"from Maine to the extremity of Florida, and from thence to the mouths of the Mississippi\"). The shores of Texas are given only \"about Galveston Island\", a single district. The line says this rightly, and not drawing the words goes against no ruling (T1).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “In the Fur Countries it is plentiful”, and the map does not draw it: a name for a region; no area of the map’s set has that name.",
+   "key_sha256": "b37cec4727269fb08db16c18c837378725b624321f492ad10491d533d4db542a",
+   "note": "The book says 'In the Fur Countries it is plentiful'. 'Fur Countries' is a region's name and is not an area of the map's set, so it is rightly not drawn, and the line says only that.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “the northern parts of Asia”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "72dc59863c9546c80cb5dcd7bf69834c809103ef0aa1006a011c1c97c92cbc40",
+   "note": "'The northern parts of Asia' is a part of a continent given by a direction. Such words are not filled (T10), and the line describes them correctly.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44: the United States, Maine and Europe; the rest for sentences of Wikipedia’s. Europe is painted whole, though the second line below names only its Atlantic coast; Greenland whole for its south. Of Mexico only Baja California and Sonora are filled; Sinaloa, of which the same sentence names the north, is not. The north of the United States, where the first line below has loons in the breeding season, keeps the winter colour but for Maine and Alaska. Not filled: the book’s “Fur Countries” and “northern parts of Asia”, a region’s name and a direction; the map marks no such place.",
+   "key_sha256": "979b753042a4cea56e9012f98571e5be075943a3d84506c627b07d73830c950a",
+   "note": "The line matches the map: the book fills United States (main part), Maine and Europe, and Wikipedia's sentences fill the rest. Europe is whole, Greenland whole for its south, Baja California and Sonora filled but not Sinaloa (allowed by T11), and Maine and Alaska break the winter colour. Its 'Not filled' list leaves out some unfilled book words, which is an omission and not a fault.",
+   "rests_on": [
+    "range1",
+    "habitat3",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:Status_and_conservation/p1/s9",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p1/s13",
+    "wp:Distribution_and_habitat/p2/s4",
+    "range7",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter, on all the water-courses of the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e62338216562f930e831ac18dfd343f97e3a6c7f90494bf667ea2b85924a289",
+   "note": "The book says 'in winter, on all the water-courses of the United States', which names the land with a winter presence. Only the main part is filled, under Winters (T12), and the book's words cover that part.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “those which breed in the State of Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "61f53bebb416a0a0631d3cd9f6d57cf5e987131048052c3dd36d48c5e94be108",
+   "note": "'those which breed in the State of Maine' names Maine as a place where the bird nests, so 'Breeds' is right.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “It is found equally in Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1f93bd2a61f327da8b262edce3a040f74b10235c0f5e0a727067ed6ea70e851a",
+   "note": "'It is found equally in Europe' names Europe as a place where the bird is found. Filling it whole under 'Lives' follows the rule and T4.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a14250e15cff7d084acc37373271164e008346720dbb52e0ca7a294ebb218a6",
+   "note": "'During the breeding […]' carries a breeding fill for Canada, with no hedge on the land.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "696f2a7baceff069ad58e9d5ec6fb43b6b133228b6a3bf2ccd8d779e5c6ef5e7",
+   "note": "'the largest breeding […]' says the bird breeds in Alaska. Alaska is its own area (T14).",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s9"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Greenland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b7ed5503d209cabccc8a65e06b831a823c0076c54988194e930026a4e37e923b",
+   "note": "'southern parts of […] the breeding season names a part of the land. Filling it whole is what T11 allows. 'most' qualifies the share of loons, not the land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Iceland”, “Svalbard” and “Jan Mayen” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland, in Svalbard, in Jan Mayen”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b02bfe864c3285e03f01a6bacd92ff8614606a24bdad727fd1ffa7d8d8290449",
+   "note": "The sentence places breeding-season loons 'in Iceland, in […]'. Each is its own area of the set (T15, T16), and no hedge is put on these lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Winters”, for these words of Wikipedia’s: “United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b8ca51e6affad407ddefd31b23f0e5664f67a5035e573204f0999a052139ffa4",
+   "note": "\"In winter, 3,500 […]\" names the land plainly as a wintering place, with no hedge. Filling it whole under \"Winters\" fits T4 and T5.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s13"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "On the map the areas “Baja California” and “Sonora” are filled and listed under “Winters”, for these words of Wikipedia’s: “Baja California, Sonora […]”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "672e7c177a7cca0938cb166327c028707485c4fc1791a06cd7a3f43bda44b28b",
+   "note": "\"as far south […]\" gives these lands as the southern limit of the winter coasts. Limits of a range are not drawn, and the line itself calls the land \"an end of the bird's range\", so it is unclear whether the sentence carries a winter fill for them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e6372c10fee5352554abac37358f04d664411da7402439205cc87399e48921d6",
+   "note": "The sentence states only \"least concern on […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The deep dive",
+   "key_sha256": "7f995ab56cbcf6f4c42174ac9eeb23701526ef567c3387417a843c2326b91841",
+   "note": "Everything under the title is about diving: \"catching its prey […]\", the dive depths, the solid bones that help \"in diving\" and the diving times. \"The deep dive\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Feeding/p2/s5",
+    "wp:Behaviour/p1/s1",
+    "wp:Feeding/p2/s5",
+    "wp:Description/p3/s7",
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f79f55882290abe57338d98f9e4dcdfbb6fb5a179908a8ac64a0ee359afd696a",
+   "note": "\"66 to 91 cm ... in length\": the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f507dd559031b2200c1452b0f0ec17689f5672dabde8627c1e979dccf9ea7429",
+   "note": "\"127 to 147 cm ... wingspan\": the figure is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fddc55eb6c147bd0db06464a002914df67f9b3182994a762fd430cb836cc408f",
+   "note": "What stands under the title is the length, the wingspan, the weight (\"2.2 to 7.6 kg\") and the breeding plumage and eyes, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "375f5662a5157e7e40ebefde0a9c57f08484ad27c636dd351b893d866900cf8a",
+   "note": "\"A clutch consists […])\" eggs: the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A book of 1840–44 found:",
+   "key_sha256": "b45913da30b7fdeaf5dabbfc83e9c49727f5c8991ec48ffd50b5d44d125a2379",
+   "note": "The ground is Audubon's The Birds of America, vol. 7, 1840–44: \"I have found more containing three than two eggs\". It is a book, the years are right, and \"found\" matches.",
+   "rests_on": [
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "98d6b238c1230a7cb0ab36df848bbe58e444a71827562bfaba8a1dbcd195723b",
+   "note": "The title stands over lines on how the loon moves on land (belly-sliding, legs set far back, Audubon's 'scrambling and sliding' female), which is behaviour, and over its calls (hoot, tremolo, wail, yodel), which is voice. It claims nothing more than these grounds say.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4",
+    "nest12",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p2/s1",
+    "wp:Vocalizations/p2/s2",
+    "wp:Vocalizations/p4/s1",
+    "wp:Vocalizations/p4/s2",
+    "wp:Vocalizations/p4/s1",
+    "wp:Vocalizations/p4/s4"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e49ccab5fc7034aa78cca8158d0094a040bd9aed27da94fe05000d1609e81bd2",
+   "note": "The title stands over where the loon breeds and winters (Canada, Alaska, Greenland, Iceland, Svalbard, the United Kingdom, Mexico's coasts, Audubon's places) and over what its lakes must be like. 'Where it lives' claims no more than these range and habitat lines carry.",
+   "rests_on": [
+    "range8",
+    "habitat3",
+    "wp:lead/p1/s6",
+    "wp:Status_and_conservation/p1/s9",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Status_and_conservation/p1/s13",
+    "wp:Distribution_and_habitat/p2/s4",
+    "range4",
+    "habitat1",
+    "range7",
+    "range8",
+    "range1",
+    "range4",
+    "habitat3",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "which",
+   "kind": "say",
+   "round": "15002",
+   "verdict": "true",
+   "line": "The United States (main part) is drawn as a winter land; the book also has the loon breeding in parts of it, “from Maryland to Maine”, and of these only Maine is marked. Europe is filled whole. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "76e5eaeeb1fd9f912359597860128c2a4a830e33a86a2fb4355a8095d25a2c0a",
+   "note": "The legend fills 'United States (main part)' under Winters for 'in winter, on all the water-courses of the United States', and Europe whole under Lives for 'It is found equally in Europe'. Of 'from Maryland to Maine' only Maine is filled (Breeds), and that phrase stands under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range1",
+    "range4",
+    "habitat3",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "15002",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1840–44: the United States, Maine and Europe; the rest for sentences of Wikipedia’s. Europe is painted whole, though the second line below names only its Atlantic coast; Greenland whole for its south. Mexico is not filled: the second line below has the winter coasts run south to Mexico, and a land that is named only as the end of a winter range is left plain. The north of the United States, where the first line below has loons in the breeding season, keeps the winter colour but for Maine and Alaska. Not filled: the book’s “Fur Countries” and “northern parts of Asia”, a region’s name and a direction; the map marks no such place.",
+   "key_sha256": "7bb22514d358fca16203a4953e5db0eecce9542ae9d19a1157358b52e64a2e8b",
+   "note": "Most of the note matches the map and rulings: Greenland is filled whole for 'southern parts of Greenland' (T5, T11), and Mexico is left plain as the end of a range ('as far south […]'). But calling the book's 'the northern parts of Asia' 'a direction' misdescribes it: it is a part of a land, left undrawn under T7/T10. 'The map marks no such place' is also loose, since the Fur Countries lie within lands the map fills from Wikipedia.",
+   "rests_on": [
+    "range1",
+    "habitat3",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:Status_and_conservation/p1/s9",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p1/s13",
+    "range7",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "15002",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "cf263a01a01c3e87320a0fa94951629463ff69d661a24489e44a115bc6f85e0b",
+   "note": "'Where it lives' is a plain title over lines and a map that give where the bird lives, breeds and winters ('found equally in Europe', 'breed in the State of Maine', 'winter on both […]'). It claims nothing those grounds do not say.",
+   "rests_on": [
+    "range8",
+    "habitat3",
+    "wp:lead/p1/s6",
+    "wp:Status_and_conservation/p1/s9",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "wp:Status_and_conservation/p1/s13",
+    "range4",
+    "habitat1",
+    "range7",
+    "range8",
+    "range1",
+    "range4",
+    "habitat3",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gavia immer",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "15003",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44: the United States, Maine and Europe; the rest for sentences of Wikipedia’s. Europe is painted whole, though the second line below names only its Atlantic coast; Greenland whole for its south. Mexico is not filled: the second line below has the winter coasts run south to Mexico, and a land that is named only as the end of a winter range is left plain. The north of the United States, where the first line below has loons in the breeding season, keeps the winter colour but for Maine and Alaska. Nothing is drawn for the book’s “Fur Countries”, a name for a region, or for its “northern parts of Asia”, a part of a continent: no area of the map’s set has either name.",
+   "key_sha256": "61fab67dd7f9090affcaa46e5ba56abd655e25746622143259d0e4eb18da4a5a",
+   "note": "The book fills the United States (main part) under Winters (\"in winter, on all the water-courses of the United States\"), Maine under Breeds (\"those which breed in the State of Maine\") and Europe under Lives (\"found equally in Europe\"), and the line's other claims match the map. Greenland filled whole for its south is allowed by T11 when the line says so; Mexico is only the limit of a winter range (\"as far south […]\"); the northern United States keeps the winter colour except Maine and Alaska; and \"Fur Countries\" and \"northern parts of Asia\" are listed as not drawn.",
+   "rests_on": [
+    "range1",
+    "habitat3",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:Status_and_conservation/p1/s9",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p1/s13",
+    "range7",
+    "range8",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s8"
+   ]
+  }
+ ]
+}

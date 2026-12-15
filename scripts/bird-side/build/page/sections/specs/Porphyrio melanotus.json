@@ -1,0 +1,884 @@
+{
+ "bird": "Porphyrio melanotus",
+ "slug": "pukeko",
+ "name": "Pūkeko",
+ "sources": {
+  "wikipedia": "Australasian_swamphen",
+  "wikidata": "Q27074640"
+ },
+ "why": [
+  "The article says outright what the bird is renowned for: its colours, the red frontal shield and the red legs. The lead is the shield, because the article ties two more things to it: rank inside a group, and the honour that the colour red won the bird among Māori.",
+  "The bird has a book of 1865 and no picture. Where the sources give numbers they are drawn: the days an egg takes to hatch, and the two dates the article gives for the bird’s arrival in New Zealand, which do not agree. The map is filled from the book in three states of Australia and from sentences of the article elsewhere; no status is shown, because Wikidata gives none."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red shield",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is known for its looks: strong red legs, blue-purple feathers and a striking red shield on the front of its head.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The shield is a signal of rank: the larger the shield, the higher a bird stands in its group.",
+      "on": [
+       "wp:Territoriality_and_dominance/p1/s6",
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "For Māori, red stood for power and nobility. With its red legs and beak, the bird was highly esteemed and kept as a chiefly pet.",
+      "on": [
+       "wp:New_Zealand/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "51",
+        "unit": "cm",
+        "as": "about 51 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A long-legged bird in dark feathers: black above, purple on throat and breast, white under the tail. The large bill is bright red.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "An 1865 book adds that the iris of the eye is bright orange-red, and that the female is coloured like the male but somewhat smaller.",
+      "on": [
+       "size1",
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "You often find it in low, wet country such as marshes and swamps. In New Zealand it has also taken to pastures, farmland and road verges.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "road1",
+      "say": "It is often seen at roadsides where a wetland or a drainage ditch is near.",
+      "on": [
+       "wp:Roadside_behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1865 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats plants: leaves, shoots, stems and seeds of clover, rushes, sedges and grasses. It adds animals, mainly ones without a backbone.",
+      "on": [
+       "wp:Feeding_and_foraging/p1/s2",
+       "wp:Feeding_and_foraging/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "prey1",
+      "say": "It has been seen to take other birds’ eggs and young, from stilt eggs and ducklings to the cygnets of black swans.",
+      "on": [
+       "wp:Feeding_and_foraging/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "An 1865 book has it go out early in the morning and towards evening, to look for snails, insects, grain and other plant food.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Eggs laid after steady sitting began",
+        "stat": {
+         "id": "inc-typ",
+         "fig": "23–27",
+         "unit": "days",
+         "as": "typically lasting between 23 and 27 days",
+         "on": [
+          "wp:Parental_care/p1/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Earlier eggs may take",
+        "other": true,
+        "stat": {
+         "id": "inc-early",
+         "fig": "29",
+         "unit": "days",
+         "as": "up to 29 days",
+         "on": [
+          "wp:Parental_care/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Days until an egg hatches; a study of 1980 found an average of around 25."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Several nests are built; males make ‘trial’ nests roughly a month ahead of laying. In the end one is picked for the eggs, or now and then two.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "New Zealand’s birds typically hide the nest deep inside a raupō clump.",
+      "on": [
+       "wp:Breeding/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The breeding females of a group all lay in one nest and share the care, which is rare among birds. Each female’s eggs have their own colour and size.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "A chick feeds itself from around two days old, but adults bring much of its food until it is about two months old.",
+      "on": [
+       "wp:Parental_care/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a group",
+       "stat": {
+        "id": "grp",
+        "fig": "3–9",
+        "unit": "birds",
+        "as": "typically consist of three to nine individuals",
+        "on": [
+         "wp:lead/p3/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "help1",
+      "say": "It often breeds in a group, not a pair. Males and females alike help to defend the territory, to nest and to raise chicks.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "harrier1",
+      "say": "When a harrier or another predator threatens, they draw into a tight, alert group with harsh alarm calls; some may fly up at it.",
+      "on": [
+       "wp:Territoriality_and_dominance/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "harrier1b",
+      "say": "The adults screech a warning, and the chicks scatter and hide among the plants.",
+      "on": [
+       "wp:Territoriality_and_dominance/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "run1",
+      "say": "Its large feet carry it over swampy ground without sinking, and it is known as a swift runner.",
+      "on": [
+       "wp:Habitat/p1/s5",
+       "wp:Habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "run1b",
+      "say": "An 1865 book: it runs for the thickest cover when someone comes near, and flies only when hard pressed.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "universally distributed over Tasmania",
+       "to": "universally distributed over Tasmania"
+      }
+     },
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "the greater part of the continent of Australia",
+       "to": "the greater part of the continent of Australia"
+      }
+     },
+     {
+      "area": [
+       "AU-SA",
+       "AU-NSW"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "examples procured in South Australia and New South Wales",
+       "to": "examples procured in South Australia and New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "Port Essington",
+       "to": "Port Essington"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food1",
+       "from": "the banks of the Derwent above Bridgewater",
+       "to": "the banks of the Derwent above Bridgewater"
+      },
+      "why": "banks of a water in Tasmania, not a land of their own; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "food1",
+       "from": "the lagoons between Kangaroo Point and Clarence Plains",
+       "to": "the lagoons between Kangaroo Point and Clarence Plains"
+      },
+      "why": "lagoons between two places in Tasmania; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "food1",
+       "from": "on the Tamar for ten miles below Launceston",
+       "to": "on the Tamar for ten miles below Launceston"
+      },
+      "why": "a stretch of ten miles inside Tasmania, not a land of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Tasmania and the mainland of Australia are each filled whole, though the book gives the bird only “the greater part of the continent”. South Australia and New South Wales are filled as well, for the book’s specimens. Port Essington is not drawn.",
+    "on": [
+     "habitat1",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NZ-region-north-island",
+      "NZ-region-south-island"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "New Zealand's main islands"
+     }
+    },
+    {
+     "area": "su-NZC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Chatham"
+     }
+    },
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Papua New Guinea"
+     }
+    },
+    {
+     "area": [
+      "ID-MA",
+      "ID-MU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "the Moluccas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Tasmania and the mainland of Australia are filled from a book of 1865, South Australia and New South Wales also for its specimens; the other lands for sentences of Wikipedia’s. The mainland is filled whole, though the book gives the bird only the greater part of it. Of Indonesia only the Moluccas are filled; the Aru and Kai Islands have no fill of their own. Samoa, named below only for a name of the bird, is not filled; nor is L’Esperance Rock, where one dead bird was found.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "nam2",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Oceania: in Papua New Guinea, eastern Indonesia (the Moluccas, the Aru and Kai Islands), mainland Australia and New Zealand.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Thought to have come, years ago",
+        "stat": {
+         "id": "nz-1000",
+         "fig": "1,000",
+         "unit": "years",
+         "as": "about 1,000 years ago",
+         "on": [
+          "wp:In_New_Zealand/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "By fossil evidence, years ago",
+        "other": true,
+        "stat": {
+         "id": "nz-500",
+         "fig": "500",
+         "unit": "years",
+         "as": "approximately 500 years ago",
+         "on": [
+          "wp:Taxonomy_and_phylogeny/p3/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "When the bird reached New Zealand: two sentences of the article, which do not agree."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Australia and New Zealand its numbers have grown, because people have made new lakes and ponds.",
+      "on": [
+       "wp:Hunting_and_conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "New Zealand protects it as a native gamebird: hunters need a licence, and may shoot it only in the duck shooting season.",
+      "on": [
+       "wp:Hunting_and_conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A dead swamphen once lay on L’Esperance Rock, which is tiny and all alone. The nearest settled swamphens were more than 200 km away. So these birds can fly far over the sea.",
+      "on": [
+       "wp:Dispersal/p1/s2",
+       "wp:Dispersal/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book passes on what a Dr. Bennett told its writer of one tame bird: it always took its maize, or any vegetable, in its foot and held it so until all was eaten.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "East coast Māori believe their ancestors brought the bird to New Zealand on the vessel Horouta; west coast tribes tied to the Aotea say theirs brought it on the Aotea.",
+      "on": [
+       "wp:In_New_Zealand/p1/s2",
+       "wp:In_New_Zealand/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Pūkeko is its common name in New Zealand; it is also called the Australasian swamphen.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Samoa calls it manuali'i: literally, “chiefly bird”.",
+      "on": [
+       "wp:Samoa/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book calls it the Black-backed Porphyrio, and writes down an Aboriginal name for it: Ar-ra-weid-bit.",
+      "on": [
+       "H:s",
+       "name3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A Māori saying gives “pūkeko ears” to anyone who is stubborn.",
+      "on": [
+       "wp:New_Zealand/p2/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among the birds of a group, typically 3 to 7 males and 1 or 2 females breed.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the size of a whole group stands as a figure; two more figures would crowd the part"
+  },
+  {
+   "say": "Where many females lay into one nest and the eggs are many, a smaller share of them hatch, studies have shown.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the shared nest itself"
+  },
+  {
+   "say": "Only grown birds sit on the eggs. A male typically sits at dusk, and a female takes over shortly before dawn.",
+   "on": [
+    "wp:Parental_care/p1/s3",
+    "wp:Parental_care/p1/s4"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "Laying falls mostly from August to February; its height is in spring, September to December.",
+   "on": [
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "months of the southern year need explaining; left out for length"
+  },
+  {
+   "say": "The whole group plays a part in the care of chicks, young of earlier broods included, though the work is shared unevenly.",
+   "on": [
+    "wp:Parental_care/p3/s1"
+   ],
+   "why": "the line under Behaviour already says that males and females alike help to raise chicks"
+  },
+  {
+   "say": "When it is not the season for breeding, some of the birds gather in flocks, where males rank above females and grown birds above the young.",
+   "on": [
+    "wp:Territoriality_and_dominance/p1/s4"
+   ],
+   "why": "the lead already tells of rank; left out for length"
+  },
+  {
+   "say": "Its typical home is a low wetland with flax, raupo and rushes; it is common, too, in estuaries, in salt marshes and beside rivers.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the first line of Habitat says marshes and swamps; left out for length"
+  },
+  {
+   "say": "The feet are not webbed, yet they push well enough for swimming.",
+   "on": [
+    "wp:Habitat/p1/s5"
+   ],
+   "why": "left out for length; the line keeps what the feet do on swampy ground"
+  },
+  {
+   "say": "Gardens have long drawn it: it raided crops such as taro and kumara, and later the grain and vegetables of European farmland. Māori chased the birds off, set snares and put light fences round their gardens.",
+   "on": [
+    "wp:Feeding_and_foraging/p2/s3",
+    "wp:New_Zealand/p2/s5"
+   ],
+   "why": "a history of people more than a fact of the bird; Conservation keeps the law and the culling"
+  },
+  {
+   "say": "It is not generally hunted to be eaten, and most shot birds are left behind; Māori ate it at times and found it poor food, sinewy and tough.",
+   "on": [
+    "wp:Hunting_and_conservation/p2/s1",
+    "wp:Hunting_and_conservation/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An account over 100 years old tells how Māori near Lake Taupō snared it: nooses fine as hair, of cabbage tree fibre, hung from a flax string between stakes where the birds fed after dusk.",
+   "on": [
+    "wp:Hunting_and_conservation/p2/s3",
+    "wp:Hunting_and_conservation/p2/s4",
+    "wp:Hunting_and_conservation/p2/s5",
+    "wp:Hunting_and_conservation/p2/s6"
+   ],
+   "why": "four sentences for one snare; too long for this page"
+  },
+  {
+   "say": "In one Māori myth Tāwhaki claimed the newborn pūkeko as his adopted son and marked its forehead with his own blood; in another, Māui singed its head in anger.",
+   "on": [
+    "wp:New_Zealand/p3/s3",
+    "wp:New_Zealand/p3/s5"
+   ],
+   "why": "myths tell of people’s beliefs, not of the bird; the lead keeps what red meant to Māori"
+  },
+  {
+   "say": "In old Samoa nobody but a chief could have such a bird as a pet; some Samoans took it for a demon named Vave in a bird’s shape.",
+   "on": [
+    "wp:Samoa/p1/s3",
+    "wp:Samoa/p1/s4"
+   ],
+   "why": "the page already tells of the chiefly pet of Māori, and Samoa is no filled land of the map; the Samoan name stands under Its names"
+  },
+  {
+   "say": "The birds of New Zealand, and those of Tasmania, are possibly a little larger than mainland Australia’s.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the 1865 book found the opposite for Tasmania; both are told in the doubts, neither on the face"
+  },
+  {
+   "say": "An 1865 book: specimens from Tasmania and Port Essington were smaller than those from South Australia and New South Wales.",
+   "on": [
+    "voice1"
+   ],
+   "why": "against the article’s sentence on size; told in the doubts. The map’s fill of the two states rests on these words"
+  },
+  {
+   "say": "An 1865 book calls it universally spread over Tasmania and the greater part of the Australian continent, wherever there are marshes, lagoons clothed with sedge and rushes, or the sides of rivers.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the legend and the line under it carry the book’s range; its habitats say what the first line of Habitat says"
+  },
+  {
+   "say": "An 1865 book: in Tasmania it was very abundant on the banks of the Derwent above Bridgewater, and was found on the Tamar below Launceston.",
+   "on": [
+    "food1"
+   ],
+   "why": "places of one island that the map cannot show"
+  },
+  {
+   "say": "An 1865 book: it soon becomes tame and may roam a garden at large without fear of its wandering away.",
+   "on": [
+    "habits1"
+   ],
+   "why": "left out for length; the tame bird that held its food in its foot is the better story"
+  },
+  {
+   "say": "The same tame bird used to roost on the roofs of sheds and was very fond of perching on some parrot-cages.",
+   "on": [
+    "food2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It is thought to fly rarely, and yet its kind has crossed wide waters and settled new lands many times.",
+   "on": [
+    "wp:Dispersal/p1/s1"
+   ],
+   "why": "the sentence speaks of a wider group of swamphens; the rock far out at sea is the fact of this bird"
+  },
+  {
+   "say": "Five subspecies are recognised.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs the word subspecies explained; left out for length"
+  },
+  {
+   "say": "People used to count it with a widespread swamphen, Porphyrio porphyrio; newer studies suggest it may be a line of its own.",
+   "on": [
+    "wp:Taxonomy_and_phylogeny/p2/s1",
+    "wp:Taxonomy_and_phylogeny/p2/s2"
+   ],
+   "why": "hard for a child of ten; Its names has four tiles"
+  },
+  {
+   "say": "It is believed to have reached Australasia within the last 600,000 years.",
+   "on": [
+    "wp:Taxonomy_and_phylogeny/p3/s3"
+   ],
+   "why": "the ruler keeps to the two dates for New Zealand"
+  },
+  {
+   "say": "Courtship usually goes with a humming call of the male; food such as bits of duckweed is handed over with a bowed head.",
+   "on": [
+    "wp:Courtship_behaviour/p1/s2",
+    "wp:Courtship_behaviour/p1/s3"
+   ],
+   "why": "for older readers; left out for length"
+  },
+  {
+   "say": "Once the eggs hatch the group builds nests for brooding the chicks; as a rule the hatching takes two or three days.",
+   "on": [
+    "wp:Parental_care/p2/s1",
+    "wp:Parental_care/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "West coast tribes say their ancestors brought the karaka tree and the kiore along with the bird.",
+   "on": [
+    "wp:In_New_Zealand/p1/s3"
+   ],
+   "why": "left out for length; the fun fact keeps the two vessels"
+  },
+  {
+   "say": "An 1865 book: in a young bird the bare patch on the crown is less developed and not so bright.",
+   "on": [
+    "size2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Studies show what the roadside gives it: creatures without a backbone that vehicles have hit, grass shoots on the mown verge, and grit for its gizzard.",
+   "on": [
+    "wp:Roadside_behaviour/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps that it is often seen at roadsides"
+  },
+  {
+   "say": "Its feeding can sometimes uproot plants, tree seedlings and crops among them, so in certain areas it is culled under permit; how that affects its numbers is little understood.",
+   "on": [
+    "wp:Feeding_and_foraging/p2/s4",
+    "wp:Hunting_and_conservation/p1/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the law on hunting"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Australasian swamphen”, the revision of 22 November 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q27074640 (revision 2577730106): no mass among the statements read. Gould, 1865, vol. 2, pp. 321–322: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Australasian swamphen”, the revision of 22 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q27074640 (revision 2577730106): no wingspan among the statements read. Gould, 1865, vol. 2, pp. 321–322: none."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs make a clutch. Wikipedia’s article speaks of clutches that several females lay into together, and gives no number of eggs.",
+   "looked": "Wikipedia, “Australasian swamphen”, the revision of 22 November 2026: three sentences have the word “clutch” (two under Breeding, one under Parental care); none says how many eggs a clutch holds, and no list, table, caption or box gives a number. Gould, 1865, vol. 2, pp. 321–322: nothing on eggs. Wikidata, item Q27074640 (revision 2577730106): nothing on eggs among the statements read.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The slug: the page’s name is “pukeko”, which the generator makes of the card’s name; the spec says the same, and the page’s file carries it. The page landed first under the name “p-keko”, made when the letter ū was turned into a hyphen.",
+  "The name: the card says Pūkeko, New Zealand’s name for the bird; the article is headed Australasian swamphen; the 1865 book calls it the Black-backed Porphyrio and knew it in Australia and Tasmania only.",
+  "When it reached New Zealand: one sentence has it thought to have come from Australia by itself about 1,000 years ago; another has fossil evidence for about 500 years ago, after people had settled. Both stand on one ruler, and the note under it says that they do not agree.",
+  "Size by land: the article has the birds of New Zealand and of Tasmania possibly a little larger than mainland Australia’s; the 1865 book found its specimens from Tasmania and Port Essington smaller than those from South Australia and New South Wales. Neither is on the face; both are among the candidates.",
+  "Where it lives: the opening and the part on distribution give Oceania (the east of Indonesia, Papua New Guinea, Australia, New Zealand); one sentence of the part on habitat speaks of Southeast Asia instead. The page follows the first two and does not cite the third; Southeast Asia is not drawn.",
+  "The map, Australia: the book’s sentence on range names Tasmania and the greater part of the continent; another passage, on the size of specimens, names South Australia and New South Wales as lands where examples were got, and Port Essington, which is no area of the map’s set. The mainland is filled whole, as the area “Australia (main part)”, for the book’s words on the range, though the book says the greater part; Tasmania is filled as before; South Australia and New South Wales keep a fill of their own, for the specimens, inside the filled mainland. The page first filled only those two states of the mainland, by the ruling of 6 Dec 2026 on parts, and named the whole mainland as an open case; a mend of 8 Dec 2026 decided for the whole: a map’s fills come from the book’s words for the range, by the rule of names; the ruling on parts speaks of a sentence of the article that names parts, and the article names Australia only as a land; the Wedge-tailed Eagle’s page fills the same area for the same book’s like words. The line under the legend and the line under the map say what is drawn. In round 601, before the mend, a reason then given for leaving the continent undrawn named the ruling of 6 Dec, which is not among a reader’s grounds, and was worded again, as was the line under the legend.",
+  "The map, the article’s part: filled as “Lives”, each by the clause “named”: the North Island and the South Island (one place, for the sentence’s words on the main islands of New Zealand), the Chatham Islands, Papua New Guinea, and Maluku with Maluku Utara (one place, for the Moluccas). New Zealand and Indonesia are filled in these parts only, since the sentences name parts that the set has. Not filled: the Kermadec, Aru and Kai Islands (no area of the set), Southeast Asia (see above), Samoa (named for a name of the bird and for pets of chiefs; no sentence says outright that the bird lives wild there), Palau (named only for a subspecies, in the sentence on a listing), the South Island’s West Coast (named for a hunting season; it lies inside the filled South Island).",
+  "The status: Wikidata’s item has no statement of a status, so the page shows none. One sentence of the article speaks of a listing, of the subspecies of Palau alone; it is named in status_read and not shown.",
+  "The clutch: no source in hand gives a number of eggs. The article has the word clutch in three sentences (several females lay into one), so the note in the sources is of the form “Not shown”, and says that the article gives no number.",
+  "No weight and no wingspan in any source read. The game card prints a wingspan of 78 cm; a page shows the card’s nest alone.",
+  "The shield: the article’s term is the frontal shield, which it says extends from the culmen; the page says a shield on the front of the head. The 1865 book calls it the frontal plate and, in the young, the naked space on the crown.",
+  "The article’s invertebrates are worded as creatures or animals without a backbone.",
+  "The group: one sentence gives three to nine birds for a group (the figure, with its “typically”); another gives the breeders among them, which is among the candidates.",
+  "Wikidata: the item holds no statement that the reader tool knows; nothing of Wikidata’s is shown.",
+  "The food pictures: both pairs were read on earlier pages (a beetle as a stand-in for insects; wheat fits grain), and both words are the 1865 book’s. The main food, leaves and shoots, has no picture and is said in a line.",
+  "Length: 54 statements, three of them places of the book that stand only in the box “About this map”, and about 1,000 words on the face, above the aim; the map with its legend and its two lines takes about 200 of them, the two rulers and the fixed lines of the status about 110. The cuts made for length are among the candidates.",
+  "The tame bird (the fun fact from the book): the book’s writer passes on what his friend Dr. Bennett of Sydney told him of one bird kept in a poultry-yard; that it never took food in another way rests on Bennett’s watching and on the owner’s word. The line names it as told by Bennett to the writer."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Hunting_and_conservation/p3/s2",
+   "why": "it speaks of a listing of the subspecies of Palau alone, not of the species; this page states no status"
+  }
+ ]
+}
