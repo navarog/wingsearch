@@ -101,6 +101,10 @@ TAKE = (
     # the build's lists read them beside the shared lists, for the credit of a passage and for a page picture's volume
     'build/tools/in/works/*.json', 'build/tools/in/volumes/*.json',
     'build/tools/in/ties.json',                       # the list of ties: for each bird whose item of Wikidata is odd, what its page takes from where
+    # the build's list of people (a maker or a writer, with the year of death and where it was read): the shared list, and
+    # a file a person that a later bird brought. The build's lists read them (tools/lists.py, people_doc) where the record
+    # of a book's leaf names who signed the account on it, for the signer's name in the credit of a passage of that leaf
+    'build/tools/in/people.json', 'build/tools/in/people/*.json',
     # the two files the list of ties is made from: the checker makes the list again from them, and its planted faults copy them
     'build/lists/THE-44.tsv', 'build/lists/THE-44-ANSWERS.md',
 )
@@ -118,7 +122,6 @@ LEFT = (
     ('build/tools/in/cards/*', 'each later bird’s card as the site’s data had it when its page was begun: the page is made from the data file'),
     ('build/tools/in/picks/*', 'which passages of a book were chosen for a bird: the proved data holds what was chosen'),
     ('build/tools/in/figures/*', 'a picture’s box on its page scan, set by eye: build/figures/made holds what was cut'),
-    ('build/tools/in/people/*', 'a maker or a writer a batch added, with the year of death: read when a picture is cut, not when a page is made'),
     ('build/tools/in/second-then/*', 'a round of second readings as it was handed out'),
     ('build/tools/in/wikidata/*', 'a round of readings of Wikidata as it was handed out'),
     ('build/workshop/**', 'what the writers and the readers of a new page work with: guides, the packet, the merge of a reading'),
@@ -150,6 +153,13 @@ LEFT = (
     ('SET-ASIDE.tsv', 'the birds a batch set aside, each with the reason: a report'),
     ('FROZEN.sha256', 'the hashes a batch holds its copy of the build to; the repository’s copy is held by taken-in.json'),
 )
+
+# Of TAKE, the names that a hand-over is asked for only once the repository holds a file of theirs. The list of people came
+# to TAKE when the repository had pages already. Until a hand-over has brought it, the repository's build is a build
+# without it (the build reads the people only where a leaf's record names a signer, and makes every other page without
+# them), and so is the hand-over that test_take_in.py and with-sources.py make of the repository's build. From the first
+# hand-over that brings the people on, one without them is refused, as one that lacks any other name of TAKE is.
+ONCE_KEPT = ('build/tools/in/people.json', 'build/tools/in/people/*.json')
 
 # What is read and cut, not copied.
 CUT = ('FACTS.tsv', 'PAGE-TEXTS.tsv', 'sections/*.html', 'sections/map/*.json')
@@ -188,6 +198,13 @@ def read(path):
         return f.read()
 
 
+def kept(pattern):
+    """Whether the repository holds a file that a name of TAKE takes: a file of the name's own folder, and of none below."""
+    folder = os.path.join(pieces.REPO, *pieces.HOME.split('/'), *pattern.split('/')[:-1])
+    return os.path.isdir(folder) and any(matches('%s/%s' % (pattern.rpartition('/')[0], n), pattern) and os.path.isfile(os.path.join(folder, n))
+                                         for n in os.listdir(folder))
+
+
 def sort_out(handover):
     """(taken, cut, left, unknown): every file of the hand-over in one of the four."""
     taken, cut, left, unknown = [], [], [], []
@@ -214,7 +231,7 @@ def plan(handover):
     if unknown:
         raise Refused('the hand-over holds files that are neither on the list of what is taken (TAKE) nor on the list of what is left '
                       '(LEFT) in scripts/bird-side/take-in.py. Say which each is:\n  ' + '\n  '.join(unknown[:40]))
-    missing = [p for p in TAKE if not any(matches(rel, p) for rel in taken)]
+    missing = [p for p in TAKE if not any(matches(rel, p) for rel in taken) and (p not in ONCE_KEPT or kept(p))]
     if missing:
         raise Refused('the hand-over lacks what the repository keeps of a build:\n  ' + '\n  '.join(missing))
     files = {}
