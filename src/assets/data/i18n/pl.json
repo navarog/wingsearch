@@ -15134,6 +15134,9 @@
     },
     "The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.": {
       "Translated": null
+    },
+    "The page of this plate names no one who drew it. The drawing is signed {name}, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -2352,6 +2352,26 @@ beside the note that no year is known and beside the kind for a volume's year,
 with a sentence typed into it,
 twice in a record,
 and on a ground that rests on the year.
+It runs the import on the kind for a maker whom the drawing's own signature names where the page names nobody,
+on a file of the pack that was found by the bird's name,
+changed:
+which passes with the signature's word in its credit,
+and is refused with an artist field that names a person,
+with readings that share no word of the name,
+with one reading,
+with a name of two words,
+with a word that the credit does not have,
+with a signature that the record does not quote as read on the drawing,
+with a person's page that is not named after the one the credit names,
+with pages of two persons or a page that is no person's,
+where the person's page is not quoted for the year of death that the record reads,
+or is quoted for the year alone,
+with words of another field of the page,
+beside the kind for a picture that bears no signature,
+with a sentence typed into it,
+with nothing quoted,
+and on a leaf of a book.
+It holds the pack's records with that note to a `person` row of the fetch table for the page they quote, and tries that rule on a page that is no row and on a page of another kind.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17600,6 +17620,35 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a sentence typed into it.
   **The kind is allowed and never asked for.**
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_IN_A_SPAN` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker whom the drawing's own signature names where the page names nobody.**
+  `maker-by-signature`:
+  the artist field of the plate's page names no one ("Unknown author"),
+  the drawing itself is signed,
+  and the page of one person at Wikimedia Commons,
+  a category's or a creator's,
+  is named after the one the credit names;
+  the note has the one word of the signature that both of two readings give,
+  which is a word of the credit's first line and which the record quotes as read on the drawing,
+  the two readings,
+  the words of the artist field,
+  and the words of the person's page for who that person was and for the year of death,
+  as the record quotes them under `read.died`;
+  the credit's sentence says that the page names no one who drew the sheet,
+  that the drawing is signed,
+  with the word,
+  and that the credit names the one of that name whose own page was read.
+  It is the reverse of the kind for a picture that bears no signature (`maker-not-lettered`).
+  The import refuses the note on a plate from a book,
+  with an artist field that names somebody,
+  with readings that do not both give the word,
+  with a word that the credit does not have,
+  where the person's page is not named after the one the credit names or is not quoted for that one's year of death,
+  beside `maker-unsure`,
+  `maker-line-unread` or `maker-not-lettered`,
+  and with a sentence typed into it.
+  `check-fetched.py` reads the fetched page of the person for the name the credit gives, and `test/plates.test.mjs` holds that page to a `person` row of the fetch table.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_SIGNATURE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

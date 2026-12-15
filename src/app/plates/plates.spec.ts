@@ -34,6 +34,7 @@ import {
   NOTE_FILE_DATA_SOFTWARE,
   NOTE_NAME_TIE_CATALOGUE,
   NOTE_YEAR_IN_A_SPAN,
+  NOTE_MAKER_BY_SIGNATURE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1258,6 +1259,25 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a maker whom the drawing's own signature names where the page names nobody (answered on 14 December 2026).
+      describe('a maker whom the drawing\'s own signature names where the page names nobody', () => {
+        const signed: PlateNote = { kind: 'maker-by-signature', name: 'Example' }
+        const told = 'The page of this plate names no one who drew it. The drawing is signed Example, and the credit names the one of '
+          + 'that name whose own page at Wikimedia Commons was read for who that was and for the year of death.'
+
+        it('says that the page names nobody, that the drawing is signed, and whose page was read', () => {
+          expect(groundFacts(noted(signed), english)).toEqual([told])
+          expect(NOTE_MAKER_BY_SIGNATURE.match(/\{\w+\}/g)).toEqual(['{name}'])
+        })
+
+        it('puts the signature\'s word where a language wants it, and does not use a translation that has lost it', () => {
+          const into = (translated: string) => groundFacts(noted(signed), words => words === NOTE_MAKER_BY_SIGNATURE ? translated : words)
+
+          expect(into('Die Zeichnung ist mit {name} signiert.')).toEqual(['Die Zeichnung ist mit Example signiert.'])
+          expect(into('Die Zeichnung ist signiert.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1457,7 +1477,7 @@ describe('historical plates', () => {
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
           'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
-          'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span']
+          'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

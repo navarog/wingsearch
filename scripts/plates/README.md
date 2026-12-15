@@ -2812,6 +2812,12 @@ those of the data stored in the file, which the page shows in its table of the f
 data: only the year is the page's word for the plate, and nothing else that was read gives the
 plate's year (`year-with-file-time`). It is the first kind that quotes a row of that table.
 
+*A maker whom the drawing's own signature names where the page names nobody* (answered on
+14 December 2026). A file of Wikimedia Commons whose page names no one as its artist ("Unknown
+author") while the drawing itself is signed: the credit names the one whose name the signature
+has, by the page of that person at Wikimedia Commons, and says so (`maker-by-signature`). It is the
+reverse of the kind for a picture that bears no signature.
+
 *A year that the page gives only as a span* (answered on 14 December 2026). A plate whose page
 dates the print only between two years, the bracket of a collection for one, where nothing that
 was read gives the one year: the credit shows "before" the year that the page gives for the death
@@ -2864,6 +2870,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `file-data-software` | the data stored in its file name a program, an image editor for one, and its page lists one version of the file and says nothing of a change to the picture | the row of the page's table of the file's embedded data that names the software and, where the record quotes them, rows that give a time and a row of keywords, each quoted by its name and its value; and, where it quotes that, the comment of the file's one version | "The page of this plate shows data stored in the picture file (…) and says nothing of a change to the picture." |
 | `name-tie-catalogue` | a file of Wikimedia Commons whose print letters a name that is no name of its card; one printed catalogue has a name of the print in one list of names with a second name, which Wikispecies gives as the name the card's species was first described under; and the page of the scan names another species for the print | the name the print letters, as each of two readers read it, alike; the second name of the catalogue's list; the other species that the page of the scan names; the heading of the list and the heading that follows it; and the words of the catalogue's scan, of the page of Wikispecies and of the plate's own page, each quoted | "The plate letters this bird Le Butor de Wilson. A printed catalogue of bird names has a name of this print in one list of names with Ardea minor, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, Ixobrychus exilis. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
 | `year-in-a-span` | its page dates the print only between two years, nothing that was read gives the one year, and the credit shows "before" the year that the page gives for the death of one it names as an artist | the words of the page's date field, as the record quotes them, the page's words for that year of death, as the record quotes them under `read.died`, and whose year it is, a name of the credit's first line | "The page of this plate dates the print only between 1700 and 1880, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of George Edwards, whom it names as an artist." |
+| `maker-by-signature` | a file of Wikimedia Commons whose page names no one who drew the picture, while the drawing itself is signed; the page of one person at Wikimedia Commons is the page of the one of that name whom the credit names | the words of the page's artist field, which name nobody; the one word of the signature that names the maker, as each of two readers read it; and the words of that person's page for who the person was and for the year of death, as the record quotes them under `read.died` | "The page of this plate names no one who drew it. The drawing is signed Raalten, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3314,6 +3321,48 @@ one version; the page has no field "Other versions"; and the quoted comment stan
 history's one entry. **The kind is allowed and never asked for**: other plates of the pack are of
 files whose embedded data name a program, no test asks the note of them, and none of them has it.
 No plate came in with the kind itself.
+
+**`maker-by-signature`: the drawing's own signature names its maker, and the page names nobody**
+(answered on 14 December 2026). The artist field of a file's page can name no one ("Unknown
+author") while the drawing itself is signed. The credit then names the one whose name the
+signature has, and the note says what that rests on:
+
+```json
+"notes": [{ "kind": "maker-by-signature", "name": "<the one word of the signature that names the maker>",
+            "readings": ["<the signature, as the first reader read it>", "<the same, as the second read it>"],
+            "quotes": [{ "field": "Artist", "words": "<the words of the page's artist field, which name nobody>" },
+                       { "in": "<the address of the person's page at Wikimedia Commons>", "words": "<its words for who the person was>" },
+                       { "in": "<the same address>", "words": "<its words for the year of death>" }] }]
+```
+
+`name` is one word, the word of the maker's name that both readings give; the readings may differ
+in everything else, a first letter or a year, and letters in doubt stand in square brackets. It is
+a word of the credit's first line, and the record quotes a line of the drawing that holds it
+(`read.artist`, marked `"on": "plate"`). The quotes are of two places and no other. The artist
+field of the plate's own page (`Artist`, `Author` or `Creator`), once, whose words name nobody:
+"Unknown author", "Anonymous", "Unidentified". And the page of ONE person at Wikimedia Commons, the
+page of a category or of a creator, whose address is named after the one the credit names: at
+least two passages of it, what the person was, and the words the record quotes from that page for
+the person's year of death (`read.died`). That page is a `person` row of the fetch table.
+
+The credit's sentence says that the page names no one who drew the sheet, that the drawing is
+signed, with the word, and that the credit names the one of that name whose own page was read. That
+the person of that page is the one who signed the drawing stays a judgement, written down in the
+record: the tie is the signature's name together with what the page says the person was.
+
+The import refuses the note on a record that is no file of Wikimedia Commons; with a name of more
+than one word, with one reading, with readings that do not both give the name, with a name that is
+no word of the credit's first line or that the record does not quote as read on the drawing; with
+an artist field that names somebody (the credit then names that one, and another note says how the
+lettering stands to it); with quotes of two persons' pages, of a page that is no person's, or of
+another field of the plate's own page; where the person's page is not named after the one the
+credit names; where no quoted words of it are the words the record quotes for that one's year of
+death, or it is quoted for the year alone; beside `maker-unsure`, `maker-line-unread` or
+`maker-not-lettered`, which each say that the credit names whom the page gives; and with anything
+else in it. `check-fetched.py` finds the quoted words on their fetched pages and reads the fetched
+page of the person for the name the credit gives. `test/plates.test.mjs` fails on such a note
+whose page is no `person` row of the fetch table. The sentence is a row of the translators' sheets
+that no language has translated. No plate came in with the kind itself.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the

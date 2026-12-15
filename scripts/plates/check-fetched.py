@@ -135,6 +135,11 @@ that the note quotes is a category the fetched page is filed under, whole. A cat
 another species without a bracket is not told from other categories, and is for whoever writes the
 record.
 
+A note on a maker whom the drawing's own signature names where the page names nobody
+("maker-by-signature", answered on 14 December 2026) quotes the page of one person, and says that it
+is the page of the one the credit names: the fetched page of that person is read for the name of the
+credit that has the signature's word, and a page that does not have it is named.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -334,6 +339,10 @@ NEW_NAME_FIELD = 'New Latin name'
 SPECIES_CATEGORY = re.compile(r'([A-Z][a-z]+ [a-z]+) \(')
 
 
+# The note on a maker whom the drawing's own signature names where the page names nobody, as the import has it.
+MAKER_BY_SIGNATURE = 'maker-by-signature'
+
+
 def squash(words):
     """Words without spaces and without the marks that say which way text runs."""
     return re.sub(r'[\s\u200b\u200e\u200f\u2060\ufeff]+', '', words)
@@ -528,6 +537,24 @@ def main():
                 if entry.get('field') == 'category' and 'in' not in entry and entry.get('words') not in under:
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): {entry.get("words")!r} is no category the fetched page is filed '
                                     f'under ({"; ".join(under) or "it names none"}) ({address})')
+
+    # A note on a maker whom the drawing's own signature names where the page names nobody ("maker-by-signature",
+    # answered on 14 December 2026) quotes the page of one person at Wikimedia Commons as the page of the one the
+    # credit names: the fetched page has that name.
+    persons = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != MAKER_BY_SIGNATURE:
+                continue
+            word = str(note.get('name', '')).lower()
+            who = next((one.strip() for one in re.split(r', | and ', str(record.get('artist', ''))) if word and word in one.lower().split()), None)
+            for address in sorted({entry['in'] for entry in note.get('quotes') or [] if isinstance(entry, dict) and 'in' in entry}):
+                if address not in by_address or who is None:
+                    continue    # named below (no page of fetched.tsv), or by the import (no name of the credit)
+                persons += 1
+                if squash(who) not in squash(page_words(by_address[address].read_bytes())):
+                    problems.append(f'{key} notes ({MAKER_BY_SIGNATURE}): the fetched page of the person does not name {who}, whom the '
+                                    f'credit names: the note says that it is the page of the one whose name the signature has ({address})')
 
     # A note that says that one other page ties the name the file's own page gives ("name-tie-page-name", answered on
     # 14 December 2026) quotes categories too: a category of the file's own page and, where the tie goes by pages of
@@ -824,6 +851,7 @@ def main():
           + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
+          + (f' {persons} pages of persons that notes quote for a maker whom a signature names have the name the credit gives.' if persons else '')
           + (f' {lists} lists of names of a printed catalogue hold, between their two headings, every word that a note quotes of them; '
              f'{named_by_pages} pages of scans name no other species for their print than the notes that tie the print by such a list quote.' if lists or named_by_pages else '')
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')
