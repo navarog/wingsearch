@@ -1358,3 +1358,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 490	page	https://commons.wikimedia.org/wiki/File:220_Piping_Plover.jpg	2026-12-11T16:52:36Z	106206	a046716f632cf56a7555cef05d1cf5de33ae386e2c4274bca811a38c200ba95e
 490	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/220_Piping_Plover.jpg/1920px-220_Piping_Plover.jpg	2026-12-11T16:59:30Z	226849	a048a69e375a4fa814b4685c9c8ac4c75c918895e13d5c55ca7f95f75fa32b02
 227	rendition	https://ia903106.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr05audu&itemPath=%2F10%2Fitems%2Fbirdsofamericafr05audu&server=ia903106.us.archive.org&page=n435_w960.jpg	2026-12-04T17:25:16Z	425587	2f3c89378f89b76c49b12a4c5394fcfb34a32348eafea4026d4359c166467fa7
+143	rendition	https://ia800800.us.archive.org/BookReader/BookReaderImages.php?id=birdsgreatbrita5goul&itemPath=%2F15%2Fitems%2Fbirdsgreatbrita5goul&server=ia800800.us.archive.org&page=n11_w960.jpg	2026-12-04T17:55:44Z	1002281	403dee92629946fba0c89a63be23d88231d79d21ec4f9b5c1767ef9b61d4563b
+-	person	https://commons.wikimedia.org/wiki/Creator:Joseph_Wolf	2026-12-09T20:42:07Z	83605	b4fd66df8dcec203c5b64408a610c8d966856152a353bc03354cfbe3cbabbb8b
+-	species	https://species.wikimedia.org/wiki/Anser_anser	2026-12-12T19:02:03Z	119649	d8181d4797a8b7f9aac4418b40e5e87c57bdcf6ac126ef6dc8656fec7ebf69d1
