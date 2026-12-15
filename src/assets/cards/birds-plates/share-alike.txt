@@ -12,6 +12,8 @@ Written by scripts/plates/import-plates.py from scripts/plates/records.json; do 
 A line a file, its fields separated by tabs:
 file | card | bird | author | title | source | licence of the source | its text | offered under | its text | changed
 
-2 files of 1 plate:
+4 files of 2 plates:
 640.webp	640	Keel-Billed Toucan	Rvalette		https://commons.wikimedia.org/wiki/File:Cuvier-54-Ara%C3%A7ari_d%27Azara_et_Toucan_%C3%A0_car%C3%A8ne.jpg	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0/	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	cut to the card, recut
 large/640.webp	640	Keel-Billed Toucan	Rvalette		https://commons.wikimedia.org/wiki/File:Cuvier-54-Ara%C3%A7ari_d%27Azara_et_Toucan_%C3%A0_car%C3%A8ne.jpg	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0/	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	cut to the card, recut
+674.webp	674	Scarlet Ibis	John Carter Brown Library		https://commons.wikimedia.org/wiki/File:Red_Curlew.jpg	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	cut to the card, background removed, edges softened
+large/674.webp	674	Scarlet Ibis	John Carter Brown Library		https://commons.wikimedia.org/wiki/File:Red_Curlew.jpg	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	cut to the card, background removed, edges softened
