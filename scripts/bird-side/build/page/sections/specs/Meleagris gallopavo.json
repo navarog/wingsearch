@@ -556,7 +556,7 @@
     }
    ],
    "map_note": {
-    "text": "Six states are filled for a 1903 book’s words. Mexico, Manitoba, Ontario, Quebec, Maine, Florida and Oklahoma are filled for sentences of Wikipedia’s; of all but Ontario and Oklahoma those sentences name only a part, or name the state as an end of a range. The map shows less than the range: Wikipedia has one subspecies over the whole eastern half of the country, and of that half the map fills only Maine, Florida and Missouri. Minnesota and Illinois, which that sentence names for how far west the range goes, are not drawn. Wikipedia’s sentences name more states than are drawn here, Oregon, Utah and California among them. The Maritime Provinces, New Zealand and Hawaii, named in the lines below, are not drawn either.",
+    "text": "Six states are filled for a 1903 book’s words. Mexico, Manitoba, Ontario, Quebec, Maine, Florida and Oklahoma are filled for sentences of Wikipedia’s; of all but Ontario and Oklahoma those sentences name only a part, or name the state as an end of a range. The map shows less than the range. One of those sentences has a subspecies from Maine down to the north of Florida, and west into Missouri. For that sentence Maine is filled; Florida and Missouri are filled for other words, and Minnesota and Illinois, which the sentence names for how far west the range goes, are not drawn. Wikipedia’s sentences name more states than are drawn here, Oregon, Utah and California among them. The Maritime Provinces, New Zealand and Hawaii, named in the lines below, are not drawn either.",
     "of": [
      "map1",
      "map2",
