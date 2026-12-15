@@ -15889,7 +15889,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the volume's own list of illustrations for card 65,
   the volume's own lists of the birds collected and of its plates for card 700,
   and a second book for twenty-one cards).
-  Five more plates from books print neither name of their cards and have no line under `species`:
+  Six more plates from books print neither name of their cards and have no line under `species`:
+  the Forster's Tern's (card 126, `name-tie-book-other-file`),
   the Greater Prairie-Chicken's (card 139, `name-tie-unlettered`),
   the Inca Dove's (card 154, `name-tie-list`),
   the Northern Bobwhite's (card 174, `name-tie-book`),

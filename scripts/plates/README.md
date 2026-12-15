@@ -266,13 +266,13 @@ The record of such a plate is the same record, read from other files:
   and Hartert's *Die Vögel der paläarktischen Fauna* alone for the Great Grey Owl, whose plate in Gould is lettered *Strix Lapponica* and *Surnia cinerea* under its English title: Hartert has *Strix lapponica* as the name of the Lapland race of *Strix nebulosa* and *Strix cinerea* among the names of its American race;
   and the Qupanuaq, whose plate in Audubon is lettered *Harris' Finch*: the Catalogue enters that plate as *Fringilla harrisii* among the names of the species it heads *Zonotrichia querula*;
   and the Lazuli Bunting, whose plate in Audubon is lettered *Lazuli Finch*: the Catalogue enters that plate under the species it heads *Cyanospiza amœna* and gives *Passerina amœna*, Gray, among the names of the same bird).
-  Five more plates from books print neither name of their cards and have no line under `species`: the
-  Greater Prairie-Chicken's (card 139, `name-tie-unlettered`), the Inca Dove's (card 154,
-  `name-tie-list`), the Northern Bobwhite's (card 174, `name-tie-book`), the Spotted Towhee's (card
-  228, `name-tie-list`) and the Western Screech-Owl's (card 596, `name-tie-list`); their records
-  have a note in the line's place, of the kind that stands in the brackets here, which says which
-  name the plate letters, or that it letters none, and what ties that name to the card's bird ("How
-  a name is tied", below).
+  Six more plates from books print neither name of their cards and have no line under `species`: the
+  Forster's Tern's (card 126, `name-tie-book-other-file`), the Greater Prairie-Chicken's (card 139,
+  `name-tie-unlettered`), the Inca Dove's (card 154, `name-tie-list`), the Northern Bobwhite's (card
+  174, `name-tie-book`), the Spotted Towhee's (card 228, `name-tie-list`) and the Western
+  Screech-Owl's (card 596, `name-tie-list`); their records have a note in the line's place, of the
+  kind that stands in the brackets here, which says which name the plate letters, or that it letters
+  none, and what ties that name to the card's bird ("How a name is tied", below).
   The New Zealand Fairy Tern's plate (card 530) prints the name of its card's species, *Sternula nereis*, where the card's bird is
   the race of New Zealand, *Sternula nereis davisae*: its line says so, and that the plate's own book has no word of New Zealand
   and does not say of which race the two birds drawn are; its record has the note `race-not-told` beside the line, so that
