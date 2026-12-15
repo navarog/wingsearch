@@ -1138,7 +1138,7 @@ describe('ViewAddressService', () => {
         expect(places.again()).toEqual({ y: 640, cards: 40, filters: true, language: 'en' })
       })
 
-      it('is nothing for a card that lies over the puzzle: its entry keeps nothing, and a link in it leads to a card over the plain list', () => {
+      it('is nothing for a card that lies over the puzzle, whose entry keeps nothing: a link in it leads to a card over the plain list', () => {
         const address = leftForThePuzzle()
         // The puzzle's page adds an entry of its own for a guessed bird's card, at the puzzle's address.
         bar.routerWrites('')
@@ -1151,7 +1151,7 @@ describe('ViewAddressService', () => {
         expect(places.again()).toBeNull()
       })
 
-      it('is kept as the address had it, so a language that is held back is given up as on any list that is seen, and no cookie is written', () => {
+      it('is kept as the address had it: a language that is held back is given up as on any list that is seen, with no cookie', () => {
         // German as a language that has shipped with a printed edition behind it, and a browser that asks for it.
         languages = LANGUAGES.map(one => one.code === 'de' ? { ...one, state: 'shipped' as const, edition: 'Feuerland' } : one)
         browser = ['de-DE', 'en']
