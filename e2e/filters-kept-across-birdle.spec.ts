@@ -188,16 +188,16 @@ async function backBy(page: Page, door: Locator) {
 /**
  * Down the list until at least `cards` cards are drawn, and then to a place far down it where a
  * list rests. The scrolls are a script's, each to the page's end, where the list takes its next
- * cards: a wheel's scroll arrives after the wheel's event, and one that arrives late moves a page
- * that the test has gone on with. The place is two windows' heights above the list's end, out of
- * the reach in which the list takes cards, so the list takes none there, when it is left or when
- * it comes back.
+ * cards, and each is followed by the cards it brings: a wheel's scroll arrives after the wheel's
+ * event, and cards that are still on their way when the list is left are in the list's count and
+ * not on the page. The place is two windows' heights above the list's end, out of the reach in
+ * which the list takes cards, so the list takes none there, when it is left or when it comes back.
  */
 async function scrollDownTo(page: Page, cards: number) {
-  await expect(async () => {
+  for (let drawn = await tiles(page).count(); drawn < cards; drawn = await tiles(page).count()) {
     await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
-    expect(await tiles(page).count()).toBeGreaterThanOrEqual(cards)
-  }).toPass({ intervals: [100] })
+    await expect(tiles(page), 'a scroll to the page\'s end brings the list\'s next cards').not.toHaveCount(drawn)
+  }
   const y = await page.evaluate(() => {
     const end = document.querySelector('app-display .list-edge').getBoundingClientRect().top + scrollY
     const to = Math.round(end - 2 * innerHeight)
@@ -584,6 +584,14 @@ test('the place, far down: a list that is left from far down the page, by a clic
   await backBy(page, cardsDoor(page))
   await asLeft(page, left, 'after "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
+
+  // The page is the visitor's at their first touch: a wheel moves it, and it stays where the wheel left it.
+  const window = page.viewportSize()
+  await page.mouse.move(window.width - 60, window.height / 2)
+  await page.mouse.wheel(0, -400)
+  await expect.poll(async () => (await read(page)).y, 'the page follows the wheel').toBeLessThan(left.y - 100)
+  await rests(page)
+  expect((await read(page)).y, 'and stays where the wheel left it').toBeLessThan(left.y - 100)
 
   // Back and Forward are as before: the list's first entry is drawn anew, with its first cards.
   await page.goBack()
