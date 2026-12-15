@@ -2,7 +2,7 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { ZONE, at, guess, guessBox, helpSheet, rows, settled, wrongGuesses } from './daily'
+import { ZONE, at, birdleDoor, cardsDoor, guess, guessBox, helpSheet, rows, settled, wrongGuesses } from './daily'
 import { test as base, expect, firstPage, searchBox, tiles } from './fixtures'
 import { VersionsHost, nextVersion, versionsHost } from './two-versions'
 
@@ -393,6 +393,44 @@ test.describe('a new version of the site', () => {
       // With a mouse or a trackpad the guess field has the keyboard, as for anyone who has played.
       if (!isMobile) await expect(guessBox(page)).toBeFocused()
       expect(await page.evaluate(() => localStorage.getItem('wingsearch.daily')), 'the entry as the browser keeps it').toBe('{"v":1,"days":{},"seen":true}')
+    })
+
+    // A list that was searched and filtered, left for the puzzle by Birdle's door: the door "Cards"
+    // leads back to that list (e2e/filters-kept-across-birdle.spec.ts). What was left is kept on the
+    // puzzle's own entry of the browser's history, which a load of the page leaves as it is, so the
+    // load of the page's own on the puzzle loses nothing of it: the same search and filters and as
+    // many cards drawn. The tab's own storage holds the part's note and nothing of the list.
+    test('C3: the list that was left for the puzzle comes back by "Cards" after the load of its own on the puzzle, as it was left', async ({ page, host, versions }) => {
+      await page.clock.install({ time: at() })
+      await onDevice(page, versions, SEARCHED)
+      await scrollDown(page, 3000)
+      const far = await place(page)
+      expect(far.cards, 'cards drawn, down the list').toBeGreaterThan(firstPage(page))
+      const names = await tiles(page).locator('.title').allTextContents()
+      // A press on the door brings the page to the door first: the list is left from its top, with the cards that were drawn.
+      await birdleDoor(page).click()
+      await expect(page).toHaveURL(/\/wingsearch\/birdle$/)
+      await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+      await expect(helpSheet(page)).toBeHidden()
+      await settled(page)
+
+      host.publish('second')
+      const loads = loadsOf(page)
+      await front(page)
+      await shows(page, versions.second)
+      expect(loads.count, 'loads of the page: one of its own').toBe(1)
+      await expect(page).toHaveURL(/\/wingsearch\/birdle$/)
+      await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+      expect(Object.keys(await kept(page)), 'the keys of the tab\'s own storage').toEqual([KEY])
+      expect(JSON.stringify(await kept(page)), 'the tab\'s own storage holds nothing of the list\'s search').not.toContain('find')
+
+      await cardsDoor(page).click()
+      await expect(searchBox(page)).toHaveValue('e')
+      await expect.poll(() => place(page), { message: 'the list after the load of its own on the puzzle and "Cards"', timeout: 20_000 })
+        .toMatchObject({ address: far.address, cards: far.cards, y: 0 })
+      await expect(tiles(page).locator('.title'), 'the cards of the list, in their order').toHaveText(names)
+      await shows(page, versions.second, 'the list is of the second version')
+      expect(loads.count, 'loads of the page, after the way back to the list').toBe(1)
     })
   })
 

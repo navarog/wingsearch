@@ -88,7 +88,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
   // the list, as a sidebar at its left, and in a narrower one in the list's place, where the list is
   // not shown meanwhile. They are open when the page opens in a wide window and closed in a narrow
   // one, and a window that crosses that width opens or closes them. Whether they are open is kept
-  // nowhere: not between visits and not in the address.
+  // nowhere: not between visits and not in the address. One way remembers it: the list that a door
+  // of the band leads back to from the daily puzzle is drawn with the filters as they were left
+  // (DisplayComponent, which sets `filtersOpen` then).
   private readonly besideFrom = window.matchMedia(`(min-width: ${FILTERS_BESIDE}px)`)
   /** Whether the window is wide enough for the filters to stand beside the list. */
   readonly wide = signal(this.besideFrom.matches)
