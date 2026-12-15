@@ -30,6 +30,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
+  NOTE_YEAR_WITH_FILE_TIME,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1151,6 +1152,24 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a year that the page gives with the day and the hour of the file's own data (answered on 14 December 2026).
+      describe('a year that the page gives with the day and the hour of the file\'s own data', () => {
+        const dated: PlateNote = { kind: 'year-with-file-time' }
+        const told = 'The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; '
+          + 'the plate\'s own year was read nowhere else.'
+
+        it('says that the day and the hour are the file\'s and that the year was read nowhere else, and gives no day and no hour', () => {
+          expect(groundFacts(noted(dated), english)).toEqual([told])
+          expect(NOTE_YEAR_WITH_FILE_TIME.match(/\{\w+\}/g)).toBeNull()
+          expect(told).not.toMatch(/\d/)
+        })
+
+        it('is said in a language\'s own sentence', () => {
+          const german = 'Die Seite nennt das Jahr mit Tag und Uhrzeit der Datei.'
+          expect(groundFacts(noted(dated), words => words === NOTE_YEAR_WITH_FILE_TIME ? german : words)).toEqual([german])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1349,7 +1368,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

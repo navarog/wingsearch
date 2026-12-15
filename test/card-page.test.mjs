@@ -118,7 +118,8 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.',
     'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.',
     'The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.',
-    'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.'],
+    'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.',
+    'The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate\'s own year was read nowhere else.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).

@@ -2239,6 +2239,28 @@ beside the kind for a tie through a list,
 beside the kind for a tie through the plate's own book and beside the name the plate prints,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the kind for a year that the page gives with the day and the hour of the file's own data,
+on the made-up leaf of a book:
+which passes with the kind alone in its credit,
+also where the quoted row is the one that says when the picture was digitized,
+and is refused on a ground that rests on the year,
+with a row of the file's embedded data of another day,
+another month or another hour than the date field's,
+with a date field that holds a year alone or a day without an hour,
+with a date field whose year is another than the record's date,
+with words of the date field that the record does not quote,
+with a row that does not give when the data were made or a row without its name,
+with the row quoted from the page of another file,
+with one quote or with nothing quoted,
+beside the kind for a volume's year,
+beside the kind for a page's two years and beside the note that no year is known,
+with a sentence typed into it,
+and twice in a record.
+It runs `check-fetched.py` on a folder it makes with such a note:
+a row of the file's embedded data that the note quotes passes where the table of the made-up file page has it,
+and is refused with another value than the row's,
+under another row's name,
+and where the page holds the row's words outside that table.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17291,6 +17313,35 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The text of the second book is a `book` row of the fetch table, and `test/plates.test.mjs` fails on such a note whose text is a row of another kind.
   A plate with the note keeps its line under `species`, which says what the tie rests on as the note does.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_BOOK` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a year that the page gives with the day and the hour of the file's own data.**
+  `year-with-file-time`:
+  the date field of the plate's page gives one year together with a day and an hour,
+  and that day and that hour are those of the data stored in the file,
+  which the page shows in its table of the file's embedded data;
+  only the year is the page's word for the plate,
+  and nothing else that was read gives the plate's year;
+  the note quotes both from the plate's own page:
+  the words of the date field,
+  as the record quotes them under `read.date`,
+  and the row of that table that gives when the data were made;
+  the credit's sentence says that the page gives the year with a day and an hour that are those of the data stored in the picture file,
+  and that the plate's own year was read nowhere else.
+  **A note quotes a row of the table of a file's embedded data by the field `embedded data`,
+  with the row's name under `row` and the row's value as its words**,
+  and `check-fetched.py` holds such a quote to the table of the fetched page,
+  by the row's name and its value.
+  The import takes the note only on a ground that does not rest on the year,
+  as it takes the note for a page's two years,
+  and refuses it beside another note on a year,
+  where the date field's words hold no day and hour beside the year or another year than the record's date,
+  where they are not the words the record quotes,
+  where the row is none that gives when the data were made,
+  where the day,
+  the month,
+  the hour or the minute of the two quotes differ,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_WITH_FILE_TIME` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

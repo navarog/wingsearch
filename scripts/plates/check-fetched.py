@@ -60,6 +60,10 @@ holds no plate back, and the import then asks for a ground that rests on the pla
 script finds each quoted row in the table of the fetched page. And it reads the table the other
 way: a row of it that speaks of a copyright has to be a row the record quotes, unless the plate is
 held back, so that the import's rule cannot be passed by leaving such a row out of the record.
+A note can quote a row of that table too (a quote with the field "embedded data" and the row's
+name under "row": a year that the page gives with the day and the hour of the file's own data):
+this script finds the row in the table of the fetched page, by its name and its value, and not
+merely its words somewhere on the page.
 
 A page can state a licence in the words of the one who holds the copyright: "I, the copyright holder
 of this work, hereby publish it under the following license". Whom such a licence asks to be named is
@@ -249,6 +253,10 @@ def info_fields(raw):
 
 # A row of a file's embedded data that speaks of a copyright, as the import reads it (COPYRIGHT_ROW there): by its name or by its value.
 COPYRIGHT_ROW = re.compile(r'copyright|\(c\)|©|rights reserved|usage terms', re.I)
+
+
+# The field by which a note quotes a row of that table, as the import has it (EMBEDDED_FIELD there).
+EMBEDDED_FIELD = 'embedded data'
 
 
 def embedded_rows(raw):
@@ -574,7 +582,7 @@ def main():
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
-    histories = quoted_changes = embedded_quoted = copyright_rows = 0
+    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = 0
     held = decisions.get('held', {})
     for key, record in records.items():
         address = record['fetched']['page']['address']
@@ -629,6 +637,16 @@ def main():
                 if (squash(str(name)), squash(str(value))) not in on_the_page:
                     problems.append(f'{key} pageSays.embedded: the table of the file\'s embedded data on the fetched page has no row '
                                     f'{name!r} that says {value!r} ({address})')
+        # A row of the table that a note quotes (the field "embedded data", the row's name under "row") is a row of
+        # the table on the fetched page, by its name and its value.
+        for note in record.get('notes') or []:
+            for entry in (note.get('quotes') or []) if isinstance(note, dict) else []:
+                if not isinstance(entry, dict) or entry.get('field') != EMBEDDED_FIELD or 'in' in entry:
+                    continue
+                note_rows += 1
+                if (squash(str(entry.get('row', ''))), squash(str(entry.get('words', '')))) not in on_the_page:
+                    problems.append(f'{key} notes ({note.get("kind")}): the table of the file\'s embedded data on the fetched page has no row '
+                                    f'{entry.get("row")!r} that says {entry.get("words")!r} ({address})')
         # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
         # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
         # reads no page, so a row that the record leaves out would never be held to that.
@@ -695,6 +713,7 @@ def main():
           f'{embedded_quoted} rows of embedded data that records quote are rows of the tables on their pages; {copyright_rows} rows of those '
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
+          + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')

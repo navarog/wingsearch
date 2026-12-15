@@ -214,7 +214,7 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-with-file-time']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4049,6 +4049,10 @@ const MADE_UP_NOTES = {
     'name-tie-other-book': { kind: 'name-tie-other-book', name: 'Ardea minor', readings: ['ARDEA MINOR.', 'ARDEA MINOR.'], older: 'Ardea lentiginosus',
         quotes: [{ in: MADE_UP_OTHER_BOOK, words: 'ARDEA MINOR, Wils.' }, { in: MADE_UP_OTHER_BOOK, words: 'Ardea lentiginosus, Mont. Orn. Dict., Suppl.' },
             { in: MADE_UP_OTHER_BOOK, words: 'Ardea minor, Wils., Made-Up History of Shore Birds, vol. ii. pl. 12.' }] },
+    // A year that the page gives with the day and the hour of the file's own data: the words of the page's date field,
+    // as the record quotes them, and the row of the table of the file's embedded data that gives when the data were made.
+    'year-with-file-time': { kind: 'year-with-file-time',
+        quotes: [{ field: 'date', words: '23 November 1862, 13:48:33' }, { field: 'embedded data', row: 'Date and time of data generation', words: '13:48, 23 November 2022' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4095,6 +4099,8 @@ const MADE_UP_NOTE_RECORD = {
     },
     // The record quotes the name the print letters, as read on the plate.
     'name-tie-other-book': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
+    // The record quotes the words of the date field, which hold the year with a day and an hour.
+    'year-with-file-time': plate => { plate.read.date = [{ field: 'date', words: '23 November 1862, 13:48:33' }] },
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4146,6 +4152,7 @@ const NOTE_SENTENCES = {
     'age-from-plumage': ['NOTE_AGE_FROM_PLUMAGE', 'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.'],
     'name-word-unsure': ['NOTE_NAME_WORD_UNSURE', 'The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'],
     'name-tie-other-book': ['NOTE_NAME_TIE_OTHER_BOOK', 'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.'],
+    'year-with-file-time': ['NOTE_YEAR_WITH_FILE_TIME', 'The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate\'s own year was read nowhere else.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -6064,6 +6071,74 @@ test('a credit says that its date is the volume\'s, the edition\'s or the whole 
     assert.ok(books.length > 0 && books.every(([, plate]) => noteOf(plate, 'year-of-the-work') === undefined))
 })
 
+// A year that the page gives with the day and the hour of the file's own data (answered on 14 December 2026). The date
+// field of a file's page can give one year together with a day and an hour that are those of the data stored in the
+// file, which the page shows in its table of the file's embedded data: the day and the hour are the file's, and only
+// the year is the page's word for the plate. The note quotes both from the plate's own page: the words of the date
+// field, as the record quotes them, and the row of that table that gives when the data were made. The credit's
+// sentence says so and that the plate's own year was read nowhere else. The note stands only on a ground that does
+// not rest on the year, as the note for a page's two years does, and beside no other note on a year.
+test('a credit says that the page gives the year with the day and the hour of the file\'s own data, on a ground that does not rest on the year', needsPython, async () => {
+    const KIND = 'year-with-file-time'
+    const beside = other => plate => { withNote(KIND)(plate); MADE_UP_NOTE_RECORD[other](plate); plate.notes.push(structuredClone(MADE_UP_NOTES[other])) }
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        const taken = await tried(withNote(KIND))
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), { kind: KIND })
+        // The row that says when the picture was digitized gives when the data were made too.
+        const digitized = await tried(withNote(KIND, note => { note.quotes[1].row = 'Date and time of digitizing' }))
+        assert.equal(digitized.code, 0, digitized.stderr)
+        await refused([
+            // And the rule can fail.
+            ['embedded data of another day than the date field\'s', withNote(KIND, note => { note.quotes[1].words = '13:48, 24 November 2022' }),
+                /"notes" \(year-with-file-time\): the date field gives 23 November, 13:48, and the row of the file's embedded data 24 November, 13:48: the note is for a date field whose day, month, hour and minute are those of the file's own data/],
+            ['embedded data of the date field\'s day and of another hour', withNote(KIND, note => { note.quotes[1].words = '14:48, 23 November 2022' }),
+                /"notes" \(year-with-file-time\): the date field gives 23 November, 13:48, and the row of the file's embedded data 23 November, 14:48/],
+            ['embedded data of another month', withNote(KIND, note => { note.quotes[1].words = '13:48, 23 October 2022' }),
+                /"notes" \(year-with-file-time\): the date field gives 23 November, 13:48, and the row of the file's embedded data 23 October, 13:48/],
+            ['a date field with a year alone', withNote(KIND, (note, plate) => { plate.read.date = [{ field: 'date', words: '1862' }]; note.quotes[0].words = '1862' }),
+                /"notes" \(year-with-file-time\): the words quoted from the date field \('1862'\) hold no day and hour beside the year: the note is for a date field that gives a year with a day and an hour/],
+            ['a date field with a day and no hour', withNote(KIND, (note, plate) => { plate.read.date = [{ field: 'date', words: '23 November 1862' }]; note.quotes[0].words = '23 November 1862' }),
+                /"notes" \(year-with-file-time\): the words quoted from the date field \('23 November 1862'\) hold no day and hour beside the year/],
+            ['a date field whose year is another than the record\'s date',
+                withNote(KIND, (note, plate) => { plate.read.date = [{ field: 'date', words: '23 November 1834, 13:48:33' }]; note.quotes[0].words = '23 November 1834, 13:48:33' }),
+                /"notes" \(year-with-file-time\): the date field's words give the year 1834, and the record's date is 1862: the credit shows the one year of that field/],
+            ['words of the date field that the record does not quote', withNote(KIND, note => { note.quotes[0].words = '23 November 1862, 13:48:34' }),
+                /"notes" \(year-with-file-time\): the words quoted from the date field are words the record quotes under "read\.date", word for word/],
+            ['a row that does not give when the data were made', withNote(KIND, note => { note.quotes[1].row = 'File change date and time' }),
+                /"notes" \(year-with-file-time\): "row" is 'File change date and time', which is no row that gives when the data stored in the file were made \(Date and time of data generation, Date and time of digitizing\)/],
+            ['a row without its name', withNote(KIND, note => { delete note.quotes[1].row }),
+                /"notes" \(year-with-file-time\): "row" is None, which is no row that gives when the data stored in the file were made/],
+            ['the row quoted from the page of another file', withNote(KIND, note => { note.quotes[1] = { in: MADE_UP_OTHER_FILE, row: 'Date and time of data generation', words: '13:48, 23 November 2022' } }),
+                /"notes" \(year-with-file-time\): two quotes of the plate's own page: the words of its date field \("field": "Date"\), and one row of the table of the file's embedded data \("field": "embedded data", with the row's name under "row"\)/],
+            ['the date field alone', withNote(KIND, note => { note.quotes.pop() }),
+                /"notes" \(year-with-file-time\): two quotes of the plate's own page: the words of its date field/],
+            ['nothing quoted', withNote(KIND, note => { delete note.quotes }),
+                /"notes" \(year-with-file-time\): "quotes", the words of a fetched page the note rests on/],
+            ['the kind beside the kind for a volume\'s year', beside('year-of-the-work'),
+                /"notes" \(year-with-file-time\): the record also has the note "year-of-the-work", which is a note on the year too: this note says that the page gives one year, with the day and the hour of the file's own data, and stands beside no other note on a year/],
+            ['the kind beside the kind for a page\'s two years', beside('two-years-on-page'),
+                /"notes" \(year-with-file-time\): the record also has the note "two-years-on-page", which is a note on the year too/],
+            ['the kind beside the note that no year is known', beside('year-not-known'),
+                /"notes" \(year-with-file-time\): the record also has the note "year-not-known", which is a note on the year too/],
+            ['a sentence typed into the note', withNote(KIND, note => { note.sentence = 'The plate is of 1862.' }),
+                /"notes" \(year-with-file-time\): the kind and "quotes", and nothing else/],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+    // A ground that rests on the year of the plate: the made-up plate that stands on the year and the place of its book.
+    await onTheMadeUpPlate(async ({ refused }) => {
+        const words = '23 November 1918, 13:48:33'
+        await refused([
+            ['the kind on a ground that rests on the year', plate => {
+                plate.read.date = [{ field: 'date', words }]
+                plate.notes = [{ kind: KIND, quotes: [{ field: 'date', words }, { field: 'embedded data', row: 'Date and time of data generation', words: '13:48, 23 November 2022' }] }]
+            }, /"ground": the ground us-before-1929 rests on the year of the plate, and the note says that the page gives the year with the day and the hour of the file's own data and that it was read nowhere else: such a plate stands on a ground that does not rest on the year \(artist, cc0\) or on a licence alone/],
+        ])
+    }, MADE_UP_FACTS_RECORD)
+})
+
 // "year-not-known": no fetched page and no lettering gives the plate's year. The record then says "year not known"
 // where the year stands, quotes no year, and has this note with what was read for the year, named; it stands on a
 // ground that does not rest on the plate's year, or on a licence alone. The credit says "year not known" in the
@@ -7271,7 +7346,7 @@ test('a record that says nothing of a second version of its file is refused when
         const rendition = Buffer.from('the rendition of a file, for this test')
         mkdirSync(join(folder, 'files'))
         writeFileSync(join(folder, 'files/rendition'), rendition)
-        const check = (page, says, heldBack = {}, quotes = undefined, rows = undefined) => {
+        const check = (page, says, heldBack = {}, quotes = undefined, rows = undefined, notes = undefined) => {
             writeFileSync(join(folder, 'files/page'), page)
             const changed = structuredClone(plate)
             changed.fetched.page.sha256 = sha256(page)
@@ -7280,6 +7355,7 @@ test('a record that says nothing of a second version of its file is refused when
             else changed.pageSays.versions = says
             if (quotes !== undefined) changed.pageSays.changed = quotes
             if (rows !== undefined) changed.pageSays.embedded = rows
+            if (notes !== undefined) changed.notes = notes
             const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
             writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
                 row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
@@ -7353,6 +7429,26 @@ test('a record that says nothing of a second version of its file is refused when
         // A row that the record quotes and the page's table does not have.
         assert.match(withRows([HOLDER], { 'Copyright holder': '©2012 Another Photographer' }).stderr,
             /pageSays\.embedded: the table of the file's embedded data on the fetched page has no row 'Copyright holder' that says '©2012 Another Photographer'/)
+
+        // A note can quote a row of that table too (a quote with the field "embedded data" and the row's name under
+        // "row"): it is a row of the table on the fetched page, by its name and its value. That the row's words stand
+        // somewhere on the page is not enough.
+        const MADE = ['Date and time of data generation', '13:48, 23 November 2022']
+        const noteOfARow = (row, words) => [{ kind: 'year-with-file-time', quotes: [{ field: 'embedded data', row, words }] }]
+        const withANote = (page, notes) => check(page, undefined, {}, undefined, undefined, notes)
+        const quotedByANote = withANote(filePage(1, true, table([MADE, ['Software used', 'A Program']])), noteOfARow(...MADE))
+        assert.equal(quotedByANote.status, 0, quotedByANote.stderr)
+        assert.match(quotedByANote.stdout, / 1 rows of embedded data that notes quote are rows of the tables on their pages\./)
+        assert.doesNotMatch(once.stdout, /rows of embedded data that notes quote/)
+        // And the rule can fail: another value than the row's, a row of another name, and words that the page holds outside its table.
+        assert.match(withANote(filePage(1, true, table([MADE])), noteOfARow(MADE[0], '13:48, 24 November 2022')).stderr,
+            /notes \(year-with-file-time\): the table of the file's embedded data on the fetched page has no row 'Date and time of data generation' that says '13:48, 24 November 2022'/)
+        assert.match(withANote(filePage(1, true, table([['File change date and time', MADE[1]]])), noteOfARow(...MADE)).stderr,
+            /notes \(year-with-file-time\): the table of the file's embedded data on the fetched page has no row 'Date and time of data generation' that says '13:48, 23 November 2022'/)
+        const outside = withANote(filePage(1, true, `<p>${MADE.join(': ')}</p>` + table([['Software used', 'A Program']])), noteOfARow(...MADE))
+        assert.notEqual(outside.status, 0, 'a row that a note quotes, whose words the page holds outside the table of the file\'s embedded data')
+        assert.match(outside.stderr, new RegExp(`^${id} notes \\(year-with-file-time\\): the table of the file's embedded data on the fetched page has no row `
+            + '\'Date and time of data generation\' that says \'13:48, 23 November 2022\' .*\\n1 problem\\(s\\)\\.\\n$'))
 
         // Another number than the page's, either way, and a page without the list.
         assert.match(check(filePage(2), 3).stderr, /pageSays\.versions: the file history of the fetched page lists 2 version\(s\) and the record says 3;/)

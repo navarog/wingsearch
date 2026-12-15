@@ -105,7 +105,12 @@ a print from a book that letters a name which only a second book ties (answered 
 December 2026): that book lists the plate by its own work under a heading with the lettered
 name, beside a name whose species word is the card's, and the card's name as it is written
 today stands in neither book ("name-tie-other-book": the lettered name, as two readers read
-it alike; that other name; and the words of the one other book that hold the three). The
+it alike; that other name; and the words of the one other book that hold the three). And one
+kind is for a year that the page gives together with a day and an hour that are those of the
+data stored in the file (answered on 14 December 2026): only the year is the page's word for
+the plate, and nothing else that was read gives the plate's year ("year-with-file-time": the
+words of the page's date field, and the row of the page's table of the file's embedded data
+that gives when the data were made). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1515,6 +1520,24 @@ TWO_YEARS_ON_PAGE = 'two-years-on-page'
 # file of Wikimedia Commons sets that name equal to the card's scientific name; and the file's own page gives other
 # names. Every step is quoted from a fetched page. Neither is one of NAME_TIES: the first is for a plate that letters
 # no name, and the second gives the credit the hand-written name and the names the file's own page gives.
+# A year that the page gives with the day and the hour of the file's own data (answered on 14 December 2026). The date
+# field of a file's page can hold one year together with a day and an hour ("23 November 1834, 13:48:33") that are
+# those of the data stored in the file ("13:48, 23 November 2022", a row of the page's table of the file's embedded
+# data): the day and the hour are the file's, only the year is the page's word for the plate, and nothing else that
+# was read gives the plate's year. The note quotes both from the plate's own page: the words of the date field, as
+# the record quotes them under "read.date", and the row of the table that gives when the data were made. A quote of
+# a row of that table says so by its field (EMBEDDED_FIELD) and names the row ("row"). The note is allowed only on
+# a ground that does not rest on the year, as the note for a page's two years is: no ground is carried on such a
+# year. It stands beside no other note on a year.
+YEAR_WITH_FILE_TIME = 'year-with-file-time'
+# The field by which a note quotes a row of the table of a file's embedded data on the plate's own page: the quote
+# names the row ("row") and has the row's value as its words.
+EMBEDDED_FIELD = 'embedded data'
+# The rows of that table that give when the data stored in the file were made.
+DATA_MADE_ROWS = ('Date and time of data generation', 'Date and time of digitizing')
+# A day with its month and year, and an hour with its minute, as a file's page writes them.
+DAY_OF_A_DATE = re.compile(r'\b(\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})\b')
+HOUR_OF_A_DATE = re.compile(r'\b(\d{1,2}):(\d{2})(?::\d{2})?\b')
 NAME_TIE_PAGE_NAME = 'name-tie-page-name'
 NAME_TIE_OTHER_FILE = 'name-tie-other-file'
 NAME_TIES_BY_ANOTHER_PAGE = (NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE)
@@ -1578,7 +1601,9 @@ NAME_TIE_OTHER_BOOK = 'name-tie-other-book'
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_WITH_FILE_TIME)
+# The kinds of note on a year: a record has the first alone, and the last stands beside none of the others.
+NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2553,6 +2578,69 @@ def other_book_problems(record, note, kinds):
     return found
 
 
+def embedded_quotes(note):
+    """The quotes of a note that are rows of the table of the file's embedded data on the plate's own page: each
+    with the field EMBEDDED_FIELD, the row's name ("row") and the row's value as its words."""
+    return [quote for quote in note_quotes(note) if text(quote.get('field')) == EMBEDDED_FIELD and 'in' not in quote]
+
+
+def day_and_hour(words):
+    """The day, the month, the year, the hour and the minute that words give, or None where they do not give all five."""
+    day, hour = DAY_OF_A_DATE.search(text(words)), HOUR_OF_A_DATE.search(text(words))
+    return (int(day.group(1)), day.group(2), day.group(3), int(hour.group(1)), hour.group(2)) if day and hour else None
+
+
+def year_with_file_time_problems(record, note, kinds):
+    """A note on a year that the page gives with the day and the hour of the file's own data (YEAR_WITH_FILE_TIME,
+    answered on 14 December 2026). "quotes" are two, both of the plate's own page: the words of its date field, as the
+    record quotes them under "read.date", which hold the record's year with a day and an hour; and one row of the
+    table of the file's embedded data that gives when the data were made (DATA_MADE_ROWS), whose day, month, hour and
+    minute are those of the date field. Only the year is the page's word for the plate, so the note stands only on a
+    ground that does not rest on the year, and beside no other note on a year."""
+    kind, found = note['kind'], []
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    beside = [other for other in NOTES_ON_A_YEAR if other != kind and other in kinds]
+    if beside or text(record.get('date')) == YEAR_NOT_KNOWN:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0] if beside else YEAR_NOT_KNOWN_NOTE}", which is a note on the '
+                     f'year too: this note says that the page gives one year, with the day and the hour of the file\'s own data, and '
+                     f'stands beside no other note on a year')
+    if not unquoted:
+        quotes, years = note_quotes(note), years_of(record.get('date'))
+        dated, rows = [quote for quote in quotes if in_the_date_field(quote)], embedded_quotes(note)
+        read = [text(entry.get('words')) for entry in (record.get('read') or {}).get('date') or [] if isinstance(entry, dict) and in_the_date_field(entry)]
+        if len(quotes) != 2 or len(dated) != 1 or len(rows) != 1:
+            found.append(f'"notes" ({kind}): two quotes of the plate\'s own page: the words of its date field ("field": "Date"), and one row '
+                         f'of the table of the file\'s embedded data ("field": "{EMBEDDED_FIELD}", with the row\'s name under "row")')
+        elif text(dated[0]['words']) not in read:
+            found.append(f'"notes" ({kind}): the words quoted from the date field are words the record quotes under "read.date", word for '
+                         f'word: the credit shows the year of that field')
+        elif rows[0].get('row') not in DATA_MADE_ROWS:
+            found.append(f'"notes" ({kind}): "row" is {rows[0].get("row")!r}, which is no row that gives when the data stored in the file '
+                         f'were made ({", ".join(DATA_MADE_ROWS)})')
+        else:
+            of_the_page, of_the_file = day_and_hour(dated[0]['words']), day_and_hour(rows[0]['words'])
+            if of_the_page is None:
+                found.append(f'"notes" ({kind}): the words quoted from the date field ({dated[0]["words"]!r}) hold no day and hour beside the '
+                             f'year: the note is for a date field that gives a year with a day and an hour')
+            elif len(years) != 1 or of_the_page[2] != years[0]:
+                found.append(f'"notes" ({kind}): the date field\'s words give the year {of_the_page[2]}, and the record\'s date is '
+                             f'{text(record.get("date")) or "not there"}: the credit shows the one year of that field')
+            elif of_the_file is None:
+                found.append(f'"notes" ({kind}): the row quoted from the file\'s embedded data ({rows[0]["words"]!r}) holds no day and hour')
+            elif of_the_page[:2] + of_the_page[3:] != of_the_file[:2] + of_the_file[3:]:
+                found.append(f'"notes" ({kind}): the date field gives {of_the_page[0]} {of_the_page[1]}, {of_the_page[3]}:{of_the_page[4]}, and '
+                             f'the row of the file\'s embedded data {of_the_file[0]} {of_the_file[1]}, {of_the_file[3]}:{of_the_file[4]}: the '
+                             f'note is for a date field whose day, month, hour and minute are those of the file\'s own data')
+    if rests_on_the_year(record):
+        found.append(f'"ground": the ground {record.get("ground")} rests on the year of the plate, and the note says that the page gives the '
+                     f'year with the day and the hour of the file\'s own data and that it was read nowhere else: such a plate stands on a '
+                     f'ground that does not rest on the year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -2947,6 +3035,9 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == YEAR_WITH_FILE_TIME:
+            # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
+            found += year_with_file_time_problems(record, note, kinds)
         elif kind == NAME_TIE_OTHER_BOOK:
             # The name the print letters, a name of the second book whose species word is the card's, and that book's words that hold both.
             found += other_book_problems(record, note, kinds)

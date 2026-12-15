@@ -2773,6 +2773,12 @@ stands neither in the plate's own book nor in the book that ties it: one other b
 by its own work under a heading with the lettered name, beside a name whose species word is the
 card's (`name-tie-other-book`). "How a name is tied", below, has it.
 
+*A year that the page gives with the day and the hour of the file's own data.* A file whose page
+gives one year in its date field together with a day and an hour, where that day and hour are
+those of the data stored in the file, which the page shows in its table of the file's embedded
+data: only the year is the page's word for the plate, and nothing else that was read gives the
+plate's year (`year-with-file-time`). It is the first kind that quotes a row of that table.
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2809,6 +2815,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
+| `year-with-file-time` | its page gives one year together with a day and an hour that are those of the data stored in the file, and nothing else that was read gives the plate's year | the words of the page's date field, as the record quotes them, and the row of the page's table of the file's embedded data that gives when the data were made, quoted | "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3180,6 +3187,41 @@ it. The import refuses the note on any other ground, where the other year is the
 shows, where no quoted words of another field hold it, without the words of the date field, beside
 `year-not-known` and with anything else in it. No plate came in with the kind itself, and the rule
 is shown on the two made-up records.
+
+**`year-with-file-time`: the page gives the year with the day and the hour of the file's own
+data.** Answered on 14 December 2026. The date field of a file's page can hold one year together
+with a day and an hour, and the page's table of the file's embedded data can show that this day and
+this hour are those at which the data stored in the file were made, in another year: the day and
+the hour are the file's, only the year is the page's word for the plate, and nothing else that was
+read gives the plate's year:
+
+```json
+"date": "1834",
+"read": { "date": [{ "field": "Date", "words": "23 November 1834, 13:48:33" }] },
+"notes": [{ "kind": "year-with-file-time",
+            "quotes": [{ "field": "Date", "words": "23 November 1834, 13:48:33" },
+                       { "field": "embedded data", "row": "Date and time of data generation",
+                         "words": "13:48, 23 November 2022" }] }]
+```
+
+`quotes` are two, both of the plate's own page: the words of its date field, word for word as the
+record quotes them under `read.date`, which hold the one year of the record's `date` with a day and
+an hour; and one row of the table of the file's embedded data that gives when the data were made
+("Date and time of data generation" or "Date and time of digitizing"), whose day, month, hour and
+minute are those of the date field. **A quote of a row of that table has the field `embedded data`,
+the row's name under `row` and the row's value as its words**, and `check-fetched.py` holds it to
+the table of the fetched page, by the row's name and its value: that the words stand somewhere on
+the page is not enough. The credit's sentence says that the page gives the year with a day and an
+hour that are those of the data stored in the picture file, and that the plate's own year was read
+nowhere else; it gives no day and no hour. **The note is allowed only on a ground that does not rest
+on the year** (`artist`, `cc0`) or on a licence alone, as the note for a page's two years is: no
+ground is carried on such a year. The import refuses the note on any other ground, beside another
+note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`), where the words of the
+date field hold no day and hour beside the year or another year than the record's date, where they
+are not the words the record quotes, where the row is none that gives when the data were made,
+where the day, the month, the hour or the minute of the two quotes differ, and with anything else
+in it. No plate came in with the kind itself, and the rule is shown on the two made-up records and,
+for the row of the table, on a made-up file page.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
 
