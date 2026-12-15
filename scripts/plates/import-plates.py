@@ -111,7 +111,13 @@ for a title that was read only in pieces, on a file whose own page names no bird
 doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in
 full ("name-tie-pieces": the title as each of two readers read it, each doubted letter in square
 brackets; the pieces that both give letter for letter, in their order; and the other page's
-words that give the card's scientific name, with its words for its source). The
+words that give the card's scientific name, with its words for its source). And one kind is
+for a maker whom the page of another file names (answered on 14 December 2026): the file's own
+page names no artist, the line under the picture where such a print names who drew it could be
+read in neither of two readings, and the credit's maker and the year of that maker's death are of
+the page of one other file of Wikimedia Commons ("maker-from-other-file": what each of two
+readers made of the line, with no letter read; the words of the file's own page for its author,
+where it has such a field; and the other page's words for its author and for its source). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1591,6 +1597,17 @@ NAME_TIE_OTHER_BOOK = 'name-tie-other-book'
 # name, in order, and hold more than half of its letters. It is none of NAME_TIES: its sentence gives the pieces
 # and no name, and it does not say that the two files show one plate.
 NAME_TIE_PIECES = 'name-tie-pieces'
+# A maker whom the page of another file names (answered on 14 December 2026). The file is the scan of a whole volume,
+# and its page at Wikimedia Commons names no artist: its author is the society whose journal the volume is. The line
+# under the picture where such a print names who drew it could be read in neither of two readings. The credit's
+# maker and the year of that maker's death are from the page of ONE other file of Wikimedia Commons, and the credit
+# says so: the note holds what each of the two readers made of the line, in which no letter was read ("readings");
+# the words of the file's own page for its author, where it has such a field; and the other page's words for its
+# author, which hold the credit's maker and the year of death the ground counts, and for its source. It is for a
+# record whose ground rests on its makers, and it does not say that the two files show one plate.
+MAKER_FROM_OTHER_FILE = 'maker-from-other-file'
+# The field of a file's page that names who made the file.
+OTHER_PAGE_AUTHOR = 'Author'
 # A letter that a reading doubts: the reading sets it in square brackets.
 DOUBTED = re.compile(r'\[[^\]]*\]')
 # A piece of a title: words of letters alone.
@@ -1598,7 +1615,7 @@ PIECE = re.compile(r'[^\W\d_]+(?: [^\W\d_]+)*')
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2671,6 +2688,76 @@ def name_pieces_problems(record, note, kinds):
     return found
 
 
+def maker_other_file_problems(record, note, kinds):
+    """A note on a maker whom the page of another file names (MAKER_FROM_OTHER_FILE, answered on 14 December 2026), on a
+    file of Wikimedia Commons whose own page names no artist. "readings" is what each of two readers made of the line
+    under the picture where such a print names who drew it: neither read a letter of it, and each reading sets what
+    it could not read in square brackets. "quotes" are, of the file's own page ("field"), its words for its author,
+    where it has such a field, which do not hold the credit's maker; and, of the page of ONE other file of Wikimedia
+    Commons ("in", each with its field), that page's words for its author (the field "Author"), which hold the
+    credit's maker and the year of death the ground counts, and its words for its source (the field "Source"). The
+    record stands on a ground that rests on its makers, and quotes no line of the print that says who made it. The
+    credit gives the other page's source. That the other file shows this plate is said nowhere: it stays a judgement
+    of the words quoted, written down in the note."""
+    kind, found = note['kind'], []
+    names = drew(record)
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS} whose own page names no artist; the record of a book '
+                     f'names its makers, or its plate letters them')
+    if record.get('ground') not in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the credit says that the maker and the year of that maker\'s death are from the page of another '
+                     f'file, so the note is for a record whose ground rests on its makers ({", ".join(GROUNDS_ON_THE_MAKERS)})')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers made of the line where such a print names who drew it, '
+                     f'what could not be read in square brackets: two readings')
+    else:
+        read = next((reading for reading in readings if re.search(r'[^\W_]', DOUBTED.sub('', reading))), None)
+        if read is not None:
+            found.append(f'"notes" ({kind}): the reading {read!r} holds letters outside its square brackets, so a piece of the line was '
+                         f'read: the note is for a line that neither reader could read; a line that was read in part has the note '
+                         f'"{MAKER_UNSURE}", and one that was read names the maker itself')
+    if lettered_makers(record):
+        found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), '
+                     f'so the line was read: the credit names that one, and the note is left out')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        own = [quote for quote in quotes if 'in' not in quote]
+        others = [quote for quote in quotes if 'in' in quote]
+        own_page = text((record.get('scan') or {}).get('page'))
+        pages = sorted({text(quote['in']) for quote in others})
+        named = lambda words: names is not None and all(plain(name.strip().split(' ')[-1]) in plain(words) for name in names)
+        died = (record.get('evidence') or {}).get('died')
+        if names is None:
+            found.append(f'"notes" ({kind}): the credit names nobody whom the page of another file could name')
+        elif len(pages) != 1 or not COMMONS_PAGE.fullmatch(pages[0]) or pages[0] == own_page:
+            found.append(f'"notes" ({kind}): the words quoted from another page ("in") are of the page of ONE other file of {COMMONS}, '
+                         f'and not of the plate\'s own page or of any other page')
+        elif not all(text(quote.get('field')) for quote in others):
+            found.append(f'"notes" ({kind}): each of the words quoted from the page of the other file has its field ("field")')
+        elif any(named(quote['words']) for quote in own) or named(text((record.get('pageSays') or {}).get('artist'))):
+            found.append(f'"notes" ({kind}): the file\'s own page names {text(record.get("artist"))}: the credit names whom its own page '
+                         f'names, and the note is left out')
+        elif not any(quote['field'] == OTHER_PAGE_AUTHOR and named(quote['words']) for quote in others):
+            found.append(f'"notes" ({kind}): no words quoted from the field "{OTHER_PAGE_AUTHOR}" of the other file\'s page name '
+                         f'{text(record.get("artist"))}: the credit names whom that page names as its author')
+        elif not any(quote['field'] == OTHER_PAGE_AUTHOR and str(died) in years_of(quote['words']) for quote in others):
+            found.append(f'"notes" ({kind}): no words quoted from the field "{OTHER_PAGE_AUTHOR}" of the other file\'s page hold {died}, the '
+                         f'year of death the ground counts ("evidence.died"): the credit says that this year is from that page')
+        elif not any(quote['field'] == SOURCE_FIELD for quote in others):
+            found.append(f'"notes" ({kind}): the note also quotes what the page of the other file gives as its source (the field '
+                         f'"{SOURCE_FIELD}"): the credit says where that page says its file is from')
+    beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says that the credit names the one its own '
+                     f'page gives: this note says that the page of another file names the maker, and the two do not stand together')
+    if set(note) - {'kind', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -3071,6 +3158,9 @@ def notes_problems(record):
         elif kind == NAME_WORD_UNSURE:
             # The one word of the lettered name that was read for certain, as two readings give it, and the page's words that give the card's name.
             found += name_word_unsure_problems(record, note, kinds)
+        elif kind == MAKER_FROM_OTHER_FILE:
+            # What two readers made of the maker's line, which neither could read, and the other file's page that names the maker.
+            found += maker_other_file_problems(record, note, kinds)
         elif kind == NAME_TIE_PIECES:
             # The title as two readings give it, the pieces both give letter for letter, and the other file's page that gives the name in full.
             found += name_pieces_problems(record, note, kinds)
@@ -3138,7 +3228,8 @@ def notes_credit(record):
     of names ties gives the list's spelling beside the lettered name, where the two differ by that letter. An age that
     rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
-    name of that book whose species word is the card's. A title that was read only in pieces gives the pieces, as
+    name of that book whose species word is the card's. A maker whom the page of another
+    file names gives what that page gives as its source. A title that was read only in pieces gives the pieces, as
     one text with " … " between them, and what the page of the other file gives as its source."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
@@ -3161,6 +3252,9 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the name of the species, which the print letters alone, on the card of a race
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
+              # the source that the page of the other file gives, where that page names the maker
+              **({'source': next(quote['words'].strip() for quote in note_quotes(note) if 'in' in quote and quote.get('field') == SOURCE_FIELD)}
+                 if note['kind'] == MAKER_FROM_OTHER_FILE else {}),
               # the pieces of a title that both readings give letter for letter, and the source the other file's page gives
               # (the pieces go into the credit as one text, with " … " between them, where the letters stand that were not read for certain)
               **({'pieces': ' … '.join(piece.strip() for piece in note['pieces']),

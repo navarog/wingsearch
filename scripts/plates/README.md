@@ -2778,6 +2778,11 @@ picture spells the card's scientific name with letters that two readings doubt: 
 the pieces that both readings give letter for letter and says that the name in full is from the
 page of one other file, with what that page gives as its source (`name-tie-pieces`). "How a name
 is tied", below, has it.
+*A maker whom the page of another file names.* A file of Wikimedia Commons that is the scan of a
+whole volume, whose own page names no artist, and whose line under the picture, where such a
+print names who drew it, could be read in neither of two readings: the credit names the maker
+whom the page of one other file names, with the year of death that page gives, and says so,
+with what that page gives as its source (`maker-from-other-file`).
 
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
@@ -2816,6 +2821,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 | `name-tie-pieces` | a file of Wikimedia Commons whose own page names no bird; the title under the picture spells the card's scientific name, two readings doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in full | the title as each of two readers read it, each doubted letter in square brackets; the pieces that both give letter for letter, in their order, which stand in the card's scientific name and hold more than half of its letters; and words of the other file's page, each with its field, that give the card's scientific name, with that page's words for its source | "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
+| `maker-from-other-file` | a file of Wikimedia Commons whose own page names no artist; the line under the picture where such a print names who drew it could be read in neither of two readings; and the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons | what each of two readers made of the line, with what could not be read in square brackets and no letter outside them; the words of the file's own page for its author, where it has such a field; and the other page's words for its author, which hold the credit's maker and the year of death the ground counts, and for its source, each with its field | "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3469,7 +3475,7 @@ page of the other file a `file` row, each without a card, with its address, the 
 request, its size and its SHA-256, like every row. `test/plates.test.mjs` takes a `category` row
 only for a page of a category of Wikimedia Commons that a note `name-tie-page-name` quotes, and a
 `file` row only for a file page of Wikimedia Commons that is no plate's own and that a note
-`name-tie-other-file`, `name-tie-book-other-file` or `name-tie-pieces` (below) quotes; it fails on such a note
+`name-tie-other-file`, `name-tie-book-other-file`, `name-tie-pieces` or `maker-from-other-file` (below) quotes; it fails on such a note
 whose other page is no row of the kind its kind names. A file found by the bird's name whose record has a note of either kind has no line
 under `species` in `decisions.json`: the note says the tie, and the test holds the file to it. No
 plate came in with the two kinds themselves.
@@ -3697,6 +3703,47 @@ in full among it. `check-fetched.py` finds the quoted words on the fetched page 
 file, and `test/plates.test.mjs` fails on such a note whose other page is no `file` row of the
 fetch table. The sentence is a row of the translators' sheets that no language has translated.
 No plate came in with the kind itself.
+**`maker-from-other-file`: a maker whom the page of another file names** (answered on 14 December
+2026). The note `maker-unsure` says that the credit names the one "its page gives", and that page
+is the plate's own. A plate that is cut from the scan of a whole volume has a page that names no
+artist: its author is the society or the firm whose volume it is. Where the print's own line
+could not be read either, the maker can still be named by the page of one other file, and the
+credit then says exactly that:
+
+```json
+"read": { "artist": [{ "in": "<the address of the other file's page>", "words": "<its words that name the maker>" }],
+          "died": [{ "who": "<the maker>", "died": 1899, "in": "<the same address>", "words": "<its words that give the year>" }] },
+"notes": [{ "kind": "maker-from-other-file",
+            "readings": ["<what the first reader made of the line: what could not be read, in square brackets>", "<the same, of the second>"],
+            "quotes": [{ "field": "Author", "words": "<the words of the plate's own page for its author, where it has the field>" },
+                       { "in": "<the address of the other file's page>", "field": "Author", "words": "<its words for its author, with the maker and the year of death>" },
+                       { "in": "<the same address>", "field": "Source", "words": "<what that page gives as its source>" }] }]
+```
+
+`readings` are what each of two readers made of the line under the picture where such a print
+names who drew it: neither read a letter of it, so a reading holds nothing outside its square
+brackets but spaces and points. The words quoted from the other file's page each have their
+field; those of the field "Author" hold the credit's maker and the year of death the ground
+counts, and the page's words for its source are quoted too (the field "Source"). The note is for
+a record whose ground rests on its makers, because its sentence says where the year of death is
+from. The page of the other file is a `file` row of the fetch table; the record quotes it under
+`read` for its artist and the year, and `test/plates.test.mjs` takes a record's own quote of
+such a row only where the record's note of this kind quotes the same page.
+
+The credit's sentence says that the page of the scan names no artist, that the line could not be
+read, and that the credit's artist and the year of that artist's death are from the page of
+another file, with what that page gives as its source. **It does not say that the two files
+show one plate.** The import refuses the note on a plate from a book; on a ground that does not
+rest on the makers; with one reading, or a reading that holds a letter outside its square
+brackets (a line that was read in part has `maker-unsure`, and one that was read names the maker
+itself); on a record that quotes a maker's line as read on the plate; where the plate's own page
+names the credit's maker, in the note's quote of it or in what the record says the page says;
+with words of the plate's own page as the other file's, of two other pages or of a page that is
+no file page of Wikimedia Commons; with words of the other page without their field; where no
+words of that page's field "Author" hold the credit's maker, or the year of death the ground
+counts; without that page's words for its source; beside `maker-unsure`, `maker-line-unread` or
+`maker-not-lettered`; and with anything else in it. The sentence is a row of the translators'
+sheets that no language has translated. No plate came in with the kind itself.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

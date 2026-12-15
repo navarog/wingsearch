@@ -2263,6 +2263,28 @@ beside another note on how a name is tied,
 with the title in full typed into it,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a maker whom the page of another file names,
+on a file of the pack that stands on its artist's year,
+changed so that its own page names a society:
+which passes with the other page's source in its credit,
+also where the plate's own page has no author field,
+and is refused where the other page's Author words lack the credit's maker or the year of death the ground counts,
+where the maker stands in another field of that page,
+without that page's words for its source,
+where the plate's own page names the credit's maker,
+with the plate's own page,
+two pages or a person's page as the other file's,
+with words without their field,
+with nothing quoted,
+with a reading that read a piece of the line or holds a name,
+with one reading,
+on a record that quotes a maker's line read on the plate,
+beside the note for a maker's line that was not read for certain or of which nothing was read,
+on a ground that rests on the year,
+with a name typed into it,
+twice in a record,
+and on the made-up leaf of a book.
+It holds a row of another file's page to being quoted by a record's own quotes only where the record's note `maker-from-other-file` quotes the same page.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17347,6 +17369,37 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with anything else in it.
   The page of the other file is a `file` row of the fetch table, which `test/plates.test.mjs` takes where a note of this kind quotes it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_PIECES` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker whom the page of another file names.**
+  `maker-from-other-file`:
+  the file is the scan of a whole volume,
+  and its page at Wikimedia Commons names no artist;
+  the line under the picture where such a print names who drew it could be read in neither of two readings;
+  the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons;
+  the note has what each of the two readers made of the line,
+  with no letter read,
+  the words of the file's own page for its author,
+  where it has such a field,
+  and the other page's words for its author and for its source,
+  each with its field;
+  the credit's sentence says that the page of the scan names no artist,
+  that the line could not be read,
+  and that the credit's artist and the year of that artist's death are from the page of another file,
+  with what that page gives as its source.
+  It does not say that the two files show one plate.
+  The note `maker-unsure` is not bent to such a file: its sentence says that the credit names the one its own page gives.
+  The import refuses the note on a plate from a book,
+  on a ground that does not rest on the makers,
+  with a reading that holds a letter outside its square brackets,
+  on a record that quotes a maker's line as read on the plate,
+  where the plate's own page names the credit's maker,
+  where the other page's Author words lack the credit's maker or the year of death the ground counts,
+  without that page's words for its source,
+  beside `maker-unsure`,
+  `maker-line-unread` or `maker-not-lettered`,
+  and with anything else in it.
+  The page of the other file is a `file` row of the fetch table, and `test/plates.test.mjs` takes a record's own quote of such a row only where the record's note of this kind quotes the same page.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_FROM_OTHER_FILE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

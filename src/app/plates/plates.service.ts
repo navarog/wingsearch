@@ -109,6 +109,10 @@ export interface PlateLicence {
  * letters. `pieces` are the pieces that both readings give letter for letter, in their order,
  * with ` … ` where a doubted letter stands, and `source` is what the page of one other file of
  * Wikimedia Commons, which gives the name in full, gives as its own source.
+ * `maker-from-other-file` (answered on 14 December 2026) is for a file whose own page names no
+ * artist and whose maker's line could not be read: the credit's artist and the year of that
+ * artist's death are from the page of one other file of Wikimedia Commons, and `source` is what
+ * that page gives as its own source.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -137,6 +141,7 @@ export type PlateNote =
   | { kind: 'name-word-unsure', word: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'name-tie-pieces', pieces: string, source: string }
+  | { kind: 'maker-from-other-file', source: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -511,6 +516,15 @@ export const NOTE_NAME_TIE_OTHER_BOOK = phrase('The plate letters this bird {nam
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_PIECES = phrase('The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.')
+/**
+ * A maker whom the page of another file names (answered on 14 December 2026), on a file whose
+ * own page names no artist and whose line under the picture could be read in neither of two
+ * readings. What the page of the other file gives as its source goes where the braces are. The
+ * sentence says where the credit's artist and the year of death are from; it does not say that
+ * the two files show one plate.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_FROM_OTHER_FILE = phrase('The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit\'s artist and the year of that artist\'s death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -580,6 +594,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
     // eslint-disable-next-line max-len
     case 'name-tie-pieces': return { text: NOTE_NAME_TIE_PIECES, place: '{pieces}', fill: note.pieces, second: { place: '{source}', fill: note.source } }
+    case 'maker-from-other-file': return { text: NOTE_MAKER_FROM_OTHER_FILE, place: '{source}', fill: note.source }
     default: return null
   }
 }

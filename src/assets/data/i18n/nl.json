@@ -14500,6 +14500,9 @@
     },
     "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.": {
       "Translated": null
+    },
+    "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.": {
+      "Translated": null
     }
   },
   "parameters": {

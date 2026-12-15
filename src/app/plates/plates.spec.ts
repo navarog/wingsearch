@@ -31,6 +31,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
   NOTE_NAME_TIE_PIECES,
+  NOTE_MAKER_FROM_OTHER_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1179,6 +1180,32 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a maker whom the page of another file names (answered on 14 December 2026).
+      describe('a maker whom the page of another file names', () => {
+        const noteOfIt: PlateNote = { kind: 'maker-from-other-file', source: 'The Ibis, ser. 1, vol. 1' }
+        const told = 'The page of this scan names no artist, and the line under the picture where such a print names who drew it '
+          + 'could not be read. The credit\'s artist and the year of that artist\'s death are from the page of another file '
+          + 'of Wikimedia Commons, which volunteers write; that page gives its source as The Ibis, ser. 1, vol. 1.'
+
+        it('says where the artist and the year of death are from, with the other page\'s source', () => {
+          expect(groundFacts(noted(noteOfIt), english)).toEqual([told])
+          expect(NOTE_MAKER_FROM_OTHER_FILE.match(/\{\w+\}/g)).toEqual(['{source}'])
+          // It does not say that the plate's own page gives the artist, or that the two files show one plate.
+          expect(told).not.toMatch(/its page gives|same (?:plate|print|picture)|one (?:plate|print)/)
+        })
+
+        it('puts the source where a language\'s own sentence has its place', () => {
+          const german = 'Künstler und Todesjahr stammen von der Seite einer anderen Datei, die als Quelle {source} nennt.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_MAKER_FROM_OTHER_FILE ? german : words))
+            .toEqual(['Künstler und Todesjahr stammen von der Seite einer anderen Datei, die als Quelle The Ibis, ser. 1, vol. 1 nennt.'])
+        })
+
+        it('is the English sentence where a translation has lost the place of the source', () => {
+          const lost = 'Künstler und Todesjahr stammen von der Seite einer anderen Datei.'
+          expect(groundFacts(noted(noteOfIt), words => words === NOTE_MAKER_FROM_OTHER_FILE ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1377,7 +1404,8 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces',
+          'maker-from-other-file']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
