@@ -416,6 +416,9 @@ how many there are and each one's members in the data's order,
 how a member is said in a name,
 that a value is a member only of its own family and only as the data has it,
 every card by its number with its kind and whether its page ends with the part about the bird,
+what a spec says of a card's part and plate through `tryCards` in the place of the bundle's two lists,
+which is how the specs of the count have a card of each kind whatever the data holds,
+with every other card as the lists have it and every card so again once they are put back,
 a card's number read from an address and nothing else of it,
 and the section of a bird's part that a press stands in.
 `src/app/count-search.spec.ts` holds what a typed search came to:
