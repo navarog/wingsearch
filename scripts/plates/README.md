@@ -105,7 +105,7 @@ One entry per plate, by card id:
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
 | `ground` | why the plate is in the public domain: one of the seven grounds below. A plate that rests on a licence alone has none |
-| `evidence` | what the ground rests on, and `evidence.read`: where that was read |
+| `evidence` | what the ground rests on, and `evidence.read`: where that was read. A record that rests on a licence alone needs none |
 | `licence` | the licence that asks for credit, where the page of the scan or of the picture states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them); `of`, `holder`, `title` and `notice` where they apply; and for a ShareAlike licence `offered` (the licence this site's picture is offered under) and `freer` (which freer pictures of the bird were looked at). "A licence that asks for credit", below, has each |
 | `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
 | `read` | where each thing the site shows was read, in the words of a fetched page (below) |
@@ -769,6 +769,11 @@ ShareAlike licence: its page states CC BY-SA 3.0 in its holder's own words and n
 as the account that put the file there ("A page that speaks as the holder of the file", below), and
 its record has a ground of its own beside that licence, `printed-by-1849`.
 A plate can also rest on a licence alone, with no `ground`; a person's own picture always does.
+Such a record needs no `evidence` either: the import asks no ground of a record that has a licence,
+and the test of what a credit shows (`test/plates.test.mjs`) reads the record as the import does. It
+asks no evidence and no year of death of it, and holds its licence, a listed one with the address of
+its text, and whom the licence asks to be named to the words the record quotes. A record with neither
+a ground nor a licence, and a record with a ground and no evidence, are refused there in words.
 One plate of the pack does, the forty-fourth licensed one: the Scarlet Ibis's (card 674), a library's
 scan of an etching of 1731 to 1743 whose page states CC BY-SA 4.0 and no public domain
 ("The first plate that rests on a licence alone, in the pack since 14 December 2026: card 674", below).

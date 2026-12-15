@@ -1466,6 +1466,14 @@ test('what a credit shows is in the words its record quotes', () => {
             // Words printed on the plate itself are read on its picture, so they name no page.
             assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined), `${id}: "on"`)
         }
+        // What a record stands on: a ground, with what the ground rests on ("evidence"), or, where it claims no ground,
+        // its licence alone. Such a record is read here as the import reads it: no evidence and no year of death is
+        // asked of it, and its licence is held to the record's quoted words below, as every licence is. A record with
+        // neither stands on nothing, and a ground without its evidence rests on nothing that was read.
+        const onALicenceAlone = plate.ground === undefined && plate.licence !== undefined
+        assert.ok(plate.ground !== undefined || plate.licence !== undefined, `${id}: a record with neither a ground nor a licence stands on nothing`)
+        assert.ok(onALicenceAlone || (plate.evidence !== null && typeof plate.evidence === 'object'),
+            `${id}: a record with a ground has its "evidence", what the ground rests on`)
         // They are quoted for a plate from a book, which the survey did not read. A file of Wikimedia Commons has them
         // only where it was found later by the bird's name, for the lettering that says who drew the print, or that
         // nobody is named, and for the name the print is lettered with; and, on the ground that rests on the year of
@@ -1529,7 +1537,7 @@ test('what a credit shows is in the words its record quotes', () => {
                     assert.ok(other.who?.trim() && other.what?.trim() && other.died === 'year not read'
                         && plate.read.artist.some(entry => entry.on === 'plate' && plain(entry.words).includes(plain(other.who.split(' ').pop()))), `${id}: ${other.who}`)
             } else assert.equal(plate.evidence.others, undefined, `${id}: "evidence.others" is for the ground died-by-1955`)
-        } else if (plate.evidence.painter) {
+        } else if (plate.evidence?.painter) {
             const { who, died } = plate.evidence.painter
             assert.ok(plate.read.died.some(entry => entry.who === who && entry.died === died && entry.words.includes(String(died))), `${id}: ${who}`)
         } else {
@@ -1546,6 +1554,13 @@ test('what a credit shows is in the words its record quotes', () => {
             assert.ok(wordsOf(plate, 'also').some(words => plain(words).includes(plain(species))), `${id}: ${species}`)
         // The licence, and whom it asks to be named: both in the page's words.
         if (plate.licence !== undefined) {
+            // A record that rests on its licence alone: the licence is a listed one, with the address of its text, and
+            // names whom it asks to be named, each of which the words quoted are then held to.
+            if (onALicenceAlone) {
+                const listed = LICENCES[titleOf(plate.licence)]
+                assert.ok(listed !== undefined && plate.licence.url === listed.url, `${id}: a record that rests on a licence alone names a listed licence with the address of its text`)
+                assert.ok(plate.licence.author?.trim(), `${id}: a record that rests on a licence alone names whom its licence asks to be named`)
+            }
             // Every passage quoted for the licence states it: one that named a port would be another licence.
             assert.ok(wordsOf(plate, 'licence').length > 0 && wordsOf(plate, 'licence').every(words => LICENCES[titleOf(plate.licence)].states.test(words)),
                 `${id}: ${titleOf(plate.licence)} is not what each of ${JSON.stringify(wordsOf(plate, 'licence'))} states`)
