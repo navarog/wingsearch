@@ -928,7 +928,9 @@ test('nothing but a spec can say of a card what the two lists of the bundle say 
 
   // What a spec says is kept in one place, which holds nothing until a spec says something: it is
   // written where it is made and in `tryCards`, and without an argument `tryCards` empties it again.
+  // The file itself names `tryCards` where it makes it and nowhere else, so nothing in it calls it.
   const code = read(FILE).replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+  assert.equal([...code.matchAll(/\btryCards\b/g)].length, 1, `${FILE} names \`tryCards\` where it makes it and nowhere else`)
   assert.match(code, /^let tried: Map<number, \{ part\?: boolean, plate\?: boolean \}> \| null = null$/m,
     'on the site nothing is said of any card')
   const written = [...code.matchAll(/\btried\b(\s*:[^=\n]*)?\s*=[^=>]/g)]
