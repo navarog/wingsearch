@@ -36,6 +36,11 @@ leaves what only the making of a new page reads: the tools of a batch, the write
 choice of a book's passages, the lists of the batches. A name in a list takes the files of one folder; only `**`
 reaches into the folders below, so a new kind of file in a new folder is on neither list until somebody puts it there.
 
+A hand-over that lacks a name of TAKE is refused as well: the repository would be left without a file that its build
+reads. One list of the build came to TAKE when the repository had pages already, the build's list of people, which
+the build reads for the name of the one who signed an account. A hand-over is asked for it once the repository
+holds a file of it (ONCE_KEPT below).
+
 Standard library only. No request.
 """
 import json

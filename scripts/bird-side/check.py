@@ -24,7 +24,10 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 revision, the place and the hash of its sentence and none of its words, and its box names both; the
                 status is Wikidata's, with what it means, or, where Wikidata gives the bird none with a reference,
                 the page says so in the build's fixed words, in the one tile the build writes for it, and states
-                none; what the card prints is what the site's card data says;
+                none; what the card prints is what the site's card data says, and a line of the page's own that
+                rests on a value of the card names a value this check reads there (the nest type or the name),
+                keeps the passage the build writes for that value as the card data has it today, is the card's
+                alone, and has the card's block in its box and the card's line among the page's sources;
                 a line of an open data set is made by one of the build's fixed patterns that a second reader read
                 true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;

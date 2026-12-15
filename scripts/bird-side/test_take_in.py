@@ -39,6 +39,15 @@ on that folder and on changed copies of it:
                              files of the build;
   no list of ties            or none of the two files it is made from, of its tool, of the checker's changed copies
                              of its pages: each refused, exit 2, the file named as one the repository keeps;
+  the list of people         the build's shared list of people and a person's own file, each made up here: exit 1,
+                             each listed among the files of the build. A file one folder below the folder of the
+                             people, and a file of another kind in that folder: each refused, exit 2, as a file on
+                             neither list;
+  no list of people          a hand-over without it, handed to a copy of the way in that lies in a made-up
+                             repository (the way in knows its repository by where it lies itself): the two names
+                             of the people are named as lacking where that repository holds a file of theirs,
+                             each by its own, and are not asked where it holds none. So the repository's own
+                             pages, given out again, are taken as they are until a hand-over has brought the list;
   more files of the build    than the list of them shows (200 lines): exit 1, a file that was here and changes is
                              listed before the new ones, and the list says how many it does not show;
   a page the record lacks    refused, exit 2.

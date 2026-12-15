@@ -21,6 +21,14 @@ test tries its own measure once: the first fault, asked for at another statement
 The faults are planted where the pages have the thing they change, looked up when the test runs: none names a
 bird, so a newer hand-over is tested by the same list. A fault that cannot be planted on any page fails.
 
+Where no page of the repository need have the thing, a page with it is made in memory, of a page that is there and
+in the generator's own lines, read from the repository's copy of the build: a part that is not written, a line of
+an open data set, a Range without a map, a page that shows no status, a line of the page's own that rests on a
+value of the game card. A page that shows no status is made once for each wording in which the build says what was
+read for the status, and its measure and its faults are tried on the page of each wording, named with it: the
+wordings are read from the build when the test runs. For each such page a measure says the other side of its
+faults: the page as the build makes it is named for nothing but its hashes.
+
 `npm run test:data` runs this (test/bird-side.test.mjs). Standard library only. No request.
 """
 import html
