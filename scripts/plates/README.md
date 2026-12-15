@@ -2902,7 +2902,10 @@ no feature of the plumage**: what a book says of the adult's plumage is no quote
 page, and the import refuses a quote of another page and anything typed into the note. It also
 refuses the note where a reading or the quoted words hold a word for an age (`AGE_WORDS` in the
 import: adult, young, juvenile, old and their short forms, and the French, Latin, German and
-Dutch words old prints letter, "ad.", "juv.", "jeune", "adulte" among them), where the two
+Dutch words old prints letter, "ad.", "juv.", "jeune", "adulte" among them; since 15 December
+2026 also subadult, yearling, "pull.", "Jugendkleid", and two words that say an age together,
+`AGE_PHRASES`: "first-year", "first plumage"), where anything else that the record quotes as
+read on the plate holds such a word, whatever the two readings give, where the two
 readings differ, where the record does not quote that lettering as read on the plate, where the
 quoted words do not name the card's bird, and where the age is no word of the list. That the
 plumage is a young bird's stays a judgement of whoever looked at the plate, written down in the
@@ -3277,10 +3280,18 @@ anything but that one letter, where the list also has the name as the plate lett
 the quoted words do not hold it as a whole name, and in a note of any other kind. Before this
 the import looked for the lettered name anywhere in the list's words, found it as the beginning
 of the longer one, and the credit then said that the list has the name the plate letters, which
-was not so letter for letter. The three other kinds that hold a name to words of Wikispecies
-(`name-tie-unlettered`, `name-tie-older` and `name-tie-page-name`) look for the name in the
-quoted words as before; when this was built, each such name of the pack's records, eight names
-of seven records with those of `name-tie-list`, stood in its list as a whole name.
+was not so letter for letter.
+
+**The three other kinds that hold a name to a list hold it the same way** (since 15 December 2026):
+`name-tie-unlettered`, `name-tie-older` and `name-tie-page-name`. The name a book gives a leaf
+that letters none, the older name of a tie in two steps, in the note's words and in the record's
+own quote of that page, the other bird such a note names, and the name a file's own page gives
+with the card's scientific name, in the words of Wikispecies or of the pages of categories:
+each stands in the quoted words as a whole name, and the import refuses a note where one is only
+the beginning of a longer word, in words that say so. Until then those three looked for the
+name anywhere in the quoted words. They have no `listed`: a list that spells such a name another
+way ties nothing for them. Every such name of the pack's records stands in its list as a whole
+name.
 
 **`name-tie-page`: the file's own page gives the card's scientific name.**
 
@@ -3511,6 +3522,16 @@ of ONE other file of Wikimedia Commons are the words of fields of that page, eac
 address (`in`) and its field (`field`): they hold the book's name, as a whole name, and the card's
 scientific name.
 
+**Which field holds which name.** The credit says that the other page gives the book's name as an
+older name of the bird it names by the card's scientific name, so the two names stand in two
+fields of that page, and the fields' own names say which is which: the field with the book's name
+is one whose name says that it gives an older name ("Old Latin name"; the import's
+`OLDER_NAME_FIELD` has the words it knows: old, older, former, obsolete, synonym, basionym,
+protonym), and the field with the card's scientific name is not such a field. The import refuses
+the two fields swapped, one field that holds both names, and a book's name in a field that says
+nothing of an older name (since 15 December 2026). A page that says it in other words is not
+read so: its record is then not written with this note.
+
 **The spelling.** The book's name and the other page's older name are the same letter for letter,
 capitals aside, or they differ in one thing alone: one ends in a single "i" where the other ends
 in "ii", the ending of a name made from a person's name, which old books write both ways. The
@@ -3572,7 +3593,9 @@ the same and hold the number, and the record quotes the number under `read.name`
 `"on": "plate"`. The words the record quotes from the plate hold no word of the book's name: a
 print that letters that name is the first form's. `book` is the name the plate's own book gives
 the bird of that plate, as in the first form, and the book's quoted words that hold it **hold the
-plate's number too**.
+plate's number too, and no second plate number**: they are the one entry that names the bird
+with its plate, and the import refuses words that run over two entries and so hold the number
+of the entry before or after (since 15 December 2026).
 
 **The number.** The book's words have the number as the note gives it, letter for letter,
 capitals aside; or with ONE letter otherwise, where the letter that stands in its place is no
@@ -3651,7 +3674,9 @@ plate's own book (what that book says of its plate's name is `name-tie-book`'s),
 texts, or of a page that is no text of a book's scan at the Internet Archive; where the quoted
 words hold the card's scientific name (the tie is then plain); where no quoted words are a
 heading with the lettered name; where no quoted line holds the title of the record's work, or
-that line lacks the lettered name; where no quoted words hold `older` as a whole name; beside
+holds it only as the end of a longer title (a line that cites a "Synopsis of the Birds of
+Australia" does not list "The Birds of Australia": `lists_the_work()`, since 15 December 2026),
+or that line lacks the lettered name; where no quoted words hold `older` as a whole name; beside
 another note on how a name is tied, beside `race-not-told`, `name-word-unsure`, `printedName` or
 `nameOfAnother`; and with anything else in it. `check-fetched.py` finds the quoted words in the
 fetched text of the second book. `test/plates.test.mjs` fails on such a note whose text is no
@@ -5528,7 +5553,7 @@ One plate came into the pack on 15 December 2026: the Mountain Bluebird's (card 
 
 | plate | what the source gives and the print is lettered with | what became of the cut |
 |---|---|---|
-| Mountain Bluebird (170) | The leaf: [n542](https://archive.org/details/reportsofexplora10unit/page/n542/mode/1up); the credit is artist not named · Reports of Explorations and Surveys · 1858–1859. The print: above the ruled frame, at the left, the line of the survey, whose letters both readings give and whose points are not settled, and at the right "Birds", one long rule and "Plate XXXV"; nothing under the frame and nothing inside it: no name of a bird, no number of a figure, no line of a maker. The tie: the plate letters no name of a bird; the report on the birds of that survey, in the same volume, heads its entry for the bird "(10.) SIALIA ARCTICA, Swainson, (p. 224.)—Arctic Bluebird." and names the plate in the same line, where a machine read the plate's number as "XXXY" (quoted under read.name from the text of the scan, as a machine read it); Sialia arctica is an older name of the card's bird, Sialia currucoides, which rests on the page Wikimedia Commons has for another file of the same plate. | edited after the cut: the plain cut took the bird's pale belly for paper, so that the ground showed through the bird between the wing and a loose strip of the belly's lower edge, and it kept a wedge of the scan's paper between the tail, the wing and the branch: the picture is cut again with a smaller limit for closed gaps, which clears that wedge, and inside one box round the belly the bird stands by its own mask, so that the belly shows as the scan has it; everywhere else the picture is the cutter's own cut, with the perch's pale broken top, a faint see-through rim under the vent's outline and the branch's ragged lower end as the cutter left them |
+| Mountain Bluebird (170) | The leaf: [n542](https://archive.org/details/reportsofexplora10unit/page/n542/mode/1up); the credit is artist not named · Reports of Explorations and Surveys · 1858–1859. The print: above the ruled frame, at the left, the line of the survey, whose letters both readings give and whose points are not settled, and at the right "Birds", one long rule and "Plate XXXV"; nothing under the frame and nothing inside it: no name of a bird, no number of a figure, no line of a maker. The tie: the plate letters no name of a bird; the report on the birds of that survey, in the same volume, heads its entry for the bird "(10.) SIALIA ARCTICA, Swainson, (p. 224.)—Arctic Bluebird." and names the plate in the next line, where a machine read the plate's number as "XXXY" (quoted under read.name from the text of the scan, as a machine read it); Sialia arctica is an older name of the card's bird, Sialia currucoides, which rests on the page Wikimedia Commons has for another file of the same plate. | edited after the cut: the plain cut took the bird's pale belly for paper, so that the ground showed through the bird between the wing and a loose strip of the belly's lower edge, and it kept a wedge of the scan's paper between the tail, the wing and the branch: the picture is cut again with a smaller limit for closed gaps, which clears that wedge, and inside one box round the belly the bird stands by its own mask, so that the belly shows as the scan has it; everywhere else the picture is the cutter's own cut, with the perch's pale broken top, a faint see-through rim under the vent's outline and the branch's ragged lower end as the cutter left them |
 
 ### The plate that was cut again to one figure of its sheet: card 699
 

@@ -2148,6 +2148,9 @@ which passes with the lettered name and the book's name in its credit,
 and with the page's spelling too where that page spells the book's name with a last "i" against "ii",
 either way round,
 and is refused where the other page's words lack the card's scientific name,
+where the two fields of the other page are swapped,
+where one field holds both names,
+where the field with the book's name does not say that it gives an older name or the field with the card's name does,
 where the two spellings differ by another letter,
 where the page's name only begins as the book's does,
 with the page's spelling given where the two are alike,
@@ -2176,6 +2179,7 @@ also where the book's text has the number with one letter that is no letter of a
 and where the page spells the book's name with a last "i" against "ii",
 and is refused with a passage that lacks the card's scientific name or the book's name,
 with words of the book whose number differs by a letter of a Roman number or by two letters or that have no number,
+with words of the book that hold two plate numbers,
 without the number as the text has it where the two differ and with it where they are alike,
 with a print whose lettering holds a word of the book's name or the card's English name,
 with two readings of the number that differ,
@@ -2191,7 +2195,13 @@ which passes with the age in its credit,
 also where the page's words name the bird by its English name alone,
 and is refused with a reading that holds "Adult",
 a short form or a French word for an age,
+with a record that quotes such a word as read on the plate where the two readings leave it out,
 with words of the page that hold "juvenile",
+"subadult",
+"yearling",
+"first-year",
+"pull.",
+"Jugendkleid" or "in first plumage",
 with two readings that differ,
 with one reading,
 with a lettering that the record does not quote as read on the plate,
@@ -2223,6 +2233,7 @@ on the made-up leaf of a book:
 which passes with the lettered name and the second book's name in its credit,
 also where the second book cites the work without its article and where its text lies under a machine of the Internet Archive,
 and is refused with a listing line without the lettered name or without the title of the record's work,
+with a listing line that names another work whose title ends with the work's,
 without a heading with the lettered name,
 with no quoted name that has the card's species word,
 with such a name that no quoted words hold,
@@ -2266,6 +2277,14 @@ where the list also has the name as the plate letters it,
 where the quoted words do not hold it,
 without words,
 and in a tie that rests on the plate's own book.
+It holds the three other kinds whose tie goes through a list to the letter as well:
+a leaf that letters no name,
+a name tied in two steps,
+in the note's words,
+in the record's own quote and for the other bird the note names,
+and the name the file's own page gives,
+by Wikispecies and by pages of categories,
+each refused where the list has the name only as the beginning of a longer word.
 It runs `check-fetched.py` on a folder it makes with such notes:
 quoted words that the fetched page of Wikispecies or the text of the plate's book does not hold are refused,
 and so is a quoted category that the made-up file page is not filed under,
@@ -16920,6 +16939,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   in a second wording (`NOTE_NAME_TIE_LIST_SPELLED`),
   gives both spellings and says that they differ by one letter at the end.
   `listed` is refused where the two are alike, where they differ by anything else, where the list also has the name as the plate letters it, and in a note of another kind.
+  **Every other tie that goes through a list holds its name the same way** (since 15 December 2026):
+  the name a book gives a leaf that letters none (`name-tie-unlettered`),
+  the older name of a tie in two steps (`name-tie-older`),
+  in the note's words and in the record's own quote of that page,
+  with the other bird such a note names,
+  and the name a file's own page gives with the card's scientific name (`name-tie-page-name`),
+  in the words of Wikispecies or of the pages of categories.
+  A name that is only the beginning of a longer word there is refused, and none of the three has a `listed`.
   `name-tie-page`: words of the file's own page, in a field that is no category, give the card's scientific name.
   `name-tie-category`: only a category of the file's page gives it; the note quotes the category and nothing else, and the credit says that the plate's page files it under the card's bird.
   `name-tie-book`: a text of the plate's own book gives the name the plate letters and the card's scientific name.
@@ -17193,6 +17220,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the two fields of the other file's page,
   each quoted with the page's address and its field;
   the credit's sentence says the three and that the tie rests on that one page.
+  **The fields' own names say which name is the older** (since 15 December 2026):
+  the two names stand in two fields,
+  the field with the book's name is one whose name says that it gives an older name ("Old Latin name", `OLDER_NAME_FIELD` in the import),
+  and the field with the card's scientific name is not such a field.
   It does not say that the two files show the same plate, and not that the print's own title was found in a list: no fetched page says either.
   **The book's name and the page's older name are the same letter for letter, capitals aside, or differ in one thing alone: one ends in a single "i" where the other ends in "ii".**
   The note then holds the page's spelling as well (`older`), and the credit's sentence, in a second wording, gives both and says that they differ by one letter at the end.
@@ -17224,6 +17255,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   capitals aside,
   or with one letter that is no letter of a Roman number in the place of one,
   which is what a machine makes of a worn letter.
+  They hold no second plate number: words that run over two entries of the book are refused (since 15 December 2026).
   The note then holds the number as the text has it as well (`machine`).
   A number that differs by a letter of a Roman number, or by two letters, is another plate's and is refused.
   The page of the one other file is quoted by its two fields or by one passage of its own text (`"passage": true`) that holds the book's name,
@@ -17252,7 +17284,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   that this was read from its plumage,
   and that neither the plate nor its page says so.
   It names no book and no feature of the plumage.
-  The import refuses the note where a reading or the quoted words hold a word for an age (`AGE_WORDS`),
+  The import refuses the note where a reading or the quoted words hold a word for an age (`AGE_WORDS`, and two words that say one together, `AGE_PHRASES`),
+  where anything else the record quotes as read on the plate holds one (since 15 December 2026),
   where the two readings differ,
   where the record does not quote the lettering as read on the plate,
   where the words quoted are of another page or do not name the card's bird,
@@ -17311,6 +17344,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   where the quoted words hold the card's scientific name,
   where no quoted words are a heading with the lettered name,
   where the line that lists the plate's work lacks the lettered name or no quoted line holds the title of the record's work,
+  or holds it only as the end of a longer title,
   where no quoted words hold `older` as a whole name,
   beside another note on how a name is tied or beside the name the plate prints,
   and with a sentence typed into it.
