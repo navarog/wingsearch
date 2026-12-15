@@ -1,0 +1,956 @@
+{
+ "bird": "Corvus cornix",
+ "slug": "hooded-crow",
+ "name": "Hooded Crow",
+ "sources": {
+  "wikipedia": "Hooded_crow",
+  "wikidata": "Q25405"
+ },
+ "why": [
+  "The lead is the two colours: the article opens its description with the grey body and the black head, wings and tail, the 1899 book says the grey is all that parts it from its black relative; the article’s section on the genes says how little lies behind it. The names in many languages (grey crow, fog crow) say the same and stand under Its names.",
+  "Where the sources give numbers they are drawn: the length against the spread wings (Wikipedia’s and Wikidata’s), and the days on the eggs against the days until the young fledge. The book’s long paragraph on where the bird is found makes the map the largest part of the page; its fills are put together passage by passage so that the other parts keep their room. Wikidata gives no status, so Conservation says so and tells numbers, the law and the oldest bird."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf435",
+  "alt": "An old black-and-white engraving of a crow standing on a shore, seen from the side and facing left. Its head and throat, its wings and its tail are dark, and its back and underside are pale; behind it are the sea with a small boat, a few birds in the air and clouds.",
+  "credit": "From Saunders, 1899, p. 245, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A crow in grey and black",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This crow is ash-grey, except for its head and throat, its wings, its tail and the feathers of its thighs: those are black. So are its legs and its bill.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says that in its plumage the grey colour is the only thing that sets it apart from the carrion crow.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Researchers read almost the whole genome of both crows and found the two nearly the same in their genes. One small part of the genome, under 0.28%, is not put to use in the hooded crow, and that gives its body the lighter feathers.",
+      "on": [
+       "wp:Genetic_difference_from_carrion_crows/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Where the two crows meet they regularly pair, and their young can breed in turn. Yet on each side of that meeting line the all-black crows mate almost only with all-black ones, and the hooded crows with hooded ones.",
+      "on": [
+       "wp:Genetic_difference_from_carrion_crows/p1/s4",
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "48–52",
+        "unit": "cm",
+        "as": "48 to 52 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "105",
+        "unit": "cm",
+        "as": "105 cm",
+        "on": [
+         "wp:Description/p1/s9"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "510",
+        "unit": "g",
+        "as": "on average 510 g",
+        "on": [
+         "wp:Description/p1/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "of": "span-wd",
+        "label": "Its wings, as Wikidata has them",
+        "kind": "span",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Males tend to be the bigger birds; apart from that, male and female look much the same.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A chick just out of the egg is much blacker than its parents. A young bird is duller in colour, has eyes that are greyish or bluish, and at first a red mouth.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "crabs"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is omnivorous and a constant scavenger, with a diet much like the carrion crow’s: scraps, carrion (animals found dead), small mammals and smaller birds, among other things.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is an egg thief on sea cliffs: it takes the eggs of cormorants, gulls and other birds while the owners are away, and will go into puffins’ burrows for eggs as well.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six brown-speckled blue eggs",
+        "on": [
+         "wp:Nesting/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "eggs, 4–5 in number",
+         "to": "eggs, 4–5 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–19",
+        "unit": "days",
+        "as": "17–19 days",
+        "on": [
+         "wp:Nesting/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "32–36",
+        "unit": "days",
+        "as": "32 to 36 days",
+        "on": [
+         "wp:Nesting/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Until the young fledge",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bulky heap of sticks, normally in a tall tree. Old buildings, pylons and ledges of cliffs may serve too, and now and then a nest is on the ground or near it.",
+      "on": [
+       "wp:Nesting/p1/s3",
+       "wp:Nesting/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book names more places: inland rocks, low bushes, clumps of papyrus, the ground among heather, and even the roofs of huts.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blue with brown speckles and measure 4.3 cm by 3.0 cm. Only the female sits on them, and the male feeds her.",
+      "on": [
+       "wp:Nesting/p1/s6",
+       "wp:Nesting/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often hides food to eat later, meat and nuts above all, in places like a rain gutter, a flower pot or the earth under a bush.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Hooded crows can get themselves tools, such as a stick to reach food stuck in a crack or a tiny hole.",
+      "on": [
+       "wp:Diet/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voiceb",
+      "say": "An 1899 book on this crow and the carrion crow: practised ears are said to tell their call-notes apart quite well.",
+      "on": [
+       "food1",
+       "nest5",
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "On the mainland of Scotland",
+       "to": "Orkneys and Shetlands"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "In Ireland also it is common",
+       "to": "In Ireland also it is common"
+      }
+     },
+     {
+      "area": [
+       "FIN",
+       "su-RUE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "habits1",
+       "from": "Finland, Northern Russia",
+       "to": "Finland, Northern Russia"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map13",
+       "word": "habits1",
+       "from": "In Scandinavia",
+       "to": "In Scandinavia"
+      },
+      "why": {
+       "id": "map13w",
+       "say": "the book has the bird common in Scandinavia; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+       "on": [
+        "habits1"
+       ]
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map14",
+       "word": "nest1",
+       "from": "In Wales it is rare",
+       "to": "In Wales it is rare"
+      },
+      "why": {
+       "id": "map14w",
+       "say": "the book calls the bird rare in Wales; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler",
+       "on": [
+        "nest1"
+       ]
+      }
+     },
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map8",
+       "word": "range5",
+       "from": "Colonies of the Hooded Crow are dotted about Central Germany",
+       "to": "extend to Slavonia"
+      }
+     },
+     {
+      "area": [
+       "su-FXC",
+       "su-ITD",
+       "su-ITX",
+       "su-ITY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map10",
+       "word": "nest2",
+       "from": "It nests, however",
+       "to": "it is resident"
+      }
+     },
+     {
+      "area": [
+       "EGY",
+       "SYR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map11",
+       "word": "nest3",
+       "from": "To North-west Africa",
+       "to": "as far as the Persian Gulf"
+      }
+     },
+     {
+      "area": "AFG",
+      "kind": "lives",
+      "word": {
+       "id": "map12",
+       "word": "name1",
+       "from": "inhabits Afghanistan",
+       "to": "inhabits Afghanistan"
+      },
+      "why": {
+       "id": "map12w",
+       "say": "Wikipedia names the book’s race, sharpii, where it tells of the subspecies of the hooded crow, and has migrating birds get as far as Afghanistan",
+       "on": [
+        "name1",
+        "wp:Subspecies/p1/s1",
+        "wp:Subspecies/p1/s2",
+        "wp:Distribution/p3/s1"
+       ]
+      }
+     },
+     {
+      "area": "IMN",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "in the Isle of Man it nests annually",
+       "to": "in the Isle of Man it nests annually"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "a regular and numerous visitor to England",
+       "to": "it departs in spring"
+      }
+     },
+     {
+      "area": [
+       "CHE",
+       "su-FXX",
+       "su-ESX"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map9",
+       "word": "range5",
+       "from": "in Switzerland, France and Spain, the bird is only a winter-visitor",
+       "to": "in Switzerland, France and Spain, the bird is only a winter-visitor"
+      }
+     },
+     {
+      "area": "FRO",
+      "kind": "all-year",
+      "word": {
+       "id": "map5",
+       "word": "range4",
+       "from": "In the Færoes",
+       "to": "occasionally visits Iceland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "East Prussia",
+       "to": "pass over Heligoland"
+      },
+      "why": "East Prussia and Heligoland are no areas of the map’s set, and over Heligoland the flocks only pass"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "name1",
+       "from": "visits North-west India in winter",
+       "to": "visits North-west India in winter"
+      },
+      "why": "the book names only the north-west of that land, a small part beside the whole, and only for the winter visits of one race; the land is left unfilled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "name1",
+       "from": "Turkestan, and Siberia as far as Tomsk",
+       "to": "Turkestan, and Siberia as far as Tomsk"
+      },
+      "why": "no area of the map’s set has the name Turkestan, an old region. A ruling of 7 Dec 2026 draws a book’s Siberia as Russia in Asia; here the book gives Tomsk as how far this race goes (“as far as”), so only a part of Siberia is meant, and Russia in Asia is left unfilled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each area is filled whole, though the book often names a part: the mainland of Scotland, the north of Russia (its part in Europe is drawn), the centre of Germany, which stands under “Lives” for its colonies though flocks also winter in northern Germany west of the Elbe. France, Spain and Italy are drawn as their main parts. For the book’s “Scandinavia” Norway (its main part) and Sweden are filled, and Wales is filled though the book calls the bird rare there: both by rulings of the map’s owner. Iceland and North-west Africa (only visited), Majorca, the Cyclades, Galizia and Slavonia (no area of the map has those names) and the Persian Gulf (a limit) stand in the legend’s words and are not drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "range4",
+     "habits1",
+     "range5",
+     "nest2",
+     "nest3",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CYP",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "ISR",
+      "JOR",
+      "TUR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p3/s1",
+      "from": "Turkey, Greece, Cyprus, Iraq, Iran, Jordan, Egypt, and Israel"
+     }
+    },
+    {
+     "area": "su-NIR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p2/s1",
+      "from": "Ireland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899. Greece, Turkey, Cyprus, Israel, Jordan, Iran and Iraq are added for a sentence of Wikipedia’s, which names Egypt too, and Northern Ireland for another, which has the bird breed all over Ireland. The winter lands are the book’s: the lines below do not name France, Spain or Switzerland, and the second says that such visitors to Britain were commoner in the past. Norway and Sweden are filled for the book’s “Scandinavia”, and Wales though the book calls the bird rare there. The book’s North-west India and Turkestan fill nothing, nor does its Siberia, where it has the bird only as far as Tomsk. Denmark and the lands of Europe’s east and south-east that lie between Germany, Russia and Greece, which the first line below takes in, are left plain too.",
+    "of": [
+     "map1",
+     "map9",
+     "mapw1",
+     "mapw2",
+     "nd3",
+     "nd4",
+     "rng1",
+     "rng2",
+     "map13",
+     "map14"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across the north, the east and the south-east of Europe and, in parts, the Middle East. Egypt, Israel, Jordan, Iraq, Iran, Turkey, Cyprus and Greece are named as lands where it can be found, and migrating birds get as far as Afghanistan.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the British Isles it breeds all over Ireland, and regularly in Scotland’s north and west, on its islands and on the Isle of Man. In autumn some migrants reach Britain’s east coast; in the past it was a commoner visitor.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s2",
+       "wp:Distribution/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Europe alone, hooded and carrion crows together are estimated at 14 to 34 million birds. Their joint range is an estimated 10 million square kilometres.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Farmers regularly kill this crow, and so do people on grouse estates. Since 1981 it has been protected by a law, called Wildlife and Countryside Act: to kill, injure or capture one knowingly is illegal.",
+      "on": [
+       "wp:Nesting/p4/s1",
+       "wp:Nesting/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life",
+      "say": "The oldest hooded crow on record was 16 years, 9 months old. How long one usually lives is not known; for the carrion crow it is four years.",
+      "on": [
+       "wp:Nesting/p2/s2",
+       "wp:Nesting/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It drops crabs and molluscs to break them, as the carrion crow does. In Scotland, empty sea-urchin shells used to be called “crow’s cups”.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A hooded crow can copy human language, as parrots can. Like all crows it is remarkably intelligent.",
+      "on": [
+       "wp:Diet/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The Royston Crow is a local newspaper, started in 1855, in the town of Royston in Hertfordshire. The hooded crow is on that town’s coat of arms as well.",
+      "on": [
+       "wp:Cultural_significance/p2/s2",
+       "wp:Cultural_significance/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Scotland is where the name “hooded crow” is first known, early in the 16th century. People there know it locally as the “hoodie”; in Northern Ireland, as a grey crow.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3",
+      "say": "“Grey crow” is also what its name means in Irish and Welsh, and in Spanish, Italian, Swedish, Danish and several Slavic languages. In Dutch it is the “pied crow”, in German the “fog crow”, in Hungarian the “dolman crow”.",
+      "on": [
+       "wp:Etymology/p1/s4",
+       "wp:Etymology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "namold",
+      "say": "In eastern England, where it was a scarce visitor that came from Scandinavia for the winter, it has had old local names such as Danish crow, winter crow and Royston crow.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In 2002 the British Ornithologists’ Union split it from the carrion crow as a species of its own. The new global AviBase, in 2025, counted the hooded and the carrion crow as one species again.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758 and gave it the name Corvus cornix. In Latin, Corvus means “raven” and cornix means “crow”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "By the sea, seaweed is often woven into the nest, and wire and the bones of animals are frequently built in too.",
+   "on": [
+    "wp:Nesting/p1/s5"
+   ],
+   "why": "the page stands at 60 statements; Nesting keeps the article’s places for a nest and the 1899 book’s"
+  },
+  {
+   "say": "A tale of the Faroes: on Candlemas morning a girl threw a stone, a bone and a lump of turf at one of these crows; what the bird did next told her whom she would marry.",
+   "on": [
+    "wp:Cultural_significance/p1/s3"
+   ],
+   "why": "a custom of people and long to tell; the three fun facts are things the bird does, and a town that carries it"
+  },
+  {
+   "say": "In Irish stories the bird sits on a dying hero’s shoulder; in Ireland and in the highlands of Scotland it goes with fairies, and Scottish shepherds of the 1700s made it offerings so that it would leave their sheep alone.",
+   "on": [
+    "wp:Cultural_significance/p1/s1",
+    "wp:Cultural_significance/p1/s2"
+   ],
+   "why": "beliefs of people, not facts about the bird; the card’s own line is about the fairies, and a page shows nothing of the card but the nest"
+  },
+  {
+   "say": "It is one of 37 birds of Norway pictured in a room of the palace of Norway’s king, in Oslo.",
+   "on": [
+    "wp:Cultural_significance/p3/s1"
+   ],
+   "why": "about a room in a palace; the town with the crow in its arms is the livelier fact of this kind"
+  },
+  {
+   "say": "The gun clubs of County Cork in Ireland shot over 23,000 of them in two years, early in the 1980s.",
+   "on": [
+    "wp:Nesting/p4/s2"
+   ],
+   "why": "a count of birds shot; the line on farmers and the law says enough for a reader of ten"
+  },
+  {
+   "say": "The great spotted cuckoo uses it as a host of second choice, and as the usual one where magpies are missing, as in Israel and Egypt.",
+   "on": [
+    "wp:Nesting/p3/s1",
+    "wp:Nesting/p3/s2"
+   ],
+   "why": "what a cuckoo’s host is would have to be explained, and no sentence in hand explains it"
+  },
+  {
+   "say": "Nesting comes later where it is colder: from the middle of May in the north-west of Russia, in Shetland and in the Faroes, at the end of February round the Persian Gulf, and in April in the warmer parts of Europe.",
+   "on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "It moults once a year, in autumn; its flight is slow and heavy and usually straight.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The hooded crow by itself has something like three million territories in Europe, Russia left out; the zone where the two crows mix is slowly moving to the north-west.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "left out for length; the count of the two crows together stands in Conservation"
+  },
+  {
+   "say": "An 1899 book thought it perhaps rather the bolder robber of the two crows.",
+   "on": [
+    "food1"
+   ],
+   "why": "cut for length; the rest of that passage tells of a young bird eating a dead nest-mate, which is not for a page read by children of ten"
+  },
+  {
+   "say": "An 1899 book: birds of the north are rather larger than those that live in the south of Europe.",
+   "on": [
+    "range7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1899 book: its eggs cannot be told with certainty from the carrion crow’s, but are often slightly longer, paler and of a brighter green ground-colour.",
+   "on": [
+    "nest5"
+   ],
+   "why": "Nesting is full; the article calls the eggs blue, the book’s ground-colour is green, and the doubts say so"
+  },
+  {
+   "say": "One egg weighs 19.8 g, and 6% of that is shell.",
+   "on": [
+    "wp:Nesting/p1/s6"
+   ],
+   "why": "left out for length; the line on the eggs gives their colour and size"
+  },
+  {
+   "say": "There are reports of sitting females finding the greater part of their food themselves.",
+   "on": [
+    "wp:Nesting/p1/s9"
+   ],
+   "why": "at odds with the sentence two before it, which has the male feed her; told in the doubts"
+  },
+  {
+   "say": "The two crows may have parted in the ice ages, when one old population was cut into pieces that later met again.",
+   "on": [
+    "wp:Genetic_difference_from_carrion_crows/p1/s2"
+   ],
+   "why": "the article gives it as a belief with a “might”, and it is hard to tell plainly"
+  },
+  {
+   "say": "The mixed young are less well fitted than pure birds, and the zone where they live stays narrow.",
+   "on": [
+    "wp:Distribution/p1/s3"
+   ],
+   "why": "hard for a child of ten; the lead tells of the pairing"
+  },
+  {
+   "say": "Wikidata has 18 days on the eggs and a “litter size” of 4, both from the British Trust for Ornithology.",
+   "on": [
+    "wd:P7770",
+    "wd:P7725"
+   ],
+   "why": "both lie inside the article’s spans (17 to 19 days; four to six eggs), which stand as the figures"
+  },
+  {
+   "say": "The name was made the standard one by its use in two books, of 1684 and of 1776.",
+   "on": [
+    "wp:Etymology/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Four subspecies of the hooded crow were accepted, and a fifth has been listed.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Other old names of eastern England were Coatham crow and Scremerston crow, after two places.",
+   "on": [
+    "wp:Etymology/p1/s3"
+   ],
+   "why": "the line keeps three of the five names; the page ran long"
+  },
+  {
+   "say": "An 1899 book heads its account “The Hooded Crow” and says the bird is often called the Grey or Royston Crow.",
+   "on": [
+    "H:s",
+    "voice1"
+   ],
+   "why": "the page stood at 60 statements when a place of the map was added; the Royston name stands in the line above and among the fun facts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Species or subspecies: the card and Wikidata’s item take Corvus cornix for a species. The article’s first sentence now counts the bird under the carrion crow, as a subspecies, and its opening says that a world list of 2025 put the two together again, while other sections still speak of two species. The page keeps the card’s name, speaks of “the two crows”, and tells the dates of 2002 and 2025 under Its names.",
+  "The status: Wikidata’s item of this bird has no statement of a status at all, so the page shows none and says so in the status’s place. Three sentences of the article speak of one: that the Red List does not tell this bird from the carrion crow; the status of the two taken together; and a listing in Sweden of April 2020. All three are named in status_read and none is stated. The count and the range in Conservation are taken from the first of them and are of the two crows together; the line says so and names no status.",
+  "The eyes: the article’s opening gives the bird black eyes, its description a dark brown iris. The lead says neither; it names the bill and the legs as black, from the description.",
+  "The wingspan: Wikipedia has 105 cm, Wikidata 98 cm (its source: the British Trust for Ornithology), the card prints 99. Wikipedia’s stands as the figure, Wikidata’s right under it, and both are rows of the ruler.",
+  "The weight: the sentence gives 510 g as an average; the generator knows no such hedge, so it stands in the name over the figure (“How heavy, on average”).",
+  "The clutch: Wikipedia has four to six eggs, the 1899 book 4–5; both are shown. Wikidata’s 4 (the British Trust for Ornithology) lies inside both and is not shown. Days on the eggs: Wikipedia’s 17–19 is shown; Wikidata’s 18 lies inside it and is not shown.",
+  "The egg colour: the article calls the eggs blue with brown speckles; the 1899 book speaks of a green ground-colour, brighter than the carrion crow’s. The article’s stands in the line, the book’s among the candidates.",
+  "Who feeds the sitting female: one sentence of the article has the male feed her, a later one reports females that find most of their food themselves. The line tells the first; the second is among the candidates.",
+  "Killed and protected: the article says that farmers and grouse estates regularly kill the bird, and, two sentences on, that an Act has protected it since 1981. It does not say in which country that Act holds, and neither does the page; both are told in one line, in the article’s order.",
+  "The calls: the article finds them almost the same as the carrion crow’s; the 1899 book passes on that practised ears can tell them apart. Both are shown, the book’s as the book’s.",
+  "“Fledge” is not explained: no sentence in hand says more than that the young fledge after the days of the figure.",
+  "The lead’s “under 0.28%” stands for the article’s sign for “less than” before that figure. It is said in a line, not as a figure.",
+  "Food pictures: “small mammals” under the rat is a pair read before (a stand-in, named under the pictures). “Crabs” under the crab was read for another bird’s page only; for this page it is a new pair and waits for the reader of pictures. The writer opened no picture but the book’s figure.",
+  "The picture: the figure at the head of the book’s account (leaf 435, printed page 245), one bird on a shore; no lettering was read on the cut and no maker is named. The description says only what the cut shows.",
+  "Not used from Wikidata: the range map image (a file of someone else’s, and without a source).",
+  "The map, two rows of the table of 7 Dec 2026 tried once (round 601): the book’s “Scandinavia” was drawn as Norway’s main part and Sweden, and its Wales, where it calls the bird rare, as “Lives” (the row on a land that a book calls rare). The second reader, who is given the rule of names and not the rulings, read Norway and Sweden false and Wales in doubt. Both fills came out: the words stand under “not drawn” and the line under the map says that they fill nothing. No sentence of the article names Norway, Sweden or Wales outright as a place of the bird (Sweden stands in the sentences on the first described bird and on a listing, Norway only as an adjective), so the three are plain. The requests file asks that the list of ruled words gain them.",
+  "The map, Ireland: the book’s Ireland of 1899 is the whole island, and it was drawn first as Ireland and Northern Ireland; the second reader doubted Northern Ireland for the book’s word. The book now fills the area Ireland alone, and Northern Ireland is filled as “Breeds” for the article’s sentence on breeding all over Ireland (read true, by the ruling on a name that holds two areas). So the island shows two kinds: “Lives” from the book, “Breeds” from the sentence.",
+  "The map, Russia: the book’s “Northern Russia” is drawn as Russia in Europe, as the table of 7 Dec 2026 draws “Southern Russia” (taken as words of the same kind); the article names the north-west of Russia for the time of nesting. Russia in Asia stays plain.",
+  "The map, Siberia: the table draws “Siberia” as Russia in Asia. The book’s words here are “Siberia as far as Tomsk”, said of one race: a Siberia with a limit inside it, a small part of Russia in Asia. Taken as not the same kind as the row, not drawn and not tried; the words stand under “not drawn” and in the line under the map. The article names Siberia only among the places where the two crows’ ranges meet. Put to the builder as a decision.",
+  "The map, North-west India: the book has one race visit it in winter. By the answer of 7 Dec 2026 on a part that the set lacks, a part that is small beside its land may be left unfilled: India is left plain and the line under the map says so. India is named by the book alone; it is no neighbour of a land the article names and lies on no other continent, so it stands between the two cases of ruling 2. Put to the builder as a decision.",
+  "The map, the winter lands: England, Switzerland, France and Spain are “Winters” for the book’s words (the table’s row on a visitor of a season), France and Spain as their main parts (ruling 1; the book names Corsica and Majorca apart). The article names none of the last three. It has migrants reach Britain’s east coast in autumn and calls such visits commoner in the past; the line under the map says both.",
+  "The map, the kinds: to hold the page at 60 statements the book’s fills are put together passage by passage, and one fill has one kind. Corsica and Sardinia (the book: it nests), the mainland of Italy and Sicily (resident) and Egypt (breeding in February and March) stand with Syria under “Lives”, which claims less than the book says. The Isle of Man is “Breeds”, the Faroes are “All year”. Put to the builder as a decision.",
+  "The map, names inside the legend’s words: Iceland and North-west Africa (visits only), Majorca, the Cyclades, Galizia and Slavonia (no area has those names) and the Persian Gulf (a limit) are no entries of “not drawn”. Each stands inside the words of a fill, and the line under the legend says why it is not drawn; an earlier page of this half left limits inside the words of their fills in the same way. The Outer Hebrides, Orkneys and Shetlands stand in the words of Scotland’s fill and lie inside it. Listed apart they would take six or seven statements more, at the cost of the other parts. Put to the builder as a decision.",
+  "The map, places from the article: one sentence names eight lands as places of the bird. Seven are filled as one place (Greece, Turkey, Cyprus, Israel, Jordan, Iran and Iraq); Egypt is the book’s already and is not named twice. With Northern Ireland that is eight areas from sentences, more than the guide’s measure of about six. Afghanistan, which the same sentence gives as the far end of migration, is filled for the book’s “inhabits”. Not filled: Denmark, which is named with Germany, northern Italy, northern Britain and Siberia only for the mixing of the two crows where their ranges meet; and the regions of the article’s second sentence (the north, the east and the south-east of Europe, and the Middle East in parts), since a place from a sentence is a country, a state, a province or an island and not a region.",
+  "The map and ruling C of 7 Dec 2026: the article says that closely allied forms live in the south of Europe and the west of Asia, and its section on subspecies counts them as forms of this bird. No sentence says that the bird of Italy, Egypt, Syria or Afghanistan is counted apart, so the book’s fills there stand.",
+  "Length: 61 statements and about 1,680 words on the face, far above the guide’s aim. The Range has about 730 of them: the legend keeps the book’s sentences nearly whole, so that every name the book gives stands on the page. The facts cut for length are among the candidates.",
+  "The voice (the builder’s note, after the checker): the article’s sentence on how alike the two crows’ call notes are (wp:Description/p2/s1) is not cited. In the pinned bytes a button that plays the call stands inside that sentence, so the sentence as the reader tool gives it does not stand there as plain words, and the checker refuses a line on it. The line on the voice now rests on the 1899 book alone. The lands added to the map for wp:Distribution/p3/s1 are listed by the alphabet, so that the legend does not repeat the sentence’s own row of names.",
+  "The fills that a row of the table of 7 Dec 2026 carries stand again, each with a ground line that names the ruling: Norway (main part) and Sweden for the book’s “Scandinavia”, Wales for “In Wales it is rare”. The book’s “Siberia as far as Tomsk” is left unfilled as a small part of Russia in Asia and is put to the owner. The small line on crows that watch a crow hiding food went out to keep the page at 60 statements or fewer. The line lead2 now says “in its plumage”, as the book does."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "it says that the Red List does not tell this bird from the carrion crow; it gives a range and a count for the two together: no status of this bird, and no year"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "a status for the two crows taken together, with no year; Wikidata’s item of this bird has no status, so the page shows none and states none from the article"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "a listing by Sweden’s own body in April 2020, not the Red List of the IUCN; the page states no status, so it is not shown"
+  }
+ ]
+}

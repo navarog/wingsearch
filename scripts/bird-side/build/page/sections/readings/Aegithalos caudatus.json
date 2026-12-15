@@ -1,0 +1,983 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The long-tailed tit’s nest is a bendy bag with a small round way in at the top. It is built of moss, lichen, feathers, spider silk and spiders’ egg cocoons: more than 6,000 pieces in a typical nest.",
+   "key_sha256": "fac1b02c5ab0de5ca5bd87d68b9c9951ba9fcaa4d50bf4aa59d96ec4e8b12480",
+   "note": "The grounds say \"flexible sac with […]\" and list lichen, feathers, spider […]\".",
+   "rests_on": [
+    "wp:Nest/p1/s1",
+    "wp:Nest/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Moss and spider silk make it strong: the tiny moss leaves work as hooks and the silk threads as loops, like velcro.",
+   "key_sha256": "1c2b6bf7bb10ba44855f0e366f995a86c0291d75eeceaf027c5a2975598248bc",
+   "note": "The grounds say \"mesh of moss […]\".",
+   "rests_on": [
+    "wp:Nest/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Outside, hundreds of pale lichen flakes hide the nest. Inside, over 2,000 downy feathers keep it warm.",
+   "key_sha256": "fbd7f0990abc850ae9acfc9928e4d7d7c0ced38a6d3a6396eba4cd01853e011f",
+   "note": "The grounds say \"hundreds of flakes […]\" and \"more than 2,000 […]\".",
+   "rests_on": [
+    "wp:Nest/p1/s4",
+    "wp:Nest/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest oval, felted together from silvery lichens, green moss, wool and spiders’ webs, with a small hole in the upper part of its side.",
+   "key_sha256": "fedc94cf492eda944f6539c33fe283ea49c12061180a3ab29d20e13a9091b9cc",
+   "note": "Saunders 1899 (Illustrated Manual of British Birds, p. 102) says \"oval, with a small hole in the upper part of the side\" and \"silvery lichens, green moss, wool and spiders' webs, felted together\"; the book and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: 13–15 cm",
+   "key_sha256": "bed8067952fe3c7488116f557db0e63a25737ce5111fb96b12f951d5be22d9e9",
+   "note": "The sentence gives \"13–15 cm […]\" as the bird's length, which matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Of that, the tail: 7–9 cm",
+   "key_sha256": "60b84c9dd62cacafc5beaeb9c13f82512249562fb82cda8672eb451efae348df",
+   "note": "The sentence says the length is \"including its 7 […] ... tail\", so \"Of that, the tail: 7–9 cm\" is carried.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is tiny and round-bodied, with a stubby bill and a narrow, very long tail. Its main colours are black and white, with more or less grey and pink. A male and a female look the same.",
+   "key_sha256": "fbd5a2e1c3e3e5bcba7a34726ea10ded95b6197e7a0f8502781dc71c80bd141c",
+   "note": "The grounds say \"tiny ... round-bodied ... short, stubby bill […]\" and \"The sexes look […]\"; \"main colours\" and \"more or less\" keep the hedges.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Northern kinds are paler, with all-white heads and none of the big dark eyebrows of southern birds. An 1899 book finds the white head in grown birds of Scandinavia, northern Germany, Austria and Russia, whitest in the far north.",
+   "key_sha256": "a5f5c5045c43ca20da62a21a61095c54c9a9ae7532609030ebb413c96b96db72",
+   "note": "The grounds say \"Northern subspecies are […]\". Saunders 1899 says that in the adult bird of Scandinavia, Northern Germany, Austria and Russia \"the head is white; the purity and extent of that colour attaining the maximum in the far north\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male of the British form: a white crown with a black line on each side, from the bill over the eye to the nape; dull rose lower back, belly and flanks.",
+   "key_sha256": "31e7aa13abb39fa46d28dbf55041f5e0be647cda9709341dc39bac83ad894bcc",
+   "note": "Saunders 1899 describes the \"Adult male (British)\": \"front and crown white, bordered on each side by a black line, running from the base of the bill over the eye to the nape\", with \"lower back dull rose\" and \"belly and flanks dull rose\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its home is deciduous woodland or mixed woodland where plenty of shrubs grow under the trees. It likes the edges best.",
+   "key_sha256": "da1727841cadd69d0a74babd992b830a930e2bd26ba48a825267ad9901172f1b",
+   "note": "The grounds say \"deciduous and mixed […]\". \"Plenty of shrubs grow under the trees\" and \"likes the edges best\" are plain renderings of these words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Parks and gardens can hold it too, and so can farmland, hedges and bushes, scrub, woods beside rivers and heath dotted with trees.",
+   "key_sha256": "1523861b783d536f329427d781e4559c33b2a6bd809189524cc0f0c541ac49ef",
+   "note": "Every habitat in the line is in the source sentence: scrubland, heathland with […], parks and gardens. 'Can also be found' matches 'can hold it too'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It eats insects the whole year round.",
+   "key_sha256": "fba24a2e4bb06b787ec60d74bbed1a691acf34605b5acd38b254fbc481fbcd6c",
+   "note": "'Insectivorous throughout the year' is carried by 'eats insects the whole year round'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Mostly it feeds on arthropods, the group of small animals that insects belong to. What it likes best are the eggs of butterflies and moths, and their larvae.",
+   "key_sha256": "f16897e850232d4f9c8781357c54bb472893ae399583c039aa8be92334179f73",
+   "note": "'Predominantly of arthropods' is kept as 'Mostly', and 'a preference for […]' as 'What it likes best'. The gloss on arthropods only explains the word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch (first clutches, Ireland and Britain): usually 6–8 eggs",
+   "key_sha256": "a1144ae68b9193bb75803ff6b4c95695557bf1fc1b6bfd09c135541561a25015",
+   "note": "'In Britain and […]' matches the label and 'usually 6–8 eggs'. The hedge is kept.",
+   "rests_on": [
+    "wp:Nest/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 15–18 days",
+   "key_sha256": "90419f3674232cc6eb90d125c8a498b9a55813d243a3374cb281426e661a10af",
+   "note": "'Incubates the eggs […]' is the same figure, unit and span as the line.",
+   "rests_on": [
+    "wp:Nest/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "success",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Nests that succeed: 17%",
+   "key_sha256": "c82dd4d6b1954e682d7b2633f7d92a88ff0fc59ede93c880d026ef85dbf20d4e",
+   "note": "'The nests suffer […]' supports 'Nests that succeed: 17%'.",
+   "rests_on": [
+    "wp:Nest/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The bird often picks a thorny bush and builds lower than 3 metres up. Some nests hang high in a forked tree branch, others low in a bramble or gorse bush.",
+   "key_sha256": "eb7846fe6f06d734b68dcac044e96f4c86041e9093bf869855e30f62d35f919c",
+   "note": "'Often built in […] … above the ground' keeps its 'often'. 'Suspended either low […]' matches the second sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Nest/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book finds the nest often in the middle of a thick whitethorn, holly or furze-bush, sometimes in ivy or high in a lichen-covered tree.",
+   "key_sha256": "a0058c5e283690982542eb3b016a86dfd8edda20006e2ab26070a961061a0124",
+   "note": "The grounds show Saunders, 1899, a book. The line keeps 'often in the middle of a thick whitethorn, holly, or furze-bush' and 'sometimes in ivy, or high up […] lichen-covered branches of a tree' with their hedges.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as white, mostly with some specks and streaks of light red, and usually laid about the middle of April.",
+   "key_sha256": "0b356872b4c9bdc747f2603677e9c62ccfd9d212c8db77bf1ae3bbaa04765849",
+   "note": "The 1899 book says the eggs are 'usually laid about the middle of April' and are 'white, generally more or less speckled and streaked with light red'. 'Mostly with some specks and streaks' keeps that hedge.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. The young usually stay about 16 days in the nest before they fly out.",
+   "key_sha256": "e3d48b89c841dab27a532b1d0a7d29df6d0e23edbe2b5b62220e157e927722e8",
+   "note": "'The female alone […]' and 'usually remain in […]' carry both sentences, with both hedges kept.",
+   "rests_on": [
+    "wp:Nest/p2/s2",
+    "wp:Nest/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Outside breeding time they keep in tight flocks, six to seventeen birds in each. A flock is a family, parents and last season’s young, with any other adults that helped to raise a brood.",
+   "key_sha256": "c4bfac550117836c6333b9de77af1ceec41d56e5fbc5544af9dd1268135cb0cc",
+   "note": "Matches \"compact flocks of […]\" and \"family parties (parents […]\".",
+   "rests_on": [
+    "wp:Social_behaviour/p1/s1",
+    "wp:Social_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "flock2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "They suffer in the cold, and huddling at the winter roost helps them through cold nights; that is thought to be why they flock.",
+   "key_sha256": "b04ba1e980d66d32fe5a5650672e0e13ffa3649c006c1ac9fc901ad3f3d5171a",
+   "note": "Keeps the hedge \"is thought to be\"; \"being susceptible to […]\" carries the rest.",
+   "rests_on": [
+    "wp:Social_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "help1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A pair that loses its nest after the start of May builds no new one. The two may become helpers instead at some other pair’s nest, usually that of relatives.",
+   "key_sha256": "9ca04ae816175b7fb1c987812327f963b570bc37dcdbcd0351797b285a4b9f73",
+   "note": "\"will not attempt […]\" carries \"builds no new one\"; \"may become helpers\" and \"usually related\" keep the source's hedges.",
+   "rests_on": [
+    "wp:Helpers/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "helpers",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Nests that had helpers, in one study: about 50%",
+   "key_sha256": "1f8842130b790a964d6df84efda84722741b2188ad65900ac2c044372db942cf",
+   "note": "\"One study found […]\": the number, the hedge (about = around) and the name all match.",
+   "rests_on": [
+    "wp:Helpers/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It has three main calls: one high note, a triple trill and a rattle. A flock calls all the time, so people often hear the birds before seeing them.",
+   "key_sha256": "409760072672d3fc531d0699cf0e5f8e70862fb7f3b1fd6e0b820c414139f746",
+   "note": "\"three main calls […]' … and a rattling schnuur\"; \"constant contact calls […]\" keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Voice/p1/s3",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "From the book the map takes two forms of the bird: the British one (England and Wales, Scotland, the whole island of Ireland) and the white-headed one (Germany for “Northern Germany”, Austria, and Russia in Europe and in Asia for “Russia” and “Siberia”), each land filled whole. The book’s “Scandinavia” has no fill of the book’s: Norway’s main part and Sweden are marked for a sentence of Wikipedia’s that names Scandinavia too. The book’s “to Japan” is the end of that range; Japan too is marked for Wikipedia’s words.",
+   "key_sha256": "07612b82caee0df4828c4c59d5fb2fde2859a0f744d66dfded3ae6428d73807a",
+   "note": "The line agrees with the legend and the map. It says Germany is filled whole for \"Northern Germany\", which T13 allows when the line says so (as it does here; T6 and T7 also apply). Scandinavia is filled only under Wikipedia's words, as the legend shows (T2), and \"extending across Siberia to Japan\" makes Japan the end of a range, so it is not drawn for the book (T3).",
+   "rests_on": [
+    "habits1",
+    "range3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives all across Eurasia, the land mass of Europe and Asia: widespread in the temperate north of Europe, up into boreal Scandinavia and down to the Mediterranean zone.",
+   "key_sha256": "7a2967d7eda68accd4ef003ffcb489a3628fc9313102800fd2fecf36f75239c2",
+   "note": "\"found throughout Eurasia\" and \"widespread throughout temperate […]\" carry the line, which only leaves things out.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Most stay near home all year. The white-headed birds of the north move about far more: some travel a long way south or west, away from the hard winters where they breed.",
+   "key_sha256": "f0206de3df69c7a16a87e325cc314a0827063b33006c49e8b6bd0f66057dc72c",
+   "note": "\"generally resident, only […]\" carries \"most stay near home\". \"significantly more mobile […]\" carries the rest, and the hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Migration_and_dispersal/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book calls the British form resident and fairly plentiful throughout England and Wales, wherever the country suits it; resident and common in Ireland; and somewhat more patchy in Scotland, though by no means uncommon there.",
+   "key_sha256": "72874bf46cc5d8352b890eba58021308c4431c72a93e4a905c17c6e276fb34b6",
+   "note": "The 1899 Saunders manual says \"resident and tolerably abundant throughout England and Wales, wherever the localities are suited\", \"somewhat more partial in its distribution in Scotland … by no means uncommon\" and \"In Ireland it is resident and common\"; the line only uses plainer words.",
+   "rests_on": [
+    "habits1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Around the world it is common wherever it lives, and gets scarce only at the edges of its range.",
+   "key_sha256": "d1afd60ef10de40b03d9ef44a4c7a33306c2efa856efaacb935344a2e18e4076",
+   "note": "\"Globally, the species […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "cold",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Share of birds lost in long cold spells: up to 80%",
+   "key_sha256": "292ff30d1bef610c35bef79bef238ec02573de8917c422f60220cad458526170",
+   "note": "The sentence says \"population losses of […]\". The line keeps the figure, the unit and the hedge \"up to\", and names it rightly.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Being so small, they suffer in extreme cold. Numbers are thought to climb back fast afterwards, as the birds can breed so well.",
+   "key_sha256": "b3bffad86702af40ffe07f6786f75caa2aec1b6c4929adf985e3109bfce270cd",
+   "note": "\"vulnerable to extreme […]\" and \"It is thought […]\" carry the line. It keeps the hedge \"thought\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book says that a bird sitting in the nest turns its long tail over its back, and that the tail often sticks out through the entrance hole, above the bird’s head.",
+   "key_sha256": "f6650ade9f81250231503208ac98e5929def09d7bc4e3fd462db18c6149ec3c4",
+   "note": "Saunders 1899, p. 102: \"When sitting, the long tail of the bird is turned over its back, and often projects above its head through the entrance-hole.\" The line keeps \"often\", and the source kind and year are right.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The same book tells of 16 young found in one nest, with nothing to show that more than one female had laid the eggs.",
+   "key_sha256": "daaa63726b56dcfcdc53aa936f887c0269829558df667baad3826ad7b053289d",
+   "note": "\"16 young birds have been found in the same nest, without any evidence of their being the produce of more than one female\" (Saunders 1899) matches the line.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Long-tailed tits appear to tell their close relatives from other birds by the sound of their calls.",
+   "key_sha256": "3b53cf40ed35b40972aea804e562dc896ee5a603eb246327a657e78ad24ca121",
+   "note": "\"Kin discrimination appears […]\" carries the line. It keeps \"appears\".",
+   "rests_on": [
+    "wp:Social_behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and called it Parus caudatus. Caudatus is the Latin for “tailed”.",
+   "key_sha256": "b5cc593549e55ee28a649ec194b118df8f02b8718a5e8fdc4d6760774293def0",
+   "note": "Linnaeus described it in 1758 as Parus caudatus, and \"caudatus is the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Francis Willughby, an English ornithologist who used the Latin name in 1676, listed its English name as “long tail’d titmouse”.",
+   "key_sha256": "da12d04016702791ae8bcd3d3f4f807050961f5c125f8d8c41be11b8cf64ec7d",
+   "note": "Willughby is called an English ornithologist who used \"Parus caudatus\" in 1676, and he \"listed the English […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Long-tailed Titmouse”, with the scientific name Acredula caudata.",
+   "key_sha256": "d47548bb114bb51a0b1f45a596e1c4af9c868df93f69f376d7d45324342371bd",
+   "note": "Saunders 1899, p. 101 heads the account \"THE LONG-TAILED TITMOUSE. Acrédula caudáta (Linnæus).\" Dropping the accent marks is no fault.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book says the shape of the nest earned its builder the name “Bottle-Tit”, and that the feather lining makes people often call the bird the “Feather-poke”.",
+   "key_sha256": "a93318d7a264cca29bf9d8b2e9755620fadeabd06b5531c40d487ed689741f76",
+   "note": "\"Its form has procured for its architect the name of 'Bottle-Tit'; while, owing to the lining, the bird is frequently called the 'Feather-poke.'\" The line keeps \"frequently\" as \"often\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Long-tailed tit”, the revision of 19 November 2026: no sentence gives one, nor any list, table or caption. Wikidata, item Q170831, as it stood on 14 November 2026: no mass. Saunders, 1899, pp. 101–102: none.",
+   "key_sha256": "16427d47c2ee379fff622e6fac8e01bc3734a440610316126bd84c4edc27b9a7",
+   "note": "No sentence, table, caption or box entry of the article gives a weight or mass. Wikidata lists no P2067 statement, only status, map, wingspan, litter size and diel cycle. The Saunders passages give only length and wing."
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Roughly half of the bird’s length is tail.",
+   "key_sha256": "e2e965aab68b9b685f1fa0f04e741aa370fae7452a337dfa1346dafa57c8bc8b",
+   "note": "The tail is 7–9 cm of a 13–15 cm length ('including its […] tail'), so 'roughly half' is a fair plain reading of those figures.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1899 book’s word. “Seeds” is Wikipedia’s word: the bird takes them only now and then, in autumn and winter.",
+   "key_sha256": "1bf5687cc95e045b71359656a447a452e9931b93b2e5d657b4c6db0ec2e9f00a",
+   "note": "The 1899 book gives 'insects and their larvæ', and the beetle is held as a stand-in for that word. Wikipedia's 'occasionally takes vegetable […]' carries 'only now and then, in autumn and winter'.",
+   "rests_on": [
+    "food1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “ranging as far west as Skye, and wandering to the Shetlands”, and the map does not draw it: Skye stands after “as far west as”: a limit of the range in Scotland. To the Shetlands the book has the bird only wandering.",
+   "key_sha256": "d2c9ea151af44cc95d236dd1463c053fcb738f7a55f18acf102973bc26351120",
+   "note": "'ranging as far west as Skye' is a limit and 'wandering to the Shetlands' gives only wanderers. The map's own words list them as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "false",
+   "line": "From a book of 1899: England, Wales, Scotland, the island of Ireland, Germany, Austria and all of Russia. For words of Wikipedia’s: Norway’s main part and Sweden, Southern Europe, Western Europe, Northeast China and Japan. Each is filled whole. The first line below has the bird all across Eurasia, and the map fills less: Northern Europe and Eastern Europe are not filled as wholes, and of Asia only Russia’s part, Northeast China and Japan are.",
+   "key_sha256": "0b7aec24c04951b6c33ac2bad850ac0c21c0f5bea7fbd567a6ed6eabde7df732",
+   "note": "The line says 'all of Russia' and 'Each is filled whole', but T16/T17 say Kaliningrad is not filled with Russia (in Europe) and Russia (in Asia). Russia is therefore not filled as a whole land.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "range3",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and tolerably abundant throughout England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ff7caae986902461e9c75de8a5f4dfdbf2a2f0b44f3f528f4cd25c0f249fad98",
+   "note": "'resident and tolerably abundant throughout England' names England and makes the bird stay there the whole year, which carries 'All year'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and tolerably abundant throughout England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "35e3d7dae0c794da15dbeb74f9cde2ab732b2f7a3db4cca1a3f23dfc80795882",
+   "note": "'resident and tolerably abundant throughout England and Wales' names Wales and makes the bird resident there, which carries 'All year'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “somewhat more partial in its distribution in Scotland, it is by no means uncommon there”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e392845c1e42b32f43149b82b2dff90c69936e6186f616e8ac9e5c69516ac895",
+   "note": "'somewhat more partial in its distribution in Scotland, it is by no means uncommon there' says the bird is found in Scotland. Filling the whole land is no fault under the rule, and T2 fills even an uncommon land.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Ireland it is resident and common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a7dc5f3d80f4358a65aa3f9ca62f46b8879c917017889d48772cb8a358df01a3",
+   "note": "'In Ireland it is resident and common' covers the country Ireland, which is part of the island the book means; 'resident' carries 'All year'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Ireland it is resident and common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d8a65875545d63a82d36cf2eeb203c84eeca9a25034504c844a20c4066570fa4",
+   "note": "The 1899 book's 'In Ireland it is resident and common' means the whole island, which holds Northern Ireland, so the area is covered and 'resident' carries 'All year'. The book does not name Northern Ireland itself.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Northern Germany, Austria and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "582202251960f48fac3b6c6b346a3b88ceacb04ff9bdedaa524265edabc33a4c",
+   "note": "'found in … Northern Germany' says the bird is there. The book means only a part of Germany, which the rule allows, and T11 lets a named part the map cannot draw fill the whole land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Northern Germany, Austria and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "985b33819bb671b675975dce06d2da0258e13599cd188d8186c10df112e90682",
+   "note": "The book says the adult bird is 'found in Scandinavia, Northern Germany, Austria and Russia'. That names Austria as a place where the bird is found, so filling it whole under 'Lives' fits the rule and T4.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Northern Germany, Austria and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7791a8476429bf366d315b21882ce1fd26ef8ae7bed77aa461710cd1915fae78",
+   "note": "The book says the bird is 'found in … Russia', with Siberia named apart after it. Filling Russia (in Europe) for 'Russia' carries those words, as T6 and T11 describe the draw.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extending across Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b5be723f97c13d4afe510e52b8d734a2f5649fdd80b348f4a4f94e5fbf98a0e4",
+   "note": "'Found in … Russia—extending across Siberia to Japan' gives Siberia as a place of the bird, and T12 draws it as Russia (in Asia). But T7 says 'a far land named only by an old book is not filled', and the article names Asia only loosely ('northern Europe and Asia'), not Siberia. So it is open whether T7 bars this fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Lives”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "82ec88cbb0980ec8a34ad4d5b0778ff8af08622e7beeff8d2a2a303ac00539e8",
+   "note": "'Widespread … extending into the […]' puts the bird's range into Scandinavia, so it is a place of the bird and not a bare limit. T14 rules it drawn as Norway's main part and Sweden.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Southern Europe” and “Western Europe” are filled and listed under “Lives”, for these words of Wikipedia’s: “southern and western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "515ec314b39603615ace800244acd791c8db2d358a801e05ce1c1d47e4a401e8",
+   "note": "'the A. c […]' places subspecies of the bird there without a hedge. Filling both areas under 'Lives' is carried.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Northeast China (People's Republic of China)” and “Japan” are filled and listed under “Lives”, for these words of Wikipedia’s: “north-east China, and Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "58672c101ceadbe5deca54b4883abb7a69a7a5a75e575a2f849e6d9db0e802a6",
+   "note": "'the A. c […]' places the bird's subspecies in both lands without a hedge, so the fills are carried.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0dd4fb8c7aaf9324f06230a7d1b13d164109f50ca03530e85b35eba5278d7f97",
+   "note": "The sentence gives only 'species of least concern' for the IUCN and no year. It states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The nest of moss, silk and feathers",
+   "key_sha256": "8eadc4a71289dff0a9edb27ef21750a081137aeb4b214fac0ba0d4d9f293b191",
+   "note": "The grounds name moss, spider silk and feathers among the nest's materials ('constructed from … lichen, feathers, spider […]'). The title leaves some out but adds nothing.",
+   "rests_on": [
+    "wp:Nest/p1/s1",
+    "wp:Nest/p1/s2",
+    "wp:Nest/p1/s3",
+    "wp:Nest/p1/s4",
+    "wp:Nest/p1/s5",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "267c2e778770bfab889c6a2146756377450f4c85dc3beeb493e555f99554bffc",
+   "note": "Wikidata gives 'wingspan: 18 centimetre', and 'Wings spread' is a plain name for the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "86b4ea2dc13d9469c176e2f9dce1f41dd582997e56a79b4a77ee520c2ac78856",
+   "note": "The 18 cm figure is stated by Wikidata's item Q170831 ('wingspan: 18 centimetre').",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c6ad864877743f6c4c1d249752a1a9ba1ac4c5f238397d4049c0fd15fd7b76d9",
+   "note": "The sentence gives '13–15 cm […] tail', so 'Its length' names the whole-bird length correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The tail alone",
+   "key_sha256": "7365e4d05b7c706bd1471576ce2bbe6b12726f740a9ed958fb3849a196f680ca",
+   "note": "The same sentence gives 'its 7–9 […]', so 'The tail alone' fits the figure 7–9 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "18b9d38eea0093026a839fa9910d881ead6476a24f783180b2d9cfdb908a1781",
+   "note": "Wikidata states 'wingspan: 18 centimetre', which 'Its wings, spread' names correctly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2ea6ccf6f95cb28d6d13df2a3f3bb51ec7c2daa0a16c138cb4846227222c44de",
+   "note": "Everything under the title is size (length, tail, wingspan) or appearance (shape, plumage, sexes alike, head colour, the 1899 description), so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s4",
+    "range1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "b6a54ae66ec29366f7d09ca1f9d4a20a9f1051ea9eb95f68755293260ed4ec5c",
+   "note": "The quoted words 'In number they are usually from 7 to 10' are from Saunders, An Illustrated Manual of British Birds, 1899, so 'An 1899 book says:' names the right kind of source and year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', which the label introduces as the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Flocks, helpers and voice",
+   "key_sha256": "3f2acbe60553517ec19dbf992e5ca03e8973062373799ba26f2f84e5d9f09539",
+   "note": "The part covers flocks (size, makeup, why they form), helpers at nests (failed breeders, about 50% of nests) and calls, matching 'Flocks, helpers and voice'.",
+   "rests_on": [
+    "wp:Social_behaviour/p1/s1",
+    "wp:Social_behaviour/p1/s2",
+    "wp:Social_behaviour/p1/s4",
+    "wp:Helpers/p1/s2",
+    "wp:Helpers/p1/s3",
+    "wp:Voice/p1/s3",
+    "wp:Voice/p1/s2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "15006",
+   "verdict": "true",
+   "line": "From a book of 1899: England, Wales, Scotland, the island of Ireland, Germany, Austria, and Russia in Europe and in Asia, without Kaliningrad, which the map’s set has as an area of its own. For words of Wikipedia’s: Norway’s main part and Sweden, Southern Europe, Western Europe, Northeast China and Japan. Each of these areas is filled whole. The first line below has the bird all across Eurasia, and the map fills less: Northern Europe and Eastern Europe are not filled as wholes, and of Asia only Russia’s part, Northeast China and Japan are.",
+   "key_sha256": "635ded4e5963fb8f153e2e3ce34a7d88766e214b509fd5fe0899e3ddf8bb53df",
+   "note": "The note matches the map's own account. The book's 1899 lands are England, Wales, Scotland, Ireland, Northern Germany, Austria, Russia and Siberia, and Wikipedia's are Scandinavia, \"southern and western […]\", each filled whole as T6, T7 and T13 allow, with Kaliningrad left out as T18 and T19 say. It rightly says the map shows less than \"throughout Eurasia\", with only Russia's part, Northeast China and Japan filled in Asia.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "range3",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "15006",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extending across Siberia”. This place rests on an entry of the map’s list of ruled words, “Siberia”, and not on the rule of names. The source’s word names the part of Russia that lies in Asia; the map’s set has a district of today under a like name (“Siberian (Russia)”), which is not that land. The map’s owner has ruled (7 Dec 2026): “Siberia” as drawn, which is Russia in Asia. The part of Russia that lies in Asia is filled whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words). Judge the place by the entry.",
+   "key_sha256": "ad21cbf4a3c7a9c241a20d665c28f9cf25b927066bca5aee2d13a7ea9c66f786",
+   "note": "\"Russia—extending across Siberia to Japan\" does give Siberia as a place where the bird is found, and the owner's entry T3 draws \"Siberia\" as Russia (in Asia). But only the 1899 book names this land, and T9 says \"A far land named only by an old book is not filled\". Whether Siberia counts as far is left open, so the fill may go against T9.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "18001",
+   "verdict": "true",
+   "line": "Wikipedia has the bird all through Eurasia, and calls it the only member of its family found in the north of Eurasia",
+   "key_sha256": "82629874f5f8d334e5c9e632846c7504ecc7a867959f52a7a2dc094f0d8b1530",
+   "note": "The grounds say \"found throughout Eurasia\" and \"the only representative […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aegithalos caudatus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "18001",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extending across Siberia”. The legend’s word rests on: Wikipedia has the bird all through Eurasia, and calls it the only member of its family found in the north of Eurasia. This place rests on an entry of the map’s list of ruled words, “Siberia”, and not on the rule of names. The source’s word names the part of Russia that lies in Asia; the map’s set has a district of today under a like name (“Siberian (Russia)”), which is not that land. The map’s owner has ruled (7 Dec 2026): “Siberia” as drawn, which is Russia in Asia. The part of Russia that lies in Asia is filled whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words). Judge the place by the entry.",
+   "key_sha256": "e2df7c034ebdf92d597e5e9d19cd19b7d6ee7eb45a2d9bd1956fb648b332114c",
+   "note": "The book has the bird \"found in … Russia—extending across Siberia to Japan\". That makes Siberia a place where the bird is found, not only a limit; \"to Japan\" is the limit. By the owner's entry (T2), \"Siberia\" is drawn as Russia (in Asia), filled whole under \"Lives\". The book may mean only part of that area, which is no fault under the rule. I weighed T8 on far lands, but the specific owner's entry for Siberia governs this place.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

@@ -209,13 +209,17 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // page gives). And a maker whom the print letters and the credit does not name (it gives the credit the line as it was
 // read and what its word says that one did). And the card of a race whose print letters the species alone (answered on 13
 // December 2026: the credit is given the name of the species, which is the first two words of the card's scientific name).
+// And an older name on a print from a book that only the page of another file ties (answered on 14 December 2026: the
+// credit is given the name the print letters, the name its own book gives the bird and, where that page spells the
+// book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
-    'maker-lettered-not-named': 'line', 'race-not-told': 'name' }
+    'maker-lettered-not-named': 'line', 'race-not-told': 'name', 'name-tie-book-other-file': 'name', 'name-word-unsure': 'word',
+    'name-tie-other-book': 'name' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -233,6 +237,8 @@ const GROUNDS_WITHOUT_THE_YEAR = ['artist', 'cc0']
 const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(NOTE_GIVES[note.kind] && note[NOTE_GIVES[note.kind]] !== undefined ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
     ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}),
+    // the list's spelling of the lettered name, where the list has it with a last "i" against "ii"
+    ...(note.kind === 'name-tie-list' && note.listed ? { listed: note.listed } : {}),
     ...(note.kind === 'year-of-the-work' && plate?.ground !== undefined && !GROUNDS_WITHOUT_THE_YEAR.includes(plate.ground) ? { rests: true } : {}),
     // what ties the name the file's own page gives: Wikispecies, where the note quotes it, or categories of Wikimedia Commons
     ...(note.kind === 'name-tie-page-name' ? { by: (note.quotes ?? []).some(quote => /^https:\/\/species\.wikimedia\.org\//.test(quote.in ?? '')) ? 'wikispecies' : 'categories' } : {}),
@@ -240,7 +246,14 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the print's line on a maker whom the credit does not name, as the first reading has it, and what its word says that one did
     ...(note.kind === 'maker-lettered-not-named' ? { line: note.readings[0], did: note.did } : {}),
     // the name of the species on the card of a race: the first two words of the card's scientific name, which the note does not hold
-    ...(note.kind === 'race-not-told' ? { name: plate.scientific.split(' ').slice(0, 2).join(' ') } : {}) })
+    ...(note.kind === 'race-not-told' ? { name: plate.scientific.split(' ').slice(0, 2).join(' ') } : {}),
+    // the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
+    // (a leaf that letters no name of a bird gives its number in the place of a lettered name)
+    ...(note.kind === 'name-tie-book-other-file' ? { ...(note.number !== undefined ? { number: note.number } : {}), book: note.book, ...(note.older ? { older: note.older } : {}) } : {}),
+    // the age that the plumage shows, where neither the print nor its page says it
+    ...(note.kind === 'age-from-plumage' ? { age: note.age } : {}),
+    // the name of the second book whose species word is the card's, beside the lettered name that this book ties
+    ...(note.kind === 'name-tie-other-book' ? { older: note.older } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -640,7 +653,7 @@ const CUT_ON_12_DECEMBER_CARDS_38 = ['38']
 const CUT_ON_12_DECEMBER_CARDS_250 = ['250']
 // And the files whose pictures were cut on 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 9 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
-const CUT_ON_12_DECEMBER_CARDS_420_421 = ['420', '421']
+const CUT_ON_12_DECEMBER_CARDS_420_421_469 = ['420', '421', '469']
 // And the files whose pictures were cut on 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 4, 11 and 12 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_ON_12_DECEMBER_CARDS_403_407_414_427 = ['403', '407', '414', '427']
@@ -659,7 +672,7 @@ const CUT_ON_12_DECEMBER_CARDS_222 = ['222']
 const CUT_ON_12_DECEMBER_CARDS_299_523 = ['299', '523']
 // And the files whose pictures were cut on 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 12 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
-const CUT_ON_12_DECEMBER_CARDS_406 = ['406']
+const CUT_ON_12_DECEMBER_CARDS_406_674 = ['406', '674']
 // And the files whose pictures were cut on 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026 or of another day, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007 = ['372', '433', '628', '637', '640', '643', '661', '676', '686', '705', '2001', '2007']
@@ -675,6 +688,9 @@ const CUT_BY_12_DECEMBER_CARDS_210 = ['210']
 // And the files whose pictures were cut by 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_12_DECEMBER_CARDS_61 = ['61']
+// And the files whose pictures were cut by 13 Dec 2026, each for a bird whose first file the hand review dropped: they are held with the files found by the
+// bird's name, their file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
+const CUT_BY_13_DECEMBER_CARDS_301_307_537 = ['301', '307', '537']
 // And the files whose pictures were cut by 14 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_14_DECEMBER_CARDS_699 = ['699']
@@ -1156,12 +1172,13 @@ function tableProblems(rows, records, review) {
             if (!['person', 'book', 'species', 'category', 'file'].includes(row.what)) problems.push(`${where}: a row without a card is a person's page, a book's or a species', a category's or another file's`)
             else if (!quoted.has(row.address)) problems.push(`${where}: a page that nothing reads`)
             // The page of a category of Wikimedia Commons and the page of another file are in the table for one thing each: a
-            // note on a name that one other page ties quotes them (answered on 14 December 2026).
+            // note on a name that one other page ties quotes them (answered on 14 December 2026). The page of another file is
+            // quoted by two kinds: for a name written by hand on a file's mount, and for the name a plate's own book gives.
             else if (row.what === 'category' && !(COMMONS_CATEGORY_PAGE.test(row.address) && quotedBy(records, row.address).every(by => by === 'name-tie-page-name')))
                 problems.push(`${where}: a category's page is the page of a category of Wikimedia Commons, quoted by a note "name-tie-page-name" and by nothing else`)
             else if (row.what === 'file' && !(COMMONS_FILE_PAGE.test(row.address) && Object.values(records).every(plate => plate.scan?.page !== row.address)
-                && quotedBy(records, row.address).every(by => by === 'name-tie-other-file')))
-                problems.push(`${where}: another file's page is a file page of Wikimedia Commons that is no plate's own, quoted by a note "name-tie-other-file" and by nothing else`)
+                && quotedBy(records, row.address).every(by => ['name-tie-other-file', 'name-tie-book-other-file'].includes(by))))
+                problems.push(`${where}: another file's page is a file page of Wikimedia Commons that is no plate's own, quoted by a note "name-tie-other-file" or "name-tie-book-other-file" and by nothing else`)
         } else if (!(row.card_id in records)) {
             problems.push(`${where}: a row for card ${row.card_id}, which has no record`)
         } else if (!['page', 'rendition'].includes(row.what)) {
@@ -1184,6 +1201,12 @@ function tableProblems(rows, records, review) {
     }
     for (const address of quoted)
         if (!rows.some(row => row.address === address && row.what !== 'rendition')) problems.push(`${address}: quoted, and not in the table`)
+    // A name that a second book ties (answered on 14 December 2026): the words its note quotes are of a text of that
+    // book's scan, which is a row of a book in the table, and of no page of another kind. The import reads no table.
+    for (const [id, plate] of Object.entries(records))
+        for (const address of new Set((noteOf(plate, 'name-tie-other-book')?.quotes ?? []).map(quote => quote.in)))
+            if (rows.some(row => row.address === address) && !rows.some(row => row.address === address && row.card_id === '-' && row.what === 'book'))
+                problems.push(`${id}: its note "name-tie-other-book" quotes ${address}, which is no row of a book in the table: the note quotes a text of a second book`)
     return problems
 }
 
@@ -1317,13 +1340,28 @@ test('a fetch table that breaks the rule is told apart', () => {
         ['a page of another kind as a category\'s page', [...table, { ...category, address: file.address }], withNotes({ ...byCategories, quotes: [{ in: file.address, words: 'Ardea minor' }] }),
             /a category's page is the page of a category of Wikimedia Commons, quoted by a note "name-tie-page-name" and by nothing else/],
         ['another file\'s page that the other kind of note quotes', [...table, file], withNotes({ ...byCategories, quotes: [{ in: file.address, words: 'Ardea minor' }] }),
-            /another file's page is a file page of Wikimedia Commons that is no plate's own, quoted by a note "name-tie-other-file" and by nothing else/],
+            /another file's page is a file page of Wikimedia Commons that is no plate's own, quoted by a note "name-tie-other-file" or "name-tie-book-other-file" and by nothing else/],
         ['a plate\'s own page as another file\'s page', table.map(entry => entry === row('page') ? { ...entry, card_id: '-', what: 'file' } : entry),
             withNotes({ ...byAnotherFile, quotes: [{ in: row('page').address, words: 'Ardea minor' }] }), /another file's page is a file page of Wikimedia Commons that is no plate's own/],
         ['the category\'s page taken out while the note quotes it', [...table, file], withNotes(byCategories, byAnotherFile), /Category:Ardea_minor_\(illustrations\): quoted, and not in the table/],
         ['a row without a card that is none of the five', [...table, { ...category, what: 'tie' }], withNotes(byCategories), /a row without a card is a person's page, a book's or a species', a category's or another file's/],
     ])
         assert.match(tableProblems(rows, records, decisions).join('\n'), message, what)
+    // An older name on a print from a book (answered on 14 December 2026): its note quotes the page of another file too,
+    // and without the page's row the note quotes a page the table lacks.
+    const byTheBookAndAnotherFile = { kind: 'name-tie-book-other-file', name: 'Wilsons Bittern', book: 'Ardea minor', quotes: [{ in: file.address, field: 'Old Latin name', words: 'Ardea minor' }] }
+    assert.deepEqual(tableProblems([...table, file], withNotes(byTheBookAndAnotherFile), decisions), [], 'the page of another file, quoted by a note on the name a book gives')
+    assert.match(tableProblems(table, withNotes(byTheBookAndAnotherFile), decisions).join('\n'), /File:A_made-up_file_of_another_print\.jpg: quoted, and not in the table/,
+        'a note on the name a book gives that quotes a page that is no row of the table')
+    // A name that a second book ties (answered on 14 December 2026): its note quotes a text of that book, a row of a
+    // book; without the row the note quotes a page the table lacks, and a row of another kind is no text of a book.
+    const byASecondBook = { kind: 'name-tie-other-book', name: 'Ardea minor', older: 'Ardea lentiginosus', quotes: [{ in: bookText.address, words: 'ARDEA MINOR, Wils.' }] }
+    assert.deepEqual(tableProblems([...table, bookText], withNotes(byASecondBook), decisions), [], 'the text of a second book, quoted by a note on a name that it ties')
+    assert.match(tableProblems(table, withNotes(byASecondBook), decisions).join('\n'), /abookofbirds00made_djvu\.txt: quoted, and not in the table/,
+        'a note on a name that a second book ties that quotes a text that is no row of the table')
+    assert.match(tableProblems([...table, { ...bookText, what: 'person' }], withNotes(byASecondBook), decisions).join('\n'),
+        new RegExp(`^${anyone}: its note "name-tie-other-book" quotes https://archive\\.org/stream/abookofbirds00made/abookofbirds00made_djvu\\.txt, which is no row of a book in the table`, 'm'),
+        'a note on a name that a second book ties that quotes a row of another kind')
 })
 
 // ---- Where each thing the site shows was read ------------------------------------------------------
@@ -1674,9 +1712,13 @@ const speciesProblems = (records, lines, rows) => {
     const found = []
     const needs = Object.keys(records).filter(id => fromABook(records[id]) && !printsItsCard(records[id]))
     // What ties such a plate is written down in a line under "species", or quoted piece by piece in a note of the
-    // record that says how the name is tied (the import holds the note to its form); a plate can have both.
+    // record that says how the name is tied (the import holds the note to its form); a plate can have both. A note
+    // on an older name that the page of another file ties is such a note (answered on 14 December 2026): no text of
+    // a book or of Wikispecies has both names of such a plate, so no line could quote one. A note on a name that a
+    // second book ties (answered on 14 December 2026) is none: such a plate keeps its line under "species", which
+    // says what the tie rests on as the note does, and the note says it in the plate's credit.
     for (const id of needs)
-        if (!(id in lines) && !tieOf(records[id])) found.push(`${id}: the plate prints neither name of its card, and "species" has no line for it and the record no note on how its name is tied`)
+        if (!(id in lines) && !tieOf(records[id]) && !noteOf(records[id], 'name-tie-book-other-file')) found.push(`${id}: the plate prints neither name of its card, and "species" has no line for it and the record no note on how its name is tied`)
     for (const id of Object.keys(lines).filter(id => fromABook(records[id] ?? {}))) {
         const [plate, line] = [records[id], lines[id]]
         if (!needs.includes(id)) found.push(`${id}: a line for a plate that prints a name of its card`)
@@ -1729,6 +1771,7 @@ test('a plate from a book that prints neither name of its card has a line that s
     const withANote = kind => { const records = structuredClone(everything); records[withQuote].notes = [{ kind }]; return records }
     assert.deepEqual(speciesProblems(withANote('name-tie-list'), without(withQuote), table), [])
     assert.deepEqual(speciesProblems(withANote('name-tie-book'), speciesLines, table), [])
+    assert.deepEqual(speciesProblems(withANote('name-tie-book-other-file'), without(withQuote), table), [])
     assert.match(speciesProblems(withANote('scan-cuts-figure'), without(withQuote), table).join('\n'), new RegExp(`^${withQuote}: the plate prints neither name of its card`))
     const unquoted = structuredClone(everything)
     unquoted[withQuote].read.name = unquoted[withQuote].read.name.filter(entry => entry.in === undefined)
@@ -2692,10 +2735,10 @@ test('the guide says of every plate that was not taken with its batch and came i
     // back before the site showed their plate, both copied here from the files as they were then.
     // Two more plates of that list have a record since (the Canada Goose's, card 60, and the Daurian Jackdaw's, card
     // 455), and two more came into the pack on 13 Dec 2026 (the Giant Fish Owl's, card 457, and the Whooper Swan's,
-    // card 571), which other lists name too; the list's sentence speaks of all five. So what follows is tried on
-    // the list with the Night-Heron's clause beside the clause of the two plates of 13 Dec alone, and on the records
-    // without the two that got a record between them. The guide as it is, with all five, is held by the test's
-    // first line.
+    // card 571), which other lists name too, and one more on 14 Dec 2026 (the Steppe Eagle's, card 469); the list's
+    // sentence speaks of all six. So what follows is tried on the list with the Night-Heron's clause beside the
+    // clause of the two plates of 13 Dec alone, and on the records without the three that got a record between
+    // or after them. The guide as it is, with all six, is held by the test's first line.
     const heldThen = { ...held, 37: { "bird": "Black-Crowned Night-Heron", "why": "The plate is to be looked at again. On the edited picture the mask of the bird ends short of the black outline of the bill: the upper of the two black lines of the bill is partly gone and the lower one has a scalloped edge, where the scan has two clean black lines. The credit names all four people of the book, where the pack's four other plates of that book name the first two and others.", "seen": "On the edited picture the mask of the bird ends short of the black outline of the bill: the upper of the two black lines of the bill is partly gone and the lower one has a scalloped edge, where the scan has two clean black lines. The credit names all four people of the book, where the pack's four other plates of that book name the first two and others" } }
     const neverShownThen = { ...HELD_BEFORE_IT_WAS_SHOWN, 37: 'the Black-Crowned Night-Heron: the edit of the print its record is of was faulted in the change that brought the record' }
     assert.ok('37' in everything && '37' in heldThen, 'this part of the test is about a record that is held back: card 37')
@@ -2703,7 +2746,7 @@ test('the guide says of every plate that was not taken with its batch and came i
         "$1(two of them, the Giant Fish Owl's and the Whooper Swan's, came into the pack later, and the bird of one of them, the Black-Crowned Night-Heron, "
         + 'got a record later, of another print, which is held back to be looked at again, as its line says)')
     assert.notEqual(alone, guide)
-    const before = Object.fromEntries(Object.entries(everything).filter(([id]) => id !== '60' && id !== '455'))
+    const before = Object.fromEntries(Object.entries(everything).filter(([id]) => id !== '60' && id !== '455' && id !== '469'))
     assert.deepEqual(notTakenProblems(alone, before, heldThen, neverShownThen), [])
     const cameInWords = alone.replace(/\(two of them, the Giant Fish Owl's and the Whooper Swan's, came into the pack later, and the bird of one of them, the Black-Crowned Night-Heron, got a record later, [^()]*\)/,
         "(three of them, the Giant Fish Owl's, the Whooper Swan's and the Black-Crowned Night-Heron's, came into the pack later, the last by another print of the bird, as their lines say)")
@@ -3957,6 +4000,9 @@ test('a plate that shows the female alone says so in its record, with the words 
 // the test of the notes' form tries the third, a name tied in two steps, on a file of the pack.
 const MADE_UP_SPECIES_PAGE = `https://species.wikimedia.org/wiki/${MADE_UP_RECORD.scientific.replaceAll(' ', '_')}`
 const MADE_UP_BOOK_TEXT = `${MADE_UP_RECORD.source.page.replace('/details/', '/stream/')}/${MADE_UP_RECORD.source.page.split('/').pop()}_djvu.txt`
+const MADE_UP_OTHER_FILE = 'https://commons.wikimedia.org/wiki/File:A_made-up_print_of_another_collection.tif'
+// The text of the scan of a second book, which lists the made-up plate's work (a name that a second book ties).
+const MADE_UP_OTHER_BOOK = 'https://archive.org/stream/asecondmadeupbookofbirds/asecondmadeupbookofbirds_djvu.txt'
 const MADE_UP_NOTES = {
     'another-bird': { kind: 'another-bird', bird: 'the Least Bittern (Ixobrychus exilis)',
         quotes: [{ field: 'description', words: 'Plate 12 shows the Least Bittern (Ixobrychus exilis), not the bird its caption names' }] },
@@ -3989,6 +4035,26 @@ const MADE_UP_NOTES = {
     'year-of-the-work': { kind: 'year-of-the-work', of: 'volume', quotes: [{ field: 'date', words: '1862' }] },
     'two-years-on-page': { kind: 'two-years-on-page', other: '1859',
         quotes: [{ field: 'date', words: '1862' }, { field: 'description', words: 'A made-up history of shore birds, first issued in parts (1859)' }] },
+    // An older name that only the page of another file ties: the name the print letters, as two readings give it alike,
+    // the words in which its own book names the bird, and the two fields of the other file's page.
+    'name-tie-book-other-file': { kind: 'name-tie-book-other-file', name: 'Wilsons Bittern', readings: ['Wilsons Bittern', 'Wilsons Bittern'], book: 'Ardea minor',
+        quotes: [{ in: MADE_UP_BOOK_TEXT, words: 'PLATE 12. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' },
+            { in: MADE_UP_OTHER_FILE, field: 'Old Latin name', words: 'Ardea minor' }, { in: MADE_UP_OTHER_FILE, field: 'New Latin name', words: 'Botaurus lentiginosus' }] },
+    // A bird's age that rests on its plumage alone: the age, the print's lettering as two readings give it alike, and
+    // the words of the plate's own page that name the bird; neither has a word of an age.
+    'age-from-plumage': { kind: 'age-from-plumage', age: 'young', readings: ['Botaurus lentiginosus.', 'Botaurus lentiginosus.'],
+        quotes: [{ field: 'description', words: 'Plate 12 shows the American Bittern (Botaurus lentiginosus) among reeds' }] },
+    // A lettered name of which one word was not read for certain: the word that was read, which is the first word of
+    // the card's scientific name, as two readings give it alike, and the words of the plate's own page that give the
+    // card's scientific name, as the record quotes them. The other word is given nowhere.
+    'name-word-unsure': { kind: 'name-word-unsure', word: 'Botaurus', readings: ['BOTAURUS', 'BOTAURUS'],
+        quotes: [{ field: 'description', words: 'Plate 12 shows the American Bittern (Botaurus lentiginosus) among reeds' }] },
+    // A name that a second book ties: the name the print letters, as two readings give it alike; a name of the second
+    // book whose species word is the card's; and that book's words: the heading with the lettered name, the name with
+    // the card's species word, and the line that lists the plate's own work under the lettered name.
+    'name-tie-other-book': { kind: 'name-tie-other-book', name: 'Ardea minor', readings: ['ARDEA MINOR.', 'ARDEA MINOR.'], older: 'Ardea lentiginosus',
+        quotes: [{ in: MADE_UP_OTHER_BOOK, words: 'ARDEA MINOR, Wils.' }, { in: MADE_UP_OTHER_BOOK, words: 'Ardea lentiginosus, Mont. Orn. Dict., Suppl.' },
+            { in: MADE_UP_OTHER_BOOK, words: 'Ardea minor, Wils., Made-Up History of Shore Birds, vol. ii. pl. 12.' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4025,6 +4091,16 @@ const MADE_UP_NOTE_RECORD = {
     },
     'year-of-the-work': () => {},
     'two-years-on-page': () => {},
+    // The print letters another name than the card's, and the record quotes it.
+    'name-tie-book-other-file': plate => { plate.read.name = [{ on: 'plate', words: 'Wilsons Bittern' }] },
+    // The record quotes the print's lettering as it is: the made-up leaf letters its bird's scientific name.
+    'age-from-plumage': () => {},
+    // The record quotes the one word that was read on the plate, and the page's words that give the card's scientific name.
+    'name-word-unsure': plate => {
+        plate.read.name = [{ field: 'description', words: 'Plate 12 shows the American Bittern (Botaurus lentiginosus) among reeds' }, { on: 'plate', words: 'BOTAURUS' }]
+    },
+    // The record quotes the name the print letters, as read on the plate.
+    'name-tie-other-book': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4072,6 +4148,10 @@ const NOTE_SENTENCES = {
     'name-tie-other-file': ['NOTE_NAME_TIE_OTHER_FILE', 'The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, {name}, is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.'],
     'maker-lettered-not-named': ['NOTE_MAKER_LETTERED_NOT_NAMED', 'The print letters "{line}" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.'],
     'race-not-told': ['NOTE_RACE_NOT_TOLD', 'The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.'],
+    'name-tie-book-other-file': ['NOTE_NAME_TIE_BOOK_OTHER_FILE', 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'],
+    'age-from-plumage': ['NOTE_AGE_FROM_PLUMAGE', 'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.'],
+    'name-word-unsure': ['NOTE_NAME_WORD_UNSURE', 'The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'],
+    'name-tie-other-book': ['NOTE_NAME_TIE_OTHER_BOOK', 'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4088,8 +4168,16 @@ const NOTE_YEAR_OF_THE_WORK_GROUND = 'The date in the credit is that of the {of}
 const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = 'The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.'
 // The kinds whose first wording has a second place: a name that another file's page ties, for the names the file's
 // own page gives, which the site joins with commas; and a maker whom the print letters and the credit does not name,
-// for what the line's word says that one did.
-const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'], 'maker-lettered-not-named': ['did', 'note.did'] }
+// for what the line's word says that one did; and an older name that the page of another file ties, for the name the
+// plate's own book gives the bird.
+const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'], 'maker-lettered-not-named': ['did', 'note.did'], 'name-tie-book-other-file': ['book', 'note.book'],
+    'name-tie-other-book': ['older', 'note.older'] }
+// An older name that the page of another file ties has a second wording, with a third place: for a page that spells
+// the book's name with a last "i" against "ii", whose spelling the site puts in.
+const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'
+// A name that a list of names ties has a second wording, with a second place: for a list that spells the name with a
+// last "i" against "ii" (answered on 13 December 2026), whose spelling the site puts in.
+const NOTE_NAME_TIE_LIST_SPELLED = 'The plate letters this bird {name}, and Wikispecies, which volunteers write, lists for this card\'s bird the name {listed}, which differs from the plate\'s by one letter at its end.'
 
 test('a note of a credit has one form for every kind: its kind and what the kind rests on, and the credit says each', needsPython, async () => {
     // The kinds are the import's, and the site knows each: the type of a credit's note has them all, and every kind
@@ -4150,6 +4238,52 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         && !/Wikispecies/.test(NOTE_NAME_TIE_PAGE_NAME_CATEGORIES) && /Wikispecies/.test(NOTE_SENTENCES['name-tie-page-name'][1]), 'the two wordings begin alike, and each names what ties the name')
     // The sentence of a name that another file's page ties says three things and does not say that the two files show one plate.
     assert.doesNotMatch(NOTE_SENTENCES['name-tie-other-file'][1], /same (?:plate|print|picture)|one (?:plate|print)/)
+    // The second wording of an older name that the page of another file ties: a string of the pack with three places,
+    // written in one piece, and the site says it for a note that gives the page's spelling. It is the first wording with
+    // that spelling in the place of "that name", and neither says that the two files show one plate or that the
+    // print's own name was found in a list.
+    assert.ok(strings.includes(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED), 'the second wording of an older name that another file\'s page ties is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = phrase('${NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-book-other-file\' && note.older !== undefined)\n    // eslint-disable-next-line max-len\n'
+        + '    return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, place: \'{name}\', fill: note.name, second: { place: \'{book}\', fill: note.book }, third: { place: \'{older}\', fill: note.older } }'),
+        'the site does not say an older name that another file\'s page ties with its second wording where the note gives the page\'s spelling')
+    assert.equal(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, NOTE_SENTENCES['name-tie-book-other-file'][1].replace('gives that name as', 'gives {older}, which differs from the book\'s name by one letter at its end, as'),
+        'the second wording is the first with the page\'s spelling and what tells it from the book\'s')
+    for (const sentence of [NOTE_SENTENCES['name-tie-book-other-file'][1], NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED]) {
+        assert.doesNotMatch(sentence, /same (?:plate|print|picture)|one (?:plate|print)|\blists?\b/)
+        assert.match(sentence, /the tie rests on that one page\.$/)
+    }
+    // The kind's second form, for a leaf that letters no name of a bird, only its number: two strings of the pack, each
+    // written in one piece, which the site says for a note that gives a number. Each is the first form's wording from
+    // "The page of another file" on, so it says of the other page what the first form says and no more; neither calls
+    // the number a name, says that the two files show one plate or speaks of a list.
+    const BY_NUMBER = 'The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. '
+    const fromThePage = sentence => sentence.slice(sentence.indexOf('The page of another file'))
+    const NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER = BY_NUMBER + fromThePage(NOTE_SENTENCES['name-tie-book-other-file'][1])
+    const NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED = BY_NUMBER + fromThePage(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED)
+    for (const [name, sentence] of Object.entries({ NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED })) {
+        assert.ok(strings.includes(sentence), `${name}: the sentence of a leaf that letters only its number is no string of the pack`)
+        assert.ok(service.includes(`export const ${name} = phrase('${sentence.replaceAll('\'', '\\\'')}')`), `the site's constant ${name} is not that sentence`)
+        assert.doesNotMatch(sentence, /letters this bird|same (?:plate|print|picture)|one (?:plate|print)|\blists?\b/)
+        assert.match(sentence, /the tie rests on that one page\.$/)
+    }
+    assert.ok(service.includes('  if (note.kind === \'name-tie-book-other-file\' && \'number\' in note) {\n'
+        + '    const places = { place: \'{number}\', fill: note.number, second: { place: \'{book}\', fill: note.book } }\n'
+        + '    return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }\n'
+        + '      : { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED, ...places, third: { place: \'{older}\', fill: note.older } }\n  }\n'),
+        'the site does not say a leaf that letters only its number with the second form\'s two wordings')
+    // The second wording of a name that a list of names ties: a string of the pack with two places, written in one
+    // piece, and the site says it for a note that gives the list's spelling. It begins as the first wording does, and
+    // it does not say that the list has the name the plate letters: it says that the two differ by one letter.
+    assert.ok(strings.includes(NOTE_NAME_TIE_LIST_SPELLED), 'the second wording of a name that a list of names ties is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_LIST_SPELLED = phrase('${NOTE_NAME_TIE_LIST_SPELLED.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_LIST_SPELLED is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-list\' && note.listed !== undefined)\n'
+        + '    return { text: NOTE_NAME_TIE_LIST_SPELLED, place: \'{name}\', fill: note.name, second: { place: \'{listed}\', fill: note.listed } }'),
+        'the site does not say a name that a list ties with its second wording where the note gives the list\'s spelling')
+    assert.ok(NOTE_NAME_TIE_LIST_SPELLED.startsWith(NOTE_SENTENCES['name-tie-list'][1].slice(0, 'The plate letters this bird {name}, '.length)) && NOTE_NAME_TIE_LIST_SPELLED.includes('{listed}'),
+        'the second wording begins as the first and has the place of the list\'s spelling')
+    assert.doesNotMatch(NOTE_NAME_TIE_LIST_SPELLED, /a name that Wikispecies/)
+    assert.match(NOTE_NAME_TIE_LIST_SPELLED, /differs from the plate's by one letter at its end\.$/)
     // The year that is not known has no sentence: the credit says it where the year stands, in the import's words.
     assert.match(source, /^YEAR_NOT_KNOWN = 'year not known'$/m)
     assert.doesNotMatch(service, /case 'year-not-known'/)
@@ -4287,6 +4421,15 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             /"notes" \(name-tie-older\): no words quoted from a field of the file's page that is no category give '.+', the older name the note says the page gives/],
         ['a name tied in two steps, with words of Wikispecies that do not hold the older name', note => { note.quotes[1].words = 'Passer domesticus (Linnaeus, 1758)' },
             new RegExp(`"notes" \\(name-tie-older\\): the words quoted from the page of Wikispecies for ${scientific} do not hold '.+', the older name the file's page gives: the list ties no other name to the card's bird`)],
+        // The older name is held to the list letter for letter: in the note's words, in the record's own quote of that page, and
+        // so is the other bird the note names.
+        ['a name tied in two steps, whose older name is only the beginning of another word of the list', note => { note.quotes[1].words = note.quotes[1].words.replace(olderName, `${olderName}anus`) },
+            new RegExp(`"notes" \\(name-tie-older\\): the words quoted from the page of Wikispecies for ${scientific} hold '.+', the older name the file's page gives, only as a part of a longer word: a name that is the beginning of another word of the list is not in the list`)],
+        ['a name tied in two steps, on a record whose own quote of Wikispecies has the older name only as the beginning of a longer word', (note, plate) => {
+            for (const entry of plate.read.name) if (WIKISPECIES_PAGE.test(entry.in ?? '')) entry.words = entry.words.replaceAll(olderName, `${olderName}anus`)
+        }, new RegExp(`"notes" \\(name-tie-older\\): "read\\.name" quotes no words of the page Wikispecies has for ${scientific} that hold '.+': the note is for a record whose tie rests on that page`)],
+        ['a name tied in two steps, with another bird that the words of Wikispecies have only as the beginning of a longer word', note => { note.another = 'Ardea minor'; note.quotes.push({ in: listedAs.in, words: `see discussion re Ardea minoris sometimes called ${olderName}.` }) },
+            new RegExp(`"notes" \\(name-tie-older\\): the words quoted from the page of Wikispecies for ${scientific} do not hold 'Ardea minor', the other bird the note says the older name was also used for`)],
         ['a name tied in two steps, with the list of names of another species', note => { note.quotes[1].in = 'https://species.wikimedia.org/wiki/Ixobrychus_exilis' },
             /"notes" \(name-tie-older\): the words quoted are of the file's own page, each with its field \("field"\), and of the page Wikispecies has for the card's bird \("in": https:\/\/species\.wikimedia\.org\/wiki\/.+\), and of no other page/],
         ['a name tied in two steps, on a record that does not quote the page of Wikispecies', (note, plate) => { plate.read.name = plate.read.name.filter(entry => !WIKISPECIES_PAGE.test(entry.in ?? '')) },
@@ -4386,6 +4529,12 @@ test('a note says how a name is tied where the plate letters another name than t
         // The kinds a plate from a book can have pass in their form (the test of the notes' form, above), and a list
         // of names ties a file of Wikimedia Commons as it ties a leaf.
         const other = 'https://species.wikimedia.org/wiki/Ixobrychus_exilis'
+        // A lettered name that ends in one "i" where the list has "ii", the ending of a name made from a person's name.
+        const withAnI = (more = () => {}, onThePlate = 'ARDEA WILSONI.') => withNote('name-tie-list', (note, plate) => {
+            note.name = 'Ardea Wilsoni'; note.readings = ['ARDEA WILSONI.', 'Ardea Wilsoni']; note.quotes[0].words = 'Ardea wilsonii Example, 1814'
+            more(note, plate)
+            plate.read.name = [{ on: 'plate', words: onThePlate }]
+        })
         await refused([
             // Nothing quoted from a fetched page: no words at all, words without their page, words read on the plate.
             ['a tie with nothing quoted', withNote('name-tie-list', note => delete note.quotes),
@@ -4399,6 +4548,28 @@ test('a note says how a name is tied where the plate letters another name than t
                 /"notes" \(name-tie-list\): the words quoted are of the page Wikispecies has for the card's bird \("in": https:\/\/species\.wikimedia\.org\/wiki\/Botaurus_lentiginosus\), and of no other page: a list of names ties a name to the bird whose list it is/],
             ['a list that does not have the name the plate letters', withNote('name-tie-list', note => { note.quotes[0].words = 'Ardea stellaris Linnaeus, 1758' }),
                 /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea minor', the name the plate letters: the list ties no other name/],
+            // A tie through a list is letter for letter (answered on 13 December 2026): a name that is only the beginning of a
+            // longer word of the list is not in the list, and a list that spells the name with a last "i" against "ii" is
+            // told so in the note, by the list's spelling, which is that and nothing else.
+            ['a lettered name that is only the beginning of another word of the list', withNote('name-tie-list', note => { note.quotes[0].words = 'Ardea minoris Wilson, 1814' }),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus hold 'Ardea minor', the name the plate letters, only as a part of a longer word: a name that is the beginning of another word of the list is not in the list/],
+            ['a list that spells the name with a last i more, in a note without the list\'s spelling', withAnI(),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea Wilsoni', the name the plate letters, letter for letter: they spell it with a last "i" against "ii"\. The note gives the list's spelling \("listed"\), and the credit says both/],
+            ['a list that spells the name with a last i less, in a note without the list\'s spelling', withAnI(note => { note.name = 'Ardea Wilsonii'; note.readings = ['ARDEA WILSONII.', 'Ardea Wilsonii']; note.quotes[0].words = 'Ardea wilsoni Example, 1814' }, 'ARDEA WILSONII.'),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea Wilsonii', the name the plate letters, letter for letter: they spell it with a last "i" against "ii"/],
+            ['the list\'s spelling given where the two names are alike', withNote('name-tie-list', note => { note.listed = 'Ardea Minor' }),
+                /"notes" \(name-tie-list\): "listed" \('Ardea Minor'\) is the name the plate letters \('Ardea minor'\), capitals aside: the field is for a list that spells the name with a last "i" against "ii": leave it out/],
+            ['a list\'s name that differs by another letter', withAnI(note => { note.listed = 'Ardea wilsona'; note.quotes[0].words = 'Ardea wilsona Example, 1814' }),
+                /"notes" \(name-tie-list\): 'Ardea Wilsoni', the name the plate letters, and "listed" \('Ardea wilsona'\) differ by more than a last "i" against "ii": they are two names, and a list that has another name ties nothing/],
+            ['a list\'s name that is longer by two letters', withAnI(note => { note.listed = 'Ardea wilsoniii'; note.quotes[0].words = 'Ardea wilsoniii Example, 1814' }),
+                /"notes" \(name-tie-list\): 'Ardea Wilsoni', the name the plate letters, and "listed" \('Ardea wilsoniii'\) differ by more than a last "i" against "ii"/],
+            ['the list\'s spelling given where the list also has the name as the plate letters it', withAnI(note => { note.listed = 'Ardea wilsonii'; note.quotes[0].words = 'Ardea wilsoni Example, 1814; Ardea wilsonii Example, 1820' }),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus hold 'Ardea Wilsoni' as the plate letters it: the list has the name itself, and "listed" is left out/],
+            ['a list\'s spelling that the words quoted do not hold', withAnI(note => { note.listed = 'Ardea wilsonii'; note.quotes[0].words = 'Ardea wilsoniides Example, 1814' }),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea wilsonii', the spelling the note says the list has \("listed"\), as a whole name/],
+            ['a list\'s spelling without words', withAnI(note => { note.listed = ' ' }), /"notes" \(name-tie-list\): "listed", the name as the list spells it, in words/],
+            ['a list\'s spelling in a tie that rests on the plate\'s own book', withNote('name-tie-book', note => { note.listed = 'Ardea minor' }),
+                /"notes" \(name-tie-book\): "listed", the spelling of a list of names, is for a tie that rests on such a list \("name-tie-list"\): leave the field out/],
             ['a book that gives another species\' name', withNote('name-tie-book', note => { note.quotes[0].words = 'PLATE 12. Ardea minor, which later writers name Ixobrychus exilis' }),
                 /"notes" \(name-tie-book\): no words quoted from the plate's own book give the card's scientific name, Botaurus lentiginosus: a tie to another name is no tie to the card's bird/],
             ['a book that does not have the name the plate letters', withNote('name-tie-book', note => { note.quotes[0].words = 'PLATE 12. Botaurus lentiginosus' }),
@@ -4445,6 +4616,10 @@ test('a note says how a name is tied where the plate letters another name than t
                 /"notes" \(name-tie-unlettered\): no words quoted from the plate's own book hold 'Ardea minor', the name the credit says the book gives the bird/],
             ['a leaf without lettering whose name no list ties', withNote('name-tie-unlettered', note => { note.quotes.pop() }),
                 /"notes" \(name-tie-unlettered\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea minor': the list ties no other name to the card's bird/],
+            // The name a book gives is held to the list letter for letter as a lettered name is: the beginning of a longer
+            // word of the list is not the name.
+            ['a leaf without lettering whose name is only the beginning of another word of the list', withNote('name-tie-unlettered', note => { note.quotes[1].words = 'Ardea minoris Wilson, 1814' }),
+                /"notes" \(name-tie-unlettered\): the words quoted from the page of Wikispecies for Botaurus lentiginosus hold 'Ardea minor', the name the credit says the book gives the bird, only as a part of a longer word: a name that is the beginning of another word of the list is not in the list/],
             ['a leaf without lettering tied by the list of another species', withNote('name-tie-unlettered', note => { note.quotes[1].in = other }),
                 /"notes" \(name-tie-unlettered\): the words quoted are of a text of the plate's own book .+ and of the page Wikispecies has for the card's bird \("in": https:\/\/species\.wikimedia\.org\/wiki\/Botaurus_lentiginosus\), and of no other page/],
             ['a leaf without lettering with one reading of the leaf', withNote('name-tie-unlettered', note => { note.readings.pop() }),
@@ -4455,11 +4630,23 @@ test('a note says how a name is tied where the plate letters another name than t
             [{ in: `https://species.wikimedia.org/wiki/${everything[paged].scientific.replaceAll(' ', '_')}`, words: `${nameOf(paged)} Linnaeus, 1758` }]))
         assert.equal(onAFileToo.code, 0, onAFileToo.stderr)
         assert.equal((await tried(withNote('name-tie-list'))).code, 0)
+        // With the list's spelling the note passes, whichever of the two has the letter more, and the credit is given both.
+        const oneMore = await tried(withAnI(note => { note.listed = 'Ardea wilsonii' }))
+        assert.equal(oneMore.code, 0, oneMore.stderr)
+        assert.deepEqual(oneMore.written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea Wilsoni', listed: 'Ardea wilsonii' }])
+        const oneLess = await tried(withAnI(note => { note.name = 'Ardea Wilsonii'; note.readings = ['ARDEA WILSONII.', 'Ardea Wilsonii']; note.quotes[0].words = 'Ardea wilsoni Example, 1814'; note.listed = 'Ardea wilsoni' }, 'ARDEA WILSONII.'))
+        assert.equal(oneLess.code, 0, oneLess.stderr)
+        assert.deepEqual(oneLess.written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea Wilsonii', listed: 'Ardea wilsoni' }])
+        assert.deepEqual(noteCredit({ kind: 'name-tie-list', name: 'Ardea Wilsoni', listed: 'Ardea wilsonii', readings: [], quotes: [] }), oneMore.written.credits[MADE_UP_ID].notes[0])
+        // The name as the list has it, letter for letter, stays a note without the field, and its credit is the name alone.
+        assert.deepEqual((await tried(withNote('name-tie-list'))).written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea minor' }])
     })
-    // The pack's own records: a note on how a name is tied is in the credit with the name, and a record has one such
-    // note at the most (the import holds each to its form).
+    // The pack's own records: a note on how a name is tied is in the credit with the name and, where a list spells the
+    // name with a last "i" against "ii", with the list's spelling, and a record has one such note at the most (the
+    // import holds each to its form).
     for (const [id, plate] of Object.entries(plates))
-        if (tieOf(plate)) assert.deepEqual(creditOf(plate).notes?.find(note => NAME_TIES.includes(note.kind)), { kind: tieOf(plate).kind, name: tieOf(plate).name }, id)
+        if (tieOf(plate)) assert.deepEqual(creditOf(plate).notes?.find(note => NAME_TIES.includes(note.kind)),
+            { kind: tieOf(plate).kind, name: tieOf(plate).name, ...(tieOf(plate).listed ? { listed: tieOf(plate).listed } : {}) }, id)
 })
 
 // Where only a category of the file's page ties the plate to the card's bird and the plate letters another name, the
@@ -4698,6 +4885,13 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
             /"notes" \(name-tie-page-name\): the words quoted from the page of Wikispecies for .+ do not hold 'Ardea minor', the name the file's own page gives the bird: they tie no other name/],
         ['the page\'s name, with words of Wikispecies that do not hold the card\'s scientific name', bare, listed, note => { note.quotes.pop() },
             /"notes" \(name-tie-page-name\): the words quoted from the page of Wikispecies for .+ do not hold .+, the card's scientific name: a tie to another name is no tie to the card's bird/],
+        // The other source holds the two names letter for letter: the beginning of a longer word is another name.
+        ['the page\'s name, which the words of Wikispecies have only as the beginning of a longer word', bare, listed, note => { note.quotes[1].words = 'Ardea minoris Wilson, 1814' },
+            /"notes" \(name-tie-page-name\): the words quoted from the page of Wikispecies for .+ hold 'Ardea minor', the name the file's own page gives the bird, only as a part of a longer word: a name that is the beginning of another word is not that name/],
+        ['the page\'s name, with words of Wikispecies that have the card\'s scientific name only as the beginning of a longer word', bare, listed, note => { note.quotes[2].words = `${scientific}anus` },
+            /"notes" \(name-tie-page-name\): the words quoted from the page of Wikispecies for .+ do not hold .+, the card's scientific name: a tie to another name is no tie to the card's bird/],
+        ['the page\'s name, which the pages of categories have only as the beginning of a longer word', bare, filed, note => { note.quotes[3].words = 'Synonyms: Ardea minoris Wilson, 1814' },
+            /"notes" \(name-tie-page-name\): the words quoted from the pages of categories of Wikimedia Commons hold 'Ardea minor', the name the file's own page gives the bird, only as a part of a longer word: a name that is the beginning of another word is not that name/],
         ['the page\'s name, with the page Wikispecies has for another species', bare, listed, note => { for (const quote of note.quotes.slice(1)) quote.in = 'https://species.wikimedia.org/wiki/Passer_domesticus' },
             /"notes" \(name-tie-page-name\): the words quoted from other pages are of ONE source: the page Wikispecies has for the card's scientific name \("in": .+\), or pages of categories of Wikimedia Commons \("in": .+\), and of no other page and not of both/],
         ['the page\'s name, with Wikispecies and a category\'s page', bare, listed, note => { note.quotes.push({ in: first, field: 'category', words: scientific }) },
@@ -4754,6 +4948,397 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
             ['the page\'s name on a leaf of a book', plate => { delete plate.read.name; plate.notes = [{ kind: 'name-tie-page-name', name: 'Ardea minor',
                 quotes: [{ field: 'title', words: 'Ardea minor' }, { in: MADE_UP_SPECIES_PAGE, words: 'Ardea minor Wilson, 1814' }, { in: MADE_UP_SPECIES_PAGE, words: 'Botaurus lentiginosus' }] }] },
                 /"notes" \(name-tie-page-name\): the note is for a file of Wikimedia Commons, whose own page names its bird; a plate from a book is tied by its book \("name-tie-book", "name-tie-unlettered"\) or by a list of names \("name-tie-list"\)/],
+        ])
+    })
+})
+
+// A name that a second book ties (answered on 14 December 2026), for a plate from a book. The print letters a name
+// that is no name of the card's bird today. One other book has a heading with the lettered name, lists the plate's
+// own work under that name, and gives under the same heading a name whose species word is the card's: the note quotes
+// the three from a text of that book's scan, which is a row of a book in the fetch table (the test of the table holds
+// that). The card's scientific name as it is written today stands in neither book: where the quoted words have it,
+// the tie is plain, and another kind says it. That the listed plate is this plate, and that the older name is the
+// card's bird, stay judgements of the words quoted. Shown on the made-up leaf of a book.
+test('a note says how a second book ties the name a print letters, where the card\'s name stands in neither book', needsPython, async () => {
+    const KIND = 'name-tie-other-book'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const [heading, olderName, listing] = [0, 1, 2]
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the lettered name and the name with the card's species word.
+        const tied = await tried(withNote(KIND))
+        assert.equal(tied.code, 0, tied.stderr)
+        assert.deepEqual(tied.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Ardea minor', older: 'Ardea lentiginosus' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), tied.written.credits[MADE_UP_ID].notes[0])
+        // The second book may cite the work without its article and in other capitals, and its text may lie under a machine of the Archive.
+        const machine = 'https://ia800605.us.archive.org/20/items/asecondmadeupbookofbirds/asecondmadeupbookofbirds_djvu.txt'
+        assert.equal((await tried(withNote(KIND, note => { note.quotes.forEach(quote => { quote.in = machine }); note.quotes[listing].words = 'Ardea minor, Wils., made-up history of shore birds, pl. 12.' }))).code, 0)
+        await refused([
+            // The line that lists the plate's own work holds the lettered name and the work's title.
+            ['a listing line without the lettered name', withNote(KIND, note => { note.quotes[listing].words = 'Wils., Made-Up History of Shore Birds, vol. ii. pl. 12.' }),
+                say('the line that lists the plate\'s work \\(\'Wils\\., Made-Up History of Shore Birds, vol\\. ii\\. pl\\. 12\\.\'\\) does not hold the lettered name \\(\'Ardea minor\'\\): the second book lists the plate under the name the print letters, or the tie is no tie')],
+            ['a listing line without the title of the record\'s work', withNote(KIND, note => { note.quotes[listing].words = 'Ardea minor, Wils., Amer. Orn., vol. viii. pl. 65.' }),
+                say('no words quoted hold the title of the record\'s work \\(A Made-Up History of Shore Birds\\): the note quotes the line of the second book that lists the plate\'s own work under the lettered name')],
+            // A line that cites another work whose title ends with the title of the record's work lists that other work.
+            ['a listing line that names another work whose title ends with the work\'s', withNote(KIND, note => { note.quotes[listing].words = 'Ardea minor, Wils., Synopsis of the Made-Up History of Shore Birds, pl. 12.' }),
+                say('the words quoted hold the title of the record\'s work \\(A Made-Up History of Shore Birds\\) only as the end of a longer title \\(\'Ardea minor, Wils\\., Synopsis of the Made-Up History of Shore Birds, pl\\. 12\\.\'\\): the line lists another work, and the note quotes the line of the second book that lists the plate\'s own work under the lettered name')],
+            ['the same, where the longer title has no article before the work\'s', withNote(KIND, note => { note.quotes[listing].words = 'Ardea minor, Wils., Introduction to Made-Up History of Shore Birds, 8vo, p. 60.' }),
+                say('the words quoted hold the title of the record\'s work \\(A Made-Up History of Shore Birds\\) only as the end of a longer title')],
+            ['no heading with the lettered name', withNote(KIND, note => { note.quotes[heading].words = 'THE BITTERN.' }),
+                say('no words quoted are the heading with the lettered name \\(\'Ardea minor\'\\), apart from the line that lists the plate\'s work')],
+            // A name under the same heading has the card's species word.
+            ['no quoted name with the card\'s species word', withNote(KIND, note => { note.older = 'Ardea stellaris'; note.quotes[olderName].words = 'Ardea stellaris, var., Forst. Phil. Trans.' }),
+                say('"older" is \'Ardea stellaris\': a name of two words whose second word is lentiginosus, the species word of the card\'s scientific name \\(Botaurus lentiginosus\\); no quoted name has the card\'s species word otherwise, and a name with another species word ties nothing')],
+            ['a name with the card\'s species word that no quoted words hold', withNote(KIND, note => { note.quotes[olderName].words = 'Ardea stellaris, var., Forst. Phil. Trans.' }),
+                say('no words quoted hold \'Ardea lentiginosus\' as a whole name: the note quotes the words of the second book that give the name whose species word is the card\'s')],
+            ['a name of three words as the name with the card\'s species word', withNote(KIND, note => { note.older = 'Ardea minor lentiginosus' }), say('"older" is \'Ardea minor lentiginosus\': a name of two words whose second word is lentiginosus')],
+            ['no such name', withNote(KIND, note => delete note.older), say('"older", a name that the second book gives under the same heading, whose species word is the card\'s, which the credit gives')],
+            // The words are of ONE other book: not of the plate's own, not of two, and of no page of another kind.
+            ['a quote from the plate\'s own book', withNote(KIND, note => { note.quotes.forEach(quote => { quote.in = MADE_UP_BOOK_TEXT }) }),
+                say('the words quoted are of a text of the plate\'s own book \\([\\w.-]+\\): the note is for a tie through a second book; what the plate\'s own book says of its name is quoted by "name-tie-book"')],
+            ['one quote from the plate\'s own book beside the second book\'s', withNote(KIND, note => { note.quotes[heading].in = MADE_UP_BOOK_TEXT }), say('the words quoted are of a text of the plate\'s own book')],
+            ['quotes from two other books', withNote(KIND, note => { note.quotes[heading].in = 'https://archive.org/stream/athirdmadeupbook/athirdmadeupbook_djvu.txt' }),
+                say('the words quoted are of 2 texts: the note is for a tie through ONE other book, and every quote has the address of the same text')],
+            ['a quote from a page of Wikispecies', withNote(KIND, note => { note.quotes[olderName].in = 'https://species.wikimedia.org/wiki/Botaurus_lentiginosus' }),
+                say('the words quoted are words of a text of a book\'s scan at the Internet Archive, each with the address of that text \\("in"\\) and with no field')],
+            ['a quote from the page of another file', withNote(KIND, note => { note.quotes[olderName] = { in: MADE_UP_OTHER_FILE, field: 'Old Latin name', words: 'Ardea lentiginosus' } }),
+                say('the words quoted are words of a text of a book\'s scan at the Internet Archive')],
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            // The card's scientific name stands in neither book: with it in the quoted words the tie is plain.
+            ['quoted words that hold the card\'s scientific name', withNote(KIND, note => { note.quotes[olderName].words = 'Ardea lentiginosus, Mont.; Botaurus lentiginosus, Steph.' }),
+                say('the words quoted hold Botaurus lentiginosus, the card\'s scientific name: the tie is then plain, and the note is for a name that stands in the second book beside older names alone')],
+            // The name is the one the print letters, as two readings give it alike and as the record quotes it; it is no name of the card.
+            ['two readings that differ', withNote(KIND, note => { note.readings[1] = 'ARDEA MINOR' }),
+                say('the two readings of the lettered name differ \\(\'ARDEA MINOR\\.\' and \'ARDEA MINOR\'\\): the note is for a name that two readers read alike')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the print\'s lettering of the name as each of two readers read it: two readings')],
+            ['a name that the record does not quote as read on the plate', withNote(KIND, (note, plate) => { plate.read.name = [{ on: 'plate', words: 'THE BITTERN.' }] }),
+                say('"read.name" quotes no lettering of the plate \\("on": "plate"\\) that holds \'Ardea minor\'')],
+            ['a print that letters the card\'s own name', withNote(KIND, (note, plate) => { note.name = 'Botaurus lentiginosus'; note.readings = ['Botaurus lentiginosus', 'Botaurus lentiginosus']; plate.read.name = [{ on: 'plate', words: 'Botaurus lentiginosus' }] }),
+                say('the print\'s lettering holds \'Botaurus lentiginosus\', a name of the card itself')],
+            // One note on how the plate's name is tied, and nothing typed into it.
+            ['the kind beside the kind for a tie through a list', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['name-tie-list'])) },
+                say('one note on how the plate\'s name is tied: beside "name-tie-list" this note is left out')],
+            ['the kind beside the kind for a tie through the plate\'s own book', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['name-tie-book'])) },
+                say('one note on how the plate\'s name is tied: beside "name-tie-book" this note is left out')],
+            ['the kind beside the name the plate prints', withNote(KIND, (note, plate) => { plate.printedName = 'Ardea minor' }), say('the credit says one thing of the plate\'s name: this note, which says what ties the name, or "printedName", and not both')],
+            ['a sentence typed into the note', withNote(KIND, note => { note.sentence = 'The listed plate is this plate.' }), say('the kind, "name", "readings", "older" and "quotes", and nothing else')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+})
+
+// A lettered name of which one word was not read for certain (answered on 14 December 2026). The print letters a name
+// of two words under the bird. The first is the first word of the card's scientific name, as two readings give it
+// alike; the second was not read for certain, and a credit gives no name that was not read for certain. So the note
+// has the word that was read, the two readings of that word, and the words of the plate's own page that give the
+// card's scientific name, as the record quotes them, and the credit says that a second word stands there and that it
+// is not the second word of the card's name. The word that was not read for certain is given nowhere: not in the
+// note, in any spelling, and not in what the record quotes as read on the plate. Shown on the made-up leaf of a book,
+// whose record has a description.
+test('a note gives the one word of a lettered name that was read for certain, and the word that was not is given nowhere', needsPython, async () => {
+    const KIND = 'name-word-unsure'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const PAGE = 'Plate 12 shows the American Bittern (Botaurus lentiginosus) among reeds'
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the word that was read and nothing of the other.
+        const unsure = await tried(withNote(KIND))
+        assert.equal(unsure.code, 0, unsure.stderr)
+        assert.deepEqual(unsure.written.credits[MADE_UP_ID].notes, [{ kind: KIND, word: 'Botaurus' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), unsure.written.credits[MADE_UP_ID].notes[0])
+        // The print may letter the word in small letters, and a category may be quoted beside the field.
+        const small = (note, plate) => { note.readings = ['Botaurus', 'Botaurus']; plate.read.name.find(entry => entry.on === 'plate').words = 'Botaurus' }
+        assert.equal((await tried(withNote(KIND, small))).code, 0)
+        const filed = (note, plate) => { const category = { field: 'category', words: 'Botaurus lentiginosus (illustrations)' }; note.quotes.push(category); plate.read.name.push({ ...category }) }
+        assert.equal((await tried(withNote(KIND, filed))).code, 0)
+        const lettering = words => (note, plate) => { plate.read.name.find(entry => entry.on === 'plate').words = words }
+        const page = words => (note, plate) => { note.quotes[0].words = words; plate.read.name.find(entry => entry.field === 'description').words = words }
+        await refused([
+            // The word that was read is the first word of the card's scientific name.
+            ['a read word that is not the first word of the card\'s scientific name', withNote(KIND, (note, plate) => { note.word = 'Ardea'; note.readings = ['ARDEA', 'ARDEA']; lettering('ARDEA')(note, plate) }),
+                say('"word" is \'Ardea\', which is not Botaurus, the first word of the card\'s scientific name \\(Botaurus lentiginosus\\): the note is for a lettered name whose first word is the first word of the card\'s name')],
+            ['the species word as the word that was read', withNote(KIND, (note, plate) => { note.word = 'lentiginosus'; note.readings = ['LENTIGINOSUS', 'LENTIGINOSUS']; lettering('LENTIGINOSUS')(note, plate) }),
+                say('"word" is \'lentiginosus\', which is not Botaurus, the first word of the card\'s scientific name')],
+            // The word that was not read for certain is given nowhere: not as the word, not in a reading, not in a
+            // field of its own, and not in what the record quotes as read on the plate.
+            ['a second word given as the word', withNote(KIND, note => { note.word = 'Botaurus minor' }),
+                say('"word", the one word of the lettered name that was read for certain: one word; the word that was not read for certain is given nowhere, in a note either')],
+            ['a second word given in the readings', withNote(KIND, note => { note.readings = ['BOTAURUS MINOR', 'BOTAURUS MINOR'] }),
+                say('a reading holds more than one word \\(\'BOTAURUS MINOR\'\\): the note gives the one word that was read for certain, and the word that was not is given nowhere, in any spelling')],
+            ['a second word given in one reading, with its doubted letter in brackets', withNote(KIND, note => { note.readings[1] = 'BOTAURUS [M]INOR' }), say('a reading holds more than one word \\(\'BOTAURUS \\[M\\]INOR\'\\)')],
+            ['a second word in a field of its own', withNote(KIND, note => { note.second = 'minor' }),
+                say('the kind, "word", "readings" and "quotes", and nothing else: the word that was not read for certain is given nowhere, in any spelling')],
+            ['a second lettered word that the record quotes from the plate', withNote(KIND, lettering('BOTAURUS MINOR')),
+                say('"read.name" quotes \'BOTAURUS MINOR\' as read on the plate \\("on": "plate"\\), which is more than one word: the record quotes the one word that was read for certain, and the word that was not is given nowhere')],
+            // Two readings of the word, alike, and of the word the note gives, which the record quotes as read on the plate.
+            ['two readings of the word that differ', withNote(KIND, note => { note.readings[1] = 'BOTAURIS' }),
+                say('the two readings of the word differ \\(\'BOTAURUS\' and \'BOTAURIS\'\\): the note gives a word that two readers read alike')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the word as each of two readers read it on the print: two readings')],
+            ['two readings of another word than the note gives', withNote(KIND, note => { note.readings = ['ARDEA', 'ARDEA'] }), say('the two readings give \'ARDEA\', which is not the word the note gives \\(\'Botaurus\'\\)')],
+            ['a word that the record does not quote as read on the plate', withNote(KIND, (note, plate) => { plate.read.name = plate.read.name.filter(entry => entry.on !== 'plate') }),
+                say('"read.name" quotes no lettering of the plate \\("on": "plate"\\) that is the word the note gives \\(\'Botaurus\'\\): the word is one the record quotes as read on the plate')],
+            // The page's own words give the card's scientific name, in a field that is no category, as the record quotes them.
+            ['no quoted words of the page that hold the card\'s scientific name', withNote(KIND, page('Plate 12 shows the American Bittern among reeds')),
+                say('no words quoted from a field of the plate\'s own page that is no category hold the card\'s scientific name \\(Botaurus lentiginosus\\): the credit says that the page of this plate gives it that name')],
+            ['words of the page that hold only the beginning of the card\'s scientific name', withNote(KIND, page('Plate 12 shows Botaurus lentiginosusoides among reeds')),
+                say('no words quoted from a field of the plate\'s own page that is no category hold the card\'s scientific name')],
+            ['a category alone', withNote(KIND, (note, plate) => { note.quotes = [{ field: 'category', words: 'Botaurus lentiginosus (illustrations)' }]; plate.read.name.push({ ...note.quotes[0] }) }),
+                say('no words quoted from a field of the plate\'s own page that is no category hold the card\'s scientific name')],
+            ['words that the record does not quote', withNote(KIND, note => { note.quotes[0].words = 'The American Bittern (Botaurus lentiginosus)' }),
+                say('the words quoted are words the record quotes under "read.name", field for field and word for word: the note rests on what the record quotes of the page')],
+            ['words of another page', withNote(KIND, note => { note.quotes = [{ in: MADE_UP_BOOK_TEXT, words: PAGE }] }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), and of no other page: the note says what the page of this plate gives')],
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            // A name that is tied in another way has a note on its tie, which gives the lettered name: the two do not stand together.
+            ['the kind beside the kind for a tie through the plate\'s own page', plate => {
+                withNote(KIND)(plate)
+                plate.notes.push({ kind: 'name-tie-page', name: 'Botaurus minor', readings: ['BOTAURUS MINOR', 'BOTAURUS MINOR'], quotes: [{ field: 'description', words: PAGE }] })
+            }, say('the record also has the note "name-tie-page", which says how a lettered name is tied: this note gives no lettered name, because one of its words was not read for certain, and the two do not stand together')],
+            ['the kind beside the kind for a tie through the plate\'s own book', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['name-tie-book'])) },
+                say('the record also has the note "name-tie-book", which says how a lettered name is tied')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+})
+
+// A bird's age that rests on its plumage alone (answered on 12 December 2026: a plate that shows only the young bird is
+// shown where its picture is good and its credit says what it shows). The note has the age, one word of the import's
+// list; the print's lettering as two readings give it alike, which the record quotes as read on the plate; and the
+// words of the plate's own page that name the bird. Neither the lettering nor those words have a word of an age: a
+// print or a page that says the age needs no such note. It names no book and no feature of the plumage. Shown on the
+// made-up leaf of a book, whose record has a description.
+test('a note says that a bird\'s age rests on its plumage alone, where neither the print nor its page has a word of an age', needsPython, async () => {
+    const KIND = 'age-from-plumage'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const source = read(script)
+    assert.match(source, /^AGES = \('young',\)$/m, 'the ages a note can give')
+    const ageWords = source.match(/^AGE_WORDS = \(([^)]*)\)$/ms)?.[1].match(/'[^']+'/g).map(word => word.slice(1, -1))
+    for (const word of ['adult', 'ad', 'young', 'juvenile', 'juv', 'old', 'adulte', 'jeune', 'subadult', 'yearling', 'pull', 'jugendkleid']) assert.ok(ageWords.includes(word), `${word} is no word for an age to the import`)
+    const agePhrases = source.match(/^AGE_PHRASES = \(([^)]*)\)$/ms)?.[1].match(/'[^']+'/g).map(word => word.slice(1, -1))
+    for (const phrase of ['first year', 'first plumage']) assert.ok(agePhrases?.includes(phrase), `${phrase} are no words for an age to the import`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the age.
+        const young = await tried(withNote(KIND))
+        assert.equal(young.code, 0, young.stderr)
+        assert.deepEqual(young.written.credits[MADE_UP_ID].notes, [{ kind: KIND, age: 'young' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), young.written.credits[MADE_UP_ID].notes[0])
+        // The words of the page may name the bird by its English name alone.
+        assert.equal((await tried(withNote(KIND, note => { note.quotes[0].words = 'Plate 12: the American Bittern' }))).code, 0)
+        const lettering = words => (note, plate) => { note.readings = [words, words]; plate.read.name = [{ on: 'plate', words }] }
+        await refused([
+            // The print or the page says the age itself.
+            ['a reading with "Adult" in it', withNote(KIND, lettering('Botaurus lentiginosus. Adult.')),
+                say('the print\'s lettering holds \'adult\', a word for an age: the print says the bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')],
+            ['a reading with the short word of an old print', withNote(KIND, lettering('BOTAURUS LENTIGINOSUS (juv.)')), say('the print\'s lettering holds \'juv\', a word for an age')],
+            ['a reading with the French word', withNote(KIND, lettering('Le Butor d\'Amérique, jeune.')), say('the print\'s lettering holds \'jeune\', a word for an age')],
+            ['quoted words of the page that hold "juvenile"', withNote(KIND, note => { note.quotes[0].words = 'Plate 12 shows a juvenile American Bittern (Botaurus lentiginosus)' }),
+                say('the words quoted from the plate\'s own page hold \'juvenile\', a word for an age: the page says the bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')],
+            // The readings may be a part of what the record quotes from the plate: a word for an age in what they leave out is the
+            // print's all the same.
+            ['a record that quotes "Adult" as read on the plate where the two readings leave it out', withNote(KIND, (note, plate) => { plate.read.name.push({ on: 'plate', words: 'Adult.' }) }),
+                say('the record quotes \'adult\', a word for an age, as read on the plate \\("on": "plate"\\), whatever the two readings give: the print says the bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')],
+            ['a record whose quoted lettering goes on with "Juv." after what the two readings give', withNote(KIND, (note, plate) => { plate.read.name = [{ on: 'plate', words: 'Botaurus lentiginosus. Juv.' }] }),
+                say('the record quotes \'juv\', a word for an age, as read on the plate')],
+            // More words by which a print or a page says an age, and two words that say it together.
+            ...[['subadult', 'subadult'], ['a yearling', 'yearling'], ['first-year', 'first year'], ['pull.', 'pull'], ['Jugendkleid', 'jugendkleid'], ['in first plumage', 'first plumage']].map(([words, found]) =>
+                [`quoted words of the page that hold "${words}"`, withNote(KIND, note => { note.quotes[0].words = `Plate 12: the American Bittern, ${words}` }),
+                    say(`the words quoted from the plate\'s own page hold \'${found}\', a word for an age`)]),
+            // Two readings that differ, one reading, and a lettering the record does not quote.
+            ['two readings that differ', withNote(KIND, note => { note.readings[1] = 'Botaurus lentiginosus' }),
+                say('the two readings of the print\'s lettering differ \\(\'Botaurus lentiginosus\\.\' and \'Botaurus lentiginosus\'\\): the note is for a lettering that two readers read alike')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the print\'s lettering as each of two readers read it: two readings')],
+            ['a lettering that the record does not quote as read on the plate', withNote(KIND, note => { note.readings = ['THE BITTERN.', 'THE BITTERN.'] }),
+                say('the record quotes no lettering of the plate \\("on": "plate"\\) that is the lettering the two readings give \\(\'THE BITTERN\\.\'\\)')],
+            // The age is one word of the list.
+            ['an age that is no word of the list', withNote(KIND, note => { note.age = 'old' }), say('"age", what the plumage shows the bird to be, one of: young')],
+            ['no age', withNote(KIND, note => delete note.age), say('"age", what the plumage shows the bird to be, one of: young')],
+            // The words are the page's own, and name the bird.
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            ['words of a book on the adult\'s plumage', withNote(KIND, note => { note.quotes.push({ in: MADE_UP_BOOK_TEXT, words: 'The adult is almost uniform brown' }) }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), and of no other page: a book\'s words on the plumage are not what the note rests on')],
+            ['words of the page that do not name the bird', withNote(KIND, note => { note.quotes[0].words = 'Plate 12 shows a bird among reeds' }),
+                say('no words quoted from the plate\'s own page name the card\'s bird \\(Botaurus lentiginosus or American Bittern\\)')],
+            // No book and no feature of the plumage is named, and the kind stands once.
+            ['a feature of the plumage typed into the note', withNote(KIND, note => { note.figure = 'two pale bands across the closed wing' }),
+                say('the kind, "age", "readings" and "quotes", and nothing else: no book and no feature of the plumage is named')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+})
+
+// An older name on a print from a book that only the page of another file ties (answered on 14 December 2026). Nobody
+// reviewed such a leaf's name by hand, so every step that ties the plate to its card's bird is quoted from a fetched
+// page that is a row of the fetch table. "name" is the name the print letters, as two readings give it alike and as the
+// record quotes it from the plate; "book" is the name the plate's own book gives the bird, in words quoted from a text
+// of that book; and the words quoted from the page of ONE other file of Wikimedia Commons, each with its field, hold
+// the book's name and the card's scientific name. The two spellings of the book's name are the same letter for
+// letter, capitals aside, or differ in one thing alone, a last "i" against "ii": the note then gives the page's
+// spelling too ("older"), and the credit both. The credit is given the three names. It is refused beside another note
+// on a name's tie, on a file of Wikimedia Commons, where the lettering or the book's words hold a name of the card,
+// where the two readings differ, where the page's words lack the card's scientific name or a name that is the
+// book's, and where the other page is the plate's own or its book's. That the quoted words stand on the fetched
+// pages, each field of the other page with its words, and that the pages are rows of the fetch table, is held by
+// check-fetched.py and by the test of the fetch table. Shown on the made-up leaf of a book.
+test('a note says that the page of one other file ties the name the plate\'s own book gives its bird, in one spelling or with a last i more, and every step is quoted', needsPython, async () => {
+    const KIND = 'name-tie-book-other-file'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the lettered name and the book's.
+        const alike = await tried(withNote(KIND))
+        assert.equal(alike.code, 0, alike.stderr)
+        assert.deepEqual(alike.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Wilsons Bittern', book: 'Ardea minor' }])
+        // A page that spells the book's name with a last "i" against "ii": the note gives the page's spelling, and the credit both.
+        const spelled = note => { note.book = 'Ardea Wilsoni'; note.older = 'Ardea wilsonii'; note.quotes[0].words = 'PLATE 12. Wilson\'s Bittern, Ardea Wilsoni, Aud.'; note.quotes[1].words = 'Ardea wilsonii' }
+        const withAnI = await tried(withNote(KIND, spelled))
+        assert.equal(withAnI.code, 0, withAnI.stderr)
+        assert.deepEqual(withAnI.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Wilsons Bittern', book: 'Ardea Wilsoni', older: 'Ardea wilsonii' }])
+        // The other way round: the book writes "ii" and the page a single "i".
+        const shorter = await tried(withNote(KIND, note => { note.book = 'Ardea Wilsonii'; note.older = 'Ardea wilsoni'; note.quotes[0].words = 'Ardea Wilsonii, Aud.'; note.quotes[1].words = 'Ardea wilsoni' }))
+        assert.equal(shorter.code, 0, shorter.stderr)
+        // The test's own reading of a credit from a record says the same.
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), alike.written.credits[MADE_UP_ID].notes[0])
+
+        // And the rule can fail.
+        await refused([
+            ['words of the other page that lack the card\'s scientific name', withNote(KIND, note => { note.quotes[2].words = 'Botaurus stellaris' }),
+                say('the words quoted from the page of the other file do not hold Botaurus lentiginosus, the card\'s scientific name: a tie to another name is no tie to the card\'s bird')],
+            ['a book\'s name and a page\'s older name that differ by another letter than the last', withNote(KIND, note => { spelled(note); note.older = 'Ardea wilsonae'; note.quotes[1].words = 'Ardea wilsonae' }),
+                say('"older" is \'Ardea wilsonae\', which differs from \'Ardea Wilsoni\', the name the book gives, by more than a last "i" against "ii": two names that differ by another letter are two names, and the tie is no tie')],
+            ['a page\'s name that only begins as the book\'s does', withNote(KIND, note => { note.quotes[1].words = 'Ardea minoris' }),
+                say('the words quoted from the page of the other file do not hold \'Ardea minor\' as a whole name: the page gives no name that is the book\'s letter for letter')],
+            ['the page\'s spelling given where the two names are alike', withNote(KIND, note => { note.older = 'Ardea Minor' }),
+                say('"older" is \'Ardea Minor\', which is the book\'s name letter for letter: leave the field out')],
+            ['a page that shares one word with the book\'s name', withNote(KIND, note => { note.book = 'Ardea'; note.quotes[1].words = 'Ardea stellaris' }),
+                say('"book" is \'Ardea\': the name the book gives the bird, a genus and one or two more words, and nothing else: a word that two names share ties nothing')],
+            ['beside the kind for a tie through the plate\'s own book', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['name-tie-book'])) },
+                say('one note on how the plate\'s name is tied: beside "name-tie-book" this note is left out')],
+            ['beside the name the plate prints', plate => { withNote(KIND)(plate); plate.printedName = 'Wilsons Bittern' },
+                say('the credit says one thing of the plate\'s name: this note, which says what ties the name, or "printedName", and not both')],
+            ['two readings of the lettered name that differ', withNote(KIND, note => { note.readings[1] = 'Wilson\'s Bittern' }),
+                say('the two readings of the lettered name differ \\(\'Wilsons Bittern\' and "Wilson\'s Bittern"\\): the note is for a name that two readers read alike')],
+            ['a lettered name that the record does not quote as read on the plate', plate => { withNote(KIND)(plate); plate.read.name = [{ on: 'plate', words: 'THE BITTERN' }] },
+                say('"read\\.name" quotes no lettering of the plate \\("on": "plate"\\) that holds \'Wilsons Bittern\': the name the credit gives is a name the record quotes as read on the plate')],
+            ['a print whose lettering holds the card\'s English name', plate => { withNote(KIND, note => { note.name = 'American Bittern'; note.readings = ['American Bittern', 'American Bittern'] })(plate); plate.read.name = [{ on: 'plate', words: 'American Bittern' }] },
+                say('the print\'s lettering holds \'American Bittern\', a name of the card itself, and the note is for a print that letters another name than the card\'s: leave the note out')],
+            ['words of the book that hold the card\'s scientific name', withNote(KIND, note => { note.quotes[0].words += ' Botaurus lentiginosus of later writers' }),
+                say('the words quoted from the plate\'s own book hold \'Botaurus lentiginosus\', a name of the card itself: the book ties the plate, and the note is "name-tie-book" or is left out')],
+            ['no words of the plate\'s own book', withNote(KIND, note => { note.quotes.shift() }),
+                say('no words quoted from a text of the plate\'s own book \\("in": its address, a file of madeuphistoryofshorebirds at the Internet Archive\\)')],
+            ['words of the book that lack the name the note says it gives', withNote(KIND, note => { note.quotes[0].words = 'PLATE 12. Wilson\'s Bittern.' }),
+                say('no words quoted from the plate\'s own book hold \'Ardea minor\', the name the note says the book gives the bird')],
+            ['the page of the plate\'s own leaf as the other file\'s', withNote(KIND, (note, plate) => { for (const quote of note.quotes.slice(1)) quote.in = plate.scan.page }),
+                say('the words quoted from another page \\("in"\\) are of the page of ONE other file of Wikimedia Commons, and not of the plate\'s own page, of its book\'s page or of any other page')],
+            ['the page of the plate\'s book as the other file\'s', withNote(KIND, (note, plate) => { for (const quote of note.quotes.slice(1)) quote.in = plate.source.page }),
+                say('the words quoted from another page \\("in"\\) are of the page of ONE other file of Wikimedia Commons')],
+            ['the pages of two other files', withNote(KIND, note => { note.quotes[2].in = 'https://commons.wikimedia.org/wiki/File:A_third_made-up_file.jpg' }),
+                say('the words quoted from another page \\("in"\\) are of the page of ONE other file of Wikimedia Commons')],
+            ['words of the other page without their field', withNote(KIND, note => { delete note.quotes[1].field }),
+                say('the words quoted from the page of the other file are the words of fields of that page, each with its field \\("field"\\) beside the page\'s address \\("in"\\)')],
+            // Which field holds which name: the two names stand in two fields of the other page, the field with the book's
+            // name says by its own name that it gives an older name, and the field with the card's name does not.
+            ['the two fields of the other page swapped', withNote(KIND, note => { [note.quotes[1].field, note.quotes[2].field] = [note.quotes[2].field, note.quotes[1].field] }),
+                say('\'New Latin name\', the field of the other file\'s page that holds \'Ardea minor\', does not say that the name is an older one \\(as "Old Latin name" does\\): the credit says that the page gives that name as an older name of the bird, and a field that says no such thing does not say so')],
+            ['one field of the other page that holds both names', withNote(KIND, note => { note.quotes.length = 2; note.quotes[1] = { in: MADE_UP_OTHER_FILE, field: 'Description', words: 'Ardea minor = Botaurus lentiginosus' } }),
+                say('the field \'Description\' of the other file\'s page holds both \'Ardea minor\' and Botaurus lentiginosus: the note quotes two fields of that page, one that gives the book\'s name as an older name and another that gives the card\'s scientific name, and one field that has both does not say which of the two is the older')],
+            ['the book\'s name in a field that does not say that it gives an older name', withNote(KIND, note => { note.quotes[1].field = 'Description' }),
+                say('\'Description\', the field of the other file\'s page that holds \'Ardea minor\', does not say that the name is an older one')],
+            ['the card\'s scientific name in a field that gives an older name', withNote(KIND, note => { note.quotes[2].field = 'Former Latin name' }),
+                say('\'Former Latin name\', the field of the other file\'s page that holds Botaurus lentiginosus, the card\'s scientific name, gives an older name: the page then says that the card\'s name is an old one, and not that the book\'s name is an older name of the card\'s bird')],
+            ['a sentence typed into the note', withNote(KIND, note => { note.sentence = 'The two files show one plate.' }),
+                say('the kind, "name" \\(or, for a plate that letters no name of a bird, "number", with "machine" where the book\'s text has the number with one other letter\\), "readings", "book", "quotes" and, where the page of the other file spells the book\'s name with a last "i" against "ii", "older", and nothing else')],
+        ])
+    })
+    // The kind is for a leaf of a book: on a file of Wikimedia Commons it is refused.
+    const id = foundByName.find(key => key in plates && !everything[key].notes && !everything[key].printedName && !everything[key].nameOfAnother)
+    assert.ok(id, 'no file of the pack to try the kind on')
+    const onAFile = await runImport(changed(id, plate => { plate.read.name = [...(plate.read.name ?? []), { on: 'plate', words: 'Wilsons Bittern' }]; plate.notes = [structuredClone(MADE_UP_NOTES[KIND])] }), { mode: [] })
+    assert.notEqual(onAFile.code, 0, 'the kind on a file of Wikimedia Commons: the import took it')
+    assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive, whose own book names the bird; a file of Wikimedia Commons is tied by its own page \\("name-tie-page", "name-tie-category"\\) or by one other page \\("name-tie-page-name", "name-tie-other-file"\\)'))
+})
+
+// The same kind in its second form (answered on 14 December 2026), for a leaf that letters no name of a bird, only its
+// number. The note holds the plate's number in the print's own words, as two readings give it alike and the record
+// quotes it from the plate, in the place of a lettered name; the words quoted from the plate's own book hold that
+// number beside the name the book gives the bird, letter for letter, or with ONE letter that is no letter of a Roman
+// number in the place of one (what a machine made of a worn letter), and the note then holds the number as the text
+// has it too; and the page of the one other file is quoted by its two fields or by one passage of its own text that
+// holds the book's name and the card's scientific name. The credit is given the number and the book's name. The
+// import refuses a number that differs by a letter of a Roman number or by two letters, a number that the readings or
+// the record's quote from the plate do not hold, a print whose lettering holds a word of the book's name, a passage
+// that lacks one of the two names, and a passage on a print that letters a name. Shown on the made-up leaf of a book.
+test('a note ties a leaf that letters only its number through the words of its own book and the page of one other file', needsPython, async () => {
+    const KIND = 'name-tie-book-other-file'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const PASSAGE = { in: MADE_UP_OTHER_FILE, passage: true, words: 'Ardea minor. Wilson\'s Bittern. (Modern nomenclature, Botaurus lentiginosus, American Bittern)' }
+    // The made-up book's words hold "Bittern", one word of the card's English name, and not that name: the refusal of
+    // a book that names the card's bird asks for the name whole, as in the first form.
+    const byNumber = (change = () => {}) => withNote(KIND, (note, plate) => {
+        delete note.name
+        note.number = 'Plate XII'
+        note.readings = ['Birds. Plate XII', 'Birds. Plate XII']
+        note.quotes[0].words = 'PLATE XII. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.'
+        plate.read.name = [{ on: 'plate', words: 'Birds. Plate XII' }]
+        change(note, plate)
+    })
+    const onePassage = note => { note.quotes.splice(1, 2, structuredClone(PASSAGE)) }
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, by the two fields of the other page and by one passage of it, and the credit has the number and the book's name.
+        const byFields = await tried(byNumber())
+        assert.equal(byFields.code, 0, byFields.stderr)
+        assert.deepEqual(byFields.written.credits[MADE_UP_ID].notes, [{ kind: KIND, number: 'Plate XII', book: 'Ardea minor' }])
+        const byPassage = await tried(byNumber(onePassage))
+        assert.equal(byPassage.code, 0, byPassage.stderr)
+        assert.deepEqual(byPassage.written.credits[MADE_UP_ID].notes, [{ kind: KIND, number: 'Plate XII', book: 'Ardea minor' }])
+        // A text that a machine read has one letter that is no letter of a Roman number in the place of one: the note holds both, and the credit the print's.
+        const worn = await tried(byNumber(note => { onePassage(note); note.quotes[0].words = 'PLATE XIY. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.'; note.machine = 'PLATE XIY' }))
+        assert.equal(worn.code, 0, worn.stderr)
+        assert.deepEqual(worn.written.credits[MADE_UP_ID].notes, [{ kind: KIND, number: 'Plate XII', book: 'Ardea minor' }])
+        // A page that spells the book's name with a last "i" against "ii", in a passage.
+        const spelled = await tried(byNumber(note => { onePassage(note); note.book = 'Ardea Wilsoni'; note.older = 'Ardea wilsonii'; note.quotes[0].words = 'PLATE XII. Ardea Wilsoni, Aud.'; note.quotes[1].words = 'Ardea wilsonii. (Modern nomenclature, Botaurus lentiginosus)' }))
+        assert.equal(spelled.code, 0, spelled.stderr)
+        assert.deepEqual(spelled.written.credits[MADE_UP_ID].notes, [{ kind: KIND, number: 'Plate XII', book: 'Ardea Wilsoni', older: 'Ardea wilsonii' }])
+        // The test's own reading of a credit from a record says the same.
+        const asRecorded = structuredClone(MADE_UP_NOTES[KIND]); delete asRecorded.name; asRecorded.number = 'Plate XII'
+        assert.deepEqual(noteCredit(asRecorded), byFields.written.credits[MADE_UP_ID].notes[0])
+
+        // And the form can fail.
+        await refused([
+            ['a passage of the other page without the card\'s scientific name', byNumber(note => { onePassage(note); note.quotes[1].words = 'Ardea minor. Wilson\'s Bittern.' }),
+                say('the passage quoted from the page of the other file does not hold \'Botaurus lentiginosus\' as a whole name: one passage of that page holds the name the book gives the bird and the card\'s scientific name, or it ties nothing')],
+            ['a passage of the other page without the name the book gives', byNumber(note => { onePassage(note); note.quotes[1].words = 'Ardea stellaris. (Modern nomenclature, Botaurus lentiginosus)' }),
+                say('the passage quoted from the page of the other file does not hold \'Ardea minor\' as a whole name')],
+            ['words of the book with a number that differs by a letter of a Roman number', byNumber(note => { note.quotes[0].words = 'PLATE XIV. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' }),
+                say('the words quoted from the plate\'s own book that hold \'Ardea minor\' do not hold the plate\'s number \'Plate XII\', letter for letter or with ONE letter that is no letter of a Roman number in the place of one: the number is what ties the leaf to the book\'s words, and a number that differs by a letter of a Roman number is another plate\'s')],
+            ['words of the book with a number that differs by two letters', byNumber(note => { note.quotes[0].words = 'PLATE XYY. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' }),
+                say('the words quoted from the plate\'s own book that hold \'Ardea minor\' do not hold the plate\'s number \'Plate XII\'')],
+            ['words of the book without a number', byNumber(note => { note.quotes[0].words = 'Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' }),
+                say('the words quoted from the plate\'s own book that hold \'Ardea minor\' do not hold the plate\'s number \'Plate XII\'')],
+            // The words that name the bird are one entry of the book, with one plate: a quote that runs over two entries can
+            // hold the number of the entry before beside the name of the next.
+            ['words of the book with two plate numbers, the print\'s the entry\'s before', byNumber(note => { note.quotes[0].words = 'PLATE XII. The Least Bittern. PLATE XIII. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' }),
+                say('the words quoted from the plate\'s own book that hold \'Ardea minor\' hold more than one plate number \\(\'PLATE XII\' and \'PLATE XIII\'\\): the note quotes the one entry that names the bird with its plate, and the number of the entry before or after it ties nothing')],
+            ['words of the book with two plate numbers, one of them as a machine read it', byNumber(note => { note.quotes[0].words = 'PLATE XIY. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn. PLATE XIII. The Least Bittern.'; note.machine = 'PLATE XIY' }),
+                say('the words quoted from the plate\'s own book that hold \'Ardea minor\' hold more than one plate number \\(\'PLATE XIY\' and \'PLATE XIII\'\\)')],
+            ['a number that the text has with one other letter, and the note without it', byNumber(note => { note.quotes[0].words = 'PLATE XIY. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' }),
+                say('the words quoted from the plate\'s own book have the plate\'s number as \'PLATE XIY\', with one letter that is no letter of a Roman number: the note holds both as they stand, "number" and "machine": \'PLATE XIY\'')],
+            ['the number as the text has it, given where the text has the print\'s', byNumber(note => { note.machine = 'PLATE XII' }),
+                say('"machine" is \'PLATE XII\', and the words quoted from the plate\'s own book have the plate\'s number letter for letter: leave the field out')],
+            ['a print whose lettering holds a word of the book\'s name', byNumber((note, plate) => { note.readings = ['Ardea. Plate XII', 'Ardea. Plate XII']; plate.read.name = [{ on: 'plate', words: 'Ardea. Plate XII' }] }),
+                say('the print\'s lettering holds \'ardea\', a word of \'Ardea minor\', the name the book gives the bird: a print that letters that name has "name" and not "number"')],
+            ['two readings of the number that differ', byNumber(note => { note.readings[1] = 'Birds. Plate XIII' }),
+                say('the two readings of the plate\'s number differ \\(\'Birds\\. Plate XII\' and \'Birds\\. Plate XIII\'\\): the note is for a number that two readers read alike')],
+            ['a number that the record does not quote as read on the plate', byNumber((note, plate) => { plate.read.name = [{ on: 'plate', words: 'Birds.' }] }),
+                say('"read\\.name" quotes no lettering of the plate \\("on": "plate"\\) that holds \'Plate XII\': the number the credit gives is one the record quotes as read on the plate')],
+            ['a number that is no Roman number', byNumber(note => { note.number = 'Plate 12' }),
+                say('"number" is \'Plate 12\': the plate\'s number in the words the print letters it in, which end with a Roman number \\("Plate XXXV"\\)')],
+            ['a name and a number', byNumber(note => { note.name = 'Wilsons Bittern' }),
+                say('the note has "name", the name the print letters for its bird, or "number", the number of a plate that letters no name of a bird, and not both')],
+            ['a print whose lettering holds the card\'s English name', byNumber((note, plate) => { note.readings = ['American Bittern. Plate XII', 'American Bittern. Plate XII']; plate.read.name = [{ on: 'plate', words: 'American Bittern. Plate XII' }] }),
+                say('the print\'s lettering holds \'American Bittern\', a name of the card itself, and the note is for a print that letters no name of a bird: leave the note out')],
+            ['a passage beside a field of the other page', byNumber(note => { note.quotes.push(structuredClone(PASSAGE)) }),
+                say('the page of the other file is quoted by ONE passage of its own text \\("passage": true, and no "field"\\), which holds both names, or by its two fields, and not by both')],
+            ['a passage on a print that letters a name', withNote(KIND, note => { note.quotes.splice(1, 2, structuredClone(PASSAGE)) }),
+                say('"passage" is for a note with "number": a print that letters a name is tied by the two fields of the other file\'s page')],
+            ['a sentence typed into the note', byNumber(note => { note.sentence = 'The two files show one plate.' }),
+                say('the kind, "name" \\(or, for a plate that letters no name of a bird, "number", with "machine" where the book\'s text has the number with one other letter\\), "readings", "book", "quotes"')],
         ])
     })
 })
@@ -4938,9 +5523,9 @@ test('the words that tie a name are on the fetched pages, and a category a note 
         const leaf = flatPicture(960, 1200)
         const species = names => Buffer.from(`<!DOCTYPE html><html><body><h1>Botaurus lentiginosus</h1><h2>Synonyms</h2><ul>${names.map(name => `<li>${name}</li>`).join('')}</ul></body></html>`)
         const scanText = lines => Buffer.from(`A MADE-UP HISTORY OF SHORE BIRDS.\n\n${lines.join('\n\n')}\n`)
-        const onTheLeaf = (kind, pages) => {
+        const onTheLeaf = (kind, pages, change) => {
             const plate = structuredClone(MADE_UP_RECORD)
-            withNote(kind)(plate)
+            withNote(kind, change)(plate)
             plate.fetched.page.sha256 = sha256(bookFile)
             plate.fetched.rendition.sha256 = sha256(leaf)
             return check(MADE_UP_ID, plate, [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile], ...pages])
@@ -4977,6 +5562,45 @@ test('the words that tie a name are on the fetched pages, and a category a note 
             new RegExp(`^${MADE_UP_ID} notes \\(name-tie-unlettered\\): the page does not say 'List of plates\\. 12\\. Ardea minor' `))
         assert.match(onTheLeaf('name-tie-unlettered', [textRow([inTheList]), speciesRow(['Ardea stellaris Linnaeus, 1758'])]).stderr,
             new RegExp(`^${MADE_UP_ID} notes \\(name-tie-unlettered\\): the page does not say 'Ardea minor Wilson, 1814' `))
+
+        // An older name that the page of another file ties (answered on 14 December 2026): the book's words are in the text
+        // of its scan, and each field the note quotes from the other file's page is a row of that page's table of
+        // information with the quoted words as its value. A name that stands elsewhere on the page is not the field's.
+        const inItsBook = MADE_UP_NOTES['name-tie-book-other-file'].quotes[0].words
+        const otherFilePage = (older, today) => Buffer.from('<!DOCTYPE html><html><body><table class="fileinfotpl-type-artwork"><tbody>'
+            + '<tr><td class="fileinfo-paramfield">Description<div style="display: none;">InfoField</div></td><td>Ardea minor and Botaurus lentiginosus</td></tr>'
+            + `<tr style="vertical-align: top"><td style="" class="fileinfo-paramfield">Old Latin name<div style="display: none;">InfoField</div></td><td style=""><i>${older}</i></td>\n</tr>`
+            + `<tr style="vertical-align: top"><td style="" class="fileinfo-paramfield">New Latin name<div style="display: none;">InfoField</div></td><td style=""><i>${today}</i></td>\n</tr>`
+            + '</tbody></table></body></html>')
+        const otherRow = (older, today) => ['-', 'file', MADE_UP_OTHER_FILE, otherFilePage(older, today)]
+        const tiedByTheOtherFile = onTheLeaf('name-tie-book-other-file', [textRow([inItsBook]), otherRow('Ardea minor', 'Botaurus lentiginosus')])
+        assert.equal(tiedByTheOtherFile.status, 0, tiedByTheOtherFile.stderr)
+        assert.equal(quotedPassages(tiedByTheOtherFile), quotedPassages(plain) + 3)
+        assert.match(tiedByTheOtherFile.stdout, / 2 fields that notes quote from the page of another file for a name's tie are fields of the fetched page with those words\./)
+        assert.match(onTheLeaf('name-tie-book-other-file', [textRow([inItsBook]), otherRow('Botaurus lentiginosus', 'Ardea minor')]).stderr,
+            new RegExp(`^${MADE_UP_ID} notes \\(name-tie-book-other-file\\): the field 'Old Latin name' of the fetched page holds 'Botaurus lentiginosus' and not 'Ardea minor': the note quotes each field of the other file's page as it stands `, 'm'))
+        const noSuchField = onTheLeaf('name-tie-book-other-file', [textRow([inItsBook]),
+            ['-', 'file', MADE_UP_OTHER_FILE, Buffer.from('<!DOCTYPE html><html><body><p>Ardea minor is Botaurus lentiginosus.</p></body></html>')]])
+        assert.match(noSuchField.stderr, new RegExp(`^${MADE_UP_ID} notes \\(name-tie-book-other-file\\): the table of information on the fetched page has no field 'Old Latin name': `, 'm'))
+        assert.match(onTheLeaf('name-tie-book-other-file', [textRow(['PLATE 12. The Bittern.']), otherRow('Ardea minor', 'Botaurus lentiginosus')]).stderr,
+            new RegExp(`^${MADE_UP_ID} notes \\(name-tie-book-other-file\\): the page does not say "PLATE 12\\. Wilson's Bittern, Ardea minor, Wils\\. Am\\. Orn\\." `, 'm'))
+        // The kind's second form, for a leaf that letters only its number, may quote ONE passage of the other page's own
+        // text: it stands among that page's own words, and a passage that the page has only as a category is refused.
+        const numbered = 'PLATE XII. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.', passage = 'Ardea minor. (Modern nomenclature, Botaurus lentiginosus)'
+        const byItsNumber = (note, plate) => {
+            delete note.name
+            Object.assign(note, { number: 'Plate XII', readings: ['Birds. Plate XII', 'Birds. Plate XII'] })
+            note.quotes[0].words = numbered
+            note.quotes.splice(1, 2, { in: MADE_UP_OTHER_FILE, passage: true, words: passage })
+            plate.read.name = [{ on: 'plate', words: 'Birds. Plate XII' }]
+        }
+        const otherPage = body => ['-', 'file', MADE_UP_OTHER_FILE, Buffer.from(`<!DOCTYPE html><html><body>${body}</body></html>`)]
+        const byAPassage = onTheLeaf('name-tie-book-other-file', [textRow([numbered]), otherPage(`<p>${passage}</p>`)], byItsNumber)
+        assert.equal(byAPassage.status, 0, byAPassage.stderr)
+        assert.match(byAPassage.stdout, / 1 passages that notes quote from the page of another file for a name's tie stand among that page's own words\./)
+        const passageInACategory = onTheLeaf('name-tie-book-other-file', [textRow([numbered]),
+            otherPage(`<a href="/wiki/Category:Made_up" title="Category:Made up">${passage}</a>`)], byItsNumber)
+        assert.match(passageInACategory.stderr, new RegExp(`^${MADE_UP_ID} notes \\(name-tie-book-other-file\\): the passage 'Ardea minor\\. \\(Modern nomenclature, Botaurus lentiginosus\\)' does not stand among the own words of the fetched page of the other file `, 'm'))
 
         // A file of Wikimedia Commons that only a category ties: a made-up file page that holds the words the record
         // quotes from its own page, a file history of one version, and the list of the categories it is filed under.
@@ -6304,6 +6928,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
@@ -7119,32 +7744,40 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_230_499, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_38, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_250, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
-    assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_420_421, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_420_421_469, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_403_407_414_427, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_285_329_342, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CAME_ON_13_DECEMBER, forBirdsWithoutAPlate), [], 'a plate that came on 13 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_222, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_299_523, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
-    assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_406, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_406_674, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_12_DECEMBER_CARDS_39, forBirdsWithoutAPlate), [], 'a plate cut by 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_12_DECEMBER_CARDS_208, forBirdsWithoutAPlate), [], 'a plate cut by 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_12_DECEMBER_CARDS_210, forBirdsWithoutAPlate), [], 'a plate cut by 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_12_DECEMBER_CARDS_61, forBirdsWithoutAPlate), [], 'a plate cut by 12 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CUT_BY_13_DECEMBER_CARDS_301_307_537, forBirdsWithoutAPlate), [], 'a plate cut by 13 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_14_DECEMBER_CARDS_699, forBirdsWithoutAPlate), [], 'a plate cut by 14 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_14_DECEMBER_CARDS_2005, forBirdsWithoutAPlate), [], 'a plate cut by 14 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(EDITED_ON_11_AND_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plates that were edited on 11 and 12 December 2026" that is no file found by the bird\'s name')
     assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026: card 321" that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER, ...CUT_BY_12_DECEMBER_CARDS_208, ...CUT_BY_12_DECEMBER_CARDS_210, ...CUT_ON_12_DECEMBER_CARDS_222, ...CUT_ON_12_DECEMBER_CARDS_299_523, ...CUT_ON_12_DECEMBER_CARDS_406, ...CUT_BY_12_DECEMBER_CARDS_61, ...CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, ...CUT_BY_14_DECEMBER_CARDS_699, ...CUT_BY_14_DECEMBER_CARDS_2005])
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421_469, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER, ...CUT_BY_12_DECEMBER_CARDS_208, ...CUT_BY_12_DECEMBER_CARDS_210, ...CUT_ON_12_DECEMBER_CARDS_222, ...CUT_ON_12_DECEMBER_CARDS_299_523, ...CUT_ON_12_DECEMBER_CARDS_406_674, ...CUT_BY_12_DECEMBER_CARDS_61, ...CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, ...CUT_BY_13_DECEMBER_CARDS_301_307_537, ...CUT_BY_14_DECEMBER_CARDS_699, ...CUT_BY_14_DECEMBER_CARDS_2005])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id))))))))))))))))))))))
+    const fetchedLater = commonsFiles.filter(row => !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))))))))))
     // The files of the plates whose pictures were cut by 14 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 11 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards2005 = commonsFiles.filter(row => CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id))
     assert.deepEqual(fetchedForCards2005.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
         ['2026-12-11: Short-Tailed Woodstar, page', '2026-12-12: Short-Tailed Woodstar, rendition'],
         'the files of the plates whose pictures were cut by 14 December: these are the rows the fetch table has of them, each with its day')
+    // The files of the plates whose pictures were cut by 13 Dec 2026 are held here, each row with its day, and are left out of the
+    // rows above: their file pages are of 11 Dec 2026, and a rendition is of the day this list gives.
+    const fetchedForCards301And307And537 = commonsFiles.filter(row => CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id))
+    assert.deepEqual(fetchedForCards301And307And537.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-09: Korimako, rendition', '2026-12-09: Rifleman, rendition', '2026-12-11: Korimako, page', '2026-12-11: Little Pied Cormorant, page',
+            '2026-12-11: Rifleman, page', '2026-12-12: Little Pied Cormorant, rendition'],
+        'the files of the plates whose pictures were cut by 13 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut by 14 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 11 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards699 = commonsFiles.filter(row => CUT_BY_14_DECEMBER_CARDS_699.includes(row.card_id))
@@ -7170,9 +7803,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         'the files of the plates whose pictures were cut by 12 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 12 Dec 2026, and a rendition is of such a day or of the day this list gives.
-    const fetchedForCards406 = commonsFiles.filter(row => CUT_ON_12_DECEMBER_CARDS_406.includes(row.card_id))
-    assert.deepEqual(fetchedForCards406.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-12: Little Egret, page', '2026-12-12: Little Egret, rendition'],
+    const fetchedForCards406And674 = commonsFiles.filter(row => CUT_ON_12_DECEMBER_CARDS_406_674.includes(row.card_id))
+    assert.deepEqual(fetchedForCards406And674.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-12: Little Egret, page', '2026-12-12: Little Egret, rendition', '2026-12-12: Scarlet Ibis, page', '2026-12-12: Scarlet Ibis, rendition'],
         'the files of the plates whose pictures were cut on 12 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are kept out of the
     // rows above: their file pages are of 11 and 12 Dec 2026, and a rendition is of that day or of the day this list gives.
@@ -7221,9 +7854,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         'the files of the plates whose pictures were cut on 12 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 9 Dec 2026, and a rendition is of that day or of the day this list gives.
-    const fetchedForCards420And421 = commonsFiles.filter(row => CUT_ON_12_DECEMBER_CARDS_420_421.includes(row.card_id))
-    assert.deepEqual(fetchedForCards420And421.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-04: Red-Wattled Lapwing, rendition', '2026-12-09: Red-Wattled Lapwing, page', '2026-12-09: Rhinoceros Auklet, page', '2026-12-09: Rhinoceros Auklet, rendition'],
+    const fetchedForCards420And421And469 = commonsFiles.filter(row => CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id))
+    assert.deepEqual(fetchedForCards420And421And469.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-04: Red-Wattled Lapwing, rendition', '2026-12-04: Steppe Eagle, rendition', '2026-12-09: Red-Wattled Lapwing, page', '2026-12-09: Rhinoceros Auklet, page', '2026-12-09: Rhinoceros Auklet, rendition', '2026-12-09: Steppe Eagle, page'],
         'the files of the plates whose pictures were cut on 12 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are not among the
     // rows above: their file pages are of 12 Dec 2026, and a rendition is of that day or of the day this list gives.
@@ -7390,6 +8023,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '; (\\w+) file pages? on 12 December and (\\w+) renditions? on 12 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 11 December and (\\w+) renditions? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 12 December[^()]*'
             + '; (\\w+) file pages? on 11 December and (\\w+) renditions? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
+            + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 13 December[^()]*'
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 14 December[^()]*'
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 14 December[^()]*\\),'),
             [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
@@ -7412,8 +8046,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
                 fetchedForCards38.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
                 fetchedForCards38.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CUT_ON_12_DECEMBER_CARDS_38.length,
                 fetchedForCards250.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length, CUT_ON_12_DECEMBER_CARDS_250.length,
-                fetchedForCards420And421.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
-                fetchedForCards420And421.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_12_DECEMBER_CARDS_420_421.length,
+                fetchedForCards420And421And469.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
+                fetchedForCards420And421And469.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length,
                 fetchedForCards403And407And414And427.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
                 fetchedForCards403And407And414And427.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length,
                 fetchedForCards285And329And342.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
@@ -7432,12 +8066,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
                 fetchedForCards299And523.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
                 fetchedForCards299And523.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
                 fetchedForCards299And523.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CUT_ON_12_DECEMBER_CARDS_299_523.length,
-                fetchedForCards406.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
-                fetchedForCards406.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CUT_ON_12_DECEMBER_CARDS_406.length,
+                fetchedForCards406And674.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
+                fetchedForCards406And674.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CUT_ON_12_DECEMBER_CARDS_406_674.length,
                 fetchedForCards61.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
                 fetchedForCards61.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_12_DECEMBER_CARDS_61.length,
                 fetchedForCards372And433And628And637And640And643And661And676And686And705And2001And2007.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
                 fetchedForCards372And433And628And637And640And643And661And676And686And705And2001And2007.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length,
+                fetchedForCards301And307And537.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length,
                 fetchedForCards699.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_14_DECEMBER_CARDS_699.length,
                 fetchedForCards2005.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_14_DECEMBER_CARDS_2005.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
@@ -7469,9 +8104,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? by 12 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
+            + ', and those of the (\\w+) files? that follows? by 13 December'
             + ', and those of the (\\w+) files? that follows? by 14 December'
             + ', and those of the (\\w+) files? that follows? by 14 December\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_14_DECEMBER_CARDS_699.length, CUT_BY_14_DECEMBER_CARDS_2005.length]],
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699.length, CUT_BY_14_DECEMBER_CARDS_2005.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.

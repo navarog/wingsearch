@@ -2,7 +2,7 @@ import { TestBed } from '@angular/core/testing'
 import BonusCards from '../assets/data/bonus.json'
 import HummingbirdCards from '../assets/data/hummingbirds.json'
 import {
-  CARDS_MEMBERS, CARD_FILES, FAMILIES, FILE_KINDS, Family, MET, SHOWN_IN, SOME_CARDS_CONTROLS, cardOf, familyNames, isFamily,
+  CARDS_MEMBERS, CARD_FILES, FAMILIES, FILE_KINDS, Family, MET, SHOWN_IN, SOME_CARDS_CONTROLS, cardOf, familyNames, isFamily, tryCards,
 } from './count-families'
 import {
   CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, MOST_UNPRESSED, PageKind,
@@ -1168,17 +1168,36 @@ describe('CountService', () => {
 
   // ---- which one, of the site's own things ----
 
-  /** A card of each kind the count tells apart, found in the data as the service finds it. */
+  /**
+   * A card of each kind the count tells apart. None is looked for in the data: the data may have
+   * no bird without the part about it, or without a plate, tomorrow, and a card that is not found
+   * there would break the whole run off while this file loads. Each is a card the data always has,
+   * by its place in the data's lists, and what makes it its kind is said of it (`SAID`). The birds
+   * are the second to the fifth: a spec below goes over every 37th card as the lists have it, the
+   * first bird among them.
+   */
   const A = {
-    birdWithPart: birdCards.find(card => cardOf(card.id).part).id,
-    birdWithout: birdCards.find(card => !cardOf(card.id).part).id,
-    hummingbirdWithPart: HummingbirdCards.find(card => cardOf(card.id).part).id,
-    hummingbirdWithout: HummingbirdCards.find(card => !cardOf(card.id).part).id,
+    birdWithPart: birdCards[1].id,
+    birdWithout: birdCards[2].id,
+    hummingbirdWithPart: HummingbirdCards[0].id,
+    hummingbirdWithout: HummingbirdCards[1].id,
     bonus: BonusCards[0].id,
-    /** A bird whose page has a historical plate, and one whose page has none, by the pack's list in the bundle. */
-    withPlate: birdCards.find(card => cardOf(card.id).plate).id,
-    withoutPlate: birdCards.find(card => !cardOf(card.id).plate).id,
+    /** A bird whose page has a historical plate, and one whose page has none. */
+    withPlate: birdCards[3].id,
+    withoutPlate: birdCards[4].id,
   }
+  /**
+   * What is said of those cards in the place of the two lists of the bundle, and no more: whether
+   * the page ends with the part about the bird for the first four, whether it has a plate for the
+   * last two. What is not said of a card is the lists', and so is every other card.
+   */
+  const SAID = [
+    [A.birdWithPart, { part: true }], [A.birdWithout, { part: false }],
+    [A.hummingbirdWithPart, { part: true }], [A.hummingbirdWithout, { part: false }],
+    [A.withPlate, { plate: true }], [A.withoutPlate, { plate: false }],
+  ] as const
+  beforeEach(() => tryCards(SAID))
+  afterEach(() => tryCards())
   /** What is handed over as a member and is none: a visitor's word, a value of another family, a name every object answers to. */
   const NO_MEMBERS = [
     WORD, '', ' ', 'Fish', 'FISH', 'fish ', ' fish', 'fish-', 'cost', 'osprey', 'heron', '182', '017', 182.5, -1, 0, NaN, Infinity,

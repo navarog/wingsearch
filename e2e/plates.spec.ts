@@ -1881,7 +1881,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(tiles(page)).toHaveCount(firstPage(page))
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
   // credits (the test asks for it, not the page): their credits have a second link, and a third
-  // where the picture is offered under another version of the licence than its scan's.
+  // where the credit names the licence the picture is offered under.
   const credits: Record<string, { licence?: { offered?: unknown } }> =
     (await (await page.request.get('assets/data/plates.json')).json()).plates
   const underLicence = Object.keys(credits).filter(id => credits[id].licence)
@@ -1991,7 +1991,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   // The list of credits the page leads to: the links to the scans' pages in its first two rows,
   // which a press must find and must not follow, and Close. A row whose scan is under a licence
   // has a link to the licence's text as well: the list has one for every such credit, and one more
-  // for every such credit whose picture is offered under another version than its scan's, and the
+  // for every such credit that names the licence its picture is offered under, and the
   // first of them is pressed the same way.
   await press(credit(sheet).getByRole('button', { name: CREDITS_NAME }), 'the page: "Plate credits"')
   await expect(list.locator('li').nth(1)).toBeVisible()
@@ -2012,7 +2012,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   // A second page, opened by a press on the card itself: the first of these cards whose scan is
   // under a licence, where one is, and the last card otherwise. Under such a plate the credit has
   // the link to the licence's text, and after it the link to the licence its picture is offered
-  // under where that is another version.
+  // under where its credit names one.
   const second = cards.find(({ id }) => underLicence.includes(id)) ?? cards[cards.length - 1]
   await press(second.card, `the card of the ${second.name}`)
   await opened(second.name)
@@ -2143,12 +2143,17 @@ test('the credits list names every plate, with its artist, who made its scan, it
     source: item.querySelector('.source a')?.textContent.trim() ?? '',
     line: item.querySelector('.source')?.textContent.replace(/\s+/g, ' ').trim() ?? '',
     ground: item.querySelector('.ground')?.textContent.trim() ?? '',
+    // What the row says its plate stands on: its lines of a ground, and the first link of its licence's line.
+    grounds: Array.from(item.querySelectorAll('.ground')).map(line => line.textContent.trim())
+      .filter(line => line.startsWith('Public domain: ')),
+    licence: item.querySelector('.licence a:not(.offered)')?.textContent.trim() ?? '',
+    licenceHref: item.querySelector('.licence a:not(.offered)')?.getAttribute('href') ?? '',
     href: item.querySelector('a')?.getAttribute('href') ?? '',
     target: item.querySelector('a')?.getAttribute('target') ?? '',
   })))
   const written = Object.values(manifest) as {
     artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number,
-    nameOfAnother?: string
+    nameOfAnother?: string, ground?: string, licence?: { name: string, version: string, url: string }
   }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
@@ -2173,7 +2178,18 @@ test('the credits list names every plate, with its artist, who made its scan, it
   const otherNames = written.filter(c => c.nameOfAnother).map(c => namedAs(c.nameOfAnother)(text => text))
   expect(otherNames.length, 'plates whose book gives the bird a name that was first another bird\'s').toBeGreaterThan(0)
   expect(sentences.filter(text => / another bird\.$/.test(text)).sort()).toEqual(otherNames.sort())
-  expect(rows.filter(r => !r.ground.startsWith('Public domain: '))).toEqual([])
+  // What each row says its plate stands on (answered on 14 December 2026), by the build's file of credits: a row
+  // whose credit claims a ground states it, and a row whose credit claims none states no ground and names the
+  // licence its plate stands on, the licence's name being the link to its text. A credit with neither is none.
+  const creditOf = new Map(written.map(c => [c.page, c]))
+  const onAGround = rows.filter(r => creditOf.get(r.href)?.ground)
+  const onALicenceAlone = rows.filter(r => !creditOf.get(r.href)?.ground)
+  expect(onAGround.length, 'plates that stand on a ground').toBeGreaterThan(300)
+  expect(onAGround.filter(r => !r.ground.startsWith('Public domain: ') || r.grounds.length !== 1)).toEqual([])
+  expect(onALicenceAlone.filter(r => {
+    const licence = creditOf.get(r.href)?.licence
+    return !licence || r.grounds.length > 0 || r.licence !== `${licence.name} ${licence.version}` || r.licenceHref !== licence.url
+  })).toEqual([])
   expect(rows.filter(r => !r.href.startsWith('https://') || r.target !== '_blank')).toEqual([])
   expect(new Set(rows.map(r => r.href)).size, 'one scan per bird').toBe(count)
 
