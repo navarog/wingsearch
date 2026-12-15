@@ -4043,8 +4043,9 @@ them.
 ```
 
 The credit says: "The plate bears small initials above its title. Two readings do not give them alike, so they are not quoted here, and whose they are is not known."
-The import refuses a reading with a capital letter, a letter with a point, a figure or a square
-bracket, which is how initials are spelled; two readings that say the same, because initials
+The import refuses a reading with a capital letter, a letter with a point, a letter that stands
+alone as a word (other than the word "a"), a figure or a square bracket, which is how initials
+are spelled, and a place with a letter that stands alone; two readings that say the same, because initials
 that two readers read alike are quoted as read on the plate and need no note; a place that is
 not a few plain words; quoted words of another page than the plate's own page or record, and
 quoted words that do not speak of initials; anything else in the note, a name among it; and the
@@ -4052,6 +4053,8 @@ note beside `maker-unsure` or `maker-line-unread`. **The wrong change, named:** 
 `maker-line-unread` for such initials: its sentence says why the credit names the page's author,
 and the maker of such a plate is not in doubt. What the import does not hold: that the initials
 are not a maker's; nothing that was read says whose they are, and the credit says exactly that.
+Nor can it tell two letters written as one word ("wh"), or the letter "a", from a word: that no
+letter of the initials stands in a reading or in the place so is for whoever writes the note.
 **`name-tie-other-file-category`: a name that one category of the page of another file of the
 same leaf ties** (answered on 15 December 2026). `name-tie-category` is for a file of Wikimedia
 Commons and a category of its own page. A leaf of a book at the Internet Archive has no such

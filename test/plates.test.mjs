@@ -5811,8 +5811,16 @@ test('a note says that a print bears small initials that two readings do not giv
             ['a note with the initials', withNote(KIND, note => { note.readings = ['A.E.', 'A. [E].'] }),
                 say('\'A\\.E\\.\' has a capital letter, a letter with a point, a figure or a bracket: the initials were not read alike and are given nowhere, in a note either')],
             ['the initials in small letters', withNote(KIND, note => { note.readings[1] = 'a. e., the second with a doubt' }), say('\'a\\. e\\., the second with a doubt\' has a capital letter, a letter with a point, a figure or a bracket')],
+            // Letters without points are letters all the same: a word of one letter, other than the word "a", spells one. (Two letters
+            // written as one word, and the letter "a", cannot be told from a word: those are for whoever writes the note.)
+            ['the initials in small letters without points', withNote(KIND, note => { note.readings = ['w h', 'w and perhaps h'] }),
+                say('\'w h\' has a letter that stands alone as a word: the initials were not read alike and are given nowhere, with points or without')],
+            ['one initial without a point beside plain words', withNote(KIND, note => { note.readings[1] = 'two letters, the second perhaps an h' }),
+                say('\'two letters, the second perhaps an h\' has a letter that stands alone as a word')],
             ['a doubted letter in square brackets', withNote(KIND, note => { note.readings[1] = 'two letters, the second perhaps [e]' }), say('\'two letters, the second perhaps \\[e\\]\' has a capital letter, a letter with a point, a figure or a bracket')],
             ['the initials in the place', withNote(KIND, note => { note.where = 'above its title, A.E.' }), say('"where" is \'above its title, A\\.E\\.\': a place on the print in at most twelve plain words, small letters, with no full stop, figure or bracket')],
+            ['the initials without points in the place', withNote(KIND, note => { note.where = 'above its title, a w and an h' }),
+                say('"where" is \'above its title, a w and an h\': it has a letter that stands alone as a word: the place is said in plain words, and no letter of the initials is given there either')],
             ['no place', withNote(KIND, note => { delete note.where }), say('"where", where on the print the initials stand, in plain words')],
             // The two readings differ: initials that were read alike are quoted, and need no note.
             ['two equal readings', withNote(KIND, note => { note.readings[1] = note.readings[0] }),

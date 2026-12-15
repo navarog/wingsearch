@@ -2400,8 +2400,10 @@ which passes with where the initials stand in its credit,
 also with the words of the book's record on initials quoted,
 and is refused with a note that spells the initials,
 in capitals,
-in small letters or in square brackets,
+in small letters with points or without,
+or in square brackets,
 with the initials in the place,
+with points or without,
 with no place,
 with two equal readings,
 with one reading,
@@ -17850,6 +17852,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   quoted words that do not speak of initials or are of another page,
   a name in the note,
   and the note beside `maker-unsure` or `maker-line-unread`.
+  A letter is spelled by a capital, by a point after it, by a figure or a bracket, and by standing alone as a word other than "a", in a reading and in the place alike.
+  Two letters written as one word, and the letter "a", cannot be told from a word by the import: those are for whoever writes the note.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_INITIALS_NOT_READ` in `plates.service.ts`).
   No plate came in with the kind itself.
   **One kind of 15 December 2026 is for a name that one category of the page of another file of the same leaf ties** (such a tie may be shown where the credit says what it rests on:

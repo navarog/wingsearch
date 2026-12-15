@@ -1682,6 +1682,10 @@ INITIALS_NOT_READ = 'initials-not-read'
 # A letter that a reading of such initials would spell: a letter with a point after it, a figure or a square bracket
 # (a capital letter is refused by itself: a reading is in small letters throughout).
 SPELLS_A_LETTER = re.compile(r'\b[a-z]\.|[\d\[\]]')
+# A letter that stands alone as a word, other than the word "a": initials spelt without points ("w h", "a w and an h").
+# Two letters written as one word ("wh") and the letter "a" cannot be told from a word here: those are for whoever
+# writes the note.
+A_LETTER_ALONE = re.compile(r"(?<![\w'’-])[b-z](?![\w'’-])")
 # What a quote beside such a note has to speak of.
 OF_INITIALS = re.compile(r'\binitial', re.I)
 # A name that one category of the page of another file of the same leaf ties (answered on 15 December 2026), for a
@@ -3025,8 +3029,9 @@ def initials_problems(record, note, kinds):
 
     "where" says where on the print the initials stand, in at most twelve plain words, which the credit sets into its
     sentence. "readings" are what each of two readers made of the initials, in plain words and small letters
-    throughout: no capital letter, no letter with a point, no figure and no square bracket, so that no letter of the
-    initials is spelled; and the two differ, because initials that two readers read alike are quoted as read on the
+    throughout: no capital letter, no letter with a point, no letter that stands alone as a word (other than the
+    word "a"), no figure and no square bracket, so that no letter of the initials is spelled, and "where" has no
+    letter that stands alone either; and the two differ, because initials that two readers read alike are quoted as read on the
     plate and need no note. "quotes", where they are there, are words of the plate's own page or of the record of
     its own book, each with its field, and one of them speaks of initials.
 
@@ -3041,6 +3046,9 @@ def initials_problems(record, note, kinds):
     elif not PART_OF_A_BIRD.fullmatch(where):
         found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: a place on the print in at most twelve plain words, small letters, '
                      f'with no full stop, figure or bracket')
+    elif A_LETTER_ALONE.search(where):
+        found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: it has a letter that stands alone as a word: the place is said in '
+                     f'plain words, and no letter of the initials is given there either')
     readings = note.get('readings')
     if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
         found.append(f'"notes" ({kind}): "readings", what each of two readers made of the initials, in plain words and without their '
@@ -3051,6 +3059,10 @@ def initials_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): {spelled[0]!r} has a capital letter, a letter with a point, a figure or a bracket: the '
                          f'initials were not read alike and are given nowhere, in a note either; a reading says in plain words, small '
                          f'letters throughout, what the reader made of them')
+        elif any(A_LETTER_ALONE.search(reading) for reading in readings):
+            alone = next(reading for reading in readings if A_LETTER_ALONE.search(reading))
+            found.append(f'"notes" ({kind}): {alone!r} has a letter that stands alone as a word: the initials were not read alike and '
+                         f'are given nowhere, with points or without; a reading says in plain words what the reader made of them')
         elif plain(readings[0]) == plain(readings[1]):
             found.append(f'"notes" ({kind}): the two readings say the same ({readings[0]!r}): initials that two readers read alike are '
                          f'quoted as read on the plate ("read", "on": "plate") and need no note; this note is for initials that the '
