@@ -2810,7 +2810,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-older` | it letters a name that is in no list that was read; its own page gives it another, older name, and the page of Wikispecies for the card's bird lists that older name | the lettered name as the record quotes it from the plate, and the words of a field of the file's page and of that page of Wikispecies that hold the older name, quoted | "The page of this plate names it …, which Wikispecies, which volunteers write, lists for this card's bird.", after the sentence that says which name the plate prints; where the words of Wikispecies say so, it goes on "and says was also used for another bird, …." |
 | `maker-not-lettered` | no signature and no line of a maker was found on the picture, and the credit names the one its page names | what each of two readers found lettered on the picture, with no name, and the page's words for the one the credit names | "No signature and no maker's line was found on the picture, so the credit names the … its page gives.", with what the page says that one is; where the page does not say what they did, "… on the picture. The credit names the one its page names, and that page does not say who drew it." |
 | `picture-of-a-painting` | the file is a picture of a painting that was taken from a later publication, and its page names nobody who made that picture | the page's Source and what the page says of the rights in the file, quoted | "The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting." |
-| `year-of-the-work` | the date in its credit is that of the volume, of the edition or of the whole work it is from, and its own year was read nowhere | which of the three (`of`), and the words of the plate's own page that give that date, quoted | "The date in the credit is that of the … the plate is from, as its page gives it; when the plate itself was printed was not read.", with which of the three; where the plate's ground rests on that date, "… as its page gives it, and the plate's public-domain ground rests on it; when …" |
+| `year-of-the-work` | the date in its credit is that of the volume, of the edition or of the whole work it is from, and its own year was read nowhere | which of the three (`of`), and the words of the plate's own page that give that date, quoted | "The date in the credit is that of the … the plate is from, as its page gives it; when the plate itself was printed was not read.", with which of the three; where the plate's ground rests on that date, "… as its page gives it, and the plate's public-domain ground rests on it; when …"; where the plate letters a year of its own which two readings do not give alike (the note then holds the two readings), "… as its page gives it; the plate letters a year of its own, which two readings do not give alike." |
 | `two-years-on-page` | its page gives two years, one in its date field, which the credit shows, and another elsewhere, and nothing that was read says which is the plate's | the other year (`other`), and the words of the page's date field and of the other field, quoted | "The page of this plate gives a second year, …, beside the one in the credit, and nothing that was read says which of the two is the plate's own." |
 | `name-tie-page-name` | it letters no name of a bird; its own page names the bird by another name than the card's, and one other source says that this name is the card's bird | the page's words for that name, and the words of the page of Wikispecies for the card's bird, or of pages of categories of Wikimedia Commons, that hold that name and the card's scientific name, quoted | "The plate letters no name of a bird. Its page names the bird …, and Wikispecies, which volunteers write, gives that name and this card's scientific name for one species."; for the categories, "… and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card's scientific name." |
 | `name-tie-other-file` | its caption is no name of the card's bird; a name is written by hand on its mount, and the page of another file of Wikimedia Commons sets that name equal to the card's scientific name | the hand-written name as each of two readers read it, the names the file's own page gives the plate, and the words of the other file's page that hold the hand-written name and the card's scientific name, quoted | "The print's caption is no name of this card's bird. A name written by hand on its mount, …, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: …." |
@@ -3173,6 +3173,30 @@ put there. The import refuses the note without `of`, with words quoted from anot
 plate's own, with quoted words that do not hold the record's date, beside `year-not-known` and
 with anything else in it. No plate came in with the kind itself, and the rule is shown on the two
 made-up records and on the pack's one file of Wikimedia Commons on that ground.
+
+**The kind has a form for a plate that letters a year of its own which two readings do not give
+alike** (answered on 14 December 2026). The sentence above ends "when the plate itself was printed
+was not read", and of a plate on which a year is lettered and was read, with a doubt, by two
+readers who do not agree, that is not so. The note then holds the lettering as well:
+
+```json
+"date": "1859",
+"notes": [{ "kind": "year-of-the-work", "of": "volume",
+            "quotes": [{ "field": "Volume", "words": "1, 1859" }],
+            "readings": ["<the lettering with its year, as the first reader read it, each doubted figure in square brackets>", "<the same, as the second read it>"] }]
+```
+
+Each reading holds one year of four figures, each figure as it was read or, where the reading
+doubts it, in square brackets; where the two differ in a figure, each of them sets that figure in
+square brackets. The credit is told so (`lettered`), and its sentence says in a third wording
+that the plate letters a year of its own which two readings do not give alike. **It gives no
+figure of that year**: the credit's date is the volume's. The import refuses the form with one
+reading, with a reading that holds no year or two, with two readings that give the year alike and
+for certain (such a year is quoted as read on the plate), with a figure that the two did not read
+alike outside square brackets in one of them, on a record that quotes a year as read on the plate,
+and on a ground that rests on the year; a field that gives the lettered year is refused like
+anything else in the note. The wording is a row of the translators' sheets that no language has
+translated. No plate came in with the form itself.
 
 **`two-years-on-page`: the plate's page gives two years.** Answered on 14 December 2026. The page
 has one year in its date field, which the credit shows, and another elsewhere, and nothing that

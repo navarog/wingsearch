@@ -1516,8 +1516,15 @@ PICTURE_OF_A_PAINTING = 'picture-of-a-painting'
 # was read nowhere: the note says which of the three and quotes the page's words. And a page that gives two years, one
 # in its Date field, which the credit shows, and another elsewhere, where nothing that was read says which of the two
 # is the plate's: the note quotes both.
+# The first of the two has a second form (answered on 14 December 2026), for a plate that letters a year of its own
+# which two readings do not give alike: the note then holds the lettering with that year as each of the two readers
+# read it, each doubted figure in square brackets ("readings"), and the credit says that the plate letters a year
+# and that the two readings do not give it alike, in the place of "was read nowhere". It gives no figure of it.
 YEAR_OF_THE_WORK = 'year-of-the-work'
 TWO_YEARS_ON_PAGE = 'two-years-on-page'
+# A year as a print letters it, in a reading: four figures, each as it was read or, where the reading doubts it, in
+# square brackets.
+LETTERED_YEAR = re.compile(r'(?<![\d\]])((?:\d|\[\d\]){4})(?![\d\[])')
 # A name tied through one other page (answered on 14 December 2026), for a file of Wikimedia Commons whose own page
 # does not give the card's scientific name. NAME_TIE_PAGE_NAME: the print letters no name of a bird; the file's own
 # page names the bird in other words than the card's scientific name; and one other source says that the page's name
@@ -2897,6 +2904,41 @@ def page_names_problems(kind, record, note):
     return found
 
 
+def lettered_year_problems(record, note):
+    """The second form of YEAR_OF_THE_WORK (answered on 14 December 2026): the plate letters a year of its own, which two
+    readings do not give alike. "readings" is the plate's lettering with that year as each of two readers read it,
+    each doubted figure in square brackets, as the reading marks it. Where the two differ in a figure, each of them
+    sets that figure in square brackets: a figure that was not read alike is a doubted figure. The credit says that
+    the plate letters a year and that two readings do not give it alike, and gives no figure of it. A year that both
+    readers read alike and for certain is quoted as read on the plate, and is no case of this form; and the form is
+    for a record whose ground does not rest on the year of the plate."""
+    kind, found = note['kind'], []
+    readings = note['readings']
+    two = isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)
+    years = [LETTERED_YEAR.findall(reading) for reading in readings] if two else []
+    figures = lambda year: re.findall(r'\d|\[\d\]', year)
+    if not two or not all(len(year) == 1 for year in years):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering with its year as each of two readers read it, each doubted '
+                     f'figure in square brackets: two readings, each with one year of four figures')
+    else:
+        one, other = figures(years[0][0]), figures(years[1][0])
+        if one == other and not any('[' in figure for figure in one):
+            found.append(f'"notes" ({kind}): the two readings give the year {years[0][0]} alike and for certain: such a year is quoted as '
+                         f'read on the plate ("read.date", "on": "plate"), and the note is in its first form or is left out')
+        elif any(a.strip('[]') != b.strip('[]') and not ('[' in a and '[' in b) for a, b in zip(one, other)):
+            found.append(f'"notes" ({kind}): the readings {readings[0]!r} and {readings[1]!r} differ in a figure of the year that one of '
+                         f'them gives outside square brackets: a figure that two readers did not read alike is a doubted figure, and '
+                         f'each reading sets it in square brackets')
+    if any(isinstance(entry, dict) and entry.get('on') == 'plate' for entry in (record.get('read') or {}).get('date') or []):
+        found.append(f'"notes" ({kind}): the record quotes a year as read on the plate ("read.date", "on": "plate"), so the year was '
+                     f'read: "readings" is for a lettered year that two readings do not give alike')
+    if rests_on_the_year(record):
+        found.append(f'"ground": the ground {record.get("ground")} rests on the year of the plate, and the note says that the plate '
+                     f'letters a year that two readings do not give alike: such a plate stands on a ground that does not rest on the '
+                     f'year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
+    return found
+
+
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -3111,8 +3153,13 @@ def notes_problems(record):
                 found.append(f'"notes" ({kind}): the ground {record.get("ground")} rests on the year {(record.get("evidence") or {}).get("latest")} '
                              f'("evidence.latest"), and the words quoted do not hold it: the credit says that the ground rests on the date of the '
                              f'{note.get("of") if note.get("of") in YEAR_OF else "volume"}, so the note quotes the page\'s words for that year')
-            if set(note) - {'kind', 'of', 'quotes'}:
-                found.append(f'"notes" ({kind}): the kind, "of" and "quotes", and nothing else')
+            if 'readings' in note:
+                # The second form: a plate that letters a year of its own, which two readings do not give alike.
+                found += lettered_year_problems(record, note)
+            if set(note) - {'kind', 'of', 'quotes', 'readings'}:
+                found.append(f'"notes" ({kind}): the kind, "of", "quotes" and, for a lettered year that two readings do not give alike, '
+                             f'"readings", and nothing else: a figure that was read with a doubt is given nowhere but in a reading, in '
+                             f'its square brackets')
         elif kind == TWO_YEARS_ON_PAGE:
             # The page's date field, whose year the credit shows, and the other year the page gives elsewhere. Allowed only
             # on a ground that does not rest on the year: nothing says which of the two is the plate's.
@@ -3240,6 +3287,8 @@ def notes_credit(record):
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
+              # that the plate letters a year of its own which two readings do not give alike: the credit says so, and gives no figure
+              **({'lettered': True} if note['kind'] == YEAR_OF_THE_WORK and 'readings' in note else {}),
               # that the plate's ground rests on the year of the volume, the edition or the whole work: the credit says so
               **({'rests': True} if note['kind'] == YEAR_OF_THE_WORK and rests_on_the_year(record) else {}),
               # what ties the name the file's own page gives: Wikispecies, or categories of Wikimedia Commons

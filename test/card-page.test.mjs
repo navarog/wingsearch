@@ -106,6 +106,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.',
     'The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.',
     'The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.',
+    'The date in the credit is that of the {of} the plate is from, as its page gives it; the plate letters a year of its own, which two readings do not give alike.',
     'The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.',
     'The plate letters no name of a bird. Its page names the bird {name}, and Wikispecies, which volunteers write, gives that name and this card\'s scientific name for one species.',
     'The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.',

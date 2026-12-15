@@ -17098,6 +17098,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the credit says in a second wording that the plate's public-domain ground rests on that date;
   the import refuses it beside `year-not-known`,
   with words of another page than the plate's own and with quoted words that do not hold the record's date.
+  The kind has a form for a plate that letters a year of its own which two readings do not give alike (answered on 14 December 2026):
+  the note then holds the lettering with that year as each of the two readers read it,
+  each doubted figure in square brackets,
+  and the credit says in a third wording that the plate letters a year of its own which two readings do not give alike,
+  in the place of "was not read".
+  It gives no figure of that year.
+  The import refuses the form with a figure that the two readers did not read alike outside square brackets in one reading,
+  with two readings that give the year alike and for certain,
+  on a record that quotes a year as read on the plate,
+  with one reading or a reading without one year of four figures,
+  on a ground that rests on the year,
+  and with the lettered year in a field of its own.
   `two-years-on-page`:
   the page gives two years,
   one in its date field,

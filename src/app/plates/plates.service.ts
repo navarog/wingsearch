@@ -83,7 +83,9 @@ export interface PlateLicence {
  * Two more of that day are for a year that is not shown to be the plate's own.
  * `year-of-the-work`: the date in the credit is that of the volume, of the edition or of the
  * whole work the plate is from, which `of` names, and the plate's own year was read nowhere;
- * `rests` is there where the plate's public-domain ground rests on that date.
+ * `rests` is there where the plate's public-domain ground rests on that date, and `lettered`
+ * where the plate letters a year of its own which two readings do not give alike: the sentence
+ * then says that, in the place of "was not read".
  * `two-years-on-page`: the plate's page gives a second year, `other`, beside the one the credit
  * shows, and nothing that was read says which of the two is the plate's.
  * And two are for a name that one other page ties, where the plate's own page does not give this
@@ -130,7 +132,7 @@ export type PlateNote =
   | { kind: 'name-tie-older', older: string, another?: string }
   | { kind: 'maker-not-lettered', role?: string }
   | { kind: 'picture-of-a-painting' }
-  | { kind: 'year-of-the-work', of: string, rests?: boolean }
+  | { kind: 'year-of-the-work', of: string, rests?: boolean, lettered?: boolean }
   | { kind: 'two-years-on-page', other: string }
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
@@ -416,13 +418,17 @@ export const NOTE_PICTURE_OF_A_PAINTING = phrase('The picture shows a painting a
  * A year that is not shown to be the plate's own (answered on 14 December 2026). The date in the
  * credit is that of the volume, of the edition or of the whole work the plate is from, as its page
  * gives it: the site puts in which of the three. A second wording is for a plate whose
- * public-domain ground rests on that date, and says so. And a page that gives two years: the one
- * the credit shows and another, which the site puts in.
+ * public-domain ground rests on that date, and says so. A third wording is for a plate that
+ * letters a year of its own which two readings do not give alike (answered on 14 December 2026):
+ * it says so in the place of "was not read", and gives no figure of that year. And a page that
+ * gives two years: the one the credit shows and another, which the site puts in.
  */
 // eslint-disable-next-line max-len
 export const NOTE_YEAR_OF_THE_WORK = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.')
 // eslint-disable-next-line max-len
 export const NOTE_YEAR_OF_THE_WORK_GROUND = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.')
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_OF_THE_WORK_LETTERED = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it; the plate letters a year of its own, which two readings do not give alike.')
 // eslint-disable-next-line max-len
 export const NOTE_TWO_YEARS_ON_PAGE = phrase('The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.')
 /**
@@ -532,7 +538,8 @@ export const NOTE_MAKER_FROM_OTHER_FILE = phrase('The page of this scan names no
  * A maker whom the print does not letter has a second wording too, without a place: for a note
  * that gives no role, because the page does not say what the one it names did. And so has the
  * date of a volume, an edition or a whole work: for a note that says that the plate's ground
- * rests on that date. A name that the plate's page gives has a second wording for a tie that goes
+ * rests on that date, and a third for a note that says that the plate letters a year of its own
+ * which two readings do not give alike. A name that the plate's page gives has a second wording for a tie that goes
  * by categories, and the sentence of a name that another file's page ties has a second place, for
  * the names the plate's own page gives. So has the sentence of a maker whom the print letters and
  * the credit does not name: for what the line's word says that one did. And so has the sentence
@@ -549,6 +556,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
+  if (note.kind === 'year-of-the-work' && note.lettered)
+    return { text: NOTE_YEAR_OF_THE_WORK_LETTERED, place: '{of}', fill: note.of }
   if (note.kind === 'year-of-the-work' && note.rests)
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
   if (note.kind === 'name-tie-page-name' && note.by === 'categories')

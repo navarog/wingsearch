@@ -24,7 +24,7 @@ import {
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
   NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
-  NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
+  NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND, NOTE_YEAR_OF_THE_WORK_LETTERED,
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
@@ -829,6 +829,26 @@ describe('historical plates', () => {
           expect(groundFacts(noted(edition), english)).toEqual([told.edition])
           expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'edition' }), english)[0]).not.toContain('ground')
           expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'edition', rests: false }), english)[0]).not.toContain('ground')
+        })
+
+        // The kind's form for a plate that letters a year of its own which two readings do not give alike (answered on
+        // 14 December 2026): the sentence says so in the place of "was not read", and gives no figure of that year.
+        it('says that the plate letters a year which two readings do not give alike, where the note says so, and gives no figure', () => {
+          const lettered: PlateNote = { kind: 'year-of-the-work', of: 'volume', lettered: true }
+          const toldSo = 'The date in the credit is that of the volume the plate is from, as its page gives it; '
+            + 'the plate letters a year of its own, which two readings do not give alike.'
+          expect(groundFacts(noted(lettered), english)).toEqual([toldSo])
+          expect(toldSo).not.toMatch(/\d|was not read/)
+          expect(NOTE_YEAR_OF_THE_WORK_LETTERED.match(/\{\w+\}/g)).toEqual(['{of}'])
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'volume', lettered: false }), english)).toEqual([told.volume])
+          const into = (translated: string) =>
+            groundFacts(noted(lettered), words => words === NOTE_YEAR_OF_THE_WORK_LETTERED ? translated : words)
+          expect(into('Das Datum gilt für: {of}; die Tafel trägt ein eigenes Jahr.'))
+            .toEqual(['Das Datum gilt für: volume; die Tafel trägt ein eigenes Jahr.'])
+          expect(into('Die Tafel trägt ein eigenes Jahr.')).toEqual([toldSo])
+          // The first wording's translation is not used for this one: each is a row of its own.
+          const first = (words: string) => words === NOTE_YEAR_OF_THE_WORK ? 'Das Datum gilt für: {of}.' : words
+          expect(groundFacts(noted(lettered), first)).toEqual([toldSo])
         })
 
         it('says the second year a page gives', () => {
