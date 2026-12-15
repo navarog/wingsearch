@@ -61,10 +61,13 @@ const ROBIN = { id: 11, name: 'American Robin', scientific: 'Turdus migratorius'
 const ROADRUNNER = { id: 140, name: 'Greater Roadrunner', scientific: 'Geococcyx californianus' }
 // Ruff: the longest credit of the plates whose painted scene was left out.
 const RUFF = { id: 214, name: 'Ruff', scientific: 'Calidris pugnax' }
-// Abbott's Booby has no plate, and neither has the first hummingbird card the pack lacks.
+// Abbott's Booby has no plate, and neither has the first hummingbird card the pack lacks, while the card data
+// has a hummingbird without a plate. Once every hummingbird has one there is no such card: the test of a card
+// without a plate then goes over Abbott's Booby alone and says that it left the hummingbird out.
 const BOOBY = { id: 263, name: 'Abbott\'s Booby' }
-const BARE_HUMMINGBIRD: { id: number, 'Common name': string } =
+const BARE_HUMMINGBIRD: { id: number, 'Common name': string } | undefined =
   data('hummingbirds.json').find((card: { id: number }) => !CREDITS_OF[card.id])
+const NO_BARE_HUMMINGBIRD = 'no hummingbird card is without a plate'
 // The pages the tests of a late credit open, which are the ones plates.spec.ts opens for a visitor who chose
 // the plates: a short text beside the card, a long credit, the Acorn Woodpecker (a plate from a book, edited,
 // on a page that goes on with the part about the bird), a library named by a citation, a hummingbird, and
@@ -272,8 +275,12 @@ for (const visitor of CARDS_OF) {
     async ({ page, context, baseURL, guard, isMobile }) => {
       await returning(context, baseURL, visitor.kept)
       expect(CREDITS_OF[BOOBY.id], 'Abbott\'s Booby has no plate').toBeUndefined()
-      expect(BARE_HUMMINGBIRD, 'a hummingbird card without a plate').toBeTruthy()
-      for (const card of [BOOBY, { id: BARE_HUMMINGBIRD.id, name: BARE_HUMMINGBIRD['Common name'] }]) {
+      // The cards without a plate that the card data has: Abbott's Booby, and the first such hummingbird where there is one.
+      if (!BARE_HUMMINGBIRD) {
+        test.info().annotations.push({ type: 'left out', description: NO_BARE_HUMMINGBIRD })
+        console.log(`[left out] ${NO_BARE_HUMMINGBIRD}: the test goes over ${BOOBY.name} alone (a visitor who ${visitor.who})`)
+      }
+      for (const card of [BOOBY, ...(BARE_HUMMINGBIRD ? [{ id: BARE_HUMMINGBIRD.id, name: BARE_HUMMINGBIRD['Common name'] }] : [])]) {
         await page.goto(`card/${card.id}`)
         await shown(page, card.id, false)
         await expect(sheet(page).locator('h1')).toHaveText(card.name)
