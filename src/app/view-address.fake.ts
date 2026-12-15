@@ -1,11 +1,15 @@
+import { ListLeft } from './browser-history'
 import { AddressBar } from './view-address.service'
 
 /**
- * The address bar for specs: a history of query strings with Back and Forward. The real one would
- * change the address of the page the specs run in.
+ * The address bar for specs: a history of query strings with Back and Forward, each entry with what
+ * it keeps of the list that was left for it. The real one would change the address of the page the
+ * specs run in.
  */
 export class FakeAddressBar implements AddressBar {
   entries: string[]
+  /** What each entry keeps of the list that was left for it: an entry that is added keeps nothing. */
+  kept: (ListLeft | null)[] = [null]
   index = 0
   /** Every write, in order: how it was written and what. */
   writes: ['push' | 'replace', string][] = []
@@ -27,10 +31,15 @@ export class FakeAddressBar implements AddressBar {
 
   write(search: string, how: 'push' | 'replace') {
     this.writes.push([how, search])
-    if (how === 'push')
-      this.entries = [...this.entries.slice(0, ++this.index), search]
-    else
-      this.entries[this.index] = search
+    this.put(search, how)
+  }
+
+  left(): ListLeft | null {
+    return this.kept[this.index]
+  }
+
+  keep(left: ListLeft) {
+    this.kept[this.index] = left
   }
 
   onBack(listener: () => void) {
@@ -56,9 +65,18 @@ export class FakeAddressBar implements AddressBar {
 
   /** What the router does on a navigation: an entry of its own, with nothing of the view in it. */
   routerWrites(search = '', how: 'push' | 'replace' = 'push') {
-    if (how === 'push')
+    this.put(search, how)
+  }
+
+  /**
+   * A new entry after the one the bar is at, which ends the entries that lay ahead; or `search` in
+   * place of that one, which keeps what it kept.
+   */
+  private put(search: string, how: 'push' | 'replace') {
+    if (how === 'push') {
       this.entries = [...this.entries.slice(0, ++this.index), search]
-    else
+      this.kept = [...this.kept.slice(0, this.index), null]
+    } else
       this.entries[this.index] = search
   }
 
