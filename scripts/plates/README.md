@@ -3274,7 +3274,9 @@ another page than the plate's own or words that do not name the card's bird, and
 else in it, a sentence on which bird another figure is among it. That the page's words do not
 say which figure is which is for whoever writes the record: the import reads no page. So is a
 legend whose last lines the note leaves out: the import reads no print, and lines 1 to 4 of a
-legend of five are numbered as a legend of four is. No plate
+legend of five are numbered as a legend of four is. And so is a doubt that a reading marks in
+another way than with square brackets, a question mark or dots: a legend's line has round
+brackets of its own, around an author's name, so they are no mark of a doubt to the import. No plate
 came in with the kind itself, and the rule is shown on a made-up record.
 
 **`race-not-told`: the card is a race, and the print letters the species alone.** Answered on
@@ -3406,7 +3408,10 @@ the import holds them to that: it refuses the note where they can be read, in th
 with the first at its place where the note gives one, in a credited name as a print can write
 it: one word of the name, several of its words run together, or those with every word but the
 last cut to its first letter (the print's long s counts as s, and a mark over a letter does not
-make it another letter). The credit is told so
+make it another letter). A credited name is not tried with its surname first, as a page's author
+field can write it, and a place that lies beyond the end of every credited name fits none of
+them whatever the letters are: the name in the print's line was not read, so it has no length to
+hold the place to. Both are for whoever writes the record. The credit is told so
 (`fitsNone`), and its sentence says in its second wording, after the first, that the letters that
 two readings of that line are both sure of fit none of the names in the credit. It gives no
 letter and names no maker: who made the plate stays unknown. No plate came in with the form
@@ -3939,7 +3944,10 @@ field, with words of another page, beside another note on a year (`year-not-know
 `year-of-the-work`, `two-years-on-page`, `year-with-file-time`, `year-in-a-span`), and with
 anything else in it, a sentence on when the plate was printed
 among it. That the page says nowhere else what the year is the year of is for whoever writes the
-record: the import reads no page. No plate came in with the kind itself, and the rule is shown
+record: the import reads no page, so a second field that says in other words, without the note's
+word for the volume, that the volume is of that year is not seen. Nor is a year that a reading of
+the print holds in Roman figures: the import knows a lettered year by four figures that begin
+with 1. No plate came in with the kind itself, and the rule is shown
 on the two made-up records.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
