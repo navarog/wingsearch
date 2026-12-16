@@ -5115,7 +5115,7 @@ hand the keyboard back to the field and tell a screen reader the newest hint,
 and the list must be named "Hints".
 After each Tab that story waits until the list of birds under the field is put away: it is a box that scrolls, which a browser lets Tab stop on, and the page puts it away in its next pass.
 Under the published name the count must be told `birdle-hint` once however many hints are shown, at the visits address alone, and nothing that says which hint.
-A game given up with every hint shown must share `💡 3 hints`,
+A game won at the sixth guess with every hint shown must share `💡 3 hints`,
 and its reveal must show the card's flavour text as it is printed,
 with the bird's name in it,
 on a day whose sentence is not the printed text.
