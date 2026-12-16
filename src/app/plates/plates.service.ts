@@ -52,6 +52,14 @@ export interface PlateLicence {
 }
 
 /**
+ * A `which-figure` note in its form for a sheet that letters more than two names, or shows more
+ * figures than it letters names (answered on 16 December 2026): one more form of that kind, so it
+ * is a type of its own beside `PlateNote`, in whose list the kind stands once. A credit's notes
+ * and the sentence of a note take either type.
+ */
+export type FigureByNames = { kind: 'which-figure', figure: string, by: 'names', birds: string, kinds: string }
+
+/**
  * A note of a plate's credit, as the import writes it from the plate's record. `another-bird`: the
  * plate's own page says that it shows another bird than the card's, and `bird` is that bird in
  * the page's words. `scan-cuts-figure`: the scan ends before the bird does, and `part` is what
@@ -145,7 +153,7 @@ export interface PlateLicence {
  * right), and `by` what that rests on, the order of the print's two lines or the words of the
  * file's own page.
  * In its form for a sheet of more than two names or more figures than names (answered on 16
- * December 2026; `FigureByNames`, the last line of the type) `by` is `names`, the order of the
+ * December 2026; `FigureByNames`, a type of its own) `by` is `names`, the order of the
  * names and of the figures, `figure` is the place of the figure as two readers give it ("middle
  * left"), and `birds` and `kinds` are how many birds the sheet shows and of how many kinds.
  * `maker-or-direction` (answered on 15 December 2026) is for a print that letters one maker,
@@ -215,14 +223,6 @@ export type PlateNote =
   | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
   | { kind: 'maker-or-direction', maker: string, assistant?: true }
   | { kind: 'other-kind-left-out', title: string, other: string }
-  | FigureByNames
-
-/**
- * A `which-figure` note in its form for a sheet that letters more than two names, or shows more
- * figures than it letters names (answered on 16 December 2026): one more form of that kind, so it
- * is a type of its own and the kind stands once in the list above.
- */
-export type FigureByNames = { kind: 'which-figure', figure: string, by: 'names', birds: string, kinds: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -273,7 +273,7 @@ export interface PlateCredit {
    * the one thing of the record that its sentence gives. The credit says each in a sentence of its
    * own, after everything else. None for most plates.
    */
-  notes?: PlateNote[]
+  notes?: (PlateNote | FigureByNames)[]
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -922,7 +922,7 @@ export const NOTE_NAME_TIE_CATEGORY_TITLE = phrase('The plate letters this bird 
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
-const noteSentence = (note: PlateNote): NoteSentence | null => {
+const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-line-unread' && note.craft !== undefined)
