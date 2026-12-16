@@ -3468,7 +3468,10 @@ whose page asks the pack for nothing;
 the place given up when the credits cannot be fetched,
 and the next page asking again;
 the place given up in sight when the credits fail once the page is shown,
-on a page that ends with its plate (a card with a plate and with neither the part about the bird nor a map of its sightings),
+on a page that ends with its plate (a card with a plate and with neither the part about the bird nor a map of its sightings,
+or,
+where no card is such a card,
+a card with a plate and without the part whose page is answered a list of sightings that names no bird),
 which from 860px takes the container "Bird" from two columns to one,
 each of the three for a visitor who chose nothing and for one who chose the silhouettes;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
@@ -3949,7 +3952,8 @@ a file with a script,
 a handler or a link that runs one,
 which is refused whole;
 which fonts the part alone asks for;
-that a bird without the part and without a map of sightings asks for nothing of it;
+that a bird without the part and without a map of sightings asks for nothing of it,
+on a site whose list of sightings names no bird where every bird without the part has such a map;
 that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives after the page has shown itself without it,
 on every bird that has the part and a plate,
 read from the two files the build ships;

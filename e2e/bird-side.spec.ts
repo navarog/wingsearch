@@ -1629,13 +1629,17 @@ test('the part asks for no font but its signs’, and no text of it is drawn by 
 
 // A bird without the part that has a map of its recorded sightings ends its page with that map, in the part's
 // element, and asks for the part's style sheet and the lands (e2e/sightings-maps.spec.ts holds that page). So the
-// card here is one that has neither: the first, by the card data, that is on neither list.
+// card here is one that has neither: the first, by the card data, that is on neither list. Where every card without
+// the part has a map of its sightings, it is the first card without the part, opened for a visitor to a site whose
+// list of sightings names no bird (`withoutSightings()`): its page then has neither.
 test('a bird without the part and without a map of its sightings has the page it always had, and asks for nothing of the part', async ({
   page, context, baseURL, guard,
 }) => {
   await visitor(context, baseURL)
-  const other = CARDS.find(card => !BIRDS.some(bird => bird.id === card.id) && !(card['Scientific name'] in SEEN) && card.id > 2)
-  expect(other, 'a card that has neither the part nor a map of sightings').toBeDefined()
+  const withoutThePart = CARDS.filter(card => !BIRDS.some(bird => bird.id === card.id) && card.id > 2)
+  const other = withoutThePart.find(card => !(card['Scientific name'] in SEEN)) ?? withoutThePart[0]
+  expect(other, 'a card that has not the part').toBeDefined()
+  if (other['Scientific name'] in SEEN) await withoutSightings(context)
   await page.goto(`card/${other.id}`)
   await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(other['Common name'])
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)

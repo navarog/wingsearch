@@ -5858,6 +5858,9 @@ because a narrow screen has none;
 the test of the part's fonts counts what the part asks for from a page that has neither the part nor a map,
 so that the frame's faces are counted with the part;
 and the test of a bird without the part takes a bird that has no map either,
+or,
+where every bird without the part has a map,
+the first bird without the part on a site whose list of sightings names no bird (`withoutSightings()`),
 because a bird with a map and no part ends its page with the map,
 in the part's element,
 and asks for the part's style sheet and the lands.
@@ -5867,6 +5870,7 @@ the map's lands arrive when it comes near,
 and a picture of the fan art that comes late pushes the map down,
 as it pushes down whatever stands under the part.
 In `display-and-plate.spec.ts` the page that ends with its plate (`ENDS_WITH_ITS_PLATE`) is the page of a card with a plate, without the part and without a map.
+Where no card is such a card, the test takes the first card with a plate and without the part (`WITH_ITS_MAP_ALONE`) and answers its page with a list of sightings that names no bird.
 In `bird-page-forms.spec.ts` the page of a bird without the part goes on after its fan art and its plate with the map where the bird has one (`hasMap()`),
 and the test of what the block asks for leaves the part's style sheet and the lands to such a bird's map.
 In `map-two-views.spec.ts` the page that a page of made-up maps is held against is opened without sightings, and the test of a bird the list does not name takes such birds from the lists.
