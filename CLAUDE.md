@@ -5897,8 +5897,8 @@ With 721 birds it is about a two-hundred-and-sixtieth longer again (16 Dec 2026)
 four fifths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
-With 731 birds it is about a two-hundred-and-eighteenth longer again (16 Dec 2026),
-nearly all of that tests of `e2e/bird-side.spec.ts`:
+With 731 birds it is about a two-hundred-and-ninth longer again (16 Dec 2026),
+nearly nine tenths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
