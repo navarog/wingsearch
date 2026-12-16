@@ -2,6 +2,11 @@
     display: flex;
     flex-direction: column;
     height: 100%;
+    // What the browser is told of touches: a finger that goes up or down scrolls the page as ever,
+    // and two fingers zoom it. A finger that goes sideways is left to the page, which follows it
+    // from the list to Birdle and back (PageSwipe). A box that scrolls by itself is the browser's
+    // all the same, and a mouse feels nothing of this.
+    touch-action: pan-y pinch-zoom;
 }
 
 footer {
