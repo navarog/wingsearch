@@ -218,6 +218,7 @@ export type PlateNote =
   | { kind: 'ages-not-told' }
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
+  | { kind: 'date-of-the-album' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -938,6 +939,16 @@ export const NOTE_VOLUME_MARGINS_CROPPED = phrase('The library\'s record of the 
 export const NOTE_MAKER_NOT_A_PERSON = phrase('The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.')
 
 /**
+ * A date that is the span of years of an album (answered on 16 December 2026): the page's date
+ * field gives a span of two years, which the title of the album ends with, and no reading of the
+ * sheet found a year on it. The sentence has no place and gives no year. It says nothing of a
+ * print or of a publication: the sentences for a year of a volume, an edition or a whole work say
+ * when a plate was printed, and are not said of a drawing.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_DATE_OF_THE_ALBUM = phrase('The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1089,6 +1100,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
     case 'maker-not-a-person': return { text: NOTE_MAKER_NOT_A_PERSON }
+    case 'date-of-the-album': return { text: NOTE_DATE_OF_THE_ALBUM }
     default: return null
   }
 }

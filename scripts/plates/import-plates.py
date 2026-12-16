@@ -2365,7 +2365,14 @@ UNSIGNED = re.compile(r'\b(?:unsigned|not signed|no signature|without (?:a )?sig
 SEVERAL_HANDS = re.compile(r'\b(?:a number of|several|various|different|more than one|many)\s+(?:\w+\s+)?(?:artists|painters|hands|draughtsmen)\b', re.I)
 # The page's words on to whom a sheet was attributed: that is not the page's own attribution, and no word of a note.
 ATTRIBUTED = re.compile(r'\battribut(?:ed|ion|ions)\b', re.I)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON)
+# A date that is the span of years of an album (answered on 16 December 2026). The date field of the plate's own page
+# gives a span of two years, which is the span that the title of the album ends with, and no reading of the sheet
+# found a year on it. The note quotes the page's date field and the album's title, each as the record quotes it, and
+# holds nothing else; the credit's sentence says that the date is the span of years its page gives for the album, and
+# that the year in which this sheet was drawn was read nowhere. It says nothing of a print or of a publication: the
+# kinds for a year of a volume, an edition or a whole work tell when a plate was printed, and are for prints.
+DATE_OF_THE_ALBUM = 'date-of-the-album'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -6173,6 +6180,64 @@ def maker_not_a_person_problems(record, note, kinds):
     return found
 
 
+def album_date_problems(record, note, kinds):
+    """A note on a date that is the span of years of an album, where the year of the sheet itself was read nowhere
+    (DATE_OF_THE_ALBUM, answered on 16 December 2026).
+
+    "quotes" are two passages of the plate's own page, each with its field: the words of its date field, as the
+    record quotes them ("read.date"), and the title of the album, a quote the record has for its work ("read.work",
+    with its field). Both hold the span the record gives as its date. The record's date is a span of two years, never
+    one year; no reading of the sheet that the record holds has a year; and the record holds such a reading, since
+    that the sheet's own year was read nowhere rests on what was read of the sheet. The note stands beside no other
+    note on a year, and holds nothing else: no year of the sheet itself and no sentence on when anything was printed
+    or published is typed into it."""
+    kind, found = note['kind'], []
+    date, read = text(record.get('date')), record.get('read') or {}
+    span = re.fullmatch(r'(\d{4})–(\d{4})', date)
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    dated = [quote for quote in quotes if in_the_date_field(quote)]
+    elsewhere = [quote for quote in quotes if not in_the_date_field(quote)]
+    holds = lambda words: bool(span and re.search(rf'(?<!\d){span.group(1)}\D{{1,3}}(?:{span.group(2)}|{span.group(2)[2:]})(?!\d)', words))
+    quoted_for = lambda name, quote: any(
+        isinstance(entry, dict) and 'in' not in entry and 'on' not in entry and entry.get('field') == quote.get('field')
+        and text(entry.get('words')) == quote['words'] for entry in (read.get(name) if isinstance(read.get(name), list) else []))
+    other = [other for other in NOTES_ON_A_YEAR + (PART_OF_WORK_NOT_NAMED,) if other in kinds]
+    if other or date == YEAR_NOT_KNOWN:
+        found.append(f'"notes" ({kind}): the record also says of its year what the note "{other[0] if other else YEAR_NOT_KNOWN_NOTE}" says, and this '
+                     f'note says that the date is the span of years its page gives for an album: one or the other')
+    elif not span:
+        found.append(f'"date": the date is {date!r}, and the note is for a credit that shows a span of two years, the span its page gives for '
+                     f'an album: a record whose date is one year gives a year of the sheet, and the note says that none was read')
+    elif unquoted:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"): the note says what '
+                     f'that page gives as the album\'s years')
+    elif len(dated) != 1 or not holds(dated[0]['words']) or not quoted_for('date', dated[0]):
+        found.append(f'"notes" ({kind}): one quote of the date field of the plate\'s own page, as the record quotes it ("read.date"), '
+                     f'whose words hold the span {date}: the credit shows the span of that field')
+    elif len(elsewhere) != 1 or not quoted_for('work', elsewhere[0]):
+        found.append(f'"notes" ({kind}): one quote of the album\'s title, as the record quotes it for its work ("read.work", with its '
+                     f'field), beside the words of the date field, and nothing else: the note says whose span the date is')
+    elif not holds(elsewhere[0]['words']):
+        found.append(f'"notes" ({kind}): the words quoted for the album\'s title ({elsewhere[0]["words"]!r}) do not hold the span {date}: the '
+                     f'note is for a date that is the span of years the page gives for the album, and quotes the title that has it')
+    readings = readings_of_the_print(record)
+    lettered_years = [reading for reading in readings if YEAR_IN_FIGURES.search(reading)]
+    if lettered_years:
+        found.append(f'"notes" ({kind}): a reading of the sheet that the record holds has a year ({lettered_years[0]!r}): the note says '
+                     f'that the year in which the sheet was drawn was read nowhere, and a year read on the sheet is quoted under "read.date"')
+    elif not readings:
+        found.append(f'"notes" ({kind}): the record holds no reading of the sheet (nothing quoted as read on the plate, no reading in a '
+                     f'note): that the sheet\'s own year was read nowhere rests on what was read of the sheet')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no year of the sheet itself and no sentence on when '
+                     f'anything was printed or published is typed into a note')
+    return found
+
+
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -6514,6 +6579,9 @@ def notes_problems(record):
         elif kind == MAKER_NOT_A_PERSON:
             # The page's author field, whose name the credit gives, and the page's words that the sheets are unsigned and the work of several.
             found += maker_not_a_person_problems(record, note, kinds)
+        elif kind == DATE_OF_THE_ALBUM:
+            # The page's date field, which gives a span of two years, and the title of the album, which ends with that span.
+            found += album_date_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -6661,7 +6729,8 @@ def notes_credit(record):
     A sheet whose legend names an adult bird and a young one has nothing to give: its sentence has no place.
     A record of the book that says some of its plates have cropped margins gives the record's own words on them.
     An artist's line that is the page's name for whoever drew an album's unsigned sheets has nothing to give: its
-    sentence has no place, and names nobody."""
+    sentence has no place, and names nobody. Neither has a date that is the span of years of an album: its sentence
+    gives no year."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',

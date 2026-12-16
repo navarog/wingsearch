@@ -3049,6 +3049,25 @@ a sentence or readings typed into it,
 on a sheet whose record quotes a maker's line read on it,
 twice in a record,
 and on a plate of the pack that stands on its artist's year.
+It runs the import on the kind for a date that is the span of years of an album,
+on the made-up drawing of the eighth ground,
+dated by a span and with a note of its own that holds two readings of the sheet:
+which passes with the kind alone in its credit and the span where the year stands,
+also where the album's title writes the later year short,
+and is refused on a record whose date is one year,
+with words of the date field that do not hold the span or that the record does not quote,
+with a title that does not hold the span,
+that has another span or that the record does not quote for its work,
+without the title or without the words of the date field,
+with a third quote,
+with words of another page,
+with nothing quoted,
+with a reading of the sheet that holds a year,
+on a record that holds no reading of the sheet,
+with one year for the sheet,
+a sentence that speaks of printing or the word of the kind for a year of a work typed into it,
+beside the note for a year of the whole work,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19508,6 +19527,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a reading or a sentence typed into it.
   It stands beside the note for a sheet on which no maker's line was found (`maker-not-lettered`), which says what two readings found on the sheet itself: a record of such a sheet carries both.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_A_PERSON` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `date-of-the-album`:
+  the date field of the plate's own page gives a span of two years,
+  which is the span that the title of the album ends with,
+  and no reading of the sheet found a year on it;
+  the note quotes the words of the date field and the title of the album,
+  each as the record quotes it (`read.date`, `read.work`),
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the date is the span of years its page gives for the album,
+  and that the year in which this sheet was drawn was read nowhere.
+  It gives no year for the sheet and says nothing of a print or of a publication:
+  the kinds for a year of a volume,
+  an edition or a whole work say when a plate was printed,
+  which is not said of a drawing.
+  The import refuses the note on a record whose date is one year,
+  where the quoted words of the date field or of the title do not hold the span,
+  where either quote is not a quote of the record,
+  with a third quote or words of another page,
+  where a reading of the sheet that the record holds has a year,
+  on a record that holds no reading of the sheet,
+  beside another note on a year,
+  and with a year or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DATE_OF_THE_ALBUM` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

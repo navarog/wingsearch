@@ -243,12 +243,16 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // author field of the plate's own page gives for whoever drew the unsigned sheets of an album; the note quotes that
 // field and the page's words that the sheets are unsigned and, where it has them, that they are the work of several,
 // and holds nothing else; the credit is given the kind alone, and its sentence names nobody).
+// And a date that is the span of years of an album (answered on 16 December 2026: the page's date field gives a span of
+// two years, which the title of the album ends with, and no reading of the sheet found a year on it; the note quotes
+// the date field and the album's title, each as the record quotes it, and holds nothing else; the credit is given
+// the kind alone, and its sentence gives no year and says nothing of a print or of a publication).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4607,6 +4611,7 @@ const NOTE_SENTENCES = {
     'ages-not-told': ['NOTE_AGES_NOT_TOLD', 'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.'],
     'volume-margins-cropped': ['NOTE_VOLUME_MARGINS_CROPPED', 'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.'],
     'maker-not-a-person': ['NOTE_MAKER_NOT_A_PERSON', 'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.'],
+    'date-of-the-album': ['NOTE_DATE_OF_THE_ALBUM', 'The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4946,7 +4951,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -4956,7 +4961,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and what the page says of the one its author field names, which is for a credit that names nobody, which figure of a sheet is the card\'s bird, '
             + 'which is for a sheet of more than one kind, a book that says its stones were drawn by the lettered maker or under that maker\'s direction, which quotes the '
             + 'plate\'s own book, and a bird of another kind that was left out of the picture, which is for a record with an edit: each of these four has a test of its own'
-            + ', and an artist\'s line that is no person\'s name, which is for a credit whose artist the author field of a file\'s page gives: it has a test of its own')
+            + ', and an artist\'s line that is no person\'s name, which is for a credit whose artist the author field of a file\'s page gives: it has a test of its own'
+            + ', and a date that is the span of years of an album, which is for a record whose date is a span of two years: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -9974,6 +9980,104 @@ test('a note says that the artist\'s line is its page\'s name for whoever drew a
     }))
     assert.notEqual(onAMaker.code, 0, 'a note that the name is no person\'s, on the ground of the artist\'s year')
     assert.match(onAMaker.stderr, /"notes" \(maker-not-a-person\): the ground "artist" rests on who made the plate and on when they died, and the note says that the name in the credit is no known person's/)
+})
+
+// A date that is the span of years of an album (answered on 16 December 2026). The date field of a page can give a
+// span of two years that is the span the album's title ends with, where no reading of the sheet found a year on
+// it. The kinds for a year of a volume, an edition or a whole work say when a plate was printed, which is not said
+// of a drawing. This kind's note quotes the page's date field and the album's title, each as the record quotes it,
+// and its sentence says that the date is the span of years its page gives for the album, and that the year in
+// which this sheet was drawn was read nowhere: it gives no year and says nothing of a print or of a publication.
+// Shown on the made-up drawing of the eighth ground, dated by a span, with a note of its own that holds two
+// readings of the sheet.
+const ALBUM_TITLE = { field: 'Album title', words: 'Collection 3: Drawings of birds, 1791-1792' }
+const asADatedAlbumSheet = plate => {
+    asADrawing(plate)
+    plate.date = '1791–1792'
+    plate.evidence.latest = 1792
+    plate.pageSays.date = '1791-1792'
+    plate.read.date = [{ field: 'Date', words: '1791-1792' }]
+    plate.work = 'Drawings of birds'
+    plate.read.work = [structuredClone(ALBUM_TITLE)]
+    plate.read.made = [structuredClone(ALBUM_TITLE)]
+    plate.notes = [
+        { kind: 'maker-not-lettered', readings: ['a pencil number at the upper right and no signature', 'a pencil number and nothing else at the edges'],
+            quotes: plate.read.artist.filter(entry => entry.field !== undefined).map(entry => ({ field: entry.field, words: entry.words })) },
+        { kind: 'date-of-the-album', quotes: [{ field: 'Date', words: '1791-1792' }, structuredClone(ALBUM_TITLE)] },
+    ]
+}
+test('a note says that the date is the span of years of an album, and that the sheet\'s own year was read nowhere', needsPython, async () => {
+    const drawn = changed(PLAIN_COMMONS_BY_1849, asADatedAlbumSheet)
+    const madeUp = drawn[PLAIN_COMMONS_BY_1849]
+    const tried = change => { const plate = structuredClone(madeUp); change(plate); return runImport({ [PLAIN_COMMONS_BY_1849]: plate }, { mode: [] }) }
+    const run = await tried(() => {})
+    assert.equal(run.code, 0, run.stderr)
+    // The credit shows the span where the year stands and gives the kind alone: the sentence has no place, so it gives no year.
+    assert.equal(run.written.credits[PLAIN_COMMONS_BY_1849].year, '1791–1792')
+    assert.deepEqual(run.written.credits[PLAIN_COMMONS_BY_1849].notes.at(-1), { kind: 'date-of-the-album' })
+    const sentence = NOTE_SENTENCES['date-of-the-album'][1]
+    assert.doesNotMatch(sentence, /\{|\d/)
+    // It says nothing of a print or of a publication, which the kinds for a year of a work do.
+    assert.doesNotMatch(sentence, /print|publish|publication|came out|edition|volume/i)
+    assert.match(NOTE_SENTENCES['year-of-the-work'][1], /printed/)
+    // A title that writes the span's later year short passes.
+    const short = await tried(plate => {
+        const title = { field: 'Album title', words: 'Collection 3: Drawings of birds, 1791–92' }
+        plate.read.work = [title]; plate.read.made = [title]; plate.notes[1].quotes[1] = structuredClone(title)
+    })
+    assert.equal(short.code, 0, short.stderr)
+
+    // And the rule can fail.
+    const note = plate => plate.notes.find(each => each.kind === 'date-of-the-album')
+    const oneYear = plate => {
+        plate.date = '1792'; plate.pageSays.date = '1792'; plate.read.date = [{ field: 'Date', words: '1792' }]
+        note(plate).quotes[0] = { field: 'Date', words: '1792' }
+    }
+    const titled = words => plate => {
+        const title = { field: 'Album title', words }
+        plate.read.work = [title]; plate.read.made = [title]; note(plate).quotes[1] = structuredClone(title)
+    }
+    const refused = [
+        ['a note on a record whose date is one year', oneYear,
+            /"date": the date is '1792', and the note is for a credit that shows a span of two years, the span its page gives for an album: a record whose date is one year gives a year of the sheet, and the note says that none was read/],
+        ['a span that the words quoted from the date field do not hold', plate => { note(plate).quotes[0].words = '1791' },
+            /"notes" \(date-of-the-album\): one quote of the date field of the plate's own page, as the record quotes it \("read\.date"\), whose words hold the span 1791–1792/],
+        ['words of the date field that the record does not quote', plate => { note(plate).quotes[0].words = 'between 1791-1792' },
+            /"notes" \(date-of-the-album\): one quote of the date field of the plate's own page, as the record quotes it/],
+        ['a span that the album\'s title does not hold', titled('Collection 3: Drawings of birds'),
+            /"notes" \(date-of-the-album\): the words quoted for the album's title \('Collection 3: Drawings of birds'\) do not hold the span 1791–1792/],
+        ['a title with another span', titled('Collection 3: Drawings of birds, 1788-1792'),
+            /"notes" \(date-of-the-album\): the words quoted for the album's title \('Collection 3: Drawings of birds, 1788-1792'\) do not hold the span 1791–1792/],
+        ['a title that the record does not quote for its work', plate => { note(plate).quotes[1] = { field: 'Description', words: 'An album of drawings, 1791-1792' } },
+            /"notes" \(date-of-the-album\): one quote of the album's title, as the record quotes it for its work \("read\.work", with its field\)/],
+        ['without the album\'s title', plate => { note(plate).quotes.pop() }, /"notes" \(date-of-the-album\): one quote of the album's title, as the record quotes it for its work/],
+        ['without the words of the date field', plate => { note(plate).quotes.shift() }, /"notes" \(date-of-the-album\): one quote of the date field of the plate's own page/],
+        ['with a third quote', plate => { note(plate).quotes.push({ field: 'Description', words: 'drawn in 1791-1792' }) },
+            /"notes" \(date-of-the-album\): one quote of the album's title, as the record quotes it for its work \("read\.work", with its field\), beside the words of the date field, and nothing else/],
+        ['with words of another page', plate => { note(plate).quotes[1] = { in: 'https://commons.wikimedia.org/wiki/Category:Drawings', words: 'Drawings of birds, 1791-1792' } },
+            /"notes" \(date-of-the-album\): the words quoted are of the plate's own page, each with its field/],
+        ['with nothing quoted', plate => { delete note(plate).quotes }, /"notes" \(date-of-the-album\): "quotes", the words of a fetched page the note rests on/],
+        // The year of the sheet itself was read nowhere: no reading has one, and the record holds a reading.
+        ['with a reading of the sheet that holds a year', plate => { plate.notes[0].readings[0] = 'a pencil line at the foot, 1792, and no signature' },
+            /"notes" \(date-of-the-album\): a reading of the sheet that the record holds has a year \('a pencil line at the foot, 1792, and no signature'\)/],
+        ['on a record that holds no reading of the sheet', plate => { plate.notes.shift() },
+            /"notes" \(date-of-the-album\): the record holds no reading of the sheet \(nothing quoted as read on the plate, no reading in a note\)/],
+        // Nothing is typed into it: no year for the sheet, and no sentence that speaks of printing or of publication.
+        ['with one year for the sheet typed into it', plate => { note(plate).year = '1792' },
+            /"notes" \(date-of-the-album\): the kind and "quotes", and nothing else: no year of the sheet itself and no sentence on when anything was printed or published is typed into a note/],
+        ['with a sentence that speaks of printing typed into it', plate => { note(plate).sentence = 'The sheet was printed in 1792.' },
+            /"notes" \(date-of-the-album\): the kind and "quotes", and nothing else: no year of the sheet itself and no sentence on when anything was printed or published is typed into a note/],
+        ['with "of", the word of the kind for a year of a work', plate => { note(plate).of = 'whole work' }, /"notes" \(date-of-the-album\): the kind and "quotes", and nothing else/],
+        // One note on a year.
+        ['beside the note for a year of the whole work', plate => { plate.notes.push({ kind: 'year-of-the-work', of: 'whole work', quotes: structuredClone(note(plate).quotes) }) },
+            /"notes" \(date-of-the-album\): the record also says of its year what the note "year-of-the-work" says, and this note says that the date is the span of years its page gives for an album: one or the other/],
+        ['twice in a record', plate => { plate.notes.push(structuredClone(note(plate))) }, /"notes": one note of a kind/],
+    ]
+    const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+    refused.forEach(([what, , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+    })
 })
 
 // A plate can print another name for its bird than the card has: an older name, or the name of a race. The record

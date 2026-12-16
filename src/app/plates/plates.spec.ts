@@ -53,7 +53,7 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
-  NOTE_MAKER_NOT_A_PERSON,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2150,6 +2150,34 @@ describe('historical plates', () => {
           expect(both.length).toBe(2)
           expect(both[0]).toBe('No signature and no maker\'s line was found on the picture, so the credit names the author its page gives.')
           expect(both[1]).toBe(told)
+        })
+      })
+
+      // The kind for a date that is the span of years of an album (answered on 16 December 2026).
+      describe('a date that is the span of years of an album', () => {
+        const note: PlateNote = { kind: 'date-of-the-album' }
+        const told = 'The date in the credit is the span of years its page gives for the album the sheet is from; '
+          + 'the year in which this sheet was drawn was read nowhere.'
+
+        it('says that the date is the album\'s span and that the sheet\'s own year was read nowhere', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          // It has no place and no figure, so it gives no year for the sheet.
+          expect(NOTE_DATE_OF_THE_ALBUM.match(/\{\w+\}/g)).toBeNull()
+          expect(told).not.toMatch(/\d/)
+          // It says nothing of a print or of a publication: a drawing was made, and this one is not known to have been printed.
+          expect(told).not.toMatch(/print|publish|publication|came out|edition|volume/i)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Das Datum ist die Spanne der Jahre, die die Seite für das Album angibt; '
+            + 'das Jahr dieses Blattes wurde nirgends gelesen.'
+          expect(groundFacts(noted(note), (words: string) => words === NOTE_DATE_OF_THE_ALBUM ? german : words)).toEqual([german])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const unlettered: PlateNote = { kind: 'maker-not-lettered', role: 'author' }
+          expect(groundFacts(noted(unlettered, note), english).slice(-1)).toEqual([told])
+          expect(groundFacts(noted(unlettered, note), english).length).toBe(2)
         })
       })
 

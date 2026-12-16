@@ -3138,7 +3138,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `part-of-work-not-named` | its year is the one its own page gives in its date field; the page names the work and, in words, no volume, part or plate number of it, and none is lettered on the scan | the words of the page's date field and its words for the work, each as the record quotes it, and what each of two readers found lettered on the scan, in plain words | "The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read." |
 | `ages-not-told` | its sheet shows two birds of one kind, whose legend names an adult and a young one, and which bird of the picture is which was not read for certain | the sheet's legend, as each of two readers read it, alike in its words, and words of the plate's own book or page; nothing of a figure inside the picture | "The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain." |
 | `volume-margins-cropped` | a leaf of a book whose record at the Internet Archive, the library's record of the scanned copy, says that some of its plates have cropped margins, and does not say which | the record's words, with their field | "The library's record of the scanned book says: "…". It does not say which plates, so whether this plate is one of them is not known.", with the record's own words on the margins |
-| `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." |
+| `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." || `date-of-the-album` | the date of its credit is a span of two years that the date field of its own page gives, which is the span the title of the album ends with, and no reading of the sheet found a year on it | the words of the page's date field and the title of the album, each as the record quotes it; no year of the sheet and nothing else | "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." |
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
 of the site and of its own list to each other, and holds the import's check of the credits file
@@ -4411,6 +4411,35 @@ found on the sheet itself, that no signature and no maker's line is on it, and t
 names the one its page gives: the two say different things, and a record of such a sheet
 carries both. No plate came in with the kind itself, and the rule is shown on a made-up
 drawing.
+
+**`date-of-the-album`: the date is the span of years of an album, and the sheet's own year was
+read nowhere** (answered on 16 December 2026). The date field of a file's page can give a span
+of two years that is the span the album's title ends with:
+
+```json
+"date": "1791–1792",
+"notes": [{ "kind": "date-of-the-album",
+            "quotes": [{ "field": "Date", "words": "1791-1792" },
+                       { "field": "Album title", "words": "Collection 3: Drawings of birds, 1791-1792" }] }]
+```
+
+The two quotes are of the plate's own page, each with its field: the words of its date field,
+as the record quotes them (`read.date`), and the title of the album, a quote the record has for
+its work (`read.work`). Both hold the span the record gives as its date; a title may write the
+later year short ("1791–92"). The credit is given the kind alone, and its sentence has no
+place: it says that the date is the span of years its page gives for the album, and that the
+year in which this sheet was drawn was read nowhere. **It gives no year for the sheet and says
+nothing of a print or of a publication.** The kinds for a year of a volume, an edition or a
+whole work (`year-of-the-work`) and for a year whose part of the work is not named
+(`part-of-work-not-named`) say when a plate was printed or came out, which is said of a print:
+the import takes `year-of-the-work` for such a record, and its sentence would say of a drawing
+what nobody read. The import refuses the note on a record whose date is one year, where the
+words quoted from the date field or from the title do not hold the span, where either quote is
+not a quote of the record, with a third quote or words of another page, where a reading of the
+sheet that the record holds has a year, on a record that holds no reading of the sheet (that
+the sheet's own year was read nowhere rests on what was read of it), beside another note on a
+year, and with a year, a sentence or anything else typed into it. No plate came in with the
+kind itself, and the rule is shown on a made-up drawing.
 
 ### How a name is tied
 
