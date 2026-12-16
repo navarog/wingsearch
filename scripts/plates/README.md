@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 691 plates: 651 birds and 40 hummingbirds; 548 are files of Wikimedia Commons and 143 are leaves of books at the Internet Archive. The scans of 48 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 3 under a ShareAlike licence, and their credits name it. 6 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 9 more have a record and are held back: 2 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, and 5 held to be looked at again. 413 credits name who the scan comes from.
+The pack holds 692 plates: 652 birds and 40 hummingbirds; 549 are files of Wikimedia Commons and 143 are leaves of books at the Internet Archive. The scans of 48 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 3 under a ShareAlike licence, and their credits name it. 6 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 9 more have a record and are held back: 2 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, and 5 held to be looked at again. 414 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -335,7 +335,7 @@ The ground says what must be true. The record says where that was read.
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 | `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 9 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and
 `read.date`: the words that give each year, each with the page it was read on |
-| `made-by-1849` | the sheet is a drawing or a painting of which its page tells no print and no publication, it was made in 1849 or earlier, and its page states the public domain; so whoever made it cannot have died after 1955, which is more than 70 years ago | 0 | a file of Wikimedia Commons, never a leaf of a book; `pageSays.licence`: the page's statement of the public domain (a notice that no known restrictions exist is none); `evidence.made`: `"drawing"` or `"painting"`, and `read.made`: the page's words that say so, each with its field; a `date` that is a year, or a span of years, of making, 1849 or earlier, quoted from the date field of its page (`read.date`), and the same year in `evidence.latest`; no publisher, no place and no year of a publication, no quoted words that speak of a print, no year of a death, and no `licence` |
+| `made-by-1849` | the sheet is a drawing or a painting of which its page tells no print and no publication, it was made in 1849 or earlier, and its page states the public domain; so whoever made it cannot have died after 1955, which is more than 70 years ago | 1 | a file of Wikimedia Commons, never a leaf of a book; `pageSays.licence`: the page's statement of the public domain (a notice that no known restrictions exist is none); `evidence.made`: `"drawing"` or `"painting"`, and `read.made`: the page's words that say so, each with its field; a `date` that is a year, or a span of years, of making, 1849 or earlier, quoted from the date field of its page (`read.date`), and the same year in `evidence.latest`; no publisher, no place and no year of a publication, no quoted words that speak of a print, no year of a death, and no `licence` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
@@ -441,7 +441,8 @@ year is after 1849, a date that the page's date field does not hold, a page that
 that no known restrictions exist, a record without the page's words for a drawing or a painting, a leaf of a book,
 a record that names a publisher or a place of publication or quotes a print, a year of death given as what the
 ground rests on, and a licence beside the ground. No plate of the pack stood on it when it came:
-`test/plates.test.mjs` shows it on a made-up drawing.
+`test/plates.test.mjs` shows it on a made-up drawing. The Willie-Wagtail's plate (card 356) is the first on it,
+in the pack since 16 December 2026 ("The drawing of an album that is the first plate on the ground of a sheet made by 1849, in the pack since 16 December 2026: card 356", below).
 
 On the seven other grounds the source itself has to say that the plate is in the public domain
 (`pageSays.licence`), with three exceptions. One is a book whose record gives no statement of rights
@@ -1247,7 +1248,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 185 plates of that kind have had their scene taken away since (the
+  any plate was edited. 186 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1479,7 +1480,12 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was cut on
   15 December 2026 ("The plate that is one numbered figure of its sheet, in the pack since 16 December 2026: card 445", below), a row of that table too:
   the Willow Tit (445);
-  it had a painted scene; six
+  it had a painted scene;
+  and one more file of Wikimedia Commons, whose picture was made by
+  15 December 2026 ("The drawing of an album that is the first plate on the ground of a sheet made by 1849, in the pack since 16 December 2026: card 356", below), a row of that table too:
+  the Willie-Wagtail (356);
+  it had no painted scene either and is counted for its credit's words: what
+  was taken away there is told in its row of the table; six
   of the eighty-two others
   had no painted scene and are counted for their credits'
   words: the Red-Crowned Crane, which stood on bare paper, the Least
@@ -2014,6 +2020,7 @@ masks:
 | American Wigeon (575) | the plain cut kept the print's whole painted block, a pale sky, a band of water, a far shore and rests of the printed lettering under it, ending in straight sides, and took the top of the drake's cream crown for paper: the scene is taken away round the two birds and the two rocks they stand on, which their own masks keep with the pale parts of the throats, the breasts, the bellies and the faces in the scan's own pixels, while a row of pinholes stays on the pale line where the drake's belly meets the hen's back; the cutter's cut stands as it was inside three rectangles that lie within the birds and the two rocks, where the masks have gaps; a soft patch of the water stays under the far rock, so that its level waterline does not end hard; the lower edge, where the print's edge cuts the rocks, fades over 14 pixels of the card and not 28, because the hen's lowest claws stand 13 pixels of the card above it and a wider fade would take the rock from under her toes, and the right edge fades as usual; nothing is drawn | background removed, edges softened |
 | Musk Duck (315) | the plain cut kept the scan's paper in the closed gap between the two legs, under the belly and above the sand, as a cream patch: the plate is cut again with a smaller hole area of the cutter, which clears that gap and changes nothing else, with no mask and no region, and the bird stands on the plate's own patch of sand and grass as before | recut |
 | Little Blue Heron (645) | the plain cut kept the painted scene behind the heron: far trees and marsh with a small white young heron standing in the grass, and tall grass behind the adult's back, tail and legs. The scene is taken away, with the young heron in it and a dark speck of the page; the adult is kept by its own mask on the mud bank it stands on, the grass between the legs and under the belly is cleared, the head, the bill, the neck and the fine crest plumes keep the cutter's own cut, and the bank's level lower end and its two ends are softened, so that the bank runs out into nothing below and at either end; the hair-thin tips of a few of the lowest breast plumes end at the mask, and the base of a yellow blade that the plate draws over the tail's tip stays on it | background removed, edges softened |
+| Willie-Wagtail (356) | the plain cut took the white belly for paper, so that the ground showed through the bird, and ended the branch in straight cuts at the sheet's left and bottom: the bird's own mask stands over the belly inside three regions whose sides lie on bare paper or inside the bird, and the branch fades to nothing at the left and at the bottom; the sheet has bare paper behind the bird and no painted background, and the branch is otherwise as the plain cut has it, without its pale lit side and with the twig's base a little apart from the trunk | background removed, edges softened |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -2295,18 +2302,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-556 of the 691 plates have a larger picture: 556 from the scan's own pixels and none
+557 of the 692 plates have a larger picture: 557 from the scan's own pixels and none
 enlarged by an upscaler. 135 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 119 that were edited after the cut and have no larger picture of their edit
-(199 of the 318 plates that were edited after the cut have the larger picture of their edit: "An
+(200 of the 319 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 39.2 MB (the card's pictures are 18.3 MB); the mean is 71 kB and
+Together the larger pictures are 39.3 MB (the card's pictures are 18.3 MB); the mean is 71 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2348,9 +2355,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 318 plates that were edited, 16 have a scan that gives no larger picture worth its file (cards
+Of the 319 plates that were edited, 16 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 302 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 303 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2391,8 +2398,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and ninety-nine edited plates
-have the larger picture of their edit, and the pack has 556). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred edited plates
+have the larger picture of their edit, and the pack has 557). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2422,13 +2429,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and ninety-nine larger
-pictures of edited plates, the pack's larger pictures are 39.2 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred larger
+pictures of edited plates, the pack's larger pictures are 39.3 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 71 kB, so the pack has room for about eleven more.
+**When the 40 MB are full.** A larger picture is about 70 kB, so the pack has room for about ten more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -4412,7 +4419,8 @@ typed into it. **It stands beside the note `maker-not-lettered`**, which says wh
 found on the sheet itself, that no signature and no maker's line is on it, and that the credit
 names the one its page gives: the two say different things, and a record of such a sheet
 carries both. No plate came in with the kind itself, and the rule is shown on a made-up
-drawing.
+drawing. The Willie-Wagtail's plate (card 356) carries the note since 16 December 2026, which came
+into the pack with it.
 
 **`date-of-the-album`: the date is the span of years of an album, and the sheet's own year was
 read nowhere** (answered on 16 December 2026). The date field of a file's page can give a span
@@ -4441,7 +4449,8 @@ not a quote of the record, with a third quote or words of another page, where a 
 sheet that the record holds has a year, on a record that holds no reading of the sheet (that
 the sheet's own year was read nowhere rests on what was read of it), beside another note on a
 year, and with a year, a sentence or anything else typed into it. No plate came in with the
-kind itself, and the rule is shown on a made-up drawing.
+kind itself, and the rule is shown on a made-up drawing. The Willie-Wagtail's plate (card 356)
+carries the note since 16 December 2026, which came into the pack with it.
 
 **`file-data-software` has a second form, for a file whose page shows no table of embedded
 data** (answered on 16 December 2026). The kind's first form quotes rows of the table of the
@@ -4473,7 +4482,8 @@ its page shows no table of them, and that the page says nothing of a change to t
 **It says neither that the picture was changed nor that it was not**, like the first wording.
 The kind's name, its first form and that form's sentence are as they were. No plate came in
 with the form itself, and the rule is shown on a changed copy of a file of the pack and on a
-made-up file page.
+made-up file page. The Willie-Wagtail's plate (card 356) carries a note of this form since
+16 December 2026, which came into the pack with it.
 
 ### How a name is tied
 
@@ -5985,6 +5995,9 @@ the American Wigeon's (card 575).
 One more file of Wikimedia Commons had its picture cut on 15 December 2026, went through an edit
 after the cut and is told below ("The plate whose year is its page's and whose part of the work was not read, in the pack since 16 December 2026: card 315"):
 the Musk Duck's (card 315).
+One more file of Wikimedia Commons, for a bird whose first file the hand review dropped, had its picture made
+by 15 December 2026, went through an edit after the cut and is told below ("The drawing of an album that is the first plate on the ground of a sheet made by 1849, in the pack since 16 December 2026: card 356"):
+the Willie-Wagtail's (card 356).
 Two files of the twenty that came first have an edit too and were not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above),
@@ -8049,6 +8062,30 @@ One plate came into the pack on 16 December 2026: the Little Blue Heron's (card 
 
 The Little Blue Heron's picture was made by 15 December 2026, the day of its last mend, from the leaf that was fetched on 11 December 2026. The plate has the larger picture of its edit.
 
+### The drawing of an album that is the first plate on the ground of a sheet made by 1849, in the pack since 16 December 2026: card 356
+
+One plate came into the pack on 16 December 2026: the Willie-Wagtail's (card 356). It is the plate of a bird whose first file the hand review dropped ("The hand review", below): an unsigned drawing in watercolour of an album of the State Library of New South Wales, *Drawings of birds chiefly from Australia*, a file of Wikimedia Commons that the search by the bird's name found, with one bird on a twig. Its picture was made by 15 December 2026, and the plate waited for a ground: its page answers none of the seven grounds the pack had ("The eight grounds", above). The list of painted scenes has no row for the bird.
+
+**The ground.** The page states the public domain in two boxes (the page is filed under PD-Australia and under PD-1996), gives the years of making in its Date field, "1791-1792", and in the title of the album, "Collection 27: Drawings of birds chiefly from Australia, 1791-1792", and names no year of anybody's death and no publication. It was answered on 16 December 2026 that a drawing or a painting that was never printed may come into the pack where its page states the public domain and says the year of making in words, 1849 or earlier, and this plate is the first on the ground `made-by-1849`. Its record says that the sheet is a drawing, by the word of the album's title, which it quotes for its work and under `read.made`; its date is the span of the page's Date field, and the later year, 1792, stands under `evidence.latest`. The credit's line says: "Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago". It names nobody and no year of anybody's death, and it does not say that the sheet was never printed: the record quotes no print and no publication.
+
+**The artist's line.** The page's Author field holds "(Sydney Bird Painter)", in brackets, and its field on the album's attributions says "The watercolours are unsigned." and "it is probable that they are the work of a number of artists". The credit gives the page's name, and two notes say what it is. Two readings of the sheet, made apart, found a pencil number at the upper right, a small stamp in ink left of the figure and one faint pencil line at the foot, and no title, no caption and no signature: the record's note `maker-not-lettered` has those readings, and the credit says: "No signature and no maker's line was found on the picture, so the credit names the author its page gives." The note `maker-not-a-person` quotes the Author field and the two passages on the album, and the credit says: "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." The same field of the page also says to whom the watercolours were attributed before; that is not the page's own attribution, and neither the record nor the credit has it.
+
+**The date.** The span in the credit is the album's: the Date field gives it, and the title of the album ends with it. Neither reading of the sheet has a year. The kinds for a year of a volume, an edition or a whole work say when a plate was printed, which is not said of a drawing, so the record has the note `date-of-the-album`, which quotes the Date field and the album's title, and the credit says: "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." The ground rests on that span: its later year is the year the ground counts.
+
+**The file's own data, and what the page says.** The page shows no table of the data stored in the file. The fetched file itself carries the name of a picture-editing program, "Adobe Photoshop 6.0", and the page's file history lists one version, of 22:00 on 4 December 2013; the page has no field "Other versions", and no sentence of it says that the picture was changed. It was answered on 13 December 2026 that such a file may be shown where a look for a sign of a change in the picture was made and written down by fresh eyes and found none ("Four answers of 11 December 2026", above). Three such looks were made on the scan the plate is cut from, each apart from the making of the plate, two of them apart from each other and a third that had seen nothing of theirs, and each wrote that it found no sign of a change in the picture. That is why the plate is in the pack; it is no part of the record, and the credit says nothing of it. The record's note `file-data-software` has the kind's second form: it quotes the file itself, by the address of the record's scan, and the file history's entry, and `check-fetched.py` finds the program's name in the fetched file, where it is written two bytes a letter. The credit says: "The data stored in the picture file name Adobe Photoshop 6.0; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture."
+
+**The scan and the credit.** The page says that the image may be used freely and that the State Library of New South Wales requests acknowledgement that the image is from its collections; the credit names that library as where the scan comes from, before Wikimedia Commons. The credit is Sydney Bird Painter · Drawings of birds chiefly from Australia · 1791–1792.
+
+**One plate found by the bird's name** (card 356). It is a file of Wikimedia Commons that the search by the bird's name found ("The plates found by the bird's name", above), and what that chapter says of such a record holds for it: it quotes, under `read.name`, the words of its own file page that give the card's scientific name (its Description, "f.28 Willie Wagtail [Rhipidura leucophrys]", and its category, "Rhipidura leucophrys (illustrations)"), and it has a `grade` and none of the survey's readings. The file page is in `fetched.tsv` as fetched on 12 December 2026 and the file itself, which is the scan, as fetched on 15 December 2026. The bird's line under `drop` names the file that was dropped, a print of the *Iconographia Zoologica* whose cut-out kept a grey strip from the scan's edge, and its line under `again` says that this plate is cut from another scan of another sheet.
+
+**The edit.** The plain cut took the white belly for paper, so that the ground showed through the bird, and ended the branch in straight cuts at the sheet's left and bottom. The bird's own mask stands over the belly inside three regions whose sides lie on bare paper or inside the bird, and the branch fades to nothing at the left and at the bottom; nothing else was changed. The sheet has bare paper behind the bird and no painted background: "background removed" and "edges softened" are the tool's words for these two operations, and the credit says "Edited for Wingsearch: background removed, edges softened". The plain cut took the pale half of the branch for paper, so the trunk's right side is a soft fringe and the twig ends a little short of the trunk where the sheet draws the fork; a nick beside the leg joint shows only in an enlarged view. Its row of the table of edited plates ("The edit", above) says what was done.
+
+| plate | what the page gives and the sheet is lettered with | what became of the cut |
+|---|---|---|
+| Willie-Wagtail (356) | The page: Description "f.28 Willie Wagtail [Rhipidura leucophrys]"; category "Rhipidura leucophrys (illustrations)"; Author "(Sydney Bird Painter)"; Date "1791-1792"; SLNSW album title "Collection 27: Drawings of birds chiefly from Australia, 1791-1792"; the credit is Sydney Bird Painter · Drawings of birds chiefly from Australia · 1791–1792. The sheet: a pencil number at the upper right, a small stamp in ink left of the figure and one faint pencil line at the foot; no title, no caption and no signature. | edited after the cut (background removed, edges softened): the table of "The edit", above, has its row |
+
+The Willie-Wagtail's picture was made by 15 December 2026, from the file that was fetched on that day. The plate has the larger picture of its edit, which has the scan's own pixels, made smaller.
+
 ## The American Bittern's wider scan
 
 The plate survey picked a scan of Audubon's plate of the American Bittern (card 4, the file
@@ -8120,6 +8157,7 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
   first that came in so, and three more came in so on 15 December 2026, the Korimako's (card 301), the
   Little Pied Cormorant's (card 307) and the Rifleman's (card 537), whose line under `drop` names its
   dropped file since that day ("Three plates for birds whose first file was dropped, in the pack since 15 December 2026: cards 301, 307 and 537", above),
+  and one more on 16 December 2026, the Willie-Wagtail's (card 356), whose line under `drop` names its dropped file since that day ("The drawing of an album that is the first plate on the ground of a sheet made by 1849, in the pack since 16 December 2026: card 356", above),
   and a fifth on that day, the Greater Racket-Tailed Drongo's (card 460), whose line under `drop` names its dropped file since that day as well ("The second plate of Cuvier's Le règne animal under its account's ShareAlike licence, for a bird whose first file was dropped: card 460", above). The Mountain Bluebird's plate (card 170) came on that day from a book at the Internet Archive, and its line under `drop` names no file: the review's words there are of a sheet that three species share ("The plate that letters only its number, in the pack since 15 December 2026: card 170", above). What was dropped was a file of Wikimedia Commons; the record is of another scan of the
   plate, or of another plate. Each entry says why the reason for the drop does not hold for it
   (the library's scan keeps no paper in its cut; the octavo edition gives the species a plate of
