@@ -2799,7 +2799,7 @@ def spelled(one, other):
     return SPELLED_WITH_AN_I if long == short + 'i' and short.endswith('i') and not short.endswith('ii') else None
 
 
-def one_letter_apart(one, other):
+def one_letter_more_or_less(one, other):
     """Whether two words differ by one letter more or less: the longer is the shorter with one letter put in, at any
     place ("cerulea" and "caerulea"). Two words that are alike, two of one length and two that differ by more are not."""
     short, long = sorted((one, other), key=len)
@@ -3363,7 +3363,7 @@ def book_list_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): the first word of {note["earlier"]!r}, the name the plate\'s book gives, is not the first word '
                          f'of {note["listed"]!r}, the name the list has: names with two first words are two names, and a list '
                          f'that has another name ties nothing')
-        elif not one_letter_apart(book_words[1], list_words[1]):
+        elif not one_letter_more_or_less(book_words[1], list_words[1]):
             found.append(f'"notes" ({kind}): the second word of {note["earlier"]!r}, the name the plate\'s book gives, differs from the '
                          f'second word of {note["listed"]!r}, the name the list has, by more than one letter more or less: such names '
                          f'are two names, and a list that has another name ties nothing')

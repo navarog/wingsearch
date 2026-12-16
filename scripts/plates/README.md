@@ -4735,7 +4735,7 @@ spelling alone. The note then gives the list's spelling as well:
 
 Both names have two words. Their first words are the same, letter for letter, capitals aside,
 and their second words differ by one letter more or less: one is the other with one letter
-taken out, at any place (`one_letter_apart` in the import). The book's quoted words hold the
+taken out, at any place (`one_letter_more_or_less` in the import). The book's quoted words hold the
 name as the book spells it, as a whole name; the list's hold it as the list spells it, and do
 not hold the book's spelling. **Taking the two for one word is a judgement**, and the credit
 says so: its sentence, in a second wording with a third place, gives both spellings, says that
