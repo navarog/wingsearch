@@ -21,13 +21,19 @@ export interface ListBack extends ListPlace { language: string }
  * as long as it is drawn (`says`), and stands again where it is told to, once, when it is drawn
  * anew (`again`). ViewAddressService decides when: it notes the place when the list is left for
  * the puzzle, keeps it with the view on the puzzle's entry of the history, and hands it back when
- * the router arrives at the list from the puzzle by a door. Never at an entry that Back or Forward
- * reaches, which stands as the browser has it, and never for a page that was opened by an address.
+ * the router arrives at the list from the puzzle: by a door, by a finger's drag, which is a door
+ * (PageSwipe), and by the browser's Back or Forward where the entry they reach shows the view the
+ * puzzle's entry keeps. Never at an entry with another view, and never for a page that was opened
+ * by an address.
+ *
+ * The list also says when it stands (`stands`): at its place again, or as a list that is drawn
+ * anew stands. Whoever shows something in the list's stead until then is told once (`whenStands`).
  */
 @Injectable({ providedIn: 'root' })
 export class ListPlaceService {
   private reader: (() => ListPlace) | null = null
   private back: ListBack | null = null
+  private heard: (() => void)[] = []
 
   /** The list is on the page and says where it stands, until what is handed back here is called. */
   says(reader: () => ListPlace): () => void {
@@ -53,5 +59,21 @@ export class ListPlaceService {
     const back = this.back
     this.back = null
     return back
+  }
+
+  /** Calls `heard` once, the next time a list says that it stands. What is handed back ends the wait. */
+  whenStands(heard: () => void): () => void {
+    this.heard.push(heard)
+    return () => this.heard = this.heard.filter(one => one !== heard)
+  }
+
+  /**
+   * The list on the page stands: at the place it was to stand at again, with what it had drawn, or
+   * where a list that is drawn anew stands. Said by the list, once it is so.
+   */
+  stands() {
+    const heard = this.heard
+    this.heard = []
+    heard.forEach(one => one())
   }
 }
