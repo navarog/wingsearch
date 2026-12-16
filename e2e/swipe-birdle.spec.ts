@@ -780,12 +780,22 @@ test.describe('a finger that drags the page sideways', () => {
     const entries = await page.evaluate(() => history.length)
     const finger = await fingerOn(context, page)
 
-    // The first way there: let go, and at once a second drag the other way, while the slide runs.
+    // The first way there: let go, and at once a second finger comes down and goes on the same way, while
+    // the slide runs. It is still down when the slide is over and the puzzle is the page, and goes on:
+    // a touch that began during a slide is no drag of the page that came, however soon it moves.
     await finger.holds(middle(page), across(page, TO_BIRDLE))
     await finger.letGo()
-    await finger.holds(middle(page), across(page, TO_LIST), { steps: 3, over: 30 })
-    await finger.letGo()
+    await finger.holds(middle(page), [TO_BIRDLE * 60, 0], { steps: 3, over: 30 })
     await onThePuzzle(page)
+    await expect(page.locator(BESIDE), 'the layer of the first drag is gone').toHaveCount(0)
+    await finger.goesOn([TO_BIRDLE * 100, 0])
+    await pass(page)
+    const during = await stands(page)
+    expect({ moved: during.moved, beside: during.beside, begun: await page.evaluate(() => (window as unknown as { dragsBegun(): number }).dragsBegun()) },
+      'the finger that came down during the slide: the page, the layer beside it and the drags begun').toEqual({ moved: false, beside: null, begun: 1 })
+    await finger.letGo()
+    await pass(page)
+    await expectPath(page, 'birdle')
     expect(await page.evaluate(() => history.length), 'one entry more, and no second one').toBe(entries + 1)
     await finger.drags(middle(page), across(page, TO_LIST))
     await asLeft(page, left, 'the first time back')
@@ -818,16 +828,8 @@ test.describe('a finger that drags the page sideways', () => {
 
     await page.setViewportSize({ width: 844, height: 390 })
     await expect.poll(() => page.evaluate(() => innerWidth)).toBe(844)
-    // As the door brings the list back at this width, read first; then Back to the same entry of the puzzle.
-    await cardsDoor(page).click()
-    await expectPath(page, '')
-    await expect.poll(async () => (await read(page)).drawn, 'the door: at least what was drawn').toBeGreaterThanOrEqual(left.drawn)
-    await rests(page)
-    const byDoor = await read(page)
-    expect(view(byDoor), 'the door: the view that was left').toEqual(view(left))
-    await page.goBack()
-    await onThePuzzle(page)
 
+    // The drag back, at once: the list that was kept is the list as a window 390px wide drew it.
     // Under the guess field, which is a finger's own.
     await finger.holds([422, 340], [TO_LIST * 400, 0])
     await expect(page.locator(BESIDE)).toHaveCount(1)
@@ -835,9 +837,19 @@ test.describe('a finger that drags the page sideways', () => {
     await finger.letGo()
     await expectPath(page, '')
     await expect(page.locator(BESIDE)).toHaveCount(0)
-    await expect.poll(async () => (await read(page)).drawn).toBe(byDoor.drawn)
+    await expect.poll(async () => (await read(page)).drawn, 'the drag: at least what was drawn').toBeGreaterThanOrEqual(left.drawn)
     await rests(page)
-    expect(await read(page), 'the list after the drag back, as the door brought it back').toEqual(byDoor)
+    const byDrag = await read(page)
+    expect(view(byDrag), 'the drag: the view that was left').toEqual(view(left))
+
+    // As the door brings the list back at this width: Back to the same entry of the puzzle, and "Cards".
+    await page.goBack()
+    await onThePuzzle(page)
+    await cardsDoor(page).click()
+    await expectPath(page, '')
+    await expect.poll(async () => (await read(page)).drawn).toBe(byDrag.drawn)
+    await rests(page)
+    expect(byDrag, 'the list after the drag back, as the door brings it back').toEqual(await read(page))
   })
 
   test('19. the game: a guess made, the list by a drag and Birdle by a drag: the guess is there', async ({ page, context }) => {
