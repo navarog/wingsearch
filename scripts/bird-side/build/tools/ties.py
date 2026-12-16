@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""ties.py: the list of ties. For each of the 44 birds whose Wikidata item is odd: what its page takes from where.
+"""ties.py: the list of ties. For each of the 44 birds whose Wikidata item is odd, and for the three birds held by a name that
+were answered on 13 December 2026: what its page takes from where.
 
     python3 -I ties.py make                          writes tools/in/ties.json from the two files it is made from
     python3 -I ties.py check                         makes the list again and holds tools/in/ties.json against it
@@ -11,10 +12,12 @@ The list is made from two files that lie in the build, each a copy, byte for byt
 
     lists/THE-44.tsv            one line a bird: what is odd, its kind, the recommendation, the card's own item and the
                                 other item with their revisions, the statements that tie the two, which item gives the
-                                status and which the article
+                                status and which the article. The 44, and after them the lines of cards 22, 297 and 707
     lists/THE-44-ANSWERS.md     the answers of 6 Dec 2026, with the two changes to the lines: the three birds that no
                                 statement ties are taken (the site's own species link is tie enough), and card 99
-                                takes its link as it stands
+                                takes its link as it stands; and one part more, answered on 13 December 2026: cards 22
+                                and 707 are taken as those three are, and card 297 takes its link as it stands, as card
+                                99 does, where the page that the link leads to is the article of the line's other item
 
 Nothing in tools/in/ties.json is typed: `make` writes it, and tools/test_ties.py makes it a second time, by its own
 reading of the two files, and compares.
@@ -35,7 +38,12 @@ A row (tools/in/ties.json, "birds", by the card's scientific name):
     article_link_is              link is taken as it stands, and the page says under which title the article stands)
     tie, tie_statements          how the two items are tied: the statements (each with the item it stands on, its
                                  property, the item it names, and whether it has a reference), or “the site’s own
-                                 species link” for the three birds that no statement ties, or “” (one item)
+                                 species link” for the birds that no statement ties, or “” (one item), or, for card
+                                 297, that the link of the card's own item leads to the other item's article
+    leads_to_item                card 297 alone has the field: the item whose article the link of the card's own item
+                                 leads to. The link is one to a redirect and is taken as it stands; the fetch (step 1)
+                                 takes the page it leads to only where that page names this item as its own. Nothing of
+                                 this item is shown on a page
     items                        every item the row names, with the revision the line was read at, its taxon names
                                  (the deprecated ones left out), its rank and its English link
     says                         the fixed words the page shows (page/sections.py, TIE_WORDS): “status-name”,
@@ -65,6 +73,7 @@ LIST = os.path.join(HERE, 'in', 'ties.json')
 THE_44 = os.path.join(BUILD, 'lists', 'THE-44.tsv')
 ANSWERS = os.path.join(BUILD, 'lists', 'THE-44-ANSWERS.md')
 SITE_LINK = 'the site’s own species link'
+LINK_LEADS = 'the link of the card’s own item, which leads to the other item’s article'      # card 297: no statement ties the two, the page the link leads to does
 REDIRECT_BADGE = 'Q70893996'                  # Wikidata's mark on a link that leads to a redirect
 SPECIES = 'Q7432'                             # Wikidata's item of the taxon rank “species”
 IMPORT_ONLY = ('P143', 'P4656')               # as tools/wikidata_entity.py: where a value was copied from, no source of its own
@@ -78,6 +87,7 @@ WAYS = {
     'Status from the card\'s own item; article from the other item, and say on the page under which name Wikidata links the article.': ('card', 'other'),
     'Use the species\' item, and say that the card names a subspecies.': ('other', None),
 }
+ANSWERED_LATER = 'answered on 13 December 2026'      # the words by which the note's later part is known; a note without them is the note of the 44
 HELD_BACK = ('No statement on Wikidata ties the card to the item that has what the page needs. Hold the bird back until Wikidata ties them, '
              'unless the owner says that the site\'s own species link is tie enough.')
 NO_ARTICLE = ('No article that may be used: the page rests on the book, Wikidata and the card. A status with a reference is kept, '
@@ -118,7 +128,33 @@ def read_note(text):
                   'The tie itself is never shown as a fact.'):
         if words not in t:
             raise SystemExit('the note does not say: “%s”' % words)
-    return {'untied': untied, 'as_it_stands': {'card': m.group(1), 'kind': m.group(2)}}
+    out = {'untied': untied, 'as_it_stands': {'card': m.group(1), 'kind': m.group(2)}, 'leads': []}
+    # the part that was answered on 13 December 2026: two more birds that no statement ties, and one more link taken as it stands
+    if ANSWERED_LATER not in t:
+        return out
+    card_way = (r"\s*(\d+) takes (its status from the card's own item and its article from the other item|both from the other item)\.?\s*")
+    m = re.search(r"Cards ([\d, and]+) \(kind ([\w-]+)\) are taken as cards ([\d, and]+) are \(answered on 13 December 2026\): (.*?) "
+                  r"Each page says that the tie is the site's own species link\.", t)
+    if not m or m.group(2) != untied['kind'] or re.findall(r'\d+', m.group(3)) != untied['cards']:
+        raise SystemExit('the note’s part that was answered on 13 December 2026 does not say which cards are taken as the cards %s are, and how each is taken'
+                         % ', '.join(untied['cards']))
+    more, ways = re.findall(r'\d+', m.group(1)), {}
+    for part in m.group(4).split(';'):
+        c = re.fullmatch(card_way, part)
+        if not c:
+            raise SystemExit('the note says of a card that was answered on 13 December 2026: “%s”, which this tool cannot read' % part.strip())
+        ways[c.group(1)] = {'status': 'card' if c.group(2).startswith('its status from the card') else 'other', 'article': 'other', 'subspecies': False}
+    if sorted(ways) != sorted(more) or set(more) & set(untied['cards']):
+        raise SystemExit('the note names the cards %s as answered on 13 December 2026, and says how of %s' % (', '.join(more), ', '.join(sorted(ways))))
+    untied['cards'] = untied['cards'] + more
+    untied['ways'].update(ways)
+    m = re.search(r"Card (\d+) \(kind ([\w-]+)\) takes the link as it stands, as card (\d+) does \(answered on 13 December 2026\): the article is the one the title "
+                  r"leads to, the page says under which title the article stands, and the status of the card's own item is kept\. The page the title leads to is the "
+                  r"article of the line's other item, and is taken only where it names that item as its own\.", t)
+    if not m or m.group(2) != out['as_it_stands']['kind'] or m.group(3) != out['as_it_stands']['card'] or m.group(1) == m.group(3):
+        raise SystemExit('the note’s part that was answered on 13 December 2026 does not say which card takes its link as it stands, as card %s does' % out['as_it_stands']['card'])
+    out['leads'] = [m.group(1)]
+    return out
 
 
 def names_of_column(cell):
@@ -161,10 +197,17 @@ def make_row(t, note):
     elif rec == NO_ARTICLE and kind == note['as_it_stands']['kind'] and card == note['as_it_stands']['card']:
         status_item, article_item = other, own
         by = 'the note’s change to the line of card %s: the link is taken as it stands, the status of the tied item is kept' % card
+    elif rec == NO_ARTICLE and kind == note['as_it_stands']['kind'] and card in note['leads']:
+        status_item, article_item = own, own
+        by = ('the note’s change to the line of card %s: the link is taken as it stands, the status of the card’s own item is kept, '
+              'and the page the link leads to is the article of the other item' % card)
     else:
         raise SystemExit('card %s (kind %s): neither the recommendation’s words nor the note say how the bird is taken: “%s”' % (card, kind, rec))
     # the line's own columns say the same (the note's changes are in them as “what would be used”)
-    as_stands = re.fullmatch(r'article “(.+)” from (Q\d+); kind STATUS', t['if_the_link_is_taken_as_it_stands'] or '')
+    as_stands = re.fullmatch(r'article “(.+)” from (Q\d+); (?:kind STATUS|the page it leads to is the article of (Q\d+))', t['if_the_link_is_taken_as_it_stands'] or '')
+    leads_to = as_stands.group(3) if as_stands else None
+    if (card in note['leads']) != bool(leads_to):
+        raise SystemExit('card %s: the note and the line do not both say that the link leads to the article of another item' % card)
     said = (t['status_from_item'], as_stands.group(2) if as_stands else t['article_from_item'])
     if said != (status_item, article_item):
         raise SystemExit('card %s: the recommendation and the note give the status from %s and the article from %s, the line’s columns %s and %s'
@@ -216,6 +259,13 @@ def make_row(t, note):
         row.update(tie=SITE_LINK, tie_statements=[])
         if t['other_item_found_by'] != 'the site\'s own species link' or t['site_record_item'] != other:
             raise SystemExit('card %s: the other item %s is not the one the site’s own species record names' % (card, other))
+    elif leads_to:
+        # no statement ties the two items: the link of the card's own item, one to a redirect, leads to the other item's article
+        if sts or t['tie'] != 'none' or leads_to != other or article_item != own:
+            raise SystemExit('card %s: a bird whose link leads to the article of another item has statements of a tie, or the line names another item than its other item' % card)
+        if link['english_link_is'] != 'a redirect' or items[other]['english_link_is'] != 'an article':
+            raise SystemExit('card %s: the link of %s is not one to a redirect, or %s links no article' % (card, own, other))
+        row.update(tie=LINK_LEADS, tie_statements=[], leads_to_item=other)
     elif other:
         if not sts or any(s['on'] not in items or s['names'] not in items for s in sts):
             raise SystemExit('card %s: the statements of the tie do not stand on the row’s items' % card)
@@ -254,10 +304,13 @@ def make(the_44=THE_44, answers=ANSWERS):
     by_kind = {}
     for r in birds.values():
         by_kind.setdefault(r['kind'], []).append(r['card'])
-    if sorted(by_kind.get(note['untied']['kind'], [])) != sorted(note['untied']['cards']) or by_kind.get(note['as_it_stands']['kind']) != [note['as_it_stands']['card']]:
+    if (sorted(by_kind.get(note['untied']['kind'], [])) != sorted(note['untied']['cards'])
+            or sorted(by_kind.get(note['as_it_stands']['kind'], [])) != sorted([note['as_it_stands']['card']] + note['leads'])):
         raise SystemExit('the cards the note names are not the list’s cards of those kinds')
-    return {'about': 'The list of ties: for each of the 44 birds whose Wikidata item is odd, what its page takes from where. Made by tools/ties.py make '
-                     'from the two files named under “from”; never typed. tools/ties.py says what each field is.',
+    later = len(note['untied']['cards']) - 3 + len(note['leads'])         # the birds of the note's later part; none in the note of the 44
+    return {'about': 'The list of ties: for each of the 44 birds whose Wikidata item is odd%s, what its page takes from where. Made by tools/ties.py make '
+                     'from the two files named under “from”; never typed. tools/ties.py says what each field is.'
+                     % (', and for the %d birds held by a name that were answered on 13 December 2026' % later if later else ''),
             'from': {'lists/THE-44.tsv': sha256(the_44), 'lists/THE-44-ANSWERS.md': sha256(answers)},
             'birds': birds}
 
@@ -427,6 +480,9 @@ def in_words(name, row):
         row['status'], row['status_id'], row['status_year_is'], row['status_year'], row['status_statement'], row['status_item'],
         row['status_held_under_the_name']) if row['status_item'] else 'none with a reference: the build’s words for that stand'))
     out.append('  article  “%s”, the link of %s (%s), held under the name %s' % (row['article'], row['article_item'], row['article_link_is'], row['article_held_under_the_name']))
+    if row.get('leads_to_item'):
+        out.append('           the link leads to the article of %s (“%s”): the page is taken only where it names that item as its own'
+                   % (row['leads_to_item'], row['items'][row['leads_to_item']]['english_link']))
     out.append('  tie      %s' % (row['tie'] or 'none needed: one item'))
     for s in row['tie_statements']:
         out.append('             %s: %s of %s names %s (%s)' % (s['statement'], s['property'], s['on'], s['names'], 'with a reference' if s['reference'] else 'no reference'))

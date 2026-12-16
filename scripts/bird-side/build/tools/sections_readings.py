@@ -12,18 +12,26 @@
     python3 -I sections_readings.py keep [file…]              writes every record of readings (or the files named) again in the form that is handed over;
                                                              a reading of a line that no page shows today keeps its round and its verdict,
                                                              and its line is cut short wherever it holds a row of the article's words (a
-                                                             land's name as a sentence writes it, on a place the map no longer has).
+                                                             land's name as a sentence writes it, on a place the map no longer has), or
+                                                             a sentence of any other pinned article of the build whole; a reader's note
+                                                             is cut short for such a sentence of any pinned article as well. A line that
+                                                             a page shows today is never cut for another article's words.
                                                              Run it before step 8's checker, which refuses such a row in a reading
 
 The record keeps, for each reading: the bird, the item, its kind, the round, the verdict, the line that was read (the page's
 own words), where its grounds stand (the places of Wikipedia's sentences, the ids of the books' passages), the SHA-256 of
 the very words read (the line, then its grounds), and the reader's note with any row of five words or more of a sentence
-of Wikipedia's cut short. It does not keep the grounds: a ground may be a sentence of Wikipedia's, and no file of this
-build but the pinned article holds one. What a reader was given (the folders round-<n>) holds those sentences and is a
-working file: it is not part of what is handed over.
+of the bird's own article cut short, and with any sentence of five words or more of another article the build has pinned
+(every file under sources/sections/wikipedia, of a bird with a spec or without one), where the note holds it whole, cut
+short in the same way (a reader may point at any article it was given; the hand-over's check looks for the sentences of
+every one, whole, and the checker for those of the birds a run builds). It does not keep the grounds: a ground may be a sentence of Wikipedia's, and no file of this build but the pinned article holds one.
+What a reader was given (the folders round-<n>) holds those sentences and is a working file: it is not part of what is
+handed over.
 
 A reader is given, for each item: the line as the page shows it (a sentence, a figure with its name, a note under a
-ruler or a map, a title or a name the spec gives), and the words it rests on. Nothing else: not the
+ruler or a map, a title or a name the spec gives), and the words it rests on. A figure of Wikipedia's that stands in
+the box of another figure, as what another source says of the same thing, is an item of its own: it has its own id and
+its own sentence, and is given under the name the page shows that figure under. Nothing else: not the
 spec, not another reader's verdict. The answer is one of: true (the line says nothing its grounds do not say),
 doubt (it can be read to say more, or it is unclear), false (it says something the grounds do not, or against them).
 
@@ -64,6 +72,60 @@ def rows_of(name):
     return _rows[name]
 
 
+_whole = None
+
+
+def pinned_articles():
+    """The file of every pinned article of the build the records lie in: every *.html under sources/sections/wikipedia,
+    whether a spec of the build names it or not. They are the files the hand-over's check reads (tools/sections_handover.py);
+    a half holds the articles of birds that were set aside after their article was pinned, and a reader may have been
+    given any of them."""
+    folder = os.path.join(sections.SOURCES_DIR, 'sections', 'wikipedia')
+    return [os.path.join(folder, f) for f in sorted(os.listdir(folder)) if f.endswith('.html')]
+
+
+def sentences_of_every_article():
+    """{its first A_SENTENCE_FROM words: [the words of the sentence]} for every sentence of A_SENTENCE_FROM words or more
+    of every pinned article of the build the records lie in (pinned_articles: of a bird with a spec or without one, the
+    bird's own among them). It is what the hand-over's check looks for whole in a record, and the checker's test of the
+    record for the birds a run builds. Made once a run."""
+    global _whole
+    if _whole is None:
+        _whole = {}
+        for path in pinned_articles():
+            for v in sections.wikipedia_read.read(path)['sentences'].values():
+                w = overlap.words(v['text'])
+                if len(w) >= overlap.A_SENTENCE_FROM:
+                    _whole.setdefault(tuple(w[:overlap.A_SENTENCE_FROM]), []).append(w)
+    return _whole
+
+
+def rows_of_sentences_held_whole(text):
+    """The rows of RUN_LIMIT words of every sentence of a pinned article that stands whole in a text, word after word."""
+    w, starts, n, rows = overlap.words(text), sentences_of_every_article(), overlap.A_SENTENCE_FROM, set()
+    for i in range(len(w) - n + 1):
+        for sw in starts.get(tuple(w[i:i + n]), ()):
+            if w[i:i + len(sw)] == sw:
+                rows.update(tuple(sw[j:j + overlap.RUN_LIMIT]) for j in range(len(sw) - overlap.RUN_LIMIT + 1))
+    return rows
+
+
+def cut_for_any(text, own):
+    """A reader's note, or a kept line that no page shows today, cut short for the rows of the bird's own article first, as
+    it always was, and then for every sentence of any pinned article of the build that it holds whole, until none is
+    left: a second run finds nothing to cut. Five words in a row out of a longer sentence of another article are left:
+    two articles of birds share such rows by chance, and neither measure of a record names them. A text of fewer words
+    than a sentence that is looked for holds none, and no article is read for it."""
+    out = cut_short(text, own)
+    while len(overlap.words(out)) >= overlap.A_SENTENCE_FROM:
+        rows = rows_of_sentences_held_whole(out)
+        new = cut_short(out, rows) if rows else out
+        if new == out:
+            break
+        out = new
+    return out
+
+
 def cut_short(note, rows, keep=3):
     """A reader's note with every row of RUN_LIMIT words or more that a sentence of Wikipedia's has too cut to its first
     `keep` words and a mark: a note may point at the words it judged by, it may not carry the sentence."""
@@ -97,16 +159,23 @@ def kept(reading, line, refs, shown_today=True):
     # were measured) is cut short like a note. An item of the map shows the land's name as the sentence writes it: that stays while
     # the page shows the place. A reading of a place that no page shows today is cut like any other line: the page no longer shows
     # those words as Wikipedia's, and the checker refuses them in the record.
+    # The rows are those of the bird's own article. A line that no page shows today, and a reader's note, are cut as well for
+    # every sentence of another pinned article of the build that they hold whole (cut_for_any): a reader may point at any article
+    # it was given. A line that a page shows today is never cut for another article's words: it is the page's own wording, and
+    # the measures name it to whoever wrote it.
+    own = rows_of(reading['bird'])
     out = {'bird': reading['bird'], 'fact': reading['fact'], 'kind': reading['kind'], 'round': reading['round'], 'verdict': reading['verdict'],
-           'line': line if reading['kind'] == 'map' and shown_today else cut_short(line, rows_of(reading['bird'])), 'key_sha256': key,
-           'note': cut_short(reading.get('note', ''), rows_of(reading['bird']))}
+           'line': line if reading['kind'] == 'map' and shown_today else cut_short(line, own) if shown_today else cut_for_any(line, own), 'key_sha256': key,
+           'note': cut_for_any(reading.get('note', ''), own)}
     if refs:
         out['rests_on'] = refs
     return out
 
 
-def keep(only=None):
-    """Every record of readings (or only the files named) written again in the form that is handed over (the line and the hash; no grounds)."""
+def keep(only=None, write=True):
+    """Every record of readings (or only the files named) written again in the form that is handed over (the line and the hash; no grounds).
+    Gives back, for each record that is not the bytes it would write: (its path, the text it would write). With write=False no
+    file is written: a caller can say what a keep would change before it runs one."""
     paths = [os.path.join(PAGE, 'sections', 'readings.json')]
     folder = os.path.join(PAGE, 'sections', 'readings')
     if os.path.isdir(folder):
@@ -118,8 +187,11 @@ def keep(only=None):
         built.add(bird.name)
         for it in items_of(bird):
             places[(bird.name, sections.key_sha256(it['line'], it['grounds']))] = it['rests_on']
+    other = []
     for path in paths:
-        record = make.read_json(path)
+        with open(path, encoding='utf-8') as f:
+            was = f.read()
+        record = json.loads(was)
         out, cut = [], 0
         for r in record['readings']:
             line = r['line'] if 'line' in r else r['key'].split(' ⟵ ', 1)[0]
@@ -131,12 +203,16 @@ def keep(only=None):
             out.append(new)
         record['readings'] = out
         record['about'] = ABOUT
-        with open(path, 'w', encoding='utf-8') as f:
-            json.dump(record, f, indent=1, ensure_ascii=False)
-            f.write('\n')
+        text = json.dumps(record, indent=1, ensure_ascii=False) + '\n'
+        if text != was:
+            other.append((path, text))
+        if write:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(text)
         print('%-60s %d readings, %d of lines that stand on a page today%s' % (
             os.path.relpath(path, PAGE), len(out), sum(1 for r in out if 'rests_on' in r),
             ('; %d of a line that no page shows today cut short' % cut) if cut else ''))
+    return other
 
 
 def items_of(bird):

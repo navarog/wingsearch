@@ -1,0 +1,102 @@
+{
+ "bird": "Tachymarptis melba",
+ "fills": [
+  {
+   "area": "sub-southern-europe",
+   "kind": "lives",
+   "words": "All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam",
+   "fact": "map1"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam",
+   "fact": "map1"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "it is found in Ceylon",
+   "fact": "map2"
+  },
+  {
+   "area": "CHE",
+   "kind": "lives",
+   "words": "more plentifully in Switzerland, it annually resorts to high crags and towers",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "Turkey",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "breeds",
+   "words": "Afghanistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MDG",
+   "kind": "all-year",
+   "words": "Madagascar",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MAR",
+   "kind": "lives",
+   "words": "northern Morocco",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NAM",
+   "kind": "lives",
+   "words": "Namibia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "one was shot off the coast of Ireland",
+   "why": "the book calls the bird an occasional visitor there: a straggler",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Vosges and the Jura; while in some parts of Savoy",
+   "why": "the Vosges and the Jura are ranges of mountains, and Savoy is a district within a land that the book does not name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Central",
+   "why": "the book means Central Europe: a part of a continent, told by its place and not by a land’s name",
+   "fact": "nd3"
+  },
+  {
+   "words": "North Africa, Asia Minor, Palestine",
+   "why": "North Africa is a part of a continent, told by a direction; Asia Minor and Palestine are old names of regions whose bounds are those of no one land today",
+   "fact": "nd4"
+  },
+  {
+   "words": "Turkestan",
+   "why": "an old name of a wide region of Asia whose bounds are those of no one land today",
+   "fact": "nd5"
+  },
+  {
+   "words": "down to the extreme south of Africa",
+   "why": "a limit (“down to”), and a part of a continent told by a direction",
+   "fact": "nd6"
+  }
+ ]
+}

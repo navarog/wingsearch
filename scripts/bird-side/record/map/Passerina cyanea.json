@@ -1,0 +1,88 @@
+{
+ "bird": "Passerina cyanea",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Distributed throughout the United States during summer",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "southern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "central Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "West Indies",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from the borders of our Atlantic shores to those of our great lakes",
+   "why": "the two ends of a stretch (“from … to …”), and they are shores and lakes; no area of the map’s set has either name",
+   "fact": "nd1"
+  }
+ ]
+}

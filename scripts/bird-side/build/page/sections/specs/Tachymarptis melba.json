@@ -1,0 +1,891 @@
+{
+ "bird": "Tachymarptis melba",
+ "slug": "alpine-swift",
+ "name": "Alpine Swift",
+ "sources": {
+  "wikipedia": "Alpine_swift",
+  "wikidata": "Q321267"
+ },
+ "why": [
+  "The lead is the months this swift spends in the air without landing: Wikipedia has a study of 2013 and the tagging of six birds in 2011 for it, and nothing else in the sources is as much this bird’s own.",
+  "Where the sources give numbers they are drawn: its length against its spread wings and a common swift’s, and the heights it breeds at. The 1899 book stands where it knows something of its own (the eggs, one insect, the note, the bird’s old name) and fills half of the map’s lands; five more are added from Wikipedia. The article has nothing on threats or numbers, so Conservation holds the status and what bad weather does to the young, and is titled for both."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf461",
+  "alt": "An old black-and-white engraving of a bird perched on a rock, seen from the side and facing left. It has a dark head, a white throat, fine scale-like marks on its breast and side, and long pointed wings that reach far back beyond its body.",
+  "credit": "From Saunders, 1899, p. 263, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Six months without landing",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "An Alpine swift can keep flying for more than six months without having to land, a 2013 study showed.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Days aloft without a break",
+       "stat": {
+        "id": "aloft",
+        "fig": "200",
+        "unit": "days",
+        "as": "more than 200 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s7"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Six of these swifts carried electronic tags that logged their movement. Felix Liechti and colleagues of the Swiss Ornithological Institute had fitted them in 2011.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Everything its body must do to stay alive, sleep included, can be done in the air. It drinks while flying too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–22",
+        "unit": "cm",
+        "as": "20–22 cm",
+        "on": [
+         "wp:Description_and_biology/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-wp2",
+          "fig": "20–23",
+          "unit": "cm",
+          "as": "about 20 to 23 cm",
+          "on": [
+           "wp:Description_and_biology/p4/s2"
+          ],
+          "q": "about"
+         },
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "54–60",
+        "unit": "cm",
+        "as": "54–60 cm",
+        "on": [
+         "wp:Description_and_biology/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "100",
+        "unit": "g",
+        "as": "around 100 g",
+        "on": [
+         "wp:Description_and_biology/p4/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "A common swift’s wings, spread",
+        "other": true,
+        "stat": {
+         "id": "cswift",
+         "fig": "42",
+         "unit": "cm",
+         "as": "around 42 cm",
+         "on": [
+          "wp:Description_and_biology/p4/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its very long wings sweep back like a boomerang or a crescent, and its short tail is forked.",
+      "on": [
+       "wp:Description_and_biology/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It is mostly dark brown. A dark band across the neck parts its white throat from its white belly.",
+      "on": [
+       "wp:Description_and_biology/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the temperate and Mediterranean zones of the western Palearctic it is typically a bird of the mountains, though occasionally of lowlands. In south Asia and in the rest of Africa south of the Sahara it uses more kinds of country, from sub-desert steppe up to mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Breeds below",
+        "stat": {
+         "id": "alt1",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "typically breeds below 1,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s5"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "May sometimes go",
+        "stat": {
+         "id": "alt2",
+         "fig": "2,300",
+         "unit": "m",
+         "as": "up to 2,300 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s5"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Recorded breeding in Kenya, above",
+        "other": true,
+        "stat": {
+         "id": "alt4",
+         "fig": "4,000",
+         "unit": "m",
+         "as": "above 4000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It has taken well to town life. Round the Mediterranean it frequently nests in the old buildings of towns, and big flocks flying low are a familiar sight there in summer.",
+      "on": [
+       "wp:Description_and_biology/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1899 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly arthropods: for the most part insects, but spiders too. It lives on insects caught in its beak, and spends most of its life in the air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book names one insect among its food, Tabanus bovinus, and calls it pernicious (harmful).",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "1-4 eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "clutch2",
+          "fig": "2–3",
+          "unit": "eggs",
+          "as": "two or three eggs",
+          "on": [
+           "wp:Description_and_biology/p3/s1"
+          ]
+         }
+        ]
+       },
+       "also": {
+        "label": "An 1899 book’s writer believed:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "normally 2 in number",
+         "to": "normally 2 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "50–70",
+        "unit": "days",
+        "as": "generally fledged between 50 and 70 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "usually"
+       },
+       "whose": "From a long Swiss study of colonies."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built in a colony, in a hole of a cliff or in a cave that suits. Colonies stand on cliff sides or on buildings, and the biggest hold hundreds of pairs.",
+      "on": [
+       "wp:Description_and_biology/p3/s1",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs dead-white. Since 3 and 4 were sometimes found, its writer guessed that perhaps two birds lay in the same nest.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Both parents sit on the eggs and feed the young. The birds breed once each year. By habit they come back to the same colony year after year; they are thought to keep one mate, pairing for life.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s2",
+       "wp:Description_and_biology/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its flight is powerful and fast, on deep, slow beats of the wings.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "With its very short legs it clings to upright surfaces. It never lands on the ground by choice, and it roosts on upright cliffs or walls.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "At dawn and at dusk Alpine swifts are known to fly more, climb higher and make longer level flights: a “twilight ascent”. It is possibly part of the birds’ dealings with one another.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a twittering, long drawn out. An 1899 book finds the note louder than the Common Swift’s, and the flight more powerful.",
+      "on": [
+       "wp:Description_and_biology/p3/s6",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "sub-southern-europe",
+       "IRN",
+       "IND"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "All the high mountains",
+       "to": "as far east as Assam"
+      }
+     },
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "it is found in Ceylon",
+       "to": "it is found in Ceylon"
+      }
+     },
+     {
+      "area": "CHE",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "more plentifully in Switzerland",
+       "to": "high crags and towers"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "one was shot off the coast of Ireland",
+       "to": "one was shot off the coast of Ireland"
+      },
+      "why": "the book calls the bird an occasional visitor there: a straggler"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "the Vosges and the Jura",
+       "to": "some parts of Savoy"
+      },
+      "why": "the Vosges and the Jura are ranges of mountains, and Savoy is a district within a land that the book does not name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Central",
+       "to": "Central"
+      },
+      "why": "the book means Central Europe: a part of a continent, told by its place and not by a land’s name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "North Africa",
+       "to": "Palestine"
+      },
+      "why": "North Africa is a part of a continent, told by a direction; Asia Minor and Palestine are old names of regions whose bounds are those of no one land today"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "Turkestan",
+       "to": "Turkestan"
+      },
+      "why": "an old name of a wide region of Asia whose bounds are those of no one land today"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range5",
+       "from": "down to the extreme south of Africa",
+       "to": "down to the extreme south of Africa"
+      },
+      "why": "a limit (“down to”), and a part of a continent told by a direction"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Southern Europe, Iran (the book’s Persia) and India are filled whole, though the book speaks only of their mountains. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "nest1",
+     "range5",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "TUR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": "AFG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Afghanistan"
+     }
+    },
+    {
+     "area": "MDG",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Madagascar"
+     }
+    },
+    {
+     "area": "MAR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "northern Morocco"
+     }
+    },
+    {
+     "area": "NAM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Namibia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899, but for Turkey, Afghanistan, Madagascar, Morocco and Namibia, which sentences of Wikipedia’s add. Morocco is filled whole, though its sentence names only parts of Morocco. Of what the lines below name, the Himalayas, a range of mountains, are not drawn as such; Africa’s east and south are drawn only as Namibia; and the places in the Americas, where the bird has only been recorded, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in mountains, all the way from the south of Europe to the Himalayas. The birds of southern Europe migrate: they spend the winter in southern Africa, much further south.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:Description_and_biology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Sri Lanka, the west of peninsular India, Madagascar, and the east and south of Africa it is found all year round. An 1899 book says that in the far south of Africa it was supposed, though not yet proved, to breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "range5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the Americas, too, some places have records of it: Brazil, Bermuda, Puerto Rico and Barbados among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and weather",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "How the nestlings grow depends strongly on the weather: the adults rely on arthropods in the air, and cold or rain leaves fewer to be had. A long Swiss study of colonies found that bad weather lowered the nestlings’ survival and growth.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "If bad weather keeps the parents from catching insects close by, a young swift in the nest can lower its own body temperature and turn torpid.",
+      "on": [
+       "wp:Description_and_biology/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the last ice age this swift seems to have been spread much more widely. A large colony bred in a cave in Bulgaria about 18,000–40,000 years ago.",
+      "on": [
+       "wp:Description_and_biology/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book gives its length as 8 inches from bill-tip to tail-end, and a wing as 8·45 inches: the wing is longer than the whole bird.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1758 and named it Hirundo melba. He went by the account of a bird shot on Gibraltar’s rock, which George Edwards, an English naturalist, had described and drawn in 1743.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today its genus is Tachymarptis, a name that Austin Roberts, a zoologist of South Africa, introduced in 1922. It is made from Ancient Greek words for “fast” and “seizer”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Where the name “melba” comes from is uncertain. It may be short for a word put together from the Ancient Greek for “black” and the Latin for “white”.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Alpine Swift” and gives the scientific name as Cypselus mélba.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Set beside most other swifts of its range, it is around twice as big.",
+   "on": [
+    "wp:Description_and_biology/p4/s2"
+   ],
+   "why": "the page is held to 60 statements; the ruler already sets it beside a common swift"
+  },
+  {
+   "say": "It was seen feeding at 3,700 m in the Himalayas, and going into what were probably nest sites at 2,100 m on Madagascar.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the ruler of heights keeps three rows; these two are single sightings"
+  },
+  {
+   "say": "Insects of 79 families, in 10 orders, were found in the food of birds from Europe and Africa; three orders with learned names were eaten most.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "the names of insect orders would need explaining; not for a child of ten"
+  },
+  {
+   "say": "A common swift is smaller and lacks the white of belly and throat, so the two are easy to tell apart.",
+   "on": [
+    "wp:Description_and_biology/p4/s1"
+   ],
+   "why": "the ruler sets the two birds side by side, and the look has its lines"
+  },
+  {
+   "say": "Often the white throat is hard to see.",
+   "on": [
+    "wp:Description_and_biology/p1/s3"
+   ],
+   "why": "a detail; the page ran long"
+  },
+  {
+   "say": "A male’s tail fork is a little longer than a female’s, by some 7% on average; otherwise the sexes are hard to tell apart.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "a difference no child can see on a flying bird"
+  },
+  {
+   "say": "Ten subspecies are told apart, some paler, darker, larger or smaller than others.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description_and_biology/p1/s4"
+   ],
+   "why": "needs “subspecies” explained; the page ran long"
+  },
+  {
+   "say": "It looks rather like a big swallow or martin, but is no relative of theirs; a like way of life could have shaped them alike.",
+   "on": [
+    "wp:Description_and_biology/p1/s1",
+    "wp:Description_and_biology/p1/s2"
+   ],
+   "why": "needs the orders of birds explained; the page ran long"
+  },
+  {
+   "say": "On migration it wanders widely; much of the Middle East, Asia and southern Europe sees it regularly.",
+   "on": [
+    "wp:Description_and_biology/p2/s3"
+   ],
+   "why": "the page ran long; Range keeps three lines"
+  },
+  {
+   "say": "North-western Africa has scattered populations, and the north of Libya one that is cut off.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; of that corner the map fills Morocco, for another sentence"
+  },
+  {
+   "say": "A cave in Poland has shown the same as the one in Bulgaria, for a time roughly 20,000 to 40,000 years back.",
+   "on": [
+    "wp:Description_and_biology/p2/s5"
+   ],
+   "why": "the cave in Bulgaria tells it; the page ran long"
+  },
+  {
+   "say": "An 1899 book: by 1897 a new spire had replaced the old tower of the cathedral at Berne, where many ornithologists had studied the bird’s breeding.",
+   "on": [
+    "nest2"
+   ],
+   "why": "about a building more than about the bird; three fun facts stand"
+  },
+  {
+   "say": "An 1899 book: it comes to Switzerland at the end of April and leaves in September or October.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; Range says that the birds of southern Europe migrate"
+  },
+  {
+   "say": "An 1899 book on British birds: first noticed as an occasional visitor about midsummer 1829, when one was shot off the coast of Ireland.",
+   "on": [
+    "range1"
+   ],
+   "why": "a stray bird; “About this map” names the place as not drawn"
+  },
+  {
+   "say": "An 1899 book gives an egg’s measurements as 1·2 by ·77 inches.",
+   "on": [
+    "nest4"
+   ],
+   "why": "a measure in inches that says little to a child"
+  },
+  {
+   "say": "An 1899 book: only one brood is reared in the season, and male and female take turns on the eggs.",
+   "on": [
+    "nest7"
+   ],
+   "why": "it agrees with the article, on which the line about the parents rests"
+  },
+  {
+   "say": "An 1899 book counts its large size, browner colour and white belly as the marks that set it apart.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the article’s line on the colours says as much"
+  },
+  {
+   "say": "Wings held straight out are another way it may fly, beside the swept-back shape.",
+   "on": [
+    "wp:Description_and_biology/p3/s5"
+   ],
+   "why": "the page ran long; the line on the wings keeps the usual shape"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "how many of the birds there are, or whether their numbers rise or fall.",
+   "looked": "Wikipedia, “Alpine swift”, the revision of 18 November 2026: no sentence gives a count of the living birds or says that their numbers rise or fall; two speak of what bad weather does to the nestlings, and the page shows that. Wikidata, item Q321267, as it stood on 14 November 2026: nothing on either beside the status. Saunders, 1899, pp. 263–264: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The length: one sentence of the article gives 20–22 cm, another a span from 20 up to 23 cm, with “about” before it. The first stands on the face, the second behind its “i”, with the 1899 book’s 8 inches (20.3 cm), which lies inside both.",
+  "The wingspan: one sentence gives 54–60 cm, which stands on the face; another gives 57 cm, which lies inside it and is not shown. The card prints 57 too.",
+  "The weight: “around 100 g” stands on the face. The long sentence on the subspecies gives spans of weight for some of them (the first-named 76 to 120 g, one as heavy as 128 g); they are not shown. Wikidata’s 96 g, marked as an adult’s weight, agrees and is not shown; its 6.05 g is marked as a weight at birth and is not shown.",
+  "The clutch: the article has two sentences, one with 1 to 4 eggs, one with two or three. The first stands on the face (it holds the other), the second behind its “i”. The 1899 book’s writer believed 2 to be normal and guessed that nests with 3 or 4 held the eggs of two birds; his words stand under the figure and in the line on the eggs. Wikidata’s “litter size” of 2 agrees with the book and is not shown.",
+  "The flight: one sentence of the article calls it rapid, another slower than that of smaller relatives. The page says “fast” with the first and gives the 1899 book’s “more powerful” than the Common Swift’s; it does not set the two sentences against each other.",
+  "The lead: the study published in 2013 and the tagging of 2011 are probably one piece of work, but the article does not say so, and the page tells them side by side without joining them. “Over six months” and “more than 200 days” are both shown, each as its sentence has it.",
+  "Africa’s far south: the 1899 book says breeding there was supposed and not yet proved; the article has the bird there all year. Both stand in one line of Range, each named as its source’s.",
+  "Sri Lanka: the 1899 book has the bird in Ceylon in the cold season and for a considerable part of the year; the article has it there all year. The map draws Sri Lanka as “Lives” for the book’s words; the line under it gives the article’s “all year”. A fill of Wikipedia’s could not stand over the book’s.",
+  "The map, the book’s fills: the book’s one sentence on the mountains is shown whole in the legend and fills Southern Europe, Iran (its Persia) and India, each whole, though the book speaks only of their mountains. India is today’s India, smaller than the India of 1899. The kind is “Lives”: the book says the mountains are frequented in summer, not that the bird nests in each. Switzerland was first drawn as “Breeds” for the words on nesting that run from the Vosges to Switzerland; a second reader doubted that the nesting is said of Switzerland, so it is “Lives” for the words on the crags and towers. Sri Lanka is the book’s Ceylon.",
+  "The map, not drawn from the book: Ireland (an occasional visitor); the Vosges and the Jura (mountains) and Savoy (a district); Central Europe; North Africa, Asia Minor, Palestine and Turkestan; the far south of Africa (a limit). North Africa was first filled as the set’s Northern Africa; a second reader doubted it, since that area holds Sudan, so it is listed as not drawn. No area of the map’s set is named Central Europe, Asia Minor, Turkestan or Savoy; the set has a State of Palestine, which is not the Palestine of 1899. The book’s other limit, Assam, lies inside the filled India and is not listed: nothing of it is left undrawn.",
+  "The map, from Wikipedia: Turkey and Afghanistan as “Breeds”, Madagascar as “All year”, Namibia and Morocco as “Lives” (both from the sentence on the subspecies), Morocco by the clause “part” (the sentence says its north), the others by “named”. Turkey stands where the book’s Asia Minor is not drawn, Morocco where its North Africa is not. Not added: Pakistan (named for a part and as an end), Kenya (named for the tropical parts of the range), Uganda and DR Congo, South Africa and its Northern Cape (a part of a part), Libya (a cut-off population), Somalia and Kazakhstan (parts, in the sentence on the subspecies), Switzerland as a land of colonies (named for a study), Bulgaria and Poland (ice-age caves), the lands of the Americas (records only), Central Asia and the Crimean peninsula (ends of a long row). Southern Europe is the book’s fill and is not named again.",
+  "The sentence on the subspecies writes each with the letters “A. m.”, though the genus is Tachymarptis; the page names no subspecies.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Conservation: the article has nothing on threats from people or on numbers. The part holds the status and what bad weather does to the nestlings, and is titled “Conservation and weather”; a note in the sources says that no count and no trend was found.",
+  "Not used from Wikidata: the range map image (no source of its own, and a file of someone else’s); “diel cycle: diurnality”, whose source is given only as an item number; the two masses and the litter size (above). No statement of the item names as its source one of the sites that this project links and never copies.",
+  "Hard words kept because the sources do not explain them: “arthropods”, “torpid”, “fledging”. “Pernicious” is glossed as harmful.",
+  "The picture: one figure of the book, on the first page of the account; its description was written from the figure’s own file. No lettering stands on the cut, so there is no caption.",
+  "The 1899 book is a manual of British birds; where it says “our occasional visitors” it means the British Islands. The page does not use that passage on its face.",
+  "Length: the page is held to 60 statements, of which the map takes 15. Several lines join two sentences, or a sentence and a passage of the book, to keep the count down; the cuts are among the candidates."
+ ],
+ "status_read": []
+}

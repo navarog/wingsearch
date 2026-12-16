@@ -1,0 +1,26 @@
+{
+ "bird": "Cinnyris jugularis",
+ "files": {
+  "sections/wikipedia/Garden_sunbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Garden_sunbird",
+   "fetched": "2026-12-06T16:54:48Z",
+   "bytes": 153640,
+   "sha256": "e7a3a98fc20a294f92e5e69a608d151862db907db38000c281d88ac643f9cd37",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q766717.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q766717.json",
+   "fetched": "2026-12-05T05:26:12Z",
+   "bytes": 126465,
+   "sha256": "c6514c1551decf23f741a01456ff7ede5d9ac24c39d87088c04d1923b6a7f4a1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q766717.html": {
+   "url": "https://www.wikidata.org/wiki/Q766717",
+   "fetched": "2026-12-06T16:55:04Z",
+   "bytes": 448624,
+   "sha256": "4cf4fa2bd470cde88ef4832e33bdc06e49d7ae17c4e2ae94410b94511257c01a",
+   "licence": "CC0 1.0"
+  }
+ }
+}
