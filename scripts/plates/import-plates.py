@@ -2035,7 +2035,7 @@ ENGRAVER_OR_PRINTER = re.compile(r'\b(?:engrav\w*|grav(?:eur|é|ée|ure)\w*|scul
 MAKER_BY_PAGE_LINES_UNREAD = 'maker-by-page-lines-unread'
 # A year from the page, whose part of the work the page does not name (answered on 15 December 2026). The year in the
 # credit is the one the plate's own page gives in its date field, and nothing that was read puts it in doubt. The page
-# names the work and, in words, no volume, part or plate number of it, and the print letters none, so which part of
+# names the work and, in words, no volume, part or plate number of it, and none is lettered on the scan, so which part of
 # the work the plate came out in was not read. The note quotes two things from the plate's own page, each as the
 # record quotes it: the words of the date field ("read.date") and the page's words for the work ("read.work"); and it
 # has what each of two readers found lettered on the scan, in plain words ("readings"). It names no part of the work,

@@ -4541,7 +4541,7 @@ const NOTE_SENTENCES = {
     'licence-version-described': ['NOTE_LICENCE_VERSION_DESCRIBED', 'The page of this plate states {stated} in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, {described}. This credit gives the licence of the box and of the review.'],
     'maker-lines-in-doubt': ['NOTE_MAKER_LINES_IN_DOUBT', 'Beside the line of the one this credit names, the print letters its {did} in small lines that were each read with a letter in doubt. The credit names nobody from those lines.'],
     'maker-by-page-lines-unread': ['NOTE_MAKER_BY_PAGE_LINES_UNREAD', 'The print has two small lines under its picture, and neither was read for certain; one of them is its {did}\'s. The credit names the one whom the page of this plate names as having drawn it.'],
-    'part-of-work-not-named': ['NOTE_PART_OF_WORK_NOT_NAMED', 'The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.'],
+    'part-of-work-not-named': ['NOTE_PART_OF_WORK_NOT_NAMED', 'The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.'],
     'ages-not-told': ['NOTE_AGES_NOT_TOLD', 'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.'],
     'volume-margins-cropped': ['NOTE_VOLUME_MARGINS_CROPPED', 'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.'],
 }
@@ -4569,7 +4569,7 @@ const NOTE_YEAR_OF_THE_WORK_GROUND = 'The date in the credit is that of the {of}
 const NOTE_YEAR_OF_THE_WORK_LETTERED = 'The date in the credit is that of the {of} the plate is from, as its page gives it; the plate letters a year of its own, which two readings do not give alike.'
 // A year from the page, whose part of the work the page does not name, has a second wording too, without a place: for
 // a note that says that the plate's public-domain ground rests on that year (answered on 15 December 2026).
-const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = 'The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.'
+const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = 'The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.'
 
 // A name that the file's own page gives and one other page ties has a second wording, with the same place: for a tie
 // that goes by categories of Wikimedia Commons, where the first says that Wikispecies gives both names.
@@ -7593,7 +7593,7 @@ test('a note says that a sheet shows an adult and a young bird by its own legend
 
 // A year from the page, whose part of the work the page does not name (answered on 15 December 2026). The year in the
 // credit is the one the plate's own page gives in its date field, and nothing that was read puts it in doubt; the page
-// names the work and no volume, part or plate number of it, and the print letters none, so which part of the work the
+// names the work and, in words, no volume, part or plate number of it, and none is lettered on the scan, so which part of the work the
 // plate came out in was not read. The note quotes the words of the page's date field and its words for the work, each
 // as the record quotes it, and has what each of two readers found lettered on the scan. The base's kind for a date
 // that is the volume's, the edition's or the whole work's says WHICH of the three the date is the date of, and that

@@ -18729,17 +18729,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `part-of-work-not-named`:
   the year in the credit is the one the plate's own page gives in its date field,
   and nothing that was read puts it in doubt;
-  the page names the work and no volume,
+  the page names the work and,
+  in words,
+  no volume,
   part or plate number of it,
-  and the print letters none,
+  and none is lettered on the scan,
   so which part of the work the plate came out in was not read;
   the note quotes the words of the page's date field and the page's words for the work,
   each as the record quotes it (`read.date`, `read.work`),
   and has what each of two readers found lettered on the scan,
   in plain words;
   the credit's sentence says that the year is the one its page gives,
-  that the page names no volume,
-  part or plate number of the work and the print letters none,
+  that the page names in words no volume,
+  part or plate number of the work and that none is lettered on the scan,
   and that which part of the work the plate came out in was not read.
   Where the record's ground rests on the year,
   the import tells the credit so,

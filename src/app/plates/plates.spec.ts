@@ -1711,7 +1711,7 @@ describe('historical plates', () => {
       describe('a year from the page, whose part of the work the page does not name', () => {
         const plain: PlateNote = { kind: 'part-of-work-not-named' }
         const resting: PlateNote = { kind: 'part-of-work-not-named', rests: true }
-        const tail = 'that page names no volume, part or plate number of the work and the print letters none, '
+        const tail = 'that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, '
           + 'so which part of the work the plate came out in was not read.'
         const told = { plain: `The year in the credit is the one its page gives; ${tail}`,
           resting: `The year in the credit is the one its page gives, and the plate's public-domain ground rests on it; ${tail}` }

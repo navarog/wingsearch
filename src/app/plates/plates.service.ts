@@ -746,16 +746,17 @@ export const NOTE_MAKER_BY_PAGE_LINES_UNREAD = phrase('The print has two small l
 /**
  * A year from the page, whose part of the work the page does not name (answered on 15 December
  * 2026). The year in the credit is the one the plate's own page gives in its date field; the page
- * names the work and no volume, part or plate number of it, and the print letters none. The
+ * names the work and, in words, no volume, part or plate number of it, and none is lettered on
+ * the scan. The
  * sentence says that, and that which part of the work the plate came out in was not read. It
  * has no place and names no part. A second wording is for a plate whose public-domain ground
  * rests on that year, and says so in the words the date of a volume, an edition or a whole work
  * says it.
  */
 // eslint-disable-next-line max-len
-export const NOTE_PART_OF_WORK_NOT_NAMED = phrase('The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.')
+export const NOTE_PART_OF_WORK_NOT_NAMED = phrase('The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.')
 // eslint-disable-next-line max-len
-export const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = phrase('The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.')
+export const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = phrase('The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.')
 
 /**
  * A sheet whose own legend names two birds of one kind that differ by age (answered on 15 December
