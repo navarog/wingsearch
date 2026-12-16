@@ -1954,12 +1954,17 @@ only the picture of a leaf may have a query in its address,
 and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
+a record that claims no ground stands on its licence alone and is read there as the import reads it,
+with no evidence and no year of death asked of it and its licence held to the words it quotes,
+a record with neither a ground nor a licence and a record with a ground and no evidence are refused there in words,
 a credit that the hand review worded is the credit its record shows,
 this file names each corrected credit of a file that was found by the bird's name,
 and no other,
 a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
-a plate under a licence is a scan that the Biodiversity Heritage Library put on Flickr under CC BY 2.0 or is under a ShareAlike licence,
+a plate under a licence is a scan that the Biodiversity Heritage Library put on Flickr under CC BY 2.0,
+has a licence that its page's box states and the review of its upload confirms,
+or is under a ShareAlike licence,
 a person whom a record's own quotes name as the maker of the picture,
 with life dates,
 has a year of death in that record,
@@ -2034,6 +2039,25 @@ the account and the licence in its credit,
 and is refused without the ground,
 without the library its page names,
 without the account's name and under a version or a port that is not listed,
+on a made-up plate whose licence its page's box states and the review of the upload confirms,
+which passes with its ground and its licence together,
+with the licence and the name its page's author field gives in its credit,
+also on the ground of the two years and beside a public-domain mark of the page,
+and is refused without the review's words,
+with a review that names another version or another licence,
+does not say that the licence was confirmed or takes the confirmation back ("could not be confirmed"),
+without the box's words,
+on a ground that asks for the source's own word,
+without a ground,
+with a box or a tag that states CC BY-NC,
+beside the form for an account,
+with a holder's own words,
+with an author that the page's author field does not give,
+with another word for who confirmed the licence,
+on a person's own picture,
+with the form taken out,
+which is refused in the words the import had for such a record before,
+and with the word for an account in the form's place,
 on a made-up plate whose painter died by 1955 and that was published before 1929,
 which passes with both years in its credit and is refused with a year of death that is missing,
 that is 1956 or that no quoted words give,
@@ -2289,6 +2313,413 @@ beside the kind for a tie through a list,
 beside the kind for a tie through the plate's own book and beside the name the plate prints,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the kind for a title that was read only in pieces,
+on a file of the pack that was found by the bird's name,
+changed so that its own page names no bird:
+which passes with the pieces and the other page's source in its credit,
+and is refused with a piece that is not in the card's scientific name,
+with pieces out of their order,
+with pieces that hold less than half of the name,
+with a piece that holds a letter one reading or both doubt,
+with the title in full as one piece,
+with one reading,
+with a piece that is not letters alone,
+with pieces that the record does not quote as read on the plate,
+on a record whose own page names a bird,
+with words of the other page that lack the card's scientific name or have it in the source alone,
+without the other page's words for its source,
+with words of the plate's own page,
+with the plate's own page or two pages as the other file's,
+with words without their field,
+with nothing quoted,
+beside the name the plate prints,
+beside another note on how a name is tied,
+with the title in full typed into it,
+twice in a record,
+and on the made-up leaf of a book.
+It runs the import on the kind for a maker whom the page of another file names,
+on a file of the pack that stands on its artist's year,
+changed so that its own page names a society:
+which passes with the other page's source in its credit,
+also where the plate's own page has no author field,
+and is refused where the other page's Author words lack the credit's maker or the year of death the ground counts,
+where the maker stands in another field of that page,
+without that page's words for its source,
+where the plate's own page names the credit's maker,
+with the plate's own page,
+two pages or a person's page as the other file's,
+with words without their field,
+with nothing quoted,
+with a reading that read a piece of the line or holds a name,
+with one reading,
+on a record that quotes a maker's line read on the plate,
+beside the note for a maker's line that was not read for certain or of which nothing was read,
+on a ground that rests on the year,
+with a name typed into it,
+twice in a record,
+and on the made-up leaf of a book.
+It holds a row of another file's page to being quoted by a record's own quotes only where the record's note `maker-from-other-file` quotes the same page.
+It runs the import on the kind for a name tied in two steps through the plate's own book and a list of names,
+on the made-up leaf of a book:
+which passes with the lettered name and the earlier name in its credit,
+also where the list has the earlier name in other capitals,
+where the book's text lies under a machine of the Internet Archive and with more words of the two texts quoted,
+and is refused without words of Wikispecies,
+with an earlier name that the list or the book spells with another letter,
+with an earlier name that the list has only as the beginning of a longer word,
+without an earlier name,
+with the lettered name,
+the card's scientific name or a sentence as the earlier name,
+with book's words that lack the lettered name,
+with book's words that hold the card's scientific name,
+with list's words that hold the lettered name,
+with the list of another species,
+with the page of another file of the same plate,
+with a second book's words or a field of the plate's own record,
+with nothing quoted,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+where the print letters the card's own name,
+beside the kinds for a tie through the plate's own book,
+through a list and through a second book,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs the import on the kind for a maker's years that rest on a name,
+on the made-up leaf of a book:
+which passes with the lettered name and what the line's word says that one did in its credit,
+also with more words quoted of the person's page,
+of the record of the plate's book and of a text of that book,
+and is refused where the other names quoted lack the lettered name,
+where no other names are quoted,
+where the two readings differ in a letter,
+where the heading lacks the year of death the ground counts or the credit's name,
+where the line holds no word for who made it,
+where the line does not hold the lettered name,
+with what the line's word does not say,
+with a word for what that one did in the name,
+with words of two persons' pages,
+with the page of another file,
+with a quote of the person's page without its field,
+with nothing quoted,
+with one reading,
+beside the note for a maker's line that was not read for certain,
+with a sentence typed into it,
+twice in a record,
+and on the made-up plate that stands on its year and its place.
+It holds the page that such a note quotes for its years to being a person's row of the fetch table.
+It runs the import on the kind for a print that letters who put it on stone or engraved it and nobody as having drawn it,
+on the made-up leaf of a book:
+which passes with what the line's word says that one did in its credit,
+with an engraver's line,
+with words of the book's record and of its text quoted,
+and with the credit told that the print was coloured exactly where a quoted word says so,
+and is refused with a reading that holds a word for drawing,
+with the record's own line of the print that holds one,
+where the credit names another than the lettered one,
+with two readings that differ in a letter,
+with one reading,
+with a line without a word for who put it on stone or engraved it,
+with a line that says that one made the print,
+with what the line's word does not say,
+with words of another page,
+beside the note for a print without a maker's line,
+beside the note for a line that could not be read,
+with a sentence typed into it,
+and twice in a record.
+It runs the import on the kind for a name that a category and inferred data tie,
+on a file of the pack that was found by the bird's name,
+changed so that its page gives the card's scientific name in a category and in a row of structured data alone:
+which passes with the lettered name in its credit,
+and with the other bird where the note names one,
+and is refused with a category without the card's scientific name,
+with data that does not name the card's bird or does not say that it was inferred,
+with a quote of another field,
+on a record that quotes a description with the card's scientific name,
+with another bird that the data's words do not hold or that is the card's own,
+with words of Wikispecies,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+beside the note for a name the page gives and beside the note for a tie by a category,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on the made-up leaf of a book.
+It runs `check-fetched.py` on a made-up file page with such a note: a quoted category that the page is not filed under is refused, and so are words of the structured data that the page does not hold.
+It runs the import on the kind for small initials that two readings do not give alike,
+on the made-up leaf of a book:
+which passes with where the initials stand in its credit,
+also with the words of the book's record on initials quoted,
+and is refused with a note that spells the initials,
+in capitals,
+in small letters with points or without,
+or in square brackets,
+with the initials in the place,
+with points or without,
+with no place,
+with two equal readings,
+with one reading,
+with quoted words that do not speak of initials,
+with words of another page,
+beside the note for a maker's line that could not be read and beside the note for one that was not read for certain,
+with a name typed into it,
+and twice in a record.
+It runs the import on the kind for a name that one category of the page of another file of the same leaf ties,
+on the made-up leaf of a book:
+which passes with the lettered name in its credit,
+also where the category has a word in brackets after the name and where the Source names the leaf by its page of the book,
+and is refused with a category of another species or of a wider group,
+with no category,
+with a Source that names another book,
+a book whose name only begins as the record's or another leaf,
+with no Source,
+with another field of the other page,
+with the plate's own leaf,
+two pages or the page of a category as the other page,
+with nothing quoted,
+on a record whose book gives the card's name,
+on a print that letters the card's English name,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+beside the kind for a tie through a list and beside the kind for a book's name that another file's page ties,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+a quoted category that the fetched page of the other file is not filed under is refused,
+and so are a Source whose words the page's field does not hold and a page without that field.
+It holds a row of another file's page to being quoted by a note of that kind as well, and the fetch table to having the row.
+It runs the import on the second form of the kind for a maker's line of which nothing could be read,
+on the made-up plate that stands on its year and its place:
+which passes with whose line it is in its credit,
+for an engraver's line beside a line that says who drew the print and for a lithographer's beside a line that says who painted it,
+and is refused on a record that quotes no line of the print for who drew it,
+on one whose line says who put it on stone,
+where the credit names another than the one that line letters,
+with a line of another kind,
+with what a page says,
+with a name in a reading,
+with one reading,
+without a place,
+beside the note for a line of which a piece was read,
+with a sentence typed into it,
+and on the ground of the artist's year.
+It runs the import on that kind's second form,
+for a print that letters the species alone under an older name of the species (answered on 14 December 2026),
+on the same made-up plate:
+which passes with the species' name of today and the older name in its credit,
+also where the readings hold the whole lettering and the list has the name in capitals,
+and is refused where the words of the species' page of Wikispecies lack the lettered name or have it only as the beginning of a longer word,
+on a card that is no race,
+with a page of the race or words of the plate's own page,
+with nothing quoted,
+with a lettered name that holds the word of the card's race,
+with the species' own name as the older name,
+with an older name of three words,
+with an older name that the readings do not hold,
+with a name that the record does not quote as read on the plate,
+with two readings that differ,
+with one reading,
+with quoted words in the first form,
+with a sentence typed into it,
+and beside a note on how a name is tied.
+For a record that carries the note in that form two tests read the species where they read the card:
+a file found by the bird's name whose page gives neither name is taken with the note and refused without it and with the note in its first form,
+with the race's three-word name in the message,
+and a quote of Wikispecies,
+in the record and in the note,
+is held to the page of the species,
+which is a row of the fetch table.
+It runs the import on the kind for a year that the page gives with the day and the hour of the file's own data,
+on the made-up leaf of a book:
+which passes with the kind alone in its credit,
+also where the quoted row is the one that says when the picture was digitized,
+and is refused on a ground that rests on the year,
+with a row of the file's embedded data of another day,
+another month or another hour than the date field's,
+with a date field that holds a year alone or a day without an hour,
+with a date field whose year is another than the record's date,
+with words of the date field that the record does not quote,
+with a row that does not give when the data were made or a row without its name,
+with the row quoted from the page of another file,
+with one quote or with nothing quoted,
+beside the kind for a volume's year,
+beside the kind for a page's two years and beside the note that no year is known,
+with a sentence typed into it,
+and twice in a record.
+It runs `check-fetched.py` on a folder it makes with such a note:
+a row of the file's embedded data that the note quotes passes where the table of the made-up file page has it,
+and is refused with another value than the row's,
+under another row's name,
+and where the page holds the row's words outside that table.
+It runs the import on the kind for a file whose embedded data name a program while its page says nothing of a change,
+on the made-up leaf of a book:
+which passes with the quoted rows in its credit,
+each by its name and its value,
+also with the row of the software alone,
+with a keyword and the time of the data's making beside it,
+and beside the note on a year that the page gives with the day and the hour of the file's own data,
+and is refused where no quoted row names software,
+with a row that is neither the software's,
+a time's nor a keyword's,
+with a row twice,
+with a row quoted from the page of another file or words of another field,
+with two quotes of the file history,
+on a record that says that its page lists two versions of the file,
+that a bot turned its file or what its page says was changed,
+with a sentence typed into it that says the picture was looked at and found unchanged,
+with what a look found typed into it,
+with nothing quoted,
+and twice in a record.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where the made-up file page lists one version,
+has no field of other versions and has every quoted row in its table,
+and is refused on a page that lists two versions,
+on a page with a field "Other versions",
+with a quoted keyword that is no item of the list that the page's row of keywords holds,
+with a row of the software of another value,
+and with a comment that the file history's entry does not hold.
+It runs the import on the kind for a name that a printed catalogue's list of names ties,
+against the page of the scan,
+on a file of the pack that was found by the bird's name,
+changed:
+which passes with the lettered name,
+the second name of the list and the other species in its credit,
+also where the catalogue's list holds a name the file's own page gives the print in the place of a name the print letters,
+and where the list writes the lettered name with another hyphen,
+and is refused without the words of Wikispecies,
+with words of Wikispecies that lack the second name,
+hold it in another spelling or do not mark it as the protonym,
+with the page Wikispecies has for another species,
+with a catalogue's name that differs from the print's or from the page's by one letter,
+with a catalogue that lacks the second name or has the card's scientific name,
+with words of two catalogues,
+on a record whose page gives the card's scientific name,
+without what the page of the scan names,
+with another species that no quoted field of the page holds or that is the card's own,
+with two readings that differ,
+with a name that the readings or the record's quote of the plate do not hold,
+where the print letters the card's own name,
+with a quote of a page that is none of the three,
+without its two headings,
+beside the note for another bird,
+beside another note on a name's tie and beside the name the plate prints,
+with a sentence typed into it,
+with nothing quoted,
+and on a leaf of a book.
+It holds the pack's records with that note to a line under `species` that says that the last step of the tie rests on Wikispecies,
+tries that rule on a record without such a line,
+and holds the list of the cards that may carry the note for another bird to card 286 alone.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where every word quoted from the catalogue stands between the note's two headings in the made-up text of the catalogue's scan and the made-up page of the scan names no other species than the note quotes,
+and is refused with a quoted name that stands under the next heading,
+with a later heading given as the one that follows and a name quoted from under the heading that stands between the two,
+with a heading that the text does not have,
+on a page of the scan whose field "New Latin name" or whose category of another species the note does not quote,
+with a quoted category that the page is not filed under,
+and with a quote of a page that is no row of the table.
+It runs the import on the kind for a year that the page gives only as a span,
+on the made-up leaf of a book:
+which passes with the span's two years and the one whose year of death the credit shows in its credit,
+under a date that says "before" that year,
+and is refused where the quoted words do not hold the credit's year,
+with a single year written into the record in the place of "before" a year,
+with words of the date field that do not hold two years or that the record does not quote,
+with a year of death that the record does not read for that one,
+with someone whom the credit does not name,
+with the span quoted from the page of another file,
+with one quote or with nothing quoted,
+beside the note that no year is known and beside the kind for a volume's year,
+with a sentence typed into it,
+twice in a record,
+and on a ground that rests on the year.
+It runs the import on the kind for a maker whom the drawing's own signature names where the page names nobody,
+on a file of the pack that was found by the bird's name,
+changed:
+which passes with the signature's word in its credit,
+and is refused with an artist field that names a person,
+with readings that share no word of the name,
+with one reading,
+with a name of two words,
+with a word that the credit does not have,
+with a signature that the record does not quote as read on the drawing,
+with a person's page that is not named after the one the credit names,
+with pages of two persons or a page that is no person's,
+where the person's page is not quoted for the year of death that the record reads,
+or is quoted for the year alone,
+with words of another field of the page,
+beside the kind for a picture that bears no signature,
+with a sentence typed into it,
+with nothing quoted,
+and on a leaf of a book.
+It holds the pack's records with that note to a `person` row of the fetch table for the page they quote, and tries that rule on a page that is no row and on a page of another kind.
+It runs the import on the kind for a dedication by the holder beside the plate's own ground,
+on the made-up leaf of a book:
+which passes with the holder in its credit,
+also without the page's words on what its tag does not say,
+and is refused on a record whose ground is the dedication itself,
+with words that hold no dedication,
+on a record with a licence,
+with words that do not name the holder or with no holder,
+with words of another page,
+with a sentence typed into it,
+with nothing quoted,
+and twice in a record.
+It runs the import on the kind for a licence whose other version the description names,
+on the made-up record of a plate whose licence its page's box states and the review of the upload confirms:
+which passes with the licence of the box and the one the description names in its credit,
+and is refused with a description that names the box's version,
+on a record without a licence,
+with a description that names CC BY-SA or CC BY-NC or no licence,
+with a box whose licence is not the record's,
+with a review that does not confirm the record's licence,
+with another licence under `described` than the description names or with none,
+with an author field that does not name whom the licence asks to be named,
+without the review's words,
+with words of another page,
+with a sentence typed into it,
+and with nothing quoted.
+It runs the import on the kind for small lines beside the maker's line that were each read with a letter in doubt,
+on a file of the pack that was found by the bird's name,
+changed into a print whose painter's line was read:
+which passes with what the lines' words say their makers did in its credit,
+also with one such line,
+and is refused where the record quotes such a line as read on the plate,
+which is a line that the two readings give alike,
+with a name in a reading,
+also with its doubted letter in brackets,
+with readings that do not give the same lines,
+with one reading,
+on a record that quotes no line of the print for its maker,
+with words of the page that speak of an engraver,
+with words of another page,
+beside the kind for a picture that bears no signature,
+with a sentence typed into it,
+and with nothing quoted.
+It runs the import on the kind for a maker whom the page names where the print's two small lines were not read for certain,
+on a file of the pack that was found by the bird's name,
+changed:
+which passes with what the word that was read says its maker did in its credit,
+and is refused with a reading that gives a name,
+with words of the page that name nobody whom the credit names,
+with readings that do not give the same of the two lines,
+with nothing read of either line,
+with a word read of both lines,
+with one reading,
+on a record that quotes a line of the print for its maker,
+with a page that is not named after the one the credit names,
+without a page of that one,
+with a page that is no person's,
+beside the kind for a picture that bears no signature,
+with a sentence typed into it,
+with nothing quoted,
+and on a leaf of a book.
+It holds the pack's records with that note to a `person` row of the fetch table for the other page they quote, and tries that rule on a page that is no row and on a page of another kind.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -8243,7 +8674,7 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column, 556px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
+  The room of the plate's credit is held in that column, 611px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
   A page that goes on under its plate,
   with the part about the bird or with the bird's map alone,
   holds that room,
@@ -8503,7 +8934,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (529 of the 664; see "The larger picture" under "The historical plates"):
+    where the plate has one (540 of the 675; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -8639,14 +9070,14 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
     From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
     `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
-    The room is the height of the longest credit in any language, where a plate is narrowest: 556px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
+    The room is the height of the longest credit in any language, where a plate is narrowest: 611px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
     270px wide in a window of 1200 to 1423px and 320px in a wider one,
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
-    The longest of a bird's page is the credit of the Keel-Billed Toucan's plate (card 640),
-    517.9px in the column,
+    The longest of a bird's page is the credit of the Great Argus's plate (card 458),
+    591.3px in the column,
     in Bulgarian,
     German,
     Italian,
@@ -8654,14 +9085,34 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     Lithuanian,
     Polish,
     Brazilian Portuguese and Ukrainian,
-    measured in a window 860px wide and in one 1424px wide (14 Dec 2026).
+    measured in a window 860px wide and in one 1424px wide (15 Dec 2026).
     Below 860px it is taller where the plate is narrowest:
-    555.6px on a phone 320px wide,
+    610.2px on a phone 320px wide,
     where the plate is 288px wide,
-    in Polish and Ukrainian,
-    480.2px on a phone 390px wide and 461.4px in a window 859px wide,
+    in seventeen of the site's languages,
+    German and Polish among them,
+    and 591.3px there in English,
+    515.9px on a phone 390px wide and 478.2px in a window 859px wide,
     where the plate is 400px wide.
-    A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 38px more than the longest credit takes there.
+    A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 20px more than the longest credit takes there.
+    The Great Argus's scan is under a licence that asks for credit,
+    whose line names the licence,
+    whom it asks to be named and what this site changed,
+    and after its ground the credit has four notes:
+    which name the plate letters,
+    in three sentences that the description of its file names another version of the licence than its licence box and the review of its upload,
+    in two that the print letters an engraver and a printer in small lines that were each read with a letter in doubt,
+    and three rows of the data stored in its file.
+    The credit of the Ultramarine Grosbeak's plate (card 697) was measured with it and is nearly as tall,
+    551.6px in the column and 608.2px on a phone 320px wide,
+    in Polish:
+    it has three notes,
+    of which the one on a name that a printed catalogue's list ties is the longest sentence a credit has.
+    That plate has its record and is held back to be looked at again, so no page shows its credit.
+    Until the Great Argus's plate came the longest was the credit of the Keel-Billed Toucan's plate (card 640),
+    517.9px in the column and 555.6px on a phone 320px wide,
+    in Polish and Ukrainian (14 Dec 2026),
+    and the room was 556px.
     The Toucan's scan is under a ShareAlike licence,
     whose line names the licence,
     whom it asks to be named,
@@ -8672,7 +9123,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     a maker's line that was not read for certain,
     a year that is its edition's and that the ground rests on,
     and an engraver whom the print letters and the credit does not name.
-    Until that plate came the longest was the credit of the Plain Chachalaca's plate (card 660),
+    Before the Toucan's plate came the longest was the credit of the Plain Chachalaca's plate (card 660),
     380.0px in the column,
     in German and Japanese,
     and 380.0px on a phone 320px wide,
@@ -8717,11 +9168,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 354 to 389px shorter (on every eighth plate of the pack,
+    A usual credit is 409 to 444px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 370 and 388px of today's),
+    which is 425 and 443px of today's),
     and that much paper stays empty under it where the room is held;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
@@ -15399,17 +15850,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-664 public-domain plates from old bird books (624 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-17.8 MB,
+675 public-domain plates from old bird books (635 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+18.0 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 664 of the 747 bird and hummingbird cards (88.9%).
-529 of the 664 plates have a larger picture for a card's page as well,
+a plate for 675 of the 747 bird and hummingbird cards (90.4%).
+540 of the 675 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-38.1 MB,
+38.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
-532 are files of Wikimedia Commons and 132 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
-The scans of 44 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 11 plates have a record and are held back ("A plate can be held back" below).
+539 are files of Wikimedia Commons and 136 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+The scans of 47 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
+Another 12 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -15473,10 +15924,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (245 kB, 24 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (252 kB, 26 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (49 of the 664 show no work,
+  artist · work · year (50 of the 675 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -15512,7 +15963,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 395 of the 664),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 402 of the 675),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -15578,25 +16029,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     (`last` and `died` beside a ground that rests on a year:
     the plate is in the public domain because it was published in the United States before 1929,
     and the credit does not leave out that its painter died less than 100 years ago).
-    Four plates of the pack have the first:
+    Five plates of the pack have the first:
     the Orange-Breasted Bunting's (card 656),
     from the *Magasin de Zoologie*,
     the Ash-Throated Flycatcher's (card 16),
     from *Bird-Lore*,
     the Verdin's (card 700),
     from the *Report on the United States and Mexican Boundary Survey*,
-    and the Spotted Towhee's (card 228),
-    from *Illustrations of Ornithology*;
+    the Spotted Towhee's (card 228),
+    from *Illustrations of Ornithology*,
+    and the Correndera Pipit's (card 622),
+    from Portlock's *A Voyage Round the World*;
     the record of each at the Internet Archive has no field that speaks of rights.
     Such a plate is allowed where the year of its ground was read and quoted,
     in one of two ways (the second answered on 13 December 2026):
     on the plate itself,
-    as the first of the four prints its year,
-    1841;
+    as the first of the five prints its year,
+    1841,
+    and the fifth its own,
+    1789;
     or in a field of the Internet Archive's record of the plate's own scanned volume,
     quoted under `read.date` with its field,
     where no line read on the plate holds a later year,
-    as the three others quote theirs:
+    as the second,
+    the third and the fourth quote theirs:
     the Ash-Throated Flycatcher's 1909 from the record's field "volume",
     where the print bears "- 1908 -" under the painter's signature,
     the Verdin's 1857 from the record's field "date",
@@ -15835,7 +16291,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   399 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 141 were found later by the bird's name,
+  The other 149 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -15959,7 +16415,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Strange-Tailed Tyrant's (card 687),
   the Many-Colored Fruit-Dove's (card 312),
   the Little Egret's (card 406),
-  the Black-Crowned Night-Heron's (card 37) and the Steppe Eagle's (card 469).
+  the Black-Crowned Night-Heron's (card 37),
+  the Steppe Eagle's (card 469) and the Greater Racket-Tailed Drongo's (card 460).
+  The Greater Racket-Tailed Drongo's page (card 460) names the account that scanned the plate and put the file there in its Author field,
+  as its own work,
+  and says in its description who drew the plate,
+  "Planche N°21 dessinée par Edouard Traviés";
+  the page is filed under his category,
+  whose page gives his year of death.
+  Of the print's two small lines under the picture neither was read for certain:
+  the credit names Édouard Traviès,
+  whom the page names,
+  the line about the ground counts him,
+  and the credit's note says that it names the one whom the page names and gives no name from the print.
   The Steppe Eagle's page (card 469) names Thomas Hardwicke,
   whose book the plate is from,
   in its Author field and nobody else,
@@ -16001,7 +16469,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  40 of the birds the review left out have a record after all,
+  41 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32),
@@ -16018,6 +16486,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Black-Necked Stilt's plate (card 39) is the first that came in so.
   Three more came in so on 15 December 2026: the Korimako's (card 301), the Little Pied Cormorant's (card 307) and the Rifleman's (card 537).
   The Rifleman's line under `drop` names its dropped file, under `file`, since that day.
+  A fifth came in so on that day, the Greater Racket-Tailed Drongo's (card 460), whose line under `drop` names its dropped file, under `file`, since that day as well.
 - **A plate from a book at the Internet Archive** has the same record, read from other files.
   The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
   `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
@@ -16038,12 +16507,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (72 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (75 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 50 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 52 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
   the volume's own lists of the birds collected and of its plates for card 700,
-  and a second book for twenty-one cards).
+  and a second book for twenty-two cards).
   Six more plates from books print neither name of their cards and have no line under `species`:
   the Forster's Tern's (card 126, `name-tie-book-other-file`),
   the Greater Prairie-Chicken's (card 139, `name-tie-unlettered`),
@@ -16075,11 +16544,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The twenty-one are cards 151,
+  The twenty-two are cards 151,
   305,
   317,
   395,
-  466 and 479 and the fifteen whose plate the British Museum's *Catalogue of the Birds* enters by book,
+  466,
+  479 and 602 and the fifteen whose plate the British Museum's *Catalogue of the Birds* enters by book,
   volume and plate number (55, 70, 98, 119, 138, 159, 316, 385, 442, 491, 660, 665, 673, 693 and 708).
   Nine of the fifteen stand there under the card's scientific name.
   The Lazuli Bunting's (159),
@@ -16105,7 +16575,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Strange-Tailed Tyrant's (card 687) and the Giant Fish Owl's (card 457),
   whose record also has the note that says so in its credit (`name-tie-list`),
   and of one file whose note quotes the page for the name its own page gives,
-  the Spotted Dove's (card 433, `name-tie-page-name`)),
+  the Spotted Dove's (card 433, `name-tie-page-name`),
+  and of one file on the card of a race whose record and note quote the page of the card's species,
+  the Greater Snow Goose's (card 481, `race-not-told`)),
   and the record quotes its "Certhia novaehollandiae (protonym)" under `read.name`.
   The line of card 395 says the same:
   the Great Indian Bustard's plate in J. E. Gray's *Illustrations of Indian Zoology* is lettered *Otis Edwardsii*,
@@ -16163,9 +16635,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; twenty plates have it.
+  It asks for one year that was read, not a span and not "c."; 21 plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
-  Three of the twenty are files of Wikimedia Commons.
+  Three of the twenty-one are files of Wikimedia Commons.
   The Bananaquit's (card 606) quotes its year from the date field of the file's page,
   which names its author without his years and states the public domain by a box of Project Gutenberg,
   on which no ground rests.
@@ -16267,10 +16739,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `scenes` in `decisions.json` has a row for each,
   by its card and its leaf,
   with its state:
-  21 are in the pack with the scene left out (`in`, with the batch),
-  4 were cut with the scene left out and are not in the pack yet (`waits`, with what is to be looked at on the cut first and the settings it was cut with),
+  23 are in the pack with the scene left out (`in`, with the batch),
+  3 were cut with the scene left out and are not in the pack yet (`waits`, with what is to be looked at on the cut first and the settings it was cut with),
   12 were not cut because the bird has a plate already,
-  25 because of what was known of the plate before any cutting (the name was read on no picture, several species, a bird that is not whole on the plate, no ground or no credit that could be written),
+  24 because of what was known of the plate before any cutting (the name was read on no picture, several species, a bird that is not whole on the plate, no ground or no credit that could be written),
   and 28 were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,
   each with what was seen.
   One of the 12 was cut all the same:
@@ -16300,7 +16772,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   among what is kept,
   a mark of the print (a figure number of the caption, the painter's initials, a signature) or a piece of the scene that the wash step left (birds of a far flock, a streak of far water).
   Such a rectangle can lie a pixel or two from the bird and is never over a part of it, and where it crosses ground that is kept it leaves a straight edge.
-  What the rectangles of a cut hold is said plate by plate, in the plate's row of `scenes` while it waits and in the folder's README once it is in the pack; four plates of the pack have one today.
+  What the rectangles of a cut hold is said plate by plate, in the plate's row of `scenes` while it waits and in the folder's README once it is in the pack; five plates of the pack have one today.
   A pixel of the scan is kept or it is not, with the soft edge every cut has: none is redrawn or recoloured, and no model is in it.
   What is left is the bird with its perch or the patch of ground it stands on.
   **Such a plate is not the plate as it was printed, so it says so.**
@@ -16327,15 +16799,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   both in the brackets of the licence's line,
   in the order they were done.
   The test holds a plate that says `scene` to one of two things: without an `edit` its picture is the cutter's own, and with one the edit has the bird's mask and the credit says what the edit did.
-  Three plates of the pack have both (the Plains-Wanderer's,
+  Four plates of the pack have both (the Plains-Wanderer's,
   card 325,
   and the Purple Heron's,
   card 415:
   "The plates cut on 5, 7, 9 and 10 December 2026 that came in on the answers of 11 December 2026",
   in the folder's README,
-  and the California Scrub-Jay's,
+  the California Scrub-Jay's,
   card 583:
   "The plates that came in after the answers: cards 216, 326 and 583",
+  in the folder's README,
+  and the Blue-Winged Teal's,
+  card 578:
+  "The leaf that waited cut and came in with its scene taken away, in the pack since 15 December 2026: card 578",
   in the folder's README):
   the cutter left the painted scene out,
   and the plate was edited after that cut;
@@ -16359,8 +16835,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   For every plate whose record says `scene`,
   `cut-plate.py --check` scales the scan itself the same way and requires every pixel of the card that is kept whole to have exactly the scan's colour (`kept_as_scanned()`).
   A pixel at an edge of what was kept is a mix of kept and left-out pixels by its nature and is not compared.
-  For the 14 such plates of the pack, 374,552 of the 648,746 pixels the cards draw are kept whole (57.7%; from 19.1% to 75.9% a plate), and none of them differs.
-  For three of them the card draws an edit of that cut (the Plains-Wanderer's, card 325, the Purple Heron's, card 415, and the California Scrub-Jay's, card 583):
+  For the 15 such plates of the pack, 381,354 of the 688,245 pixels the cards draw are kept whole (55.4%; from 17.2% to 75.9% a plate), and none of them differs.
+  For four of them the card draws an edit of that cut (the Plains-Wanderer's, card 325, the Purple Heron's, card 415, the California Scrub-Jay's, card 583, and the Blue-Winged Teal's, card 578):
   the measure is of the cutter's own cut,
   which the record pins under `picture`,
   as it was before the edit.
@@ -16414,7 +16890,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  529 of the 664 plates have a larger picture: 529 from the scan's own pixels and none enlarged by an upscaler.
+  540 of the 675 plates have a larger picture: 540 from the scan's own pixels and none enlarged by an upscaler.
   135 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -16423,7 +16899,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 38.1 MB, 72 kB a plate and 220 kB at the most.
+  Together they are 38.6 MB, 72 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -16438,7 +16914,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     ten of the 11 such plates of the pack that were not edited after the cut have one;
     the Northern Bobwhite's plate (card 174) had one that was taken out of the pack again when it was looked at (the folder's README,
     "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
-    The California Scrub-Jay's (card 583), the Plains-Wanderer's (card 325) and the Purple Heron's (card 415) were edited after the cut as well, and their larger pictures are those of their edits.
+    The California Scrub-Jay's (card 583),
+    the Plains-Wanderer's (card 325),
+    the Purple Heron's (card 415) and the Blue-Winged Teal's (card 578) were edited after the cut as well,
+    and their larger pictures are those of their edits.
   - **A plate that was edited after the cut has the larger picture of its edit, where a look passed it.**
     What its card shows is the edit's picture (`edit.picture`), and the cutter's cut-out alone is the plate as it was before the edit: with its painted scene, its frame or the hard edge of its perch.
     So the larger picture of such a plate is written by the tool that made the edit (`plate_style.py large`, in `scripts/plates/style/`):
@@ -16456,9 +16935,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    172 of the 291 plates that were edited after the cut have the larger picture of their edit.
+    183 of the 302 plates that were edited after the cut have the larger picture of their edit.
     16 have a scan that gives none worth its file.
-    **Each of the other 275 was looked at before it came in**,
+    **Each of the other 286 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -16575,6 +17054,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and this site's picture of it is offered under CC BY-SA 4.0.
   A second came in on the same day, the Scarlet Ibis's (card 674): its scan is under CC BY-SA 4.0, and so is this site's picture of it.
   It is the first plate of the pack that rests on its licence alone.
+  A third came in on 15 December 2026, the Greater Racket-Tailed Drongo's (card 460): its scan is under CC BY-SA 3.0, and this site's picture of it is offered under CC BY-SA 4.0.
   Asked on 9 December 2026,
   for every bird's page:
   free bird art in the plates' painted style,
@@ -16628,18 +17108,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   CC0,
   and the GNU Free Documentation License only to require its quote;
   no other licence that asks for credit.
-  The 42 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
+  The 43 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, 42 of them of plates whose records have a ground of their own beside the licence.
+  The forty-third rests on its licence alone (the Cocoi Heron's, below).
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
   One more plate is under a licence, the first of the pack under a ShareAlike one: the Keel-Billed Toucan's (card 640).
   Its page states CC BY-SA 3.0 in its holder's own words and names that holder only as the account that put the file there.
   Its credit names the account, Rvalette, and that licence, and says that this site's picture is offered under CC BY-SA 4.0; the plate itself stands on the ground `printed-by-1849`.
-  And one plate rests on its licence alone,
-  the first of the pack that does:
-  the Scarlet Ibis's (card 674),
+  A second plate of that book and of that account is under the same licence,
+  the Greater Racket-Tailed Drongo's (card 460):
+  its credit names the account and CC BY-SA 3.0 and says that this site's picture is offered under CC BY-SA 4.0,
+  and the plate itself stands on the ground `artist`.
+  And two plates rest on their licence alone.
+  The first of the pack that did is the Scarlet Ibis's (card 674),
   a library's scan of an etching of 1731 to 1743,
   a file of Wikimedia Commons whose page states CC BY-SA 4.0 and no public domain,
   so that its record claims no ground and tells the plate's own ground in words alone.
   Its credit names the library, John Carter Brown Library, and the licence, and says that this adapted picture is offered under CC BY-SA 4.0.
+  The second is the Cocoi Heron's (card 620),
+  in the pack since 15 December 2026:
+  one more scan that the Biodiversity Heritage Library put on Flickr under CC BY 2.0,
+  a file of Wikimedia Commons whose page states that licence and no public domain,
+  gives the years of the print only as a span and names nobody who drew it,
+  so that no ground of the pack could be read for the plate and its record claims none and has no evidence.
+  Its credit names the library and the licence, with what this site changed, and no ground.
   **Whose work, and whom to name.**
   `licence.of` is `"picture"` for a person's own picture and left out for a scan.
   A person's own picture is credited to whom the page's author field names (`read.licenceAuthor` has to quote a field called Author, Artist, Creator or Photographer),
@@ -16674,6 +17165,35 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Without a ground such a record is refused as before, and so is one without the library its page names, without the account's name or under a version or a port that is not listed.
   The import reads the record and no page, so that the page's author field names nobody else is for whoever writes the record.
   That the holder's words are quoted wherever the page has them is held where the fetched files are: `check-fetched.py` refuses a record with a licence whose fetched page has them unquoted.
+  **A licence that the page's box states and the review of the upload confirms stands beside the plate's own ground** (answered on 14 December 2026).
+  A file can come from an account at another site:
+  its page states the licence in its licence box,
+  in no holder's own words,
+  the review of the upload says that this licence was confirmed at the place the file came from,
+  and the page states nothing else of rights.
+  The record of such a plate holds the ground and the licence together and says so (`"confirmed": "review"` under `licence`):
+  it quotes under `read.licence` the words of the licence box and the words of the review,
+  each with its field,
+  both name the record's licence with its version,
+  and the licence's author is the name the page's author field gives.
+  The ground is one that rests on years that were read; the plate stands on it and never on the licence.
+  The credit shows the licence as every credit under a licence does, with the name the page's author field gives, and the ground in its own line.
+  The import refuses the form without the review's words,
+  because the box's words alone let no licence stand beside a ground,
+  where the review names another licence or version than the box's and the record's,
+  on a ground that asks for the source's own word and on `cc0`,
+  without a ground,
+  where the box or the review names a licence with NC or ND,
+  together with the form for an account,
+  and where the quoted words are a holder's own.
+  A record with a ground and a licence that has neither form is refused as before.
+  One plate of the pack has the form for a licence that the review of the upload confirms.
+  It is the Great Argus's (card 458),
+  whose scan came to Wikimedia Commons from an account at Flickr:
+  its credit names that account as the scan's author,
+  as the page's author field gives the name,
+  and CC BY 2.0,
+  and the plate stands on its painter's year of death.
   `licence.title` and `licence.notice` hold the title the page gives the picture and the copyright notice it carries,
   each quoted (`read.licenceTitle`, `read.licenceNotice`) and left out where the page has none.
   **ShareAlike: under which licence this site's picture goes out.**
@@ -16698,14 +17218,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `--check` and `test/plates.test.mjs` fail on a list that is not what the records give,
   the build serves it beside the pictures (`tools/card-pages/share-alike.test.mjs`),
   and the front README names it under "License" with the sentence that nothing else changes licence.
-  **It lists four files of two plates today.**
+  **It lists six files of three plates today.**
   **The order of choice.**
   Public domain and CC0 first, then CC BY, and a ShareAlike licence only where none of those fits the bird.
   The import sees one record a card and cannot look,
   so a ShareAlike record holds `licence.freer`,
   one line on which freer pictures of the bird were looked at and why none was taken,
   and is refused without it.
-  For the 42 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
+  For the 44 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
   **The licence's line** is one of four sentences,
   `LICENCE_LINES` in `plates.service.ts` (a scan or a picture, with a title or without),
   "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
@@ -16770,7 +17290,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   No plate came in with the rule itself.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
-  Nine of them are edited after the cut,
+  Twelve of them are edited after the cut,
   the White-Tipped Dove's (card 706),
   the Andean Cock-of-the-Rock's (card 603),
   the Blue-Grey Tanager's (card 612),
@@ -16778,10 +17298,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Plumbeous Redstart's (card 414),
   the Grassland Sparrow's (card 628),
   the Keel-Billed Toucan's (card 640),
-  the Eastern Whipbird's (card 285) and the Scarlet Ibis's (card 674),
+  the Eastern Whipbird's (card 285),
+  the Scarlet Ibis's (card 674),
+  the Cocoi Heron's (card 620),
+  the Great Argus's (card 458) and the Greater Racket-Tailed Drongo's (card 460),
   whose licence's line says what was done,
   and none is a plate whose painted scene was left out.
-  Two plates of the pack are under CC BY-SA today, and no plate is held back for such a licence.
+  Three plates of the pack are under CC BY-SA today, and no plate is held back for such a licence.
   The Black Vulture's plate of the first import (card 32) was held back for a page that offers the scan under CC BY-SA 4.0 as the uploader's own work;
   the card's plate is now another print of the same engraving,
   a file that states the public domain and no licence,
@@ -16881,8 +17404,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one file page on 11 December,
   one file page on 12 December and one rendition on 12 December,
   of the two plates whose pictures were cut on 12 December;
-  two file pages on 12 December and two renditions on 12 December,
-  of the two plates whose pictures were cut on 12 December;
+  three file pages on 12 December and three renditions on 12 December,
+  of the three plates whose pictures were cut on 12 December;
   one file page on 11 December and one rendition on 11 December,
   of the one plate whose picture was cut by 12 December;
   six file pages on 11 December and one rendition on 11 December,
@@ -16898,14 +17421,24 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   of the three plates whose pictures were cut by 13 December,
   and on 9 December the Korimako's rendition and the Rifleman's rendition,
   and on 12 December the Little Pied Cormorant's rendition;
-  one file page on 11 December,
-  of the one plate whose picture was cut by 14 December,
-  and on 5 December the Variable Seedeater's file itself;
+  two file pages on 11 December,
+  of the five plates whose pictures were cut by 14 December,
+  and on 5 December the Variable Seedeater's file itself,
+  and on 12 December the Ultramarine Grosbeak's file page and its rendition,
+  and on 12 December the Little Ringed Plover's file page and its rendition,
+  and on 12 December the Great Argus's file page and its rendition,
+  and on 9 December the Greater Racket-Tailed Drongo's rendition;
   one file page on 9 December and one rendition on 9 December,
   of the one plate whose picture was cut by 14 December;
   one file page on 11 December,
   of the one plate whose picture was cut by 14 December,
-  and on 12 December the Short-Tailed Woodstar's rendition),
+  and on 12 December the Short-Tailed Woodstar's rendition;
+  one file page on 10 December and one rendition on 10 December,
+  of the one plate whose picture was cut by 14 December;
+  one file page on 11 December and one rendition on 4 December,
+  of the one plate whose picture was cut by 14 December;
+  one file page on 12 December and one rendition on 12 December,
+  of the one plate whose picture was cut by 14 December),
   each once (the pictures of the first 399 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -16941,10 +17474,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the one file that follows by 12 December,
   and those of the one file that follows on 12 December,
   and those of the two files that follow on 12 December,
-  and those of the two files that follow on 12 December,
+  and those of the three files that follow on 12 December,
   and those of the one file that follows by 12 December,
   and those of the 12 files that follow on 12 December,
   and those of the three files that follow by 13 December,
+  and those of the five files that follow by 14 December,
+  and those of the one file that follows by 14 December,
+  and those of the one file that follows by 14 December,
   and those of the one file that follows by 14 December,
   and those of the one file that follows by 14 December,
   and those of the one file that follows by 14 December),
@@ -16976,7 +17512,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   its size and its SHA-256,
   the pages of people and books a record quotes and the pages of Wikispecies included,
   and the pages that a note on a name that one other page ties quotes:
-  two pages of categories of Wikimedia Commons (card 705) and the pages of three other files there (cards 676, 126 and 170).
+  two pages of categories of Wikimedia Commons (card 705) and the pages of four other files there (cards 676, 126, 170 and 622).
   A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death, where the scan comes from, and the licence and whom it asks to be named.
   What no fetched page states is not shown:
   no work,
@@ -16993,7 +17529,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  11 are held back:
+  12 are held back:
   2 whose file was changed after the scan was made (the page says so, in its file history),
   2 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
@@ -17006,7 +17542,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the scan's right edge cuts the lower figure's tail and wing),
   1 whose cut loses a pale bird with the paper,
   1 whose bird cannot be taken out of its painted scene whole,
-  and 5 held to be looked at again.
+  and 6 held to be looked at again.
   The Emu's record has the note that lets a credit name the other bird (`another-bird`),
   and its plate is held back for a second thing,
   which its line says after the page's words:
@@ -17299,6 +17835,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the credit says in a second wording that the plate's public-domain ground rests on that date;
   the import refuses it beside `year-not-known`,
   with words of another page than the plate's own and with quoted words that do not hold the record's date.
+  The kind has a form for a plate that letters a year of its own which two readings do not give alike (answered on 14 December 2026):
+  the note then holds the lettering with that year as each of the two readers read it,
+  each doubted figure in square brackets,
+  and the credit says in a third wording that the plate letters a year of its own which two readings do not give alike,
+  in the place of "was not read".
+  It gives no figure of that year.
+  The import refuses the form with a figure that the two readers did not read alike outside square brackets in one reading,
+  with two readings that give the year alike and for certain,
+  on a record that quotes a year as read on the plate,
+  with one reading or a reading without one year of four figures,
+  on a ground that rests on the year,
+  and with the lettered year in a field of its own.
   `two-years-on-page`:
   the page gives two years,
   one in its date field,
@@ -17546,13 +18094,568 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A plate with the note keeps its line under `species`, which says what the tie rests on as the note does.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_BOOK` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a title that was read only in pieces, on a file whose own page names no bird.**
+  `name-tie-pieces`:
+  the file is the scan of a whole volume,
+  and its page at Wikimedia Commons names no bird;
+  the title under the picture spells the card's scientific name,
+  and two readings doubt some of its letters;
+  the page of one other file of Wikimedia Commons gives the name in full;
+  the note has the title as each of the two readings gives it,
+  each doubted letter in square brackets,
+  the pieces that both give letter for letter,
+  in their order,
+  and words of the other file's page,
+  each with its field,
+  that give the card's scientific name,
+  with that page's words for its source;
+  the credit's sentence gives the pieces and that source,
+  says that the page of the scan names no bird and that the name in full is from the page of another file.
+  **It spells no letter that was read with a doubt, and it does not say that the two files show one plate.**
+  The import holds the pieces to both readings,
+  outside their square brackets,
+  to the card's scientific name,
+  in which they stand one after the other and of whose letters they hold more than half,
+  and to what the record quotes as read on the plate.
+  It refuses the note on a plate from a book,
+  on a record that quotes words of its own page for the name,
+  with words of another page than the one other file's or without their field,
+  where the other page's words lack the card's scientific name or its source,
+  beside another note on how a name is tied or beside the name the plate prints,
+  and with anything else in it.
+  The page of the other file is a `file` row of the fetch table, which `test/plates.test.mjs` takes where a note of this kind quotes it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_PIECES` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker whom the page of another file names.**
+  `maker-from-other-file`:
+  the file is the scan of a whole volume,
+  and its page at Wikimedia Commons names no artist;
+  the line under the picture where such a print names who drew it could be read in neither of two readings;
+  the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons;
+  the note has what each of the two readers made of the line,
+  with no letter read,
+  the words of the file's own page for its author,
+  where it has such a field,
+  and the other page's words for its author and for its source,
+  each with its field;
+  the credit's sentence says that the page of the scan names no artist,
+  that the line could not be read,
+  and that the credit's artist and the year of that artist's death are from the page of another file,
+  with what that page gives as its source.
+  It does not say that the two files show one plate.
+  The note `maker-unsure` is not bent to such a file: its sentence says that the credit names the one its own page gives.
+  The import refuses the note on a plate from a book,
+  on a ground that does not rest on the makers,
+  with a reading that holds a letter outside its square brackets,
+  on a record that quotes a maker's line as read on the plate,
+  where the plate's own page names the credit's maker,
+  where the other page's Author words lack the credit's maker or the year of death the ground counts,
+  without that page's words for its source,
+  beside `maker-unsure`,
+  `maker-line-unread` or `maker-not-lettered`,
+  and with anything else in it.
+  The page of the other file is a `file` row of the fetch table, and `test/plates.test.mjs` takes a record's own quote of such a row only where the record's note of this kind quotes the same page.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_FROM_OTHER_FILE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a name tied in two steps, through the plate's own book and a list of names.**
+  `name-tie-book-list`:
+  the leaf of a book letters a name that is no name of the card's bird today,
+  which two readings give alike and which the record quotes as read on the plate;
+  the plate's account in its own book is headed with that name and gives the bird an earlier name;
+  and the page Wikispecies has for the card's scientific name lists that earlier name,
+  letter for letter,
+  capitals aside;
+  the note has the lettered name,
+  the two readings,
+  the earlier name (`earlier`) and the words of the two texts,
+  the book's as a machine read them;
+  the credit's sentence gives both names,
+  says that the plate's own book gives the earlier name and that Wikispecies,
+  which volunteers write,
+  lists that name for the card's bird,
+  and that neither the plate nor its book has the card's scientific name.
+  The import refuses the note on a file of Wikimedia Commons,
+  where the two readings differ,
+  where the book's quoted words lack the lettered name or the earlier name,
+  where they hold the card's scientific name,
+  which is a tie that `name-tie-book` says,
+  where no words of that page of Wikispecies are quoted or those words lack the earlier name,
+  where they hold the lettered name,
+  which is a tie that `name-tie-list` says,
+  with words of any other page,
+  the page of another file of the same plate among them,
+  beside another note on how a name is tied or beside the name the plate prints,
+  and with a sentence typed into it.
+  The test of the fetch table holds each of the two texts to being a row, and takes a quote of Wikispecies by a note of this kind as it takes one by `name-tie-list`.
+  That the earlier name is the card's bird stays a judgement of the list quoted.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker's years that rest on a name.**
+  `maker-years-by-name`:
+  the print of a leaf of a book letters its maker in a short form,
+  in a line that two readings give alike but for a space;
+  the credit names a person in full,
+  and the year of death the ground counts is that of one person's page at Wikimedia Commons,
+  whose heading has the credit's name with the years and whose other names hold the lettered form;
+  the note has the two readings,
+  the lettered name,
+  what the line's word says that one did (`did`),
+  and that page's heading and other names,
+  each with its field;
+  the credit's sentence says whom the plate letters and as what,
+  that the years are those the page gives for the person the credit names,
+  that the page lists the lettered name as another name of that person,
+  and that no page of the plate's book says that the two are one person.
+  The note `maker-unsure` is not the kind: the line was read alike, and what is not known is whether the lettered one is the person of the page.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a ground that does not rest on the makers,
+  where the two readings differ in a letter,
+  where the heading lacks the credit's name or the year of death the ground counts,
+  where the other names lack the lettered name,
+  with words of two persons' pages or of the page of another file,
+  and beside another note on the maker's line.
+  More may be quoted of the person's page and of the plate's own book, and is not in the sentence.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_YEARS_BY_NAME` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a print that letters who put it on stone or engraved it, and nobody as having drawn it.**
+  `drawer-not-lettered`:
+  the print's line names who put it on stone or engraved it,
+  as two readings give it alike but for a space,
+  and no line of the print has a word for drawing or painting;
+  the credit names the lettered one,
+  whom the plate's ground counts;
+  the note has the two readings and what the line's word says that one did (`did`),
+  and may quote words of the plate's own page or record and of its own book;
+  the credit's sentence says that the plate letters that one and nobody as having drawn it,
+  and that who drew the picture is not said.
+  Where words quoted with the note say that the print was coloured,
+  the import writes `coloured` into the credit,
+  and the sentence,
+  in a second wording,
+  says that who coloured the print is not said either;
+  it says so only then.
+  It does not say that the lettered one drew the picture: that the authors of a book call that one their artist in the account of another plate is no word of this plate.
+  The import refuses the note where a reading or a quoted line of the print holds a word for drawing or painting,
+  where the two readings differ in a letter,
+  where the line's word says more than putting on stone or engraving,
+  where the credit names another than the lettered one,
+  with words of another page,
+  and beside the notes for a print that letters no maker or whose maker's line was not read.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_DRAWER_NOT_LETTERED` and its second wording `NOTE_DRAWER_NOT_LETTERED_COLOURED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a name that a category and inferred data tie.**
+  `name-tie-inferred`:
+  a file of Wikimedia Commons letters another name than its card's,
+  as two readings give it alike;
+  no sentence and no description of its own page gives the card's scientific name;
+  a category of the page holds that name,
+  and a row of the page's structured data names the card's bird and says of itself that it was inferred;
+  the note has the lettered name,
+  the two readings,
+  the category and the data's words,
+  each with its field,
+  and,
+  where the same data names another bird under the lettered name,
+  that bird (`another`);
+  the credit's sentence gives the lettered name,
+  says that the page files the print under the card's bird and that its structured data,
+  which says of itself that it was inferred,
+  says that it shows that bird,
+  and that no page that was read says in a sentence that the lettered name is the card's bird.
+  Where the note names another bird, the sentence, in a second wording, says that the same data also names that bird under the lettered name.
+  The note `name-tie-page` is not the kind for such a file: its sentence says that the page gives the plate the card's scientific name, and a row that a program inferred is less than that.
+  The import refuses the note on a leaf of a book,
+  where no category quoted holds the card's scientific name,
+  where the data's words do not name the card's bird or do not say that they were inferred,
+  where another field is quoted or the record quotes a description that gives the card's scientific name,
+  with words of another page,
+  and beside another note on how a name is tied.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_INFERRED` and its second wording `NOTE_NAME_TIE_INFERRED_ALSO` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for small initials on a print that two readings do not give alike.**
+  `initials-not-read`:
+  the print's line on its maker was read,
+  and somewhere else the print bears a few small initials that two readers did not read alike;
+  the note says where they stand,
+  in plain words (`where`),
+  and what each reader made of them,
+  in plain words and small letters,
+  and spells no letter of them;
+  it may quote what the plate's own page or the record of its book says of initials on the plates;
+  the credit's sentence says that the plate bears small initials there,
+  that two readings do not give them alike,
+  that they are not quoted and that whose they are is not known.
+  The note `maker-line-unread` is not the kind: its sentence says why the credit names the page's author, and the maker of such a plate is not in doubt.
+  The import refuses a reading that spells a letter,
+  two readings that say the same,
+  a place that is not a few plain words,
+  quoted words that do not speak of initials or are of another page,
+  a name in the note,
+  and the note beside `maker-unsure` or `maker-line-unread`.
+  A letter is spelled by a capital, by a point after it, by a figure or a bracket, and by standing alone as a word other than "a", in a reading and in the place alike.
+  Two letters written as one word, and the letter "a", cannot be told from a word by the import: those are for whoever writes the note.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_INITIALS_NOT_READ` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One kind of 15 December 2026 is for a name that one category of the page of another file of the same leaf ties** (such a tie may be shown where the credit says what it rests on:
+  answered on 15 December 2026).
+  `name-tie-other-file-category`:
+  the leaf of a book letters a name that is no name of the card,
+  as two readings give it alike,
+  and no words that the record quotes for the bird's name give one;
+  Wikimedia Commons has a page for a file that is a picture of this same leaf,
+  whose Source names the record's book and the leaf,
+  and one category of that page is the card's scientific name;
+  the note has the lettered name,
+  the two readings,
+  and that page's Source and category,
+  each with the page's address and its field;
+  the credit's sentence gives the lettered name,
+  says that one category of a page that volunteers write,
+  for a picture of the same leaf,
+  ties it,
+  and that nothing in print that was read gives the bird the card's name.
+  The kind for a category, `name-tie-category`, is for a file's own page and is not bent to this.
+  The import refuses the note on a file of Wikimedia Commons,
+  where the print or words the record quotes for the bird's name hold a name of the card,
+  where the Source's words do not name the record's book or name another leaf,
+  where no quoted category is the card's scientific name,
+  with another field or another page,
+  and beside another note on how a name is tied.
+  `check-fetched.py` holds the quoted category to the categories the fetched page of the other file is filed under and the quoted Source to a field of that page in which the words stand;
+  the page is a `file` row of the fetch table,
+  which `test/plates.test.mjs` takes where a note of this kind quotes it.
+  That the lettered bird is the card's bird stays the judgement of whoever filed that page, and the credit says that the tie is one category.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_FILE_CATEGORY` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **The kind for a maker's line of which nothing could be read has a second form** (answered on 14 December 2026), for a print with two small lines under its picture.
+  The line that names who drew the plate was read,
+  the record quotes it and the credit names that one;
+  the other line,
+  where such a print names who engraved it or put it on stone,
+  could not be read for certain.
+  The kind's first sentence says that the credit names the one its page gives,
+  which is not so of such a plate:
+  the note then says whose line it is (`craft`: `engraver` or `lithographer`) in the place of what a page says,
+  and quotes no page;
+  the import writes `craft` into the credit,
+  and the sentence,
+  in a second wording,
+  says that the print has small lettering where such a print names that one,
+  that the name in it could not be read for certain and is not given,
+  and that the credit names only the one who drew the plate.
+  The import refuses the form on a record that quotes no line of the print with a word for drawing or painting,
+  where the credit names another than the one that line letters,
+  with a `role` or quoted words,
+  with a name in a reading,
+  and on a ground that rests on who made the plate (`artist`, `died-by-1955`):
+  a maker whose name was not read cannot be counted there.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_UNREAD_BESIDE` in `plates.service.ts`).
+  No plate came in with the form itself.
+  **The kind for the card of a race has a second form** (answered on 14 December 2026), for a print that letters the species alone under an older name of the species.
+  The note then holds that name (`older`),
+  of two words,
+  beside the two readings,
+  and quotes the words of the page Wikispecies has for the species,
+  the first two words of the card's scientific name,
+  that list it as a whole name;
+  the import writes `older` into the credit beside the species' name of today,
+  and the sentence,
+  in a second wording,
+  says that the print letters the species alone under that older name,
+  that Wikispecies,
+  which volunteers write,
+  lists the name for the species,
+  and that nothing that was read says which race the painted bird is.
+  No page of the race is quoted and none is a row of the fetch table: no fetched page gives the race.
+  The import refuses the form on a card that is no race,
+  where the quoted words are of another page than the species' or do not hold the older name as a whole name,
+  where the older name is the species' own or holds the word of the card's race,
+  where the readings or the record's quote of the plate's lettering do not hold it,
+  and beside a note on how a name is tied.
+  For a record that carries the note in this form,
+  `test/plates.test.mjs` reads the species' two-word name where it asks for the card's scientific name and the species' page where it asks for the page of the card's bird,
+  and for every other record it asks what it asked before;
+  such a record keeps a line under `species` that says that the tie rests on Wikispecies.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RACE_NOT_TOLD_OLDER` in `plates.service.ts`).
+  No plate came in with the form itself.
+  **One more kind of 14 December 2026 is for a year that the page gives with the day and the hour of the file's own data.**
+  `year-with-file-time`:
+  the date field of the plate's page gives one year together with a day and an hour,
+  and that day and that hour are those of the data stored in the file,
+  which the page shows in its table of the file's embedded data;
+  only the year is the page's word for the plate,
+  and nothing else that was read gives the plate's year;
+  the note quotes both from the plate's own page:
+  the words of the date field,
+  as the record quotes them under `read.date`,
+  and the row of that table that gives when the data were made;
+  the credit's sentence says that the page gives the year with a day and an hour that are those of the data stored in the picture file,
+  and that the plate's own year was read nowhere else.
+  **A note quotes a row of the table of a file's embedded data by the field `embedded data`,
+  with the row's name under `row` and the row's value as its words**,
+  and `check-fetched.py` holds such a quote to the table of the fetched page,
+  by the row's name and its value.
+  The import takes the note only on a ground that does not rest on the year,
+  as it takes the note for a page's two years,
+  and refuses it beside another note on a year,
+  where the date field's words hold no day and hour beside the year or another year than the record's date,
+  where they are not the words the record quotes,
+  where the row is none that gives when the data were made,
+  where the day,
+  the month,
+  the hour or the minute of the two quotes differ,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_WITH_FILE_TIME` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **A file whose embedded data name an image editor, while its page says nothing of a change, may be shown with a credit that says so** (answered on 13 December 2026).
+  The rule for a file that was changed lets one in where its record quotes what its page says was changed.
+  A page can say nothing of a change while the data stored in the file, which the page shows in a table, name an image editor as the software used.
+  Such a file is shown only where a look for a sign of a change in the picture was made and written down by fresh eyes when the plate was made and found none,
+  and where its record stands on a ground that the import takes;
+  whether the look was made and what it found is read from the papers of the plate's making,
+  and is no part of a record or of a test.
+  `file-data-software`:
+  the note quotes,
+  each from the plate's own page,
+  the row of the table of the file's embedded data that names the software,
+  always,
+  rows that give a time and one keyword of the row of keywords,
+  which is a list on the page,
+  where the record quotes them,
+  and,
+  where it quotes that,
+  the comment of the file's one version in the file history;
+  the credit's sentence gives the quoted rows,
+  each by its name and its value in the page's own words,
+  and says that the page says nothing of a change to the picture.
+  **It says no more: not that the picture was changed, and not that it was not, not what the program was used for, not what a keyword says was done, and nothing of a look.**
+  The import refuses the note where no quoted row names software,
+  with a row of another name or a row twice,
+  with words of another field or of another page,
+  on a record that says that its page lists another version of the file or says what was changed,
+  which is the rule for a changed file and stands as it was,
+  twice in a record,
+  and with a sentence typed into it.
+  `check-fetched.py` holds such a record to the fetched page:
+  every quoted row is a row of the page's table,
+  the file history lists one version,
+  the page has no field "Other versions",
+  and the quoted comment stands in the file history's one entry.
+  **The kind is allowed and never asked for**: other plates of the pack are of files whose embedded data name a program, no test asks the note of them, and none of them has it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a name that a printed catalogue's list of names ties, against the page of the scan.**
+  `name-tie-catalogue`:
+  the print of a file of Wikimedia Commons letters a name that is no name of the card,
+  which two readings give alike and which the record quotes as read on the plate;
+  the file's own page does not give the card's scientific name and names another species for the print;
+  one printed catalogue,
+  in the text of its scan,
+  has a name the print letters or a name the file's own page gives the print in one list of names,
+  by its letters alone,
+  with a second name;
+  and the page Wikispecies has for the card's scientific name gives that second name,
+  letter for letter,
+  as the protonym,
+  the name the species was first described under;
+  the note has the lettered name,
+  the two readings,
+  the second name (`first`),
+  the other species that the page of the scan names (`other`),
+  the heading of the catalogue's list and the heading that follows it (`heading`, `next`),
+  and the words of the three places,
+  each quoted;
+  the credit's sentence says what the print letters,
+  what the catalogue and Wikispecies say,
+  what the page of the scan names,
+  that the catalogue is quoted as a machine read its scan,
+  that the last step rests on Wikispecies,
+  which volunteers write,
+  and that no present-day authority was asked.
+  It does not say that the print shows the card's bird for certain.
+  **Nobody settled such a print's name by hand against a list of today**, so every step is quoted from a fetched file that is a row of the fetch table, and none is inferred.
+  **The note is not the note for another bird**,
+  which says that a plate shows another bird than its card's:
+  that note stays the note of the one card the test names for it,
+  and the two never stand together.
+  The import refuses the note on a plate from a book,
+  with two readings that differ,
+  where the print letters a name of the card,
+  where the plate's own page gives the card's scientific name,
+  where no words of the catalogue hold a name of the print or of its page or none holds the second name,
+  where the words of Wikispecies do not hold the second name as the protonym or are of another species' page,
+  where no quoted field of the plate's own page holds the other species,
+  with a quote of a page that is none of the three,
+  beside another note on how a name is tied,
+  beside `another-bird`,
+  `printedName` or `nameOfAnother`,
+  and with a sentence typed into it.
+  `check-fetched.py` finds the catalogue's quoted words between the two headings in the text of its scan,
+  and holds the note to what the fetched page of the scan names:
+  its field "New Latin name" and a category of another species before a bracket,
+  where either is another name than the card's,
+  are quoted by the note.
+  `test/plates.test.mjs` holds every page such a note quotes to a `book` or a `species` row of the fetch table,
+  and the record to a line under `species` that says that the last step rests on Wikispecies.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a year that the page gives only as a span.**
+  `year-in-a-span`:
+  the date field of the plate's page dates the print only between two years,
+  the bracket of a collection for one,
+  and nothing that was read gives the one year;
+  the credit shows "before" a year,
+  which is the year that the page gives for the death of one it names as an artist;
+  the note quotes both from the plate's own page:
+  the words of the date field,
+  as the record quotes them under `read.date`,
+  and the words that give that year of death,
+  as the record quotes them under `read.died`,
+  and says whose year it is (`who`, a name of the credit's first line);
+  the credit's sentence says that the page dates the print only between the two years,
+  that the one year is not known,
+  and that the year in the credit is no year of the print but the year the page gives for that one's death.
+  It is neither the note that no year is known, which gives no year, nor the note for the date of a volume, an edition or a whole work, which a collection's bracket is not.
+  The import takes the note only on a ground that does not rest on the year,
+  and refuses it on a record whose date is not "before" one year,
+  where the quoted words of the date field do not hold two years or are not the words the record quotes,
+  where the other quoted words do not hold the year the credit shows,
+  where `read.died` has no entry for that one with that year and those words,
+  beside another note on a year,
+  and with a sentence typed into it.
+  **The kind is allowed and never asked for.**
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_IN_A_SPAN` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker whom the drawing's own signature names where the page names nobody.**
+  `maker-by-signature`:
+  the artist field of the plate's page names no one ("Unknown author"),
+  the drawing itself is signed,
+  and the page of one person at Wikimedia Commons,
+  a category's or a creator's,
+  is named after the one the credit names;
+  the note has the one word of the signature that both of two readings give,
+  which is a word of the credit's first line and which the record quotes as read on the drawing,
+  the two readings,
+  the words of the artist field,
+  and the words of the person's page for who that person was and for the year of death,
+  as the record quotes them under `read.died`;
+  the credit's sentence says that the page names no one who drew the sheet,
+  that the drawing is signed,
+  with the word,
+  and that the credit names the one of that name whose own page was read.
+  It is the reverse of the kind for a picture that bears no signature (`maker-not-lettered`).
+  The import refuses the note on a plate from a book,
+  with an artist field that names somebody,
+  with readings that do not both give the word,
+  with a word that the credit does not have,
+  where the person's page is not named after the one the credit names or is not quoted for that one's year of death,
+  beside `maker-unsure`,
+  `maker-line-unread` or `maker-not-lettered`,
+  and with a sentence typed into it.
+  `check-fetched.py` reads the fetched page of the person for the name the credit gives, and `test/plates.test.mjs` holds that page to a `person` row of the fetch table.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_SIGNATURE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a dedication by the holder beside the plate's own ground.**
+  `dedication-beside-ground`:
+  the page of the plate states that the institution the file comes from has dedicated it to the public domain (CC0),
+  and the plate stands on a ground of its own;
+  the note has the institution (`holder`) and the words of the plate's own page that state the dedication and name whose it is,
+  each with its field;
+  the credit's sentence says whose dedication the page states,
+  and that the plate does not stand on it but on its own ground,
+  which the credit gives.
+  The import refuses the note on a record whose ground is the dedication itself (`cc0`),
+  on a record that claims no ground,
+  on a record with a licence,
+  where the quoted words hold no dedication or do not name the holder,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DEDICATION_BESIDE_GROUND` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a licence whose other version the description names.**
+  `licence-version-described`:
+  the page of the plate states a licence in its licence box,
+  the review of the upload says that this licence was confirmed at the place the file came from,
+  and the description that came with the file names another version of the same licence;
+  the note has the licence the description names (`described`) and four passages of the plate's own page,
+  each with its field:
+  the words of the licence box,
+  the words of the review,
+  the words of the description that name the other version,
+  and the name the author field gives;
+  the credit's sentence says what the box states,
+  what the review says,
+  what the description names,
+  and that the credit gives the licence of the box and of the review.
+  It does not say which of the two the scan's maker meant.
+  The import refuses the note on a record without a licence,
+  where the box's licence is not the record's,
+  where the description's quoted words name no licence,
+  the box's version,
+  a licence of another name or one with NC or ND,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_LICENCE_VERSION_DESCRIBED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for small lines beside the maker's line that were each read with a letter in doubt.**
+  `maker-lines-in-doubt`:
+  the print letters who painted or drew it in a line that both of two readings give,
+  from which the credit names that one;
+  beside it the print letters others,
+  an engraver or a printer,
+  in small lines of which each was read with one letter of its name in doubt,
+  and no page names them;
+  the note has the print's words for who did what in those lines,
+  as each of the two readers gives them,
+  and no letter of a name,
+  and quotes what the plate's own page says of who made the work;
+  the credit's sentence says whose lines the print also letters,
+  that each was read with a letter in doubt,
+  and that the credit names nobody from them.
+  A line that both readings give alike is no line in doubt: the record then quotes it as read on the plate, and its note is `maker-lettered-not-named`, with that kind's rule for the ground.
+  The import refuses the note where a reading holds a name or a letter of one,
+  where the two readings do not give the same lines,
+  where the record quotes no line of the print for its maker or quotes a line with one of the note's words,
+  where the quoted words speak of an engraver or a printer,
+  beside `maker-unsure`,
+  `maker-line-unread`,
+  `maker-not-lettered` or `maker-by-signature`,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINES_IN_DOUBT` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a maker whom the page names where the print's own small lines were not read.**
+  `maker-by-page-lines-unread`:
+  the print of a file of Wikimedia Commons has two small lines under its picture,
+  where such a print names who drew it and who engraved it;
+  no letter of one was read,
+  and of the other only its word for who did what,
+  with letters of its name in doubt;
+  the plate's own page says in its own words who drew the plate;
+  the note has what each of two readers read of each of the two lines,
+  the print's word for who did what or nothing,
+  and no name,
+  the words of the plate's own page that name the one the credit names,
+  each with its field,
+  and words of the page that Wikimedia Commons has for that one,
+  a `person` row of the fetch table;
+  the credit's sentence says that neither line was read for certain,
+  whose one of them is,
+  and that the credit names the one whom the page names as having drawn the plate.
+  The import refuses the note on a plate from a book,
+  where a reading gives a name,
+  where the two readings differ or neither has a word,
+  where the record quotes a line of the print for its maker,
+  where the page's quoted words name nobody whom the credit names,
+  where the other page is not that one's,
+  beside another note on who made the picture,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_PAGE_LINES_UNREAD` in `plates.service.ts`).
+  No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  170 plates of that kind have had their scene taken away since (the American White Pelican's,
+  177 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -17729,7 +18832,28 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which had a painted scene,
   and one whose picture was cut by 14 December 2026,
   the Short-Tailed Woodstar's,
-  which had a painted scene;
+  which had a painted scene,
+  and one whose picture was made by 14 December 2026,
+  the Long-Wattled Umbrellabird's,
+  which had a painted scene,
+  and one whose picture was made by 14 December 2026,
+  the Cocoi Heron's,
+  which had no painted scene either,
+  and one whose picture was made by 14 December 2026,
+  the Greater Snow Goose's,
+  which had no painted scene either,
+  and one whose picture was cut on 12 December 2026,
+  the Oilbird's,
+  which had no painted scene either,
+  and one whose picture was cut by 14 December 2026,
+  the Little Ringed Plover's,
+  which had no painted scene either,
+  and one whose picture was cut by 14 December 2026,
+  the Great Argus's,
+  which had no painted scene either,
+  and one whose picture was cut by 14 December 2026,
+  the Greater Racket-Tailed Drongo's,
+  which had no painted scene either;
   six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
@@ -17744,7 +18868,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and that table names every plate that was edited.
-  So have twenty plates from books,
+  So have twenty-three plates from books,
   the Red-Breasted Merganser's,
   the Common Goldeneye's,
   the Tundra Swan's,
@@ -17763,7 +18887,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the New Zealand Fairy Tern's,
   the Forster's Tern's,
   the Western Screech-Owl's,
-  the Trumpeter Swan's and the Franklin's Gull's,
+  the Trumpeter Swan's,
+  the Franklin's Gull's,
+  the Titicaca Grebe's,
+  the American Golden-Plover's and the Correndera Pipit's,
   and a painted landscape and a block of painted water were taken away from two more,
   the Greater Roadrunner's and the Great Cormorant's.
   Whether a plate was among the 22 was written down for seven files of Wikimedia Commons alone,
@@ -17838,7 +18965,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
     A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
-    Nine licensed plates of the pack are edited,
+    Twelve licensed plates of the pack are edited,
     the White-Tipped Dove's (card 706),
     the Andean Cock-of-the-Rock's (card 603),
     the Blue-Grey Tanager's (card 612),
@@ -17846,7 +18973,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     the Plumbeous Redstart's (card 414),
     the Grassland Sparrow's (card 628),
     the Keel-Billed Toucan's (card 640),
-    the Eastern Whipbird's (card 285) and the Scarlet Ibis's (card 674).
+    the Eastern Whipbird's (card 285),
+    the Scarlet Ibis's (card 674),
+    the Cocoi Heron's (card 620),
+    the Great Argus's (card 458) and the Greater Racket-Tailed Drongo's (card 460).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).

@@ -60,6 +60,14 @@ holds no plate back, and the import then asks for a ground that rests on the pla
 script finds each quoted row in the table of the fetched page. And it reads the table the other
 way: a row of it that speaks of a copyright has to be a row the record quotes, unless the plate is
 held back, so that the import's rule cannot be passed by leaving such a row out of the record.
+A note can quote a row of that table too (a quote with the field "embedded data" and the row's
+name under "row": a year that the page gives with the day and the hour of the file's own data):
+this script finds the row in the table of the fetched page, by its name and its value, and not
+merely its words somewhere on the page. The row "Keywords" holds a list, and a note quotes one
+keyword of it: this script finds that keyword as one whole item of the row's list. A record with the note for a file whose embedded data name
+a program while its page says nothing of a change ("file-data-software") is held to that page: its
+file history lists one version, it has no field "Other versions", and the comment of the version
+that the note quotes (the field "file history") stands in the file history's one entry.
 
 A page can state a licence in the words of the one who holds the copyright: "I, the copyright holder
 of this work, hereby publish it under the following license". Whom such a licence asks to be named is
@@ -115,6 +123,23 @@ page have to stand on the fetched page outside its categories and outside its tw
 pages that use the file: a name that the page has only as a category it is filed under, or as the
 title of a page that shows the file, is no word of the page's own, whatever field the record
 types for it.
+
+A note on a name that a printed catalogue's list of names ties, against the page of the scan
+("name-tie-catalogue", answered on 14 December 2026), says that the catalogue has its names in one
+list: the text of the catalogue's scan is read for the note's two headings, the heading of the list
+and the heading that follows it, and every word the note quotes from the catalogue has to stand
+between the two. The note also says what the page of the scan names for the print, so that page is
+read for it: a field "New Latin name" of the fetched page that holds another name than the card's
+scientific name, and a category of it that begins with the scientific name of another species
+before a bracket ("Ardea minor (illustrations)"), each have to be quoted by the note; and a category
+that the note quotes is a category the fetched page is filed under, whole. A category that names
+another species without a bracket is not told from other categories, and is for whoever writes the
+record.
+
+A note on a maker whom the drawing's own signature names where the page names nobody
+("maker-by-signature", answered on 14 December 2026) quotes the page of one person, and says that it
+is the page of the one the credit names: the fetched page of that person is read for the name of the
+credit that has the signature's word, and a page that does not have it is named.
 
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
@@ -253,6 +278,17 @@ def info_fields(raw):
 COPYRIGHT_ROW = re.compile(r'copyright|\(c\)|©|rights reserved|usage terms', re.I)
 
 
+# The field by which a note quotes a row of that table, as the import has it (EMBEDDED_FIELD there).
+EMBEDDED_FIELD = 'embedded data'
+# The note for a file whose embedded data name a program while its page says nothing of a change, and the field by
+# which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
+FILE_DATA_SOFTWARE = 'file-data-software'
+HISTORY_FIELD = 'file history'
+# The row of that table that holds the keywords of the file's data, as the import has it (KEYWORD_ROWS there). Its
+# cell is a list, and a note quotes one keyword of it.
+KEYWORDS_ROW = 'Keywords'
+
+
 def embedded_rows(raw):
     """The rows of the table of the file's embedded data on a file page of Wikimedia Commons: (name, value), each with single spaces."""
     if raw[:2] == b'\x1f\x8b':
@@ -262,6 +298,22 @@ def embedded_rows(raw):
     rows = re.findall(r'(?is)<tr\b[^>]*>\s*<th\b[^>]*>(.*?)</th\s*>\s*<td\b[^>]*>(.*?)</td\s*>\s*</tr\s*>', table.group(1)) if table else []
     words = lambda cell: ' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', cell)).split())
     return [(words(name), words(value)) for name, value in rows]
+
+
+def keywords(raw):
+    """The keywords that the row "Keywords" of the table of the file's embedded data holds on a file page of Wikimedia
+    Commons: the items of the list in its cell, or the cell's words where it holds no list; each with single spaces."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    table = re.search(r'(?is)<table\b[^>]*\bid="mw(?:_|&#95;)metadata"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    rows = re.findall(r'(?is)<tr\b[^>]*>\s*<th\b[^>]*>(.*?)</th\s*>\s*<td\b[^>]*>(.*?)</td\s*>\s*</tr\s*>', table.group(1)) if table else []
+    words = lambda cell: ' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', cell)).split())
+    found = []
+    for name, value in rows:
+        if words(name) == KEYWORDS_ROW:
+            items = re.findall(r'(?is)<li\b[^>]*>(.*?)</li\s*>', value)
+            found += [words(item) for item in items] if items else [words(value)]
+    return [item for item in found if item]
 
 
 def image_size(raw):
@@ -297,6 +349,18 @@ def image_size(raw):
                 continue
             at += 2 + int.from_bytes(raw[at + 2:at + 4], 'big')
     return None
+
+
+# The note on a name that a printed catalogue's list of names ties, as the import has it (NAME_TIE_CATALOGUE), the
+# field of the page of the scan that names a species for the print, and a category that names a species before a
+# bracket.
+NAME_TIE_CATALOGUE = 'name-tie-catalogue'
+NEW_NAME_FIELD = 'New Latin name'
+SPECIES_CATEGORY = re.compile(r'([A-Z][a-z]+ [a-z]+) \(')
+
+
+# The note on a maker whom the drawing's own signature names where the page names nobody, as the import has it.
+MAKER_BY_SIGNATURE = 'maker-by-signature'
 
 
 def squash(words):
@@ -417,23 +481,114 @@ def main():
 
     # A note that says that only a category of the file's page ties the plate to the card's bird quotes the category,
     # and each quoted category is one the fetched page is filed under, whole: not words that stand somewhere on it.
+    # So is the category that a note on a name tied by a category and inferred data quotes ("name-tie-inferred",
+    # answered on 14 December 2026) beside the words of the page's structured data, which are looked up as every quote is.
     filed = 0
     for key, record in records.items():
         for note in record.get('notes') or []:
-            if not isinstance(note, dict) or note.get('kind') != 'name-tie-category':
+            if not isinstance(note, dict) or note.get('kind') not in ('name-tie-category', 'name-tie-inferred'):
                 continue
             path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
             if path is None:
                 continue    # the missing file is named above
             under = categories(path.read_bytes())
             for entry in note.get('quotes') or []:
-                if not isinstance(entry, dict):
+                if not isinstance(entry, dict) or (note['kind'] == 'name-tie-inferred' and entry.get('field') != 'category'):
                     continue
                 filed += 1
                 if entry.get('words') not in under:
-                    problems.append(f'{key} notes (name-tie-category): {entry.get("words")!r} is no category the fetched page is filed under '
+                    problems.append(f'{key} notes ({note["kind"]}): {entry.get("words")!r} is no category the fetched page is filed under '
                                     f'({"; ".join(under) or "it names none"}): the note says that a category ties the plate to the card\'s bird, '
                                     f'and quotes the category as the page names it ({record["fetched"]["page"]["address"]})')
+
+    # A note on a name that a printed catalogue's list of names ties ("name-tie-catalogue", answered on 14 December
+    # 2026). Its catalogue's words stand in one list: between the heading the note gives and the heading that follows
+    # it, in the text of the catalogue's scan. "next" is held to being that heading: where the list's heading is a
+    # number, a full stop and a name of two words, no other heading of that form with the same first word stands
+    # between the two (with a later heading typed as "next", names from under two headings would pass). And what the fetched page of the scan names for the print is quoted by
+    # the note: its field "New Latin name" and a category that names a species before a bracket, where either is
+    # another name than the card's scientific name; a category the note quotes is one the page is filed under.
+    lists = named_by_pages = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != NAME_TIE_CATALOGUE:
+                continue
+            entries = [entry for entry in note.get('quotes') or [] if isinstance(entry, dict)]
+            of_the_catalogue = [entry for entry in entries if 'archive.org/' in str(entry.get('in', ''))]
+            for address in sorted({entry['in'] for entry in of_the_catalogue}):
+                if address not in by_address:
+                    continue    # named below: no page of fetched.tsv
+                lists += 1
+                book = squash(page_words(by_address[address].read_bytes()))
+                heading, following = squash(str(note.get('heading', ''))), squash(str(note.get('next', '')))
+                wanted = [squash(str(entry.get('words', ''))) for entry in of_the_catalogue if entry['in'] == address]
+                starts = [at.start() for at in re.finditer(re.escape(heading), book)] if heading else []
+                between = [book[start:book.find(following, start + len(heading))] for start in starts
+                           if following and book.find(following, start + len(heading)) > 0]
+                if not starts:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): the text of the catalogue\'s scan does not have the heading '
+                                    f'{note.get("heading")!r} ({address})')
+                elif not between:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): the text of the catalogue\'s scan does not have the heading '
+                                    f'{note.get("next")!r} after the heading {note.get("heading")!r} ({address})')
+                elif not any(all(words in part for words in wanted) for part in between):
+                    part = max(between, key=lambda part: sum(words in part for words in wanted))
+                    stray = next(entry.get('words') for entry in of_the_catalogue if entry['in'] == address and squash(str(entry.get('words', ''))) not in part)
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): {stray!r} does not stand between the heading {note.get("heading")!r} '
+                                    f'and the heading {note.get("next")!r} in the text of the catalogue\'s scan: the note says that the '
+                                    f'catalogue has its names in one list of names, and every quoted word of it stands in that list ({address})')
+                numbered = re.match(r'\s*\d+\.\s*([^\W\d_]+)\s', str(note.get('heading', '')))
+                if numbered and between:
+                    form = re.compile(r'(\d+)\.(' + re.escape(numbered.group(1)) + r')([^\W\d_]+)\.')
+                    held = [part for part in between if all(words in part for words in wanted)] or between
+                    others = sorted({f'{other.group(1)}. {other.group(2)} {other.group(3)}.' for part in held for other in form.finditer(part[len(heading):])})
+                    if others:
+                        problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): between the heading {note.get("heading")!r} and the heading '
+                                        f'{note.get("next")!r} the text of the catalogue\'s scan has another heading of the list\'s numbered form, '
+                                        f'{", ".join(repr(other) for other in others)}: "next" is the heading that follows the list\'s own, so that every '
+                                        f'quoted word of the catalogue stands in one list of names ({address})')
+            path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
+            address = record['fetched']['page']['address']
+            if path is None or not address.startswith(COMMONS_FILE):
+                continue    # the missing file is named above
+            named_by_pages += 1
+            raw = path.read_bytes()
+            scientific = str(record.get('scientific', ''))
+            own = [(entry.get('field'), squash(str(entry.get('words', '')))) for entry in entries if 'in' not in entry]
+            under = categories(raw)
+            for field, value in info_fields(raw):
+                if field == NEW_NAME_FIELD and value and value != scientific and (field, squash(value)) not in own:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): the fetched page of the scan gives the print the {field} '
+                                    f'{value!r}, another name than the card\'s ({scientific}), and the note does not quote it: what the '
+                                    f'page of the scan names for the print is said in the note\'s sentence, and quoted with its field ({address})')
+            for category in under:
+                species = SPECIES_CATEGORY.match(category)
+                if species and species.group(1) != scientific and ('category', squash(category)) not in own:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): the fetched page of the scan is filed under {category!r}, a '
+                                    f'category of another species than the card\'s ({scientific}), and the note does not quote it: what '
+                                    f'the page of the scan names for the print is quoted with its field, "category" ({address})')
+            for entry in entries:
+                if entry.get('field') == 'category' and 'in' not in entry and entry.get('words') not in under:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): {entry.get("words")!r} is no category the fetched page is filed '
+                                    f'under ({"; ".join(under) or "it names none"}) ({address})')
+
+    # A note on a maker whom the drawing's own signature names where the page names nobody ("maker-by-signature",
+    # answered on 14 December 2026) quotes the page of one person at Wikimedia Commons as the page of the one the
+    # credit names: the fetched page has that name.
+    persons = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != MAKER_BY_SIGNATURE:
+                continue
+            word = str(note.get('name', '')).lower()
+            who = next((one.strip() for one in re.split(r', | and ', str(record.get('artist', ''))) if word and word in one.lower().split()), None)
+            for address in sorted({entry['in'] for entry in note.get('quotes') or [] if isinstance(entry, dict) and 'in' in entry}):
+                if address not in by_address or who is None:
+                    continue    # named below (no page of fetched.tsv), or by the import (no name of the credit)
+                persons += 1
+                if squash(who) not in squash(page_words(by_address[address].read_bytes())):
+                    problems.append(f'{key} notes ({MAKER_BY_SIGNATURE}): the fetched page of the person does not name {who}, whom the '
+                                    f'credit names: the note says that it is the page of the one whose name the signature has ({address})')
 
     # A note that says that one other page ties the name the file's own page gives ("name-tie-page-name", answered on
     # 14 December 2026) quotes categories too: a category of the file's own page and, where the tie goes by pages of
@@ -441,7 +596,9 @@ def main():
     # filed under, whole: the file's own page, or the page of a category, which lists its own categories at its foot.
     for key, record in records.items():
         for note in record.get('notes') or []:
-            if not isinstance(note, dict) or note.get('kind') != 'name-tie-page-name':
+            # (and the one category that a note on a name tied by the page of another file of the same leaf quotes from
+            # that page, "name-tie-other-file-category", answered on 15 December 2026)
+            if not isinstance(note, dict) or note.get('kind') not in ('name-tie-page-name', 'name-tie-other-file-category'):
                 continue
             for entry in note.get('quotes') or []:
                 if not isinstance(entry, dict) or entry.get('field') != 'category':
@@ -452,7 +609,11 @@ def main():
                     continue    # the missing file, or the page that is no row of the table, is named elsewhere
                 filed += 1
                 under = categories(path.read_bytes())
-                if entry.get('words') not in under:
+                if entry.get('words') not in under and note['kind'] == 'name-tie-other-file-category':
+                    problems.append(f'{key} notes (name-tie-other-file-category): {entry.get("words")!r} is no category the fetched page is filed '
+                                    f'under ({"; ".join(under) or "it names none"}): the note says that one category of the page of another file ties '
+                                    f'the plate to the card\'s bird, and quotes the category as that page names it ({address})')
+                elif entry.get('words') not in under:
                     problems.append(f'{key} notes (name-tie-page-name): {entry.get("words")!r} is no category the fetched page is filed under '
                                     f'({"; ".join(under) or "it names none"}): the note says that categories tie the name the file\'s page gives to '
                                     f'the card\'s bird, and quotes each category as its page names it ({address})')
@@ -512,6 +673,29 @@ def main():
                 elif not any(squash(str(entry.get('words', ''))) == squash(value) for value in values):
                     problems.append(f'{key} notes (name-tie-book-other-file): the field {entry["field"]!r} of the fetched page holds '
                                     f'{"; ".join(values)!r} and not {entry.get("words")!r}: the note quotes each field of the other file\'s page as it stands ({entry["in"]})')
+
+    # A note on a name that one category of the page of another file of the same leaf ties
+    # ("name-tie-other-file-category", answered on 15 December 2026) quotes that page's Source, which says what the
+    # file is a picture of: it is a row of the table of information on the fetched page, and the quoted words stand in
+    # that field's value. The page's category is held above, with the other quoted categories.
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-other-file-category':
+                continue
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict) or 'in' not in entry or entry.get('field') in (None, 'category'):
+                    continue
+                path = by_address.get(entry['in'])
+                if path is None:
+                    continue    # the missing file, or the page that is no row of the table, is named elsewhere
+                of_fields += 1
+                values = [value for name, value in info_fields(path.read_bytes()) if name == entry['field']]
+                if not values:
+                    problems.append(f'{key} notes (name-tie-other-file-category): the table of information on the fetched page has no field '
+                                    f'{entry["field"]!r}: the note quotes the field in which the page of the other file says what it is a picture of ({entry["in"]})')
+                elif not any(squash(str(entry.get('words', ''))) in squash(value) for value in values):
+                    problems.append(f'{key} notes (name-tie-other-file-category): the field {entry["field"]!r} of the fetched page holds '
+                                    f'{"; ".join(values)!r}, in which {entry.get("words")!r} does not stand: the note quotes words of that field as they stand ({entry["in"]})')
 
     # A note on a maker whom the print letters and the credit does not name ("maker-lettered-not-named", answered on
     # 14 December 2026) says that no fetched page names that one. The plate's own fetched page is read for the name:
@@ -576,7 +760,7 @@ def main():
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
-    histories = quoted_changes = embedded_quoted = copyright_rows = 0
+    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = unchanged_pages = 0
     held = decisions.get('held', {})
     for key, record in records.items():
         address = record['fetched']['page']['address']
@@ -631,6 +815,40 @@ def main():
                 if (squash(str(name)), squash(str(value))) not in on_the_page:
                     problems.append(f'{key} pageSays.embedded: the table of the file\'s embedded data on the fetched page has no row '
                                     f'{name!r} that says {value!r} ({address})')
+        # A row of the table that a note quotes (the field "embedded data", the row's name under "row") is a row of
+        # the table on the fetched page, by its name and its value. Of the row of keywords, whose cell is a list, a
+        # note quotes one keyword: it is one whole item of that list.
+        for note in record.get('notes') or []:
+            for entry in (note.get('quotes') or []) if isinstance(note, dict) else []:
+                if not isinstance(entry, dict) or entry.get('field') != EMBEDDED_FIELD or 'in' in entry:
+                    continue
+                note_rows += 1
+                if squash(str(entry.get('row', ''))) == squash(KEYWORDS_ROW):
+                    if squash(str(entry.get('words', ''))) not in {squash(item) for item in keywords(by_address[address].read_bytes())}:
+                        problems.append(f'{key} notes ({note.get("kind")}): the row {KEYWORDS_ROW!r} of the table of the file\'s embedded '
+                                        f'data on the fetched page has no keyword {entry.get("words")!r} ({address})')
+                elif (squash(str(entry.get('row', ''))), squash(str(entry.get('words', '')))) not in on_the_page:
+                    problems.append(f'{key} notes ({note.get("kind")}): the table of the file\'s embedded data on the fetched page has no row '
+                                    f'{entry.get("row")!r} that says {entry.get("words")!r} ({address})')
+        # A record with the note for a file whose embedded data name a program is of a page that says nothing of a
+        # change: one version in its file history, no field "Other versions". What the note quotes of the file
+        # history is the comment of that one version.
+        software = next((note for note in record.get('notes') or [] if isinstance(note, dict) and note.get('kind') == FILE_DATA_SOFTWARE), None)
+        if software is not None:
+            unchanged_pages += 1
+            raw = by_address[address].read_bytes()
+            if versions(raw) != 1:
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the file history of the fetched page lists {versions(raw)} version(s): the note '
+                                f'is for a file whose page lists one version and says nothing of a change ({address})')
+            if other_versions(raw) is not None:
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page has a field "Other versions": the note is for a file whose '
+                                f'page lists one version and says nothing of a change ({address})')
+            entries = history_entries(raw)
+            for entry in software.get('quotes') or []:
+                if isinstance(entry, dict) and entry.get('field') == HISTORY_FIELD and 'in' not in entry:
+                    if not (entries and squash(str(entry.get('words', ''))) and squash(str(entry.get('words', ''))) in squash(entries[0])):
+                        problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page does not say {entry.get("words")!r} in the file '
+                                        f'history\'s entry for the file\'s one version ({address})')
         # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
         # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
         # reads no page, so a row that the record leaves out would never be held to that.
@@ -697,8 +915,13 @@ def main():
           f'{embedded_quoted} rows of embedded data that records quote are rows of the tables on their pages; {copyright_rows} rows of those '
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
+          + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
+          + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
+          + (f' {persons} pages of persons that notes quote for a maker whom a signature names have the name the credit gives.' if persons else '')
+          + (f' {lists} lists of names of a printed catalogue hold, between their two headings, every word that a note quotes of them; '
+             f'{named_by_pages} pages of scans name no other species for their print than the notes that tie the print by such a list quote.' if lists or named_by_pages else '')
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')
           + (f' {unnamed} pages of plates that letter a maker whom the credit does not name do not name that maker.' if unnamed else '')
           + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else '')
