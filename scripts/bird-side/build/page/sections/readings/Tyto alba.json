@@ -1,0 +1,1003 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tyto alba",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "It hunts by night. Even in complete darkness it can find its prey: it goes by its sharp hearing and does not need to see.",
+   "key_sha256": "c9a6ea76a55d2cb90887708d73439f795274707e03f03567e732cab24dd3d04b",
+   "note": "'Nocturnal, relying on […]' and 'does not require […]' carry the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Diet_and_feeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Its ears are not set evenly on its head, which helps it tell where a sound comes from and how far off it is.",
+   "key_sha256": "98c388d0556b6ee08614ed0ad09d9fff10370fb845da9aedeaac181384ceec87",
+   "note": "'Ears placed asymmetrically' and 'improves detection of […]' match the line.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p5/s1",
+    "wp:Diet_and_feeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Like most owls, a barn owl flies silently. Its flight feathers carry tiny saw-teeth in front and a hair-like fringe behind, which help to cut down the noise.",
+   "key_sha256": "0875b8ac604e225f6219f3b35730c417fe585433de6fa266787e42ea2905fd8b",
+   "note": "'Flies silently; tiny […] … reducing … noise' is fairly restated.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: its feathers are even softer and more silky than other owls’, and its flight, if possible, more silent.",
+   "key_sha256": "02caf54243bdf7d5d0fb76a184cd9108bc945c82bd668671a1e2a6ff2f740682",
+   "note": "Fisher 1893, p. 138 says 'even softer and more silky than that of the other Owls, and its flight, if possible, is more silent'. The 'if possible' hedge is kept.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Barn owls live nearly all over the world. This page tells of the barn owl of North and South America: usually counted as one group of barn owls, by a few authorities as a species of its own.",
+   "key_sha256": "1b16513eef62e50844adcaaed93bdb3ea9735c973d7c0c78e063ec3347b4f1bc",
+   "note": "'Cosmopolitan in range', 'usually considered a […]', 'A few … separate them into […]' and 'native to North […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "look1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "It is a pale owl of middling size. Its wings are long, and its tail is short and rather square.",
+   "key_sha256": "72cca427b1018fa5b39f1df4e11c36781283931d1a2a93bb3e1c12bcf4f423a7",
+   "note": "'Medium-sized, pale […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Its pale face is shaped like a heart, with black eyes. On a flying bird it looks like a flat mask.",
+   "key_sha256": "117438b19956d392315a4690e58124a0d8e2ed258eeb4ba51f2190af72745a42",
+   "note": "'Pale face with […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "doubt",
+   "line": "Females are the larger. Among barn owls a large subspecies’ strong female weighs over 550 g; a male is typically lighter by about 10%.",
+   "key_sha256": "1613f820da158729048558a9383b63d18c7e8104c42a75a96f40aa80a6415e01",
+   "note": "The female is larger in a sentence framed by 'On average within […]'. The flat 'Females are the larger' drops that hedge. The 550 g and 'typically about 10% lighter' figures are kept correctly.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Open country is its home: farmland, for one, or grassland broken by some woodland. It usually lives below 2,000 metres.",
+   "key_sha256": "943f898a2ed27fa0c65fadd679b3b78bbef015e3d88810388954eb3e9125c180",
+   "note": "'Open country such […]' matches, and the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: it commonly goes to low meadows, prairies and marshes, where its favourite prey is plentiful.",
+   "key_sha256": "7c3ef626b166cd93efec711f48946fe8871dd9ca8220a3c372c564432e2cc427",
+   "note": "Fisher 1893, p. 133: 'commonly resorts to the low meadow, prairie, and marsh lands, where its favorite prey abounds.'",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Among its roosts are chimneys, hay sheds, unused buildings, cracks in cliffs and holes in trees.",
+   "key_sha256": "9c3dc329e0c26da65e71c5efd849e2a178877caaa9e2135a29dc9f2b16b7f93c",
+   "note": "The source lists 'holes in trees […]' as roosting sites. The line names the same sites in plainer words and drops only the size remark.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: it usually sleeps by day, upright in a dark nook, in the shadow of a bridge, or among thick leaves in a grove or reedy marsh.",
+   "key_sha256": "72e8746b3cec658b46340260787351ec43882413110243533d254512f027b0d4",
+   "note": "Fisher 1893 says 'usually sleeps during the day, sitting upright in a dark nook or crevice, in the shadow of a bridge or among the dense foliage of some grove or reedy marsh'. The line keeps 'usually' and names the source and year rightly.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "food1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Of what it eats in the United States, 95% is usually small mammals, such as rodents.",
+   "key_sha256": "a75cee6bce34c827ba5f9b692ac5010edf1567b9c178e4a0855446152e67e561",
+   "note": "The source says 'In the United […]'. The line keeps 'usually', the figure and the place.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Voles are what it eats most in North America; shrews are next.",
+   "key_sha256": "10c179a54c2d1cf62fe059d73a4c8c91c91b81e60ec2d53a7db137fbc7ac72d2",
+   "note": "The source says 'In North America […]', which the line matches.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "food2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: in California its favourite food is a kind of pouched gopher. In the East it lives largely on mice and rats.",
+   "key_sha256": "877ad8f7fbe7ab2e36353f1612ba0388edadc0cba8bff70e841acae9c8e8006a",
+   "note": "Fisher 1893 says 'In California the favorite food ... is a species of pouched gopher' and 'In the East its food consists largely of mice and rats'. The line keeps 'largely' and names the source and year rightly.",
+   "rests_on": [
+    "food8",
+    "food13"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "food3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "A barn owl hunts on the wing: it flies slowly to and fro over the ground and hovers above spots where prey may hide.",
+   "key_sha256": "bad2fd82834017dc9d18df44aa6cddd12b5c423b4463d07a1c6d3b64b3ff84aa",
+   "note": "The source says it 'hunts by flying […]'. 'To and fro' renders quartering, and the line keeps the hedge as 'may hide'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–9 eggs",
+   "key_sha256": "f3d55b770c94ff6b0b50d3ec4d3d7e3f2b92d692272ecfbabffb06352d2b6c49",
+   "note": "The source gives 'clutch size averages […])'. The figure 2–9 is the stated range and is named as the clutch.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Days on the eggs: about 30 days",
+   "key_sha256": "a6c2ee7329c388cead94e82e0773613715659e4ced2787c5a725d2a8657c7a93",
+   "note": "The source says 'The incubation period […]'. The line keeps the figure and the hedge 'about'.",
+   "rests_on": [
+    "wp:Breeding/p5/s7"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Barn owls nest in holes: the big nest of another bird, a crack in a cliff face, a hole in a tree, or some other structure.",
+   "key_sha256": "81694dc8104cfef4f31ecb61d4349d2cee12139f16d3d081c812c946b4cb2ace",
+   "note": "The source says 'Barn owls are […]'. The line follows this, with the same pairing of cavities and other birds' nests that the source makes.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "doubt",
+   "line": "An 1893 book: in the West it mostly uses holes in the sides of gullies; in the East it nests in buildings more often than elsewhere in the United States.",
+   "key_sha256": "0ddcf7e138056f095b08ae8bdd9c837c4570efa2ac6b166336038d100c2d4f01",
+   "note": "Fisher 1893 calls gully cavities 'the most usual nesting site in the West', which means the commonest site, not necessarily most nests. 'Mostly uses' can be read as more than that. The East clause matches 'more frequent than elsewhere in the United States'.",
+   "rests_on": [
+    "nest10",
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "It gathers nothing for a nest. But the sitting female pulls in the furry, dry matter of her pellets, and the chicks hatch onto a carpet of torn-up pellets.",
+   "key_sha256": "fe9e1bf5d2e993d21e65a5f48cf4ed822c4ac1c33c3e08d3e13a3155baca2964",
+   "note": "Matches \"No nesting material […]\" and \"surrounded by a […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Its eggs are white and chalky. The female lays one every second day, and she starts to sit once the first egg is there.",
+   "key_sha256": "759fe471f0995d5e89058397b1cb4294af0217b90cd5665f2bbbcb42a364c3b2",
+   "note": "Matches \"chalky white\", \"lays eggs on […]\".",
+   "rests_on": [
+    "wp:Breeding/p5/s4",
+    "wp:Breeding/p5/s5"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "So the hatching drags on, and several weeks may lie between the oldest chick and the youngest.",
+   "key_sha256": "a1d4b45c0a14ef465ce8981bf3cfb45dbd66663caa94f509155607800b44a031",
+   "note": "Matches \"hatching takes place […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s7"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Often it starts to stir a little before dusk. Now and then one is seen in daylight, on its way from one roost to another.",
+   "key_sha256": "22097539f6632ae0a8d6321efac9502bcbbb3f22c9d59b5cc7c13863ed5202f0",
+   "note": "\"often becomes active […]\" are kept, hedges included.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Barn owls are usually faithful to a single mate as long as both birds live.",
+   "key_sha256": "03d4098e9f970f0666186d8afaca5a0aae9bed0999cb1bea974c3887c6a4d5e6",
+   "note": "Keeps \"usually monogamous\" and \"one partner for […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book tells of a shrieking or screeching note, heard more often in spring, and of a nasal one that has been called a snore.",
+   "key_sha256": "7c90b27bf49f05827f692e106099b117b07f0c34bde76f09e6f27e0b044f3d8a",
+   "note": "Fisher, 1893, an old book, says \"shrieking or screeching note, which is heard more often in spring\" and \"a nasal one which has been termed a ‘snore.’\"",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An angry barn owl, disturbed at its roost, sways its lowered head from side to side. Otherwise it may stretch the head forward, droop its wings, hiss and snap its beak.",
+   "key_sha256": "643500a6bbaeac7f2c8418c80a6cb0a7ebfd90a4181a2f45422a45ba489e1a8a",
+   "note": "Follows \"lowers its head […]\"; the \"or\" is kept as \"Otherwise\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: outside the breeding season families of seven or ten are often found together, and colonies of fifty or more have been seen.",
+   "key_sha256": "772b2bacbff1b4b10c99ff7cc24c1f88c753b235e2663df1c695a5760e63f1d9",
+   "note": "Fisher 1893: \"Except in the breeding season … families of seven or ten individuals being often found together, and colonies of fifty or more have been observed\". The line leaves out the \"more or less gregarious\" clause but keeps the figures and \"often\".",
+   "rests_on": [
+    "nest18"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "which",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "The United States (its main part) and Mexico are filled whole, though the 1893 book speaks of their “warmer parts”. It names neither Alaska nor Hawaii, and they are not filled. Not drawn: the lands the book gives to “closely related geographical races”, and its limits and directions.",
+   "key_sha256": "76d5cde76efa7e8e7dc36f89b01ee698262f4544770eb5c79b6ebfd9f6f43cc7",
+   "note": "The map fills United States (main part) and Mexico for \"the warmer parts of the United States and Mexico\"; filling them whole for a named part is allowed by T5 and T11, and the line says so. T12 shows Alaska and Hawaii are unfilled, and the map lists the race lands and the limits and directions (\"as far north as\", \"south and westward\") as not drawn. South America is filled on Wikipedia's words, not the book's, so the line holds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "doubt",
+   "line": "North America and South America are its native lands.",
+   "key_sha256": "b976d5075d17957aba8300237f5e68a1efd3ff3408e32253e3f06cac6ef10b6b",
+   "note": "The ground says \"The American barn […]\". That is said of the American […], and the line gives it as the native lands of the page's bird, Tyto alba, as a whole; the grounds do not show that the two are the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "People have brought it to Hawaii: to the island of Kauai, to keep rodents down. It took hold there, but was found to feed on native birds as well.",
+   "key_sha256": "c6b97aa17a5d0bc0f9dfb7c5def073bca6cf958ebed5f87f7fdf452891a96b54",
+   "note": "The ground says it was 'successfully introduced into […]' and 'found to also […]'. 'Took hold' renders 'successfully', and 'to keep rodents down' gives the stated aim.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book found it in the warmer parts of the United States and Mexico: not numerous from southern Virginia south and west, yet the most abundant owl in California.",
+   "key_sha256": "b7bbd8bb3af018eaf34a3d47b47db2654426089c23f4fcc7b8d62e03409b356c",
+   "note": "The line matches Fisher 1893, p. 132: 'warmer parts of the United States and Mexico' and 'From southern Virginia south and westward… it is not numerous, although in California it is the most abundant Owl'. The kind of source and the year are right.",
+   "rests_on": [
+    "range2",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: in the northern part of its range it migrates more or less, and in the fall months its numbers grow noticeably towards the south.",
+   "key_sha256": "2c8b493682f76340be991c4f26e85efbbded1b818ad101db850bb299c50faf87",
+   "note": "Fisher 1893, p. 133 says it 'migrates more or less in the northern part of its range' and gives 'an appreciable increase in the number of individuals to the southward during the fall months'. The hedge 'more or less' is kept.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "con1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Barn owls are fairly common through most of their range. But numbers have fallen in many areas of the United States, most sharply in the Midwest.",
+   "key_sha256": "f6d7d206c0909307594519fee4f7768e801d7be7e55aa4bf79b5c71d96dd43df",
+   "note": "'Relatively common throughout […]' becomes 'fairly common'. 'Many areas in […]' is carried as said.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "In Wisconsin and in Iowa people consider it endangered locally.",
+   "key_sha256": "b19b1e708d05ee63ae7d6b9dfd2fc0079684362cf0b68828d8ac0243f07e03b9",
+   "note": "The ground says 'considered locally endangered […]'. The line adds nothing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "con2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Of the causes of the decline, loss of habitat may do the most harm. In much of North America, more intensive farming has often meant the loss of rough grassland, where it finds food best.",
+   "key_sha256": "660ff521cf5a7f070606f82a175460e3c1f2afbee00957ccc887d1795152f3eb",
+   "note": "The ground says 'habitat loss may […]', and the hedge is kept. 'Often meant that […]' is kept too.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Poisons brought severe local declines to some populations, and particularly to those of North America: DDT and its kind in the mid-1900s, rat poisons late in that century.",
+   "key_sha256": "c4ae2b0ffa1c9c611f77a9a3dca8cd88c35136bc10b62f30cbc69a177b1d3aae",
+   "note": "The ground has 'locally severe declines […]'. 'DDT and its kind' and 'rat poisons' are plainer words for the same things.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "con3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Nest boxes, set up below the eaves of a building or elsewhere, can be very successful: they raise the number of owls in a place.",
+   "key_sha256": "5a71dfb8faee3af446b011fb514dbe560d02314811c4b1d1d0695b990086056b",
+   "note": "The ground says nest boxes 'under […]'. The 'can' is kept for the claim as a whole.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "The oldest wild barn owl on record in America lived 11 and a half years.",
+   "key_sha256": "f4d7d0a747fdc72a6efb453793a9614def7ae8b1b01b71227542255058114506",
+   "note": "The ground says 'The American record […]'.",
+   "rests_on": [
+    "wp:Lifespan/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Studies have shown that one barn owl may eat a vole or more each night, or as much of other food: about 23% of its own weight.",
+   "key_sha256": "e57249dc1a7dacb769a5d013a85479422f7ff493202fa06f18a37fe0393b49b4",
+   "note": "The ground says 'may eat one […]'. The hedges 'may' and 'about' are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "For their weight, barn owls eat more rodents than, possibly, any other animal.",
+   "key_sha256": "365370032a7ec2cf69f798fbec22f57ec14b39ea1044b908c35fdf3437f47ea3",
+   "note": "The line matches \"Weight for weight […]\", and the hedge \"possibly\" is kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p5/s6"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: in the city of Washington a pair was breeding in one of the towers of the Smithsonian Institution.",
+   "key_sha256": "eb5c80c47bb47d1000535a8c4a7bd70696e15e292c4dd18127de07d24bd72691",
+   "note": "The grounds say \"in the city of Washington a pair breeds in one of the towers of the Smithsonian Institution\" (Fisher, 1893). The line keeps the right kind of source and year, and putting it in the past tense is fair.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "In North America it tends to nest in higher holes. The reason given: raccoons may prey on the nests.",
+   "key_sha256": "cd7721a9c693b55acab61a94e2774b83e0f50b6f6d9e009826e523d2a11366ba",
+   "note": "The grounds say \"nest holes tend […]\". The hedges \"tend\" and \"possible\" are kept as \"tends\" and \"may\".",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book calls it the Barn Owl and gives it the scientific name Strix pratincola.",
+   "key_sha256": "61c674ea2a98f3c5863da4e4ca2cdd14540c156b1d6cd8d40e66e74de53cdb01",
+   "note": "The grounds give \"BARN OWL. Strix pratincola.\" from Fisher, 1893, p. 132.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book: in many parts of the country, especially Florida, it was commonly called the Monkey-faced Owl. Sitting upright with half-closed eyes, it reminded many people of a monkey.",
+   "key_sha256": "263b9892153101031b7c395420b212e543fe2392d4dd2deb716d0f605de4bfed",
+   "note": "The grounds say \"a common appellation for the bird in many parts of the country, especially Florida\" and \"as it sits upright with half-closed eyes, has suggested to the minds of many a fanciful resemblance to a monkey\". The line is a faithful plain rewording.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "22001",
+   "verdict": "true",
+   "line": "In many places country people traditionally took barn owls for birds of evil omen. Common names such as ghost owl, death owl and demon owl show it.",
+   "key_sha256": "8db1fd151c55df1628aa03a3262c1c1e0681b0f667a824936676baeffade72ea",
+   "note": "The grounds say \"traditionally, rural populations […]\" and list the same three names.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "22001",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, an 1893 book’s word.",
+   "key_sha256": "454ee8a4efe08f1e262b1a46c003e45cdd397932034b4601bfbd3968a2c7bc2b",
+   "note": "\"rodents\" is the 1893 book's word (Fisher, p. 133), and the rat picture is held against it as a stand-in, which the line says.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "22001",
+   "verdict": "doubt",
+   "line": "The book names “closely related geographical races occur in the West Indies, Central and South America”, and the map does not draw it: the book gives these lands to closely related races, not to the bird of its own account.",
+   "key_sha256": "6e00db2a2710bf6c3b4b4eda362523ad41c484d8b183ff75662eae6093984c46",
+   "note": "The reason is right: the book gives these lands to \"closely related geographical races\", not to its own bird. But T13 shows South America is a filled area of the map, so \"the map does not draw it\" can be read as saying South America is unfilled, which is not so.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "22001",
+   "verdict": "true",
+   "line": "The book names “as far north as southern New England and New York”, and the map does not draw it: a limit of the range, where the book has the bird only “casually”.",
+   "key_sha256": "9b336a9fbc9d29de16a3b4e9ff2779d573257ad2eef949f8f52e0b813ade0764",
+   "note": "The book says \"found casually as far north as southern New England and New York\", which is a limit with a hedge, so it is not drawn. These places are no area of the set and lie inside the filled United States main part (T12).",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "22001",
+   "verdict": "true",
+   "line": "The book names “From southern Virginia south and westward, including the southern tier of States”, and the map does not draw it: a starting point, two directions and a row of states that is no area of the map’s set; all of it lies inside the filled main part of the United States.",
+   "key_sha256": "8c50fc5426919816a6dd920be93e73b05e0c69c265bf4ffdaa399e064dcdad1e",
+   "note": "The words \"From southern Virginia south and westward, including the southern tier of States\" are a starting point and directions, and they lie inside the United States main part, which is filled (T12). \"not numerous\" would be filled by T2 anyway, so nothing in the line is against a ruling.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "22001",
+   "verdict": "true",
+   "line": "The main part of the United States and Mexico are filled from a book of 1893, South America for a sentence of Wikipedia’s, on which the first line below rests. That sentence names North America too; there only the book’s two lands are filled. Hawaii is left plain: people brought the bird there.",
+   "key_sha256": "2987fe53015358514451d8ccb3e66a45f847a5056e28c7bb75babd4a35e88e84",
+   "note": "The map lists Lives: United States (main part), Mexico and South America. The first two rest on Fisher 1893's 'warmer parts of the United States and Mexico', and South America on 'native to North […]', the sentence under the first line below. Hawaii is left unfilled (T12) and the sentence says the bird 'has been introduced […]'. The note's claim that North America gets only the book's two lands matches the map, and by T1 the line is not at fault because the map could have been drawn otherwise.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "22001",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the warmer parts of the United States and Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebf41359a3ca9c755e936ab734815dd5901796b494cb22e29df1968b50ee5caa",
+   "note": "The 1893 book says the bird 'is found in the warmer parts of the United States', which names the land as a place of the bird. Under the page's rule and T4 the whole main part is filled, though the book means only its warmer parts. Alaska and Hawaii are kept apart (T12).",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "22001",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the warmer parts of the United States and Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dbde0c6f4d9d1d10f754daabbeef5cb98a11494265a07f996fb701e20948b2ce",
+   "note": "The book says the bird 'is found in the warmer parts of the United States and Mexico', so Mexico is named as a place where the bird lives. The whole land is filled although the book may mean only part of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "22001",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8c57ab4790000c3cd708dc205d6f49c1bc72b4c2af2a5dad48d50cade65f867f",
+   "note": "'The American barn […]' names South America as a native land without a hedge. Filling it under Lives agrees with T5 (only the land is named, so the whole land is filled).",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9c2fefa6fe6fd3742f589c2a8c44dada5e21ee9e27b235b8ce412988056370c6",
+   "note": "'relatively common throughout […]' states no other Red List category and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4df7e872da3d4615597a1e3879d90aeb521d555a9cfd088d8dfa32b483d4e81c",
+   "note": "'locally endangered in […]' is a status in two states, not an IUCN Red List status, so no other Red List status or newer year is stated.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Hunting by ear",
+   "key_sha256": "01d2ac1ba146ae645a3c81b06cdc608dbc287d622ee6421bfa38815f67ee0677",
+   "note": "The part's lead lines rest on 'relying on its […]' and 'does not require […]', which carry 'Hunting by ear'. The title claims nothing beyond them, though the part also covers silent flight and range.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Diet_and_feeding/p5/s2",
+    "wp:Diet_and_feeding/p5/s1",
+    "wp:Diet_and_feeding/p5/s2",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "habits3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "One wing",
+   "key_sha256": "d91375ebfc5815ee614e6592e4977509e462041c405dcf3d391841043b3647cc",
+   "note": "The figure rests on 'wing, 13 to 14 inches', a measure of the wing and not the wingspan. 33.0–35.6 cm converts that span correctly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "e68b7bdf1a1ec75a3226085ba7f09d0a0197062c698cf7b99af2d720a14a496a",
+   "note": "'extent, about 45 inches' is the spread of the wings, so 'Wings spread' fits it. The hedge 'about' is kept in the figure, and 114.3 cm converts it correctly.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "One wing",
+   "key_sha256": "1834c8fbb08b41a926a5cff10b08071c99d771651f58d3dfb4c52d2ec00d0fab",
+   "note": "The row rests on 'wing, 13 to 14 inches', the wing measure and not the spread, so 'One wing' is the right name for it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "ef4f82d3a458d736f0609d177befadc92f2c357f915be3ff8f5cd2190b210214",
+   "note": "The book's \"extent, about 45 inches\" is the spread of the wings, so \"Wings spread\" fits the figure \"about 114.3 cm\".",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "74ae3a852195891f6200d0f4af0a600bea179dba09a1c80fb41cb3d95e1be131",
+   "note": "Everything under the title is size or appearance: the wing and extent figures, \"medium-sized, pale […]\", the heart-shaped face and the weights of the sexes. The title claims nothing beyond these.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "About five on average.",
+   "key_sha256": "2e07d6cb33a586b22d04e693459925ddbd39c5b39639a23f9b4cd1d126819e87",
+   "note": "The source says \"the clutch size […])\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book says:",
+   "key_sha256": "f7ae41de5306addc0ce06b8290477ade642003728fe00c9e297a00232cc8f3a4",
+   "note": "The ground is Fisher's 1893 book, p. 138, which gives \"usually from four to seven\", so \"An 1893 book says:\" names the right kind of source and year.",
+   "rests_on": [
+    "nest15"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "An 1893 book says:",
+   "key_sha256": "166ec0845e43d983eb9e0901c53ade861541c8a40c26ee1e8b9b93eb510d34cd",
+   "note": "Fisher's 1893 book, p. 138, says \"The period of incubation is from three to three and one-half weeks\", which matches the kind of source and year the label names.",
+   "rests_on": [
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "22001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9bee80f877f8d16333a2ca60c0011d6dc85bb2a7b17ff637bfb501ba2359cafa",
+   "note": "The lines under the title cover activity times, pairing, calls (\"shrieking or screeching note\", \"snore\"), the threat display and gregariousness. All of this is behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Breeding/p2/s2",
+    "voice2",
+    "wp:Predators_and_parasites/p2/s1",
+    "nest18"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "22002",
+   "verdict": "true",
+   "line": "Within a population the female is, on average, the larger. Among barn owls a large subspecies’ strong female weighs over 550 g; a male is typically lighter by about 10%.",
+   "key_sha256": "30eadb7ab3300e3513ba6c19f516c7a052c3094efcae5c0584b167da0c7bec05",
+   "note": "The grounds say that within any one population the female is 'also larger', on average. They say 'a strong female […]' and 'males are typically […]'. The line keeps each figure and hedge.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "22002",
+   "verdict": "true",
+   "line": "An 1893 book: in the West its most usual nesting place is a hole in the side of a gully; in the East it nests in buildings more often than elsewhere in the United States.",
+   "key_sha256": "41c2ea6939a629cef68bc12b765dbb3558596fa3065773db716f45d59e99d849",
+   "note": "'The most usual nesting site in the West is in cavities in the sides of gullies' and 'In the East the habit of nesting in buildings is more frequent than elsewhere in the United States' match the line. The grounds cite Fisher, 1893.",
+   "rests_on": [
+    "nest10",
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "22002",
+   "verdict": "true",
+   "line": "The American barn owl has North America and South America as its native lands.",
+   "key_sha256": "b9b59bde1990062316f6b8b61e7c6a174c1171c84f7e65eb0dda349406178edb",
+   "note": "'The American barn […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "22002",
+   "verdict": "true",
+   "line": "The book names “closely related geographical races occur in the West Indies, Central and South America”, and the map does not draw it: the book gives these lands to closely related races, not to the bird of its own account, so these words fill nothing; South America is filled for a sentence of Wikipedia’s instead.",
+   "key_sha256": "6c17ff752d368a8544aff41f4e521d43d8e0cf5279a4db7b39fff25c4ed396e8",
+   "note": "The book gives the West Indies, Central and South America to 'closely related geographical races', not to the bird of its own paper. The map lists these words as not drawn. South America is filled under Lives for the Wikipedia sentence 'native to North […]'. No ruling (T7, T9) is gone against.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "22002",
+   "verdict": "true",
+   "line": "The main part of the United States and Mexico are filled from a book of 1893, South America for a sentence of Wikipedia’s, on which the first line below rests. That sentence names North America too; there only the book’s two lands are filled. Hawaii is left plain: people brought the bird there.",
+   "key_sha256": "5b62f3a13b77a7d63d56b665c9cc4b97906b864516d3ce379c91119150240f93",
+   "note": "The map shows Lives: United States (main part), Mexico, South America. The book's 'warmer parts of the United States and Mexico' may be filled whole for a named part (T4, T5, T11), and T12 keeps Hawaii apart from the main part. Wikipedia's 'native to North […] ... introduced to Hawaii' carries the rest: North America is filled only through the book's two lands, and Hawaii is left plain.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tyto alba",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "22002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "24d5ab2a6e4efa5f2f3ec0e49fa99bb8b91f74fd46718b330d398ffcc0c8caa7",
+   "note": "What stands under the title covers size and look: the wing ('13 to 14 inches'), the extent ('about 45 inches'), the shape and colour ('medium-sized, pale-coloured', heart-shaped face) and the sizes of the sexes. 'Size and look' claims nothing more.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  }
+ ]
+}

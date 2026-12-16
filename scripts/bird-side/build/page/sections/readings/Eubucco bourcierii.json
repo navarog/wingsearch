@@ -1,0 +1,824 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male of this bird has a red head.",
+   "key_sha256": "9dc749e1db5395afc576d153301964274d37ff2bffd9abc002c0414830280133",
+   "note": "The ground says \"Males have a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under it his breast is orange to yellow, and his belly is white.",
+   "key_sha256": "1008ce317926d299a6e7080fb650d4af181765c985e59bddc76ec9ecdff7de5c",
+   "note": "The ground says \"an orange to […]\" of males.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between his head and his olive-green back runs a collar of white.",
+   "key_sha256": "d5f2b82e5316c856107db7ebc9203830ec9871149b52da1be389200224660a34",
+   "note": "\"A white collar […]\" follows directly on the sentence about males, so \"his\" is carried.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From one subspecies to the next there is more or less red on throat and chest, and a wider or narrower orange-yellow band across the breast.",
+   "key_sha256": "4da332e26b6f889d24d7022e9095611c741e438af1f3ff1a596b03faeab82aa1",
+   "note": "The ground says \"The amount of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s crown and the back of her neck are dull orange to green, depending on the subspecies.",
+   "key_sha256": "33ed139b4e3b1492dfeea0b79853e523a08e086868d00f34bee565033b42df15",
+   "note": "The ground says the female's \"crown […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In several subspecies she has a black forehead.",
+   "key_sha256": "f318f047045ada502cad810bce7b1b78487c0f2c43a8cf566ff47af473f6e05f",
+   "note": "\"Several have a […]\" follows the sentence about the female's subspecies, so it reads as several subspecies' females.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, all subspecies but one: 30–41 g",
+   "key_sha256": "ef7933bb9db74c72e12e451e3e4477380c32ad4067a12daba2b3e7d6d9a41cd6",
+   "note": "The ground says \"Male ... subspecies except E […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Without the subspecies occidentalis, a female is 31 to 38 g on the scales.",
+   "key_sha256": "1cea9e7e26519d38af8f877a08140068c2feaab3ea054f1792506ba818f03968",
+   "note": "The ground says \"Females except occidentalis […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies occidentalis a male is 37.8 to 45.1 g, a female 37.8 to 43.7 g.",
+   "key_sha256": "f6e4da469f1c761d8c790c47054f52f4a236b088621c59eb600a224a7c20c99d",
+   "note": "The ground says \"Male occidentalis weigh […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female’s back is green. Her throat is greyish yellow, and under the throat runs a band that is yellow to orange.",
+   "key_sha256": "45e549ef2fc85a6b676b19ff4b76e86da9c80e95e418932e9ebb5ec9c48ed415",
+   "note": "The colours match \"Its back is […]\". But the line drops the source's hedge \"As in the […]\" and states the description as fixed.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Olive-yellow covers the lower part of her breast, and her belly is white. As with the males, there are some differences between the subspecies.",
+   "key_sha256": "a339aace0a23aefb3da5070e2196b3fe84b901eb2171c5777a819bcb072fd332",
+   "note": "Matches \"Its lower breast […]\" and \"As in the […]\"; 'her' fits 'as in the male'.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in evergreen primary forest in the mountains, both inside it and along its edges.",
+   "key_sha256": "62f226bcb1c6b146d5d13467863c725721ce7d3accc7f13abf33a22375ce4462",
+   "note": "\"inhabits the interior […]\"; leaving out the secondary forest is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also uses the secondary forest next to it.",
+   "key_sha256": "5d3a0b7b778030943fa47674c7f4bd90d4c96ed0da65adf6fe4d32a3c609ab52",
+   "note": "\"and also adjacent […]\" carries 'the secondary forest next to it'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it lives: 400–2,400 m",
+   "key_sha256": "809df294cbbb570c8949be5cd874e6e984be8affaf5dbfb5f2c9b3c4b55e8087",
+   "note": "\"overall elevational range […]\": the number, unit and span match. The page leaves out the source's \"large geographic variations\", but the figure given is the overall range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it eats has not been studied closely.",
+   "key_sha256": "1ea4556cb285aff16d69df16a5f6d85ed281cfd23fe8ca7b620dc59e76d8e1c9",
+   "note": "\"diet has not […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So far it is known to eat arthropods, among them caterpillars and grown insects, and berries and other fruit.",
+   "key_sha256": "2c7b6854d1611174e4a128ed5e98fc16d1cb11be0ef30302cd869a83d51fb4f2",
+   "note": "\"known to include […]\"; leaving out bananas at feeders is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hole that it digs in a tree, as other New World barbets do.",
+   "key_sha256": "a134b0462581d52f0ff3bbce2d1deb746a4f8400f536d6303cd3307abe3d31dd",
+   "note": "\"Like other New […]\"; leaving out \"sometimes in fence posts\" is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night the female sits on the eggs. By day the male and the female both do.",
+   "key_sha256": "0777a68e79172c276cef617b77b9fd5334f4402f688bd835ecf9acad2926bf9a",
+   "note": "\"the female incubates […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Little has been written about the timing of its breeding.",
+   "key_sha256": "7f028b606851b069a007536d32c2dc0441a31e742e81c76462b808b89a704840",
+   "note": "\"Little has been […] ... breeding phenology\"; 'timing of its breeding' is a plain rendering of phenology.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People describe its song as a ringing trill, somewhat like a toad’s.",
+   "key_sha256": "7dbaad2e5582310b26bf987b5a406c0cf3674f8a931324bc3615ca18bf483f15",
+   "note": "\"has been described […]'\"; 'ringing' renders 'resonant', and the hedge 'somewhat' is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grunts and snarls: that is how some of its calls have been put into words.",
+   "key_sha256": "d93c340ea87c00c1adcfbec53acd380307a14878195000c73f4bc9148562f549",
+   "note": "The grounds say \"Some calls have […]'\", and the line keeps the \"some\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each of the six lands is filled whole for its name alone: the sentence does not say where in a land the bird lives. With Ecuador the map fills the Galapagos Islands too, which the sentence does not name.",
+   "key_sha256": "40f2bf79ad97512018c6182b07669139dbc2f67cd7e57ff85126c5b9f6194168",
+   "note": "The legend shows six lands filled for the sentence's names alone, which the line states rightly. But no ground says that Ecuador's fill takes in the Galapagos; only the picture's edge at 92° W hints at it, so that part of the line is not clearly carried.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Peru, Ecuador, Colombia and Venezuela, and also in Panama and Costa Rica.",
+   "key_sha256": "41e9f3d89e0140244eca353325f6c82377cbcb7f623b40ab46242cc1c492af3a",
+   "note": "All six lands are named in \"It is found […]\". Leaving out Guyana is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are believed to be going down.",
+   "key_sha256": "662d40b3715f871e86f2ae07965a5a5cb91998a166ca91ed59a530e4d0784935",
+   "note": "The grounds say \"the overall population […]\", and the line keeps \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fall is not held to be fast enough to worry about.",
+   "key_sha256": "e7b669294edf858eb4bf66e1dd3bfbf52c4a3655322413930b4f1b630703f604",
+   "note": "The grounds say \"the rate of […]\"; \"not held to be fast enough to worry about\" says the same in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At feeders it takes bananas.",
+   "key_sha256": "4a0940977c94ed9d7c7bed39f9ed7a79b170d43c0e6b432fada0ab1745de56bf",
+   "note": "The grounds say its diet includes fruit such as \"(at feeders) bananas\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes the hole it digs is in a fence post, not in a tree.",
+   "key_sha256": "0ddd967ca29ceb3b576fce6ef799b91c6ce93f1113a07747c9a0c725c3b371d1",
+   "note": "The grounds say \"they excavate cavities […]\", and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song has also been called ventriloquial: a sound that seems to come from somewhere else.",
+   "key_sha256": "01fa70eba1966380f247140e7b7873a23a186e54d6a27da486bae64d4cf17720",
+   "note": "The song has been […]\". The line only adds a plain gloss of the word \"ventriloquial\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the New World barbets, a family of birds that science calls Capitonidae.",
+   "key_sha256": "142ae3ca03889503608783ea62cd2fc50a4b35784fa3145005fe7a0e0ec4aeb1",
+   "note": "The grounds say it is \"a species […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its own scientific name is Eubucco bourcierii.",
+   "key_sha256": "8ee7af309d1f4d1a979cc1b295daab9dbcde24e29bc066ceb50072bf7d5208d1",
+   "note": "The grounds give the name: \"The red-headed […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Science splits it into six subspecies.",
+   "key_sha256": "f6b2a50ae103cbbb6ece6fa73f94fec12584e13359f4551b0cb7af7857e88f1f",
+   "note": "The grounds say \"The red-headed […]:\", and the list under Taxonomy names six.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-headed barbet”, the revision of 12 October 2026: no sentence, list, caption or box gives one. Wikidata, item Q490209, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "5e40d7f644821f9a07b51c583e239e9e72034a98f1b83b5445945678fac57aff",
+   "note": "No sentence, list, caption or box of the article gives a wingspan. Wikidata has no P2050 statement; it gives only status, litter size, incubation, mass and a range map."
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s one figure lies inside the span that Wikipedia gives for males.",
+   "key_sha256": "65fb9364bb5200902a96cadb5e1b41de76f880982b4a4efa19f18e4618c60910",
+   "note": "Wikidata's 37 g (adult weight) falls within the 30 to 41 g that Wikipedia gives for males except E. b. occidentalis. The line claims only that the number lies inside the span.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. The six lands of the line below are filled whole, though the bird’s home is forest in the mountains. The same sentence names Guyana too; that land is left plain.",
+   "key_sha256": "11914b82ee6be15bbd9af42d42b2676ff4cd8b366533dd2524de41d8651c9d02",
+   "note": "The map lists Lives: Costa Rica, Panama, Venezuela, Colombia, Ecuador, Peru, all from \"It is found […]...\". Guyana is named there but is not filled. \"Forest in the mountains\" is a plain wording of \"evergreen mountain […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5071a0c70766a63079a5edc2177f04d9ff97b87230e9926647cdc0795361998e",
+   "note": "\"It is found […]...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ad895de7777e29afb651357796646ade8fb92c3942c8f02b7daf0c5ceeef379d",
+   "note": "\"It is found in ... Panama ...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f18ee58ccf0541d33387c7223d947b13cf2eeede401ea516d7abd6d9ad5550f",
+   "note": "\"It is found in ... Venezuela ...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9c021b9b727e6ad933b437708fad33d0772ebe6002ffd8bef5500279f805ed9",
+   "note": "\"It is found in ... Colombia ...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bf7ab8707a9a7c48fe78c08c87900d88a68345f673fe06fa438b8c360dd58c24",
+   "note": "\"It is found in ... Ecuador ...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6b28f08924c34107e137f71327302f4e65610228429688f39c3fc5fedd65d13e",
+   "note": "\"It is found in ... Peru.\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "25707619b14e59dce5c055a58480a4dfe6e8b192ef72401015d53287eeb254bd",
+   "note": "The sentence reads \"The IUCN has […].\" It names no other Red List status and gives no year, so no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s red head",
+   "key_sha256": "2f31ff1d44c057d525d5c72640444d4492cde1f1cb60e312149d744be5298c33",
+   "note": "\"Males have a […]\" carries the title. It names only the male's red head and claims nothing more of the lines under it.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one left out is called occidentalis.",
+   "key_sha256": "42cd52c21ec2dab634d83e1a8b6a65ac6edc73b70a65cd9d3e35fedc5a495a50",
+   "note": "\"Male red-headed […]\": the subspecies left out is occidentalis.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, for an adult:",
+   "key_sha256": "35e103d8efc657c6a28bdd03c4f0d16d74f91a586f674e9e7dc87046ca9b6059",
+   "note": "Wikidata gives \"mass: 37 gram\" with the role \"adult weight\", so \"for an adult\" is what it says.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, without occidentalis",
+   "key_sha256": "30d81bc1b7c0ce3d2ecd4f4bb3892b60d8fe4c26763a88fa1665e8aef6b0a5cd",
+   "note": "\"Male red-headed […]\" matches the row name \"Males, without occidentalis\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult, on Wikidata",
+   "key_sha256": "0a329d97fbc75630d5e350867ab2ba04d7aaeb35c4be9955581f37250cd92918",
+   "note": "Wikidata's \"mass: 37 gram\" is marked \"adult weight\", which matches \"An adult, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4ece2b08bb6c5942218ce579ffdb4056746372af7bbadf04299f5ed9e3413f3e",
+   "note": "The part holds weights (size) and plumage (\"Its back is […]...\"), which is what \"Size and look\" names.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the whole species. From region to region the heights differ a lot.",
+   "key_sha256": "6fd68b9a1c3f11a142547d7fda4512136a1baa409c41ae0dd913c74a7ef7364b",
+   "note": "\"The species' overall […]\" carries both \"over the whole species\" and \"differ a lot\" from region to region.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "45260b27d2b1425088f5283dd12d3d802ecc9cba3e170aab70591d360d185e95",
+   "note": "\"The clutch size […]\" matches the name \"Eggs in a clutch\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The trill written out, in Wikipedia’s words",
+   "key_sha256": "345308ad15eebc92f737fd2f82015277406750b29a267adcf345815a557babaf",
+   "note": "The block shows \"krrrrrrrrrrr\", which stands in Wikipedia's sentence as the written form of the song described as a \"somewhat toad-like […]\". Calling it the trill written out, in Wikipedia's words, claims no more than that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "5110b1f9ab8d2e34a618e75d89a693b02995f515561f51804ac0065a9fee753a",
+   "note": "The title stands over the song (\"a resonant, ventriloquial […]\") and some calls (\"grunts and snarls\"). Both are its voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A female’s back is green. Her throat is greyish yellow, and under the throat runs a band that is yellow to orange. Olive-yellow covers the lower part of her breast, and her belly is white.",
+   "key_sha256": "4ba54b2deb5140d2559c09a5bd1268bf88dd0bc2cff3a602ea0ea0568924489d",
+   "note": "Matches 'Its back is […]' and 'Its lower breast […]', which are said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "As with the males, these colours differ somewhat from one subspecies to the next.",
+   "key_sha256": "aed120a9c51d545246b1296aaa97199a41c55bb12ee6d06425375f23fe20c784",
+   "note": "Restates 'As in the […]'; 'somewhat' keeps the hedge 'some'.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each of the six lands is filled whole for its name alone: the sentence does not say where in a land the bird lives.",
+   "key_sha256": "897230f3d582e06b950978dbe900b62cd08e85906841969ac89d936cc11ea4b1",
+   "note": "The six lands the map fills each stand as a bare name in 'It is found […], … Ecuador and Peru', with no part of a land given. The sentence also names Guyana, which the map does not fill, but the line speaks only of the six it does.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6491f3b55e7724c7a83992d939769ab3ef6ef4609f289fc3d3ca9c30cd313918",
+   "note": "The title stands over the weight figures ('range in weight […]', 'mass: 37 gram') and the female's plumage sentences, so 'size' (as weight) and 'look' both fit and claim nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "b1eb67bfbb4fad35664d74094f06ea3bf7a9a1bf5338ff832c11d22b63404eac",
+   "note": "The title \"Its voice\" stands over the song (\"a resonant, ventriloquial […]\") and the calls (\"grunts and snarls\"), both of which are the bird's voice; it claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Some of its calls are gruff, growling sounds, as people have described them.",
+   "key_sha256": "59cd81d0249354a0161e3ba00164c1844dec1304aebf4692b18f0daeb36261e5",
+   "note": "The grounds say \"Some calls have […]'\". The line keeps \"some\" and \"described\", and \"gruff, growling sounds\" is a plainer wording of grunts and snarls.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "9f04135efd0692c97e71cfd7d38e443994e97828ac69755f453baf557c98035e",
+   "note": "The title \"Its voice\" stands over a line on the song (\"a resonant, ventriloquial […]\") and a line on the calls (\"grunts and snarls\"). Both are its voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eubucco bourcierii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "14012",
+   "verdict": "doubt",
+   "line": "It digs its nest hole in a tree, or sometimes in a fence post, as other New World barbets do.",
+   "key_sha256": "edaa0848f4f51fce8104107c532b4ea742272477953a8c1a4115230275711845",
+   "note": "The grounds say 'they excavate cavities […], but never say the cavities are nests. The line's 'nest hole' adds a purpose the given words do not state, though it is likely.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  }
+ ]
+}

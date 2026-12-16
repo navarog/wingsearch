@@ -1,0 +1,671 @@
+{
+ "bird": "Ixobrychus sinensis",
+ "slug": "yellow-bittern",
+ "name": "Yellow Bittern",
+ "sources": {
+  "wikipedia": "Yellow_bittern",
+  "wikidata": "Q888536"
+ },
+ "why": [
+  "The lead is the small bittern on the reeds: Wikipedia’s article opens with how small it is, and the best lines of the 1880 book tell how it perches on tall reeds. The book has no figure of the bird, so the page opens with its lead, and the length stands on a ruler under “Size and look”.",
+  "The book is about the birds of Ceylon and gives most of what the page says of habits, food and nests; the article gives the length, the colours, the eggs and the breeding range. The map is drawn from the book alone: the article names lands only as the ends of the breeding range, and those stay plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A small bittern on tall reeds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a small bittern. An 1880 book on the birds of Ceylon calls it the smallest of its family in India and Ceylon.",
+      "on": [
+       "wp:lead/p1/s1",
+       "habitat6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The same book says it is very fond of long reeds, and perches on them as nimbly as a warbler.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its writer saw one land suddenly on a tall, upright reed stalk, with one leg stretched down and the other level with its body.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "36–38",
+        "unit": "cm",
+        "as": "36 to 38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book’s measure:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "Length 14·4 to 14·75 inches",
+         "to": "Length 14·4 to 14·75 inches"
+        }
+       }
+      },
+      {
+       "kicker": "Expanse, in an 1880 book",
+       "stat": {
+        "id": "span-book",
+        "word": "size1",
+        "from": "expanse 21·0",
+        "to": "expanse 21·0"
+       },
+       "whose": "Expanse is the book’s word. It stands last in a row of measures that begins in inches."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s cap is dark, and his head and neck are chestnut. Above he is an even, dull yellow; below, buff.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female has streaks on her cap, neck and breast. Her hindneck and upper back are reddish-brown, and her underside is streaked with buff and dark red-brown.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its legs are yellow-green, and the irises of its eyes are yellow. The bill is ivory, darker on top; the short tail is black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives where the water is fresh: in swamps and marshes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880 book found it in long grass in swamps, among reeds and bulrushes, and in thickets that grow in marshes.",
+      "on": [
+       "habitat6"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "On Ceylon, the island that book is about, it was found chiefly in the damp, well-watered parts and, so far as its writer knew, rarely in the dry districts of the Eastern Province.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "crabs",
+        "to": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "shrimps",
+        "to": "shrimps"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1880 book names frogs, fish, water-insects, worms and the like as its food, and crabs and shrimps too where it keeps to salt water.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The book’s writer watched it at the edge of salt water: it stood without moving, neck stretched out, peering down for shrimps and small fish.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its food is varied: fish and insects, molluscs, crustaceans and amphibians.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six pale blue-green eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a small platform that it builds of twigs or reeds, among the plants of a reed bed or in shrubs and trees next to water or over it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book passes on what a Mr. Doig found: it builds in the middle of a clump of bulrushes or reeds, or even in a tussock of grass.",
+      "on": [
+       "habitat10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are a pale blue-green.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The same book tells of nests that Mr. Doig found in Sindh, in May and in August, and of nests that Mr. Oates found in Pegu.",
+      "on": [
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "Its writer did not know of a nest ever being found in Ceylon.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1880 book calls it not shy at all: it does not fly up until someone comes quite close, and often would rather hide by skulking in undergrowth and scrub than take flight.",
+      "on": [
+       "habitat8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Once it is in thick cover, the book says, it is very hard to make it fly: it runs about on the ground, or creeps and climbs about the branches.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It has a curious, throaty croak. The book’s writer heard it while trying to drive the bird out of thick scrub.",
+      "on": [
+       "habitat9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Its small wings beat quickly, yet the book calls its flight laboured and slow.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-INX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "In India it is found here and there throughout the peninsula",
+       "to": "In India it is found here and there throughout the peninsula"
+      }
+     },
+     {
+      "area": "su-CHI",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "common throughout China in the summer",
+       "to": "according to Père David"
+      }
+     },
+     {
+      "area": "TWN",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest3",
+       "from": "rare in Formosa",
+       "to": "rare in Formosa"
+      }
+     },
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat6",
+       "from": "Ceylon",
+       "to": "Ceylon"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "range3",
+       "from": "chiefly found",
+       "to": "portions of the island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "the dry districts of the Eastern Province",
+       "to": "the dry districts of the Eastern Province"
+      },
+      "why": "a province of the book’s island, where the book says the bird rarely occurs; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "the northern parts of the empire",
+       "to": "the northern parts of the empire"
+      },
+      "why": "no area of the map’s set has that name, and the book does not say here which lands it means"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "a straggler to Japan",
+       "to": "a straggler to Japan"
+      },
+      "why": "the book has the bird there only as a straggler"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest3",
+       "from": "also to the Philippines, where Schlegel records it as occurring",
+       "to": "also to the Philippines, where Schlegel records it as occurring"
+      },
+      "why": "the book has it there too only as a straggler, on another writer’s record"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest4",
+       "from": "Sindh",
+       "to": "Sindh"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest4",
+       "from": "Pegu",
+       "to": "Pegu"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India’s main part is filled whole, though the 1880 book found the bird here and there in India; China is marked “Breeds” whole, though the book names one place for the nesting, near Pekin. Not drawn from the book: Japan and the Philippines, where it knew the bird only as a straggler; the islands it names from Sumatra to Flores; and Sindh and Pegu, where it tells of nests.",
+    "on": [
+     "range4",
+     "nest3",
+     "nest4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds from the north of the Indian subcontinent east as far as Japan, Indonesia and the Far East of Russia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the main it does not migrate, though some birds of the north make short journeys.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880 book knew it as a straggler to Japan and to the Philippines, as rare in Formosa, and as ranging from Sumatra and Java to Borneo, Celebes and Flores.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Alaska it is on record as a vagrant.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Great Britain has a single sighting, in November 1962 at Radipole Lake. The British Ornithologists’ Union, all along, has held that where the bird came from is uncertain, and the official British List has not taken it in.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India (its main part), China, Taiwan and Sri Lanka are filled from an 1880 book; China is marked “Breeds” because the book has the bird there in summer and nesting. Japan, Indonesia and the Russian Far East, named in the first line below, are not filled: the sentence of Wikipedia’s behind that line gives them only as the eastern ends of the breeding range. Alaska, where the bird is a vagrant, and Great Britain, with its one sighting, are named in the last line and not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A law of 1918 protects it. The law’s name: Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When Johann Friedrich Gmelin described it in 1789, he worked from John Latham’s account of a “Chinese heron”; Latham, in turn, had described it from Chinese drawings in a collection.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Around Colombo it disappeared during the south-west monsoon. The 1880 book that says so guessed why: it probably went off to quiet, hidden spots to breed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1880 book calls it the Eastern Little Bittern, under the scientific name Ardetta sinensis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Gmelin coined the name Ardea sinensis for it: he put it in the genus Ardea, with the bitterns, storks, cranes and herons.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It used to stand in the genus Ixobrychus.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A study of how the herons are related, published in 2023, led to Ixobrychus being folded into the genus Botaurus. Wikipedia’s article names the bird Botaurus sinensis.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Botaurus was a word for a bittern in Medieval Latin. Sinensis is Modern Latin and means “China”.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A Mr. Blakiston sent a bird from Japan to England, the 1880 book says.",
+   "on": [
+    "nest3"
+   ],
+   "why": "one specimen’s journey; the page already tells that the book knew the bird in Japan only as a straggler"
+  },
+  {
+   "say": "The 1880 book also measures the folded wing, the tail, the middle toe with its claw and the bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of parts in inches, of use to someone with a specimen in hand; the length and the expanse are shown"
+  },
+  {
+   "say": "No subspecies are counted.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "a point of classification that tells a child nothing of the bird"
+  },
+  {
+   "say": "The article’s opening says that its origins lie in the Old World.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the breeding range in the same sentence says more, and is shown"
+  },
+  {
+   "say": "A young bird looks like the female, but its streaks are bolder, and it is brown on the head and back.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "a fifth line of colours in a part that is full; the adults are told"
+  },
+  {
+   "say": "The 1880 book found it much more a bird of the daytime than the Black Bittern.",
+   "on": [
+    "food1"
+   ],
+   "why": "a comparison with a bird this page does not tell of"
+  },
+  {
+   "say": "The 1880 book has it common all over China in summer and, on another man’s word, nesting in great numbers near Pekin; in India it found the bird here and there.",
+   "on": [
+    "nest3",
+    "range4"
+   ],
+   "why": "the map’s legend shows these words of the book already, each beside its land"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Yellow bittern”, the revision of 7 February 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q888536, as it stood on 14 November 2026: no mass. Legge, 1880, vol. 2, pp. 1156–1158, the passages of its account that this page rests on: measures of length only."
+  }
+ ],
+ "doubts": [
+  "Three scientific names meet on this page: the game card’s Ixobrychus sinensis at its head, the 1880 book’s Ardetta sinensis and the article’s Botaurus sinensis. “Its names” tells each with its source; the page’s head keeps the card’s.",
+  "The length: the article gives 36 to 38 cm, the 1880 book 14·4 to 14·75 inches, which is nearly the same. The article’s figure stands on the face and the book’s words under it.",
+  "The wingspan: the 1880 book’s “expanse 21·0” stands at the end of a row of measures that begins in inches and has no unit of its own; it is shown in the book’s words, not as a figure in centimetres. Wikidata’s wingspan of 49 centimetres names the Handbook of the Birds of the World as its source, the printed forerunner of a work this site links and never copies, so it is not shown.",
+  "The clutch: the article’s four to six eggs are shown. Wikidata’s litter size of 4.6 is no whole number, by its look a mean, and is not shown. Wikidata’s incubation of 18 days names the same Handbook as its source and is not shown.",
+  "Wikidata’s item holds 27 statements that the bird is endemic to a park, a lake or a garden. A bird cannot be found only in each of 27 places, and the article gives it a range from India to Japan and Indonesia: none is shown, and nothing on the map rests on them.",
+  "The map, India: the book names the land alone and is drawn as India’s main part, without the island groups far from the mainland. The book’s “northern parts of the empire” are not drawn: the India of 1880 was wider than today’s, and no area has that name. The article’s northern Indian subcontinent names no area of the map either, so India stays “Lives” from the book while the first line of the Range says that the bird breeds there.",
+  "The map, China: the book has the bird common throughout China in summer and breeding near Pekin on another man’s word. The legend has no word for a summer land; the fill is “Breeds”, since the book says it nests there, and the line under the map says so. The set’s area named China is drawn, which leaves Hainan plain.",
+  "The map, Japan: the 1880 book knew the bird there only as a straggler, and the article names Japan as an end of the breeding range. Neither is drawn: Japan stays plain, the Range tells both, and the line under the map says why.",
+  "The map, Indonesia and the Russian Far East: the article names both, with Japan, as the eastern ends of the breeding range and says no more of them. An end of a range is a limit, so all three stay plain and the line under the map names them. The book’s five islands, Sumatra, Java, Borneo, Celebes and Flores, are not drawn either: the set has no single island, and the book names no land that holds them. Its words on them stand in a line of the Range, not in the list of the book’s words that the map leaves out. So the map shows less than the breeding range of the Range’s first line; a map that filled the ends would mark the Russian Far East, which borders the filled China, and Japan.",
+  "The map, Taiwan and Sri Lanka: no sentence of the article names either. Taiwan (the book’s Formosa, where the bird is rare, which is not a straggler) lies between the lands the article names; Sri Lanka is the island the book is about and a neighbour of India. Both are filled from the book. Sri Lanka’s fill rests on the one passage that names Ceylon beside India, with the passage on where the bird is found on the island as its ground.",
+  "The map, Sindh and Pegu: the book reports nests there on two other men’s word. Each is a part of a land of today for which the set has no area, and a small part of it; both lands stay plain, and the names are listed as not drawn.",
+  "The map leaves Alaska and Great Britain plain: the article has the bird in Alaska as a vagrant, and in Great Britain once, a sighting that the keepers of the British list do not accept.",
+  "Food: the article’s list and the book’s differ in their words (the book has frogs, worms, crabs and shrimps; the article amphibians, crustaceans and molluscs). Both are shown, each with its source; the pictures stand over the book’s words.",
+  "Nests: the book’s sentence on Mr. Oates gives Pegu “in the same month” after two months named for Sindh; which month is meant is not clear, and the page names none for Pegu."
+ ]
+}

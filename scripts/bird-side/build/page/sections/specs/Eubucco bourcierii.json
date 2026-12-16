@@ -1,0 +1,538 @@
+{
+ "bird": "Eubucco bourcierii",
+ "slug": "red-headed-barbet",
+ "name": "Red-Headed Barbet",
+ "sources": {
+  "wikipedia": "Red-headed_barbet",
+  "wikidata": "Q490209"
+ },
+ "why": [
+  "The bird is named for a red head, and the article gives that head to the male: so the lead is the male’s colours, with the female’s head beside them. The weights follow, the article’s span for males on one ruler with Wikidata’s one figure.",
+  "The bird has no book and no picture, and its article is short (25 sentences): the page rests on it, on the item’s status and weight and on the card’s nest. The few words of Wikipedia’s that a page of this length may show go to the map’s six names, the clutch and two figures; the rest is said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s red head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male of this bird has a red head.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Under it his breast is orange to yellow, and his belly is white.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Between his head and his olive-green back runs a collar of white.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "From one subspecies to the next there is more or less red on throat and chest, and a wider or narrower orange-yellow band across the breast.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A female’s crown and the back of her neck are dull orange to green, depending on the subspecies.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "In several subspecies she has a black forehead.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Males, all subspecies but one",
+       "stat": {
+        "id": "w-m",
+        "fig": "30–41",
+        "unit": "g",
+        "as": "30 to 41 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "whose": "The one left out is called occidentalis.",
+       "also": {
+        "label": "Wikidata has, for an adult:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "w-m",
+        "label": "Males, without occidentalis"
+       },
+       {
+        "of": "weight-wd",
+        "label": "An adult, on Wikidata",
+        "other": true
+       }
+      ],
+      "note": "Wikidata’s one figure lies inside the span that Wikipedia gives for males."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Without the subspecies occidentalis, a female is 31 to 38 g on the scales.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "In the subspecies occidentalis a male is 37.8 to 45.1 g, a female 37.8 to 43.7 g.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A female’s back is green. Her throat is greyish yellow, and under the throat runs a band that is yellow to orange. Olive-yellow covers the lower part of her breast, and her belly is white.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "As with the males, these colours differ somewhat from one subspecies to the next.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in evergreen primary forest in the mountains, both inside it and along its edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It also uses the secondary forest next to it.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives",
+       "stat": {
+        "id": "elev",
+        "fig": "400–2,400",
+        "unit": "m",
+        "as": "400 to 2,400 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ]
+       },
+       "whose": "Over the whole species. From region to region the heights differ a lot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "What it eats has not been studied closely.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "So far it is known to eat arthropods, among them caterpillars and grown insects, and berries and other fruit.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s3",
+        "from": "two to five"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole that it digs in a tree, as other New World barbets do.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "card:nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "At night the female sits on the eggs. By day the male and the female both do.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "breed1",
+      "say": "Little has been written about the timing of its breeding.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "People describe its song as a ringing trill, somewhat like a toad’s.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Some of its calls are gruff, growling sounds, as people have described them.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the six lands is filled whole for its name alone: the sentence does not say where in a land the bird lives.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. The six lands of the line below are filled whole, though the bird’s home is forest in the mountains. The same sentence names Guyana too; that land is left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "hab1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Peru, Ecuador, Colombia and Venezuela, and also in Panama and Costa Rica.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are believed to be going down.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The fall is not held to be fast enough to worry about.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At feeders it takes bananas.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Sometimes the hole it digs is in a fence post, not in a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The song has also been called ventriloquial: a sound that seems to come from somewhere else.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is one of the New World barbets, a family of birds that science calls Capitonidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its own scientific name is Eubucco bourcierii.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Science splits it into six subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The opening sentence names Guyana as well, a seventh land.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the article does not bear it out elsewhere: its list of where the six subspecies live (a list, which a page does not cite) names the six other lands and no Guyana, and the name stands out of place between two lands of Central America. Left out of the lines and unfilled on the map; the line under the map says so. Put to the builder as a decision"
+  },
+  {
+   "say": "Where each of the six subspecies lives, with its name and its author.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the sentence only heads a list; the list’s items are no sentences, and a page cites sentences alone"
+  },
+  {
+   "say": "Females without occidentalis, 31 to 38 g, as a third bar of the ruler.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a figure costs four of the nineteen words of Wikipedia’s that this page may show; they went to the males’ weight and the heights, and the females’ weights stand in a line"
+  },
+  {
+   "say": "Pictures under the food words (a caterpillar, berries).",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "each word under a picture is one of Wikipedia’s own, and none was left; the foods are said in a line"
+  },
+  {
+   "say": "The whole description of the song, in the article’s quoted words.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "seven or eight words of the nineteen, which the article gives inside quotation marks as another work’s; the song is told in two lines of the page’s own"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-headed barbet”, the revision of 12 October 2026: no sentence, list, caption or box gives one. Wikidata, item Q490209, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card prints Red-Headed Barbet, the article writes Red-headed barbet; the page’s head is the card’s.",
+  "Guyana: the article’s opening sentence names seven lands, Guyana among them. The same article’s list of where its six subspecies live names Costa Rica, Panama, Colombia, Venezuela, Ecuador and Peru and no Guyana, and nothing else in the article speaks of Guyana. The writer’s own knowledge of the bird (which is no source) agrees with the list. The page names the six lands and fills them; Guyana is left plain and the line under the map says that the sentence names it. A page cannot cite the list, so the reason is not on the page. This is a DECISION for the builder: by the rule of the named lands Guyana would be filled (clause “named”).",
+  "Ecuador is filled whole (ECU), which colours the Galapagos Islands too; they lie inside the map’s picture. The set has a main part (su-ECD), but the ruling of 7 Dec 2026 on main parts speaks of lands of Europe, and the guide takes the whole land where the source names no far part. A DECISION for the builder: the bird is one of mountain forest on the mainland. The line under the legend said in its first wording that the islands are filled with Ecuador; a second reader doubted that in round 601, since a reader is not told what an area of the set holds, and the clause was taken out (a request is written).",
+  "Whose colours: the article describes the male in sentences 4 to 6 of its description and the female in sentences 7 to 11; sentences 5, 6, 9 and 10 do not name the sex themselves. The page reads them by their place, and cites the sentence that names the sex beside them where a line needs it. The last of them says that the female’s colours vary somewhat as the male’s do: it stands as the small line right under her colours (a second reader in round 601 would not pass the colours with that sentence among their grounds and the hedge in the line below).",
+  "The weights: the article gives spans for males and females, with the subspecies occidentalis apart. Wikidata has one figure, 37 gram, marked as an adult’s weight, from a book on toucans, barbets and honeyguides; it lies inside the article’s span for males and is shown under it and on the ruler.",
+  "The clutch: the sentence gives two to five and has no word for eggs beside the numbers, so the figure stands as Wikipedia’s own words. Wikidata’s “litter size” of 3.2 is no whole number and is not shown.",
+  "Days on the eggs: the article gives none. Wikidata’s 15 days cite the Handbook of the Birds of the World, a work this site links and never copies: not shown.",
+  "A length: the article gives none, nor does the item. A note of “not found” has no kind for a length, so it is said here. The card prints a wingspan of 26 cm, which a page does not show; the article and the item have no wingspan.",
+  "The nest: the sentence on the holes says that the birds dig them in trees and at times in fence posts, and does not use the word nest; the line rests on that sentence and on the card, which prints the nest as a cavity.",
+  "Words made plainer: “primary” and “secondary” forest are kept as the article has them; the song’s “ventriloquial” is told as a sound that seems to come from somewhere else, “resonant” as ringing; the article’s word for the timing of breeding is told as that.",
+  "The trend: the sentence on falling numbers stands in the article inside quotation marks and names no speaker and no year. The page tells it with the sentence’s own hedges.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article’s sentence says least concern too and names no year.",
+  "Wikipedia’s own words on the page: eighteen (the most this article allows is nineteen, 5% of 389): seven in the map’s legend, three for the clutch, four each for the two figures."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

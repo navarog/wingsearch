@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eudyptes chrysocome",
+ "common": "Western Rockhopper Penguin",
+ "card": {
+  "id": 703,
+  "common": "Western Rockhopper Penguin",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": "*",
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "In Chile, there are 2 colonies estimated to have more than 100,000 pairs of these noisy birds.",
+  "power": "Discard 1 [fish] to draw 2 [card]. You may tuck 1 or both of them behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eudyptes chrysocome.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 11,
+  "read_by_a_person": "Read on the text layer, 16 Dec 2026: every leaf the look names, and leaves 406 to 410 of Buller’s A History of the Birds of New Zealand (1873), where the bird’s row names a heading. None holds an account of how the bird lives. In Buller the heading “EUDYPTES CHRYSOCOMUS. (YELLOW-CRESTED PENGUIN.)” on leaf 406 stands over a catalogue’s entry that ends on leaf 409, where the next bird’s heading follows on leaf 410: older names, a native name, a diagnosis in Latin, the plumage and measures of the adult and the plumage of the young, a plate on leaf 407, one sentence of where the bird is met with on the shores of New Zealand and one note of a moulting specimen. Its older names, its native name and its land are those of a crested penguin of New Zealand, so it is not shown to be this bird’s either. In the British Museum’s Catalogue, vol. 26, the heading “1. Catarrhactes chrysocome.” on leaf 659 stands over a catalogue’s entry that runs to leaf 663: older names, the plumage, a table of measures, one line of where the bird is found and a list of skins; the lines on leaves 660, 661 and 663 are citations in that entry and in the next. The genus headings on leaves 650 and 651 of that volume are other penguins’, the Emperor’s and the King’s, in the same catalogue. The heading “6. Barbatula chrysocoma.” in vol. 19, leaf 58, is another bird’s, a barbet. The lines in Gray’s The Genera of Birds, vol. 3 (leaves 378, 471 and 481), stand in lists of names and of plates."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

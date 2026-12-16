@@ -5644,12 +5644,13 @@ the page shows a note in the map's place and the record has no list for the map,
 so the tests go by the birds of the index that have a list (`WITH_A_MAP`),
 the per-bird test asks for one map or for none by the same list,
 and the two helpers that wait for a map's lands (`allArrives`, `picturesLost`) wait only where the part draws a map.
-Three pages are such pages,
-two since the batch of 12 Dec 2026 and the third since that of 14 Dec 2026,
+Four pages are such pages,
+two since the batch of 12 Dec 2026,
+the third since that of 14 Dec 2026 and the fourth since that of 16 Dec 2026,
 and the per-bird test asks each for no map:
 two have a map of recorded sightings,
 which stands alone at the end of their part,
-and the other has no map at all.
+and the other two have no map at all.
 The rule was tried on a made-up entry, in a copy of the repository and of a build: one bird's file with the note in its map's place, its record following it and its list taken away.
 The maps' tests as they were failed there,
 waiting for a map that is not on the page,
@@ -5911,6 +5912,9 @@ because a narrow screen has none;
 the test of the part's fonts counts what the part asks for from a page that has neither the part nor a map,
 so that the frame's faces are counted with the part;
 and the test of a bird without the part takes a bird that has no map either,
+or,
+where every bird without the part has a map,
+the first bird without the part on a site whose list of sightings names no bird (`withoutSightings()`),
 because a bird with a map and no part ends its page with the map,
 in the part's element,
 and asks for the part's style sheet and the lands.
@@ -5920,6 +5924,7 @@ the map's lands arrive when it comes near,
 and a picture of the fan art that comes late pushes the map down,
 as it pushes down whatever stands under the part.
 In `display-and-plate.spec.ts` the page that ends with its plate (`ENDS_WITH_ITS_PLATE`) is the page of a card with a plate, without the part and without a map.
+Where no card is such a card, the test takes the first card with a plate and without the part (`WITH_ITS_MAP_ALONE`) and answers its page with a list of sightings that names no bird.
 In `bird-page-forms.spec.ts` the page of a bird without the part goes on after its fan art and its plate with the map where the bird has one (`hasMap()`),
 and the test of what the block asks for leaves the part's style sheet and the lands to such a bird's map.
 In `map-two-views.spec.ts` the page that a page of made-up maps is held against is opened without sightings, and the test of a bird the list does not name takes such birds from the lists.
@@ -6640,6 +6645,12 @@ With 721 birds,
 on 16 Dec 2026,
 it is about a two-hundred-and-sixtieth longer again,
 four fifths of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 731 birds,
+on the same day,
+it is about a two-hundred-and-ninth longer again,
+nearly nine tenths of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.

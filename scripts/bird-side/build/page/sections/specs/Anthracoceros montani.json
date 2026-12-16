@@ -1,0 +1,435 @@
+{
+ "bird": "Anthracoceros montani",
+ "slug": "sulu-hornbill",
+ "name": "Sulu Hornbill",
+ "sources": {
+  "wikipedia": "Sulu_hornbill",
+  "wikidata": "Q570664"
+ },
+ "why": [
+  "The lead is how few are left: the article’s strongest claim is that no hornbill is nearer to dying out, and its only counts are counts of birds, so the two stand on one ruler with the article’s own doubt in a line under them.",
+  "The article tells nothing of the bird’s size or look, so that part is left out. Range has lines and no map: the one land of the map’s set that the article names holds the bird in a single group of its islands."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The most endangered hornbill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No hornbill is more endangered than this one, and it counts among the world’s most endangered animals.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adults thought alive in the wild, as reported in 2019",
+        "stat": {
+         "id": "pop-2019",
+         "fig": "27",
+         "unit": "birds",
+         "as": "27 mature individual hornbills",
+         "on": [
+          "wp:Habitat_and_conservation_status/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Most adults seen together in a decade, in 2014",
+        "stat": {
+         "id": "seen-2014",
+         "fig": "10",
+         "unit": "birds",
+         "as": "10 mature birds",
+         "on": [
+          "wp:Habitat_and_conservation_status/p2/s4"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Nobody knows the exact number. The article says these are rough estimates, and that the figure it gives is disputed.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p2/s3",
+       "wp:Habitat_and_conservation_status/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in moist tropical forest. The article names primary forest of dipterocarp trees.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Habitat_and_conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is typically found on mountain slopes, though that may simply be something the loss of forest has forced on it.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a small rodent for “small mammals” and a snake for “reptiles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit is its main food.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Small lizards are named among the things it eats, too.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, as reported",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "2 eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The number of eggs comes from a report. The article says that what is known of this species’ own breeding habits is limited.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Nests of this bird have been recorded in the months June to September. It needs large trees to nest in.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Habitat_and_conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Of all hornbills the article says this: they nest in holes, the female seals herself inside the hole in the tree, and the male gathers the food for her and the chicks.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Now and then it visits fruiting trees that stand alone, more than 1 km away from the closest forest.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "All hornbills keep one mate for life, the article says.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but the Sulu archipelago, a group of islands in the Philippines.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The birds that remain are in Tawi-Tawi. On Jolo it has died out: the last record there is from the 1930s, and hunting is believed to be the cause.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Habitat_and_conservation_status/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The birds left in Tawi-Tawi are in danger because the places they live in are being destroyed, by logging and by slash-and-burn farming.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It may also be taken for food.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In 2019 a meeting of 44 people, the military, conservationists and local government among them, drew up a plan for 10 years to help the species survive.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p5/s1",
+       "wp:Habitat_and_conservation_status/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It proposes better counts of the birds, a better understanding of how they live, and a conservation programme that involves local people.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p5/s3",
+       "wp:Habitat_and_conservation_status/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Breeding the birds in captivity was discussed too, but it was agreed to come back to that idea 6 to 10 years later.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This bird has rangers of its own, who carry its local name: as of 2019 there were 16 tawsi Rangers.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p4/s1",
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The local government employs them to patrol against illegal logging and to protect nests. As of 2019 they were the only conservation action meant for this species alone.",
+      "on": [
+       "wp:Habitat_and_conservation_status/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is Montano’s hornbill.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Where it lives, people know it as tawsi.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The male hornbill keeps the food in a pouch and brings it up again to feed his mate and the chicks.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "said of hornbills in general, with a term for the pouch that the article does not explain; the line of Nesting on all hornbills already tells who brings the food"
+  },
+  {
+   "say": "All hornbills depend on big dipterocarp trees when they breed.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "said of hornbills in general; this bird’s own need of large trees for nesting stands in Nesting"
+  },
+  {
+   "say": "Three other hornbills are named as its sister group: the Palawan hornbill, the Oriental pied hornbill and the Malabar pied hornbill.",
+   "on": [
+    "wp:Description_and_taxonomy/p1/s1"
+   ],
+   "why": "the sentence on its relatives can be read in more than one way, and a line a child could follow would say more than it surely carries"
+  },
+  {
+   "say": "It belongs to the hornbill family, Bucerotidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "true and plain, but it tells a child little that the bird’s name does not"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nomap",
+   "what": "map",
+   "none": "a land that the map can fill.",
+   "stands": true,
+   "looked": "Wikipedia, “Sulu hornbill”, the revision of 16 October 2026: the second sentence of the opening names the Philippines, as the land in which the Sulu archipelago lies, and gives the bird to that one group of islands. The map’s set has the Philippines only as a whole land and none of its islands. Filling the whole land for one group of its islands would show far more than the sentence says, so the land is left plain and no map is drawn."
+  }
+ ],
+ "doubts": [
+  "The count of 27 adult birds stands twice in the article, in the opening and in the part on conservation, both times as a report of 2019 of birds believed alive. The article itself calls such figures rough estimates and the figure disputed. The page shows the 27 with its year, as something thought and reported, and sets the doubt in a line right under it. Which figure the article calls disputed it does not say by number; the line says “the figure it gives” and no more.",
+  "The 10 birds of 2014 are the most seen together in a decade, not a count of all birds: the row’s name says so, and the bar is drawn in the other colour.",
+  "Jolo: the opening says the bird is believed hunted out there, a later sentence says plainly that it is gone, dates its last record there to the 1930s and gives hunting as the cause. The page says it has died out there and keeps “believed” with the cause.",
+  "No map: the Philippines is the only land of the map’s set that the article names, and it names it as the land that holds the Sulu archipelago. The set has no area for the archipelago, for Tawi-Tawi or for Jolo. To fill the whole Philippines for one small group of its islands, of which the bird is left in Tawi-Tawi alone, would show far more than the article says; the land is left plain, the Range has its lines and the note in the map’s place says why.",
+  "Four sentences of the article’s part on breeding speak of all hornbills, and the article says that little is known of this species’ own breeding. The two lines that rest on them (one in Nesting, one in Behaviour) keep “all hornbills” as their subject.",
+  "The clutch of 2 eggs is given as a report only. The name over the figure says “as reported”, and the line under it says where the number comes from.",
+  "Food: the opening names small lizards, the part on feeding names small mammals and reptiles. Both are told: the pictures show the part on feeding, the small line under them the opening’s lizards.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article states the same status and names no year for it.",
+  "Wikidata’s only other statement that was read, a picture of the range, names no source and is a file of someone else’s: it is not shown and nothing is read from it.",
+  "A caption in the article tells of a postage stamp of 1992 that shows the bird. Captions are not cited, so the page does not tell it.",
+  "“tawsi” is the local name the article gives. It is shown as a name, in the page’s own lines."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Habitat_and_conservation_status/p2/s1",
+   "why": "the same status as Wikidata’s (critically endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Habitat_and_conservation_status/p5/s1",
+   "why": "names a commission of the IUCN as the host of a meeting in 2019; it states no status"
+  },
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "calls the bird one of the world’s most endangered animals and gives a count reported in 2019; no category of the Red List and no year of a listing"
+  },
+  {
+   "on": "wp:Habitat_and_conservation_status/p3/s1",
+   "why": "calls it the most endangered hornbill; no category of the Red List and no year"
+  },
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "“threatened by” names threats (loss of habitat, being taken for food), not a status"
+  },
+  {
+   "on": "wp:Habitat_and_conservation_status/p3/s2",
+   "why": "“threatened by” names a threat to the birds of Tawi-Tawi, and “extinct” is said of one island, Jolo, not of the species"
+  }
+ ]
+}
