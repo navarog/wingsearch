@@ -145,11 +145,6 @@
 
 // ---- The two forms, and the way between them ----
 
-// How long the bird is on its way, which is also how long the doors wait for it.
-.twin {
-    --hop: .46s;
-}
-
 // Tall, nothing of the thin head is shown.
 .home[data-head='tall'],
 .twin[data-head='tall'] {
@@ -179,70 +174,78 @@
     transform: scaleX(.6);
 }
 
-// Going thin: the name slides down into the row and settles; the bird hops, sideways at an even
-// pace and up before it comes down, which makes its way an arc, and is squashed for a moment as
-// it lands; the doors come once it has landed, squeezed towards it at first.
+// Going thin. The name slides down into the row and settles. The bird hops: it ducks, goes along
+// the top of the search field, where it perched, with a low arc, and comes down into the row
+// beside the field, where it is squashed for a moment as it lands. Its way is sideways first and
+// down after: the picture is the logo's, on the logo's own ground, which is the band's colour and
+// the row's, so its way lies over that colour and never over the field. The doors come once the
+// bird has landed, squeezed towards it at first.
 .home[data-head='thinning'] .wordmark {
     transition: transform .32s cubic-bezier(.3, 1.4, .55, 1);
 }
 
 .twin[data-head='thinning'] .hop-x {
-    transition: transform var(--hop) cubic-bezier(.4, .1, .5, 1);
+    transition: transform calc(var(--ws-hop) * .56) cubic-bezier(.4, 0, .4, 1) calc(var(--ws-hop) * .1);
 }
 
 .twin[data-head='thinning'] .hop-y {
-    transition: transform var(--hop) cubic-bezier(.3, -.8, .75, 1);
+    transition: transform calc(var(--ws-hop) * .32) cubic-bezier(.5, 0, .9, .7) calc(var(--ws-hop) * .6);
 }
 
 .twin[data-head='thinning'] .bird {
-    animation: thin-head-hop var(--hop);
+    animation: thin-head-hop var(--ws-hop);
 }
 
 .twin[data-head='thinning'] .doors {
-    transition: opacity .14s ease var(--hop), transform .2s cubic-bezier(.3, 1.7, .6, 1) var(--hop);
+    transition: opacity .14s ease var(--ws-hop), transform .2s cubic-bezier(.3, 1.7, .6, 1) var(--ws-hop);
 }
 
-// Going tall: the doors go first, the name slides back up, and the bird hops home, up past its
-// perch and down onto it.
+// Going tall. The doors go first and the name slides back up. The bird hops home the way it came:
+// up beside the field, then along the top of the field to its perch, turned to face its way.
 .home[data-head='growing'] .wordmark {
     transition: transform .28s cubic-bezier(.4, 0, .3, 1);
 }
 
-.twin[data-head='growing'] .hop-x {
-    transition: transform var(--hop) cubic-bezier(.4, .1, .5, 1);
+.twin[data-head='growing'] .hop-y {
+    transition: transform calc(var(--ws-hop) * .32) cubic-bezier(.1, .5, .4, 1);
 }
 
-.twin[data-head='growing'] .hop-y {
-    transition: transform var(--hop) cubic-bezier(.25, 0, .5, 1.45);
+.twin[data-head='growing'] .hop-x {
+    transition: transform calc(var(--ws-hop) * .58) cubic-bezier(.4, 0, .4, 1) calc(var(--ws-hop) * .34);
 }
 
 .twin[data-head='growing'] .bird {
-    animation: thin-head-hop-home var(--hop);
+    animation: thin-head-hop-home var(--ws-hop);
 }
 
 .twin[data-head='growing'] .doors {
     transition: opacity .1s ease, transform .1s ease;
 }
 
-// The bird on its way: it ducks, stretches as it leaves, leans into its way with one flutter, and
-// is squashed as it lands.
+// The bird on its way to the row: it ducks, stretches as it leaves, rises a little over its
+// perch's height on the way along the field, leans down, and is squashed as it lands.
 @keyframes thin-head-hop {
-    0% { transform: scale(1.08, .88); }
-    14% { transform: rotate(-14deg) scale(.94, 1.1); }
-    45% { transform: rotate(-4deg) scale(1.04, .94); }
-    60% { transform: rotate(6deg) scale(.97, 1.05); }
-    84% { transform: rotate(10deg) scale(1, 1); }
-    92% { transform: rotate(0deg) scale(1.16, .8); }
-    100% { transform: rotate(0deg) scale(1, 1); }
+    0% { transform: translateY(0) rotate(0deg) scale(1, 1); }
+    8% { transform: translateY(0) rotate(0deg) scale(1.1, .86); }
+    18% { transform: translateY(-4px) rotate(-12deg) scale(.95, 1.08); }
+    38% { transform: translateY(-13px) rotate(-4deg) scale(1, 1); }
+    60% { transform: translateY(-6px) rotate(8deg) scale(1, 1); }
+    90% { transform: translateY(0) rotate(8deg) scale(.97, 1.05); }
+    95% { transform: translateY(0) rotate(0deg) scale(1.16, .8); }
+    100% { transform: translateY(0) rotate(0deg) scale(1, 1); }
 }
 
+// And on its way home: it ducks, jumps up, turns round, goes along the field with a low arc, and
+// turns back as it lands on its perch, squashed for a moment.
 @keyframes thin-head-hop-home {
-    0% { transform: scale(1.08, .88); }
-    14% { transform: rotate(14deg) scale(.94, 1.1); }
-    50% { transform: rotate(4deg) scale(1.04, .94); }
-    84% { transform: rotate(-8deg) scale(1, 1); }
-    93% { transform: rotate(0deg) scale(1.14, .82); }
-    100% { transform: rotate(0deg) scale(1, 1); }
+    0% { transform: translateY(0) rotate(0deg) scale(1, 1); }
+    8% { transform: translateY(0) rotate(0deg) scale(1.1, .86); }
+    20% { transform: translateY(0) rotate(0deg) scale(.95, 1.08); }
+    36% { transform: translateY(-2px) rotate(0deg) scale(-1, 1); }
+    62% { transform: translateY(-12px) rotate(6deg) scale(-1, 1); }
+    86% { transform: translateY(0) rotate(0deg) scale(-1, 1); }
+    95% { transform: translateY(0) rotate(0deg) scale(1.14, .82); }
+    100% { transform: translateY(0) rotate(0deg) scale(1, 1); }
 }
 
 // A visitor who asked for less motion is shown the change of form plainly: nothing slides, hops or fades.

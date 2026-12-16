@@ -208,11 +208,19 @@
     opacity: 0;
 }
 
+// Going thin they fade at once. Going tall they wait: the line for the name, which slides back up
+// to it, and the doors for the bird, which comes home along them (`--ws-hop` is how long it takes).
 .band[data-head='thinning'] .tagline,
-.band[data-head='growing'] .tagline,
-.band.flies[data-head='thinning'] .doors,
+.band.flies[data-head='thinning'] .doors {
+    transition: opacity .11s ease;
+}
+
+.band[data-head='growing'] .tagline {
+    transition: opacity .16s ease .28s;
+}
+
 .band.flies[data-head='growing'] .doors {
-    transition: opacity .16s ease;
+    transition: opacity .16s ease var(--ws-hop);
 }
 
 // A visitor who asked for less motion is shown the change of form plainly: nothing fades.

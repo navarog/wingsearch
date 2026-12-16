@@ -151,6 +151,8 @@ export class HeadForm {
       const here = rest.getBoundingClientRect()
       rest.style.setProperty('--from-x', `${there.left - here.left}px`)
       rest.style.setProperty('--from-y', `${there.top - here.top}px`)
+      // The page takes the two in before the phase changes: what moves then starts from there.
+      void rest.offsetWidth
     }
   }
 
