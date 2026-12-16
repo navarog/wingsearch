@@ -215,12 +215,12 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
-    'year-plate-or-volume']
+    'year-plate-or-volume', 'one-figure-of-several']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
     'maker-lettered-not-named': 'line', 'race-not-told': 'name', 'name-tie-book-other-file': 'name', 'name-word-unsure': 'word',
-    'name-tie-other-book': 'name' }
+    'name-tie-other-book': 'name', 'one-figure-of-several': 'figure' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -254,7 +254,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the age that the plumage shows, where neither the print nor its page says it
     ...(note.kind === 'age-from-plumage' ? { age: note.age } : {}),
     // the name of the second book whose species word is the card's, beside the lettered name that this book ties
-    ...(note.kind === 'name-tie-other-book' ? { older: note.older } : {}) })
+    ...(note.kind === 'name-tie-other-book' ? { older: note.older } : {}),
+    // how many figures the sheet's legend numbers, beside the number of the one the picture shows
+    ...(note.kind === 'one-figure-of-several' ? { figures: String(note.readings[0].length) } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -4065,6 +4067,12 @@ const MADE_UP_NOTES = {
     // the words of the page's date field, and the words of another field that name the work and its volume.
     'year-plate-or-volume': { kind: 'year-plate-or-volume', volume: 'v. 2',
         quotes: [{ field: 'date', words: '1862' }, { field: 'volume', words: 'A made-up history of shore birds. v. 2' }] },
+    // One numbered figure of a sheet of several: the picture's figure number, the sheet's legend as two readings give
+    // it alike, line by line (the third figure by its number alone: a letter of its name was doubted), and the words
+    // of the plate's own page that name the birds of the sheet.
+    'one-figure-of-several': { kind: 'one-figure-of-several', figure: '2',
+        readings: [['1 Ardea minor.', '2 Botaurus lentiginosus.', '3'], ['1 Ardea minor.', '2 Botaurus lentiginosus.', '3']],
+        quotes: [{ field: 'description', words: 'Plate 12. Three bitterns, the American Bittern (Botaurus lentiginosus) among them' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4113,6 +4121,8 @@ const MADE_UP_NOTE_RECORD = {
     'name-tie-other-book': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
     // The record is as it is: it quotes the print's lettering, which has no year, and stands on the ground of the artist.
     'year-plate-or-volume': () => {},
+    // The record quotes the legend's line for the picture's figure as read on the plate.
+    'one-figure-of-several': plate => { plate.read.name = [{ on: 'plate', words: '2 Botaurus lentiginosus.' }] },
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4165,6 +4175,7 @@ const NOTE_SENTENCES = {
     'name-word-unsure': ['NOTE_NAME_WORD_UNSURE', 'The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'],
     'name-tie-other-book': ['NOTE_NAME_TIE_OTHER_BOOK', 'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.'],
     'year-plate-or-volume': ['NOTE_YEAR_PLATE_OR_VOLUME', 'The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.'],
+    'one-figure-of-several': ['NOTE_ONE_FIGURE_OF_SEVERAL', 'This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card\'s bird and which are another kind of bird.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4184,7 +4195,7 @@ const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = 'The plate letters no name of a bird.
 // for what the line's word says that one did; and an older name that the page of another file ties, for the name the
 // plate's own book gives the bird.
 const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'], 'maker-lettered-not-named': ['did', 'note.did'], 'name-tie-book-other-file': ['book', 'note.book'],
-    'name-tie-other-book': ['older', 'note.older'] }
+    'name-tie-other-book': ['older', 'note.older'], 'one-figure-of-several': ['figures', 'note.figures'] }
 // An older name that the page of another file ties has a second wording, with a third place: for a page that spells
 // the book's name with a last "i" against "ii", whose spelling the site puts in.
 const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'
@@ -4963,6 +4974,95 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
                 /"notes" \(name-tie-page-name\): the note is for a file of Wikimedia Commons, whose own page names its bird; a plate from a book is tied by its book \("name-tie-book", "name-tie-unlettered"\) or by a list of names \("name-tie-list"\)/],
         ])
     })
+})
+
+// One numbered figure of a sheet of several (answered on 15 December 2026). The sheet shows several figures, each with
+// a printed number, and a legend that names each number; the picture is one of them alone. The note has the picture's
+// figure number and the legend as each of two readings gives it, line by line, alike: the line of the picture's
+// figure, which the record quotes as read on the plate and which names the card's bird, and the lines of the other
+// figures that both readings give letter for letter. A name of which either reading doubts a letter is not given: its
+// figure stands by its number alone. It also quotes the words of the plate's own page that name the birds of the
+// sheet. The credit is given the figure's number and how many figures the legend numbers, and its sentence says that
+// the others are lettered with other names and that it was not read which of them are races of the card's bird and
+// which are of another kind: it says of no other figure that it is, or is not, the card's bird. Shown on the made-up
+// leaf of a book.
+test('a note says which numbered figure of its sheet a picture is, and that it was not read which of the other figures are of the card\'s bird', needsPython, async () => {
+    const KIND = 'one-figure-of-several'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the figure's number and how many figures the legend numbers.
+        const run = await tried(withNote(KIND))
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits[MADE_UP_ID].notes, [{ kind: KIND, figure: '2', figures: '3' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), run.written.credits[MADE_UP_ID].notes[0])
+        // The legend's line may name the card's bird by the name that another note of the record ties to it.
+        const tied = await tried(plate => {
+            MADE_UP_NOTE_RECORD['name-tie-list'](plate)
+            plate.read.name = [{ on: 'plate', words: '2 ARDEA MINOR.' }]
+            plate.notes = [{ ...structuredClone(MADE_UP_NOTES['name-tie-list']), readings: ['2 ARDEA MINOR.', '2 Ardea minor.'] },
+                { ...structuredClone(MADE_UP_NOTES[KIND]), readings: [['1 Ardea exilis.', '2 ARDEA MINOR.', '3'], ['1 Ardea exilis.', '2 ARDEA MINOR.', '3']] }]
+        })
+        assert.equal(tied.code, 0, tied.stderr)
+        assert.deepEqual(tied.written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea minor' }, { kind: KIND, figure: '2', figures: '3' }])
+        // The record names other birds of the sheet beside the credit, in a line of its own: the note leaves that line as it is.
+        const also = await tried(plate => { withNote(KIND)(plate); plate.also = ['Ardea minor']; plate.read.also = [{ on: 'plate', words: '1 Ardea minor.' }] })
+        assert.equal(also.code, 0, also.stderr)
+        assert.deepEqual(also.written.credits[MADE_UP_ID].also, ['Ardea minor'])
+        const both = change => withNote(KIND, note => { note.readings.forEach(reading => change(reading)) })
+        // And the rule can fail.
+        await refused([
+            // The figure's number in both readings.
+            ['a note without the figure\'s number in one reading', withNote(KIND, note => { note.readings[1].splice(1, 1) }),
+                say('the line \'2 Botaurus lentiginosus\\.\' stands in one reading alone: the note gives what both readings give letter for letter, and a name that one reading alone gives is not given')],
+            ['a note without the figure\'s line in either reading', both(reading => { reading.splice(1, 1) }),
+                say('the readings have no line for figure 2 with a name: the note holds the picture\'s figure number and the legend\'s line for it, as both readings give it')],
+            ['the figure\'s number without its name', both(reading => { reading[1] = '2' }), say('the readings have no line for figure 2 with a name')],
+            ['a figure that is no number', withNote(KIND, note => { note.figure = 'the second' }), say('"figure", the printed number of the figure the picture shows, in figures')],
+            // A name that one reading alone gives, or that either doubts.
+            ['a name that one reading alone gives', withNote(KIND, note => { note.readings[0][2] = '3 Ardea stellaris.' }),
+                say('the line \'3 Ardea stellaris\\.\' stands in one reading alone: the note gives what both readings give letter for letter, and a name that one reading alone gives is not given')],
+            ['a name of which a reading doubts a letter', both(reading => { reading[2] = '3 Ardea stell[a]ris.' }),
+                say('the line \'3 Ardea stell\\[a\\]ris\\.\' marks what its reader was not sure of: a name of which either reading doubts a letter is not given, in a note either; such a figure stands by its number alone')],
+            ['a name that a reading marks with a question mark', both(reading => { reading[2] = '3 Ardea stellaris?' }), say('the line \'3 Ardea stellaris\\?\' marks what its reader was not sure of')],
+            ['two readings that give a name in two spellings', withNote(KIND, note => { note.readings[1][0] = '1 Ardea minor' }),
+                say('the line \'1 Ardea minor\\.\' stands in one reading alone')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the sheet\'s legend as each of two readers read it, line by line: two lists, each line beginning with its figure\'s printed number')],
+            // A sentence that says that another figure is, or is not, of the card's bird.
+            ['a sentence typed into the note that calls another figure a race of the card\'s bird', withNote(KIND, note => { note.sentence = 'Figure 1 is a race of the American Bittern.' }),
+                say('the kind, "figure", "readings" and "quotes", and nothing else: no sentence on which bird another figure is, or is not, is typed into a note')],
+            ['a word typed into the note that says that the other figures are another kind', withNote(KIND, note => { note.others = 'another species' }),
+                say('the kind, "figure", "readings" and "quotes", and nothing else')],
+            // A sheet whose figures the print does not number, a sheet of one figure, and two lines of one number.
+            ['a sheet whose figures the print does not number', both(reading => { reading[0] = 'Ardea minor.'; reading[2] = 'Ardea stellaris.' }),
+                say('the line \'Ardea minor\\.\' does not begin with a figure\'s printed number: the note is for a sheet whose figures the print numbers, and gives the legend\'s line for each number')],
+            ['a legend of one figure', both(reading => { reading.splice(2, 1); reading.splice(0, 1) }),
+                say('the readings give the legend\'s line for one figure: the note is for a sheet of several figures, and gives each figure\'s number')],
+            ['two lines with one number', both(reading => { reading[2] = '1' }), say('two lines of the legend begin with the same number: each figure has one line, by its printed number')],
+            // The other figures are lettered with other names.
+            ['another figure that is lettered with the card\'s name too', both(reading => { reading[0] = '1 Botaurus lentiginosus, juv.' }),
+                say('the line \'1 Botaurus lentiginosus, juv\\.\' letters another figure with the name that ties the picture\'s figure to the card\'s bird \\(Botaurus lentiginosus\\): the note says that the other figures are lettered with other names')],
+            ['no other figure with a name that both readings give', both(reading => { reading[0] = '1' }),
+                say('no line of another figure has a name that both readings give: the note says that the other figures are lettered with other names, and gives those that were read alike')],
+            // The figure's line is the lettering the record quotes, and names the card's bird.
+            ['a line for the figure that the record does not quote as read on the plate', withNote(KIND, (note, plate) => { plate.read.name = [{ on: 'plate', words: 'THE BITTERN.' }] }),
+                say('the record quotes no lettering of the plate \\("on": "plate"\\) that is the legend\'s line for figure 2 \\(\'2 Botaurus lentiginosus\\.\'\\): the note rests on the lettering the record quotes as read on the plate')],
+            ['a line for the figure that does not name the card\'s bird', withNote(KIND, (note, plate) => {
+                note.readings.forEach(reading => { reading[1] = '2 Ardea stellaris.' }); plate.read.name = [{ on: 'plate', words: '2 Ardea stellaris.' }] }),
+                say('the legend\'s line for figure 2 \\(\'2 Ardea stellaris\\.\'\\) holds neither a name of the card \\(Botaurus lentiginosus or American Bittern\\) nor a name that the plate prints or a note of the record ties to the card\'s bird')],
+            // The words are the page's own, and name the card's bird among the birds of the sheet.
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            ['words of another page', withNote(KIND, note => { note.quotes.push({ in: MADE_UP_SPECIES_PAGE, words: 'Botaurus lentiginosus minor' }) }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), and of no other page: the note quotes the words in which that page names the birds of the sheet')],
+            ['words of the page that do not name the card\'s bird', withNote(KIND, note => { note.quotes[0].words = 'Plate 12. Three bitterns' }),
+                say('no words quoted from the plate\'s own page name the card\'s bird \\(Botaurus lentiginosus or American Bittern\\)')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+    // The sentence says which figure of how many, and of no other figure that it is, or is not, the card's bird.
+    const sentence = NOTE_SENTENCES[KIND][1]
+    assert.match(sentence, /^This picture is figure \{figure\} of the \{figures\} on its sheet; the print letters the others with other names, /)
+    assert.match(sentence, /it was not read which of them are races of this card's bird and which are another kind of bird\.$/)
+    assert.doesNotMatch(sentence, /\bis a race\b|\bis not\b|\bis another\b|Also on the plate/)
 })
 
 // A year of which the page does not say whether it is the plate's or its volume's (answered on 15 December 2026). The
@@ -7020,7 +7120,7 @@ test('a translation keeps the places for the numbers and the names', () => {
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
         ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'],
-        ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
+        ['{figures}', '{figure}'], ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {

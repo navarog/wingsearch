@@ -2289,6 +2289,29 @@ beside the kind for a tie through a list,
 beside the kind for a tie through the plate's own book and beside the name the plate prints,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the kind for one numbered figure of a sheet of several,
+on the made-up leaf of a book:
+which passes with the figure's number and the number of the legend's figures in its credit,
+also where the legend's line names the card's bird by the name that another note of the record ties to it,
+and beside the names of the sheet's other birds in the credit's own line,
+and is refused without the figure's number in one reading or in both,
+with the figure's number without its name,
+with a figure that is no number,
+with a name that one reading alone gives,
+with a name of which a reading doubts a letter or that it marks with a question mark,
+with a name in two spellings,
+with one reading,
+with a sentence typed into it that calls another figure a race of the card's bird,
+on a sheet whose figures the print does not number,
+with a legend of one figure,
+with two lines of one number,
+where another figure is lettered with the card's name too,
+where no other figure has a name that both readings give,
+with a line for the figure that the record does not quote as read on the plate or that does not name the card's bird,
+with nothing quoted,
+with words of another page,
+with words of the page that do not name the card's bird,
+and twice in a record.
 It runs the import on the kind for a year of which the page does not say whether it is the plate's or its volume's,
 on the made-up leaf of a book:
 which passes with the kind alone in its credit,
@@ -17570,6 +17593,40 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `year-of-the-work` or `two-years-on-page`,
   and with anything else in it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_PLATE_OR_VOLUME` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `one-figure-of-several`:
+  the sheet shows several figures,
+  each with a printed number,
+  and a legend that names each number;
+  the picture is one of them alone,
+  the legend's line for its number names the card's bird,
+  by a name of the card or by the name that another note of the record ties to it,
+  and the legend letters the other figures with other names;
+  the note has the picture's figure number (`figure`),
+  the legend as each of two readings gives it,
+  line by line,
+  alike,
+  each line beginning with its figure's number,
+  and the words of the plate's own page that name the birds of the sheet;
+  the credit is given the figure's number and how many figures the legend numbers,
+  and its sentence says which figure of how many the picture is,
+  that the print letters the others with other names,
+  and that it was not read which of them are races of this card's bird and which are another kind of bird.
+  **A name of which either reading doubts a letter is not given, in a note either**: its figure stands by its number alone.
+  The sentence says of no other figure that it is, or is not, the card's bird, and the names the record holds under `also` stay in the credit's own line.
+  The import refuses the note without the figure's number,
+  with a line that does not begin with a number,
+  with a line that one reading alone gives or that marks a doubted letter,
+  with two lines of one number,
+  with a legend of one figure,
+  without a line for the picture's figure that has a name,
+  where the record does not quote that line as read on the plate,
+  where that line does not name the card's bird,
+  where the line of another figure holds the name that ties the picture's figure,
+  where no other figure has a name that both readings give,
+  with words of another page or words that do not name the card's bird,
+  and with anything else in it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ONE_FIGURE_OF_SEVERAL` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

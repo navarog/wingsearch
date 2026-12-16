@@ -30,7 +30,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
-  NOTE_YEAR_PLATE_OR_VOLUME,
+  NOTE_YEAR_PLATE_OR_VOLUME, NOTE_ONE_FIGURE_OF_SEVERAL,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1182,6 +1182,36 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for one numbered figure of a sheet of several (answered on 15 December 2026).
+      describe('one numbered figure of a sheet of several', () => {
+        const second: PlateNote = { kind: 'one-figure-of-several', figure: '2', figures: '5' }
+        const told = 'This picture is figure 2 of the 5 on its sheet; the print letters the others with other names, and it was not '
+          + 'read which of them are races of this card\'s bird and which are another kind of bird.'
+
+        it('says which figure of how many the picture is, and what was not read of the others', () => {
+          expect(groundFacts(noted(second), english)).toEqual([told])
+          expect(NOTE_ONE_FIGURE_OF_SEVERAL.match(/\{\w+\}/g)).toEqual(['{figure}', '{figures}'])
+          // It does not say of another figure that it is, or is not, this card's bird, and gives no name.
+          expect(told).not.toMatch(/is a race|are races of this card's bird\.|is another kind|is not|Parus|Poecile/)
+        })
+
+        it('puts both numbers where a language\'s own sentence has their places', () => {
+          const german = 'Dieses Bild ist Figur {figure} von {figures} auf dem Blatt.'
+          expect(groundFacts(noted(second), words => words === NOTE_ONE_FIGURE_OF_SEVERAL ? german : words))
+            .toEqual(['Dieses Bild ist Figur 2 von 5 auf dem Blatt.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the two places', () => {
+          const lost = 'Dieses Bild ist Figur {figure} auf dem Blatt.'
+          expect(groundFacts(noted(second), words => words === NOTE_ONE_FIGURE_OF_SEVERAL ? lost : words)).toEqual([told])
+        })
+
+        it('stands beside the names of the sheet\'s other birds, which the credit gives in a line of its own', () => {
+          const credit = { ...noted(second), also: ['Parus salicarius', 'Parus borealis'] }
+          expect(groundFacts(credit, english)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1380,7 +1410,8 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-plate-or-volume']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-plate-or-volume',
+          'one-figure-of-several']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

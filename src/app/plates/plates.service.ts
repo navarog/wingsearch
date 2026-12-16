@@ -132,6 +132,7 @@ export type PlateNote =
   | { kind: 'name-word-unsure', word: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'year-plate-or-volume' }
+  | { kind: 'one-figure-of-several', figure: string, figures: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -506,6 +507,16 @@ export const NOTE_NAME_TIE_OTHER_BOOK = phrase('The plate letters this bird {nam
  */
 // eslint-disable-next-line max-len
 export const NOTE_YEAR_PLATE_OR_VOLUME = phrase('The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.')
+/**
+ * One numbered figure of a sheet of several (answered on 15 December 2026): the print numbers its
+ * figures and letters each in a legend, and the picture is one of them alone. The figure's number
+ * goes where the first braces are and the number of figures the legend numbers where the second
+ * are. The sentence says which figure of how many the picture is, that the others are lettered
+ * with other names, and that it was not read which of them are races of the card's bird and which
+ * are of another kind. It does not say of any other figure that it is, or is not, the card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ONE_FIGURE_OF_SEVERAL = phrase('This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card\'s bird and which are another kind of bird.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -574,6 +585,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
     case 'year-plate-or-volume': return { text: NOTE_YEAR_PLATE_OR_VOLUME }
+    // eslint-disable-next-line max-len
+    case 'one-figure-of-several': return { text: NOTE_ONE_FIGURE_OF_SEVERAL, place: '{figure}', fill: note.figure, second: { place: '{figures}', fill: note.figures } }
     default: return null
   }
 }

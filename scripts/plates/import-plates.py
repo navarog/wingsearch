@@ -111,7 +111,12 @@ December 2026): the date in the credit is the one in the date field of the plate
 page names the work and a volume of it and does not say whether the year is the plate's own or its
 volume's, and the print letters no year ("year-plate-or-volume": the page's word for the volume,
 the words of the date field and the words that name the volume; allowed only where the record's
-ground does not rest on the year). The
+ground does not rest on the year). And one kind is for a picture that is one numbered figure of a
+sheet of several (answered on 15 December 2026): the print numbers its figures and letters each in
+a legend, the picture is one of them alone, and it was not read which of the other figures are
+races of the card's bird and which are of another kind ("one-figure-of-several": the picture's
+figure number, the legend as two readers read it alike, line by line, and the words of the plate's
+own page that name the birds of the sheet). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1603,10 +1608,26 @@ NAME_TIE_OTHER_BOOK = 'name-tie-other-book'
 YEAR_PLATE_OR_VOLUME = 'year-plate-or-volume'
 # A year as a print letters one: four figures that begin with 1, as a whole number.
 LETTERED_YEAR = re.compile(r'(?<!\d)1\d{3}(?!\d)')
+# One numbered figure of a sheet of several (answered on 15 December 2026). The sheet shows several figures, each with
+# a printed number, and a legend that names each number. The picture is one of them alone, and the legend's line for
+# its number names the card's bird, by a name of the card or by the name that another note of the record ties to it.
+# The legend letters the other figures with other names, and it was not read which of them are races of the card's
+# bird and which are of another kind. The note holds the picture's figure number ("figure") and the legend as each of
+# two readers read it, line by line ("readings": two lists, alike, each line beginning with its figure's number): the
+# line of the picture's figure, and the lines of the other figures that both readers give letter for letter. A name
+# of which either reader doubts a letter is not given, in a note either: such a figure stands by its number alone.
+# And it quotes the words of the plate's own page that name the birds of the sheet. The credit is given the figure's
+# number and how many figures the legend numbers. It is not ANOTHER_BIRD, whose page says that the plate shows
+# another bird than the card's, and not SEX_NOT_TOLD, whose sheet letters a male and a female of one bird.
+ONE_FIGURE_OF_SEVERAL = 'one-figure-of-several'
+# A line of a legend, as a reading gives it: the figure's printed number, and after it what the legend letters there.
+LEGEND_LINE = re.compile(r'(\d{1,3})(?:\s+(\S.*))?')
+# The marks by which a reading says that it was not sure of a letter or of a word.
+DOUBTED = re.compile(r'[\[\]?…]|\.\.\.')
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_PLATE_OR_VOLUME)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2811,6 +2832,92 @@ def year_plate_or_volume_problems(record, note, kinds):
     return found
 
 
+def figure_of_several_problems(record, note, kinds):
+    """A note on one numbered figure of a sheet of several (ONE_FIGURE_OF_SEVERAL, answered on 15 December 2026). The
+    note has the picture's figure number ("figure"); the sheet's legend as each of two readers read it, line by line
+    ("readings": two lists, alike), each line beginning with its figure's printed number; and words of the plate's own
+    page ("quotes", each with its field) that name the card's bird among the birds of the sheet. The line of the
+    picture's figure is what the record quotes as read on the plate, and names the card's bird: by a name of the card,
+    by the name the plate prints, or by the name another note of the record ties to it. The lines of the other
+    figures carry other names; a figure whose name either reader doubts stands by its number alone. So the credit says
+    which figure of how many the picture is, that the others are lettered with other names, and that it was not read
+    which of them are races of the card's bird and which are of another kind."""
+    kind, found = note['kind'], []
+    scientific, bird = text(record.get('scientific')), text(record.get('bird'))
+    figure, readings = text(note.get('figure')), note.get('readings')
+    if not re.fullmatch(r'\d{1,3}', figure):
+        found.append(f'"notes" ({kind}): "figure", the printed number of the figure the picture shows, in figures')
+    if not (isinstance(readings, list) and len(readings) == 2
+            and all(isinstance(reading, list) and reading and all(text(line) for line in reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the sheet\'s legend as each of two readers read it, line by line: two lists, each line '
+                     f'beginning with its figure\'s printed number')
+    elif not found:
+        lines = [[text(line) for line in reading] for reading in readings]
+        every = lines[0] + [line for line in lines[1] if line not in lines[0]]
+        unnumbered = [line for line in every if not LEGEND_LINE.fullmatch(line)]
+        doubted = [line for line in every if DOUBTED.search(line)]
+        alone = [line for line in every if line not in lines[0] or line not in lines[1]]
+        numbers = [LEGEND_LINE.fullmatch(line).group(1) for line in lines[0] if LEGEND_LINE.fullmatch(line)]
+        own = [line for line in lines[0] if LEGEND_LINE.fullmatch(line) and LEGEND_LINE.fullmatch(line).group(1) == figure]
+        on_the_plate = [text(entry.get('words')) for entries in (record.get('read') or {}).values() if isinstance(entries, list)
+                        for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate']
+        # The names by which the legend's line can name the card's bird: the card's own, the one the plate prints, and
+        # the name that another note of the record ties to the card's bird.
+        names = [name for name in [scientific, bird, text(record.get('printedName'))]
+                 + [text(other.get('name')) for other in notes_of(record) if other is not note] if name]
+        named = lambda line: [name for name in names if lettered(name) in lettered(line)]
+        if unnumbered:
+            found.append(f'"notes" ({kind}): the line {unnumbered[0]!r} does not begin with a figure\'s printed number: the note is for a '
+                         f'sheet whose figures the print numbers, and gives the legend\'s line for each number')
+        elif doubted:
+            found.append(f'"notes" ({kind}): the line {doubted[0]!r} marks what its reader was not sure of: a name of which either reading '
+                         f'doubts a letter is not given, in a note either; such a figure stands by its number alone')
+        elif alone:
+            found.append(f'"notes" ({kind}): the line {alone[0]!r} stands in one reading alone: the note gives what both readings give letter '
+                         f'for letter, and a name that one reading alone gives is not given')
+        elif lines[0] != lines[1]:
+            found.append(f'"notes" ({kind}): the two readings give the legend\'s lines in another order: the note is for a legend that two '
+                         f'readers read alike, line by line')
+        elif len(set(numbers)) != len(numbers):
+            found.append(f'"notes" ({kind}): two lines of the legend begin with the same number: each figure has one line, by its printed number')
+        elif len(numbers) < 2:
+            found.append(f'"notes" ({kind}): the readings give the legend\'s line for one figure: the note is for a sheet of several '
+                         f'figures, and gives each figure\'s number')
+        elif not own or not A_WORD.search(LEGEND_LINE.fullmatch(own[0]).group(2) or ''):
+            found.append(f'"notes" ({kind}): the readings have no line for figure {figure} with a name: the note holds the picture\'s figure '
+                         f'number and the legend\'s line for it, as both readings give it')
+        elif not any(lettered(own[0]) in lettered(words) or lettered(words) in lettered(own[0]) for words in on_the_plate if words):
+            found.append(f'"notes" ({kind}): the record quotes no lettering of the plate ("on": "plate") that is the legend\'s line for figure '
+                         f'{figure} ({own[0]!r}): the note rests on the lettering the record quotes as read on the plate')
+        elif not named(own[0]):
+            found.append(f'"notes" ({kind}): the legend\'s line for figure {figure} ({own[0]!r}) holds neither a name of the card '
+                         f'({scientific} or {bird}) nor a name that the plate prints or a note of the record ties to the card\'s bird')
+        else:
+            also = [line for line in lines[0] if line != own[0] and named(line)]
+            lettered_others = [line for line in lines[0] if line != own[0] and A_WORD.search(LEGEND_LINE.fullmatch(line).group(2) or '')]
+            if also:
+                found.append(f'"notes" ({kind}): the line {also[0]!r} letters another figure with the name that ties the picture\'s figure '
+                             f'to the card\'s bird ({named(also[0])[0]}): the note says that the other figures are lettered with other names')
+            elif not lettered_others:
+                found.append(f'"notes" ({kind}): no line of another figure has a name that both readings give: the note says that the other '
+                             f'figures are lettered with other names, and gives those that were read alike')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if unquoted:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"), and of no other '
+                     f'page: the note quotes the words in which that page names the birds of the sheet')
+    elif not any(own_name and lettered(own_name) in lettered(quote['words']) for quote in quotes for own_name in (scientific, bird)):
+        found.append(f'"notes" ({kind}): no words quoted from the plate\'s own page name the card\'s bird ({scientific} or {bird}): the '
+                     f'note quotes the words in which the page names the birds of the sheet, the card\'s among them')
+    if set(note) - {'kind', 'figure', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "figure", "readings" and "quotes", and nothing else: no sentence on which bird another '
+                     f'figure is, or is not, is typed into a note')
+    return found
+
+
 def species_of(record):
     """The name of the species of a card that is a race: the first two words of its scientific name, which has three.
     None for a card whose scientific name has another number of words."""
@@ -3131,6 +3238,9 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == ONE_FIGURE_OF_SEVERAL:
+            # The picture's figure number, the sheet's legend as two readings give it alike, and the page's words that name the birds of the sheet.
+            found += figure_of_several_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -3205,11 +3315,12 @@ def notes_credit(record):
     rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
     name of that book whose species word is the card's. A year of which the page does not say whether it is the
-    plate's or its volume's has nothing to give: its sentence has no place."""
+    plate's or its volume's has nothing to give: its sentence has no place. One numbered figure of a sheet of
+    several gives the figure's number and how many figures the legend numbers."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
-             NAME_WORD_UNSURE: 'word', NAME_TIE_OTHER_BOOK: 'name'}
+             NAME_WORD_UNSURE: 'word', NAME_TIE_OTHER_BOOK: 'name', ONE_FIGURE_OF_SEVERAL: 'figure'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
@@ -3229,6 +3340,8 @@ def notes_credit(record):
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
               # the name of the second book whose species word is the card's, beside the lettered name that this book ties
               **({'older': note['older'].strip()} if note['kind'] == NAME_TIE_OTHER_BOOK else {}),
+              # how many figures the sheet's legend numbers, beside the number of the one the picture shows
+              **({'figures': str(len(note['readings'][0]))} if note['kind'] == ONE_FIGURE_OF_SEVERAL else {}),
               # the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
               # (a plate that letters no name of a bird gives its number in the place of a lettered name)
               **({**({'number': note['number'].strip()} if 'number' in note else {}),

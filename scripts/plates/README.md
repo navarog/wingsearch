@@ -2804,6 +2804,13 @@ not say whether the year is the plate's own or its volume's, and the print lette
 `two-years-on-page` is for a page that gives a second year): only on a ground that does not rest
 on the year, or on a licence alone.
 
+*One numbered figure of a sheet of several.* A picture that is one figure alone of a sheet whose
+print numbers its figures and letters each in a legend, where the legend's line for the picture's
+number names the card's bird, the other figures are lettered with other names, and it was not
+read which of them are races of the card's bird and which are of another kind
+(`one-figure-of-several`; `another-bird` is for a page that says that its plate shows another bird
+than the card's, and `sex-not-told` for a sheet that letters a male and a female of one bird).
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2841,6 +2848,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 | `year-plate-or-volume` | the date in its credit is the one in the date field of its own page, which names the work and a volume of it and does not say whether the year is the plate's own or its volume's; the print letters no year | the page's word for the volume (`volume`), and the words of the page's date field and of the field that names the volume, quoted; the readings of the print that the record holds, none of which has a year | "The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year." |
+| `one-figure-of-several` | it is one numbered figure of a sheet of several, whose legend letters the other figures with other names, and it was not read which of those are races of the card's bird and which are of another kind | the picture's figure number (`figure`), the sheet's legend as each of two readers read it, line by line, alike (a figure whose name either reader doubts by its number alone), and the words of the plate's own page that name the birds of the sheet, quoted | "This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card's bird and which are another kind of bird." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2982,6 +2990,48 @@ is for a picture that shows one of the two, where neither the lettering nor a fe
 which: a record that says what its plate shows (`shows`) has no such note, and the import
 refuses the two together, a reading that lacks either word, one reading, and anything else in
 the note. The credit's sentence has no place. No plate came in with the kind itself.
+
+**`one-figure-of-several`: one numbered figure of a sheet of several.** Answered on 15 December
+2026. The sheet shows several figures, each with a small printed number, and a legend under the
+picture that names each number. The picture is one of them alone. The legend's line for its
+number names the card's bird: by a name of the card, by the name the plate prints, or by the name
+that another note of the record ties to the card's bird, which stands as it is. The legend
+letters the other figures with other names, and nothing that was read says which of them are
+races of the card's bird and which are of another kind:
+
+```json
+"read": { "name": [{ "on": "plate", "words": "2 Parus montanus (Baldenstein). Alpenmeise." }] },
+"notes": [{ "kind": "one-figure-of-several", "figure": "2",
+            "readings": [["1 <the legend's first line>", "2 Parus montanus (Baldenstein). Alpenmeise.", "3 <its third line>", "4"],
+                         ["1 <the legend's first line>", "2 Parus montanus (Baldenstein). Alpenmeise.", "3 <its third line>", "4"]],
+            "quotes": [{ "field": "Flickr tags", "words": "<the page's words that name the birds of the sheet>" }] }]
+```
+
+`figure` is the printed number of the figure the picture shows. `readings` are the sheet's legend
+as each of two readers read it, line by line, each line beginning with its figure's printed
+number: two lists, alike. They hold the line of the picture's figure, which the record quotes as
+read on the plate, and the lines of the other figures that both readers give letter for letter.
+**A name of which either reader doubts a letter is not given, in a note either**: its figure
+stands by its number alone (`"4"` above), so that the legend's figures are still counted. `quotes`
+are words of the plate's own page, each with its field, that name the card's bird among the birds
+of the sheet. The credit is given the figure's number and how many figures the legend numbers
+(`figure`, `figures`), and its one sentence says which figure of how many the picture is, that
+the print letters the others with other names, and that it was not read which of them are races
+of this card's bird and which are another kind of bird. **It says of no other figure that it is,
+or is not, the card's bird**, and it gives no name: the names of the sheet's other birds that
+the record holds under `also` stand in the credit's own line ("Also on the plate"), which the
+note neither says again nor changes. The import refuses the note without the figure's number,
+with a line that does not begin with a number (a sheet whose figures the print does not number
+has no such note), with a line that one reading alone gives or that marks a doubted letter
+(square brackets, a question mark, dots), with two lines of one number, with a legend of one
+figure, without a line for the picture's figure that has a name, where the record does not quote
+that line as read on the plate, where that line names the card's bird by no name of the card, of
+the plate's printed name or of a note of the record, where the line of another figure holds that
+name too, where no other figure has a name that both readings give, with words quoted from
+another page than the plate's own or words that do not name the card's bird, and with anything
+else in it, a sentence on which bird another figure is among it. That the page's words do not
+say which figure is which is for whoever writes the record: the import reads no page. No plate
+came in with the kind itself, and the rule is shown on a made-up record.
 
 **`race-not-told`: the card is a race, and the print letters the species alone.** Answered on
 13 December 2026: the card of a race may show a plate of its species, where the credit says what
