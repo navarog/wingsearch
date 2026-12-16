@@ -24,25 +24,31 @@ const STEP = 1 / 80
 
 // The plates the tests open. `box` is where the bird is in the picture (left, top, width, height)
 // and `tall` the frame's height in eightieths of its width, as the rule gives it for that box.
-// `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
-// the bottom, or columns at the right, are too faint for a screenshot to tell from the frame's white, and
-// by the pixels the bird ends there.
-interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom?: number, right?: number } }
+// `faint` is for a plate this site edited so that an edge fades to nothing: so many columns of the box at
+// the left or at the right, or rows at the top or at the bottom, are too faint for a screenshot to tell
+// from the frame's white, and by the pixels the bird ends there. A plate whose scene stays inside an oval
+// fades all round. A side that a line types no number for is a hard edge, and is held as one.
+type Side = 'left' | 'top' | 'right' | 'bottom'
+const SIDES: Side[] = ['left', 'top', 'right', 'bottom']
+interface Framed { id: number, name: string, box: number[], tall: number, faint?: Partial<Record<Side, number>> }
 // The three widest birds of the pack. All three are wider than the lowest frame, which is twice
-// as wide as tall: each stands in it with more room above and below. All three are edited plates:
-// the background was taken away and a soft patch of ground was kept under the bird. The first and
-// the third are leaves of books whose picture lies on its side on the leaf. The second is a dove.
-// The third is a plate of two terns, with a soft oval of ground under each: the picture ends at
-// the left and at the right with a tern's pale wing and tail, which a screenshot still shows.
+// as wide as tall: each stands in it with more room above and below. All three are edited plates.
+// The first two are plates of two birds whose scene stays inside an oval that fades to nothing all
+// round, two plovers on their shore and two sandpipers by their stream. At a side where the last
+// columns of such a box are too faint for a screenshot to tell from white, the line says how many:
+// the first at the left and at the right, the second at the left. Where a line says nothing, the
+// side is the hard edge of a bird, or so few rows or columns are too faint that the bounds take
+// them. From the third the background was taken away and a soft patch of ground was kept under the
+// bird: it is a leaf of a book whose picture lies on its side on the leaf.
 const WIDEST: Framed[] = [
+  { id: 490, name: 'Piping Plover', box: [73, 212, 355, 117], tall: 40, faint: { left: 10, right: 8 } },
+  { id: 227, name: 'Spotted Sandpiper', box: [73, 209, 355, 124], tall: 40, faint: { left: 7 } },
   { id: 660, name: 'Plain Chachalaca', box: [73, 206, 355, 129], tall: 40 },
-  { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
-  { id: 530, name: 'New Zealand Fairy Tern', box: [73, 201, 355, 140], tall: 40 },
 ]
-// The seventh widest, and the widest that was not edited after the cut.
+// The ninth widest, and the widest that was not edited after the cut.
 // The tests of a credit or of boxes that arrive late open its page.
 const PIPIT: Framed = { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 }
-// The ninth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
+// The twelfth widest, and an edited plate too: it was the widest, in the lowest frame too, until its
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
@@ -176,6 +182,40 @@ function drawn(screenshot: Buffer, perPixel = 1) {
     left: found.left / perPixel, top: found.top / perPixel, right: found.right / perPixel, bottom: found.bottom / perPixel,
     width: width / perPixel, height: height / perPixel,
   }
+}
+
+// The lines the test of the edges tries its own rule on: a plate's `faint` with one number changed.
+// An edge may be drawn three and a half pixels short of where it is looked for, or one and a half over,
+// so a change that moves the place by five pixels of the screen or more is refused whatever the plate:
+// `told` is the typed number that moves it that far for the plate as it is drawn. For each one of a typed
+// number the test moves the place by a step, the drawn picture's width over the width of the card's
+// picture. Where the card's picture is drawn, a step is a column or a row of the box as the screen has
+// it. Where the plate's larger picture is drawn, which is the bird's box alone, a step is shorter than
+// that, by the share the box has of the card's picture's width. For the plates this test opens `told`
+// is six or seven for the wide ones, four for the tall ones where the card's picture is drawn, and ten
+// where the phone draws a tall plate's larger picture, where a step is half a pixel. A smaller number
+// can hide inside the two bounds: the three or four rows that the plates with a cut perch or mound
+// type at their bottom do, and no line with one of them changed is tried.
+//   - a side that the plate types nothing for, a hard edge, typed as faint: by `told` columns or rows,
+//     and by each number that the plate types at another side;
+//   - a side that the plate types as faint, by `told` or more: with the number taken away, which is what
+//     the test said of a plate that fades all round while only two sides could be typed; and with twice
+//     the number.
+const TOLD = 3.5 + 1.5
+function planted(typed: Framed['faint'] = {}, told: number) {
+  const tried: { typed: Framed['faint'], side: Side, what: string }[] = []
+  for (const side of SIDES) {
+    const own = typed[side]
+    if (own === undefined) {
+      const others = SIDES.map(other => typed[other]).filter(number => number >= told)
+      for (const number of [Math.ceil(told), ...others])
+        tried.push({ typed: { ...typed, [side]: number }, side, what: `a hard edge at the ${side} typed as ${number} too faint to see` })
+    } else if (own >= told) {
+      tried.push({ typed: { ...typed, [side]: undefined }, side, what: `the ${own} at the ${side} taken away` })
+      tried.push({ typed: { ...typed, [side]: 2 * own }, side, what: `${2 * own} for ${own} at the ${side}` })
+    }
+  }
+  return tried
 }
 
 // The script that measures the boxes reads each picture's bytes itself (scripts/plates/webp-alpha.mjs,
@@ -312,22 +352,37 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         })
         const shift = { x: corner.left - Math.floor(corner.left + 1e-3), y: corner.top - Math.floor(corner.top + 1e-3) }
         const border = at.inner.left - at.line.left
-        const faint = {
-          bottom: (plate.faint?.bottom ?? 0) * at.picture.width / PICTURE.width,
-          right: (plate.faint?.right ?? 0) * at.picture.width / PICTURE.width,
+        // The four edges, as a line of the fixture types them, held against the picture of the frame that
+        // was just taken: each edge is looked for where the bird's box ends, and at a side that the line
+        // types as faint so many steps further in (a step is a column or a row of the box where the
+        // card's picture is drawn, and shorter where the larger picture is: see `planted`).
+        const perRow = at.picture.width / PICTURE.width
+        const edges = (typed: Framed['faint']) => {
+          const faint = {
+            left: (typed?.left ?? 0) * perRow,
+            top: (typed?.top ?? 0) * perRow,
+            bottom: (typed?.bottom ?? 0) * perRow,
+            right: (typed?.right ?? 0) * perRow,
+          }
+          const expected = {
+            left: border + room.left + shift.x + faint.left, right: border + at.inner.width - room.right + shift.x - faint.right,
+            top: border + room.top + shift.y + faint.top, bottom: border + at.inner.height - room.bottom + shift.y - faint.bottom,
+          }
+          for (const side of ['left', 'top'] as const) {
+            expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)
+            expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 3.5)
+          }
+          for (const side of ['right', 'bottom'] as const) {
+            expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 1.5)
+            expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 3.5)
+          }
         }
-        const expected = {
-          left: border + room.left + shift.x, right: border + at.inner.width - room.right + shift.x - faint.right,
-          top: border + room.top + shift.y, bottom: border + at.inner.height - room.bottom + shift.y - faint.bottom,
-        }
-        for (const side of ['left', 'top'] as const) {
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 3.5)
-        }
-        for (const side of ['right', 'bottom'] as const) {
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 1.5)
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 3.5)
-        }
+        edges(plate.faint)
+        // And the rule can fail: the same picture is held against the plate's line with one number changed,
+        // and each such line has to be refused at the side it changes. That is arithmetic on a picture that
+        // is already there, so it costs no second page.
+        for (const { typed, side, what } of planted(plate.faint, TOLD / perRow))
+          expect(() => edges(typed), `${said}: ${what}, and the test takes it`).toThrow(`the ${side} of what is drawn`)
 
         // Nothing scrolls sideways, the plate is inside the sheet, and its credit begins right under the frame.
         expect(at.page[0], `${said}: the page scrolls sideways`).toBeLessThanOrEqual(at.page[1])
