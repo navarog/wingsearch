@@ -14572,6 +14572,33 @@
     },
     "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit.": {
       "Translated": null
+    },
+    "The page of this plate names {author} as its author and describes that one as \"{called}\"; it does not say what that one did for this plate. A small line on the print, which two readings take for a printer's line, could not be read for certain. Who drew the bird is not known.": {
+      "Translated": null
+    },
+    "The sheet shows two birds of two kinds and letters a name for each, on two lines without figure numbers. The picture shows the {figure} bird, which is taken for this card's bird by the order of the two lines alone: no word that was read says which figure is which. The other bird is not in the picture.": {
+      "Translated": null
+    },
+    "The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the {figure} bird, which the page of this plate names as this card's bird. The other bird is not in the picture.": {
+      "Translated": null
+    },
+    "The print letters {maker} as its maker, and the credit names that one. The plate's own book says that its stones were drawn either by that maker or under that maker's direction, so whose hand drew the stone of this plate is not said.": {
+      "Translated": null
+    },
+    "The print letters {maker} as its maker, and the credit names that one. The plate's own book says that its stones were drawn either by that maker or under that maker's direction, and thanks that maker and an assistant, so whose hand drew the stone of this plate is not said.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. The list of names in its own book's account of the bird has {under}: the species word of this card's scientific name, under another genus and in another spelling. The list was read in the text of the scan as a machine read it; the printed page itself was not read.": {
+      "Translated": null
+    },
+    "The plate's own book says that the plate figures a male and a female. The sheet letters neither word, and nothing that was read says which bird is which.": {
+      "Translated": null
+    },
+    "The sheet shows this card's bird under the title {title} and, under a title of its own, {other}, a bird of another kind. That bird was left out of this picture.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, with the title {title}, and the page of this plate files it under this card's bird.": {
+      "Translated": null
     }
   },
   "parameters": {
