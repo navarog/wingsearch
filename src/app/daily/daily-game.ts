@@ -1,5 +1,6 @@
 import { BirdCard, isBirdCard } from '../store/app.interfaces'
 import { ClueRow, GUESS_LIMIT, compare, valuesOf } from './daily-clues'
+import { hasSentence } from './daily-hints'
 import { DayRecord, Progress, Result, guessCount, guessMark } from './daily-progress'
 import { keyOfDay, poolOf, scheduleKey } from './daily-schedule'
 
@@ -10,12 +11,19 @@ import { keyOfDay, poolOf, scheduleKey } from './daily-schedule'
  */
 
 /**
- * How many guesses must have been made before each hint may be asked for. The first hint names
- * the day's bird's set, the second the first letter of its name. Chosen with the modelled players:
- * a player who knows half the deck wins one game in five within eight guesses without hints, and
- * nearly all of them when both are taken as soon as they are offered here.
+ * How many guesses must have been made before each hint may be asked for. The first hint is a
+ * sentence about the day's bird (daily-hints.ts), the second names its set, the third the first
+ * letter of its name. The set and the letter are where they were while they were the only two, so
+ * what was found with the modelled players still holds: a player who knows half the deck wins one
+ * game in five within eight guesses without hints, and nearly all of them when the set and the
+ * letter are taken as soon as they are offered here. The sentence comes with the set, after the
+ * third guess, as a press of its own before it.
  */
-export const HINT_AFTER = [3, 5]
+export const HINT_AFTER = [3, 3, 5]
+
+/** The same for one bird: a bird without a sentence has the set and the letter alone, each at its place. */
+export const hintsAfter = (answer: Pick<BirdCard, 'Scientific name'>): number[] =>
+  hasSentence(answer) ? HINT_AFTER : HINT_AFTER.slice(1)
 
 export interface Game {
   number: number
@@ -58,7 +66,7 @@ export function gameOf(progress: Progress, number: number, birds: BirdCard[], an
     rows: guesses.map(bird => compare(valuesOf(bird), target)),
     result: day.r,
     hints: day.h ?? 0,
-    hintsOffered: day.r ? day.h ?? 0 : HINT_AFTER.filter(after => made >= after).length,
+    hintsOffered: day.r ? day.h ?? 0 : hintsAfter(answer).filter(after => made >= after).length,
     left: GUESS_LIMIT - made,
   }
 }
@@ -81,10 +89,10 @@ export function withGiveUp(progress: Progress, number: number): Progress {
   return day.r ? progress : withDay(progress, number, { ...day, g: day.g ?? [], r: 'gave' })
 }
 
-/** The progress after the next hint is shown, if one may be. */
-export function withHint(progress: Progress, number: number): Progress {
+/** The progress after the next hint of the day's bird is shown, if one may be. */
+export function withHint(progress: Progress, number: number, answer: Pick<BirdCard, 'Scientific name'>): Progress {
   const day = dayOf(progress, number)
-  const offered = HINT_AFTER.filter(after => guessCount(day) >= after).length
+  const offered = hintsAfter(answer).filter(after => guessCount(day) >= after).length
   const shown = day.h ?? 0
   return day.r || shown >= offered ? progress : withDay(progress, number, { ...day, h: shown + 1 })
 }

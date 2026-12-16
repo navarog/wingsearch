@@ -19,6 +19,7 @@ import { SHELL_WORDS } from './daily-route'
 import { dateOf, inPool, scheduleKey } from './daily-schedule'
 import { hintWords, shareText } from './daily-share'
 import { ownTiles, tilesOf } from './daily-tiles'
+import Hints from './daily-hints.json'
 import { useWords } from './daily-translate'
 import { WORDS, fill } from './daily-words'
 
@@ -267,13 +268,21 @@ describe('DailyPageComponent in another language', () => {
     guess(wrong[1], wrong[2])
     page.showHint()
     fixture.detectChanges()
+    // The first hint is the sentence about the bird. The stand-in language has no flavour text of
+    // any card, so the sentence is the English one, and says so.
+    expect(all('.hints li').map(line => line.textContent)).toEqual([Hints.hints[answer['Scientific name']]])
     expect(all('.hints li').map(english)).toEqual([true])
+    expect(english(one('.said'))).toBe(true)
+    // The second, the bird's set, is a sentence the language has no row for.
+    page.showHint()
+    fixture.detectChanges()
+    expect(all('.hints li').map(english)).toEqual([true, true])
     expect(english(one('.said'))).toBe(true)
     guess(wrong[3], wrong[4])
     page.showHint()
     fixture.detectChanges()
-    // The second hint is a row the language has.
-    expect(all('.hints li').map(english)).toEqual([true, false])
+    // The third hint is a row the language has.
+    expect(all('.hints li').map(english)).toEqual([true, true, false])
     expect(unmarked(one('.said'))).toBe(true)
   })
 
