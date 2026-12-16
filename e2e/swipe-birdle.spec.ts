@@ -260,12 +260,31 @@ const bandIn = (page: Page, holder: string) => page.evaluate(within => {
   }
 }, holder)
 
-/** No page has moved and no layer stands beside it: read after a pass of the page, because nothing can be waited for. */
+// Every layer of a drag that is put into a page is counted there, from the page's start: a touch
+// that the browser takes away springs back within a few frames, and a look at the page afterwards
+// would not know that a drag had begun.
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(beside => {
+    const seen = { layers: 0 }
+    Object.assign(window, { dragsBegun: () => seen.layers })
+    new MutationObserver(changes => {
+      for (const { addedNodes } of changes)
+        for (const node of Array.from(addedNodes))
+          if (node instanceof Element && node.matches(beside)) seen.layers++
+    }).observe(document, { childList: true, subtree: true })
+  }, BESIDE)
+})
+
+/**
+ * No page has moved, no layer stands beside it, and no drag has begun on this page since it was
+ * loaded: read after a pass of the page, because nothing can be waited for.
+ */
 async function nothingMoved(page: Page, where: string) {
   await pass(page)
   const now = await stands(page)
-  expect({ moved: now.moved, beside: now.beside, page: now.page[0], x: now.x }, `${where}: the page under the finger and the layer beside it`)
-    .toEqual({ moved: false, beside: null, page: 0, x: 0 })
+  const begun = await page.evaluate(() => (window as unknown as { dragsBegun(): number }).dragsBegun())
+  expect({ moved: now.moved, beside: now.beside, page: now.page[0], x: now.x, begun }, `${where}: the page under the finger, the layer beside it and the drags begun`)
+    .toEqual({ moved: false, beside: null, page: 0, x: 0, begun: 0 })
 }
 
 /** The middle of the window, where a finger begins that is not said to begin elsewhere. */
