@@ -5808,7 +5808,10 @@ With 721 birds it is about a two-hundred-and-sixtieth longer again (16 Dec 2026)
 four fifths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
-With 731 birds it is about a hundred-and-sixth longer again (16 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 731 birds it is about a two-hundred-and-eighteenth longer again (16 Dec 2026),
+nearly all of that tests of `e2e/bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
