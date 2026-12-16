@@ -489,6 +489,16 @@ It holds the page to having no way to the list of its own: its head is the puzzl
 It holds the sheet that says how to play to opening by itself until it has been closed once in the browser,
 by each of its ways out,
 and to what the browser's one entry holds then (see "The daily puzzle", Storage).
+It holds the hints as well (see "The daily puzzle", the hints):
+the sentence about the bird and its set offered from the third guess and the first letter from the fifth,
+a bird without a sentence offered the two hints it had,
+and a game that was kept with one hint or two shown the first of the three,
+with the next one press away.
+`src/app/daily/daily-hints.spec.ts` holds which bird has a sentence and which text is the hint in a language:
+the card's own flavour text where the hints' file lists the bird for the language,
+and the English sentence,
+which says that it is English,
+everywhere else.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -1458,6 +1468,30 @@ and the band's door "Cards" hands the count its name from the band's code;
 no file under `src` has the large name or names the painted flycatcher,
 and the box around the app has its height and its column from 850px and no other rule;
 and the page that Birdle's address is served with changes its block for the band at steps of the band's stylesheet or of the puzzle's.
+`test/daily-hints.test.mjs` holds the sentences of Birdle's first hint,
+`src/app/daily/daily-hints.json` (see "The daily puzzle", the hints):
+every card that can be a day's bird has a sentence in the file or stands in the typed list of `scripts/daily/hints.mjs` with why it has none,
+never both,
+and no other card has either;
+no sentence holds a word of its bird's English name or of its scientific name,
+by a reading of the test's own,
+which knows a word in the plural,
+a word of four letters or more inside a longer word and a word less its ending,
+and which the test tries on sentences of its own first;
+the file is,
+byte for byte,
+what the script makes of the card data and the language files;
+a sentence is its card's printed flavour text or differs from it only where the name gave way to "this bird",
+"these birds",
+"bird" or "birds",
+which the test tries on planted sentences,
+and has five words or more;
+and a bird is listed for a language only where that language's file has the bird's own name and a flavour text of it,
+the English sentence is the printed text,
+and the text holds no word of the bird's name in that language,
+in English or of its scientific name,
+by a rule for bent words that the test tries first,
+with no bird listed for a language that sets no spaces between its words.
 `test/look-words.test.mjs` holds the words of the new look,
 `scripts/look/strings.json` (see "The tokens and the words of the new look"):
 the file lists each string once,
@@ -3792,6 +3826,33 @@ that nothing the card adds tells one day from another or the day's bird from any
 and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
+`e2e/daily-hints.spec.ts` holds Birdle's hints on the build (see "The daily puzzle", the hints),
+with the sentences it expects read from the hints' file:
+the first hint as the sentence about the day's bird and not the bird's set;
+the set after the same guess and the first letter after the fifth,
+with no hint before the third guess;
+with every hint shown,
+nothing that names the bird in the page's markup,
+the address,
+the title or what the browser keeps,
+no hint in the page before it is asked for,
+and no press asking a server for anything;
+a bird without a sentence with the two hints every bird had;
+in German the bird's own flavour text where the file lists the bird,
+with no mark,
+the English sentence where it does not,
+which says that it is English,
+and in Japanese the English sentence;
+the keyboard,
+from the field to "Guess",
+the hint's button and "Give up",
+with the field given the keyboard after a press and a screen reader told the newest hint;
+the count told the hint's one name once however many hints are shown;
+the shared text of a game with three hints and the reveal's flavour text as printed;
+and at 1280,
+390 and 320px the row and the list inside the page,
+the file's longest sentence wrapped inside its panel,
+and the guess box beside its list no taller than it was while a game had two hints.
 `e2e/daily-help-once.spec.ts` holds Birdle's sheet "How to play" to opening by itself until a visitor has closed it once in that browser (see "The daily puzzle", Storage),
 each story from a browser that holds nothing:
 a first visit,
@@ -11183,6 +11244,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Because one chunk is now loaded on demand, the builder splits the first load into two script files (a shared chunk, preloaded from `index.html`, and `main`).
   `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
   The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
+  **The sentences of the first hint are in that chunk and in no script of the first load**: `daily-hints.json` is read by the game's code alone (the hints, below).
+  With them the chunk is 142 kB, 41 kB gzipped, where it was 84 kB and 22 kB (16 Dec 2026).
 - **The day is the visitor's own calendar day** (`daily-schedule.ts`): No. 1 is 5 December 2026, counted in whole calendar dates, never by dividing a time span.
   So a visitor further east has a bird up to about a day before one further west; that is the price of a new bird at everyone's own midnight.
   A clock before the first day shows No. 1, and the countdown on the solved page then runs to the end of the first day (`nextBird`): the midnight that begins the first day brings no new bird.
@@ -11200,10 +11263,62 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
 - **The answer is nowhere before the game is over**: not in the address, the title, the built page, a request (its picture and its card's symbols are asked for by the reveal only) or an event.
   Nor can the page be asked: a history entry that names the day's bird opens no card until the game is over (see "A guessed bird's card" below).
   In `localStorage` a guess is a hash of the scientific name (`guessMark`), so the day's bird is not readable there either.
+  A hint that is not shown is not in the page, and of the hints the browser keeps how many were shown and never a text.
+  The first hint is a sentence about the bird that holds no word of its name (the hints, below).
   The guess box is not the site's search: nothing typed is dispatched to the store or written to the address.
 - **The clues and their numbers** (`daily-clues.ts`): eight guesses, "close" within 10 cm, 1 point, 1 egg, hints offered after the third and the fifth guess (`daily-game.ts`).
   They come from playing every bird of the pool with modelled players; change one only with that simulation run again.
+  **The two hints of those numbers are offered where they were**: the bird's set after the third guess and the first letter after the fifth.
+  The sentence that is offered before them came later, with no game played by a model for it.
   Two birds share all seven clues (Mountain Chickadee, Red-Breasted Nuthatch): a row that matches on everything and is not the bird says so.
+- **The hints** (`daily-game.ts`, `daily-hints.ts`): a game has three, each shown by a press on the one button under the guess field, in one order.
+  The first is a sentence about the day's bird, the second names the bird's set, and the third gives the first letter of its name.
+  The sentence and the set can each be asked for after the third guess, by two presses of the button, and the letter after the fifth (`HINT_AFTER` is `[3, 3, 5]`).
+  **The sentence is the card's printed flavour text with the bird's own name taken out, and no sentence is worded by hand.**
+  `src/app/daily/daily-hints.json` has it for every card that can be a day's bird and has one, by the card's scientific name, because ids are positions.
+  `node scripts/daily/hints.mjs` makes the file from the card data and the language files and prints how many cards have a sentence and how many have none.
+  `--check` writes nothing and says whether the file is what the script makes, and `--tables <folder>` writes what was changed and what was left out as tables for a reader.
+  The rule is typed in the script.
+  Where a text names its bird, by the whole name or by the end of it, the name gives way to "this bird", "these birds", "bird" or "birds", and nothing else of the text changes.
+  A text that still holds a word of the bird's English name or of its scientific name after that has no sentence.
+  Neither has a text that reads badly without the name or says something else without it.
+  The script's typed list (`NO_SENTENCE`) names each such card with its reason, and the script stops at a card that is in neither.
+  A word counts as a name's word as it stands,
+  in the plural,
+  inside a longer word where it has four letters or more,
+  and less its last two letters where four are left;
+  a colour or a size in a name is a word of the name.
+  **A bird without a sentence has the two hints every bird had**: its set after the third guess and the first letter after the fifth (`hintsAfter()`).
+  **In another language the hint is the card's own flavour text only where the file lists the bird for that language** (`own`),
+  and the English sentence everywhere else,
+  which then says that it is English (`lang="en" dir="ltr"`).
+  A bird is listed for a language where four things hold.
+  The language's file has the bird's own name and a flavour text of it.
+  The English sentence is the printed text as it is, so the English text names the bird nowhere.
+  The language's text holds no word of the bird's name in that language, of its English name or of its scientific name.
+  And the language sets spaces between its words, which Japanese does not.
+  A word of a text counts as a name's word there where the two are the same,
+  where they begin with the same four letters,
+  or three in two short words,
+  and where one holds the other or the other less its ending.
+  A language's text is shown as the card has it: no word of it is changed.
+  **After a change of the card data or of a language's file, run `node scripts/daily/hints.mjs`**: `test/daily-hints.test.mjs` fails until the file is what the script makes.
+  The page puts the lines together in `hintLines` of `daily-page.component.ts`,
+  so a hint that is not shown is not in the page;
+  a press asks no server for anything,
+  and the browser keeps how many hints were shown (`h`) and never a text.
+  The count is told that a hint was shown by the one name it had, `birdle-hint`, once for a page load, and never which hint.
+  The text a game shares says how many hints were shown, three at the most.
+  **A game that was kept with one hint shown, from before the sentence, shows the sentence in its place, with the set one press away.**
+  One that was kept with two shows the sentence and the set, with the letter one press away.
+  Nothing is written into the kept entry for it, and its `v` stays 1.
+  The sheet that says how to play names the third and the fifth guess, as it did.
+  **The list of hints is the last part of the guess box, which stays at the window's top, so the box is taller with three hints than it was with two.**
+  With the file's longest sentence,
+  which takes three lines on a phone,
+  the box is 285px tall on a phone 320px wide and 287px on one 390px wide,
+  where it was 220 and 222px at the most (measured on 16 Dec 2026).
+  **Not built**: a fact from the bird's own page as a hint, for the birds without a sentence.
 - **A tile never says it by colour alone** (`daily-tiles.ts`):
   each state has its own mark (`=`, `≈`, `↑`/`↓`, `↑↑`/`↓↓`, `×`),
   border and band,
@@ -11434,6 +11549,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   One made of two rows of which the language has only one is marked as neither.
   A bird's name is the card's own, marked with `englishOnly()` where the language file lacks it.
   The flavour text in the reveal is the card's own `Flavor text`, in the site's language where the card data has it, and marked the same way.
+  The sentence of the first hint is no row of the sheets: it is a card's text, the English one of the hints' file or the card's own in the language, and its line says which (the hints, above).
   Six things are said in English without the mark,
   for the reason the rest of the site has:
   the guess box's `placeholder` (`lang` on the box would be the language of what is typed into it, which is a bird's name in the site's language),
@@ -20005,6 +20121,9 @@ on the committed record and on changed copies in a temp folder,
 `art-wanted.test.mjs` runs `art-wanted/art-wanted.mjs`,
 which needs Node and nothing else,
 on the committed list and on changed copies in a temp folder,
+`daily-hints.test.mjs` runs `daily/hints.mjs`,
+which needs Node and nothing else,
+in memory,
 `readme.test.mjs` runs the check of `readme/check.mjs`,
 which needs Node and nothing else,
 on the front README and its two pages and on changed copies in memory,
@@ -20023,7 +20142,7 @@ and on the build `tools/card-pages/share-picture.test.mjs` has that script draw 
 in the browser that draws the cards' link previews,
 and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with five additions:
+with six additions:
 the four scripts in `fonts/` make five font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site"),
@@ -20037,6 +20156,10 @@ which is part of the bundle (see "A bird's page").
 The fifth is the list of the birds for which no free painted plate was found,
 `src/app/art-wanted/art-wanted.json`,
 which `art-wanted/art-wanted.mjs` writes and which is part of the bundle too (see "The sign that asks for hand-made art").
+The sixth is the sentences of Birdle's first hint,
+`src/app/daily/daily-hints.json`,
+which `daily/hints.mjs` writes and which is part of the puzzle's own code,
+loaded with the puzzle (see "The daily puzzle", the hints).
 **One script is run where a build begins**: `i18n/pages.mjs` (`npm run i18n:pages`), with which `start`, `build`, `build-local`, `build-pages` and `build-preview` begin.
 It makes a language's texts of the part about the bird from the language's pages memory, into `src/assets/data/bird-texts/`, which is not committed (see "The part's texts in a language").
 It is plain Node with no package and makes no request, and with no pages memory, which is today's state, it writes nothing.
