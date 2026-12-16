@@ -5590,12 +5590,13 @@ the page shows a note in the map's place and the record has no list for the map,
 so the tests go by the birds of the index that have a list (`WITH_A_MAP`),
 the per-bird test asks for one map or for none by the same list,
 and the two helpers that wait for a map's lands (`allArrives`, `picturesLost`) wait only where the part draws a map.
-Three pages are such pages,
-two since the batch of 12 Dec 2026 and the third since that of 14 Dec 2026,
+Four pages are such pages,
+two since the batch of 12 Dec 2026,
+the third since that of 14 Dec 2026 and the fourth since that of 16 Dec 2026,
 and the per-bird test asks each for no map:
 two have a map of recorded sightings,
 which stands alone at the end of their part,
-and the other has no map at all.
+and the other two have no map at all.
 The rule was tried on a made-up entry, in a copy of the repository and of a build: one bird's file with the note in its map's place, its record following it and its list taken away.
 The maps' tests as they were failed there,
 waiting for a map that is not on the page,
@@ -6588,6 +6589,7 @@ it is about a two-hundred-and-sixtieth longer again,
 four fifths of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
+With 731 birds, on the same day, it is about a hundred-and-sixth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

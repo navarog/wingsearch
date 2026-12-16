@@ -5653,6 +5653,7 @@ With 721 birds it is about a two-hundred-and-sixtieth longer again (16 Dec 2026)
 four fifths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
+With 731 birds it is about a hundred-and-sixth longer again (16 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -5731,7 +5732,9 @@ With 713 birds the job took 27 min 50 s on the run of pull request 297 on 15 Dec
 With 713 birds the job took 26 min 58 s on the push of that change to master on 15 Dec 2026.
 With 713 birds the job took 20 min 12 s on the run of the change after that, pull request 298, on 15 Dec 2026.
 With 714 birds one machine took 32 and a half minutes over the file on 15 Dec 2026, and no run of the workflow has timed the job with 714.
-With 721 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026, and no run of the workflow has timed the job with 721.
+With 721 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026.
+With 721 birds, on the pull request's run of the change that brought two more plates on 16 Dec 2026, the part `others` took 7 min 55 s and the three shares 1 min 57 s, 1 min 43 s and 1 min 39 s.
+With 731 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026, and no run of the workflow has timed the job with 731.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -9479,7 +9482,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 702 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 711 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -9674,8 +9677,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 721 birds it is 31.6 kB,
-  and the first load is 0.3 kB more than it was at 714 birds (0.1 kB gzipped),
+  at 731 birds it is 32.0 kB,
+  and the first load is 0.4 kB more than it was at 721 birds (0.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -9886,30 +9889,30 @@ The pages come in batches, and nothing here is written for a number of them: a t
   The frame draws such a part as it is: it finds no map and asks for no lands.
   A map of recorded sightings of such a bird stands in a section of its own at the part's end, after the sources, under the heading "Sightings", with no chip and no arrow (`framed()`).
   The browser tests of the maps go by the birds that have a list for the map (`WITH_A_MAP` in `e2e/bird-side.spec.ts`).
-  **Three pages of the repository are such pages**, two since the batch of 12 December 2026 and the third since that of 14 December 2026.
-  The articles of two name a land of the map's set and do not say that the bird lives there:
+  **Four pages of the repository are such pages**, two since the batch of 12 December 2026, the third since that of 14 December 2026 and the fourth since that of 16 December 2026.
+  The articles of three name a land of the map's set and do not say that the bird lives there:
   their note begins "Not shown:",
   and the box behind it says where the name stands and why the map does not show it.
-  Each of those two birds has a map of recorded sightings, which stands at the part's end as said.
+  Two of those three birds have a map of recorded sightings, which stands at the part's end as said, and the third has none.
   The article of the other names no land of the set: its note begins "Looked for, and not found:", and the page has no map of either kind.
-  The count without cookies is told `view-bird-maps-sightings` by the first two and `view-bird-maps-none` by the third, each beside `view-bird-part`.
+  The count without cookies is told `view-bird-maps-sightings` by the first two and `view-bird-maps-none` by the other two, each beside `view-bird-part`.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 721 birds of 16 December 2026,
+  For all 731 birds of 16 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
   read to the end,
   254 to 403 kB where the page has a map,
   with a book's picture of up to 134 kB,
-  and 9 kB on the one page that has no map and no picture.
+  and 9 and 15 kB on the two pages that have no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 721 birds as with 714: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 731 birds as with 721: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -10217,15 +10220,15 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-702 of them are birds that have the part "The bird":
-the page of 700 has the frame in the Range section,
+711 of them are birds that have the part "The bird":
+the page of 709 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 25 have no part, and their page ends with the map alone.
+The other 16 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
-19 of the 20 have the part: 18 show their range map alone, as before, and one shows no map; the page of the other one is what it was.
+All 20 have the part: 18 show their range map alone, as before, and two show no map.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
@@ -10464,7 +10467,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 721 birds is 11.1 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 731 birds is 11.3 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
