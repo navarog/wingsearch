@@ -1,0 +1,923 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "After a bird caught in 1898 no more could be found, and the takahē was taken for extinct. Fifty years later, in November 1948, living birds were found again in a lonely valley of the Murchison Mountains, in the South Island.",
+   "key_sha256": "0318e9235bccbb89d7cf7eb0781f74168b206492a6d01ab3428058d1da752957",
+   "note": "The grounds say \"another bird was […]\" and \"Fifty years later … rediscovered in November 1948 … in an isolated […]\". The line restates these plainly.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "found1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The search was carefully planned. Geoffrey Orbell, a doctor based in Invercargill, led it; it began when an unknown bird’s footprints turned up near Lake Te Anau.",
+   "key_sha256": "a454e2735dd92c37f832640adf8b414d79cd94d2fb03d7d2c9f53a212f5946d5",
+   "note": "The grounds say \"carefully planned search\", \"expedition led by […]\" and \"The expedition started […]\". The search and the expedition are the same event in these sentences.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "wp:Rediscovery/p1/s1",
+    "wp:Rediscovery/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "found2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Two takahē were caught, photographed and let go again.",
+   "key_sha256": "ebf0a043831ec7cade302238735e54626ea41cccd8dca0d768d81476b90ab738",
+   "note": "The grounds say \"Two takahē were […]\".",
+   "rests_on": [
+    "wp:Rediscovery/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "hope1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "A book of 1888 says the bird was supposed to be nearly extinct: three were known. Yet its writer thought it fair to infer that many were still alive:",
+   "key_sha256": "e0db73e56dc028a1d257dad9041590ffde2d834eba4186959ead565941769ac3",
+   "note": "Buller's book of 1888 says \"a bird supposed to be nearly extinct\", \"the three known examples\" and \"I think it may be fairly inferred that many yet survive\". The source kind and year match, and \"thought it fair to infer\" keeps the hedge.",
+   "rests_on": [
+    "range9",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "len",
+   "kind": "fig",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Length, on average: 63 cm",
+   "key_sha256": "fc900b2660cd89fa99fb458615ef8a2f5555016fc9287a24eb8ab6d7429af412",
+   "note": "The grounds say \"Its overall length […]\", which gives the same number, unit and averaging.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "height",
+   "kind": "fig",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Standing height: about 50 cm",
+   "key_sha256": "7f1c4e8080e8e9ae1b332be6047e827fe4f1e22c4db6ef31afa0901672e8101a",
+   "note": "The grounds say \"Its standing height […]\", and \"about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "what1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It is a swamphen that cannot fly, and no living bird of the rail family is bigger. Its build is stocky and powerful: the legs are short and strong, the bill massive.",
+   "key_sha256": "de6129bbf57a327f39ec10a53071ca37a58bb3aed5708de046777d6577f647d5",
+   "note": "The grounds say \"a flightless swamphen … the largest living […]\" and \"a stocky, powerful […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "weight1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Males weigh about 2.7 kg on average and females about 2.3 kg; weights run from 1.8 to 4.2 kg.",
+   "key_sha256": "b4b0428fe827959a345b5a5010ea4e81262d07cbdf9448e70448cc17802718c2",
+   "note": "The grounds say \"average weight is […]\". The figures and the hedge are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "look1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Grown birds have silky, shimmering feathers. The wings are peacock blue. The head, the neck and the underside are mostly navy blue or dark blue, and the back is teal and green.",
+   "key_sha256": "b734aabbba9058a86818719e83a3326e4357f176d6b3fe20ac2fad3210be9af2",
+   "note": "The grounds say \"silky, iridescent, and […]\" and \"The back and […]\". The line says only these things.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "look2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The frontal shield is bright scarlet, the legs are scarlet too, and the bill is red.",
+   "key_sha256": "1b39ea55800a6e23a24eb7b6a0edd4ebed442dc46989042762167ef81bfb2e6f",
+   "note": "The grounds say \"bright scarlet frontal shield\", \"carmine beaks marbled […]\" and \"Their scarlet legs\". Calling the carmine bill red is a plainer wording.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Today it is found in alpine grassland, the kind of country it likes best.",
+   "key_sha256": "b21765e1a9f860257c3a38d6fe4f9a52073f167aec9058014fc5248ccf6afb9a",
+   "note": "\"currently found in […]\" and \"preferred habitat is […]\" carry both \"today\" and \"the kind of country it likes best\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "When snow comes it leaves the grassland and goes down into scrub or forest.",
+   "key_sha256": "3b65eafdc8e77b5e299d51e7f3ae75a44bd4597b4bd040efe5d142cad35834be",
+   "note": "\"remains in the […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "A book of 1888 called the bird’s home rough and extremely hard to reach, a very broken and rugged country.",
+   "key_sha256": "f0f13ea772a65269757bc510956f35dca337a6c01e5e65c240eded2dbaa1fd75",
+   "note": "Buller 1888 (p. 89): \"rough and inaccessible in the extreme\"; (p. 93): \"very broken and rugged country\". The source kind and year are right.",
+   "rests_on": [
+    "habits2",
+    "range16"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The book tells of one bird found on the flats after exceptionally severe weather. It was supposed, the book says, that the weather had driven the bird down from the high country.",
+   "key_sha256": "209bbd95a9ebb38f36c1201decaad3af90d5750a37cf599148405abb73e148e9",
+   "note": "\"The weather had been exceptionally severe, and it is supposed that this was how the Notornis came to be found on the flats, having been driven down from the high country\"; the line keeps the hedge \"supposed\".",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "food1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Mostly it eats leaves: those of Chionochloa tussocks, and those of other alpine grasses. Shoots, grass and insects are eaten too.",
+   "key_sha256": "5dd8d1d95755fd3cbdda7b035d7e5777696ceaafb305ecb995d157bc453131ad",
+   "note": "\"eats grass, shoots […]\"; \"mostly\" matches \"predominantly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "food2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Often a takahē can be watched as it plucks a stalk of snow grass, grips it in one claw and eats nothing but the soft parts at the bottom; the rest is dropped.",
+   "key_sha256": "3c1d2afbb1a1e302749e0bd2444342ebab71c97f8590c40580dd5d95c0735983",
+   "note": "\"can often be […]\"; the line keeps \"often\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Those soft lower parts seem to be the food it likes best.",
+   "key_sha256": "41e8cdbe7d28593a43a7b896c62d4563399a443d7262545bb83978cbaddb3ab7",
+   "note": "\"which appears to […]\"; the line keeps the hedge as \"seem\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "be3575fa55054e6221e960a1b4289e3dcdb50e1aa2f346e5e73d8095e60fddc1",
+   "note": "\"lays one to […]\" gives 1–3 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "survive",
+   "kind": "fig",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Chicks that survive: 25–80%",
+   "key_sha256": "d8d5dcd52f434de64012e3b4f509238cbe3b67b7219bfac10e92dd69e31d1fd6",
+   "note": "\"The chick survival […]\"; the span and unit match, and leaving out \"depending on location\" is an omission, not a change.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Its nest is bulky and sits beneath bushes and scrub.",
+   "key_sha256": "a41973bf92b6f934f7d2bdd8b73674c8c7bd963ac474e10e2e7e097ed65db47c",
+   "note": "\"It builds a […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The eggs are buff.",
+   "key_sha256": "7e82d6771eaed7ec239b9e27e9e2ce10c01f41612bf2e97f795ff97dbf2bf543",
+   "note": "The source says it \"lays one to […]\"; the line keeps only the colour, which is a fair omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It has one mate. A pair keeps together for 12 years or more, probably even for life.",
+   "key_sha256": "36ab5c6d6ea3dd2dd4733e2f5e49acd7c552e0e54f94ac35ea2d346fd43d96da",
+   "note": "The source says it is \"monogamous, with […]\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "A newly hatched chick is covered in fluffy jet-black down and has very large brown legs.",
+   "key_sha256": "ac10716198044864da7a7a70649f8801b8d7b2b09bc37d0541fc82972e60879a",
+   "note": "The source says chicks \"are covered […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It stays put rather than migrating, and it holds a territory of its own.",
+   "key_sha256": "522da1fe909c15950e9ee32ef49e0ed6a29cad758cf58654bc5296117390dae6",
+   "note": "\"Sedentary\" carries \"stays put rather than migrating\", and \"It is territorial\" carries holding a territory. The descent to forest in snow is left out, not denied.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It cannot fly, yet its reduced wings sometimes help it to scramble up slopes.",
+   "key_sha256": "99c9a9c4bcf36b6ec605ce630f200c1627a0b0b5813398d1dd85e06f5763842d",
+   "note": "The source says that although flightless, it \"sometimes uses its […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It is a noisy bird. Its contact call is easily mistaken for a weka’s, though it is generally deeper and rings more.",
+   "key_sha256": "01d3f8c2230d0e3f44e115b29346eac86730a5f5a7a34414a4e7d3d2abf1875f",
+   "note": "The source says the birds \"are noisy\" and the contact call […]\". The line keeps \"generally\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It also has a warning call, which gives no hint of the direction it comes from, and a loud call.",
+   "key_sha256": "6bfa1aa53855c684f910bf93a499c619030fa0a871b36795d8f0d9c4bd522e61",
+   "note": "The source names \"a non-directional […]\". \"Gives no hint of the direction\" is a plain rendering of non-directional.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "which",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "doubt",
+   "line": "The South Island is filled whole, though the 1888 book names only its south-west part. The two islands and the lake where the book’s three birds were taken are not drawn: the map has no area for them.",
+   "key_sha256": "408ab0ff80515f1288389994535193e72a39cc9ab09199863881d97a44b86089",
+   "note": "Filling South Island whole for \"South-west portion of South Island\" agrees with T4 and T11, and the map lists the islands and Te Anau Lake as \"Named in the book, not drawn\". But the reason given, \"the map has no area for them\", is stated in no ground or ruling, and the lake lies within the South Island that is filled.",
+   "rests_on": [
+    "range15",
+    "habitat11"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It lives nowhere in the world but New Zealand.",
+   "key_sha256": "35f863fe12fe23c987e5f73507ccd28a1397693fc42955e0a2bc0cdcf7b2534c",
+   "note": "Wikidata says \"endemic to: New Zealand\" with a referenced source (NZTCS), which carries \"nowhere in the world but New Zealand\".",
+   "rests_on": [
+    "wd:P183:1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It is still found in the Murchison Mountains, the very place where it was discovered again.",
+   "key_sha256": "3cdb312e259d232b0f349b0be8ddb73df6b6bfccb904427ce198a7feafdfe688",
+   "note": "The source says \"The species is […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "People have moved small numbers to five offshore islands that are free of predators: Maud, Mana, Kapiti, Motutapu and Tiritiri Matangi.",
+   "key_sha256": "ce0dd98661de6544f1232bfd49b16ecd66eb15ecc4980ed558792a654a9c4116",
+   "note": "The grounds read 'translocated to five […]'. The line names the same five islands in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "In 2018 eighteen birds were set free in Kahurangi National Park. In August 2023 eighteen more were released at Greenstone Station, in the valley called Upper Whakatipu Waimāori.",
+   "key_sha256": "0e7a10197d25bdef3d5a1fb1dd316260dcbe348f74e3b1c746a8790ca0ebc248",
+   "note": "The grounds give 'In 2018, eighteen ... reintroduced to the […]' and 'August 2023, eighteen […]'. The line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "A book of 1888 knew three birds. It says the first was taken in 1849 on Resolution Island, the second nearly three years later on Secretary Island, and the third in December 1879 on the east side of Te Anau Lake.",
+   "key_sha256": "a258c9c786e786256a29c8ea34848c842637e4cff2806e757ef8716e54903261",
+   "note": "Buller's 1888 second edition gives 'the three known examples', 'first recorded specimen (in 1849) ... Resolution Island', 'nearly three years later, on Secretary Island' and 'in December 1879, on the eastern […] Te Anau Lake'. The year and kind of source are right.",
+   "rests_on": [
+    "habitat11",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The bird is still threatened. Its NZTCS status was Nationally Critical until 2016, when it was lowered to Nationally Vulnerable.",
+   "key_sha256": "768c5ed1be626fc894408aca1799217cc1f380362c2f79c4c420542bc81c963a",
+   "note": "The ground reads 'still a threatened […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p2/s9"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "con1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Competition with deer cut the population from 400 to 118 in 1982.",
+   "key_sha256": "597ab882d7f0286d49dd60d5aa70dc7a60a5c266363974fe0a8a36f4ad599513",
+   "note": "The ground reads 'population was at […]'. The line keeps the cause, the figures and the year.",
+   "rests_on": [
+    "wp:Takahē_population,_conservation_and_protection/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It has grown since: 263 at the start of 2013, 418 in 2019 and around 500 as of 2023.",
+   "key_sha256": "d751263a315e4dcf35f0d47423792334aa24ead4b80a205fd312692e46697c82",
+   "note": "The grounds give '263 at the […]' and 'As of 2023 […]'. The line keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Population/p1/s2",
+    "wp:Population/p1/s5",
+    "wp:Population/p1/s6"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "con2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Too much hunting, the loss of its habitat and predators brought in from outside all played a part in nearly wiping it out.",
+   "key_sha256": "503b4c97804be5729d8d8bfc1eabf18fbeab1c3f6dcadc0d63b1b9ceb98f262e",
+   "note": "The ground reads 'over-hunting, loss […]' in the near extinction. The line says this in plainer words.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Red deer compete with it for food, and stoats prey on it.",
+   "key_sha256": "e481e007436b723df64c25ea08e4c0b670e2d6d5f1405e4666b49dd58213c6bb",
+   "note": "The ground reads 'red deer ... represent a severe […]'. Leaving out 'severe' adds nothing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "con3",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The Department of Conservation of New Zealand manages the bird. It runs a breeding centre close to Te Anau, with up to 25 pairs for breeding. Deer are kept strictly in check in the Murchison Mountains.",
+   "key_sha256": "29fbf548c2783e65c3f9c19b0219f41fe2520729d23e56d725b889b0ad7b7fe2",
+   "note": "The grounds give 'managed by the […]' and 'stringent control of […]'. The line keeps 'up to'.",
+   "rests_on": [
+    "wp:lead/p2/s7",
+    "wp:Future_efforts_for_protection/p2/s3",
+    "wp:Future_efforts_for_protection/p3/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Sealers with dogs caught a large bird in Dusky Sound. They kept it alive on their schooner for three or four days, then killed it, roasted it and ate it. They found it delicious.",
+   "key_sha256": "5ce9464b0bd0931e3aa4381911213507ffe59439d1a152e64e1b4917417c0005",
+   "note": "The grounds say sealers in Dusky Sound 'chased with their dogs' a large bird, which was 'captured' and 'kept alive three […]', and it was 'declared to […]'. The line matches.",
+   "rests_on": [
+    "wp:Scientific_description_and_naming/p2/s1",
+    "wp:Scientific_description_and_naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Walter Mantell got the skin from them. His father saw that this was a living bird which, up to that day, was known from fossil bones alone.",
+   "key_sha256": "340951c678a196ea58545b05fffbe9dd112251d609f89c235bed469d9e3499b0",
+   "note": "Grounds: Walter Mantell 'secured the bird's […]'. His father 'realised this was […]'. The line leaves out the name Notornis, which is no fault.",
+   "rests_on": [
+    "wp:Scientific_description_and_naming/p2/s3",
+    "wp:Scientific_description_and_naming/p2/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Staff at a breeding centre opened in 1985 fed the chicks with hand puppets that played the contact calls of grown birds. This was to help stop the birds from becoming imprinted on people. The method was not used after 2011.",
+   "key_sha256": "8e1a62b85180c2b529c71b344ed91b271fc956e6a6617b2867cb2b7795c34424",
+   "note": "The grounds give the centre opened in 1985, 'hand-held puppets […]' to prevent imprinting on humans, and 'not used after 2011'. The line carries all of this.",
+   "rests_on": [
+    "wp:Takahē_population,_conservation_and_protection/p3/s1",
+    "wp:Takahē_population,_conservation_and_protection/p3/s3",
+    "wp:Takahē_population,_conservation_and_protection/p3/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "There is a record of a takahē at Zealandia eating a paradise duckling. Such behaviour had not been known before.",
+   "key_sha256": "fce852fee193d937a6c0805f46b560e1dad0112ec10e7255827cfa8248855eec",
+   "note": "Grounds: 'recorded feeding on […]' and 'this behaviour was […] line matches both.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "It is often called simply takahē, a short name that it shares with the North Island takahē, which died out in the 14th century.",
+   "key_sha256": "b06e13bb049cbb8cf055cbcb0f186b187c7471da132e5e5a2865a43cb6d938f0",
+   "note": "Grounds: 'often known by […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The bird’s name goes back to takahi, a Māori verb that means to stamp or to trample.",
+   "key_sha256": "a5f19ab5b546999cfece6d0cef3969ad3d1b53d4d883c408cd36b0e7b661d89e",
+   "note": "Grounds: 'comes from the […]'. The line matches.",
+   "rests_on": [
+    "wp:Scientific_description_and_naming/p2/s7"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Notornis is another name for the two takahē species.",
+   "key_sha256": "f62ff03170222b93867deb975b64c56896ac6a73cf3052e5dd66f1710268c6bc",
+   "note": "Grounds: 'The two takahē […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The anatomist Richard Owen coined the name Notornis, meaning southern bird, in 1848. He made it for fossil bones found on the North Island in 1847, and called that species Notornis mantelli.",
+   "key_sha256": "d53924b6c04a9d214c979fbfd17fc7589baa8556888395cd1955ab5c968893f1",
+   "note": "Grounds: Owen coined Notornis ('southern bird') in 1848 for fossil bones found in 1847 on the North Island, and named the species Notornis mantelli. The line matches.",
+   "rests_on": [
+    "wp:Scientific_description_and_naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Adolf Bernhard Meyer, a museum director in Dresden, examined the skeleton of the third takahē collected. He judged the Fiordland bird different enough from Owen’s North Island one to be a species of its own, and called it Notornis hochstetteri, after the geologist Ferdinand von Hochstetter.",
+   "key_sha256": "7d66fd68c730daa8303458aabf4262e3f0e2cc6074f33e64d6c8ebb4d9bda963",
+   "note": "Grounds: Meyer was Director of the Dresden museum and examined the skeleton of the third takahē collected. He judged the differences 'sufficient to make […]' and named it Notornis hochstetteri after the geologist Hochstetter.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "During the later 20th century both were, bit by bit, made subspecies of one species. But a study of form and genes found the North and the South Island takahē to be separate species, as Meyer had first proposed.",
+   "key_sha256": "6df04e41999b461ac0c2b40d017db5f40b2c96a00b0d86905232387a3b373b03",
+   "note": "Grounds: 'Over the second […]... gradually relegated to subspecies' of Notornis mantelli. A 'morphological and […]' found them 'separate species, as originally proposed […]'. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Māori knew the species of the North Island as moho. It is the one Owen described, P. mantelli, and it is extinct: only bones and one possible specimen are known.",
+   "key_sha256": "9d9801a8b8dbadcfb5e829cd798c32e905dba382a04128488f8917058f922db8",
+   "note": "Grounds: North Island species […]'. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Takahē”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q212302, revision 2569124013: no wingspan. Buller, 1888, vol. 2, pp. 89–93: the passages this page holds give no measure of the bird.",
+   "key_sha256": "1385837cd2ed162cc85b9b9efb41a0de0773f937c8c064d00690ad3825053c54",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050. The book passages give no measure of the bird."
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The book names “Resolution Island”, and the map does not draw it: an island; no area of the map’s set has that name.",
+   "key_sha256": "03ba6697f7069ff0f61c28e8505288768f8961eba5dc2f9adbab4b60fd7bde14",
+   "note": "The book says the first specimen 'was obtained on Resolution Island'. No area of the map's set bears that name; the map's set has South Island and, under it, Canterbury, Southland and the other regions (T12). Leaving it undrawn goes against no ruling (T1).",
+   "rests_on": [
+    "habitat11"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The book names “Secretary Island in Thompson Sound”, and the map does not draw it: an island in a sound; no area of the map’s set has either name.",
+   "key_sha256": "e4b55814609bcbb75966f4d0d06cfa4ae21f9ead2764307909e7993dd69b2d69",
+   "note": "'Secretary Island in Thompson Sound' names an island and a sound. Neither is an area of the map's set (T12), and no ruling asks that it be drawn (T1).",
+   "rests_on": [
+    "habitat11"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The book names “the eastern side of Te Anau Lake”, and the map does not draw it: one side of a lake; no area of the map’s set has that name.",
+   "key_sha256": "dff16b675aa41919a2d31a6cb41698c3d7d729f4fa36b65c86cf22f843ca5ea9",
+   "note": "'the eastern side of Te Anau Lake' is one side of a lake, not the name of an area of the set. The line says so correctly.",
+   "rests_on": [
+    "habitat11"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "23301",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888, which names the south-west part of the South Island; the island is filled whole. Of New Zealand, only this island is filled. No land is filled for the offshore islands and the other places named below to which birds were moved: people took them there.",
+   "key_sha256": "930b3664d63f5eb1fbe085cfcd6db7e280b28691c1287878799d96ed68d17896",
+   "note": "The map statement reads 'Lives: South Island (New Zealand)', filled from Buller 1888's 'South-west portion of South Island' and filled whole under T4/T11. No other New Zealand area is filled. The article says birds were 'translocated', 'reintroduced' and 'released' to the islands and places named, which carries 'people took them there'.",
+   "rests_on": [
+    "range15",
+    "wd:P183:1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "23301",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South-west portion of South Island”. The legend’s word rests on: “the ascertained limits of its occurrence”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "acb7c1b893ac4a0c43234adc18c696e55dd4efb5d13881cabcaa166062fe0dd2",
+   "note": "'South-west portion of South Island' names the area South Island, and range16 calls the area 'the present range of Notornis', which carries 'Lives'. The book means only a part of the island; under the page's rule and T11 the whole land may be filled for a named part. T9 does not bar the fill, since the article names the South Island for this bird.",
+   "rests_on": [
+    "range15"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "77ca99dd991b4705d853b060048a47026c4b9156da323c32389081b8f8423aa6",
+   "note": "The sentence speaks of breeding success and management methods. It states no Red List status and no year, so nothing stands against Wikidata's 'endangered' (Red List 2021.3).",
+   "rests_on": [
+    "wp:Takahē_population,_conservation_and_protection/p5/s1"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Lost, and found again",
+   "key_sha256": "cfe3ab43b0942f9843fc0564afb8def35c25afac76ba882a2ad47852b0258596",
+   "note": "The grounds say 'the species was […]' and that the birds were 'dramatically rediscovered […]'. 'Lost, and found again' claims no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:lead/p2/s6",
+    "wp:lead/p2/s6",
+    "wp:Rediscovery/p1/s1",
+    "wp:Rediscovery/p1/s2",
+    "wp:Rediscovery/p1/s3",
+    "range9",
+    "habits2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "f6f579f02045d988cb1410dd608d35a78ad6cc340e577a4c25f161fcf93cbf37",
+   "note": "The sentence says 'Its overall length […]', which matches 'Its length, on average'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Its height, standing",
+   "key_sha256": "4d2b33ef34dc64a5182ac4909cbd27d17aa13cbdd70d5d1afd04e0e6f0fe4859",
+   "note": "The sentence says 'Its standing height […]'; the row name says 'standing' and the figure keeps the hedge as 'about 50 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "23301",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5159079c5d99f977f513bc6e230422569e14ddd67410d4a3a4648613ab9ccd08",
+   "note": "The title 'Size and look' stands over length (63 cm), standing height (about 50 cm), weight, build and plumage and bare-part colours. All of these are size or appearance, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "23301",
+   "verdict": "true",
+   "line": "How many depends on the place.",
+   "key_sha256": "ba44c082faef77c58625f61e3ca6cef685f481172f3d129d27d0d110ce680eec",
+   "note": "The sentence says 'between 25% and […]'. 'How many depends on the place' carries that qualifier and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "23301",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints 'nest: ground'. The lead-in 'On the game card, the nest is:' names the right source and field.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "which",
+   "kind": "say",
+   "round": "23302",
+   "verdict": "true",
+   "line": "The South Island is filled whole, though the 1888 book names only its south-west part. The book also names two islands and one side of a lake, where its three birds were taken; these are not drawn as places of their own.",
+   "key_sha256": "b1b54f6aaeafb8344860873fa5084c8953a24b91a7f54215ebeda04402ad9589",
+   "note": "The 1888 book (Buller, 2nd ed.) says \"South-west portion of South Island\" and names three specimens taken on Resolution Island, Secretary Island in Thompson Sound and \"the eastern side of Te Anau Lake\". The map lists these as \"Named in the book, not drawn\" and fills South Island whole, as T11 allows: \"a writer fills the land whole for a named part\".",
+   "rests_on": [
+    "range15",
+    "habitat11"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "23303",
+   "verdict": "true",
+   "line": "The book tells of one bird found on the flats after exceptionally severe weather, driven down from the high country, as was supposed.",
+   "key_sha256": "79365f3a28decd80591f34f45ef2f9dea8df30591132bb50328f4fd5f1d4aadd",
+   "note": "The book says the weather 'had been exceptionally severe' and that 'it is supposed' the Notornis was found on the flats 'having been driven down from the high country'. The line keeps the hedge with 'as was supposed'.",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "23303",
+   "verdict": "true",
+   "line": "Adolf Bernhard Meyer, a museum director in Dresden, judged the Fiordland bird a species apart from Owen’s North Island one. He called it Notornis hochstetteri, after the geologist Ferdinand von Hochstetter.",
+   "key_sha256": "7c45d5ef56729b11cc7efc5e55e9d32651a9731e50fe99d983e1271ed68431db",
+   "note": "The grounds say Meyer was Director of the Dresden museum and judged the skeletal differences […]'. They also say he named it Notornis hochstetteri after […]; leaving out 'Austrian' is no fault.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Porphyrio hochstetteri",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "23303",
+   "verdict": "true",
+   "line": "A study of form and genes found the North and the South Island takahē to be separate species, as Meyer had proposed. The North Island one, P. mantelli, which Māori knew as moho, is extinct.",
+   "key_sha256": "1777fe28d3379e15326fb46c1b6141af2759c54491084657dc1114fdbeb329e5",
+   "note": "'A morphological and […]' found North and South […] to be 'as originally proposed […]'. The grounds also say the North Island […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  }
+ ]
+}

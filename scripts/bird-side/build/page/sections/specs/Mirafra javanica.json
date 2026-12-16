@@ -1,0 +1,707 @@
+{
+ "bird": "Mirafra javanica",
+ "slug": "horsfields-bushlark",
+ "name": "Horsfield's Bushlark",
+ "sources": {
+  "wikipedia": "Horsfield%27s_bush_lark",
+  "wikidata": "Q1083050"
+ },
+ "why": [
+  "The lead is the song: the article and the book of 1848 are both at their fullest on it, a song given high in the air, at any hour, with the calls of other species worked in. The page has no picture, because no figure of the book is in hand for it.",
+  "Where the sources give numbers they are drawn: wing, tail and bill on one ruler, and the days a brood stays in the nest beside the days of a disturbed brood. The map fills the parts of Australia that the sources name; the rest of the range is told in the lines and under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "In the breeding season this lark sings at any hour, by day or by night. It sings from the ground, from a low perch, or while it hovers high above its territory.",
+      "on": [
+       "wp:Vocalisation/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "It can keep a tuneful song going, and it typically mixes in skilful copies of many other species.",
+      "on": [
+       "wp:Vocalisation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song3",
+      "say": "An 1848 book says it often climbs high into the air as the Skylark of Europe does, singing very sweetly all the while, though less strongly than that bird. Now and then, the book adds, it sings from the branches of a tree.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Weight, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "18–25",
+        "unit": "g",
+        "as": "18–25 grams",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wing, on average",
+        "stat": {
+         "id": "wing",
+         "fig": "61–81",
+         "unit": "mm",
+         "as": "61–81 mm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Tail, on average",
+        "stat": {
+         "id": "tail",
+         "fig": "40–56",
+         "unit": "mm",
+         "as": "40–56 mm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Bill, on average",
+        "stat": {
+         "id": "billlen",
+         "fig": "12–16",
+         "unit": "mm",
+         "as": "12–16 mm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Small and stocky, it has a big head and a short bill like a sparrow’s. Its little crest can be seen only when the bird lifts it.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On its short, rounded wings is a rufous, or reddish-brown, panel that marks the bird out.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its back may be sandy, reddish or brown, each feather with a darker streak down its middle. The underside is pale and the tail brown; the breast has streaks or mottling, and the eyebrow is buff.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1848 book says male and female are alike in colour and in size.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In Australia it lives in grassland, of native grasses or of foreign ones, in temperate parts and in the tropics, and in shrubland of chenopod bushes. Heath by the coast, dunes and mudflats have it too, and so does open land that people have changed, such as crops and pasture.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Golf courses, playing fields, salt marshes and roadsides have it less often, and places with trees only rarely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grass seeds and invertebrates are its main food, insects in particular during the breeding season.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Bush larks forage on the ground and eat plants and animals alike. Their bill, stout and short, suits them for crushing seeds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It gets most of its food by picking and probing, at the surface of the ground or just under it.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It mostly feeds alone, though small groups are sometimes found.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s7",
+        "from": "three eggs, which is the usual number"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nest time, or longer",
+        "stat": {
+         "id": "nestdays",
+         "fig": "12–14",
+         "unit": "days",
+         "as": "up to 12–14 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "If disturbed, may leave",
+        "stat": {
+         "id": "nestdays-early",
+         "fig": "7–8",
+         "unit": "days",
+         "as": "7–8 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Young that leave so early cannot fly yet."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An account of 1865, which the article quotes, calls the nest a loose, ragged cup made of nothing but grasses. It lies in a small hollow that is scraped beside a clump of straw or grass, or at the back of a lump of earth.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The same account tells of a nest with three eggs: light earthy brown, with much darker freckles thick all over them.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Both parents sit on the eggs, feed the young in the nest and after they leave it, and carry their droppings away.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "Once out of the nest, the young still depend on their parents for almost a month.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1848 book says it keeps to the ground more than to trees. Often it will let a walker almost step on it before it rises, and then it flies only a short way and comes down again.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It may often be seen perched on strong blades of grass, the same book says, and now and then on trees.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it is flushed it gives a slurred, chirping call. It flies with jerky beats of its wings, head a little raised and tail held down, and hovers or flutters for a moment before it lands or drops into cover.",
+      "on": [
+       "wp:Similar_species/p1/s4",
+       "wp:Similar_species/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It can be taken for the Australian pipit, which is very like it in looks and size. The pipit stands more upright, struts on long legs and keeps bobbing its tail, and when it flies down into cover it does not hover first.",
+      "on": [
+       "wp:Similar_species/p1/s1",
+       "wp:Similar_species/p1/s6",
+       "wp:Similar_species/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "name1",
+       "from": "all the plains and open districts of New South Wales",
+       "to": "all the plains and open districts of New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "name1",
+       "from": "overland expedition from Moreton Bay",
+       "to": "overland expedition from Moreton Bay"
+      },
+      "why": "the bay is where an expedition set out, on which one specimen was got; the book thinks that specimen will probably prove to be another kind, and no area of the map’s set has the bay’s name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "name1",
+       "from": "one from the neighbourhood of Port Essington",
+       "to": "one from the neighbourhood of Port Essington"
+      },
+      "why": "the place one specimen came from; the book thinks that specimen will probably prove to be another kind, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "the Liverpool Plains",
+       "to": "the Liverpool Plains"
+      },
+      "why": "plains that the book puts in New South Wales, which is drawn; no area of the map’s set has their name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "the district of the Upper Hunter",
+       "to": "the district of the Upper Hunter"
+      },
+      "why": "a district; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole, though the book of 1848 puts the bird on its plains and open districts. Moreton Bay and Port Essington are not drawn: the book names them for two single specimens, which it thinks will probably prove to be another kind. The article also tells of larks whose range reaches from the west of Africa as far as India, and which have at times been counted as a species of their own; no land is filled for them.",
+    "on": [
+     "name1",
+     "wp:Taxonomy/p6/s1",
+     "wp:Subspecies/p2/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-WA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Western Australia"
+     }
+    },
+    {
+     "area": "AU-NT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Northern Territory"
+     }
+    },
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Queensland"
+     }
+    },
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Victoria"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1848, and four more parts of Australia for a sentence of Wikipedia’s. Australia is filled in those five parts only. South Australia is left plain: that sentence names it only to place the Eyre Peninsula, where the range starts. Tasmania, which only stray birds reach, stays plain too. Nothing is filled in Asia or on New Guinea. Southeast Asia and Wallacea are regions, and New Guinea is an island that two lands share; Myanmar is named only as the far end of the range and lies apart from the fills. The south-east of the mainland, a summer land in the second line below, is filled like the rest: the legend has no word for a summer visitor.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Grassland is its home, in much of Southeast Asia and over most of Australia. The article has its range run from Myanmar as far as Australia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Larks are spread widely over Europe, Africa and Asia, but this is the only one found naturally in Wallacea, on New Guinea and in Australia.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its Australian range runs from the Eyre Peninsula in South Australia round to Shark Bay in Western Australia, by way of Victoria and New South Wales, then Queensland and the Northern Territory.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "To the south-east of the Australian mainland it comes as a summer migrant. Tasmania it reaches only as a vagrant, a bird that has strayed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1848 book found it thinly spread over all the plains and open country of New South Wales, and commoner on the inland side of the mountain ranges than between the ranges and the sea.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its nests can do poorly: the share that succeeds can be low. Most of the losses are to predators, mammals that people brought in.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the 1930s a writer told of one that sang the call of another kind of bird, long after that bird had vanished from the district.",
+      "on": [
+       "wp:Vocalisation/p1/s3",
+       "wp:Vocalisation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The writer’s guess: it had heard the notes on its wanderings, or had taken them from what another lark sang.",
+      "on": [
+       "wp:Vocalisation/p1/s3",
+       "wp:Vocalisation/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Australia’s dry country it is known to nest after a good deal of rain has fallen.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its nestlings wear thick down, and their tongues and mouths carry dark spots that stand out.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another English name for it is the singing bush lark.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It has other names too, among them Javan lark, Horsfield’s lark, eastern lark, Australian lark and Australasian bushlark.",
+      "on": [
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Thomas Horsfield, an American naturalist, described it formally in 1821. His specimen had been collected on Java, an island, and he gave the bird its scientific name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1848 book calls the bird of New South Wales Horsfield’s Mirafra.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its writer says he named it in honour of the founder of the genus.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article calls the range very broad and gives a figure for its extent.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the figure is printed with a unit of length, though an extent is an area; it cannot be shown as it is written"
+  },
+  {
+   "say": "The 1865 account gives the months in which nests are usually found.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "one writer’s months, inside a quotation; the page has its four tiles of Nesting"
+  },
+  {
+   "say": "The lark family has 100 species.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a fact of the family, not of this bird"
+  },
+  {
+   "say": "A half-grown skylark is a second bird it may be taken for; the skylark’s wings have a white rear edge that this bird’s lack.",
+   "on": [
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s2"
+   ],
+   "why": "a second look-alike; the pipit is the one the article dwells on"
+  },
+  {
+   "say": "Young birds look like adults, but the feathers above have narrow white fringes.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "too fine a point for this page"
+  },
+  {
+   "say": "How the feathers of wing, tail and body are moulted, and the bones and voice box that set larks apart.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "anatomy for a specialist; the second is of the whole family"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia’s article in its revision of 12 October 2026: it gives the length of the wing and no span across both wings. Wikidata, item Q1083050, revision 2568316014: no wingspan. The passages of Gould’s book of 1848 that this page rests on: no measure."
+  }
+ ],
+ "doubts": [
+  "The colours: one sentence of the article gives the upper side as sandy, reddish or brown, streaked darker; another gives the adult’s upper parts as close to black, with streaks from buff to russet. The page tells the first, which sits with the 1848 book’s ashy brown feathers with dark brown centres.",
+  "The clutch: the only count of eggs in the article stands inside its quotation of the 1865 account, a nest of three, called the usual number. It is shown under “Eggs in a clutch” as the article’s words. Wikidata’s litter size for the bird is 2.8, which is no whole number and is not shown.",
+  "The measures: the article calls its figures for wing, tail, bill and weight averages and yet gives each as a span. They are shown as written, with “on average” in their names. No source in hand gives a length of the whole bird.",
+  "The 1865 account’s own measures (how wide and deep the nest is, how long and broad the eggs are, in inches and lines) are not shown: they are old units inside a quotation, and the nest’s width as printed is far too large for its depth.",
+  "The 1930s account writes a borrowed call out in letters and names the bird it belongs to only by a scientific name. The page tells the story in plain words, with no letters of the call and without that name.",
+  "The larks whose range the article gives as reaching to India from the west of Africa: it says they have at times been treated as a species apart. No land is filled for them and no line of the bird’s life rests on what is told of them alone; the line under the legend says why those lands are plain.",
+  "The map, Australia: the book gives New South Wales, and a sentence of the article names five more parts of the mainland. Four of them are filled, and the land is not filled whole. South Australia is named in that sentence only to place the Eyre Peninsula, where the range starts; it is left plain, and the line under the map says so. Tasmania, a vagrant’s land, is plain. The south-east, a summer land, has no legend word of its own and is filled like the rest. Moreton Bay and Port Essington are places of single specimens that the book itself doubts.",
+  "The map, Asia: the article gives the bird much of Southeast Asia. The map’s set has an area of that name, which holds eleven lands whole and island groups of two more; it is not filled, because the sentence says “much of” a region and names no land of it, and a fill would colour lands that no source gives the bird. Open: whether a region named so should be filled whole.",
+  "The map, Myanmar: named as one end of the range. It stands far from every fill, and an end that stands apart is not filled; the line under the map names it.",
+  "The map, New Guinea, Wallacea and Java: New Guinea is an island that two lands share, Wallacea a region that no area of the set is named for, and Java the island where the first specimen was collected. None is filled; the first two are named under the map."
+ ]
+}

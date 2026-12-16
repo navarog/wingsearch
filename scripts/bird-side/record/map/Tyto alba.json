@@ -1,0 +1,41 @@
+{
+ "bird": "Tyto alba",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "the warmer parts of the United States and Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "the warmer parts of the United States and Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "closely related geographical races occur in the West Indies, Central and South America",
+   "why": "the book gives these lands to closely related races, not to the bird of its own account, so these words fill nothing; South America is filled for a sentence of Wikipedia’s instead",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far north as southern New England and New York",
+   "why": "a limit of the range, where the book has the bird only “casually”",
+   "fact": "nd2"
+  },
+  {
+   "words": "From southern Virginia south and westward, including the southern tier of States",
+   "why": "a starting point, two directions and a row of states that is no area of the map’s set; all of it lies inside the filled main part of the United States",
+   "fact": "nd3"
+  }
+ ]
+}

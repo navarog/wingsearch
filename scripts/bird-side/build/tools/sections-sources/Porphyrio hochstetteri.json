@@ -1,0 +1,26 @@
+{
+ "bird": "Porphyrio hochstetteri",
+ "files": {
+  "sections/wikipedia/Takah%C4%93.html": {
+   "url": "https://en.wikipedia.org/wiki/Takah%C4%93",
+   "fetched": "2026-12-07T12:37:23Z",
+   "bytes": 375545,
+   "sha256": "4b4766881485dd88d9eaecfcf217900a5ccb8e7f927f9dbab89dab739dc35d03",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q212302.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q212302.json",
+   "fetched": "2026-12-05T05:51:36Z",
+   "bytes": 132168,
+   "sha256": "40b741e7d263d07f125aeb77e7d39d81586401447f9b0b6d0ce81c358e8399ad",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q212302.html": {
+   "url": "https://www.wikidata.org/wiki/Q212302",
+   "fetched": "2026-12-07T12:38:00Z",
+   "bytes": 475554,
+   "sha256": "f4e896563d2be2a15300d83e8929e10f48ddbb2713de5835d69d1f3bb4d39a67",
+   "licence": "CC0 1.0"
+  }
+ }
+}

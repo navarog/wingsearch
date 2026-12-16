@@ -51,6 +51,12 @@ const WITH_THE_PART: Card[] = data('master.json').filter((card: Card) => hasTheP
  * moves on by itself when its bird gets the part or a map.
  */
 const ENDS_WITH_ITS_PLATE: Card | undefined = CARDS.find(card => CREDITS_OF[card.id] && !goesOn(card))
+/**
+ * Where every card with a plate goes on, the first card that has a plate and not the part about the bird: its page
+ * goes on with the map of the bird's recorded sightings alone, and ends with its plate for a visitor to a site whose
+ * list of sightings names no bird. A test that takes this card answers its page with such a list.
+ */
+const WITH_ITS_MAP_ALONE: Card | undefined = CARDS.find(card => CREDITS_OF[card.id] && !hasThePart(card))
 /** The languages of the site beside English, as the repository lists them. */
 const LANGUAGES: string[] = JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8'))
   .map((language: { code: string }) => language.code).filter((code: string) => code !== 'en')
@@ -343,12 +349,16 @@ for (const visitor of CARDS_OF) test(`when the credits cannot be fetched the pla
 // and what it says stand in a container of their own. The place
 // cannot be kept for a credit that never comes, and the page does not wait for the file.
 // The page is one that ends with its plate (`ENDS_WITH_ITS_PLATE`): on a page that goes on with the
-// part about the bird, that part would move up when the plate's place goes.
+// part about the bird, that part would move up when the plate's place goes. Where every card with a plate
+// goes on, it is the page of a card without the part (`WITH_ITS_MAP_ALONE`), answered a list of sightings
+// that names no bird: such a page ends with its plate too.
 for (const visitor of CARDS_OF) test(`when the credits fail once the page is shown, the plate's place is given up in sight, for a visitor who ${visitor.who}`,
   async ({ page, context, baseURL, guard, isMobile }) => {
-    const card = ENDS_WITH_ITS_PLATE
-    expect(card, 'No card is left that has a plate and whose page does not go on with the part about the bird or with a map of its sightings, '
-      + 'so no page ends with its plate any more. This test needs such a page: it has to be given another page, or to go.').toBeDefined()
+    const card = ENDS_WITH_ITS_PLATE ?? WITH_ITS_MAP_ALONE
+    expect(card, 'No card is left that has a plate and whose page does not go on with the part about the bird, '
+      + 'so no page ends with its plate any more, with a list of sightings that names no bird either. '
+      + 'This test needs such a page: it has to be given another page, or to go.').toBeDefined()
+    if (goesOn(card)) await page.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ json: { about: '', birds: {} } }))
     await returning(context, baseURL, visitor.kept)
     guard.mayFail.push(CREDITS)
     let fail: (() => void) | undefined

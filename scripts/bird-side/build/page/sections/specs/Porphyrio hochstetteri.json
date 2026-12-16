@@ -1,0 +1,752 @@
+{
+ "bird": "Porphyrio hochstetteri",
+ "slug": "south-island-takahe",
+ "name": "South Island Takahē",
+ "sources": {
+  "wikipedia": "Takah%C4%93",
+  "wikidata": "Q212302"
+ },
+ "why": [
+  "The lead is the bird’s return: taken for extinct after 1898 and found again in 1948. The hope of the 1888 book that more birds lived stands beside it, told as the book’s and shown in the book’s own words.",
+  "What the old book tells is told as of 1888, in the past; what came after is the article’s. The part on the names says only what the article’s sentences say of them. The counts of birds stand in a line: their sentences name no unit that a bar could be drawn for."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Lost, and found again",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "After a bird caught in 1898 no more could be found, and the takahē was taken for extinct. Fifty years later, in November 1948, living birds were found again in a lonely valley of the Murchison Mountains, in the South Island.",
+      "on": [
+       "wp:lead/p2/s5",
+       "wp:lead/p2/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "found1",
+      "say": "The search was carefully planned. Geoffrey Orbell, a doctor based in Invercargill, led it; it began when an unknown bird’s footprints turned up near Lake Te Anau.",
+      "on": [
+       "wp:lead/p2/s6",
+       "wp:Rediscovery/p1/s1",
+       "wp:Rediscovery/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "found2",
+      "say": "Two takahē were caught, photographed and let go again.",
+      "on": [
+       "wp:Rediscovery/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hope1",
+      "say": "A book of 1888 says the bird was supposed to be nearly extinct: three were known. Yet its writer thought it fair to infer that many were still alive:",
+      "on": [
+       "range9",
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "hope-q",
+      "quote": "habits2",
+      "from": "I think it may be fairly inferred",
+      "to": "the Southern naturalist."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, on average",
+       "stat": {
+        "id": "len",
+        "fig": "63",
+        "unit": "cm",
+        "as": "63 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Standing height",
+       "stat": {
+        "id": "height",
+        "fig": "50",
+        "unit": "cm",
+        "as": "around 50 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "of": "height",
+        "label": "Its height, standing",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "what1",
+      "say": "It is a swamphen that cannot fly, and no living bird of the rail family is bigger. Its build is stocky and powerful: the legs are short and strong, the bill massive.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "weight1",
+      "say": "Males weigh about 2.7 kg on average and females about 2.3 kg; weights run from 1.8 to 4.2 kg.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds have silky, shimmering feathers. The wings are peacock blue. The head, the neck and the underside are mostly navy blue or dark blue, and the back is teal and green.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The frontal shield is bright scarlet, the legs are scarlet too, and the bill is red.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Today it is found in alpine grassland, the kind of country it likes best.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "When snow comes it leaves the grassland and goes down into scrub or forest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888 called the bird’s home rough and extremely hard to reach, a very broken and rugged country.",
+      "on": [
+       "habits2",
+       "range16"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The book tells of one bird found on the flats after exceptionally severe weather, driven down from the high country, as was supposed.",
+      "on": [
+       "habits5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats leaves: those of Chionochloa tussocks, and those of other alpine grasses. Shoots, grass and insects are eaten too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Often a takahē can be watched as it plucks a stalk of snow grass, grips it in one claw and eats nothing but the soft parts at the bottom; the rest is dropped.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Those soft lower parts seem to be the food it likes best.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "one to three buff eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Chicks that survive",
+       "stat": {
+        "id": "survive",
+        "fig": "25–80",
+        "unit": "%",
+        "as": "between 25% and 80%",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "whose": "How many depends on the place."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is bulky and sits beneath bushes and scrub.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The eggs are buff.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "It has one mate. A pair keeps together for 12 years or more, probably even for life.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A newly hatched chick is covered in fluffy jet-black down and has very large brown legs.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It stays put rather than migrating, and it holds a territory of its own.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It cannot fly, yet its reduced wings sometimes help it to scramble up slopes.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a noisy bird. Its contact call is easily mistaken for a weka’s, though it is generally deeper and rings more.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-region-south-island",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range15",
+       "from": "South-west portion of South Island",
+       "to": "South-west portion of South Island"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range16",
+       "from": "the ascertained limits of its occurrence",
+       "to": "the ascertained limits of its occurrence"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat11",
+       "from": "Resolution Island",
+       "to": "Resolution Island"
+      },
+      "why": "an island; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat11",
+       "from": "Secretary Island in Thompson Sound",
+       "to": "Secretary Island in Thompson Sound"
+      },
+      "why": "an island in a sound; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat11",
+       "from": "the eastern side of Te Anau Lake",
+       "to": "the eastern side of Te Anau Lake"
+      },
+      "why": "one side of a lake; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole, though the 1888 book names only its south-west part. The book also names two islands and one side of a lake, where its three birds were taken; these are not drawn as places of their own.",
+    "on": [
+     "range15",
+     "habitat11"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888, which names the south-west part of the South Island; the island is filled whole. Of New Zealand, only this island is filled. No land is filled for the offshore islands and the other places named below to which birds were moved: people took them there.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere in the world but New Zealand.",
+      "on": [
+       "wd:P183:1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is still found in the Murchison Mountains, the very place where it was discovered again.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have moved small numbers to five offshore islands that are free of predators: Maud, Mana, Kapiti, Motutapu and Tiritiri Matangi.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In 2018 eighteen birds were set free in Kahurangi National Park. In August 2023 eighteen more were released at Greenstone Station, in the valley called Upper Whakatipu Waimāori.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888 knew three birds. It says the first was taken in 1849 on Resolution Island, the second nearly three years later on Secretary Island, and the third in December 1879 on the east side of Te Anau Lake.",
+      "on": [
+       "habitat11",
+       "range9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The bird is still threatened. Its NZTCS status was Nationally Critical until 2016, when it was lowered to Nationally Vulnerable.",
+      "on": [
+       "wp:lead/p2/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Competition with deer cut the population from 400 to 118 in 1982.",
+      "on": [
+       "wp:Takahē_population,_conservation_and_protection/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It has grown since: 263 at the start of 2013, 418 in 2019 and around 500 as of 2023.",
+      "on": [
+       "wp:Population/p1/s2",
+       "wp:Population/p1/s5",
+       "wp:Population/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Too much hunting, the loss of its habitat and predators brought in from outside all played a part in nearly wiping it out.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Red deer compete with it for food, and stoats prey on it.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The Department of Conservation of New Zealand manages the bird. It runs a breeding centre close to Te Anau, with up to 25 pairs for breeding. Deer are kept strictly in check in the Murchison Mountains.",
+      "on": [
+       "wp:lead/p2/s7",
+       "wp:Future_efforts_for_protection/p2/s3",
+       "wp:Future_efforts_for_protection/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sealers with dogs caught a large bird in Dusky Sound. They kept it alive on their schooner for three or four days, then killed it, roasted it and ate it. They found it delicious.",
+      "on": [
+       "wp:Scientific_description_and_naming/p2/s1",
+       "wp:Scientific_description_and_naming/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Walter Mantell got the skin from them. His father saw that this was a living bird which, up to that day, was known from fossil bones alone.",
+      "on": [
+       "wp:Scientific_description_and_naming/p2/s3",
+       "wp:Scientific_description_and_naming/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Staff at a breeding centre opened in 1985 fed the chicks with hand puppets that played the contact calls of grown birds. This was to help stop the birds from becoming imprinted on people. The method was not used after 2011.",
+      "on": [
+       "wp:Takahē_population,_conservation_and_protection/p3/s1",
+       "wp:Takahē_population,_conservation_and_protection/p3/s3",
+       "wp:Takahē_population,_conservation_and_protection/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "There is a record of a takahē at Zealandia eating a paradise duckling. Such behaviour had not been known before.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is often called simply takahē, a short name that it shares with the North Island takahē, which died out in the 14th century.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The bird’s name goes back to takahi, a Māori verb that means to stamp or to trample.",
+      "on": [
+       "wp:Scientific_description_and_naming/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Notornis is another name for the two takahē species.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The anatomist Richard Owen coined the name Notornis, meaning southern bird, in 1848. He made it for fossil bones found on the North Island in 1847, and called that species Notornis mantelli.",
+      "on": [
+       "wp:Scientific_description_and_naming/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Adolf Bernhard Meyer, a museum director in Dresden, judged the Fiordland bird a species apart from Owen’s North Island one. He called it Notornis hochstetteri, after the geologist Ferdinand von Hochstetter.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A study of form and genes found the North and the South Island takahē to be separate species, as Meyer had proposed. The North Island one, P. mantelli, which Māori knew as moho, is extinct.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1",
+       "wp:Taxonomy_and_systematics/p3/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A dog named Rough caught the last bird of the 1800s in August 1898; mounted, it was for many years the only takahē on show anywhere.",
+   "on": [
+    "wp:Scientific_description_and_naming/p3/s4",
+    "wp:Scientific_description_and_naming/p3/s6"
+   ],
+   "why": "the story of one specimen; the lead already tells that no more were found after 1898"
+  },
+  {
+   "say": "In the wild a takahē can reach 18 years of age, in a sanctuary 22.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the sentence does not make plain whether these are the longest lives or usual ones"
+  },
+  {
+   "say": "Hunters sent out to shoot pūkeko killed takahē by mistake: one in 2009, four more in 2015.",
+   "on": [
+    "wp:Takahē_population,_conservation_and_protection/p6/s1",
+    "wp:Takahē_population,_conservation_and_protection/p6/s2"
+   ],
+   "why": "single events; Conservation keeps to what threatens the bird as a whole"
+  },
+  {
+   "say": "The population grows by 8 percent a year, as of 2023.",
+   "on": [
+    "wp:lead/p2/s10"
+   ],
+   "why": "a rate of one year; the counts of four years are shown and tell the rise"
+  },
+  {
+   "say": "A genetic study of 2024 suggests that the two takahē are each other’s nearest kin.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s4"
+   ],
+   "why": "a finding about descent, hard to tell a child in a line; the part on the names is full"
+  },
+  {
+   "say": "Two papers hold that a warming climate after the ice age had already made takahē scarce before people came.",
+   "on": [
+    "wp:Decline_of_takahē/p1/s1",
+    "wp:Decline_of_takahē/p1/s2"
+   ],
+   "why": "a view of two papers about a time long ago; Conservation tells what threatens the bird now"
+  },
+  {
+   "say": "The 1888 book says an active search in many parts of the South Island had so far found no more birds.",
+   "on": [
+    "range18"
+   ],
+   "why": "the lead already tells, from the book, that only three were known and that the writer hoped for more"
+  },
+  {
+   "say": "The 1888 book says the first two birds were then in the British Museum, the first caught alive by sealers at Duck Cove, the second caught on Secretary Island by Māori.",
+   "on": [
+    "range20"
+   ],
+   "why": "the Range tells the three places from another passage, and the sealers’ catch is told from the article"
+  },
+  {
+   "say": "After the find the government shut a remote stretch of Fiordland National Park, so that the birds were left alone.",
+   "on": [
+    "wp:Takahē_population,_conservation_and_protection/p2/s2"
+   ],
+   "why": "the lead is full with the search, the find and the old book’s hope"
+  },
+  {
+   "say": "The 1888 book tells how a rabbit-catcher’s dogs ran down a large bird; the man who caught it said it seemed quite tame.",
+   "on": [
+    "habits4",
+    "habits5"
+   ],
+   "why": "one man’s report of one bird, which he then killed; Behaviour keeps to what the article says of the living bird"
+  },
+  {
+   "say": "Young birds are duller than adults; the bill is dark at first and reddens with age.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "Nesting already tells the look of the chick"
+  },
+  {
+   "say": "Birds bred in captivity are released on islands and added to the wild birds of the Murchison Mountains.",
+   "on": [
+    "wp:Future_efforts_for_protection/p2/s5"
+   ],
+   "why": "the Range tells of the birds moved to islands; the page leaves the detail of the recovery work to the article"
+  },
+  {
+   "say": "Fibreglass models of adult birds stood where the hand-reared chicks slept.",
+   "on": [
+    "wp:Takahē_population,_conservation_and_protection/p3/s4"
+   ],
+   "why": "the hand puppets carry the fun fact; the models add little"
+  },
+  {
+   "say": "The 1888 book drew the range as a triangle between the three places where birds had been taken.",
+   "on": [
+    "range16"
+   ],
+   "why": "the three places are told in the Range and the rugged country in Habitat; the legend’s ground quotes this sentence"
+  },
+  {
+   "say": "It has a warning call that gives no hint of its direction, and a loud call.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the sentence spells both calls in letters and likens one to another sound in quoted words; told in plain words, little is left of it"
+  },
+  {
+   "say": "In the later 20th century both takahē were made subspecies of one species and put into the genus of the pūkeko.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "a step in the history of the names that a child does not need; the part on the names tells who named which bird and that the two are separate species"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Takahē”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q212302, revision 2569124013: no wingspan. Buller, 1888, vol. 2, pp. 89–93: the passages this page holds give no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The year of the first bird: the 1888 book gives 1849 for its first specimen, the article 1850 for a living bird captured. Each line gives the year of the source it rests on; the fun fact about the sealers rests on the article’s account and names no year.",
+  "How many birds were taken in the 1800s: the book of 1888 knew three; the article counts four, the last in 1898, after the book. The lead tells the book’s three as the book’s, of 1888.",
+  "The map: the South Island is filled whole for the book’s words, which name its south-west part; no area of the map’s set is that part. New Zealand, which the article’s opening names whole, is filled in this island only, because other sentences place the living bird in the South Island. The small islands and fenced places to which people moved a few birds are not filled, and neither is the North Island: the article counts the bird of that island as another species.",
+  "The counts of birds (118, 263, 418, around 500) stand in lines and not on a ruler: their sentences speak of the population or of takahē and name no unit word that a figure could be held to.",
+  "Wikidata gives two masses whose source is a handbook that this site links and never copies; they are not shown. The article gives the same two averages, which stand in a line.",
+  "The female’s average weight: the article’s “about” stands before the male’s figure and is read here as meant for both.",
+  "The calls: the article writes two calls out in letters and quotes a likeness for one of them. The page shows neither; it says only that the bird is noisy and how its contact call differs from the weka’s, in plain words.",
+  "The article gives the sealers’ catch as a quotation from an old account. The page tells it in its own words.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (endangered). The article’s opening names another list, NZTCS, on which the bird has been Nationally Vulnerable since 2016; that stands beside Wikidata’s status.",
+  "One passage of the book sets a tame bird against an earlier one that fought when taken; the earlier bird’s capture stands in no passage held here, and the page tells neither.",
+  "The line that the ground for “Lives” quotes is from the book’s sentence on the triangle of the three places."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Takahē_population,_conservation_and_protection/p5/s1",
+   "why": "it compares the bird with other species that are less threatened; it names no status and no year"
+  }
+ ]
+}

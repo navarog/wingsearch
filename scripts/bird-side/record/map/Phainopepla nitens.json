@@ -1,0 +1,55 @@
+{
+ "bird": "Phainopepla nitens",
+ "fills": [
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "Lower California",
+   "fact": "map1"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "lives",
+   "words": "Lower California",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NV",
+   "kind": "lives",
+   "words": "Nevada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "California",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Arizona",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Middle and Western Provinces, U. S.",
+   "why": "these words name a wide part of the United States, and the map’s set has no area for such a part; the land is not filled whole for them",
+   "fact": "nd1"
+  },
+  {
+   "words": "from Utah, Nevada, and Colorado southward",
+   "why": "the northern limit of the book’s range, not a place of its own",
+   "fact": "nd2"
+  },
+  {
+   "words": "Mexico",
+   "why": "the whole land, named in one word; here the map shows less than the book says",
+   "fact": "nd4"
+  }
+ ]
+}

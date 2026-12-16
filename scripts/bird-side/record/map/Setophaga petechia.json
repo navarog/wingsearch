@@ -1,0 +1,14 @@
+{
+ "bird": "Setophaga petechia",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "breeds",
+   "words": "N. Am., everywhere",
+   "fact": "map1",
+   "why": "“Nests throughout its range”",
+   "why_fact": "map1w"
+  }
+ ],
+ "not_drawn": []
+}

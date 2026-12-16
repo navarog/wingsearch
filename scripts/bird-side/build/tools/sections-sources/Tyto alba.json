@@ -1,0 +1,40 @@
+{
+ "bird": "Tyto alba",
+ "files": {
+  "sections/wikipedia/American_barn_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/American_barn_owl",
+   "fetched": "2026-12-16T02:07:51Z",
+   "bytes": 231182,
+   "sha256": "570ea37d8507ac9f3dd73287256f5bd0e25b0738b7c488b01d1732c0abf3972c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q468015.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q468015.json",
+   "fetched": "2026-12-05T03:11:47Z",
+   "bytes": 45352,
+   "sha256": "91bbb935e6c3aef057dcd8d8ef16d895d52046fba41cc83c8fac96868ceeab7e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q468015.html": {
+   "url": "https://www.wikidata.org/wiki/Q468015",
+   "fetched": "2026-12-16T02:08:01Z",
+   "bytes": 201853,
+   "sha256": "d6ec2d7d367b948fd199a8ea97a52014d1f2896c8468dad583f4175d19493233",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25317.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25317.json",
+   "fetched": "2026-12-05T02:36:34Z",
+   "bytes": 226747,
+   "sha256": "e77151632fc0cb38ddea22d7a3bd8bc30c3c094de52944b99714818e4724c809",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25317.html": {
+   "url": "https://www.wikidata.org/wiki/Q25317",
+   "fetched": "2026-12-06T17:00:26Z",
+   "bytes": 827680,
+   "sha256": "6496e5a230b8bc724d281698ecfb7521ce72d704c7dd0038a80b7995d81608ea",
+   "licence": "CC0 1.0"
+  }
+ }
+}

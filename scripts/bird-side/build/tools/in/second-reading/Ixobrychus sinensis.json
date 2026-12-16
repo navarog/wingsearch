@@ -1,0 +1,84 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals; full stop after SINENSIS and full stop inside the closing bracket, as in the words.",
+   "words": "ARDETTA SINENSIS. (THE EASTERN LITTLE BITTERN.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print, as in the words; every figure agrees. The print has a space before each semicolon (width of spaces not counted).",
+   "words": "Length 14·4 to 14·75 inches; wing 5·2 to 5·4; tail 1·8 to 1·9; middle toe and claw 1·95 to 2·0; bill to gape 2·4 to 2·9, at front 2·0 to 2·2; expanse 21·0."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "'better watered' is two words without hyphen in the print, as in the words.",
+   "words": "Distribution.—This species, like the Black Bittern, is chiefly found in the damp and better watered portions of the island, rarely occurring, so far as I know, in the dry districts of the Eastern Province, and only affecting a few suitable localities in the north."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "During the south-west monsoon it disappears from the neighbourhood round Colombo, retiring probably to secluded spots for breeding purposes."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The semicolon after 'empire' stands at the very end of the line and is printed faintly, but reads as a semicolon.",
+   "words": "In India it is found here and there throughout the peninsula, as also in the northern parts of the empire; but it does not seem to be regularly distributed."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'Père' carries a grave accent in the print; 'A. sinensis' is italic (type style only).",
+   "words": "Turning now towards the east, we find A. sinensis common throughout China in the summer, breeding in great numbers near Pekin, according to Père David; a straggler to Japan, whence Mr. Blakiston has sent it to England; also to the Philippines, where Schlegel records it as occurring; rare in Formosa; and finally ranging from Sumatra and Java to Borneo, Celebes, and Flores."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "Habits.—This pretty little Bittern, which is the smallest of its family in India and Ceylon, affects long grass in swamps, reeds, bulrushes, and also thickets growing in marshes and morasses."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is very partial to long reeds, on which it perches quite as adroitly as a Warbler."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "I have seen it suddenly alight on a tall perpendicular reed-stalk, with one leg stretched down and the other abreast of the body, in exactly the same manner as an ordinary Passerine bird."
+  },
+  "habitat8-1": {
+   "same": true,
+   "words": "It is by no means shy, and does not fly up until it is approached quite close, often preferring to seek concealment by skulking in underwood and scrub rather than by taking flight."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It is very difficult to flush once it has taken to dense cover, running about on the ground, or creeping and climbing about the branches."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'salt water' is two words without hyphen here, 'flat-lying' with hyphen, as in the words.",
+   "words": "It is much more diurnal than the Black Bittern, and on the islands in the Negombo Lake, some of which are clothed with thick, low, flat-lying brushwood, I have seen it come out to the edge of the salt water and watch for shrimps and small fish, standing motionless and peering down with outstretched neck."
+  },
+  "habitat9-1": {
+   "same": true,
+   "words": "It has a curious guttural croak, which I have heard it utter when trying to drive it out of thick scrub."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "The print has a space between '&c.' and the semicolon (width of spaces not counted); 'water-insects' and 'salt-water' hyphenated as in the words.",
+   "words": "The food of this species consists of frogs, fish, water-insects, worms, &c.; but it also feeds on crabs and shrimps when frequenting salt-water localities."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Its flight, though performed with a quick motion of its small wings, is laboured and slow."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "There I find that Mr. Doig found its nests in Sindh in May and August, and Mr. Oates in Pegu in the same month."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "I am not aware that the nest has ever been found in Ceylon."
+  },
+  "habitat10-1": {
+   "same": true,
+   "words": "It builds in the centre of a clump of bulrushes or reeds, or even in a tussock of grass, according to Mr. Doig."
+  }
+ }
+}
