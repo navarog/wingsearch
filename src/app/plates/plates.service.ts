@@ -166,7 +166,7 @@ export type PlateNote =
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
-  | { kind: 'name-tie-book-list', name: string, earlier: string }
+  | { kind: 'name-tie-book-list', name: string, earlier: string, listed?: string }
   | { kind: 'maker-years-by-name', name: string, did: string }
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
   | { kind: 'name-tie-inferred', name: string, another?: string }
@@ -778,6 +778,16 @@ export const NOTE_AGES_NOT_TOLD = phrase('The sheet shows two birds, by its own 
 export const NOTE_VOLUME_MARGINS_CROPPED = phrase('The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.')
 
 /**
+ * A name tied in two steps through the plate's own book and a list of names has a second wording
+ * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
+ * book spells with one letter more or less than the list does. The list's spelling goes there.
+ * The sentence says besides that the book spells the name's second word otherwise than the list
+ * does and that the two are taken for one word.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -819,6 +829,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_RACE_NOT_TOLD_OLDER, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
   if (note.kind === 'name-tie-list' && note.listed !== undefined)
     return { text: NOTE_NAME_TIE_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
+    // eslint-disable-next-line max-len
+    return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
     const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
     return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }

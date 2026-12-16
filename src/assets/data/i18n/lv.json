@@ -16036,6 +16036,9 @@
     },
     "The library's record of the scanned book says: \"{says}\". It does not say which plates, so whether this plate is one of them is not known.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists {listed} for this card's bird; the book spells the name's second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card's scientific name.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -144,7 +144,8 @@ test('the page takes its words from the translation, and the test finds them', (
     'The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.',
     'The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.',
     'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.',
-    'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.'],
+    'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.',
+    'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).

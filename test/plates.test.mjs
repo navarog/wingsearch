@@ -227,6 +227,9 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // And a library's record of the book that says some of its plates have cropped margins, and not which (answered on
 // 15 December 2026: the credit is given the record's own words on the margins, cut out of the words the note quotes;
 // the note holds the record's words with their field, and nothing else).
+// And the kind for a name tied in two steps through the plate's own book and a list of names has a second form
+// (answered on 15 December 2026), for an earlier name whose second word the book spells with one letter more or less
+// than the list does: the note gives the list's spelling as well ("listed"), and the credit is given it too.
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
@@ -323,6 +326,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'maker-from-other-file' ? { source: note.quotes.find(quote => quote.in !== undefined && quote.field === 'Source').words } : {}),
     // the earlier name that the plate's own book gives the bird, beside the lettered name
     ...(note.kind === 'name-tie-book-list' ? { earlier: note.earlier } : {}),
+    // the list's spelling of that earlier name, where the book spells its second word with one letter more or less
+    ...(note.kind === 'name-tie-book-list' && note.listed ? { listed: note.listed } : {}),
     // what the line's word says the lettered one did, beside the lettered name
     ...(note.kind === 'maker-years-by-name' ? { did: note.did } : {}),
     // that the print was coloured, where words quoted with the note say so
@@ -4548,6 +4553,10 @@ const NOTE_RACE_NOT_TOLD_OLDER = 'The print letters the species alone, under an 
 // A name that a list of names ties has a second wording, with a second place: for a list that spells the name with a
 // last "i" against "ii" (answered on 13 December 2026), whose spelling the site puts in.
 const NOTE_NAME_TIE_LIST_SPELLED = 'The plate letters this bird {name}, and Wikispecies, which volunteers write, lists for this card\'s bird the name {listed}, which differs from the plate\'s by one letter at its end.'
+// A name tied in two steps through the plate's own book and a list of names has a second wording too, with a third
+// place: for an earlier name whose second word the book spells with one letter more or less than the list does, whose
+// spelling by the list goes there (answered on 15 December 2026).
+const NOTE_NAME_TIE_BOOK_LIST_SPELLED = 'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'
 
 test('a note of a credit has one form for every kind: its kind and what the kind rests on, and the credit says each', needsPython, async () => {
     // The kinds are the import's, and the site knows each: the type of a credit's note has them all, and every kind
@@ -4719,6 +4728,23 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         'the second wording begins as the first and has the place of the list\'s spelling')
     assert.doesNotMatch(NOTE_NAME_TIE_LIST_SPELLED, /a name that Wikispecies/)
     assert.match(NOTE_NAME_TIE_LIST_SPELLED, /differs from the plate's by one letter at its end\.$/)
+    // The second wording of a name tied in two steps through the plate's own book and a list of names: a string of the
+    // pack with three places, written in one piece, and the site says it for a note that gives the list's spelling. It
+    // begins and ends as the first wording does; it does not say that the list has the name the book gives: it gives
+    // the list's spelling, and says that the book spells the name's second word otherwise and that the two are taken
+    // for one word.
+    assert.ok(strings.includes(NOTE_NAME_TIE_BOOK_LIST_SPELLED), 'the second wording of a name tied through the plate\'s own book and a list is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('${NOTE_NAME_TIE_BOOK_LIST_SPELLED.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_BOOK_LIST_SPELLED is not that sentence')
+    assert.ok(service.includes('  if (note.kind === \'name-tie-book-list\' && note.listed !== undefined)\n    // eslint-disable-next-line max-len\n'
+        + '    return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: \'{name}\', fill: note.name, second: { place: \'{earlier}\', fill: note.earlier }, third: { place: \'{listed}\', fill: note.listed } }'),
+        'the site does not say a name tied through the plate\'s own book and a list with its second wording where the note gives the list\'s spelling')
+    const [bookListHead] = NOTE_SENTENCES['name-tie-book-list'][1].split(' lists that name ')
+    assert.ok(NOTE_NAME_TIE_BOOK_LIST_SPELLED.startsWith(`${bookListHead} lists {listed} for this card's bird; `), 'the second wording begins as the first, with the list\'s spelling where the first says "that name"')
+    assert.ok(NOTE_NAME_TIE_BOOK_LIST_SPELLED.endsWith(' Neither the plate nor its book has this card\'s scientific name.') && NOTE_SENTENCES['name-tie-book-list'][1].endsWith('; neither the plate nor its book has this card\'s scientific name.'),
+        'the second wording ends as the first')
+    assert.deepEqual(NOTE_NAME_TIE_BOOK_LIST_SPELLED.match(/\{\w+\}/g), ['{name}', '{earlier}', '{listed}'])
+    assert.doesNotMatch(NOTE_NAME_TIE_BOOK_LIST_SPELLED, /lists that name/)
+    assert.match(NOTE_NAME_TIE_BOOK_LIST_SPELLED, /the book spells the name's second word otherwise than the list does, by one letter, and the two are taken for one word\./)
     // The year that is not known has no sentence: the credit says it where the year stands, in the import's words.
     assert.match(source, /^YEAR_NOT_KNOWN = 'year not known'$/m)
     assert.doesNotMatch(service, /case 'year-not-known'/)
@@ -5730,6 +5756,50 @@ test('a note says how a name is tied in two steps, through the plate\'s own book
     const onAFile = await runImport(changed(id, plate => { plate.notes = [structuredClone(MADE_UP_NOTES[KIND])] }), { mode: [] })
     assert.notEqual(onAFile.code, 0, 'the kind on a file of Wikimedia Commons: the import took it')
     assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive, whose own book gives the bird an earlier name; a file of Wikimedia Commons is tied by its own page \\("name-tie-page", "name-tie-category"\\) or by one other page \\("name-tie-page-name", "name-tie-other-file"\\)'))
+    // The kind's second form (answered on 15 December 2026): the plate's own book spells the earlier name's second word
+    // with one letter more or less than the list does. The note gives the list's spelling as well ("listed"); the
+    // book's words hold the name as the book spells it, the list's hold it as the list spells it and not as the book
+    // does; and the credit has both. Taking the two for one word is a judgement, which the credit's second wording
+    // says. Two names that are alike have no "listed", and two that differ in their first words, or by more than one
+    // letter more or less in their second, are two names.
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        const spelled = (change = () => {}) => withNote(KIND, (note, plate) => {
+            note.earlier = 'Ardea mokoo'; note.listed = 'Ardea mokoho'
+            note.quotes[earlierName].words = 'Ardea mokoo, Vieill. Nouv. Dict. xiv. p. 440.'
+            change(note, plate)
+        })
+        const taken = await tried(spelled())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Ardea minor', earlier: 'Ardea mokoo', listed: 'Ardea mokoho' }])
+        assert.deepEqual(noteCredit({ ...MADE_UP_NOTES[KIND], earlier: 'Ardea mokoo', listed: 'Ardea mokoho' }), taken.written.credits[MADE_UP_ID].notes[0])
+        // The letter may be more in the book's spelling, and it may stand anywhere in the word.
+        assert.equal((await tried(spelled(note => { note.earlier = 'Ardea mokohoo'; note.quotes[earlierName].words = 'Ardea mokohoo, Vieill.' }))).code, 0)
+        assert.equal((await tried(spelled(note => { note.earlier = 'Ardea okoho'; note.quotes[earlierName].words = 'Ardea okoho, Vieill.' }))).code, 0)
+        await refused([
+            // And the rule can fail.
+            ['a book\'s name whose first word is not the listed name\'s first word', spelled(note => { note.earlier = 'Botaurus mokoo'; note.quotes[earlierName].words = 'Botaurus mokoo, Vieill.' }),
+                say('the first word of \'Botaurus mokoo\', the name the plate\'s book gives, is not the first word of \'Ardea mokoho\', the name the list has: names with two first words are two names, and a list that has another name ties nothing')],
+            ['a second word that differs from the listed one by two letters', spelled(note => { note.earlier = 'Ardea moko'; note.quotes[earlierName].words = 'Ardea moko, Vieill.' }),
+                say('the second word of \'Ardea moko\', the name the plate\'s book gives, differs from the second word of \'Ardea mokoho\', the name the list has, by more than one letter more or less: such names are two names, and a list that has another name ties nothing')],
+            ['a second word of the same length with another letter', spelled(note => { note.earlier = 'Ardea mokoha'; note.quotes[earlierName].words = 'Ardea mokoha, Vieill.' }),
+                say('the second word of \'Ardea mokoha\', the name the plate\'s book gives, differs from the second word of \'Ardea mokoho\', the name the list has, by more than one letter more or less')],
+            ['two names that are letter for letter alike', spelled(note => { note.earlier = 'Ardea mokoho'; note.quotes[earlierName].words = 'Ardea mokoho, Vieill.' }),
+                say('"listed" is \'Ardea mokoho\', which is the earlier name as the book spells it, letter for letter: the list then has the book\'s name, and the note is in its first form, without "listed"')],
+            ['two names that differ in their capitals alone', spelled(note => { note.listed = 'ARDEA MOKOO'; note.quotes[listedName].words = 'ARDEA MOKOO (protonym)' }),
+                say('"listed" is \'ARDEA MOKOO\', which is the earlier name as the book spells it, letter for letter')],
+            ['a list that also has the name as the book spells it', spelled(note => { note.quotes.push({ in: MADE_UP_SPECIES_PAGE, words: 'Ardea mokoo Vieillot, 1817' }) }),
+                say('the words quoted from the page of Wikispecies for Botaurus lentiginosus hold \'Ardea mokoo\', the earlier name as the plate\'s book spells it: the list then has the book\'s name, and the note is in its first form, without "listed"')],
+            ['a list that does not have the spelling the note gives for it', spelled(note => { note.listed = 'Ardea mokooo' }),
+                say('the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold \'Ardea mokooo\', the earlier name as the note says the list spells it \\("listed"\\), as a whole name: the note gives the list\'s spelling as the list has it')],
+            ['book\'s words that do not hold the name as the note says the book spells it', spelled(note => { note.quotes[earlierName].words = 'Ardea mokoho, Vieill. Nouv. Dict. xiv. p. 440.' }),
+                say('no words quoted from the plate\'s own book hold \'Ardea mokoo\' as a whole name: the note quotes the words of the plate\'s account that give the bird\'s earlier name')],
+            ['names of three words', spelled(note => { note.earlier = 'Ardea mokoo minor'; note.listed = 'Ardea mokoho minor' }),
+                say('"listed" is \'Ardea mokoho minor\' beside the earlier name \'Ardea mokoo minor\': the second form of the note is for two names of two words each, the earlier name as the plate\'s own book spells it \\("earlier"\\) and as the list spells it \\("listed"\\)')],
+            ['the card\'s scientific name as the list\'s spelling', spelled(note => { note.earlier = 'Botaurus lentiginosu'; note.listed = 'Botaurus lentiginosus' }),
+                say('"listed" is \'Botaurus lentiginosus\', which is the card\'s scientific name: the note is for a third name, which the plate\'s own book gives as the bird\'s earlier name')],
+            ['an empty spelling', spelled(note => { note.listed = '' }), say('"listed" is \'\' beside the earlier name \'Ardea mokoo\': the second form of the note is for two names of two words each')],
+        ])
+    })
 })
 
 // A maker's years that rest on a name (answered on 14 December 2026). The print of a leaf of a book letters its maker
@@ -9273,7 +9343,9 @@ test('the strings of the switch and of the info button the plates once had, and 
 // and what its word says that one did: a translation that has lost either falls back to English. `{name}` in the sentence
 // of the card of a race is the name of the species, and a translation that has lost it falls back to English too.
 // `{says}` is where the sentence on a library's record of a book gives the record's own words on cropped margins: a
-// translation that has lost it falls back to English too.
+// translation that has lost it falls back to English too. `{listed}` in the second wording of a name tied through the
+// plate's own book and a list of names is the list's spelling of the earlier name, beside `{name}` and `{earlier}`: a
+// translation that has lost one of the three falls back to English.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
@@ -9281,7 +9353,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{says}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{says}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

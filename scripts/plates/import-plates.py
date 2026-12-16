@@ -2669,6 +2669,13 @@ def spelled(one, other):
     return SPELLED_WITH_AN_I if long == short + 'i' and short.endswith('i') and not short.endswith('ii') else None
 
 
+def one_letter_apart(one, other):
+    """Whether two words differ by one letter more or less: the longer is the shorter with one letter put in, at any
+    place ("cerulea" and "caerulea"). Two words that are alike, two of one length and two that differ by more are not."""
+    short, long = sorted((one, other), key=len)
+    return len(long) == len(short) + 1 and any(long[:at] + long[at + 1:] == short for at in range(len(long)))
+
+
 # The letters of a Roman number, and a plate's number as a print letters it: words and, last, a Roman number.
 ROMAN_LETTERS = 'ivxlcdm'
 PLATE_NUMBER = re.compile(r'((?:[^\W\d_]+\.? )+)([IVXLCDM]+)\.?')
@@ -3167,9 +3174,18 @@ def book_list_problems(record, note, kinds):
     The credit's sentence gives each name as the note has it, says that the plate's own book gives the earlier name
     and that Wikispecies lists that name for the card's bird, and that neither the plate nor its book has the card's
     scientific name. That the two texts are rows of the fetch table is held by the test of that table, which this
-    script does not read."""
+    script does not read.
+
+    The kind has a second form (answered on 15 December 2026), for an earlier name whose second word the plate's
+    own book spells otherwise than the list does. The note then holds the list's spelling as well ("listed"). Both
+    are names of two words; their first words are the same, letter for letter, capitals aside; and their second
+    words differ by one letter more or less (one is the other with one letter taken out: "cerulea" and
+    "caerulea"). The book's words hold the earlier name as the book spells it, the list's hold it as the list spells
+    it and do not hold the book's spelling. Taking the two for one word is a judgement, and the credit's sentence,
+    in a second wording, gives both spellings and says so. Two names that are alike have no "listed", and two names
+    that differ in their first words, or by more than that one letter, are two names: such a list ties nothing."""
     kind, found = note['kind'], []
-    name, earlier = text(note.get('name')), text(note.get('earlier'))
+    name, earlier, list_spelling = text(note.get('name')), text(note.get('earlier')), text(note.get('listed'))
     scientific, bird = text(record.get('scientific')), text(record.get('bird'))
     on_the_plate = [text(entry.get('words')) for entry in (record.get('read') or {}).get('name') or []
                     if isinstance(entry, dict) and entry.get('on') == 'plate']
@@ -3203,6 +3219,28 @@ def book_list_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): "earlier" is {note["earlier"]!r}, which is '
                      + ('the name the plate letters' if lettered(earlier) == lettered(name) else 'the card\'s scientific name')
                      + f': the note is for a third name, which the plate\'s own book gives as the bird\'s earlier name')
+    elif 'listed' in note:
+        # The second form: the list spells the earlier name's second word with one letter more or less than the book.
+        book_words, list_words = lettered(earlier).split(' '), lettered(list_spelling).split(' ')
+        if len(book_words) != 2 or not re.fullmatch(r'[^\W\d_]+ [^\W\d_]+', lettered(list_spelling)):
+            found.append(f'"notes" ({kind}): "listed" is {note["listed"]!r} beside the earlier name {note["earlier"]!r}: the second form of '
+                         f'the note is for two names of two words each, the earlier name as the plate\'s own book spells it '
+                         f'("earlier") and as the list spells it ("listed")')
+        elif lettered(list_spelling) == lettered(earlier):
+            found.append(f'"notes" ({kind}): "listed" is {note["listed"]!r}, which is the earlier name as the book spells it, letter for '
+                         f'letter: the list then has the book\'s name, and the note is in its first form, without "listed"')
+        elif book_words[0] != list_words[0]:
+            found.append(f'"notes" ({kind}): the first word of {note["earlier"]!r}, the name the plate\'s book gives, is not the first word '
+                         f'of {note["listed"]!r}, the name the list has: names with two first words are two names, and a list '
+                         f'that has another name ties nothing')
+        elif not one_letter_apart(book_words[1], list_words[1]):
+            found.append(f'"notes" ({kind}): the second word of {note["earlier"]!r}, the name the plate\'s book gives, differs from the '
+                         f'second word of {note["listed"]!r}, the name the list has, by more than one letter more or less: such names '
+                         f'are two names, and a list that has another name ties nothing')
+        elif lettered(list_spelling) in (lettered(name), lettered(scientific)):
+            found.append(f'"notes" ({kind}): "listed" is {note["listed"]!r}, which is '
+                         + ('the name the plate letters' if lettered(list_spelling) == lettered(name) else 'the card\'s scientific name')
+                         + f': the note is for a third name, which the plate\'s own book gives as the bird\'s earlier name')
     unquoted = quotes_problems(kind, note)
     found += unquoted
     quotes = [] if unquoted else note_quotes(note)
@@ -3234,9 +3272,17 @@ def book_list_problems(record, note, kinds):
     elif not any(holds_name(quote['words'], earlier) for quote in book):
         found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book hold {earlier!r} as a whole name: the note quotes '
                      f'the words of the plate\'s account that give the bird\'s earlier name')
-    elif not any(holds_name(quote['words'], earlier) for quote in lists):
+    elif 'listed' not in note and not any(holds_name(quote['words'], earlier) for quote in lists):
         found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} do not hold {earlier!r}, the '
                      f'earlier name the plate\'s book gives, letter for letter: a list that has another name ties nothing')
+    elif 'listed' in note and list_spelling and not any(holds_name(quote['words'], list_spelling) for quote in lists):
+        found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} do not hold {list_spelling!r}, the '
+                     f'earlier name as the note says the list spells it ("listed"), as a whole name: the note gives the list\'s '
+                     f'spelling as the list has it')
+    elif 'listed' in note and any(holds_name(quote['words'], earlier) for quote in lists):
+        found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} hold {earlier!r}, the earlier '
+                     f'name as the plate\'s book spells it: the list then has the book\'s name, and the note is in its first form, '
+                     f'without "listed"')
     if 'printedName' in record or 'nameOfAnother' in record:
         found.append(f'"notes" ({kind}): the credit says one thing of the plate\'s name: this note, which says what ties the name, or '
                      f'"{"printedName" if "printedName" in record else "nameOfAnother"}", and not both')
@@ -3247,7 +3293,7 @@ def book_list_problems(record, note, kinds):
     if ANOTHER_BIRD in kinds:
         found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") is '
                      f'tied to the card by no name')
-    if set(note) - {'kind', 'name', 'readings', 'earlier', 'quotes'}:
+    if set(note) - {'kind', 'name', 'readings', 'earlier', 'listed', 'quotes'}:
         found.append(f'"notes" ({kind}): the kind, "name", "readings", "earlier" and "quotes", and nothing else')
     return found
 
@@ -5348,7 +5394,8 @@ def notes_credit(record):
     rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
     name of that book whose species word is the card's. A name tied in two steps through the plate's own book
-    and a list of names gives the lettered name and the earlier name. A name that a category and inferred data tie
+    and a list of names gives the lettered name and the earlier name and, where the list spells the earlier name's
+    second word with one letter more or less than the book, the list's spelling. A name that a category and inferred data tie
     gives the lettered name and, where the same data names another bird under it, that bird. Small initials that
     two readings do not give alike give where on the print they stand, and no letter of them. A name that one
     category of the page of another file of the same leaf ties gives the lettered name. A maker whose years rest on a name gives the lettered name and what the line's word
@@ -5419,6 +5466,8 @@ def notes_credit(record):
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_INFERRED and text(note.get('another')) else {}),
               # the earlier name that the plate's own book gives the bird, which the list of names has for the card's bird
               **({'earlier': note['earlier'].strip()} if note['kind'] == NAME_TIE_BOOK_LIST else {}),
+              # the list's spelling of that earlier name, where the book spells its second word with one letter more or less
+              **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_BOOK_LIST and text(note.get('listed')) else {}),
               # what the line's word says the lettered one did, and that the print was coloured where quoted words say so
               **({'did': note['did'], **({'coloured': True} if coloured_said(note) else {})} if note['kind'] == DRAWER_NOT_LETTERED else {}),
               # the name the print letters for its maker, and what the line's word says that one did

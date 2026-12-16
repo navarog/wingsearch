@@ -48,7 +48,7 @@ import {
   NOTE_MAKER_LINES_IN_DOUBT,
   NOTE_MAKER_BY_PAGE_LINES_UNREAD,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
-  NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED,
+  NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1311,6 +1311,34 @@ describe('historical plates', () => {
         it('is the English sentence where a translation has lost one of the two places', () => {
           const lost = 'Die Tafel trägt {name}.'
           expect(groundFacts(noted(noteOfIt), words => words === NOTE_NAME_TIE_BOOK_LIST ? lost : words)).toEqual([told])
+        })
+
+        // The kind's second form (answered on 15 December 2026): the book spells the earlier name's second word with
+        // one letter more or less than the list does.
+        describe('where the book spells the earlier name otherwise than the list does', () => {
+          const spelled: PlateNote = { kind: 'name-tie-book-list', name: 'Blue Heron', earlier: 'Ardea cerulea', listed: 'Ardea caerulea' }
+          const toldSpelled = 'The plate letters this bird Blue Heron. Its own book gives Ardea cerulea as the bird\'s earlier name, '
+            + 'and Wikispecies, which volunteers write, lists Ardea caerulea for this card\'s bird; '
+            + 'the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. '
+            + 'Neither the plate nor its book has this card\'s scientific name.'
+
+          it('gives both spellings and says that the two are taken for one word', () => {
+            expect(groundFacts(noted(spelled), english)).toEqual([toldSpelled])
+            expect(NOTE_NAME_TIE_BOOK_LIST_SPELLED.match(/\{\w+\}/g)).toEqual(['{name}', '{earlier}', '{listed}'])
+            // It does not say that the list has the name as the book spells it.
+            expect(toldSpelled).not.toMatch(/lists that name/)
+            // Without the list's spelling the note is said in its first wording.
+            expect(groundFacts(noted({ kind: 'name-tie-book-list', name: 'Blue Heron', earlier: 'Ardea cerulea' }), english))
+              .toEqual([NOTE_NAME_TIE_BOOK_LIST.replace('{name}', 'Blue Heron').replace('{earlier}', 'Ardea cerulea')])
+          })
+
+          it('puts the three names where a language\'s own sentence has their places, and is English where one is lost', () => {
+            const german = 'Wikispecies führt {listed}; das Buch nennt {earlier}, die Tafel trägt {name}.'
+            expect(groundFacts(noted(spelled), words => words === NOTE_NAME_TIE_BOOK_LIST_SPELLED ? german : words))
+              .toEqual(['Wikispecies führt Ardea caerulea; das Buch nennt Ardea cerulea, die Tafel trägt Blue Heron.'])
+            const lost = 'Das Buch nennt {earlier}, die Tafel trägt {name}.'
+            expect(groundFacts(noted(spelled), words => words === NOTE_NAME_TIE_BOOK_LIST_SPELLED ? lost : words)).toEqual([toldSpelled])
+          })
         })
       })
 

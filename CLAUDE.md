@@ -2387,6 +2387,20 @@ beside the name the plate prints,
 with a sentence typed into it,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on that kind's second form,
+for an earlier name that the book spells otherwise than the list does,
+on the made-up leaf of a book:
+which passes with the lettered name and both spellings of the earlier name in its credit,
+also where the book's spelling has the letter more and where the letter is the word's first,
+and is refused with a book's name whose first word is not the listed name's first word,
+with a second word that differs from the listed one by two letters or by another letter at the same length,
+with two names that are letter for letter alike or differ in their capitals alone,
+with a list that also has the name as the book spells it,
+with a list that does not have the spelling the note gives for it,
+with book's words that do not hold the name as the note says the book spells it,
+with names of three words,
+with the card's scientific name as the list's spelling,
+and with an empty spelling.
 It runs the import on the kind for a maker's years that rest on a name,
 on the made-up leaf of a book:
 which passes with the lettered name and what the line's word says that one did in its credit,
@@ -18792,6 +18806,32 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a field or a sentence typed into it that says that this plate is cropped or that it is not.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_VOLUME_MARGINS_CROPPED` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **The kind for a name tied in two steps through the plate's own book and a list of names has a second form** (answered on 15 December 2026),
+  for an earlier name whose second word the plate's own book spells otherwise than the list does.
+  The first form asks that the list holds the book's earlier name letter for letter, capitals aside.
+  In the second form the note holds the list's spelling as well (`listed`):
+  both names have two words,
+  their first words are the same,
+  and their second words differ by one letter more or less,
+  one being the other with one letter taken out;
+  the book's quoted words hold the name as the book spells it,
+  and the list's hold it as the list spells it and not as the book does.
+  Taking the two for one word is a judgement,
+  and the credit's sentence,
+  in a second wording,
+  gives both spellings and says that the book spells the name's second word otherwise than the list does,
+  by one letter,
+  and that the two are taken for one word.
+  The import refuses the form where the first words of the two names differ,
+  where their second words differ by more than that one letter,
+  where the two names are alike,
+  where the list also has the name as the book spells it,
+  where the list does not have the spelling the note gives for it,
+  with names of three words,
+  and with the lettered name or the card's scientific name as the list's spelling.
+  A note without `listed` is held as it was.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST_SPELLED` in `plates.service.ts`).
+  No plate came in with the form itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
