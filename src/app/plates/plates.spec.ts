@@ -48,7 +48,7 @@ import {
   NOTE_MAKER_LINES_IN_DOUBT,
   NOTE_MAKER_BY_PAGE_LINES_UNREAD,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
-  NOTE_AGES_NOT_TOLD,
+  NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1748,6 +1748,38 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a library's record of the book that says some of its plates have cropped margins, and not which
+      // (answered on 15 December 2026).
+      describe('a record of the book that says some of its plates have cropped margins', () => {
+        const says = 'several plates in vols. 6 & 7 have closely cropped margins which affect the illustrations'
+        const note: PlateNote = { kind: 'volume-margins-cropped', says }
+        const told = `The library's record of the scanned book says: "${says}". `
+          + 'It does not say which plates, so whether this plate is one of them is not known.'
+
+        it('gives the record\'s own words and says that whether this plate is one of the cropped ones is not known', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          expect(NOTE_VOLUME_MARGINS_CROPPED.match(/\{\w+\}/g)).toEqual(['{says}'])
+          // Its own words say neither that this plate is cropped nor that it is not.
+          expect(NOTE_VOLUME_MARGINS_CROPPED).not.toMatch(/cropped/)
+          expect(NOTE_VOLUME_MARGINS_CROPPED).toContain('whether this plate is one of them is not known')
+        })
+
+        it('is said in a language\'s own words where the language has them, with the record\'s words where it puts them', () => {
+          const german = 'Ob diese Tafel dazu gehört, ist nicht bekannt. Der Eintrag der Bibliothek sagt: „{says}“.'
+          const words = (text: string) => text === NOTE_VOLUME_MARGINS_CROPPED ? german : text
+          expect(groundFacts(noted(note), words)).toEqual([german.replace('{says}', says)])
+          // A translation that has lost the place is not used.
+          const lost = (text: string) => text === NOTE_VOLUME_MARGINS_CROPPED ? 'Ob diese Tafel dazu gehört, ist nicht bekannt.' : text
+          expect(groundFacts(noted(note), lost)).toEqual([told])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const ages: PlateNote = { kind: 'ages-not-told' }
+          expect(groundFacts(noted(ages, note), english).slice(-1)).toEqual([told])
+          expect(groundFacts(noted(ages, note), english).length).toBe(2)
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1956,7 +1988,7 @@ describe('historical plates', () => {
           'name-tie-other-file-category',
           'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature',
           'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
-          'part-of-work-not-named', 'ages-not-told']
+          'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

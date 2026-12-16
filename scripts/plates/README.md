@@ -3053,6 +3053,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-by-page-lines-unread` | a file of Wikimedia Commons whose print has two small lines under its picture; no letter of one was read, and of the other only its word for who did what, with letters of its name in doubt; the plate's own page says who drew the plate | what each of two readers read of each of the two lines, the print's word for who did what or nothing, with no name; the words of the plate's own page that name the one the credit names, each with its field; and words of the page that Wikimedia Commons has for that one | "The print has two small lines under its picture, and neither was read for certain; one of them is its engraver's. The credit names the one whom the page of this plate names as having drawn it." |
 | `part-of-work-not-named` | its year is the one its own page gives in its date field; the page names the work and no volume, part or plate number of it, and the print letters none | the words of the page's date field and its words for the work, each as the record quotes it, and what each of two readers found lettered on the scan, in plain words | "The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read." |
 | `ages-not-told` | its sheet shows two birds of one kind, whose legend names an adult and a young one, and which bird of the picture is which was not read for certain | the sheet's legend, as each of two readers read it, alike in its words, and words of the plate's own book or page; nothing of a figure inside the picture | "The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain." |
+| `volume-margins-cropped` | a leaf of a book whose record at the Internet Archive, the library's record of the scanned copy, says that some of its plates have cropped margins, and does not say which | the record's words, with their field | "The library's record of the scanned book says: "…". It does not say which plates, so whether this plate is one of them is not known.", with the record's own words on the margins |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3100,6 +3101,39 @@ refuses `also` without quoted words and with words that do not name the species,
 did. The Willow Tit's record (card 445) is of the second kind: its sheet prints one title over
 both figures, and its page says "Items depicted on plate: On top: Coal tit [Periparus ater
 (Linnaeus, 1758)]; below: Willow tit".
+
+**`volume-margins-cropped`: the library's record of the book says that some of its plates have
+cropped margins, and not which** (answered on 15 December 2026). The record of a scanned book at
+the Internet Archive, which is the page of a leaf of that book, can say in one of its fields that
+plates of the copy were cut close, and name no plate:
+
+```json
+"notes": [{ "kind": "volume-margins-cropped",
+            "quotes": [{ "field": "description", "words": "<the field's words, whole>" }] }]
+```
+
+The note is for a leaf of a book, and it quotes the record of that book, each passage with its
+field; among the quoted words are words that speak of cropped margins (`CROPPED` in the import:
+cropped, trimmed, shaved). The credit is given the record's own words on the margins: the
+clauses of the quoted words that speak of them (what stands between two semicolons, or between a
+full stop and the capital letter of the next sentence). Its sentence gives those words and says
+that the record does not say which plates, so that whether this plate is one of them is not
+known. **It says neither that this plate is cropped nor that it is not**, and the note holds
+nothing but its quotes: the import refuses a field or a sentence that says either. **A record
+that names the cropped plates says which.** The import refuses the note where a clause that
+speaks of cropped margins names plates by their numbers (`PLATES_NAMED`: "plate 269", "Plates
+268 and 471", "PLATE CCCLXXII."). Where one of them is the plate's own number, as the record of
+the plate quotes it from the print or from its book, the record of the book says that this
+plate is cropped: that is another fact, which no sentence of the pack says, and the plate does
+not come in with this note. Where none is, the record says that this plate is not one of them,
+and the note has nothing to say. A plate that the record names in another clause, as lacking or
+as bound twice, is not among the cropped ones, and volumes named by their numbers are no
+plates. The import also refuses the note on a file of Wikimedia Commons, with nothing quoted,
+with words of another page than the record of the book, a text of the book among them, with
+quoted words that say nothing of cropped margins, and twice in a record. `scan-cuts-figure` is
+not the kind: it is a measure of the scan, which says that the figure touches the scan's edge.
+The import does not refuse the two together. The sentence is a row of the translators' sheets
+that no language has translated. No plate came in with the kind itself.
 
 **`sex-from-plumage`: the female alone, read from her plumage.**
 

@@ -202,7 +202,11 @@ legend names two birds of one kind that differ by age (answered on 15 December 2
 legend, as two readings give its words alike, names an adult bird and a young one, the card
 names no age and no sex, and which bird of the picture is which was not read for certain
 ("ages-not-told": the legend as each of the two readings gives it, and words of the plate's own
-book or page; nothing of a figure inside the picture, and no word on which bird is which). The
+book or page; nothing of a figure inside the picture, and no word on which bird is which). And
+one kind is for a leaf of a book whose record at the Internet Archive, the library's record of
+the scanned copy, says that some of its plates have cropped margins and does not say which
+(answered on 15 December 2026): whether this plate is one of them is not known
+("volume-margins-cropped": the record's words, quoted with their field, and nothing else). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -2066,7 +2070,21 @@ ADULT_WORDS = ('adult', 'adults', 'ad', 'old', 'adulte', 'adultes', 'vieux', 'ad
 # A word for where a bird or a figure stands in a picture. A legend has none where it does not say which bird is which.
 WHERE_IN_A_PICTURE = re.compile(r'\b(?:upper|lower|left|right|above|below|beneath|beside|behind|foreground|background|front|top|bottom|middle|'
                                 r'inside|within|near|nearer|far|farther|further|next to)\b', re.I)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD)
+# A library's record of the book that says some of its plates have cropped margins, and not which (answered on
+# 15 December 2026). The record of the scanned copy at the Internet Archive, which is the page of a leaf of a book,
+# says in one of its fields that some plates of the volume have cropped margins. It names no plate by its number
+# among them, so whether this plate is one of them is not known. The note quotes the record's words, each with its
+# field ("quotes"), and holds nothing else. Where the quoted words name plates by their numbers among the cropped
+# ones, the record says which, and the note is refused: where the plate's own number is one of them that is another
+# fact, which no sentence of the pack says, and where it is not the note has nothing to say. The kind for a scan
+# that ends before the figure does (SCAN_CUTS_FIGURE) is a measure of the scan and is not this kind.
+VOLUME_MARGINS_CROPPED = 'volume-margins-cropped'
+# A record's word for a margin that was cut.
+CROPPED = re.compile(r'\b(?:cropped|trimmed|shaved)\b', re.I)
+# Plates with their numbers, as a record or a book names them: "plate 269", "Plates 268 and 471", "PLATE CCCLXXII.".
+PLATES_NAMED = re.compile(r'\b(?:plates?|pls?|planches?|taf(?:el|eln)?|tab(?:ula|ulae)?)\b\.?\s*'
+                          rf"((?:\d+|{ROMAN_NUMBER})(?![\w'’])(?:\s*(?:,|and|&|et|und|to|-|–)\s*(?:\d+|{ROMAN_NUMBER})(?![\w'’]))*)", re.I)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED)
 # The kinds of note on a year: a record has the first alone, and the last two stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -4629,6 +4647,74 @@ def ages_not_told_problems(record, note, kinds):
     return found
 
 
+def roman_value(number):
+    """A Roman number as a whole number (CCCLXXII is 372)."""
+    worth, total = dict(zip('ivxlcdm', (1, 5, 10, 50, 100, 500, 1000))), 0
+    letters = [worth[letter] for letter in number.lower()]
+    for at, value in enumerate(letters):
+        total += -value if at + 1 < len(letters) and letters[at + 1] > value else value
+    return total
+
+
+def plates_named(words):
+    """The numbers of the plates that words name ("plate 269", "Plates 268 and 471", "PLATE CCCLXXII."), as whole numbers."""
+    return [int(number) if number.isdigit() else roman_value(number)
+            for named in PLATES_NAMED.finditer(words) for number in re.findall(r'[^\W_]+', named.group(1))
+            if number.isdigit() or re.fullmatch(ROMAN_NUMBER, number, re.I)]
+
+
+def cropped_clauses(words):
+    """The clauses of a record's words that speak of cropped margins: what stands between two semicolons, or between a
+    full stop and the capital letter of the next sentence, and has a word of CROPPED."""
+    return [clause.strip() for clause in re.split(r';|\.\s+(?=[A-Z])', words) if CROPPED.search(clause)]
+
+
+def cropped_said(note):
+    """What the record says of cropped margins, in its own words: the clauses of the quoted words that speak of them."""
+    return '; '.join(clause.rstrip('.') for quote in note_quotes(note) for clause in cropped_clauses(quote['words']))
+
+
+def margins_cropped_problems(record, note, kinds):
+    """A note on a library's record of the book that says some of its plates have cropped margins, and not which
+    (VOLUME_MARGINS_CROPPED, answered on 15 December 2026), for a leaf of a book. "quotes" are of the record of the
+    book, which is the leaf's own page, each with its field; among them are words that speak of cropped margins. No
+    clause of them that speaks of cropped margins names a plate by its number: a record that names the cropped plates
+    says which, and where the plate's own number (as the record of the plate quotes it, from the print or from its
+    book) is among them, that is another fact than this note's. The note holds nothing else: it does not say that
+    this plate is cropped, or that it is not. The credit gives the record's own words on the margins and says that
+    the record does not say which plates, so that whether this plate is one of them is not known."""
+    kind, found = note['kind'], []
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose record there, the library\'s record of '
+                     f'the scanned copy, speaks of the margins of its plates; a file of {COMMONS} has no such record')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        own = sorted({number for entries in (record.get('read') or {}).values() if isinstance(entries, list)
+                      for entry in entries if isinstance(entry, dict) for number in plates_named(text(entry.get('words')))})
+        named = sorted({number for quote in quotes for clause in cropped_clauses(quote['words']) for number in plates_named(clause)})
+        if not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the record of the plate\'s own book, each with its field ("field"), '
+                         f'and of no other page: the note says what the library\'s record of the scanned copy says')
+        elif not any(CROPPED.search(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the record of the book speak of cropped margins: the note quotes the '
+                         f'words in which the record says that some of its plates are cropped')
+        elif any(number in own for number in named):
+            mine = next(number for number in named if number in own)
+            found.append(f'"notes" ({kind}): the words quoted name plate {mine} among the plates with cropped margins, and {mine} is the '
+                         f'plate\'s own number, as the record quotes it: then the library\'s record says that this plate is cropped, '
+                         f'which is another fact than this note\'s and which no sentence of the pack says')
+        elif named:
+            found.append(f'"notes" ({kind}): the words quoted name the plates with cropped margins by their numbers '
+                         f'({", ".join(str(number) for number in named)}): the note is for a record that says that some plates are '
+                         f'cropped and not which. Where the record names them, it says whether this plate is one of them')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: the note does not say that this plate is cropped, or '
+                     f'that it is not')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -5137,6 +5223,9 @@ def notes_problems(record):
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
+        elif kind == VOLUME_MARGINS_CROPPED:
+            # The words of the record of the book that say that some of its plates have cropped margins, and not which.
+            found += margins_cropped_problems(record, note, kinds)
         elif kind == AGES_NOT_TOLD:
             # The sheet's legend as each of two readers read it, which names an adult bird and a young one, and words of the plate's own book or page.
             found += ages_not_told_problems(record, note, kinds)
@@ -5278,7 +5367,8 @@ def notes_credit(record):
     Small lines that were each read with a letter in doubt give what their words say their makers did, and so do
     two small lines that were not read for certain where the page names who drew the plate. A year from the page
     whose part of the work is not named gives nothing but, where the plate's ground rests on that year, that it does.
-    A sheet whose legend names an adult bird and a young one has nothing to give: its sentence has no place."""
+    A sheet whose legend names an adult bird and a young one has nothing to give: its sentence has no place.
+    A record of the book that says some of its plates have cropped margins gives the record's own words on them."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -5298,6 +5388,8 @@ def notes_credit(record):
               **({'rests': True} if note['kind'] == YEAR_OF_THE_WORK and rests_on_the_year(record) else {}),
               # that the plate's ground rests on the year its page gives, where the part of the work was not read: the credit says so
               **({'rests': True} if note['kind'] == PART_OF_WORK_NOT_NAMED and rests_on_the_year(record) else {}),
+              # what the record of the book says of cropped margins, in its own words: the credit gives them and says that the record does not say which plates
+              **({'says': cropped_said(note)} if note['kind'] == VOLUME_MARGINS_CROPPED else {}),
               # what ties the name the file's own page gives: Wikispecies, or categories of Wikimedia Commons
               **({'by': page_name_source(note)} if note['kind'] == NAME_TIE_PAGE_NAME else {}),
               # the names the file's own page gives the plate, beside the hand-written name that another file's page ties

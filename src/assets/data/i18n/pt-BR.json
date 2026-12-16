@@ -15541,6 +15541,9 @@
     },
     "The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.": {
       "Translated": null
+    },
+    "The library's record of the scanned book says: \"{says}\". It does not say which plates, so whether this plate is one of them is not known.": {
+      "Translated": null
     }
   },
   "parameters": {

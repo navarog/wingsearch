@@ -183,6 +183,7 @@ export type PlateNote =
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'part-of-work-not-named', rests?: boolean }
   | { kind: 'ages-not-told' }
+  | { kind: 'volume-margins-cropped', says: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -767,6 +768,16 @@ export const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = phrase('The year in the credit
 export const NOTE_AGES_NOT_TOLD = phrase('The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.')
 
 /**
+ * A library's record of the book that says some of its plates have cropped margins, and not
+ * which (answered on 15 December 2026), for a leaf of a book. The sentence gives the record's own
+ * words on the margins, in its one place, and says that the record does not say which plates, so
+ * that whether this plate is one of them is not known. It says neither that this plate is
+ * cropped nor that it is not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_VOLUME_MARGINS_CROPPED = phrase('The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -870,6 +881,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'maker-by-page-lines-unread': return { text: NOTE_MAKER_BY_PAGE_LINES_UNREAD, place: '{did}', fill: note.did }
     case 'part-of-work-not-named': return { text: NOTE_PART_OF_WORK_NOT_NAMED }
     case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
+    case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
     default: return null
   }
 }

@@ -2768,6 +2768,21 @@ with words of a second book or of the page of another file,
 on a record that says what its plate shows,
 beside the kind for a young bird that was told by its plumage,
 and twice in a record.
+It runs the import on the kind for a library's record of the book that says some of its plates have cropped margins,
+on the made-up leaf of a book:
+which passes with the record's own words on the margins in its credit,
+also where the record names volumes by their numbers and names a plate in another clause,
+and where the record says it in a sentence of its own,
+and is refused with quoted words that name the plate's own number among the cropped ones,
+as the print letters it and as its book has it in a Roman number,
+with quoted words that name the cropped plates by their numbers,
+with a sentence typed into it that says that this plate is cropped or that it is not,
+with a field that says that it is cropped,
+with quoted words that say nothing of cropped margins,
+with words of a text of the book,
+with nothing quoted,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -18748,6 +18763,34 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with anything else in it,
   a figure inside the picture or a sentence on which bird is which among it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_AGES_NOT_TOLD` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 15 December 2026 is for a library's record of the book that says some of its plates have cropped margins, and not which.**
+  `volume-margins-cropped`:
+  the record of the scanned copy at the Internet Archive,
+  which is the page of a leaf of a book,
+  says in one of its fields that some plates of the book have cropped margins,
+  and names no plate among them;
+  the note quotes the record's words,
+  with their field,
+  and holds nothing else;
+  the credit is given the clauses of those words that speak of the margins,
+  and its sentence gives them and says that the record does not say which plates,
+  so that whether this plate is one of them is not known.
+  It says neither that this plate is cropped nor that it is not.
+  The kind for a scan that ends before the figure does (`scan-cuts-figure`) is a measure of the scan and is not this kind.
+  The import refuses the note where a clause of the quoted words that speaks of cropped margins names plates by their numbers:
+  where one of them is the plate's own number,
+  as the record of the plate quotes it from the print or from its book,
+  the record says that this plate is cropped,
+  which is another fact and which no sentence of the pack says;
+  where none is,
+  the record says which plates are cropped and the note has nothing to say.
+  It also refuses the note on a file of Wikimedia Commons,
+  with quoted words that say nothing of cropped margins,
+  with words of another page than the record of the book,
+  with nothing quoted,
+  and with a field or a sentence typed into it that says that this plate is cropped or that it is not.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_VOLUME_MARGINS_CROPPED` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
