@@ -1,0 +1,63 @@
+{
+ "bird": "Ixobrychus sinensis",
+ "fills": [
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "In India it is found here and there throughout the peninsula",
+   "fact": "map1"
+  },
+  {
+   "area": "su-CHI",
+   "kind": "breeds",
+   "words": "common throughout China in the summer, breeding in great numbers near Pekin, according to Père David",
+   "fact": "map2"
+  },
+  {
+   "area": "TWN",
+   "kind": "lives",
+   "words": "rare in Formosa",
+   "fact": "map3"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Ceylon",
+   "fact": "map4",
+   "why": "“chiefly found in the damp and better watered portions of the island”",
+   "why_fact": "map4w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the dry districts of the Eastern Province",
+   "why": "a province of the book’s island, where the book says the bird rarely occurs; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the northern parts of the empire",
+   "why": "no area of the map’s set has that name, and the book does not say here which lands it means",
+   "fact": "nd2"
+  },
+  {
+   "words": "a straggler to Japan",
+   "why": "the book has the bird there only as a straggler",
+   "fact": "nd3"
+  },
+  {
+   "words": "also to the Philippines, where Schlegel records it as occurring",
+   "why": "the book has it there too only as a straggler, on another writer’s record",
+   "fact": "nd4"
+  },
+  {
+   "words": "Sindh",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd6"
+  },
+  {
+   "words": "Pegu",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd7"
+  }
+ ]
+}

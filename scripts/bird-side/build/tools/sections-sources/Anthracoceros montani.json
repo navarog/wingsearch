@@ -1,0 +1,26 @@
+{
+ "bird": "Anthracoceros montani",
+ "files": {
+  "sections/wikipedia/Sulu_hornbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Sulu_hornbill",
+   "fetched": "2026-12-06T17:02:52Z",
+   "bytes": 132313,
+   "sha256": "b21de860ae65a087eae932fa9eaeae1d78fa9218b6d6d3486b95d64e39d28fa4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q570664.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q570664.json",
+   "fetched": "2026-12-05T05:52:02Z",
+   "bytes": 114273,
+   "sha256": "fe7800a91c6dc39d4705182eb55bc2e6ef2900afec229f33532cf39a4d676158",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q570664.html": {
+   "url": "https://www.wikidata.org/wiki/Q570664",
+   "fetched": "2026-12-06T17:03:08Z",
+   "bytes": 411683,
+   "sha256": "df2f2c8093d206c2b61c869b7a3bbda92d1ca903de435e23e78aeae0819726a6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

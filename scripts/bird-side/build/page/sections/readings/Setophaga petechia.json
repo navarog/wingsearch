@@ -1,0 +1,1070 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga petechia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "In summer a male is brilliant yellow underneath and greenish-gold on top. Generally, males in summer are the yellowest warblers of any place they are found in.",
+   "key_sha256": "95a4e0939cd514af0915eae2e70aec964fbc761dc9d8e95ba1d7d2ed70703f23",
+   "note": "Grounds: summer males are 'brilliant yellow […]' and 'generally the yellowest […]'. The line keeps 'generally'.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Usually such a male also has a few wide, rusty-red streaks on his breast and sides, a little washed out.",
+   "key_sha256": "3e2d48484ea616ad544717e62f8d8f7f3e96dfbd4870f4a81ae46f73d26ef799",
+   "note": "Grounds: 'usually a few […]', said in the context of summer males. The line keeps 'usually'; 'a little washed out' renders 'somewhat washed-out'.",
+   "rests_on": [
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book calls it a precious gem, and a beautiful, abundant and familiar little bird.",
+   "key_sha256": "58390cf011d5075d65dae32ace4c6b4ac60ac5cc4d17fe4a624a5e7ac3e4ab02",
+   "note": "Both phrases, 'this precious gem' and 'a beautiful, abundant, and familiar little bird', stand in Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "food2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "This page tells of the yellow warbler that nests across most of North America and migrates. It used to be counted as one species with the mangrove warbler, which does not migrate.",
+   "key_sha256": "e48a0428f6e4f418c1af956ad5d8f7bc5378eb2ff570c709c4e12aaa699fa2d1",
+   "note": "Grounds: the American yellow […]'. The page's scientific name (S. petechia) differs from the article's S. aestiva, but the line does not state it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Length, by subspecies: 10–18 cm",
+   "key_sha256": "2cb12853a7ce2800facfd0470812bdbaf0cb9093f695a9452ffcbca6b8e3b97c",
+   "note": "Grounds: 'Depending on subspecies … may be between […] … long'. The line gives the same number, unit and span, and 'by subspecies' keeps the dependence.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Wingspan: 16–22 cm",
+   "key_sha256": "89de4e885726cc282e3187bf98f1499fc5b906f0524eaddc6dad32bed250744e",
+   "note": "Grounds: 'with a wingspan […]'. This is the same figure, and it is named as the wingspan.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Weight, most breeding adults (United States): 9–10 g",
+   "key_sha256": "8393fb1418329710ec28c3e0c045656314da2a1e5d6cd5b8a54d045bc8cac62b",
+   "note": "Grounds: 'only 9–10 g … in most breeding […]'. The name and the figure match.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Females and young birds, and all birds in winter, are greenish-yellow on top and a duller yellow underneath.",
+   "key_sha256": "a6abba82d611aa224500455f4dcd0a425ff9d04cc15914bbbde4c1ddf17a3762",
+   "note": "Grounds: 'Winter, female and […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "For breeding it typically picks land along rivers or other moist land, where plenty of small trees grow, willows above all.",
+   "key_sha256": "3b7fe1bcede181afa8807c886cb0f4524a156efa516f20710af3f9fd317fd459",
+   "note": "Grounds: breeding habitat is 'typically riparian […]'. The line keeps 'typically'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Suburbs and more thinly settled places, orchards and parks draw it too, and it may well nest there.",
+   "key_sha256": "15470b7cda2c9522a6d3a757b184f3f654c5c4dcd0b4d9ca2a25c322e881c1fa",
+   "note": "Grounds: 'will come to […]'. The line keeps 'may well'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book met it everywhere: in woodland, gardens, orchards and parks, and even in city streets.",
+   "key_sha256": "eeb6aafa16d2d14ffb8b60c292a26f654d03a3765587e8f9a4ebe98a2f8e93a2",
+   "note": "Coues, Key to North American Birds, 1903: 'everywhere in woodland, gardens, orchards, parks, and even city streets'. The book kind and year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Birds in their winter lands live chiefly in mangrove swamps and in dense woody growth like them.",
+   "key_sha256": "a07b0c70f3e292eb6c410e29e227612c4d4b0fbb8f90bf97c2920a1922580ea2",
+   "note": "'wintering birds, chiefly […]'. The hedge 'chiefly' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "cat",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Caterpillars in its diet: about 60%",
+   "key_sha256": "4d747961071da11d133541654eaeae874eaf92648e2707d5a4c05b2556e01d7a",
+   "note": "'Roughly 60% of […]'. 'About' keeps the hedge of 'roughly'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "It also eats spiders, moths, wasps, mosquitoes, mayflies, beetles, treehoppers, damselflies and the larvae of insects.",
+   "key_sha256": "c1cf35bc388423ee89de756fb734a213a3b11f5fae59992bf11a46b49b6d47ef",
+   "note": "Every item named in the line is in the source's list: wasps, mayflies, moths […], insect larvae and spiders. Leaving out 'other insects' is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "It picks its prey off shrubs and the branches of trees, and catches in flight what tries to fly off.",
+   "key_sha256": "58505eea15d2fc8089d1d34c2277a0f9baf532bf4a3ea2112b88bf7736181d59",
+   "note": "'gleaning in shrubs […]' is rendered plainly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "It eats some berries and other small juicy fruits too, above all in its winter quarters.",
+   "key_sha256": "d88d18f7a26a109f8d4642359362db8cff2795cb94b1fb39c8b9b55cd2eb1614",
+   "note": "The source says the fruit is eaten 'especially by American […]'. The line puts this on the whole species ('It') and drops the limit to the American group.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Sitting on the eggs: usually 11 days",
+   "key_sha256": "3ddc38c00452240067831e2a9a8bc09de17798a1ec17647820e7ee422fda56e7",
+   "note": "'Incubation usually takes […]'. The figure and the hedge 'usually' are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nest-ok",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "Nestings that raise a young or more (roughly): 55%",
+   "key_sha256": "99526a3ef1851bbf4a7b2c5357dbd7383d9ab8f4fdbce554febfd52882b06869",
+   "note": "The source's figure is 'Some 55% of […]'. The label drops 'American yellow warbler', so it can be read as true of every nesting of the species.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nest-cow",
+   "kind": "fig",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Nests that cowbirds parasitise, or try to: about 40%",
+   "key_sha256": "f762005b0b184a5d2b11edc1873114f4e45d1dca731a4e609ed0d82e54072d21",
+   "note": "'about 40% of […]' by the brown-headed cowbird matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p7/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Its nest is a small cup, very sturdy, built in a tree.",
+   "key_sha256": "1937812e3a1708304b5d4c946da5d1fddcacc4ccb4070bbf00fd892915d4d75b",
+   "note": "'nest in trees […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book: a neat, compact and lasting nest of soft plant and animal stuff felted together, in fruit or shade trees, shrubbery and brushwood.",
+   "key_sha256": "9da3c0a942b0bf7e5237be38b3b5b21bfeb1163df2a94feb47732a16df0ba3bb",
+   "note": "Coues 1903, p. 319: 'in fruit or shade trees, shrubbery and brushwood, building a neat, compact, and durable nest of soft vegetable and animal substances felted together'. 'Lasting' is a plainer word for 'durable'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book: the eggs are greyish- or greenish-white, with dots and blotches of reddish-brown and of lilac shades.",
+   "key_sha256": "4f0e5410305f3d29f068ee3d53b557ccd3cc8a1da52d03820e52b46d9647352f",
+   "note": "Coues 1903: 'grayish- or greenish-white, variously dotted and blotched with reddish-brown and lilac shades'. The line leaves out 'variously', which is no fault.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "The young are brooded for 8 to 9 days on average after they hatch, and leave the nest a day or two later.",
+   "key_sha256": "300c0b24a904b78c3e1a5024cd7fca9f8b0a5b61271765511eb5db2bb60a4434",
+   "note": "'are brooded for […]'. The hedge 'on average' is kept, and 'a day or two later' matches the grounds.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Its song is musical. It varies a good deal from one population to the next.",
+   "key_sha256": "8a483a3925221c8226cb024179e8abba0f348e84288bc201ba594495b376deca",
+   "note": "'The song is […]'. 'A good deal' carries 'considerably'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book calls the song sprightly, and one of the most familiar sounds of bird life in the season when the year grows young again.",
+   "key_sha256": "9ef1e9a52fd207201b492b44684fd5e8d7f3c51b0ad198fbdcdd91a60d3e9353",
+   "note": "Coues 1903: 'its sprightly song is one of the most familiar sounds of bird-life during the season when the year renews its youth'. The line paraphrases this faithfully.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Its call is soft or harder. Females give it especially often after a male has ended his song.",
+   "key_sha256": "dec26bf1ea93d6965c5f1b6d4340710d7115db798a7d9c33ee954bf93f532a23",
+   "note": "'The call is […]' and 'particularly frequently given […]'. The line leaves out the rendering of the call, which is allowed.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "When it defends its territory it hisses. One more call seems to be a special kind of alarm for cowbirds.",
+   "key_sha256": "9f2d1aee852b55ee9a894469c5ae02d7480bdaa2f73ee5d41eecb687dec850ef",
+   "note": "'In territorial defense […]'. The hedge 'seems' is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "While breeding it is fiercely territorial and tries to chase off any intruder of its own kind. At other times of the year it is usually met with in small groups.",
+   "key_sha256": "cc2ae7e0868caa69e67ac50e041ee47d4afc68eded5b3e2c5abe1903aa0d2867",
+   "note": "'usually encountered in […]' outside breeding; 'fiercely territorial and […]' while breeding. The hedges 'usually' and 'try' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Mother and father share the rearing about equally: she does more of the nest-building, the sitting on eggs and the brooding, he more of the guarding and of fetching food.",
+   "key_sha256": "1d15dfee5e6f8fe0524f5856d87e0b492124603a17d5e0059b7d42eee56ff3d1",
+   "note": "'rear the young […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "pred1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Snakes are significant nest robbers; the blue racer and the common garter snake are two of them. They take nestlings and fledglings, and adults that are sick or distracted.",
+   "key_sha256": "5bb2204550004045fdf0fd4b4728f16683c00446cd8426e670266833a7b39a2a",
+   "note": "'Snakes, including the […] … and common garter snake …, are significant nest […]'. The line says nothing beyond this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "The book’s “N. Am.” stands for North America, and “everywhere” gives the bird all of it, so also Canada and the United States. Of the whole the book says: “Nests throughout its range”.",
+   "key_sha256": "3b5ccd3cf51fd1970b41b4b055960302dad5db6ea9b1720d2361f6a27d970301",
+   "note": "The book's \"N. Am., everywhere in woodland, gardens…\" can fairly be read as all of North America, which takes in Canada and the United States. \"Nests throughout its range\" is quoted as the book has it.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "which",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "The book gives the bird to “N. Am., everywhere” and says that it “Nests throughout its range”. For these words the map fills Canada and the United States without Alaska and Hawaii as breeding lands. The rest of North America is left plain: the book names no land of it by name.",
+   "key_sha256": "ea54ab6cdf02cb2ccd28ee846da903a8f7fa0705f95131168e562b5741baa2dd",
+   "note": "The fills match the legend and T12: Canada and the United States (main part) breed, Alaska and Hawaii are their own areas and left unfilled. But the line says the rest of North America is plain because the book names no land of it by name, and the book names Canada and the United States no more than it names any other land, so the reason it gives for the map is unclear.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "From the tundra south, most of North America is its breeding land. Only the coast of the Gulf of Mexico and the far Southwest are left out.",
+   "key_sha256": "15f33ed9ec44084c6889578d8c47eebecd918b1357d271f17299dfbd72010535",
+   "note": "\"breed in most […]\": the line carries this, and its \"only\" matches the source's \"except\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book: found everywhere in North America, and nesting throughout its range.",
+   "key_sha256": "72ff9daf7faabbea2405f512cccfab8a2aa3d464202ad998dc9eddfeb32b548e",
+   "note": "The grounds show the source as Coues, 1903, a book. It has \"N. Am., everywhere\" and \"Nests throughout its range\".",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "It spends the winter south of its breeding range. The winter range begins in southern California and reaches Peru, Bolivia and the Amazon region.",
+   "key_sha256": "aa7b9c0605dd6b68ebedb2376c01ce2de3cfb3970d62e9283d96fbcfb48a2215",
+   "note": "\"winter to the […]\": the line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "It arrives to breed in late spring: about April or May, generally. It starts to leave for its winter quarters again as early as July, once the young have fledged.",
+   "key_sha256": "63eade0c20ac18e866b8a03e650c5ba0318ad4642d70c300a7418e54e2f359da",
+   "note": "\"late spring – generally […]\": both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Most stay a little longer. When August ends, the greater part of the northern birds has gone south, though some may hang on almost into fall.",
+   "key_sha256": "4a00876bae76d9496e412e92556b46e0cb17796d79e62d34db0eeac10303287d",
+   "note": "\"Most… stay a bit […]\": the line is faithful, \"may\" included.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "In some areas its numbers have gone down, mainly because its habitat was destroyed and because of pollution.",
+   "key_sha256": "0f0ea7257abce2f904a021ff2aa64242e1caa0f2f51a68fbb25a0575f66f7b7d",
+   "note": "\"Some local decline […]\": the line keeps \"some\" and \"mainly\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "The chief causes: clearing of land, too much weed-killer and pest-killer on farms, and sometimes too much grazing.",
+   "key_sha256": "869179afdce359000de18ae6278b36bf7ce8e18851d3f55a5ba823648b88cede",
+   "note": "\"land clearance, the […]\": the line matches, \"sometimes\" kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Where the land along rivers is allowed to recover, its numbers usually bounce back quickly.",
+   "key_sha256": "4c133ce9e4229d8ededc200d269ddaae5aef8852d7a7a6dccc50d8b5fa5848aa",
+   "note": "\"stocks will usually […]\": \"usually\" is kept. Leaving out \"particularly among the […]\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "In North America it is protected by law, under an act named Migratory Bird Treaty Act.",
+   "key_sha256": "1311e64c215ff631b8ea947bb34c157929f3359c08c7647b84827d79caf83d73",
+   "note": "The source says \"The North American […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "con3",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "An adult’s chance of living through to the following year is 50% on average.",
+   "key_sha256": "962df1c7250e3c6b850b65b513de010341c33129db9b2123817375b2d27b58ed",
+   "note": "The source gives 50% only for \"an adult American […]\", and says \"in the southern […].\" The line drops that limit and can be read as true of all adults of the species.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Few passerine birds are proven to notice a cowbird’s egg in their own nest. This warbler is one of them.",
+   "key_sha256": "c265d7103dbf6aed20c5418c8ea2ecc63546fde7a46a40392d54b24424c927c3",
+   "note": "This matches \"one of the […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p7/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Often it then smothers the egg under a new layer of nest material. Usually it does not try to save its own eggs laid before, and lays a new clutch.",
+   "key_sha256": "4c14e2db2574b0f3def6ab306fb5cdc2d73ff0ae2b6f9fdaacfa84d675803f35",
+   "note": "Both hedges are kept: \"will often smother […]\" and \"will usually not […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p7/s7",
+    "wp:Behaviour_and_ecology/p7/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "To win a female, a male sings: 3,200 songs a day, or more.",
+   "key_sha256": "97bfe265b1c486ba6579436608bee007421658e24ac0a30122fdd1490a84ad59",
+   "note": "This matches \"Males court the […].\" \"To win a female\" is a plain rewording of \"court\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "In Costa Rica’s coffee plantations, several insect-eating kinds of bird cut coffee berry borer beetles by 50% in number. This warbler is one of them.",
+   "key_sha256": "ef46c0e296f86e172f2d37fa66e263ee77499113601c5bc36a111ffb1f182bc0",
+   "note": "This matches \"one of several […]%.\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Summer Warbler. It lists five more names: Summer Yellow-bird, Yellow-poll Warbler, Blue-eyed Yellow Warbler, Golden Warbler and “Wild Canary”.",
+   "key_sha256": "ffff89e26f6160ccc18d8cf50d8e52ffb7eaad9161913dea55ce88105c588841",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, under D. æstiva. The book gives \"Summer Warbler\" first and then the five other names exactly as the line lists them.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Another name for it is the northern yellow warbler.",
+   "key_sha256": "dfbfa69d049d416f67035aef17ec4dc9c686a8b315d7a21b4c9ef881a36f80f1",
+   "note": "The source says \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789.",
+   "key_sha256": "b18a0e67e925373f3324f0f9378efa613ff60dabe054fa9231c5550b3c99e8f5",
+   "note": "The source says \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "22101",
+   "verdict": "true",
+   "line": "The picture of a beetle stands for “insects”.",
+   "key_sha256": "3908bf3c008cdef6b5ead40318a1a514604d416340909fc50c32e2e46e0098c4",
+   "note": "The picture under \"insects\" is a beetle, judged a stand-in for the word. Beetles are among the insects the source lists, so saying it \"stands for\" insects is accurate.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "22101",
+   "verdict": "true",
+   "line": "The first bar is a share of all nestings, the second of all nests. The cowbird meant is the brown-headed cowbird, which regularly has this warbler as its host.",
+   "key_sha256": "ae103c9cbf6c43654dc7be8d93d5076fec36d89b1cecec9565a0e9999bb31ed5",
+   "note": "The grounds say \"55% of all […]\" and \"about 40% of […]\", so the first bar is a share of nestings and the second of nests. \"A regular host […])\" carries the second sentence.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Behaviour_and_ecology/p7/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Canada and the United States without Alaska and Hawaii are filled as breeding lands from a book of 1903. The map cannot take out the coast of the Gulf of Mexico and the far Southwest, where the first line below says the bird does not breed. Peru and Bolivia are marked as winter lands for a sentence of Wikipedia’s that tells the winter range only by its ends; the lands between are not named and stay plain, and its two other ends, southern California and the Amazon region, are not drawn as winter lands.",
+   "key_sha256": "24b976576cb9dd78540bbe08eced45c6054de471579cd68f4fee837c7c8508af",
+   "note": "The map's words (\"Breeds: Canada, United States (main part). Winters: Peru, Bolivia\") and T12 (Alaska and Hawaii not filled) match the line, as does the 1903 Coues book. The exception of \"the far Southwest […]\" is said under the map, as T10/T11 allow. The line rightly says the winter sentence gives only ends of the range and that southern California and the Amazon region are not drawn as winter lands.",
+   "rests_on": [
+    "habitat1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “N. Am., everywhere”. The legend’s word rests on: The book’s “N. Am.” stands for North America, and “everywhere” gives the bird all of it, so also Canada and the United States. Of the whole the book says: “Nests throughout its range”.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9617e1bfeff926f7bbddc9165c84d8e4da65817ad85fedef24b8b29f3de44f12",
+   "note": "\"N. Am., everywhere\" does cover Canada, but the book's words given say only that the bird is found there. The quoted \"Nests throughout its range\" does not stand in the grounds, so it is unclear the book carries \"Breeds\" rather than \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “N. Am., everywhere”. The legend’s word rests on: The book’s “N. Am.” stands for North America, and “everywhere” gives the bird all of it, so also Canada and the United States. Of the whole the book says: “Nests throughout its range”.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d2b93f88b4ed301681ba3ff5d134e89fee4cae387cf990b9b3b3c279b401690",
+   "note": "\"N. Am., everywhere\" covers the United States, and per T12 only the main part is filled. But the given book words say only where the bird is found; \"Nests throughout its range\" is not in the grounds, so \"Breeds\" is not shown to be the book's word.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "22101",
+   "verdict": "false",
+   "line": "On the map the areas “Peru” and “Bolivia” are filled and listed under “Winters”, for these words of Wikipedia’s: “Bolivia and Peru”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "50e17590e9d958ff1d08245e01f90e1993a5c64581a82217c87f21efee1b3bd8",
+   "note": "\"Winter ... from southern California […]\" names Bolivia and Peru only as the far end of the winter range, a limit of the kind \"south to …\". The rule for limits says such words are not drawn, and the item itself fills them as \"an end of the bird's range\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "77bf2680d05adae541ca1780c949018afe26fd9959a679b46527b43c55064413",
+   "note": "\"Not considered a […]\" states no other Red List category than least concern and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3871375b0c50439ee2601cc41ca22158e6f009a13c43404d701b8fbad229fc9a",
+   "note": "\"Species of concern […] is a status on a national list, not the Red List, and it is given for the subspecies brewsteri and sonorana alone.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Brilliant yellow",
+   "key_sha256": "c32f63a8e24c4c2f2c922f452d10b4135505bc58bd634a9e004f58d966af73ee",
+   "note": "The part opens with \"brilliant yellow below […]\" and \"the yellowest warblers […]\". The title only takes up those words, and the text under it says they are of summer males.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s4",
+    "food2",
+    "habitat1",
+    "food2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "The bird’s length",
+   "key_sha256": "1be3b53c0cdcea2ad33af0c78a770af85bd33071e430e1f8dc074b4846aa4e08",
+   "note": "The row's figure \"10–18 cm\" is the sentence's length (\"between 10 and […] ... long\"), so \"The bird's length\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Its wingspan",
+   "key_sha256": "a3ee22b4896855454d7a1b1f72d6ea450a39d539e4dc53ae250974d79398b211",
+   "note": "The row's figure \"16–22 cm\" is the sentence's \"wingspan from 16 […]\", so \"Its wingspan\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "75821ae3a849f4cee8db7d5cbfd2df3983323ac3dee7c1c1ebabee9ba5cc6db4",
+   "note": "The title only names a topic. Length, wingspan, weight and plumage colours all stand under it, and it claims no fact of its own.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "990868b93e242185a1fd5d852477c4a356d12ffe7eaaffc88e0da6b8619d5c05",
+   "note": "The figure under it is the clutch: 'The clutch of […].'",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "In a 1903 book:",
+   "key_sha256": "1387959b659c3b6153f6c4e85ddaf1c4aed3594005a4ec8126de53b1e51db4db",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, a book of 1903. The words 'eggs commonly 4–5' stand there.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "Sometimes it takes up to 14 days.",
+   "key_sha256": "afc00f993f7ef31063adb200995568ecb9d5027894816674d027353ca93175af",
+   "note": "'Incubation usually takes […].' The line keeps both 'sometimes' and 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "22101",
+   "verdict": "doubt",
+   "line": "Song and behaviour",
+   "key_sha256": "57ea8d9a78b10fe49a120ea6e09324406a5e1786d10845234c7f1af8717b4718",
+   "note": "Song, calls, territoriality, grouping and rearing are song and behaviour. The last line under the title, about snakes such as the blue racer and common garter snake being nest predators, is about the bird's predators, not its song or behaviour, so the title does not clearly fit everything under it.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "food2",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4",
+    "wp:Behaviour_and_ecology/p3/s5",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Behaviour_and_ecology/p6/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "22102",
+   "verdict": "true",
+   "line": "It eats some berries and other small juicy fruits too; the American yellow warblers do so above all in their winter quarters.",
+   "key_sha256": "c2db37f0996b86b0f666b74d2386af4b95327d0e13646e4db1d9d2bb3d4bad5c",
+   "note": "\"Some berries and […]\" carries the line. \"Above all\" stands for \"especially\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "nest-ok",
+   "kind": "fig",
+   "round": "22102",
+   "verdict": "true",
+   "line": "American yellow warbler nestings that raise a young or more (roughly): 55%",
+   "key_sha256": "b78ad2d316da045334c81e2aed73b796b814d43de314ec786b514ffe7838402e",
+   "note": "\"Some 55% of […]\": the figure, the hedge (\"roughly\" for \"some\") and what it counts all match.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "which",
+   "kind": "say",
+   "round": "22102",
+   "verdict": "true",
+   "line": "The book gives the bird to “N. Am., everywhere”, that is to North America, and says that it “Nests throughout its range”. For these words the map fills Canada and the United States without Alaska and Hawaii as breeding lands, and no other land of the continent.",
+   "key_sha256": "df33701125807e3da165e1203d260caf57b8ce84145a298fca944a2bf53db772",
+   "note": "The line truly reports the book's words \"N. Am., everywhere\" and \"Nests throughout its range\", and truly says what the map fills (Canada, United States main part; T12 leaves out Alaska and Hawaii). Whether those fills are right is judged under map-1 and map-2.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "con3",
+   "kind": "say",
+   "round": "22102",
+   "verdict": "true",
+   "line": "A grown American yellow warbler has, on average, a 50% chance of living through to the following year.",
+   "key_sha256": "f3943effce378f340efa2eb03d9bb769adc4455da4209db45b2b58a0d9bf78a2",
+   "note": "\"The odds of […]%\" is matched, hedge included.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "22102",
+   "verdict": "true",
+   "line": "The first bar is a share of all nestings, the second of all nests. The cowbird meant is the brown-headed cowbird, which regularly has this warbler as its host.",
+   "key_sha256": "1e95ef8d450dabf2aca8cc0a0c7838da91cf8bde87dd49d82a1ef252b335cf8e",
+   "note": "The bars rest on \"55% of all […]\" and \"about 40% of […])\" carries the cowbird sentence.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Behaviour_and_ecology/p7/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "22102",
+   "verdict": "true",
+   "line": "Canada and the United States without Alaska and Hawaii are filled as breeding lands from a book of 1903. The map cannot take out the coast of the Gulf of Mexico and the far Southwest, where the first line below says the bird does not breed. No winter land is drawn: the second line below tells the winter range only by its ends. Of these, southern California lies inside a land that is filled for breeding, the Amazon region is no area of the map, and Peru and Bolivia would stand far apart from the other fills.",
+   "key_sha256": "778269c3ab239769f01686a413620c02039146d58701db14345817294e1bcf6e",
+   "note": "The map fills Canada and the United States (main part) from the 1903 book, and the first line excepts \"the far Southwest […]\", which the map cannot cut out (T10, T11). The winter range is given only by its ends (\"from southern California […]\"), so it is not drawn, and southern California does lie in a filled area.",
+   "rests_on": [
+    "habitat1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "22102",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “N. Am., everywhere”. The legend’s word rests on: “Nests throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "753e812cce600a07c7895e141af38680404e713d27c36b9780ac27a427b1b6b5",
+   "note": "The book's words name \"N. Am.\", a continent, not Canada by its name or an older or shorter name of it. By the rule and T5, a sentence that names only a land fills that land, and North America is no area of the map, so this fill is not carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "22102",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “N. Am., everywhere”. The legend’s word rests on: “Nests throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "13b6ef1980da5cd7285887ce855efbc8806b193b92142444085b8ca7e27c9cc1",
+   "note": "\"N. Am., everywhere\" names the continent, not the United States by any name of it, so the book's words do not name this area. The fill under \"Breeds\" therefore does not follow the page's rule or T5.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "22102",
+   "verdict": "true",
+   "line": "Song and behaviour",
+   "key_sha256": "83255ae16343dfcf56973c27bd6888db5d98bf084ca91b6fb2548fc3218a6860",
+   "note": "Everything under the title is song, calls, territorial behaviour, grouping and the shared rearing of young, so \"Song and behaviour\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "food2",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4",
+    "wp:Behaviour_and_ecology/p3/s5",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "which",
+   "kind": "say",
+   "round": "22103",
+   "verdict": "true",
+   "line": "The book’s “N. Am., everywhere” fills the whole of North America, from Greenland and Alaska to Panama and the Caribbean. It is listed under “Breeds” because the book says that the bird “Nests throughout its range”.",
+   "key_sha256": "d982933be2b128fbbb2c084806b425fa394b76129db193a56c1c55b48ce58718",
+   "note": "The book says \"N. Am., everywhere\" and \"Nests throughout its range\". T12 shows that the filled area holds Greenland, Alaska, Panama and the Caribbean islands, so both the fill and the \"Breeds\" word match the line.",
+   "rests_on": [
+    "habitat1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "22103",
+   "verdict": "true",
+   "line": "North America is filled whole as a breeding land from a book of 1903. That is more than the first line below tells: it has the bird breed in most of the continent only, and the map cannot take out the coast of the Gulf of Mexico and the far Southwest. No winter land is drawn: the second line below tells the winter range only by its ends. Of these, southern California lies inside the filled continent, the Amazon region is no area of the map, and Peru and Bolivia would stand far apart from the fill.",
+   "key_sha256": "df4f61d0e643dec4a485abd1912a7745ce1782a8eaf8fc9f418d674980dcc84f",
+   "note": "The article says \"breed in most […]\", and the map fills all of North America, so the note rightly calls the fill more. The winter range is given only as a span \"from southern California […]\", and a limit is not drawn; southern California does lie inside the filled continent, and Peru and Bolivia lie far outside it.",
+   "rests_on": [
+    "habitat1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga petechia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "22103",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Breeds”, for these words of the book: “N. Am., everywhere”. The legend’s word rests on: “Nests throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c033e6a8b357b3c9e9dd92ccda23ed2e0975b8f21c549d4515ccd71422b63c6e",
+   "note": "\"N. Am., everywhere\" is the shorter name of North America, and \"Nests throughout its range\" carries \"Breeds\". Under the page's rule and T4/T5 the named land is filled whole; that the 1903 book may mean only part of the continent is no fault under that rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

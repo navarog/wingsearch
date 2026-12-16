@@ -1,0 +1,728 @@
+{
+ "bird": "Eudyptes chrysocome",
+ "slug": "western-rockhopper-penguin",
+ "name": "Western Rockhopper Penguin",
+ "sources": {
+  "wikipedia": "Western_rockhopper_penguin",
+  "wikidata": "Q688641"
+ },
+ "why": [
+  "The lead is the hop that gives rockhoppers their name: the article tells it with care, and it is the one thing a child will know the bird by.",
+  "The article is fullest on how the birds dive for food, so Behaviour is given to the dives; it does not describe a nest, so Nesting holds the eggs, the days and where the colonies lie. The map shows one land only, and the lines beside it say why."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rock hop",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Rockhoppers are named for the way they get about: they try to jump over a boulder or across a crack that lies in their way.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Many other penguins slide on their bellies to get round an obstacle, or climb awkwardly with their flipper-like wings to help them.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Hopping is not this bird’s habit alone: the other crested penguins of its genus, Eudyptes, hop around rocks too.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Yet this is the species in which the hopping was first noted. Rockhopper penguins live in places that explorers and whalers have visited since early modern times, while the other penguins of the genus live on remote islands of the New Zealand region.",
+      "on": [
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "45–58",
+        "unit": "cm",
+        "as": "45–58 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2–3.4",
+        "unit": "kg",
+        "as": "typically weighs 2–3.4 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Typical weight"
+       },
+       {
+        "label": "Adult weight on Wikidata",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        },
+        "other": true
+       },
+       {
+        "label": "Very large ones on record",
+        "stat": {
+         "id": "weight-big",
+         "fig": "4.5",
+         "unit": "kg",
+         "as": "weighing 4.5 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is smaller than any other black-and-white penguin with a yellow crest in the genus Eudyptes.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Behind the red eye, long yellowish plumes stick out sideways: they are the ends of its straight, bright yellow eyebrows. Its upper parts are slate-grey.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of subantarctic waters.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Out of the breeding season, these penguins roam the waters off their colonies and can be found there.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p2/s1",
+        "from": "crustaceans"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Crustaceans are its main food. It also takes squid, octopus and cuttlefish, lantern fish, krill, mollusks and plankton.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "For their young, females typically bring back mostly crustaceans, and now and then some fish.",
+      "on": [
+       "wp:Benthic_and_pelagic_dives/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "When food is scarce, females can go without eating for a very long time; sometimes they look for food only for the chick’s sake.",
+      "on": [
+       "wp:Benthic_and_pelagic_dives/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "Two eggs",
+        "on": [
+         "wp:Behaviour/p2/s3"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "birthweight",
+        "wd": "P2067:1"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "35",
+         "unit": "days",
+         "as": "35 days",
+         "on": [
+          "wp:Behaviour/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Brooding the chicks",
+        "stat": {
+         "id": "brood",
+         "fig": "26",
+         "unit": "days",
+         "as": "26 days",
+         "on": [
+          "wp:Behaviour/p2/s4"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Of the two eggs, usually only one is sat on.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The season for breeding starts in September; in November it ends.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "They nest in colonies, which lie from sea level to the tops of cliffs, and sometimes inland.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "While they are brooding, females keep to a much more fixed timetable for finding food: they set out and come back to the colony at about the same time every day.",
+      "on": [
+       "wp:Dive_limitations/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Rockhoppers typically go out to find food in groups, and in groups they come back to their colonies.",
+      "on": [
+       "wp:Variation_in_foraging_behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Females typically look for food by day, on trips of 11–12 hours with many dives in them; now and then they go at night.",
+      "on": [
+       "wp:Variation_in_foraging_behaviour/p1/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Distance from the colony, one study",
+       "stat": {
+        "id": "far",
+        "fig": "157",
+        "unit": "km",
+        "as": "up to 157 km",
+        "on": [
+         "wp:Variation_in_foraging_behaviour/p1/s5"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Depth of a benthic dive",
+       "stat": {
+        "id": "deep",
+        "fig": "100",
+        "unit": "m",
+        "as": "up to 100 m",
+        "on": [
+         "wp:Benthic_and_pelagic_dives/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Rockhopper penguins use two kinds of dive when they look for food: pelagic dives and benthic dives.",
+      "on": [
+       "wp:Benthic_and_pelagic_dives/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The pelagic kind is typically short and fairly shallow, and is used very often. The benthic kind goes much deeper, near the seafloor, and typically lasts longer.",
+      "on": [
+       "wp:Benthic_and_pelagic_dives/p1/s2",
+       "wp:Benthic_and_pelagic_dives/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "For an aerobic dive, about 110 seconds is the longest that rockhoppers can manage; but a dive can take 180–190 seconds or more.",
+      "on": [
+       "wp:Dive_limitations/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "By night the dives are typically far less deep than by day.",
+      "on": [
+       "wp:Variation_in_foraging_behaviour/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "The Falkland Islands are filled whole, as a breeding place: a sentence says the bird breeds on them. No other land is filled.",
+    "on": [
+     "wp:Ecology/p1/s2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its waters lie round South America’s southern coast and the islands nearby.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The places where it breeds are islands off Patagonia, and the Falkland Islands.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The western and the eastern species differ in where they live: the western one is found in the Falkland Islands, and at Cape Horn, South America.",
+      "on": [
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from Wikipedia’s words alone, and it shows less than the lines below say. Cape Horn, the islands off Patagonia and the islands near South America’s southern coast are no areas of the map’s set. South America itself, which one line names right after Cape Horn, is left plain: the bird’s waters are those round its southern coast, a small part of the continent.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "FLK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Ecology/p1/s2",
+      "from": "Falkland Islands"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Roughly 1 million pairs: that is the world population the article gives for the western group of rockhopper penguins.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its numbers have dropped by about a third within the past thirty years.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Oil spills and commercial fishing are among the threats to it.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Rocky, a rockhopper penguin, lived to the age of 29 years and 4 months at the aquarium of Bergen, Norway, and died in October 2003.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Among rockhopper penguins that age is the record, and Rocky was possibly the oldest penguin known.",
+      "on": [
+       "wp:Ecology/p3/s3",
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The Yahgan people of Tierra del Fuego, whose land overlaps with where this penguin lives, often hunted it for food, with a slingshot or a dart.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Carl Linnaeus, a Swedish naturalist, put this penguin in 1758 into the genus Phaethon, beside the red-billed tropicbird.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "He named it Phaethon demersus, a name that later ornithologists did not take up.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Many tourists come today to watch the antics of rockhopper penguins at their breeding colonies, namely the ones around South America.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s2",
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its genus name, Eudyptes, is put together from two Ancient Greek words: eu, which means fine, and dyptes, a diver.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Chrysocome, the second word of its scientific name, means golden-haired: Ancient Greek khrusokomos, from khrusos, gold, and komē, hair.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Edwards, an English naturalist, pictured and described it in 1743, in volume one of his book on uncommon birds.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Reinhold Forster, a naturalist from Germany, formally described it in 1781 and named it Aptenodytes chrysocome.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Today it stands in the genus Eudyptes, which Louis Pierre Vieillot, an ornithologist from France, introduced in 1816.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "This bird and the eastern rockhopper penguin used to be counted as one species, which in English was called the southern rockhopper penguin.",
+      "on": [
+       "wp:Taxonomy/p3/s2",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A molecular study of the birds’ family tree, published in 2021, is why it now counts as a species of its own.",
+      "on": [
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Nearly every crested penguin in films, books and other media goes back to this species.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s4"
+   ],
+   "why": "it tells of films and books, not of the bird’s life; and the scientific name in that sentence may be meant in its older, wider sense"
+  },
+  {
+   "say": "Of the crested penguins, rockhoppers are the ones that people know best today.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ],
+   "why": "what the public knows is no fact of the bird’s life"
+  },
+  {
+   "say": "Three hybrids with the macaroni penguin were recorded in 1987–88 on Heard Island and Marion Island.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "the sentence only reports the hybrids and does not give those islands to this bird; the article’s sentence on where the two species live names other places for it"
+  },
+  {
+   "say": "A zoo in East Sussex keeps the European studbook for rockhopper penguins.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ],
+   "why": "a fact about zoos, not about the bird’s life"
+  },
+  {
+   "say": "The rockhopper penguins are close relatives of the macaroni penguin and the royal penguin.",
+   "on": [
+    "wp:Taxonomy/p3/s8"
+   ],
+   "why": "true of the rockhopper penguins as a group; the page has its four lines on names already"
+  },
+  {
+   "say": "Earlier still, the northern rockhopper penguin was counted in the same species too.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Taxonomy/p3/s6",
+    "wp:Taxonomy/p3/s7"
+   ],
+   "why": "one line on the older, wider species is enough for a child; this one tells mostly of another bird"
+  },
+  {
+   "say": "No subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a plain fact that a child would not miss"
+  },
+  {
+   "say": "Penguins of subantarctic seas must dive deeper and for longer than species of warmer seas.",
+   "on": [
+    "wp:Variation_in_foraging_behaviour/p2/s3"
+   ],
+   "why": "said of subantarctic penguins at large, not of this bird"
+  },
+  {
+   "say": "Benthic dives go with full stomachs more strongly than pelagic dives do.",
+   "on": [
+    "wp:Benthic_and_pelagic_dives/p1/s6"
+   ],
+   "why": "a finding about a correlation, hard to say plainly without saying more than the sentence does"
+  },
+  {
+   "say": "A speed of 6.9–8.1 km/h.",
+   "on": [
+    "wp:Benthic_and_pelagic_dives/p1/s4"
+   ],
+   "why": "the sentence is broken in two by a full stop and does not say what the speed is the speed of"
+  },
+  {
+   "say": "Edwards made his etching from a preserved specimen that Peter Collinson owned.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a detail of one picture; the line on Edwards stands without it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Western rockhopper penguin”, the revision of 5 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q688641, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: the article gives a typical span of 2–3.4 kg and Wikidata an adult weight of 2.47 kg, which lies inside it. Both stand on one ruler, each named for what it is.",
+  "Wikidata’s other mass, 95.8 g, is marked as a birth weight; it stands in Nesting under that name and nowhere else.",
+  "The days on the eggs: the article says 35. Wikidata says 33 and names the Handbook of the Birds of the World as its source, a work this site links and never copies, so the 33 is not shown.",
+  "The clutch: the article and Wikidata both give two eggs.",
+  "The article has one sentence that gives dives a length in hours (about twelve, up to fifteen), with leaving at dawn and coming back at dusk. That is at odds with its own figures in seconds and reads like the length of a trip; no line rests on it.",
+  "Many sentences on food and diving speak of rockhopper penguins, rockhoppers or females, not of this species by name. The lines that rest on them keep that subject.",
+  "The count of pairs is given for what the article calls the western group; the line keeps those words. The age record is told of a rockhopper penguin, without saying which kind.",
+  "The line on where the hopping was first noted keeps the article’s own word, this species; the sentence before it speaks of the rockhopper penguins.",
+  "The map fills the Falkland Islands alone. South America is named in two sentences, once for the waters round its southern coast and once beside Cape Horn; the continent is left plain, because the southern coast is a small part of a very large land, and the line under the map says so. Patagonia, Cape Horn and Tierra del Fuego are no areas of the map’s set.",
+  "Heard and Marion Islands are not filled and no line names them: the sentence only reports hybrids with another penguin there, and the article’s sentence on where the two species live does not name those islands for this bird.",
+  "Norway (an aquarium), the New Zealand region (other penguins of the genus) and East Sussex (a zoo) are named in passing and are no places of this bird.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says vulnerable twice and names no year."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

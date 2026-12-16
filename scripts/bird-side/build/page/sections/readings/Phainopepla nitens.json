@@ -1,0 +1,874 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "This bird is closely tied to a plant, the desert mistletoe. Nothing spreads the seeds of that plant so well.",
+   "key_sha256": "3d813e50f3a0deea141b1769693153b17d7951d217a40db9c873bcd470b4cbc3",
+   "note": "The grounds say 'closely associated with […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It is a mistletoe specialist. Berries pass through it very quickly, and its gizzard does not crush the seeds.",
+   "key_sha256": "faf33d7c21550649c81f8a14bfef288380433612a10f5bb1d451541db5449791",
+   "note": "The grounds say 'As a mistletoe specialist' and that it processes 'berries very quickly […]'. The line matches.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A berry comes out again 12 to 45 minutes after the bird ate it.",
+   "key_sha256": "ef0ba07a7f445576ac02105dec5c0fa23ac803275cfee712205fe096b377ebe2",
+   "note": "The grounds say 'berries are defecated […]'. The span is kept exactly.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "In one day a single bird can deal with hundreds of berries.",
+   "key_sha256": "f207dfeb88b3a20cb179f2df46a76e2763b21d4dd55cc01dc0e501cf9807d699",
+   "note": "The grounds say 'each bird can […]'. The line keeps the 'can'.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "One berry gives it fewer calories than it gives a bird that is no specialist. Eating so many so fast, it still gets what it needs for the day.",
+   "key_sha256": "3c3b8f961bfa9adc72e9df3c70a1609a7c238bb3cc847662e6a18ca1fbf84dea",
+   "note": "The grounds say 'fewer calories from […]' and that eating many berries quickly lets it 'meet their daily […]'. The line matches.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It leaves its droppings on the branches of trees. So the mistletoe seeds inside land on a tree that can be their host when they sprout.",
+   "key_sha256": "b4ab17e43678bf7ea0ca818dd4b10df16a61bc6bb31fe87ef819e0f2b83d0b1a",
+   "note": "The grounds say 'deposit their feces […]' and that the seeds 'have a host […]'. The line matches.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s5",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "24001",
+   "verdict": "true",
+   "line": "How long: 16–20 cm",
+   "key_sha256": "413517e0fe73a47d1effd3d14530ac6ba6f92379810271b31d55aa0461de3d2f",
+   "note": "The grounds say '16–20 cm […]'. The number, unit and span all match, and it is a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It is a striking, slender bird that perches upright. It has a long tail and a crest that is easy to notice.",
+   "key_sha256": "8ad463859987e57a023b0486a26ca36e7a747b6f65170f4e458f83f7185f5a3e",
+   "note": "The grounds say 'striking', 'noticeable crest', 'long tail', 'slender' and 'upright posture when […]'. All are carried.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It has a short, thin bill.",
+   "key_sha256": "7d124ac2533601d7a067e6e8d2aac6295b362523aa0414f6170ed85c34682ab4",
+   "note": "The grounds say 'Its bill is […]'. 'Thin' is a plain word for slender.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A male is shiny black, and a white patch on his wing shows in flight.",
+   "key_sha256": "3db9ba39476de4c0e5611592aee07e26f5131b02dd8a8268462ec7de16971b5a",
+   "note": "The grounds say 'The male is […] line says this of the male only, as the grounds do.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A female is plain grey; her wing patch is a paler grey. The eyes of both are red, and hers are the easier to notice.",
+   "key_sha256": "47a48ed73a7088eec2a426420052811ce97157e99aad827d21e90698b9c8472e",
+   "note": "The grounds say the female is […]', and that 'Both sexes have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It lives in hot places; oases in the desert are among them.",
+   "key_sha256": "63781fcf90b2b42fa696ce93957dac52ca31334d9219c11c13b46a2fffb0ae5b",
+   "note": "The grounds say 'found in hot […]', which the line follows.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "For nesting it picks thickets, or open woodland that has water close by.",
+   "key_sha256": "c19976411678c4d669f65f6a9292e33c6a2bfbf90e17c3458e937e14a9e79b03",
+   "note": "The grounds say nests are placed 'in thickets or […]'. Tying 'near water' only to the woods says no more than the source, and may say less.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "diet1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It eats berries and other fruits, small insects of any kind, and vegetables.",
+   "key_sha256": "9f33f462d3f2b8aa0a31d586011181c814bd00ccfa8cee46331af6a8fcbfbda7",
+   "note": "The grounds say the diet 'consists of […]'. 'Berries and other fruits' is a plain rewording.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "The nest is loosely made of twigs, moss and plant fibres. It sits on a branch of a tree, usually less than 20 feet above the ground.",
+   "key_sha256": "74172e1ce3159633566be0c7b0ce925b9549f3f25887072ffb0225ce98deb71d",
+   "note": "The grounds say the nests are 'loosely constructed nests […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a slight shallow structure”, “saddled on a bough”.",
+   "key_sha256": "da4da237ddf690a17c1d8e3a5ad3b7a1b4c556e299cacf25d953bb4154c194c3",
+   "note": "Coues, Key to North American Birds, 1903, says 'a slight shallow structure' and 'saddled on a bough'. The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Its eggs are speckled, and grey or pink in colour.",
+   "key_sha256": "655b6494c5cc3f9da8eb99e91595b69fb1b2ae163ffd97dd3978982ccff83bd8",
+   "note": "The grounds say 'The eggs are […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "egg1b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A 1903 book has them greenish-white, thickly speckled with blackish or dark brown.",
+   "key_sha256": "a7db41adee02f4ffc939bdfed421745e39e583df692daec36ecad7e66dbc0805",
+   "note": "Coues (1903) says the eggs are 'greenish-white, distinctly and profusely speckled with blackish or dark brown'. 'Thickly' is a fair plain word for 'profusely'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nst2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It nests in spring. Male and female both sit on the eggs, for fifteen days.",
+   "key_sha256": "87465c97430ee46663df3622bf9f435533ec228d6b5f5689bf4389139bbc4f9e",
+   "note": "The grounds say 'It nests in […]' and that 'the incubation, done […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nst2b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "After that the parents go on raising the young for up to nineteen days.",
+   "key_sha256": "4a1fb1704a3e7c248d49c9e183d5c53bc526ee880a5048acbdb74b32df206f17",
+   "note": "The grounds say 'reared by the […]'. The line keeps 'up to', and 'more' carries 'after that'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "45de9e355a6ac342451dbe4e7a78265936e173a56893a0a66bda0e8907182c89",
+   "note": "Wikidata gives 'diel cycle: diurnality', which is what 'active by day' says.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A 1903 book calls it “restless and vigilant” and says it “sings beautifully”.",
+   "key_sha256": "3c103c528be760e9db6e9bb2b87a2eae6b4c58747939639f72e0ef940932c7cf",
+   "note": "Coues, Key to North American Birds, 1903, p. 361, has 'restless and vigilant' and 'sings beautifully'. The line names a book and the year 1903 correctly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "which",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Utah, Nevada and California are filled whole, though the sentences name only the south of Utah, the south of Nevada, and the south and the middle of California. Mexico is filled in two of its parts only, the two states of the Baja peninsula.",
+   "key_sha256": "882a9e98ec1cbcb432df4cabecc7b58a304c80257ab83eb9ea218f19ceb28a1e",
+   "note": "The legend fills Utah, Nevada and California whole, while the sentences say 'southern Utah', 'southern Nevada', 'southern California' and 'central California'. Of Mexico the map fills only Baja California and Baja California Sur. The line says exactly this, as T11 asks the line to say which.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "In the north its range reaches southern Utah and the middle of California, where the San Joaquin Valley lies. In the south it reaches central Mexico, on the plateau of the country’s interior.",
+   "key_sha256": "aa881d92adc8c724aca50dc8f368c8b806d0f4d3b3a47cd734e5e8ab8c0064d4",
+   "note": "The ground has 'as far north […] line restates this without adding anything.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Outside the breeding season its home is the southern rim of that plateau, in the transverse mountains.",
+   "key_sha256": "72f98ff56c8d468970f5550642d01dcacfddc5145a84a2a0271c13baf5a978ff",
+   "note": "The ground has 'the southern edge […]'.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "The deserts of southern California, southern Nevada and Arizona are places where it is easy to see.",
+   "key_sha256": "6edf1fae068893d3705137c0cc98d964c608bfcefe560fe8a45ca723214862b1",
+   "note": "The ground has 'readily seen in […]'.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It also lives on the Baja peninsula, in both of its states.",
+   "key_sha256": "e7174678160ee0785909acc3fee2ad72e5c361a2cb414466738429cf53791f23",
+   "note": "The ground has 'found ... also the Baja […]'.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Some birds have wandered a very long way, even into Canada. One reached Brampton, in Ontario, in 2009.",
+   "key_sha256": "9c00297c3f7e33b318e6a47fd27fdbfbf86952adfbd9856fefca38657a94ab6b",
+   "note": "'Extreme individuals have […]' carries the plural 'some birds'. 'one bird in […] ... Brampton, Ontario' carries the second sentence.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It has been found to imitate twelve other kinds of bird: it copies their calls. The red-tailed hawk and the northern flicker are two of them.",
+   "key_sha256": "ef3d6b6e3cb2547dfe9ce3ed4ad55b9cfa81fd30ea5ad8778f034a528a7f0a74",
+   "note": "The ground has 'imitate the calls […] ... and the northern flicker'.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Its gizzard peels the berries it eats.",
+   "key_sha256": "b972edcc3f231c579e3f73f4c7269d542c767b7f2aecc1d15d0ac4fdd1565008",
+   "note": "The ground has 'a specialized mechanism […]'. 'Peels' is a plainer word for this.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "The skins come off the fruit and go on into the gut in a pack of their own, which makes digesting work better.",
+   "key_sha256": "59108063e47c23d4cb758089d8f8e3370bfae4b7715da5df3148e2e89b014db9",
+   "note": "The grounds say the gizzard 'shucks berry skins […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Its name comes from Greek and means a shining robe: the robe is the male’s plumage.",
+   "key_sha256": "5a27c07a8c741a51fe31a2376871ce0ec8669fd8cc5fa47071e6ecab98d1c359",
+   "note": "The grounds say the name is 'from […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Shining Fly-snapper. It says that nitens, in the bird’s Latin name, means shining.",
+   "key_sha256": "d371e6c66249db94ccc6ac65fb10485e5ded8767600e1cc3a5a0239e3e9d019e",
+   "note": "Coues, Key to North American Birds, 1903, prints 'Lat. nitens, shining' and 'Shining Fly-snapper'. The source kind and year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "It is also called the northern phainopepla.",
+   "key_sha256": "e68db0be4356266fc3f895679b463187d53d3bf6349e39976b7e321ba3dbbe2d",
+   "note": "The grounds say 'The phainopepla or […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Its family is the silky flycatchers, birds mainly of the tropics of Central America. No other of them lives so far north.",
+   "key_sha256": "038bf6fdb0726806ea49a15a5fdc3d44e0871ceb3293f0c009bfaaa62b1e89d9",
+   "note": "The grounds say 'most northerly representative […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "24001",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are from a book of 1903.",
+   "key_sha256": "74a10dc8204ea589f36e80e5467fe59500d87dabcc1eedec4a6e109d30ee0672",
+   "note": "Coues 1903 says 'feeds on berries and insects', and the insects picture is a beetle used as a stand-in. Both words are the 1903 book's.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "24001",
+   "verdict": "doubt",
+   "line": "The book names “Middle and Western Provinces, U. S.”, and the map does not draw it: the map fills the United States in its parts only. Four states that sentences of Wikipedia’s name are filled; the land is not filled whole for the book’s wider words.",
+   "key_sha256": "e1e6e804533a25efec7973f6c963634637e9d4c0f7774751c1f0d569f60bddc6",
+   "note": "Not drawing 'Middle and Western Provinces, U. S.' as the whole land fits T5 and T10, since the words name a part. But the line's 'Four states that sentences of Wikipedia's name are filled' rests on sentences and fills not given in the grounds or the told pieces, so it cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "24001",
+   "verdict": "doubt",
+   "line": "The book names “from Utah, Nevada, and Colorado southward”, and the map does not draw it: the northern limit of the book’s range, not a place of its own. Utah and Nevada are filled for sentences of Wikipedia’s; Colorado, which no sentence names, stays plain.",
+   "key_sha256": "9617a1c9bc6be38af324801d4abcd0b0917d4e94c869bb2cfa6176ac1226de29",
+   "note": "'from Utah, Nevada, and Colorado southward' is a limit of the range, so leaving it undrawn is right. But that Utah and Nevada are filled for Wikipedia sentences, and that no sentence names Colorado, cannot be checked from what is given.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "24001",
+   "verdict": "doubt",
+   "line": "The book names “Lower California”, and the map does not draw it: an older name of the Baja peninsula, which no area of the map’s set bears; the peninsula’s two states are filled for a sentence of Wikipedia’s that names them.",
+   "key_sha256": "da5a9beffc8b40377bdc4de362d07b414d5c54fdbcab6903d23c9a96fda4b09b",
+   "note": "'Lower California' is the book's name for the Baja peninsula, which spans two areas, so not drawing it from the book is reasonable. But that the two Baja states are filled for a Wikipedia sentence naming them is not shown in the grounds or told pieces.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "24001",
+   "verdict": "doubt",
+   "line": "The book names “Mexico”, and the map does not draw it: the map fills Mexico in its parts only: the two states of the Baja peninsula, which a sentence of Wikipedia’s names. The land is not filled whole.",
+   "key_sha256": "426ad1f46dc5418021d2d216f2b88c167f660d9a9cdb9b6ded13321a6d64a78f",
+   "note": "Not filling Mexico whole for the book's words agrees with T7 and T11. But that the map fills the two Baja states for a Wikipedia sentence rests on sentences not given, so it cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "24001",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone, one state at a time; the United States and Mexico are filled in these parts only. A 1903 book gives the range as “Middle and Western Provinces, U. S., from Utah, Nevada, and Colorado southward in Lower California and Mexico”: wider words, for which no whole land is filled, so Colorado stays plain. Central Mexico, the southern end of the range in the first line below, is a part the map cannot draw. Canada, which the third line below names for birds that strayed far, is not filled.",
+   "key_sha256": "8eace54b00d27da928fe95703e1e4c59a83d46a6f497d0fca41d9fc649ee22da",
+   "note": "The map's Lives list (Utah, Nevada, California, Arizona, Baja California, Baja California Sur) matches the line. The 1903 Coues quote and year are right. Colorado is named only in the book's 'from … southward' limit and is not filled, central Mexico is left as a part the map cannot draw (T10), and Canada is named only for 'extreme individuals', so it stays unfilled.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Range_and_habitat/p1/s2",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "24001",
+   "verdict": "doubt",
+   "line": "On the map the area “Utah” is filled and listed under “Lives”, for these words of Wikipedia’s: “Utah”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "5bd8750e579c64567dfb9a63d18514094bd1706a4c109dbec5decd6d4eb89b47",
+   "note": "The sentence names Utah only as a limit: 'ranges as far […] … southern Utah'. It does not plainly say the bird lives there, and limit words ('as far as …') are not drawn, so it is unclear the fill under Lives is carried.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "24001",
+   "verdict": "true",
+   "line": "On the map the area “Nevada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nevada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "edee0ebae23e0149f17486a8297f3e8637d70db3f1d0be2702d333c7868c7ded",
+   "note": "'is readily seen […] … southern Nevada' names a part of the land as a place of the bird. T4 and T11 let a named part fill the land whole.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "24001",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "012a1ba6ee963d37c4a99a2de23bb146e8ad66eaefabe7ac77c504bd55419fab",
+   "note": "'is readily seen […] … southern California' names a part as a place of the bird. T4 and T11 let a named part fill the land whole.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "24001",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "67c820a909bbb5f9f3c8a3329e6e41cf5396254b48b258199c1d2643445371be",
+   "note": "'is readily seen […]' names the land as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "24001",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” is filled and listed under “Lives”, for these words of Wikipedia’s: “Baja California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ddfafa936b61cb58ab8aead442c9e6ab07652a3481f29f27598452ca49401f9d",
+   "note": "'also the Baja […]' makes the bird a resident there, which carries Lives.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "24001",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” is filled and listed under “Lives”, for these words of Wikipedia’s: “Baja California Sur”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "282d1017547ceb922241d127f6d7bc488a8727d97d70b426259f929ef107fda6",
+   "note": "'Baja California Sur […]' makes the bird a resident there, which carries Lives.",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "The mistletoe berries",
+   "key_sha256": "4c667cce8b3bdacd393feb1705e7064b7f5892cea2f80ca98c379bb7c9ecf724",
+   "note": "Everything under the title is about the bird's tie to desert mistletoe and how it eats its berries, so 'The mistletoe berries' claims nothing more.",
+   "rests_on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s1",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s2",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s2",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s3",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s4",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s5",
+    "wp:Symbiosis_with_desert_mistletoe/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Weight of an adult",
+   "key_sha256": "77bfc89cad358157e78edb3d4b642d9e7b5f695b55711ebc7a18e8836d48c643",
+   "note": "Wikidata gives 'mass: 20 gram' with the role 'adult weight', so 'Weight of an adult' fits the figure.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "57351d933307d245fad274fdfce60cf790f8df802d0fd440bcb89e8e26ec38c4",
+   "note": "The sentence says '16–20 cm … long', so 'Its length' fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "50b43aa0c92af4020daae5207118058a879f624135825970a9b685b60315441b",
+   "note": "The title stands over the length (16–20 cm), the mass (20 g, Wikidata adult weight) and the sentences on crest, tail, bill, plumage and eyes. All of these are size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6ebcedf996237c5ee77efd5aa5f815553ac9e28ba1b1ce941b8bf8f310452c81",
+   "note": "Coues's nest description gives 'eggs 2–5' for the nest, which is the number laid in a clutch. The name claims nothing beyond the book's figure.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "From a book of 1903.",
+   "key_sha256": "70b35fe2f4940bc5047acf1176a99544da1e09cbc657ab1512008610f60a97f6",
+   "note": "The ground cites Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 361. It is a book and the year is 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "24001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The words introduce the card's print 'nest: bowl' and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "24002",
+   "verdict": "true",
+   "line": "The book names “Middle and Western Provinces, U. S.”, and the map does not draw it: these words name a wide part of the United States, and the map’s set has no area for such a part; the land is not filled whole for them.",
+   "key_sha256": "2cb22f6493320d3ddc8a21d73cfb336abf966bfd78aa0937a1c12d37a6fb1da8",
+   "note": "The book's \"Middle and Western Provinces, U. S.\" is a broad region of the United States, not one named area. No given ruling requires drawing it, and per T1 a map may show less than its sources.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "24002",
+   "verdict": "true",
+   "line": "The book names “from Utah, Nevada, and Colorado southward”, and the map does not draw it: the northern limit of the book’s range, not a place of its own.",
+   "key_sha256": "d9ecdc172a21a4ea47ab46c5c461a3afe6c5f120221398d3379f732cc16190a6",
+   "note": "\"from Utah, Nevada, and Colorado southward\" gives the northern limit of the range, and limit words are not drawn. The line says exactly that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "24002",
+   "verdict": "doubt",
+   "line": "The book names “Lower California”, and the map does not draw it: an older name of the Baja peninsula; no area of the map’s set has that name.",
+   "key_sha256": "c97bb402d1316d6b236b4bf6abe73af8586873e45c4bc56600b859904e773c0b",
+   "note": "The book says the bird is found \"in Lower California\", which reads as a place of the bird. Older names of the same land count, so \"no area of the map's set has that name\" may not justify leaving it out; the grounds do not show whether the set has a Baja California area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "24002",
+   "verdict": "doubt",
+   "line": "The book names “Mexico”, and the map does not draw it: the whole land, named in one word; the book does not say how far into Mexico the range runs, and the land is not filled whole for it.",
+   "key_sha256": "09dda69e0da12680db12694d899f9512fedf7a019d4b49ac31301d9d93c96289",
+   "note": "T4 (\"Fill a named land whole\") and T5 (\"where it names only the land, fill the whole land\") cut against the line's reason that the book does not say how far into Mexico the range runs. Only if \"southward in ... Mexico\" is read as a limit would leaving it unfilled be sound.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "24002",
+   "verdict": "false",
+   "line": "On the map the area “Utah” is filled and listed under “Lives”, for these words of Wikipedia’s: “Utah”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "eb30c5737ca3ef45e9fbe3045e75c7e25c5abe734c3e36877ec78c7464a3615a",
+   "note": "The sentence names Utah only as a limit: \"ranges as far […] ... southern Utah\". Limit words are not drawn, so they do not carry a \"Lives\" fill; the item also quotes \"Utah\" where the sentence says \"southern Utah\".",
+   "rests_on": [
+    "wp:Range_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "which",
+   "kind": "say",
+   "round": "24003",
+   "verdict": "true",
+   "line": "Nevada and California are filled whole, though the sentence names only the south of each. For the 1903 book’s “Lower California”, an older name of the Baja peninsula, both of the peninsula’s states are filled.",
+   "key_sha256": "ead4f34d5274ab4021c335e2b9e9cf9b8ac672574c1c46976936521646ddb59e",
+   "note": "The sentence says \"southern Nevada, and […]\", and filling those lands whole for a named part is what T11 and T4 allow, which the line itself says. \"Lower California\" in the 1903 book is the Baja peninsula, and the legend fills both Baja California and Baja California Sur for it.",
+   "rests_on": [
+    "range1",
+    "wp:Range_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "24003",
+   "verdict": "true",
+   "line": "The book names “Mexico”, and the map does not draw it: the whole land, named in one word; here the map shows less than the book says.",
+   "key_sha256": "b597ccb3aea44ba46f670403bd570dbcfff2fcb6ec8e47cded05cffbc5f11a00",
+   "note": "The book says \"southward in Lower California and Mexico\", and the map lists \"Mexico\" under \"Named in the book, not drawn\". The line rightly says the map shows less than the book, which T1 and T8 allow.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "24003",
+   "verdict": "true",
+   "line": "The Baja peninsula’s two states are filled from a 1903 book, which names the peninsula “Lower California”. Nevada, California and Arizona are filled from a sentence of Wikipedia’s. The book gives a wider range, “Middle and Western Provinces, U. S., from Utah, Nevada, and Colorado southward in Lower California and Mexico”; the United States and Mexico are not filled whole for it, so Colorado and the mainland of Mexico stay plain. Utah and central Mexico, in the first line below, are named only as how far the range reaches and are not filled. Nor is Canada, which the third line below names for birds that strayed far.",
+   "key_sha256": "02f9ebab0f6b18e12b57acb13b076b8ac937913f7319b5860265882cbc4141e5",
+   "note": "The legend fills the Baja states for \"Lower California\" and Nevada, California and Arizona for Wikipedia's sentence. Colorado, Utah and central Mexico stand only as limits (\"from ... southward\", \"as far north as\", \"south to\"), and Canada only for \"Extreme individuals\"; the map's list matches all of this.",
+   "rests_on": [
+    "range1",
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Range_and_habitat/p1/s2",
+    "wp:Range_and_habitat/p1/s2",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Range_and_habitat/p1/s1",
+    "wp:Range_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "24003",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "344bb89a2535e75b7a94c29a1b951c45c376a219d3a5fb43d8b1315eb17288f7",
+   "note": "The 1903 book has the bird \"in Lower California\", the older name of the peninsula, which holds Baja California. That the book means the whole peninsula supports \"Lives\", and the whole-fill matches T4.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phainopepla nitens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "24003",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a2fb1788da97796103e03ec631260d8662bec20b0ff16ce056c0c0afb9f601db",
+   "note": "\"Lower California\" in the 1903 book covers the whole peninsula, Baja California Sur included, and the book has the bird found there. So the area is rightly filled under \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

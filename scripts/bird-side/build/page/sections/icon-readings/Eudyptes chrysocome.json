@@ -1,0 +1,14 @@
+{
+ "bird": "Eudyptes chrysocome",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: head with a round eye and a pointed beak-like spike, long feelers swept back over the head, a body in segments, short legs under the belly, a tail fan (could also be: a crayfish or small lobster (less likely: no claws are shown))",
+   "verdict": "fits",
+   "note": "The picture shows a shrimp or prawn from the side, which is a plain example of the group the word names.",
+   "round": "23003"
+  }
+ ]
+}
