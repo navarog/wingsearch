@@ -1,13 +1,5 @@
 import { Injectable, computed, signal } from '@angular/core'
-
-/** From this width of window the band holds the site's name, and the head of the list's page has a thin form. */
-export const THIN_FROM = 1024
-/**
- * From this width the thin head has the room for the bird and the doors beside the search field:
- * the row's third column is the window's width less 1036px, and the bird with its two small doors
- * takes 192px of it.
- */
-export const DOORS_FROM = 1240
+import { DOORS_FROM, THIN_FROM } from './head-widths'
 
 /** The head's form: tall or thin, and on the way from one to the other while something still moves. */
 export type HeadPhase = 'tall' | 'thinning' | 'thin' | 'growing'
