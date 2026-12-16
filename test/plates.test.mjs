@@ -1388,6 +1388,15 @@ const OTHER_FILE_KINDS = ['name-tie-other-file', 'name-tie-book-other-file', 'na
 const readThroughItsNote = (records, address) => Object.values(records)
     .filter(plate => Object.values(plate.read ?? {}).flat().some(entry => entry.in === address))
     .every(plate => (noteOf(plate, 'maker-from-other-file')?.quotes ?? []).some(quote => quote.in === address))
+// A file's own data (answered on 16 December 2026): a note "file-data-software" may quote the file itself, where its
+// page shows no table of the file's embedded data. That file is the record's own scan, its rendition row of the table.
+// Nothing else quotes a rendition: no note of another kind, no entry under "read" and no other record.
+const quotesItsOwnScan = (records, address) => {
+    const owner = Object.values(records).find(plate => plate.fetched?.rendition?.address === address)
+    return owner !== undefined && Object.values(records).every(plate =>
+        Object.values(plate.read ?? {}).flat().every(entry => entry.in !== address)
+        && notesOf(plate).every(note => (note.quotes ?? []).every(quote => quote.in !== address || (plate === owner && note.kind === 'file-data-software'))))
+}
 /** What is wrong with a fetch table, held against the records and the hand review; nothing for a table that is whole. */
 function tableProblems(rows, records, review) {
     const problems = []
@@ -1435,7 +1444,8 @@ function tableProblems(rows, records, review) {
         }
     }
     for (const address of quoted)
-        if (!rows.some(row => row.address === address && row.what !== 'rendition')) problems.push(`${address}: quoted, and not in the table`)
+        if (!rows.some(row => row.address === address && (row.what !== 'rendition' || quotesItsOwnScan(records, address))))
+            problems.push(`${address}: quoted, and not in the table`)
     // A name that a second book ties (answered on 14 December 2026): the words its note quotes are of a text of that
     // book's scan, which is a row of a book in the table, and of no page of another kind. The import reads no table.
     for (const [id, plate] of Object.entries(records))
@@ -1633,6 +1643,24 @@ test('a fetch table that breaks the rule is told apart', () => {
     assert.match(tableProblems([...table, { ...bookText, what: 'person' }], withNotes(byASecondBook), decisions).join('\n'),
         new RegExp(`^${anyone}: its note "name-tie-other-book" quotes https://archive\\.org/stream/abookofbirds00made/abookofbirds00made_djvu\\.txt, which is no row of a book in the table`, 'm'),
         'a note on a name that a second book ties that quotes a row of another kind')
+    // A file's own data (answered on 16 December 2026): its note quotes the file itself, which is the record's own
+    // rendition row. A note of another kind that quotes that file, an entry under "read" that does, the scan of
+    // another record and a scan whose row is gone are each a quote of what is no page of the table.
+    const scan = row('rendition').address
+    const ofTheFile = { kind: 'file-data-software', quotes: [{ in: scan, words: 'A Made-Up Program 1.0' }] }
+    const another = ids.find(id => id !== anyone && !fromABook(everything[id]))
+    assert.deepEqual(tableProblems(table, withNotes(ofTheFile), decisions), [], 'the file itself, quoted by a note on what its own data name')
+    for (const [what, rows, records] of [
+        ['a note of another kind that quotes the file itself', table, withNotes({ kind: 'sex-from-plumage', figure: 'a brown bird', quotes: [{ in: scan, words: 'brown' }] })],
+        ['a record that quotes the file itself under "read"', table, (() => {
+            const records = structuredClone(everything)
+            records[anyone].read.artist = [...(records[anyone].read.artist ?? []), { in: scan, words: 'Ann Example' }]
+            return records
+        })()],
+        ['a note that quotes the scan of another record', table, { ...everything, [another]: { ...everything[another], notes: [ofTheFile] } }],
+        ['the file itself, quoted, without its row', table.filter(entry => entry !== row('rendition')), withNotes(ofTheFile)],
+    ])
+        assert.ok(tableProblems(rows, records, decisions).includes(`${scan}: quoted, and not in the table`), what)
 })
 
 // ---- Where each thing the site shows was read ------------------------------------------------------
