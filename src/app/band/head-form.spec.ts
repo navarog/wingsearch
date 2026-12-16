@@ -76,7 +76,7 @@ describe('HeadForm', () => {
       expect(head.phase()).toBe('tall')
     })
 
-    it('goes thin when the lower line has left the window at its top, stays thin between the two, and is tall again when the upper one is back', () => {
+    it('goes thin when the lower line has left the window, stays thin between the two, and is tall when the upper one is back', () => {
       head.stage(part(''))
       watched()
       expect(head.phase()).toBe('tall')
@@ -226,7 +226,8 @@ describe('HeadForm', () => {
       const doors = part(at('rest', 1070, 97))
       head.join('name', name)
       head.join('doors', doors)
-      const from = (twin: HeadPart) => ['--from-x', '--from-y'].map(side => twin.root.querySelector<HTMLElement>('.rest').style.getPropertyValue(side))
+      const from = (twin: HeadPart) =>
+        ['--from-x', '--from-y'].map(side => twin.root.querySelector<HTMLElement>('.rest').style.getPropertyValue(side))
       watched()
       expect([from(name), from(doors)]).toEqual([['', ''], ['', '']])
       stand.watcher().sees([lower, true], [upper, true])

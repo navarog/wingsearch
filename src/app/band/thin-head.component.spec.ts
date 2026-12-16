@@ -163,7 +163,7 @@ describe('ThinHeadComponent', () => {
       expect(row.querySelectorAll('img, picture, svg').length).toBe(0)
     })
 
-    it('has the doors as a navigation named "Parts of the site": "Cards", which is the page a visitor is on, and after it what the shell hands in', () => {
+    it('has the doors as a navigation named "Parts of the site": "Cards", the page a visitor is on, and what the shell hands in', () => {
       const doors = one('nav.doors')
       expect(doors.getAttribute('aria-label')).toBe('Parts of the site')
       expect(Array.from(doors.children, door => [door.textContent.trim(), door.getAttribute('href'), door.getAttribute('aria-current')]))

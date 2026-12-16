@@ -20,7 +20,8 @@ export class LineWatcher {
 
   /** What the browser tells of lines in one call: each is in the window, or has left it at its top. */
   sees(...lines: [line: Element, left: boolean][]) {
-    this.told(lines.map(([target, left]) => ({ target, isIntersecting: !left, boundingClientRect: { top: left ? -1 : 4 } as DOMRectReadOnly })))
+    this.told(lines.map(([target, left]) =>
+      ({ target, isIntersecting: !left, boundingClientRect: { top: left ? -1 : 4 } as DOMRectReadOnly })))
   }
 }
 

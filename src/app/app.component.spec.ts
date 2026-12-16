@@ -104,9 +104,12 @@ describe('AppComponent', () => {
 
       expect(compiled.querySelector('app-consent')).toBeNull()
       expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
-      // The form holds what the shell hands it: the two parts of the head's thin form, for its search row, and the list. Nothing else.
-      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase())).toEqual(['app-thin-head', 'app-thin-head', 'app-display'])
-      expect(Array.from(compiled.querySelectorAll('app-search > app-thin-head'), part => [part.getAttribute('part'), part.hasAttribute('rowStart'), part.hasAttribute('rowEnd')]))
+      // The form holds what the shell hands it: the two parts of the head's thin form, for its
+      // search row, and the list. Nothing else.
+      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase()))
+        .toEqual(['app-thin-head', 'app-thin-head', 'app-display'])
+      const parts = Array.from(compiled.querySelectorAll('app-search > app-thin-head'))
+      expect(parts.map(part => [part.getAttribute('part'), part.hasAttribute('rowStart'), part.hasAttribute('rowEnd')]))
         .toEqual([['name', true, false], ['doors', false, true]])
     })
 

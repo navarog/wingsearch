@@ -392,20 +392,22 @@ describe('BandComponent', () => {
       expect(stand.watchers().filter(watcher => watcher.watched.length)).toEqual([])
     })
 
-    it('does not show its name while the head is thin, nor say it or give it a key, and keeps its bird and its doors where the thin head has none', async () => {
-      drawn(THIN_FROM)
-      await scrolled(false)
-      expect([home().hasAttribute('inert'), hidden('a.home')]).toEqual([false, false])
-      await scrolled(true)
-      expect(header().getAttribute('data-head')).toBe('thin')
-      expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([true, true, true])
-      // The bird and the doors are the band's own in this window: shown, said and given a key as at the top.
-      expect(header().classList).not.toContain('flies')
-      expect([one('.mid').hasAttribute('inert'), hidden('.logobird'), hidden('nav.doors'), getComputedStyle(one('nav.doors')).opacity]).toEqual([false, false, false, '1'])
-      await scrolled(false)
-      expect(header().getAttribute('data-head')).toBe('tall')
-      expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([false, false, false])
-    })
+    it('does not show, say or give a key to its name while the head is thin, and keeps its bird and doors where the thin head has none',
+      async () => {
+        drawn(THIN_FROM)
+        await scrolled(false)
+        expect([home().hasAttribute('inert'), hidden('a.home')]).toEqual([false, false])
+        await scrolled(true)
+        expect(header().getAttribute('data-head')).toBe('thin')
+        expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([true, true, true])
+        // The bird and the doors are the band's own in this window: shown, said and given a key as at the top.
+        expect(header().classList).not.toContain('flies')
+        expect([one('.mid').hasAttribute('inert'), hidden('.logobird'), hidden('nav.doors'), getComputedStyle(one('nav.doors')).opacity])
+          .toEqual([false, false, false, '1'])
+        await scrolled(false)
+        expect(header().getAttribute('data-head')).toBe('tall')
+        expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([false, false, false])
+      })
 
     it('does not show, say or give a key to its bird and its doors either, while the head is thin and the thin head has them', async () => {
       drawn(DOORS_FROM)
