@@ -4762,6 +4762,11 @@ pointer or key,
 and holds the page to standing there when the list has taken its next cards.
 The list brings the page to its place once, and a scroll after that is the visitor's, whatever began it.
 Then the story scrolls on with a wheel and holds the page to staying where the wheel left it.
+Then it goes Back to the puzzle and Back again to the list's first entry,
+which has to stand where it was left as well:
+between the puzzle and the list it was left for,
+the browser's Back and Forward bring the list back as a door does.
+Until December 2026 that entry was drawn anew, at its top with its first cards, and the story held it to that.
 At its end it presses a filter on the list that came back: the list is the visitor's from their first press, so the result is shown from its first card, with the cards of a list that begins anew.
 **A story scrolls its list a page of cards at a time, by a script, and waits for the cards each scroll brings** (`scrollDownTo`).
 Cards that are on their way when the list is left are in the list's count and not yet on the page,
@@ -4814,6 +4819,69 @@ a puzzle that an address opened,
 the count,
 the bird display and the top where nothing was left.
 The story of the page's own load for a new version on the puzzle is in [new-version.spec.ts](new-version.spec.ts), beside its other stories on Birdle.
+
+[swipe-birdle.spec.ts](swipe-birdle.spec.ts) is about the finger's drag between the list and Birdle (`src/app/page-swipe`), and about two places where the list did not come back where it was left.
+On a touch screen a finger that drags the list's page sideways leads to Birdle and a finger that drags Birdle's page the other way leads back,
+and the drag is a door:
+what a door keeps and brings back,
+a drag keeps and brings back.
+Its stories are numbered as they were asked for, and a story is at 390 by 844 with touch unless it says its own.
+**A finger is the browser's own touch**,
+sent through its debugging interface (`Input.dispatchTouchEvent`, as [filters-row.spec.ts](filters-row.spec.ts) sends one),
+and here each touch carries the time it is to have (`fingerOn`).
+The page's events then have those times, so a slow drag, a flick and a finger that has rested are told apart by what the page is told, and no story waits for a time.
+**The times lie behind the real time, never ahead of it.**
+The browser scrolls a page under a finger by the times of the touches:
+with times that were still to come,
+a finger that went 200px along moved the page by 7 to 46px,
+and with times up to a second and a half behind by the whole way (measured on 16 Dec 2026).
+And they lie after the page's own start, before which a time is none to the page.
+**No story installs the page's clock but the one that plays the game** (19):
+with that clock an event of the page carries the clock's time and not the time its touch was sent with,
+so a drag there is as fast as the machine sends it.
+The page that follows the finger is `app-root`, and the other page stands in a layer beside it, `.page-beside`, which is in the document for the time of a drag and until the page that came stands.
+A story that reads the list or the puzzle while a drag runs asks inside `app-root`,
+and after a drag back it waits until the layer is gone before it presses anything:
+the layer holds the list as it was left,
+form and all.
+**A press that must move nothing cannot be waited for**, so a story that holds a finger to dragging nothing reads the page after two frames (`nothingMoved`), once with the finger held and once let go.
+The stories that drag:
+to Birdle and back with a list of a search and three filters,
+left from three screens down (1 and 2);
+the page's edge and the other page's edge at five places of the finger's way,
+with every animation's properties noted by a script of the story's own (3);
+a drag that springs back,
+with everything a visitor could find changed read before and after (4);
+a flick (5);
+the page that comes quiet (11);
+a wide touch screen (14);
+a puzzle that an address opened (15);
+the count under the published name (16);
+five times there and back (17);
+a phone that is turned (18);
+and a guess kept (19).
+The stories that hold a finger to dragging nothing are green on a site without the drag,
+because nothing is dragged there at all,
+and each is proved by a wrong change of the app that was planted for it:
+the strip at either side (6),
+the places that move sideways or scroll by themselves (7),
+up and down,
+a rested finger and a second finger (8),
+what lies over the page (9),
+the other way (10),
+reduced motion (12),
+and a mouse and the keyboard at 1280 by 800 (13).
+Two more are about the list's place and drag nothing.
+Story 20 is the browser's Back and Forward between the puzzle and the list it was left for,
+reached by the door and by a drag:
+the list stands where it was left,
+an entry with another view stands at its top,
+and nothing is brought back after a puzzle that an address opened.
+Story 21 is a list that shows its rulings,
+left among them,
+after a reload on Birdle:
+the same ruling stands first in the window within 8px,
+where it stood 32px lower on a phone and 42px lower in a wide window while a ruling's panel was what the browser held the page by.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:
