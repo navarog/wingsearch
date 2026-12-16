@@ -17257,6 +17257,9 @@
     },
     "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.": {
       "Translated": null
+    },
+    "The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.": {
+      "Translated": null
     }
   },
   "parameters": {

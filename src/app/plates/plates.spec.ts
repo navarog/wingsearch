@@ -53,7 +53,7 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
-  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_FILE_DATA_SOFTWARE_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2178,6 +2178,39 @@ describe('historical plates', () => {
           const unlettered: PlateNote = { kind: 'maker-not-lettered', role: 'author' }
           expect(groundFacts(noted(unlettered, note), english).slice(-1)).toEqual([told])
           expect(groundFacts(noted(unlettered, note), english).length).toBe(2)
+        })
+      })
+
+      // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
+      // from the file itself where its page shows no table of them.
+      describe('a file whose own data name a program, where its page shows no table of them', () => {
+        const note: PlateNote = { kind: 'file-data-software', file: 'A Photo Editor 10.0' }
+        const told = 'The data stored in the picture file name A Photo Editor 10.0; they were read from the file itself, '
+          + 'since the page of this plate shows no table of them, and that page says nothing of a change to the picture.'
+
+        it('says what the file\'s data name, that they were read from the file itself, and that its page tells of no change', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          expect(NOTE_FILE_DATA_SOFTWARE_FILE.match(/\{\w+\}/g)).toEqual(['{file}'])
+          // It says neither that the picture was changed nor that it was not.
+          expect(NOTE_FILE_DATA_SOFTWARE_FILE).not.toMatch(/was changed|not changed|unchanged|edited|retouch|looked at/)
+        })
+
+        it('leaves the kind\'s first wording to a credit that has the rows of the page\'s table', () => {
+          const rows: PlateNote = { kind: 'file-data-software', rows: 'Software used: A Photo Editor 10.0' }
+          expect(groundFacts(noted(rows), english)).toEqual([
+            'The page of this plate shows data stored in the picture file (Software used: A Photo Editor 10.0) '
+              + 'and says nothing of a change to the picture.',
+          ])
+        })
+
+        it('is said in a language\'s own words where the language has them, with the file\'s words where it puts them', () => {
+          const german = 'Aus der Bilddatei selbst gelesen: {file}. Die Seite sagt nichts von einer Änderung des Bildes.'
+          const words = (text: string) => text === NOTE_FILE_DATA_SOFTWARE_FILE ? german : text
+          expect(groundFacts(noted(note), words)).toEqual([german.replace('{file}', 'A Photo Editor 10.0')])
+          // A translation that has lost the place is not used.
+          const short = 'Die Seite sagt nichts von einer Änderung des Bildes.'
+          const lost = (text: string) => text === NOTE_FILE_DATA_SOFTWARE_FILE ? short : text
+          expect(groundFacts(noted(note), lost)).toEqual([told])
         })
       })
 

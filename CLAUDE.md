@@ -3068,6 +3068,30 @@ with one year for the sheet,
 a sentence that speaks of printing or the word of the kind for a year of a work typed into it,
 beside the note for a year of the whole work,
 and twice in a record.
+It runs the import on the second form of the kind for a file's data,
+for a file whose own data name a program where its page shows no table of embedded data,
+on a plain file of the pack:
+which passes with the words of the file's data in its credit and no rows,
+also without a quote of the file history,
+and is refused on a record that quotes rows of the table of embedded data on its page,
+with a quote of a file that is not the record's own scan,
+with a row of a table,
+a row's name or another field beside the file's words,
+with words of the page of another file beside them,
+with two quotes of the file itself or of the file history,
+on a record whose page lists two versions of the file or says what was changed,
+with a sentence that says that the picture was changed or that it was not,
+with what a look found typed into it,
+and with both forms in one record.
+It runs `check-fetched.py` on the made-up file page with such a note:
+which passes where the made-up scan holds the quoted words,
+in plain letters and two bytes a letter,
+and the page shows no table of embedded data,
+and is refused with words that the fetched file does not hold,
+also where the page holds them,
+on a page that shows such a table,
+on a page that lists two versions,
+and with a comment that the file history's entry does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19552,6 +19576,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a year or a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DATE_OF_THE_ALBUM` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **The kind for a file whose embedded data name a program has a second form** (answered on 16 December 2026), for a file whose own data name a program where its page shows no table of embedded data.
+  The first form quotes rows of that table.
+  In the second the quote is of the file itself:
+  it names the file's own row of the fetch table,
+  by the address of the record's scan,
+  and gives the words by which the file's data name the program;
+  the page's file history is quoted as the first form quotes it.
+  `check-fetched.py` finds those words in the fetched file, in plain letters or two bytes a letter, and holds the fetched page to showing no table of the file's embedded data.
+  The credit is given the words of the file's data and no rows,
+  and its sentence,
+  the kind's second wording,
+  says what the file's own data name,
+  that they were read from the file itself since its page shows no table of them,
+  and that the page says nothing of a change to the picture.
+  It says neither that the picture was changed nor that it was not.
+  The import refuses the form with a quote of a file that is not the record's own scan,
+  with a row of a table or another field beside the file's words,
+  with two quotes of the file or of the file history,
+  on a record that quotes rows of such a table,
+  on a record that says that its page lists another version of the file or says what was changed,
+  and with a sentence typed into it.
+  The kind's name, its first form and that form's sentence are as they were.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE_FILE` in `plates.service.ts`).
+  No plate came in with the form itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

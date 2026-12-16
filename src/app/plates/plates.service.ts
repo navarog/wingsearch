@@ -200,7 +200,7 @@ export type PlateNote =
   | { kind: 'initials-not-read', where: string }
   | { kind: 'name-tie-other-file-category', name: string }
   | { kind: 'year-with-file-time' }
-  | { kind: 'file-data-software', rows: string }
+  | { kind: 'file-data-software', rows?: string, file?: string }
   | { kind: 'name-tie-catalogue', name: string, first: string, other: string }
   | { kind: 'year-in-a-span', from: string, to: string, who: string }
   | { kind: 'maker-by-signature', name: string }
@@ -728,6 +728,14 @@ export const NOTE_YEAR_WITH_FILE_TIME = phrase('The page of this plate gives its
  */
 export const NOTE_FILE_DATA_SOFTWARE =
   phrase('The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.')
+/**
+ * The same kind's second wording (answered on 16 December 2026), for a file whose page shows no
+ * table of the data stored in it: the words by which the file's own data name a program, which
+ * go where the braces are, were read from the file itself. It says nothing more than the first
+ * wording does: not that the picture was changed, and not that it was not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FILE_DATA_SOFTWARE_FILE = phrase('The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.')
 
 /**
  * A name that a printed catalogue's list of names ties, against the page of the scan (answered on
@@ -990,6 +998,8 @@ export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bi
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
+  if (note.kind === 'file-data-software' && note.file !== undefined)
+    return { text: NOTE_FILE_DATA_SOFTWARE_FILE, place: '{file}', fill: note.file }
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-line-unread' && note.craft !== undefined)

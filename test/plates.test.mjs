@@ -295,6 +295,9 @@ const noteOf = (plate, kind) => notesOf(plate).find(note => note.kind === kind)
 // that is the volume's, the edition's or the whole work's, that the plate's ground rests on it, where the record stands on
 // a ground that rests on the year (every ground but the artist's and the maker's waiver).
 const GROUNDS_WITHOUT_THE_YEAR = ['artist', 'cc0']
+// A note on a file's data quotes the file itself in its second form (answered on 16 December 2026): one of its quotes
+// names a file by its address, where the first form's quotes are rows of the table on the file's page.
+const ofTheFileItself = note => (note.quotes ?? []).some(quote => /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/\S+$/.test(quote.in ?? ''))
 const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(NOTE_GIVES[note.kind] && note[NOTE_GIVES[note.kind]] !== undefined ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
     ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}),
@@ -324,7 +327,10 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // (a leaf that letters no name of a bird gives its number in the place of a lettered name)
     ...(note.kind === 'name-tie-book-other-file' ? { ...(note.number !== undefined ? { number: note.number } : {}), book: note.book, ...(note.older ? { older: note.older } : {}) } : {}),
     // the rows of the file's embedded data that the note quotes, each by its name and its value, and nothing of the file history
-    ...(note.kind === 'file-data-software' ? { rows: note.quotes.filter(quote => quote.field === 'embedded data').map(quote => `${quote.row}: ${quote.words}`).join('; ') } : {}),
+    ...(note.kind === 'file-data-software' && !ofTheFileItself(note)
+        ? { rows: note.quotes.filter(quote => quote.field === 'embedded data').map(quote => `${quote.row}: ${quote.words}`).join('; ') } : {}),
+    // (answered on 16 December 2026) the kind's second form: the words of the file's own data, quoted from the file itself, and no rows
+    ...(note.kind === 'file-data-software' && ofTheFileItself(note) ? { file: note.quotes.find(quote => quote.in !== undefined).words } : {}),
     // the two years of the span that the page's date field gives, and the one whose year of death the credit shows
     ...(note.kind === 'year-in-a-span' ? { from: note.quotes[0].words.match(/\d{4}/g)[0], to: note.quotes[0].words.match(/\d{4}/g)[1], who: note.who } : {}),
     // what the words that were read of the print's two small lines say their makers did
@@ -9082,6 +9088,81 @@ test('a note says what the embedded data of a file name, a program among it, whe
     })
 })
 
+// The kind for a file's data has a second form (answered on 16 December 2026), for a file whose own data name a
+// program where its page shows no table of embedded data. The first form quotes rows of that table. In the second
+// the quote is of the file itself: it names the file's own row of the fetch table, by the address of the record's
+// scan, and the words by which the file's data name the program; check-fetched.py finds those words in the fetched
+// file and holds the fetched page to showing no such table; the page's file history is quoted as the first form
+// quotes it. The credit is given those words, and no rows, and its sentence says what the file's own data name,
+// that they were read from the file itself since its page shows no table of them, and that the page says nothing
+// of a change to the picture. The kind's name, its first form and that form's sentence are as they were. Shown on
+// a plain file of the pack whose record quotes no row of such a table.
+const NOTE_FILE_DATA_SOFTWARE_FILE = 'The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.'
+test('a note says what a file\'s own data name where its page shows no table of embedded data, and no more', needsPython, async () => {
+    const KIND = 'file-data-software'
+    const id = some(plate => plate.source.name === COMMONS && plate.notes === undefined && plate.licence === undefined && plate.edit === undefined
+        && plate.pageSays.embedded === undefined && plate.pageSays.versions === undefined && plate.pageSays.changed === undefined)
+    const scan = everything[id].fetched.rendition.address
+    assert.match(scan, /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//)
+    const fromTheFile = (...more) => [{ kind: KIND, quotes: [{ in: scan, words: 'A Photo Editor 10.0' }, ...more] }]
+    const HISTORY = { field: 'file history', words: '12:00, 9 May 2013' }
+    const tried = (notes, change = () => {}) => runImport(changed(id, plate => { plate.notes = notes; change(plate) }), { mode: [] })
+    const taken = await tried(fromTheFile(HISTORY))
+    assert.equal(taken.code, 0, taken.stderr)
+    // The credit has the words of the file's own data, and no rows of a table.
+    assert.deepEqual(taken.written.credits[id].notes, [{ kind: KIND, file: 'A Photo Editor 10.0' }])
+    assert.deepEqual(noteCredit(fromTheFile(HISTORY)[0]), { kind: KIND, file: 'A Photo Editor 10.0' })
+    const alone = await tried(fromTheFile())
+    assert.equal(alone.code, 0, alone.stderr)
+    // The second wording is a string of the pack with the one place, the site has it in one piece, and says it for
+    // a note whose credit has the file's words; the first form's sentence is as it was.
+    const service = read('src/app/plates/plates.service.ts')
+    assert.ok(strings.includes(NOTE_FILE_DATA_SOFTWARE_FILE), 'the second wording of a file\'s data is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_FILE_DATA_SOFTWARE_FILE = phrase('${NOTE_FILE_DATA_SOFTWARE_FILE}')`), 'the site\'s constant NOTE_FILE_DATA_SOFTWARE_FILE is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'file-data-software\' && note.file !== undefined)\n'
+        + '    return { text: NOTE_FILE_DATA_SOFTWARE_FILE, place: \'{file}\', fill: note.file }'),
+        'the site does not say a file\'s data with its second wording where the credit has the words of the file itself')
+    assert.deepEqual(NOTE_FILE_DATA_SOFTWARE_FILE.match(/\{\w+\}/g), ['{file}'])
+    assert.match(NOTE_FILE_DATA_SOFTWARE_FILE, /read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture\.$/)
+    // It says neither that the picture was changed nor that it was not.
+    assert.doesNotMatch(NOTE_FILE_DATA_SOFTWARE_FILE, /was changed|not changed|unchanged|edited|retouch|looked at/)
+    assert.equal(NOTE_SENTENCES[KIND][1], 'The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.')
+
+    // And the rule can fail.
+    const another = /"notes" \(file-data-software\): the record says that its page lists another version of the file or says what was changed \("pageSays\.versions", "pageSays\.turned" or "pageSays\.changed"\): this note is for a file whose page lists one version and says nothing of a change/
+    const nothingElse = /"notes" \(file-data-software\): the kind and "quotes", and nothing else: the note says what the file's data name and that the page says nothing of a change, and never that the picture was changed, that it was not, or that it was looked at/
+    const ofTheFile = /"notes" \(file-data-software\): where the note quotes the file itself, its page shows no table of embedded data: the words quoted are of the file \("in": the address of the record's scan, and the words, with no field and no row\) and, where the note quotes it, of the page's file history \("field": "file history"\), and of nothing else/
+    const refused = [
+        ['the form on a record whose page shows a table of embedded data', fromTheFile(), plate => { plate.pageSays.embedded = { 'Copyright holder': 'A Library' } },
+            /"notes" \(file-data-software\): the record quotes rows of the table of the file's embedded data on its page \("pageSays\.embedded"\), so the page shows such a table: the note then quotes rows of that table \("field": "embedded data"\), and the file itself is quoted only where its page shows none/],
+        ['a quote of a file that is not the record\'s own scan', [{ kind: KIND, quotes: [{ in: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Another_file.jpg', words: 'A Photo Editor 10.0' }] }], undefined,
+            /"notes" \(file-data-software\): https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/a\/ab\/Another_file\.jpg is not the record's own scan \("fetched\.rendition": .*\): the note quotes the data of the file the plate was cut from, and of no other file/],
+        ['a row of a table beside the words of the file itself', fromTheFile({ field: 'embedded data', row: 'Software used', words: 'A Photo Editor 10.0' }), undefined, ofTheFile],
+        ['the words of the file itself with a row\'s name', [{ kind: KIND, quotes: [{ in: scan, row: 'Software used', words: 'A Photo Editor 10.0' }] }], undefined, ofTheFile],
+        ['words of another field of the page beside them', fromTheFile({ field: 'description', words: 'restored by the uploader' }), undefined, ofTheFile],
+        ['words of the page of another file beside them', fromTheFile({ in: MADE_UP_OTHER_FILE, words: 'A Photo Editor 10.0' }), undefined,
+            /"notes" \(file-data-software\): one quote of the file itself, the words by which its own data name the program/],
+        ['two quotes of the file itself', fromTheFile({ in: scan, words: 'Another Program 2.0' }), undefined,
+            /"notes" \(file-data-software\): one quote of the file itself, the words by which its own data name the program/],
+        ['two quotes of the file history', fromTheFile(HISTORY, { field: 'file history', words: 'a second comment' }), undefined,
+            /"notes" \(file-data-software\): one quote of the file history, of the entry of the file's one version/],
+        ['the form on a record whose page lists two versions of the file', fromTheFile(), plate => { plate.pageSays.versions = 2 }, another],
+        ['the form beside what the page says was changed', fromTheFile(), plate => { plate.pageSays.changed = { words: 'Cropped and colour-corrected', where: 'Other versions' } }, another],
+        ['a sentence that says that the picture was changed', [{ ...fromTheFile()[0], sentence: 'The picture was changed with that program.' }], undefined, nothingElse],
+        ['a sentence that says that it was not', [{ ...fromTheFile()[0], sentence: 'The picture was not changed.' }], undefined, nothingElse],
+        ['what a look at the picture found, typed into the note', [{ ...fromTheFile()[0], found: 'No sign of a change in the picture.' }], undefined, nothingElse],
+        ['both forms in one record', [...fromTheFile(), { kind: KIND, quotes: [{ field: 'embedded data', row: 'Software used', words: 'A Photo Editor 10.0' }] }], undefined, /"notes": one note of a kind/],
+    ]
+    const runs = await Promise.all(refused.map(([, notes, change]) => tried(notes, change)))
+    refused.forEach(([what, , , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+    })
+    // The first form is held as it was: a row quoted from the page of another file is refused in that form's words.
+    const firstForm = await tried([{ kind: KIND, quotes: [{ in: MADE_UP_OTHER_FILE, row: 'Software used', words: 'A Photo Editor 10.0' }] }])
+    assert.match(firstForm.stderr, /"notes" \(file-data-software\): the words quoted are rows of the table of the file's embedded data on the plate's own page/)
+})
+
 // A name that a printed catalogue's list of names ties, against the page of the scan (answered on 14 December 2026),
 // for a file of Wikimedia Commons. Nobody settled such a print's name by hand against a list of today, so every step of
 // the tie is quoted from a fetched file that is a row of the fetch table, none is inferred, and what speaks against the
@@ -11251,11 +11332,13 @@ test('a record that says nothing of a second version of its file is refused when
         const rendition = Buffer.from('the rendition of a file, for this test')
         mkdirSync(join(folder, 'files'))
         writeFileSync(join(folder, 'files/rendition'), rendition)
-        const check = (page, says, heldBack = {}, quotes = undefined, rows = undefined, notes = undefined) => {
+        // (the scan is the file above, or, for the note that quotes the file itself, a file of the test's own)
+        const check = (page, says, heldBack = {}, quotes = undefined, rows = undefined, notes = undefined, scan = rendition) => {
             writeFileSync(join(folder, 'files/page'), page)
+            writeFileSync(join(folder, 'files/rendition'), scan)
             const changed = structuredClone(plate)
             changed.fetched.page.sha256 = sha256(page)
-            changed.fetched.rendition.sha256 = sha256(rendition)
+            changed.fetched.rendition.sha256 = sha256(scan)
             if (says === undefined) delete changed.pageSays.versions
             else changed.pageSays.versions = says
             if (quotes !== undefined) changed.pageSays.changed = quotes
@@ -11263,7 +11346,7 @@ test('a record that says nothing of a second version of its file is refused when
             if (notes !== undefined) changed.notes = notes
             const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
             writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
-                row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
+                row('rendition', 'rendition', scan), row('page', 'page', page), ''].join('\n'))
             writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: changed } }))
             writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
             return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
@@ -11390,6 +11473,33 @@ test('a record that says nothing of a second version of its file is refused when
             /notes \(file-data-software\): the table of the file's embedded data on the fetched page has no row 'Software used' that says 'A Photo Editor 10\.0'/)
         // and a comment that the file history's entry does not hold.
         assert.match(withANote(filePage(1, true, table([SOFT])), software({ field: 'file history', words: 'the first upload' })).stderr,
+            /notes \(file-data-software\): the fetched page does not say 'the first upload' in the file history's entry for the file's one version/)
+
+        // (answered on 16 December 2026) The kind's second form quotes the file itself, with the address of the record's
+        // scan, where its page shows no table of embedded data: the words stand in the fetched file, in plain letters or
+        // two bytes a letter, the fetched page shows no such table, and the page is held as in the first form.
+        const fromTheFile = (words, ...more) => [{ kind: 'file-data-software', quotes: [{ in: plate.fetched.rendition.address, words }, ...more] }]
+        const inTheFile = withANote(filePage(1), fromTheFile('the rendition of a file', { field: 'file history', words: 'higher resolution, color, brightness' }))
+        assert.equal(inTheFile.status, 0, inTheFile.stderr)
+        assert.match(inTheFile.stdout, / 1 file histories list the number of versions their records say\. 1 pages of files whose embedded data name a program list one version and have no field of other versions\.\n$/)
+        // (two bytes a letter, high byte first, as a picture file's own block of data writes the name of a program)
+        const twoBytes = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xed]), Buffer.from('A Photo Editor 10.0', 'utf16le').swap16(), Buffer.from([0xff, 0xd9])])
+        const wide = check(filePage(1), undefined, {}, undefined, undefined, fromTheFile('A Photo Editor 10.0'), twoBytes)
+        assert.equal(wide.status, 0, wide.stderr)
+        // And the rule can fail: words that the fetched file does not hold, also where the page holds them;
+        const NOT_IN_THE_FILE = new RegExp(`^${id} notes \\(file-data-software\\): the fetched file does not hold 'A Photo Editor 10\\.0', in plain letters or two bytes a letter `
+            + '.*\\n1 problem\\(s\\)\\.\\n$')
+        assert.match(withANote(filePage(1), fromTheFile('A Photo Editor 10.0')).stderr, NOT_IN_THE_FILE)
+        assert.match(withANote(filePage(1, true, '<p>A Photo Editor 10.0</p>'), fromTheFile('A Photo Editor 10.0')).stderr, NOT_IN_THE_FILE)
+        assert.match(check(filePage(1), undefined, {}, undefined, undefined, fromTheFile('A Photo Editor 11.0'), twoBytes).stderr,
+            /notes \(file-data-software\): the fetched file does not hold 'A Photo Editor 11\.0', in plain letters or two bytes a letter/)
+        // a page that shows a table of the file's embedded data, which the first form is for;
+        assert.match(withANote(filePage(1, true, table([SOFT])), fromTheFile('the rendition of a file')).stderr,
+            new RegExp(`^${id} notes \\(file-data-software\\): the fetched page shows a table of the file's embedded data \\(1 row\\(s\\)\\): the note quotes the file itself `
+                + 'only where its page shows no such table, and the rows of the table where it shows one .*\\n1 problem\\(s\\)\\.\\n$'))
+        // a page that lists two versions of the file, and a comment that the file history's entry does not hold.
+        assert.match(withANote(filePage(2), fromTheFile('the rendition of a file')).stderr, /notes \(file-data-software\): the file history of the fetched page lists 2 version\(s\)/)
+        assert.match(withANote(filePage(1), fromTheFile('the rendition of a file', { field: 'file history', words: 'the first upload' })).stderr,
             /notes \(file-data-software\): the fetched page does not say 'the first upload' in the file history's entry for the file's one version/)
 
         // Another number than the page's, either way, and a page without the list.

@@ -3122,6 +3122,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-other-file-category` | a leaf of a book letters a name that is no name of its card, and no words the record quotes for the bird's name give one; the page of one other file of Wikimedia Commons, a picture of the same leaf, is filed under the card's scientific name | the lettered name, as two readings give it alike; the other page's Source, whose words name the record's book and the leaf; and its category, which is the card's scientific name | "The plate letters this bird {name} and no scientific name. What ties it to this card's bird is one category: the page that Wikimedia Commons, which volunteers write, has for a picture of this same leaf of the book is filed under this card's scientific name. Nothing in print that was read gives the bird this card's name." |
 | `year-with-file-time` | its page gives one year together with a day and an hour that are those of the data stored in the file, and nothing else that was read gives the plate's year | the words of the page's date field, as the record quotes them, and the row of the page's table of the file's embedded data that gives when the data were made, quoted | "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else." |
 | `file-data-software` | the data stored in its file name a program, an image editor for one, and its page lists one version of the file and says nothing of a change to the picture | the row of the page's table of the file's embedded data that names the software and, where the record quotes them, rows that give a time and a row of keywords, each quoted by its name and its value; and, where it quotes that, the comment of the file's one version | "The page of this plate shows data stored in the picture file (…) and says nothing of a change to the picture." |
+| `file-data-software`, its second form | a file whose own data name a program, where the page of the file shows no table of embedded data, lists one version and says nothing of a change | one quote of the file itself, by the address of the record's scan, with the words by which its data name the program, and at most one of the page's file history; no row of a table and nothing else | "The data stored in the picture file name …; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.", with the words of the file's data |
 | `name-tie-catalogue` | a file of Wikimedia Commons whose print letters a name that is no name of its card; one printed catalogue has a name of the print in one list of names with a second name, which Wikispecies gives as the name the card's species was first described under; and the page of the scan names another species for the print | the name the print letters, as each of two readers read it, alike; the second name of the catalogue's list; the other species that the page of the scan names; the heading of the list and the heading that follows it; and the words of the catalogue's scan, of the page of Wikispecies and of the plate's own page, each quoted | "The plate letters this bird Le Butor de Wilson. A printed catalogue of bird names has a name of this print in one list of names with Ardea minor, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, Ixobrychus exilis. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
 | `year-in-a-span` | its page dates the print only between two years, nothing that was read gives the one year, and the credit shows "before" the year that the page gives for the death of one it names as an artist | the words of the page's date field, as the record quotes them, the page's words for that year of death, as the record quotes them under `read.died`, and whose year it is, a name of the credit's first line | "The page of this plate dates the print only between 1700 and 1880, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of George Edwards, whom it names as an artist." |
 | `maker-by-signature` | a file of Wikimedia Commons whose page names no one who drew the picture, while the drawing itself is signed; the page of one person at Wikimedia Commons is the page of the one of that name whom the credit names | the words of the page's artist field, which name nobody; the one word of the signature that names the maker, as each of two readers read it; and the words of that person's page for who the person was and for the year of death, as the record quotes them under `read.died` | "The page of this plate names no one who drew it. The drawing is signed Raalten, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death." |
@@ -4440,6 +4441,38 @@ sheet that the record holds has a year, on a record that holds no reading of the
 the sheet's own year was read nowhere rests on what was read of it), beside another note on a
 year, and with a year, a sentence or anything else typed into it. No plate came in with the
 kind itself, and the rule is shown on a made-up drawing.
+
+**`file-data-software` has a second form, for a file whose page shows no table of embedded
+data** (answered on 16 December 2026). The kind's first form quotes rows of the table of the
+file's embedded data on the file's page. A page can show no such table while the file itself
+carries the name of a program. The note then quotes the file:
+
+```json
+"notes": [{ "kind": "file-data-software",
+            "quotes": [{ "in": "https://upload.wikimedia.org/wikipedia/commons/…/the-records-scan.jpg", "words": "A Photo Editor 10.0" },
+                       { "field": "file history", "words": "12:00, 9 May 2013" }] }]
+```
+
+The first quote names the file's own row of the fetch table, by the address of the record's
+scan (`fetched.rendition`), and gives the words by which the file's data name the program; it
+has no field and no row's name. The second, which may be left out, is of the file history's
+entry for the file's one version, as in the first form. The import knows the form by a quote
+that names a file of Wikimedia Commons by its address, and refuses it with a quote of a file
+that is not the record's own scan, with a row of a table or another field beside the file's
+words, with two quotes of the file or of the file history, on a record that quotes rows of
+such a table (`pageSays.embedded`: the page then shows one, and the first form is for it), on a
+record that says that its page lists another version of the file or says what was changed, and
+with a sentence or anything else typed into it. **`check-fetched.py` finds the quoted words in
+the fetched file**, in plain letters or two bytes a letter, which is how a picture file's own
+block of data writes the name of a program, **and holds the fetched page to showing no table
+of the file's embedded data**; the page's file history is held as in the first form. The
+credit is given the words of the file's data and no rows, and its sentence, the kind's second
+wording, says what the file's own data name, that they were read from the file itself since
+its page shows no table of them, and that the page says nothing of a change to the picture.
+**It says neither that the picture was changed nor that it was not**, like the first wording.
+The kind's name, its first form and that form's sentence are as they were. No plate came in
+with the form itself, and the rule is shown on a changed copy of a file of the pack and on a
+made-up file page.
 
 ### How a name is tied
 

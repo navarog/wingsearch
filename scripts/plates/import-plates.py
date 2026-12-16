@@ -4959,6 +4959,66 @@ def rows_given(note):
     return '; '.join(f'{text(quote.get("row"))}: {text(quote.get("words"))}' for quote in embedded_quotes(note))
 
 
+def of_the_file_itself(note):
+    """Whether a note on a file's data quotes the file itself, which is the kind's second form (answered on 16 December
+    2026): one of its quotes names a file, by the address of a file of Wikimedia Commons ("in")."""
+    quotes = note.get('quotes')
+    return isinstance(quotes, list) and any(isinstance(quote, dict) and COMMONS_ORIGINAL.fullmatch(text(quote.get('in'))) for quote in quotes)
+
+
+def file_words(note):
+    """The words by which the file's own data name the program, as a credit gives them: the words of the note's quote
+    of the file itself."""
+    return next(text(quote.get('words')) for quote in note_quotes(note) if COMMONS_ORIGINAL.fullmatch(text(quote.get('in'))))
+
+
+def file_own_data_problems(record, note, kinds):
+    """The second form of the note on a file's data (FILE_DATA_SOFTWARE; answered on 16 December 2026): the file's own
+    data name a program, and the page of the file shows no table of embedded data.
+
+    "quotes" are one passage of the file itself and at most one of the page's file history. The first names the
+    file's own row of the fetch table ("in": the address of the record's scan, "fetched.rendition") and gives the
+    words by which the file's data name the program; the check of the fetched files finds those words in the fetched
+    file and holds the fetched page to showing no table of the file's embedded data. The second is the first form's:
+    words of the file history's entry for the file's one version ("field": HISTORY_FIELD). The record quotes no row
+    of a table on its page ("pageSays.embedded"): a page that shows such a table is told by the first form, whose
+    quotes are that table's rows. As in the first form, the record says nothing of another version of the file and
+    quotes no change, and the note holds nothing else: a credit never says that a picture was changed or that it
+    was not."""
+    kind, found = note['kind'], []
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    says = record.get('pageSays') or {}
+    scan = text(((record.get('fetched') or {}).get('rendition') or {}).get('address'))
+    if not unquoted:
+        quotes = note_quotes(note)
+        of_file = [quote for quote in quotes if 'in' in quote]
+        history = [quote for quote in quotes if text(quote.get('field')) == HISTORY_FIELD and 'in' not in quote]
+        if len(of_file) + len(history) != len(quotes) or any('field' in quote or 'row' in quote for quote in of_file):
+            found.append(f'"notes" ({kind}): where the note quotes the file itself, its page shows no table of embedded data: the words '
+                         f'quoted are of the file ("in": the address of the record\'s scan, and the words, with no field and no row) and, '
+                         f'where the note quotes it, of the page\'s file history ("field": "{HISTORY_FIELD}"), and of nothing else')
+        elif len(of_file) != 1:
+            found.append(f'"notes" ({kind}): one quote of the file itself, the words by which its own data name the program')
+        elif of_file[0]['in'] != scan:
+            found.append(f'"notes" ({kind}): {of_file[0]["in"]} is not the record\'s own scan ("fetched.rendition": {scan}): the note '
+                         f'quotes the data of the file the plate was cut from, and of no other file')
+        elif len(history) > 1:
+            found.append(f'"notes" ({kind}): one quote of the file history, of the entry of the file\'s one version')
+    if 'embedded' in says:
+        found.append(f'"notes" ({kind}): the record quotes rows of the table of the file\'s embedded data on its page ("pageSays.embedded"), '
+                     f'so the page shows such a table: the note then quotes rows of that table ("field": "{EMBEDDED_FIELD}"), and the '
+                     f'file itself is quoted only where its page shows none')
+    if says.get('versions', 1) != 1 or 'turned' in says or 'changed' in says:
+        found.append(f'"notes" ({kind}): the record says that its page lists another version of the file or says what was changed '
+                     f'("pageSays.versions", "pageSays.turned" or "pageSays.changed"): this note is for a file whose page lists one '
+                     f'version and says nothing of a change, and a file that was changed is told by what its page says was changed')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: the note says what the file\'s data name and that the '
+                     f'page says nothing of a change, and never that the picture was changed, that it was not, or that it was looked at')
+    return found
+
+
 def file_data_software_problems(record, note, kinds):
     """A note on a file whose embedded data name a program while its page says nothing of a change (FILE_DATA_SOFTWARE,
     answered on 13 December 2026). "quotes" are of the plate's own page: rows of the table of the file's embedded data,
@@ -6537,6 +6597,10 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == FILE_DATA_SOFTWARE and of_the_file_itself(note):
+            # The kind's second form (answered on 16 December 2026): the words of the file's own data, quoted from the file
+            # itself where its page shows no table of embedded data, and the file history of a page that lists one version.
+            found += file_own_data_problems(record, note, kinds)
         elif kind == FILE_DATA_SOFTWARE:
             # The rows of the file's embedded data that name the software, a time and a keyword, on a page that lists one version.
             found += file_data_software_problems(record, note, kinds)
@@ -6730,7 +6794,8 @@ def notes_credit(record):
     A record of the book that says some of its plates have cropped margins gives the record's own words on them.
     An artist's line that is the page's name for whoever drew an album's unsigned sheets has nothing to give: its
     sentence has no place, and names nobody. Neither has a date that is the span of years of an album: its sentence
-    gives no year."""
+    gives no year. A file's data that are quoted from the file itself, where its page shows no table of them, give the
+    words by which they name the program, and no rows."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -6764,6 +6829,8 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
               **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
+              # the words by which the file's own data name the program, where the note quotes the file itself (its page shows no table of them)
+              **({'file': file_words(note)} if note['kind'] == FILE_DATA_SOFTWARE and of_the_file_itself(note) else {}),
               # what the words that were read of the print's two small lines say their makers did
               **({'did': unread_lines_did(note)} if note['kind'] == MAKER_BY_PAGE_LINES_UNREAD else {}),
               # what the small lines that were read with a letter in doubt say their makers did
@@ -6822,6 +6889,9 @@ def notes_credit(record):
                   'book': note['book'].strip(), **({'older': note['older'].strip()} if text(note.get('older')) else {})}
                  if note['kind'] == NAME_TIE_BOOK_OTHER_FILE else {})}
              for note in notes_of(record)]
+    # (answered on 16 December 2026) A note on a file's data that quotes the file itself quotes no row of a table,
+    # so its credit has the words of the file's own data and no rows.
+    notes = [{name: value for name, value in entry.items() if name != 'rows' or 'file' not in entry} for entry in notes]
     return notes or None
 
 
