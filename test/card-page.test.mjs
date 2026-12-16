@@ -91,6 +91,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The scan ends before the bird does, and what is beyond its edge is not shown: {part}.',
     'The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.',
     'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.',
+    'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit.',
     'The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.',
     'The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.',
     'Beside the line that names who drew it, the print has small lettering where such a print names its {craft}. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.',
@@ -140,7 +141,9 @@ test('the page takes its words from the translation, and the test finds them', (
     'The page of this plate states a dedication to the public domain (CC0) by {holder}, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives.',
     'The page of this plate states {stated} in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, {described}. This credit gives the licence of the box and of the review.',
     'Beside the line of the one this credit names, the print letters its {did} in small lines that were each read with a letter in doubt. The credit names nobody from those lines.',
-    'The print has two small lines under its picture, and neither was read for certain; one of them is its {did}\'s. The credit names the one whom the page of this plate names as having drawn it.'],
+    'The print has two small lines under its picture, and neither was read for certain; one of them is its {did}\'s. The credit names the one whom the page of this plate names as having drawn it.',
+    'The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.',
+    'This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card\'s bird and which are another kind of bird.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).

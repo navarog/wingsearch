@@ -143,7 +143,7 @@ export type PlateNote =
   | { kind: 'scan-cuts-figure', part: string }
   | { kind: 'sex-from-plumage' }
   | { kind: 'sex-not-told' }
-  | { kind: 'maker-unsure', role: string }
+  | { kind: 'maker-unsure', role: string, fitsNone?: boolean }
   | { kind: 'maker-line-unread', role?: string, craft?: string }
   | { kind: 'year-not-known' }
   | { kind: 'name-tie-list', name: string, listed?: string }
@@ -181,6 +181,8 @@ export type PlateNote =
   | { kind: 'licence-version-described', stated: string, described: string }
   | { kind: 'maker-lines-in-doubt', did: string }
   | { kind: 'maker-by-page-lines-unread', did: string }
+  | { kind: 'year-plate-or-volume' }
+  | { kind: 'one-figure-of-several', figure: string, figures: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -389,6 +391,15 @@ export const NOTE_SEX_FROM_PLUMAGE =
   phrase('The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.')
 export const NOTE_MAKER_UNSURE =
   phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.')
+/**
+ * The second wording of that sentence (answered on 15 December 2026), with the same place: for a
+ * line of which the letters both readings are sure of fit none of the names the credit gives.
+ * The page's field names the people of the book and does not say who made this plate, and the
+ * sentence says that what was read for certain of the print's line is none of their names. It
+ * gives no letter of the line and names nobody as the maker.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_UNSURE_FITS_NONE = phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit.')
 /**
  * Two more of what is not known (answered on 13 December 2026): the sheet letters a male and a
  * female and nothing says which the picture shows; and the print has lettering where such a print
@@ -739,6 +750,25 @@ export const NOTE_MAKER_LINES_IN_DOUBT = phrase('Beside the line of the one this
  */
 // eslint-disable-next-line max-len
 export const NOTE_MAKER_BY_PAGE_LINES_UNREAD = phrase('The print has two small lines under its picture, and neither was read for certain; one of them is its {did}\'s. The credit names the one whom the page of this plate names as having drawn it.')
+/**
+ * A year of which the page does not say what it is the year of (answered on 15 December 2026):
+ * the date in the credit is the one in the date field of the plate's page, which names the work
+ * and a volume of it and does not say whether the year is the plate's own or its volume's; the
+ * print letters no year. The sentence says those three things and has no place. It does not say
+ * that the plate was printed in that year.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_PLATE_OR_VOLUME = phrase('The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.')
+/**
+ * One numbered figure of a sheet of several (answered on 15 December 2026): the print numbers its
+ * figures and letters each in a legend, and the picture is one of them alone. The figure's number
+ * goes where the first braces are and the number of figures the legend numbers where the second
+ * are. The sentence says which figure of how many the picture is, that the others are lettered
+ * with other names, and that it was not read which of them are races of the card's bird and which
+ * are of another kind. It does not say of any other figure that it is, or is not, the card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ONE_FIGURE_OF_SEVERAL = phrase('This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card\'s bird and which are another kind of bird.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -755,7 +785,9 @@ export const NOTE_MAKER_BY_PAGE_LINES_UNREAD = phrase('The print has two small l
  * Its second wording, for a page that spells that name with one letter more or less, is the one
  * sentence with a third place, for the page's spelling. A name that a list of names ties has a
  * second wording with a second place too: for a list that spells the name with one letter more
- * or less at its end, whose spelling goes there.
+ * or less at its end, whose spelling goes there. A maker's line that was not read for certain
+ * has a second wording, with the same place: for a note that says that the letters both readings
+ * are sure of fit none of the names in the credit.
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
@@ -764,6 +796,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-line-unread' && note.craft !== undefined)
     return { text: NOTE_MAKER_LINE_UNREAD_BESIDE, place: '{craft}', fill: note.craft }
+  if (note.kind === 'maker-unsure' && note.fitsNone)
+    return { text: NOTE_MAKER_UNSURE_FITS_NONE, place: '{role}', fill: note.role }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   if (note.kind === 'name-tie-inferred' && note.another)
@@ -840,6 +874,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'licence-version-described': return { text: NOTE_LICENCE_VERSION_DESCRIBED, place: '{stated}', fill: note.stated, second: { place: '{described}', fill: note.described } }
     case 'maker-lines-in-doubt': return { text: NOTE_MAKER_LINES_IN_DOUBT, place: '{did}', fill: note.did }
     case 'maker-by-page-lines-unread': return { text: NOTE_MAKER_BY_PAGE_LINES_UNREAD, place: '{did}', fill: note.did }
+    case 'year-plate-or-volume': return { text: NOTE_YEAR_PLATE_OR_VOLUME }
+    // eslint-disable-next-line max-len
+    case 'one-figure-of-several': return { text: NOTE_ONE_FIGURE_OF_SEVERAL, place: '{figure}', fill: note.figure, second: { place: '{figures}', fill: note.figures } }
     default: return null
   }
 }
