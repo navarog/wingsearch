@@ -1,0 +1,1347 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Porphyrio hochstetteri",
+ "common": "South Island Takahē",
+ "card": {
+  "id": 540,
+  "common": "South Island Takahē",
+  "set": "promoNZ",
+  "points": 5.0,
+  "wingspan_cm": "*",
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This endangered, flightless bird is the largest rail species and is aggressively territorial.",
+  "power": "Draw 2 new bonus cards. If there is more than 1 bird in this bird’s habitat, discard 1 bonus card; you may discard a bonus card you did not draw this turn.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-2",
+   "leaf": 123,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     123,
+     2
+    ],
+    [
+     123,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 123,
+     "page": "unnumbered page",
+     "text_layer": "NOTOENIS MANTELLL (MANTELL^S NOTORNIS.)",
+     "text": "NOTORNIS MANTELLI. (MANTELL’S NOTORNIS.)",
+     "differences": [
+      {
+       "text_layer": "NOTOENIS MANTELLL (MANTELL^S NOTORNIS.)",
+       "scan": "NOTORNIS MANTELLI. (MANTELL’S NOTORNIS.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Notornis mantelli, “Mantell’s Notornis”: the card’s bird under the name the book counts it under; the account gives the bird’s home as the south-west of the South Island (leaf 131) and tells of three birds taken there, on Resolution Island, on Secretary Island and by Lake Te Anau; a footnote of leaf 127 says that a new species name, Notornis hochstetteri, was proposed for the third of them",
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n122/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 127,
+   "page": "89",
+   "lines": [
+    [
+     127,
+     32
+    ],
+    [
+     127,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "89",
+     "text_layer": "It is a curious fact, illustrating the wide range of a bird supposed to be nearly extinct, that the three known examples have been obtained at localities nearly a hundred miles apart from each other, and over an interval of thirty-five years.",
+     "text": "It is a curious fact, illustrating the wide range of a bird supposed to be nearly extinct, that the three known examples have been obtained at localities nearly a hundred miles apart from each other, and over an interval of thirty-five years.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 127,
+   "page": "89",
+   "lines": [
+    [
+     127,
+     34
+    ],
+    [
+     127,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "89",
+     "text_layer": "As the species belongs to a gregarious family, and as the general character of its habitat is rough and inaccessible in the extreme, I think it may be fairly inferred that many yet survive to reward the future search of the Southern naturalist.",
+     "text": "As the species belongs to a gregarious family, and as the general character of its habitat is rough and inaccessible in the extreme, I think it may be fairly inferred that many yet survive to reward the future search of the Southern naturalist.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range15",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     18
+    ],
+    [
+     131,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "South-west portion of South Island.",
+     "text": "South-west portion of South Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat11",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     18
+    ],
+    [
+     131,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "As already mentioned, the first recorded specimen (in 1849) was obtained on Eesolution Island, the second, nearly three years later, on Secretary Island in Thompson Sound, and the third, which has formed the subject of this paper (in December 1879), on the eastern side of Te Anau Lake *.",
+     "text": "As already mentioned, the first recorded specimen (in 1849) was obtained on Resolution Island, the second, nearly three years later, on Secretary Island in Thompson Sound, and the third, which has formed the subject of this paper (in December 1879), on the eastern side of Te Anau Lake *.",
+     "differences": [
+      {
+       "text_layer": "Eesolution Island",
+       "scan": "Resolution Island"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range16",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     21
+    ],
+    [
+     131,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "Taking these three localities as marking the points of a triangle describing the ascertained limits of its occurrence, we have before us the present range of Notornis over a considerable area of very broken and rugged country.",
+     "text": "Taking these three localities as marking the points of a triangle describing the ascertained limits of its occurrence, we have before us the present range of Notornis over a considerable area of very broken and rugged country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range18",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 131,
+   "page": "93",
+   "lines": [
+    [
+     131,
+     26
+    ],
+    [
+     131,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "93",
+     "text_layer": "Since the casual discovery of the third example of Notornis mantelli mentioned above, an active search for this bird has been prosecuted in many parts of the South Island, but hitherto without success.",
+     "text": "Since the casual discovery of the third example of Notornis mantelli mentioned above, an active search for this bird has been prosecuted in many parts of the South Island, but hitherto without success.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range20",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 127,
+   "page": "89",
+   "lines": [
+    [
+     127,
+     37
+    ],
+    [
+     127,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 127,
+     "page": "89",
+     "text_layer": "The two fine specimens now in the British Museum (supposed to be male and female) were obtained through the exertions of our former President, the Hon. AV alter Mantell, after whom the bird was named. The first of these was captured alive in 1849 by a party of sealers at Duck Cove, on Resolution Island, Dusky Sound; the second was caught by the Maoris on Secretary Island, opposite to Deas Cove, Thompson Sound.",
+     "text": "The two fine specimens now in the British Museum (supposed to be male and female) were obtained through the exertions of our former President, the Hon. Walter Mantell, after whom the bird was named. The first of these was captured alive in 1849 by a party of sealers at Duck Cove, on Resolution Island, Dusky Sound; the second was caught by the Maoris on Secretary Island, opposite to Deas Cove, Thompson Sound.",
+     "differences": [
+      {
+       "text_layer": "AV alter Mantell",
+       "scan": "Walter Mantell"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n126/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n126/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 128,
+   "page": "90",
+   "lines": [
+    [
+     128,
+     2
+    ],
+    [
+     128,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 128,
+     "page": "90",
+     "text_layer": "A man who was engaged “rabbiting” on the run had camped on the Maruroa Flat, not far from the homestead. One day his dogs ran down a large bird, and on coming up he found it alive and unharmed. Taking the bird from the dogs, he deliberately killed it, took it to his tent, and hung it up to the ridge pole.",
+     "text": "A man who was engaged “rabbiting” on the run had camped on the Maruroa Flat, not far from the homestead. One day his dogs ran down a large bird, and on coming up he found it alive and unharmed. Taking the bird from the dogs, he deliberately killed it, took it to his tent, and hung it up to the ridge pole.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n127/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "buller1888-2",
+   "leaf": 128,
+   "page": "90",
+   "lines": [
+    [
+     128,
+     11
+    ],
+    [
+     128,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 128,
+     "page": "90",
+     "text_layer": "The weather had been exceptionally severe, and it is supposed that this was how the Notornis came to be found on the flats, having been driven down from the high country. The man who caught it said that it seemed quite tame, whereas Mantell’s bird (as already mentioned) made a vigorous resistance on being taken.",
+     "text": "The weather had been exceptionally severe, and it is supposed that this was how the Notornis came to be found on the flats, having been driven down from the high country. The man who caught it said that it seemed quite tame, whereas Mantell’s bird (as already mentioned) made a vigorous resistance on being taken.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew2bull/page/n127/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew2bull/page/n127/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range9",
+     "habits2",
+     "range20",
+     "habits4",
+     "habits5",
+     "range15",
+     "habitat11",
+     "range16",
+     "range18"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 123,
+   "parts": [
+    [
+     "Total length 24",
+     "claw 1 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 123,
+   "parts": [
+    "Total length 24 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 123,
+   "parts": [
+    [
+     "This bird, of",
+     "the male."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 123,
+   "parts": [
+    [
+     "The name of Walter",
+     "of England."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 123,
+   "parts": [
+    [
+     "The value to",
+     "of Notorms,"
+    ],
+    {
+     "leaf": 124,
+     "p": [
+      "with which his",
+      "native claims."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 124,
+   "parts": [
+    [
+     "The results of",
+     "the bog."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 124,
+   "parts": [
+    [
+     "This deposit is",
+     "very inconsiderable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 124,
+   "parts": [
+    [
+     "This bed rests",
+     "adjacent sea."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 124,
+   "parts": [
+    [
+     "Thi^s bone-deposit was",
+     "grew luxuriantly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 124,
+   "parts": [
+    [
+     "He observed it",
+     "the owner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 124,
+   "parts": [
+    [
+     "The Author, in",
+     "the bones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 124,
+   "parts": [
+    [
+     "W. P. S.) t Zoological",
+     "vol. iv."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 125,
+   "parts": [
+    [
+     "and of some smaller",
+     "Dusky Bay."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 125,
+   "parts": [
+    [
+     "Perceiving the trail",
+     "Resolution Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 125,
+   "parts": [
+    [
+     "It ran with great",
+     "be delicious."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 125,
+   "parts": [
+    [
+     "My son secured",
+     "their ancestors."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 125,
+   "parts": [
+    [
+     "It was known",
+     "English colonists."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 125,
+   "parts": [
+    [
+     "I may add that,",
+     "aboriginal Maoris.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 125,
+   "parts": [
+    [
+     "In the paper",
+     "former conti-"
+    ],
+    {
+     "leaf": 126,
+     "p": [
+      "iient — New Zealand,",
+      "but traditional."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 126,
+   "parts": [
+    [
+     "While we congratulate",
+     "generically distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 126,
+   "parts": [
+    [
+     "It is allied",
+     "from both."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 126,
+   "parts": [
+    [
+     "From personal observation",
+     "glimpse of it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 126,
+   "parts": [
+    [
+     "From the thickness",
+     "that genus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 126,
+   "parts": [
+    [
+     "I have carefully",
+     "is resident.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 126,
+   "parts": [
+    [
+     "Besides being swampy,",
+     "best protection."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 126,
+   "parts": [
+    [
+     "Sir James Hector",
+     "Bligh Sound.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 126,
+   "parts": [
+    [
+     "In confirmation of",
+     "J. Hector"
+    ],
+    {
+     "leaf": 127,
+     "p": [
+      "states that, in",
+      "shrill whistle."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 127,
+   "parts": [
+    [
+     "The same cries",
+     "unexplored interior.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 127,
+   "parts": [
+    [
+     "The recluse habits",
+     "a Notornis!!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 127,
+   "parts": [
+    [
+     "I am going back",
+     "Anau Lake.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 127,
+   "parts": [
+    [
+     "Since the above",
+     "the subject."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 127,
+   "parts": [
+    "AV alter Mantell, after whom the bird was named."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 127,
+   "parts": [
+    [
+     "The first of",
+     "Thompson Sound."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 127,
+   "parts": [
+    [
+     "The third specimen,",
+     "at ^100."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 127,
+   "parts": [
+    [
+     "Its bones have",
+     "Notornis liochstetteri."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 128,
+   "parts": [
+    [
+     "The rabbiter had",
+     "have it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 128,
+   "parts": [
+    [
+     "The man who caught",
+     "being taken."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 128,
+   "parts": [
+    [
+     "Then, retiring to",
+     "its plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 128,
+   "parts": [
+    [
+     "Like many other",
+     "of Swamp-hens."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 128,
+   "parts": [
+    [
+     "It is, in fact,",
+     "for running."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 128,
+   "parts": [
+    [
+     "Similar, no doubt,",
+     "diminutive representatives."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 128,
+   "parts": [
+    [
+     "The interest attaching",
+     "distribution *."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 128,
+   "parts": [
+    [
+     "The characters of",
+     "brevipennate Rail."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 128,
+   "parts": [
+    [
+     "In illustration of",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 128,
+   "parts": [
+    [
+     "These plates are",
+     "of Latham."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice9",
+   "leaf": 129,
+   "parts": [
+    [
+     "In the following",
+     "of detail."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 129,
+   "parts": [
+    [
+     "The bill is somewhat",
+     "rounded point."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 129,
+   "parts": [
+    [
+     "Where it merges",
+     "in width."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 129,
+   "parts": [
+    [
+     "Wings short, rounded,",
+     "than fifth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 130,
+   "parts": [
+    [
+     "The carpal spur",
+     "the tip."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 130,
+   "parts": [
+    [
+     "Measurements. — Approximate",
+     "claw '75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 130,
+   "parts": [
+    [
+     "Bill, from posterior",
+     "the rami 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 130,
+   "parts": [
+    [
+     "The edges and",
+     "adult state."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 130,
+   "parts": [
+    [
+     "There are, however,",
+     "blue-green No."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 130,
+   "parts": [
+    "Q, with a mixture of grass-green No."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 131,
+   "parts": [
+    [
+     "The legs are",
+     "pinkish) red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 131,
+   "parts": [
+    [
+     "The frontal shield",
+     "peel off."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 131,
+   "parts": [
+    [
+     "The skin (in",
+     "fine leather."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range17",
+   "leaf": 131,
+   "parts": [
+    [
+     "As its fossil",
+     "much further."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat12",
+   "leaf": 131,
+   "parts": [
+    [
+     "The most enthusiastic",
+     "dog Caesar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat13",
+   "leaf": 131,
+   "parts": [
+    [
+     "I took a south-westerly",
+     "been found."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 131,
+   "parts": [
+    "The longest leg-bone measures G| inches."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size17",
+   "leaf": 131,
+   "parts": [
+    [
+     "The head is nearly",
+     "the beak."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat14",
+   "leaf": 132,
+   "parts": [
+    [
+     "had been cut",
+     "quite abandoned."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat15",
+   "leaf": 132,
+   "parts": [
+    [
+     "The track led",
+     "lying across."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 132,
+   "parts": [
+    [
+     "These giants, in",
+     "a battlefield."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size18",
+   "leaf": 132,
+   "parts": [
+    [
+     "Only those who",
+     "above sea-level."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 132,
+   "parts": [
+    [
+     "After lighting a",
+     "of insect-life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat16",
+   "leaf": 132,
+   "parts": [
+    [
+     "I walked on for",
+     "some bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range19",
+   "leaf": 132,
+   "parts": [
+    [
+     "Thinking I had",
+     "a Bittern."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size19",
+   "leaf": 132,
+   "parts": [
+    [
+     "I was indeed",
+     "4000 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 132,
+   "parts": [
+    [
+     "Journeying over huge",
+     "await daylight."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat17",
+   "leaf": 132,
+   "parts": [
+    [
+     "Still ascending, I",
+     "some places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat18",
+   "leaf": 132,
+   "parts": [
+    [
+     "At last I arrived",
+     "Hooker Glacier."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat19",
+   "leaf": 132,
+   "parts": [
+    [
+     "The grandeur of",
+     "before me."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 132,
+   "parts": [
+    [
+     "The Paringa river",
+     "snow-clad peaks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat20",
+   "leaf": 132,
+   "parts": [
+    [
+     "Then Mount Cook",
+     "for miles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat21",
+   "leaf": 132,
+   "parts": [
+    [
+     "Then the sun",
+     "of diamonds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range9",
+  "habits2",
+  "range20",
+  "habits4",
+  "habits5",
+  "range15",
+  "habitat11",
+  "range16",
+  "range18"
+ ]
+}
