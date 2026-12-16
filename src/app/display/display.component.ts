@@ -229,8 +229,12 @@ export class DisplayComponent implements OnInit, AfterViewInit {
     }
     touches.forEach(type => window.addEventListener(type, letGo, { capture: true, passive: true }))
     const timer = window.setTimeout(letGo, PLACE_HELD_FOR)
+    const longEnough = () => document.documentElement.scrollHeight - window.innerHeight >= place.y
     const toItsPlace = () => {
-      if (document.documentElement.scrollHeight - window.innerHeight >= place.y && Math.abs(window.scrollY - place.y) > 1)
+      if (!longEnough())
+        return
+      due = false
+      if (Math.abs(window.scrollY - place.y) > 1)
         window.scrollTo(0, place.y)
     }
     // Once more when the faces and the pictures are here, and then the list stands. A text is
@@ -249,11 +253,13 @@ export class DisplayComponent implements OnInit, AfterViewInit {
           this.places.stands()
       })))
     }
-    // The page goes to its place when the list is drawn whole: not before it is long enough to stand there.
+    // The page goes to its place when the list is drawn whole: not before it is long enough to
+    // stand there. A list that is whole and too short for its place (a window of another width)
+    // stands where it is once nothing more is on its way, and is still brought to its place if it
+    // comes to be that long.
     const placed = afterEveryRender(() => {
-      if (!due || document.documentElement.scrollHeight - window.innerHeight < place.y)
+      if (!due)
         return
-      due = false
       toItsPlace()
       whenArrived()
     }, { injector: this.injector })
