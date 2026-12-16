@@ -1993,6 +1993,8 @@ every painted scene of the books has its state under `scenes` in `decisions.json
 the guide's own sentence of what became of those scenes counts the rows of that list by their state and its lines count the rows that are not shown by the reason a row begins with,
 a painted scene whose cut waits is not in the pack and a record of its leaf is held back,
 what was kept of the first import is unchanged,
+a plate of the first import that left the pack and left no record has its file named in brackets in the card's line under `drop`,
+no line under `held` or under `again` and no credit,
 no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
 the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
@@ -16708,6 +16710,21 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test keeps the line the card had in the first import,
   proves with it that the 403 plates of that import gave the hash the test held before,
   and holds the new record to the rules of a file found later.
+  **A plate of the first import can leave the pack and leave no record** (answered on 16 December 2026).
+  Until then the test said of every plate that left the first import's list that it still has a record, of the print it left for.
+  Where the file of a card's record stays out and no other print of the bird is brought in, the record can be taken out, with its line under `held` and its rows of the fetch table.
+  Then the hand review's line for the card under `drop` names the first import's file in brackets,
+  as the lines of the plates that left for another print name theirs,
+  the card has no line under `held` and none under `again`,
+  and the pack's index has no credit for it.
+  The test keeps the line the first import had for the card, so the first import's hash is proved as before.
+  It tries the rule on a made-up plate:
+  no record and no line under `drop`,
+  a line there that names another file,
+  a line under `again`,
+  a line under `held`,
+  a credit in the index,
+  and a card that is on both lists.
   **A file of Wikimedia Commons can be uploaded again under its name**, and its page lists every version with the uploader's words for it.
   The hand review read those entries for the first import.
   For the plates found by the bird's name nobody did, and their records were first written without a word of versions.

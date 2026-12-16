@@ -6135,6 +6135,19 @@ now, and the test keeps the line the first import had for the card, so that the 
 hash can still be proved (`LEFT_THE_FIRST_IMPORT` in `test/plates.test.mjs`). The rows of the
 old file leave the fetch table with its record.
 
+**A plate of the first import can leave the pack and leave no record** (answered on 16 December
+2026). Where the file of a card's record stays out and no other print of the bird is brought in,
+the record can be taken out of the pack, with its line under `held` and its rows of the fetch
+table. The file then gets a line under `drop` that names it in brackets, as the lines of the
+plates that left for another print name theirs; the card has no line under `held` and none under
+`again`, which says why another print is taken; the pack's index has no credit for it; and the
+test keeps the line the first import had for the card, among the plates that left its list, so
+that the first import's hash can still be proved. `test/plates.test.mjs` fails on a plate that
+left the list with no record and no line under `drop`, with a line there that does not name the
+first import's file in brackets, with a line under `held` or under `again`, with a credit in the
+index, and on a card that is on both lists; it tries each on a made-up plate. What the test says
+of a plate that left for another print is as it was.
+
 **The Black Vulture's (card 32)** is a print of the *Iconographia Zoologica* in the Special
 Collections of the University of Amsterdam: Martinet's plate "Vautour du Brésil.", lettered
 "Dessiné et gravé par Martinet.", whose years the page's Artist field gives (he died in 1804), so

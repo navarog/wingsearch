@@ -534,6 +534,12 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // The hash was renewed in the same way for each: with the former line of each card that left put back in its place,
 // the 403 lines still give the first hash.
 //
+// A plate can also leave the list, and the pack, and leave no record (answered on 16 December 2026): its file was the
+// card's record, no other print of the bird was brought in, and the record was taken out. Then the hand review's line
+// for the card under "drop" names the first import's file in brackets, as the lines of the plates that left for
+// another print name theirs, the card has no line under "held" and none under "again", and the pack's index has no
+// credit for it (leftTheFirstImportProblems, below).
+//
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
 // still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
 const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', 'died-by-1955']
@@ -631,6 +637,25 @@ const dump = value => Array.isArray(value) ? `[${value.map(dump).join(', ')}]`
         : JSON.stringify(value)
 const onePerLine = entries => `{\n${entries.map(([key, value]) => ` ${JSON.stringify(key)}: ${dump(value)}`).join(',\n')}\n }`
 
+// What is wrong with a plate that left the first import's list. It left for another print of its bird and has a record
+// of that print, as every plate that left before 16 December 2026 has. Or it left the pack and left no record: then
+// (a) the hand review's line for the card under "drop" names the first import's file in brackets, (b) the card has no
+// line under "held" and none under "again", and (c) the pack's index has no credit for it. `pack` is what the test
+// reads of the pack (it is given other lists where the rule is tried on a made-up plate).
+const leftTheFirstImportProblems = ({ id, kept: had }, pack) => {
+    if (pack.firstImport.includes(id)) return [`${id}: on the list of the first import and on the list of the plates that left it`]
+    if (id in pack.records) return []
+    const line = pack.drop[id]
+    return [
+        ...(line === undefined ? [`${id}: a plate that left the list has no record, and the hand review has no line for the card under "drop"`]
+            : line.why?.includes(`(${had.file})`) ? []
+                : [`${id}: a plate that left the list has no record, and the card's line under "drop" does not name the first import's file in brackets (${had.file})`]),
+        ...(id in pack.held ? [`${id}: a plate that left the list has no record and a line under "held", which holds back a record`] : []),
+        ...(id in pack.again ? [`${id}: a plate that left the list has no record and a line under "again", which says why another print is taken`] : []),
+        ...(id in pack.credits ? [`${id}: a plate that left the list has no record and a credit in the pack's index`] : []),
+    ]
+}
+
 test('the plates of the first import are the files and the pictures the first import had, in the pack or held back', () => {
     assert.deepEqual(difference(FIRST_IMPORT, Object.keys(everything)), [], 'a plate of the first import has no record')
     const first = FIRST_IMPORT.map(id => [id, everything[id]])
@@ -661,7 +686,9 @@ test('the plates of the first import are the files and the pictures the first im
     // The hash was renewed for the plates that left alone: with the former line of each back in its place, the list
     // is the first import's 403 again, hash and numbers. Another plate changed along with them would fail here.
     const left = LEFT_THE_FIRST_IMPORT
-    for (const { id } of left) assert.ok(!FIRST_IMPORT.includes(id) && id in everything, `${id}: a plate that left the list still has a record`)
+    const pack = { firstImport: FIRST_IMPORT, records: everything, drop: decisions.drop, held, again, credits: manifest }
+    assert.deepEqual(left.flatMap(plate => leftTheFirstImportProblems(plate, pack)), [],
+        'a plate that left the list still has a record, or left the pack with no record and with its file named under "drop"')
     const before = kept.flatMap(line => [line, ...left.filter(plate => plate.after === line[0]).map(plate => [plate.id, plate.kept])])
     assert.equal(sha256(onePerLine(before)), FIRST_IMPORT_WAS.sha256, `another plate of the first import than ${left.map(plate => `card ${plate.id}`).join(', ')} was changed`)
     const was = grade => left.filter(plate => plate.kept.grade === grade).length
@@ -671,11 +698,43 @@ test('the plates of the first import are the files and the pictures the first im
         usable: FIRST_IMPORT_COUNTS.usable + was('usable'),
         bytes: FIRST_IMPORT_COUNTS.bytes + left.reduce((sum, plate) => sum + plate.kept.bytes, 0),
     }, { plates: FIRST_IMPORT_WAS.plates, good: FIRST_IMPORT_WAS.good, usable: FIRST_IMPORT_WAS.usable, bytes: FIRST_IMPORT_WAS.bytes })
-    // And each left for the reason given: its record is of another file now.
-    for (const { id, kept: had } of left) {
+    // And each left for the reason given: its record is of another file now (a plate that left the pack has none).
+    for (const { id, kept: had } of left.filter(plate => plate.id in everything)) {
         assert.notEqual(everything[id].scan.file, had.file, id)
         assert.notEqual(everything[id].picture.sha256, had.sha256, id)
     }
+
+    // And the rule can fail. A made-up plate that left the list and the pack: no record, its file named in brackets
+    // in a line under "drop" that is made up as the lines of the plates that left before are written.
+    const madeUp = { id: '9999', after: '9998', kept: { bird: 'Made-up Bird', file: 'A made-up print (1850).jpg', sha256: 'made up' } }
+    assert.ok(!(madeUp.id in everything) && !FIRST_IMPORT.includes(madeUp.id), 'the made-up card is no card of the pack')
+    const dropLine = { bird: 'Made-up Bird', why: 'The file is not the scan as it was made (A made-up print (1850).jpg). The page says so in its file history: "retouched". '
+        + 'It was the card\'s record, held back, until a day of this test; no other print of the bird was brought into the pack.' }
+    const without = { ...pack, drop: { ...decisions.drop, [madeUp.id]: dropLine } }
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, without), [])
+    // no record and no line under "drop"
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, pack),
+        ['9999: a plate that left the list has no record, and the hand review has no line for the card under "drop"'])
+    // a line under "drop" that names another file, or names the file outside brackets
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...without, drop: { ...decisions.drop, [madeUp.id]: { ...dropLine, why: dropLine.why.replace('A made-up print (1850).jpg', 'Another print.jpg') } } }),
+        ['9999: a plate that left the list has no record, and the card\'s line under "drop" does not name the first import\'s file in brackets (A made-up print (1850).jpg)'])
+    assert.match(leftTheFirstImportProblems(madeUp, { ...without, drop: { ...decisions.drop, [madeUp.id]: { ...dropLine, why: 'The file A made-up print (1850).jpg is not the scan as it was made.' } } }).join('\n'),
+        /does not name the first import's file in brackets/)
+    // with a line under "again", and with a line under "held"
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...without, again: { ...again, [madeUp.id]: { bird: 'Made-up Bird', why: 'Another print, for this test.' } } }),
+        ['9999: a plate that left the list has no record and a line under "again", which says why another print is taken'])
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...without, held: { ...held, [madeUp.id]: { bird: 'Made-up Bird', why: 'The file is not the scan as it was made. For this test.' } } }),
+        ['9999: a plate that left the list has no record and a line under "held", which holds back a record'])
+    // with a credit in the pack's index
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...without, credits: { ...manifest, [madeUp.id]: manifest[FIRST_IMPORT[0]] } }),
+        ['9999: a plate that left the list has no record and a credit in the pack\'s index'])
+    // a card that is on both lists, with a record or without
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...without, firstImport: [...FIRST_IMPORT, madeUp.id] }),
+        ['9999: on the list of the first import and on the list of the plates that left it'])
+    assert.deepEqual(leftTheFirstImportProblems({ ...left[0], id: FIRST_IMPORT[0] }, pack),
+        [`${FIRST_IMPORT[0]}: on the list of the first import and on the list of the plates that left it`])
+    // and a plate that left for another print is held as before: with a record of its own it passes, whatever the other lists say
+    assert.deepEqual(leftTheFirstImportProblems(madeUp, { ...pack, records: { ...everything, [madeUp.id]: everything[FIRST_IMPORT[0]] } }), [])
 })
 
 // ---- The plates found by the bird's name ----------------------------------------------------------
