@@ -58,41 +58,40 @@ export function wayOn(page: SwipePage, birdle: 'right' | 'left' = BIRDLE_LIES): 
 export interface Beginning { kind: string, primary: boolean, x: number, width: number }
 
 /**
- * Why a touch that begins is no drag's beginning, by the touch alone: null where it may be one.
- * One finger on a touch screen; a mouse and a pen have the band's doors. Not within the strip at
- * either side of the window.
+ * Why a touch that begins is no drag's beginning, by the touch alone, in a word: null where it may
+ * be one. One finger on a touch screen: a mouse and a pen have the band's doors (`kind`), and a
+ * second finger is no first one (`second`). Not within the strip at either side of the window (`side`).
  */
-export function notAFinger(touch: Beginning): string | null {
+export function notAFinger(touch: Beginning): 'kind' | 'second' | 'side' | null {
   if (touch.kind !== 'touch')
-    return 'not a finger'
+    return 'kind'
   if (!touch.primary)
-    return 'a second finger'
+    return 'second'
   if (touch.x < EDGE_STRIP || touch.x > touch.width - EDGE_STRIP)
-    return 'at the window\'s side'
+    return 'side'
   return null
 }
 
-const FIELDS = 'input, textarea, select, [contenteditable]:not([contenteditable="false"])'
-
 /**
  * Why a touch on `target` is left alone, by where it lands inside the page (`root`, the app's own
- * element): null where a drag may begin there. A text field moves its own text or caret under a
- * finger. A box that scrolls by itself, sideways like the rail of the chips or up and down like
- * the list of birds to guess from, is the browser's to move. And a box that says something of
- * touches itself (`touch-action`) has its own use for a finger, as the frame of a bird's two maps has.
+ * element), in a word: null where a drag may begin there. Not outside the page (`outside`). A text
+ * field moves its own text or caret under a finger (`field`). A box that scrolls by itself,
+ * sideways like the rail of the chips or up and down like the list of birds to guess from, is the
+ * browser's to move (`scrolls`). And a box that says something of touches itself (`touch-action`)
+ * has its own use for a finger, as the frame of a bird's two maps has (`touches`).
  */
-export function keepsOff(target: Element | null, root: Element): string | null {
+export function keepsOff(target: Element | null, root: Element): 'outside' | 'field' | 'scrolls' | 'touches' | null {
   if (!target || !root.contains(target))
-    return 'outside the page'
-  if (target.closest(FIELDS))
-    return 'a text field'
+    return 'outside'
+  if (target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"])'))
+    return 'field'
   const view = target.ownerDocument.defaultView
   for (let at: Element | null = target; at && at !== root; at = at.parentElement) {
     const style = view.getComputedStyle(at)
     if (/auto|scroll/.test(style.overflowX) || /auto|scroll/.test(style.overflowY))
-      return 'a box that scrolls by itself'
+      return 'scrolls'
     if (style.touchAction && style.touchAction !== 'auto')
-      return 'a box with its own use for a finger'
+      return 'touches'
   }
   return null
 }

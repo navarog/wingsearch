@@ -133,10 +133,9 @@ export class PageSwipe {
     }
     const stage = this.stage
     const page = stage.page()
-    const view = this.document.defaultView
     const width = this.document.documentElement.clientWidth
     if (!page || notAFinger({ kind: event.pointerType, primary: event.isPrimary, x: event.clientX, width })
-      || view.matchMedia('(prefers-reduced-motion: reduce)').matches
+      || matchMedia('(prefers-reduced-motion: reduce)').matches
       || somethingOver(this.document) || keepsOff(event.target as Element | null, stage.root))
       return
     this.touch = { id: event.pointerId, x: event.clientX, y: event.clientY, at: event.timeStamp, way: wayOn(page), from: page }

@@ -1257,17 +1257,126 @@ describe('ViewAddressService', () => {
           expect(places.again()).toBeNull()
         })
 
-        it('is never handed at an entry that Back or Forward reaches', () => {
+        // Since December 2026 the browser's Back and Forward between the puzzle and the list it was
+        // left for bring the list back where it was left, as a door does. Before, the place was
+        // handed over only after a door: a list that Back reached from the puzzle stood at its top.
+        it('is handed at Back to the list that was left and at Forward to the list a door made, each an entry that shows the view the puzzle\'s entry keeps', () => {
           leftForThePuzzle()
 
           moves('back', '/')
-          expect(places.again()).withContext('Back to the list\'s first entry').toBeNull()
+          expect(places.again()).withContext('Back to the list\'s first entry').toEqual({ ...PLACE, language: 'en' })
+          expect(places.again()).withContext('once').toBeNull()
 
           moves('forward', '/birdle')
           goes('/')
+          expect(places.again()).withContext('the door').toEqual({ ...PLACE, language: 'en' })
           moves('back', '/birdle')
           moves('forward', '/')
-          expect(places.again()).withContext('Forward to the list\'s second entry').toBeNull()
+          expect(places.again()).withContext('Forward to the list\'s second entry').toEqual({ ...PLACE, language: 'en' })
+        })
+
+        it('is the place the puzzle\'s entry keeps, also for a list that Back and Forward reach more than once', () => {
+          leftForThePuzzle()
+          moves('back', '/')
+          places.again()
+          // The list stands somewhere else by now, and Forward leads to the puzzle: its entry keeps what it was reached with.
+          const gone = listDrawn({ y: 40, cards: 18, filters: true })
+          moves('forward', '/birdle')
+          gone()
+
+          moves('back', '/')
+
+          expect(places.again()).toEqual({ ...PLACE, language: 'en' })
+        })
+
+        it('is handed at Back after a reload on the puzzle: the service made anew reads once what the entry keeps', () => {
+          open('', '/birdle')
+          places = TestBed.inject(ListPlaceService)
+          // The history as a browser has it after a reload on the puzzle: the list's entry behind the puzzle's, which kept what was left.
+          bar.entries = [LEFT, '']
+          bar.kept = [null, { search: LEFT, place: PLACE }]
+          bar.index = 1
+          routerEvents.next(new NavigationStart(++step, '/birdle', 'imperative'))
+          routerEvents.next(new NavigationEnd(step, '/birdle', '/birdle'))
+
+          moves('back', '/')
+
+          expect(places.again()).toEqual({ ...PLACE, language: 'en' })
+        })
+
+        it('goes by what a step of the history hands over with it: the state of the entry the step leads to', () => {
+          leftForThePuzzle()
+          moves('back', '/')
+          places.again()
+          // Forward to the puzzle. The router follows a step of the history a task later, and the
+          // history can have gone on by then: the step says itself what its entry keeps.
+          const handed = { y: 300, cards: 36, filters: true }
+          bar.forward()
+          routerEvents.next(new NavigationStart(++step, '/birdle', 'popstate', { navigationId: 2, listLeft: { search: LEFT, place: handed } }))
+          routerEvents.next(new NavigationEnd(step, '/birdle', '/birdle'))
+
+          moves('back', '/')
+
+          expect(places.again()).toEqual({ ...handed, language: 'en' })
+        })
+
+        // What stays as it was, each of the three.
+        it('is not handed at an entry with another view: two steps back from the puzzle, past the list that was left', () => {
+          const address = opened('?nest=platform')
+          address.show(changed(address, view => view.query.main = 'heron'))
+          expect(bar.entries).toEqual(['?nest=platform', LEFT])
+          const gone = listDrawn()
+          goes('/birdle')
+          gone()
+          expect(bar.left()).toEqual({ search: LEFT, place: PLACE })
+
+          bar.back()
+          bar.back()
+          routerEvents.next(new NavigationStart(++step, '/', 'popstate'))
+          routerEvents.next(new NavigationEnd(step, '/', '/'))
+
+          expect(address.current.query.main).withContext('the entry\'s own view').toBe('')
+          expect(places.again()).toBeNull()
+        })
+
+        it('is not handed at an entry whose view was changed since the door led back to it: the entry\'s own view is shown', () => {
+          const address = leftForThePuzzle()
+          goes('/')
+          places.again()
+          address.show(changed(address, view => view.query.main = 'owl'), false)
+          moves('back', '/birdle')
+
+          moves('forward', '/')
+
+          expect(address.current.query.main).toBe('owl')
+          expect(places.again()).toBeNull()
+        })
+
+        it('is not handed after a puzzle that an address opened, whose entry keeps nothing: Forward to the list a door made', () => {
+          opened('', '/birdle')
+          goes('/')
+          const gone = listDrawn()
+          moves('back', '/birdle')
+          gone()
+          expect(bar.left()).toBeNull()
+
+          moves('forward', '/')
+
+          expect(places.again()).toBeNull()
+        })
+
+        it('is handed at Back to the list after a card lay over the puzzle: the puzzle\'s entry keeps it, and the card\'s entry keeps nothing', () => {
+          leftForThePuzzle()
+          // The puzzle's page adds an entry of its own for a guessed bird's card, at the puzzle's
+          // address, and Back leaves that entry: the router has nothing to do either time.
+          bar.routerWrites('')
+          expect(bar.left()).toBeNull()
+          bar.back()
+          routerEvents.next(new NavigationSkipped(++step, '/birdle', ''))
+
+          moves('back', '/')
+
+          expect(places.again()).toEqual({ ...PLACE, language: 'en' })
         })
 
         it('is not handed to a list that is drawn later for another reason', () => {
