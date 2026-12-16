@@ -1412,3 +1412,7 @@ card_id	what	address	log_time_utc	bytes	sha256
 575	page	https://commons.wikimedia.org/wiki/File:345_American_Widgeon.jpg	2026-12-09T21:14:16Z	106438	19fd7d5b3ad57a9df42eaf55900eb92d6b8d0d961e9bbf8a924c5d9129e345ca
 575	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/345_American_Widgeon.jpg/1920px-345_American_Widgeon.jpg	2026-12-15T03:15:02Z	274757	ca092867b3cbc0116af3c1ff33ab4d561c35aef22b77b83d078fb3f7a1679b0c
 -	species	https://species.wikimedia.org/wiki/Mareca_americana	2026-12-15T03:34:49Z	97341	b59c7912226d96d9885b67210595c48ee0a284eee522223204cc99c9e3458516
+315	page	https://commons.wikimedia.org/wiki/File:Biziura_lobata_1838.jpg	2026-12-09T15:38:56Z	112594	3ee2a3d335ad2642da0029b51922633dd71286a7c0f8e89ad3d9f17689bb6742
+315	rendition	https://upload.wikimedia.org/wikipedia/commons/3/3b/Biziura_lobata_1838.jpg	2026-12-15T18:45:23Z	1924380	51decbf4409f604fe15e3f5c293c079144f256ddc7f4e11b0756ca77aa554ef2
+645	rendition	https://ia800508.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr06audu&itemPath=%2F14%2Fitems%2Fbirdsofamericafr06audu&server=ia800508.us.archive.org&page=n198_w960.jpg	2026-12-11T23:45:40Z	425156	919a28293027b6843a99c7ce3f76883f12826970dba4a8acaf944888a18a550d
+-	species	https://species.wikimedia.org/wiki/Egretta_caerulea	2026-12-05T00:46:11Z	86934	eaafbdf389bd947ec6b21f8fbe1f8c1e7994ee46d87e30f8fa3c5c7c96f6d73e

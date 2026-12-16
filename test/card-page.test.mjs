@@ -152,7 +152,12 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters this bird {name}. The list of names in its own book\'s account of the bird has {under}: the species word of this card\'s scientific name, under another genus and in another spelling. The list was read in the text of the scan as a machine read it; the printed page itself was not read.',
     'The plate\'s own book says that the plate figures a male and a female. The sheet letters neither word, and nothing that was read says which bird is which.',
     'The sheet shows this card\'s bird under the title {title} and, under a title of its own, {other}, a bird of another kind. That bird was left out of this picture.',
-    'The plate letters this bird {name}, with the title {title}, and the page of this plate files it under this card\'s bird.'],
+    'The plate letters this bird {name}, with the title {title}, and the page of this plate files it under this card\'s bird.',
+    'The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.',
+    'The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.',
+    'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.',
+    'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.',
+    'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
