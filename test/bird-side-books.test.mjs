@@ -29,6 +29,17 @@
 //    sentence on what the page of credits names. A batch brought the first such lines, and the front
 //    README went on listing the sources it had. The reading is tried on each text without the name,
 //    on a sentence that names the data set without its licence, and on pages without such a line.
+// 6. A line of Sources can name, after the book's writer, who signed an account that the page cites
+//    of the book: an account within a work can bear the signature of another hand than the writer's,
+//    and the build then says so in the credit ("(the account signed by …)", or "(with accounts signed
+//    by …, …)" where not every account the page cites is signed by one hand). Those words are the
+//    page's own and not the book's: the book is read by its writer, so two pages can cite one book
+//    with them and without. Each name there is the name the build's people have for somebody whom a
+//    record of a leaf of that book names as the signer of the account on it, and the front README's
+//    item that lists the book names each of them, by that name. The reading is tried on a line with
+//    one signer, on a line with two, on a bracket of other words after the writer, which stays part
+//    of what the line gives for the writer, on a signer that no record names, and on the list
+//    without a signer's name.
 //
 // It reads files of the repository and nothing else: no script is run and no request is made.
 import { test } from 'node:test'
@@ -42,6 +53,11 @@ const GUIDE = 'scripts/bird-side/README.md'
 const README = 'README.md'
 const WORKS = 'scripts/bird-side/build/tools/works.json'
 const MORE = 'scripts/bird-side/build/tools/in/works'
+// The build's volumes with the work each is of, the records of its books' leaves, and its people.
+const VOLUMES = 'scripts/bird-side/build/tools/books.json'
+const MORE_VOLUMES = 'scripts/bird-side/build/tools/in/volumes'
+const LEAVES = 'scripts/bird-side/build/tools/in/scans'
+const PEOPLE = 'scripts/bird-side/build/tools/in/people'
 
 /** The keys of the lines of a page's Sources that are no book's: Wikipedia's, Wikidata's and the open data set's. */
 const NOT_A_BOOK = ['wikipedia', 'wikidata', 'anage']
@@ -55,12 +71,18 @@ const CREDITS_NAMES = 'names the sources of these pages and maps'
 /** A line of Sources with a key, and a book's line: writer, title in italics, town, years. */
 const LINE = /<li><span data-source="([^"]+)">(.*?)<\/span>/gs
 const BOOK = /^([^<]+), <i>([^<]+)<\/i>\. ([^,<]+), (\d{4}(?:–\d{2,4})?)[ .]/
+/**
+ * What a book's line says after the writer where another hand than the writer's signed an account that the
+ * page cites of the book, as the build writes it: the one signer of every such account, or the signers of some.
+ */
+const SIGNED = / \((?:the account signed by|with accounts signed by) ([^()]+)\)$/
 
 /** Where the front README's list begins; it ends with the sentence. */
 const LEAD = 'read in the scans of the [Internet Archive](https://archive.org/): '
 
 /**
- * The books that the Sources of one page's markup name: key, writer, title, town and years.
+ * The books that the Sources of one page's markup name: key, writer, title, town and years, and where
+ * the line names who signed an account, those names (`signed`), which are no part of the writer.
  * A line with a key that is neither a book's line nor one of the others is a fault, by its key.
  */
 function booksOf(part) {
@@ -70,21 +92,29 @@ function booksOf(part) {
   for (const [, key, line] of sources.matchAll(LINE)) {
     if (NOT_A_BOOK.includes(key)) continue
     const book = line.match(BOOK)
-    if (book) books.push({ key, writer: book[1], title: book[2], town: book[3], years: book[4] })
-    else unread.push(key)
+    const signed = book?.[1].match(SIGNED)
+    if (book) {
+      books.push({ key, writer: signed ? book[1].slice(0, signed.index) : book[1], title: book[2], town: book[3], years: book[4],
+        ...(signed && { signed: signed[1].split(', ') }) })
+    } else unread.push(key)
   }
   return { books, unread }
 }
 
-/** Every book the served pages quote, once by its key, with the pages that quote it. */
+/**
+ * Every book the served pages quote, once by its key, with the pages that quote it; and the signers
+ * of accounts that the pages name, by page and book.
+ */
 function quoted() {
   const byKey = new Map()
   const unread = []
+  const signed = []
   const files = readdirSync(PAGES).filter(name => name.endsWith('.json') && name !== 'index.json')
   for (const name of files) {
     const found = booksOf(JSON.parse(readFileSync(`${PAGES}/${name}`, 'utf8')).part)
     unread.push(...found.unread.map(key => `${name}: ${key}`))
-    for (const book of found.books) {
+    for (const { signed: names, ...book } of found.books) {
+      if (names) signed.push({ page: name, key: book.key, names })
       const known = byKey.get(book.key)
       if (!known) byKey.set(book.key, { ...book, pages: [name] })
       else {
@@ -95,7 +125,46 @@ function quoted() {
       }
     }
   }
-  return { books: [...byKey.values()], unread, pages: files.length }
+  return { books: [...byKey.values()], unread, pages: files.length, signed }
+}
+
+/** The key of the work that a volume of the build is of: by the shared list of volumes, or by the record of a volume that was added. */
+function workOf(volume) {
+  const added = `${MORE_VOLUMES}/${volume}.json`
+  const shared = JSON.parse(readFileSync(VOLUMES, 'utf8')).books[volume]
+  return (shared ?? (existsSync(added) ? JSON.parse(readFileSync(added, 'utf8')).book : null))?.work ?? null
+}
+
+/** The name the build's people have for a person, by the person's id: in the shared list, or in a file of the people that were added. */
+function nameOf(id) {
+  const added = `${PEOPLE}/${id}.json`
+  const shared = JSON.parse(readFileSync(`${PEOPLE}.json`, 'utf8')).people[id]
+  return (shared ?? (existsSync(added) ? JSON.parse(readFileSync(added, 'utf8')) : null))?.name ?? null
+}
+
+/** The names of those whom the records of a book's leaves name as the signer of the account on the leaf, by the book's key. */
+function signersOf(key) {
+  const names = new Set()
+  for (const volume of readdirSync(LEAVES).filter(each => workOf(each) === key)) {
+    for (const leaf of readdirSync(`${LEAVES}/${volume}`).filter(name => name.endsWith('.json'))) {
+      const id = JSON.parse(readFileSync(`${LEAVES}/${volume}/${leaf}`, 'utf8')).account_signed_by
+      if (id) names.add(nameOf(id) ?? `somebody the build’s people do not have (“${id}”)`)
+    }
+  }
+  return [...names]
+}
+
+/** What is wrong with the signers of accounts that the pages name: a name that no record of a leaf of the book gives, in sentences. */
+function signerFaults(signed, recorded) {
+  const said = []
+  for (const { page, key, names } of signed) {
+    const known = recorded(key)
+    for (const name of names.filter(each => !known.includes(each))) {
+      said.push(`${page}: ${key} is cited with an account signed by ${name}, and no record of a leaf of that book in ${LEAVES} names that signer ` +
+        `(the records name ${known.length ? known.join(', ') : 'nobody'})`)
+    }
+  }
+  return said
 }
 
 /** Years as a line of Sources and the list write them: one year, or a span of years. */
@@ -217,7 +286,24 @@ function dataSetFaults(pages, { credits, readme, guide }) {
   return said
 }
 
-const { books, unread, pages } = quoted()
+/**
+ * What the front README's list lacks of the signers of accounts that the pages name: the item that lists
+ * the book names each signer, by the name the pages give. (A book that the list lacks is named by `faults`.)
+ */
+function unlistedSigners(signed, books, readme) {
+  const list = listOf(readme)
+  const said = []
+  for (const { page, key, names } of signed) {
+    const book = books.find(each => each.key === key)
+    const item = list.find(each => listsIt(each, book))
+    for (const name of names.filter(each => item && !item.text.includes(each))) {
+      said.push(`${FRONT} lists ${book.writer}, "${book.title}", and does not name ${name} in that item, who signed an account that ${page} quotes of the book`)
+    }
+  }
+  return said
+}
+
+const { books, unread, pages, signed } = quoted()
 const front = readFileSync(FRONT, 'utf8')
 
 test('every line of the pages’ Sources that has a key is one this test can read', () => {
@@ -247,6 +333,53 @@ test('every book a page quotes has its record in the build, and the guide names 
     const short = place.replace('scripts/bird-side/', '')
     assert.ok(guide.includes(`\`${short}\``), `${GUIDE} must name \`${short}\` where it says what gives the ground for a book`)
   }
+})
+
+test('a page that names who signed an account of a book names somebody whom a record of a leaf of that book names as its signer', () => {
+  assert.deepEqual(signerFaults(signed, signersOf), [])
+})
+
+test('the front README names, in the item of the book, who signed an account that a page quotes of it', () => {
+  assert.deepEqual(unlistedSigners(signed, books, front), [])
+})
+
+test('the reading takes the signers of accounts apart from the book’s writer, and finds a signer that no record of a leaf names', () => {
+  const page = lines => `<section id="sources"><ul>${lines.map(line => `<li>${line}</li>`).join('')}</ul></section>`
+  // One signer of every account the page cites, the signers of some, and a bracket of other words, which stays with the writer.
+  const line = (key, writer, rest) => `<span data-source="${key}">${writer}, ${rest} Public domain.</span>`
+  const read = booksOf(page([
+    line('nobody1801', 'Nobody Atall (the account signed by Some Body)', '<i>A Book of No Bird</i>. Nowhere, 1801. Page 4.'),
+    line('nobody1802', 'Nobody Atall (with accounts signed by Some Body, Any Body)', '<i>More Birds of Nowhere</i>. Elsewhere, 1802–03. Pages 4 and 9.'),
+    line('nobody1810', 'Nobody Atall (whose brother drew the plates)', '<i>Birds Again</i>. Elsewhere, 1810. Page 2.'),
+  ]))
+  assert.deepEqual(read.unread, [])
+  assert.deepEqual(read.books, [
+    { key: 'nobody1801', writer: 'Nobody Atall', title: 'A Book of No Bird', town: 'Nowhere', years: '1801', signed: ['Some Body'] },
+    { key: 'nobody1802', writer: 'Nobody Atall', title: 'More Birds of Nowhere', town: 'Elsewhere', years: '1802–03', signed: ['Some Body', 'Any Body'] },
+    { key: 'nobody1810', writer: 'Nobody Atall (whose brother drew the plates)', title: 'Birds Again', town: 'Elsewhere', years: '1810' },
+  ])
+  // A name that the records of the book's leaves give is no fault, and a name that they do not give is one, with the names they give.
+  const made = [{ page: 'made-up.json', key: 'nobody1802', names: ['Some Body', 'Any Body'] }]
+  assert.deepEqual(signerFaults(made, () => ['Any Body', 'Some Body']), [])
+  assert.deepEqual(signerFaults(made, () => ['Some Body']),
+    [`made-up.json: nobody1802 is cited with an account signed by Any Body, and no record of a leaf of that book in ${LEAVES} names that signer ` +
+      '(the records name Some Body)'])
+  assert.deepEqual(signerFaults(made, () => []).map(line => line.slice(line.lastIndexOf('('))), ['(the records name nobody)', '(the records name nobody)'])
+  // The pages as they are, held to records that name no signer, and to a book that is no book of the build: every name a page gives is a fault.
+  const given = signed.reduce((sum, each) => sum + each.names.length, 0)
+  assert.equal(signerFaults(signed, () => []).length, given)
+  assert.equal(signerFaults(signed.map(each => ({ ...each, key: 'nobody1801' })), signersOf).length, given)
+  // The list: an item that names the signer with the book, and the same item without the name.
+  const book = { key: 'nobody1801', writer: 'Nobody Atall', title: 'A Book of No Bird', town: 'Nowhere', years: '1801', pages: ['made-up.json'] }
+  const listed = more => `Words before the list, ${LEAD}Any Body, *Another Book* (Elsewhere, 1790), with an account signed by Some Body; ` +
+    `Nobody Atall, *A Book of No Bird* (Nowhere, 1801)${more}; and Any Body, *A Third Book* (Elsewhere, 1791). Words after it.`
+  const one = [{ page: 'made-up.json', key: 'nobody1801', names: ['Some Body'] }]
+  assert.deepEqual(unlistedSigners(one, [book], listed(', with an account signed by Some Body')), [])
+  assert.deepEqual(unlistedSigners(one, [book], listed('')),
+    [`${FRONT} lists Nobody Atall, "A Book of No Bird", and does not name Some Body in that item, who signed an account that made-up.json quotes of the book`])
+  // The list as it is, without each signer's name that the pages give: every such name is missed.
+  const named = [...new Set(signed.flatMap(each => each.names))]
+  assert.equal(unlistedSigners(signed, books, named.reduce((text, name) => text.replaceAll(name, 'Somebody'), front)).length, given)
 })
 
 test('while a page has a line of the open data set, the page of credits, the front README and the guide name it, with its licence', () => {

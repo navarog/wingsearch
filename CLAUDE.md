@@ -2547,10 +2547,20 @@ a line of a page's Sources that is the open data set's is no book's,
 every such book has its record in the build,
 in `build/tools/works.json` or as a file of `build/tools/in/works/`,
 and the guide of `scripts/bird-side` names both places;
+a line of a page's Sources that names,
+after the book's writer,
+who signed an account that the page cites of the book is the book's line,
+read by its writer,
+each such name is the name the build's people have for somebody whom a record of a leaf of that book names as the signer of the account on it,
+and the list's item of the book names each of them;
 it tries its reading on the list without each of its titles,
 with a book more,
 with the years of two books of one item exchanged,
-on a made-up item of two books and on a line of Sources that it cannot read.
+on a made-up item of two books,
+on a line of Sources that it cannot read,
+on lines that name one signer and two,
+on a bracket of other words after the writer,
+on a signer that no record of a leaf names and on the list without a signer's name.
 It also holds the open data set whose figures some pages give to the texts that go through the pages' sources one by one,
 while a served page has a line of it in its Sources:
 the page of credits and the guide's list of licences name it in a sentence with its licence,
@@ -5148,6 +5158,10 @@ nearly all of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
 With 714 birds it is less than a seventeen-hundredth longer again (15 Dec 2026), all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 721 birds it is about a hundred-and-seventeenth longer again (16 Dec 2026),
+nearly all of that tests of `e2e/bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -5197,8 +5211,9 @@ Run as each part with a stand-in for Python, the file starts the scripts of that
 The script's shares hold every fault of its list once, in the list's order, and the deploy needs the job by its name, so it waits for every part.
 Each part has the job's limit of 60 minutes.
 That limit stands since 15 Dec 2026 and was 40 minutes until then: it is for a stuck or a very slow run, and was set against the slowest run of the workflow read that day, 27 min 50 s with 713 birds.
-That run was of the job as one, and no run of the workflow has timed a part, so the number was left as it is.
+That run was of the job as one, so the number was left as it is.
 On one machine the four parts took 8 min 38 s (`others`) and 9 min 16 s to 9 min 18 s (the shares), side by side on 15 Dec 2026, where the file's four scripts took 32 minutes together.
+On the pull request's run of the change that made the check search a text once, the part `others` took 6 min 21 s and the three shares 1 min 53 s, 1 min 46 s and 1 min 38 s.
 **When a part of the faults takes longer than the build job, add a share**: the number of shares is the matrix's list and nothing else.
 The lines that follow are of the job as one job, as it was before the parts.
 The workflow's own runs have timed the job since: on the two runs of 11 Dec 2026 that were read it took 11 min 50 s and 10 min 21 s with 568 birds, where the build job took 7 min 18 s and 6 min 47 s.
@@ -5225,6 +5240,7 @@ With 713 birds the job took 27 min 50 s on the run of pull request 297 on 15 Dec
 With 713 birds the job took 26 min 58 s on the push of that change to master on 15 Dec 2026.
 With 713 birds the job took 20 min 12 s on the run of the change after that, pull request 298, on 15 Dec 2026.
 With 714 birds one machine took 32 and a half minutes over the file on 15 Dec 2026, and no run of the workflow has timed the job with 714.
+With 721 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026, and no run of the workflow has timed the job with 721.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -8942,7 +8958,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 695 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 702 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -8999,6 +9015,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   **A batch whose pages quote a book that no page quoted before brings that book into the list of the old books in `docs/credits.md`**,
   which is written by hand and which a take-in does not write:
   `test/bird-side-books.test.mjs` fails until the list names the book as the pages' Sources give it.
+  **A page that quotes an account that another hand than the book's writer signed names the signer in its Sources**,
+  after the writer,
+  and the list's item of the book names the signer too,
+  by that name:
+  the same test fails until it does.
 - **Every statement has its record, and that is the rule of the part.**
   `scripts/bird-side/record/facts/<bird>.tsv` has a line for every statement and thing it rests on, and `record/texts/<bird>.tsv` one for every other text that is not a fixed word.
   `scripts/bird-side/check.py` reads what the site serves and fails on a statement without a line,
@@ -9132,8 +9153,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 714 birds it is 31.3 kB,
-  and the first load is under 0.1 kB more than it was at 713 birds (under 0.1 kB gzipped),
+  at 721 birds it is 31.6 kB,
+  and the first load is 0.3 kB more than it was at 714 birds (0.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -9357,7 +9378,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 714 birds of 15 December 2026,
+  For all 721 birds of 16 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -9367,7 +9388,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 714 birds as with 713: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 721 birds as with 714: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -9675,13 +9696,13 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-695 of them are birds that have the part "The bird":
-the page of 693 has the frame in the Range section,
+702 of them are birds that have the part "The bird":
+the page of 700 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 32 have no part, and their page ends with the map alone.
+The other 25 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
 19 of the 20 have the part: 18 show their range map alone, as before, and one shows no map; the page of the other one is what it was.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
@@ -9922,7 +9943,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 714 birds is 11.0 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 721 birds is 11.1 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).

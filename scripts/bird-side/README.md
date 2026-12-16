@@ -205,7 +205,9 @@ reads everything that is about to be committed beside the pinned articles.
   the ground for each, and a page says it in its sources.
   `docs/credits.md`, the page of credits that the front README links to, names every book a page
   quotes, and `test/bird-side-books.test.mjs` holds its list to the pages' own Sources and each book to
-  its record.
+  its record. Where a page's Sources name, after a book's writer, who signed an account that the page
+  quotes of the book, the list's item of the book names the signer too, and the same test holds the name
+  to the records of the book's leaves (`build/tools/in/scans/`) and to the build's people.
 - **AnAge's figures**, on the pages that have a line of that data set: CC BY 3.0, credited on the page
   with the build, the entry and the licence's address. The front README's part on licences, its
   sentence on what the page of credits names, and that page each name the data set, and
