@@ -187,11 +187,15 @@ function drawn(screenshot: Buffer, perPixel = 1) {
 // The lines the test of the edges tries its own rule on: a plate's `faint` with one number changed.
 // An edge may be drawn three and a half pixels short of where it is looked for, or one and a half over,
 // so a change that moves the place by five pixels of the screen or more is refused whatever the plate:
-// `told` is how many columns or rows of the box that is for the plate as it is drawn. For the plates this
-// test opens it is six or seven for the wide ones, four for the tall ones where the card's picture is
-// drawn, and ten where the phone draws a tall plate's larger picture, which a column of the box is half
-// a pixel of. A smaller number can hide inside the two bounds: the three or four rows that the plates
-// with a cut perch or mound type at their bottom do, and no line with one of them changed is tried.
+// `told` is the typed number that moves it that far for the plate as it is drawn. For each one of a typed
+// number the test moves the place by a step, the drawn picture's width over the width of the card's
+// picture. Where the card's picture is drawn, a step is a column or a row of the box as the screen has
+// it. Where the plate's larger picture is drawn, which is the bird's box alone, a step is shorter than
+// that, by the share the box has of the card's picture's width. For the plates this test opens `told`
+// is six or seven for the wide ones, four for the tall ones where the card's picture is drawn, and ten
+// where the phone draws a tall plate's larger picture, where a step is half a pixel. A smaller number
+// can hide inside the two bounds: the three or four rows that the plates with a cut perch or mound
+// type at their bottom do, and no line with one of them changed is tried.
 //   - a side that the plate types nothing for, a hard edge, typed as faint: by `told` columns or rows,
 //     and by each number that the plate types at another side;
 //   - a side that the plate types as faint, by `told` or more: with the number taken away, which is what
@@ -350,7 +354,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         const border = at.inner.left - at.line.left
         // The four edges, as a line of the fixture types them, held against the picture of the frame that
         // was just taken: each edge is looked for where the bird's box ends, and at a side that the line
-        // types as faint so many columns or rows of the box further in.
+        // types as faint so many steps further in (a step is a column or a row of the box where the
+        // card's picture is drawn, and shorter where the larger picture is: see `planted`).
         const perRow = at.picture.width / PICTURE.width
         const edges = (typed: Framed['faint']) => {
           const faint = {

@@ -3624,6 +3624,10 @@ by the pixels such a plate ends where the fade is too faint to tell from the fra
 which the spec says for that plate and that side.
 Three of them say it of the bottom alone, where a perch or a mound was cut, and two of the left or the right, where a scene that stays inside an oval fades all round.
 A line of the spec's fixture may say it of each of the four sides, and the test then looks for that edge so many columns or rows of the plate's box further in.
+Where a screen is given the plate's larger picture,
+which is the bird's box alone,
+the test's step for one of such a number is shorter than a column of the box as that screen has it,
+by the share the box has of the card's picture's width.
 A side it says nothing of is a hard edge: it may end three and a half pixels short of where it is looked for or one and a half over, as before, and one that ends further short is refused.
 The test tries that rule on the picture it has just taken,
 which costs no second page:

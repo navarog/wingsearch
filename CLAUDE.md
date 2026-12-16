@@ -3328,7 +3328,7 @@ by where the picture lies and by the pixels of a screenshot,
 where an edge that this site's edit lets fade to nothing ends where the spec says that it is too faint to see,
 at any of its four sides,
 which five of the nine plates say,
-and where the plate's line with one such number changed is refused,
+and where the plate's line with one such number changed is refused wherever the change moves the edge by five pixels of the screen or more,
 with nothing scrolling sideways;
 that nothing in the page moves when the boxes and the credit arrive after the page is drawn,
 in either order;
