@@ -163,6 +163,14 @@ NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'<\s*(?:i
 OWN_CONTENT = re.compile(r'(?<![A-Za-z])data\s*:', re.I)
 WRITTEN_AS_A_TAG = re.compile(r'''<(?:"[^"]*"|'[^']*'|[^>"'])*(?:["'].*)?''', re.S)
 MACHINE = re.compile(r'/home/(?!someone\b)|/fast/|/Users/|/local/|/tmp/|[A-Z]:\\\\')
+# What the search above found in a text that was taken in, kept for as long as the process runs and never written to a
+# file. test_check.py runs the check once for each fault it plants, in one process, and a fault changes one or two of
+# some ten thousand texts: so a text is searched once a process, and a text with other bytes again. The key is the
+# SHA-256 of the text's bytes and nothing else. A name is no key: pieces.Repo keeps nothing, so the same name has other
+# bytes in the next fault, or when the file on the disk has changed. What is kept is what the search found in those
+# bytes, None or the words a finding prints of it (the path with 30 signs before and after), and nothing of a name: of
+# two names with the same bytes each is named, or let off, by its own name.
+SEARCHED = {}
 
 
 def build():
@@ -391,6 +399,7 @@ class Check:
         HOSTS = set(self.theirs.HOSTS)
         self.said = []                                   # (kind, words)
         self._pieces = None
+        self.sums = {}                                   # name: the SHA-256 of the file as this run read it (files)
 
     def wrong(self, kind, words):
         self.said.append((kind, words))
@@ -399,6 +408,7 @@ class Check:
 
     def files(self):
         repo = self.repo
+        self.sums = {}                                   # made anew: no sum of an earlier run is met in this one
         try:
             manifest = repo.json(pieces.MANIFEST)
         except (FileNotFoundError, ValueError):
@@ -407,7 +417,9 @@ class Check:
         for rel, was in sorted(manifest['files'].items()):
             if not repo.has(rel):
                 self.wrong('files', '%s is missing; scripts/bird-side/take-in.py wrote it' % rel)
-            elif sha256(repo.bytes(rel)) != was:
+                continue
+            self.sums[rel] = sha256(repo.bytes(rel))
+            if self.sums[rel] != was:
                 self.wrong('files', '%s is not the file scripts/bird-side/take-in.py wrote: it is never changed by hand' % rel)
         known = set(manifest['files']) | {pieces.MANIFEST}
         for folder in pieces.OWNED:
@@ -1065,13 +1077,22 @@ class Check:
         if any(not s.startswith(pieces.HOST) for sel, _ in re.findall(r'([^{}@]+)\{([^{}]*)\}', css.split('*/', 1)[-1]) for s in pieces._selectors(sel) if s.strip()):
             self.wrong('markup', 'a rule of the style sheet the site serves reaches outside the part')
         # every list and text that was taken in, the build's working lists among them (the tools' own code names folders
-        # of a machine where it says what it refuses, and is not read for this)
+        # of a machine where it says what it refuses, and is not read for this). A text whose bytes were searched before in
+        # this process, by the sum files() took of them in this run, is not read again (SEARCHED). Any other is read and
+        # searched, and what was found is kept under the sum of the very bytes that were searched, once they were read as
+        # UTF-8: a text that cannot be read stops the run, every time. The two names are let off after that, as before.
         for rel in sorted(manifest['files']):
             if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg', '.sha256')) and repo.has(rel):    # one that is missing is named above
-                m = MACHINE.search(repo.text(rel))
-                if m and rel not in (pieces.BUILD + '/README.md', pieces.BUILD + '/README-SECTIONS.md'):
-                    text = repo.text(rel)
-                    self.wrong('path', '%s holds a path of a machine: “%s”' % (rel, text[max(0, m.start() - 30):m.end() + 30]))
+                sum_ = self.sums.get(rel)
+                if sum_ not in SEARCHED:
+                    data = repo.bytes(rel)
+                    text = data.decode('utf-8')
+                    m = MACHINE.search(text)
+                    sum_ = sha256(data)
+                    SEARCHED[sum_] = text[max(0, m.start() - 30):m.end() + 30] if m else None
+                found = SEARCHED[sum_]
+                if found is not None and rel not in (pieces.BUILD + '/README.md', pieces.BUILD + '/README-SECTIONS.md'):
+                    self.wrong('path', '%s holds a path of a machine: “%s”' % (rel, found))
 
     def run(self, only=None):
         manifest = self.files()
