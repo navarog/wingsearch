@@ -48,6 +48,7 @@ import {
   NOTE_MAKER_LINES_IN_DOUBT,
   NOTE_MAKER_BY_PAGE_LINES_UNREAD,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
+  NOTE_AGES_NOT_TOLD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1720,6 +1721,33 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a sheet whose own legend names an adult bird and a young one (answered on 15 December 2026).
+      describe('a sheet whose legend names an adult bird and a young one', () => {
+        const note: PlateNote = { kind: 'ages-not-told' }
+        const told = 'The sheet shows two birds, by its own legend an adult and a young one. '
+          + 'This card names no age and no sex, and which bird is which was not read for certain.'
+
+        it('says that the sheet shows an adult and a young bird by its legend, and that which is which was not read for certain', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          // It has no place, so nothing of a figure inside the picture and no place of a bird can stand in it.
+          expect(NOTE_AGES_NOT_TOLD.match(/\{\w+\}/g)).toBeNull()
+          // It does not say which bird of the picture is the adult and which the young one.
+          expect(told).not.toMatch(/\b(?:upper|lower|left|right|large|small|front|behind|blue|white)\b/)
+          expect(told).not.toMatch(/\d/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Das Blatt zeigt zwei Vögel; welcher der alte und welcher der junge ist, wurde nicht sicher gelesen.'
+          expect(groundFacts(noted(note), (words: string) => words === NOTE_AGES_NOT_TOLD ? german : words)).toEqual([german])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const sexes: PlateNote = { kind: 'sex-not-told' }
+          expect(groundFacts(noted(sexes, note), english).slice(-1)).toEqual([told])
+          expect(groundFacts(noted(sexes, note), english).length).toBe(2)
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1928,7 +1956,7 @@ describe('historical plates', () => {
           'name-tie-other-file-category',
           'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature',
           'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
-          'part-of-work-not-named']
+          'part-of-work-not-named', 'ages-not-told']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

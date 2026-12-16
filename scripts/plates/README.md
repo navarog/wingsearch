@@ -3052,6 +3052,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-lines-in-doubt` | the print letters who painted or drew it in a line that both readings give, from which the credit names that one; beside it the print letters others, an engraver or a printer, in small lines of which each was read with one letter of its name in doubt, and no page names them | the print's words for who did what in those lines ("sc.", "imp."), as each of two readers gives them, with no letter of a name; and what the plate's own page says of who made the work, with its field | "Beside the line of the one this credit names, the print letters its engraver and printer in small lines that were each read with a letter in doubt. The credit names nobody from those lines." |
 | `maker-by-page-lines-unread` | a file of Wikimedia Commons whose print has two small lines under its picture; no letter of one was read, and of the other only its word for who did what, with letters of its name in doubt; the plate's own page says who drew the plate | what each of two readers read of each of the two lines, the print's word for who did what or nothing, with no name; the words of the plate's own page that name the one the credit names, each with its field; and words of the page that Wikimedia Commons has for that one | "The print has two small lines under its picture, and neither was read for certain; one of them is its engraver's. The credit names the one whom the page of this plate names as having drawn it." |
 | `part-of-work-not-named` | its year is the one its own page gives in its date field; the page names the work and no volume, part or plate number of it, and the print letters none | the words of the page's date field and its words for the work, each as the record quotes it, and what each of two readers found lettered on the scan, in plain words | "The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read." |
+| `ages-not-told` | its sheet shows two birds of one kind, whose legend names an adult and a young one, and which bird of the picture is which was not read for certain | the sheet's legend, as each of two readers read it, alike in its words, and words of the plate's own book or page; nothing of a figure inside the picture | "The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3193,6 +3194,42 @@ is for a picture that shows one of the two, where neither the lettering nor a fe
 which: a record that says what its plate shows (`shows`) has no such note, and the import
 refuses the two together, a reading that lacks either word, one reading, and anything else in
 the note. The credit's sentence has no place. No plate came in with the kind itself.
+
+**`ages-not-told`: the sheet's legend names an adult bird and a young one, and which is which was
+not read for certain** (answered on 15 December 2026). A sheet can show two birds of one kind and
+say in the legend under its picture that one is an adult and the other a young bird, while what
+says which bird of the picture is which, small figures inside the picture, was found by one of
+two readings and not by the other:
+
+```json
+"notes": [{ "kind": "ages-not-told",
+            "readings": ["1. Adult Male. 2. Young.", "1[.] Adult Male, 2. Young[.]"],
+            "quotes": [{ "in": "<a text of the plate's own book>", "words": "<its words on the two birds>" }] }]
+```
+
+`readings` is the legend as each of two readers read it. The two give its words alike, whatever
+marks stand between them and whichever mark one of them doubted (in square brackets), and each
+has a word for an adult bird (adult, ad., old, adulte, vieux, adultus, alt, oud) and a word for a
+young one (the import's other words for an age, and "first year", "second year", "first
+plumage", "first winter"). `quotes` are words of the plate's own book, from a text of its scan,
+or of the plate's own page, each with its field, and of no other page. **The note holds nothing
+of a figure inside the picture and does not say which bird is which.** The import refuses a
+reading with a word for where a bird or a figure stands in the picture (upper, lower, left,
+right, above, below, beside, behind, foreground, background, front, top, bottom, middle, inside,
+near, far, next to: `WHERE_IN_A_PICTURE` in the import): such a word is no word of a legend that
+leaves open which bird is which, and a legend that says where each bird stands says it, so that
+the record then says what the plate shows and has no such note. It refuses a reading that does
+not name two birds, an adult one and a young one, two readings whose words differ, one reading,
+nothing quoted, words of another page, a record that says what its plate shows (`shows`), the
+note beside `age-from-plumage` or `sex-from-plumage`, which say what the picture shows, twice in
+a record, and anything else in the note: a figure, the place of one, or a sentence on which bird
+is the adult. `sex-not-told` is not the kind: it asks for the sheet's word for the male and its
+word for the female, and such a legend can have neither or one. `age-from-plumage` is not the
+kind either: it is for a print that letters no word of an age. The credit's sentence has no
+place: it says that the sheet shows two birds, by its own legend an adult and a young one, that
+the card names no age and no sex, and that which bird is which was not read for certain. The
+sentence is a row of the translators' sheets that no language has translated. No plate came in
+with the kind itself.
 
 **`race-not-told`: the card is a race, and the print letters the species alone.** Answered on
 13 December 2026: the card of a race may show a plate of its species, where the credit says what

@@ -2747,6 +2747,27 @@ and on the made-up plate that stands on its year and its place:
 which passes with the credit told that the ground rests on the year,
 is refused beside a ground that the import refuses in the words the import has for that ground without the note,
 and is refused with a date field that does not hold the year the ground counts.
+It runs the import on the kind for a sheet whose own legend names an adult bird and a young one,
+on the made-up leaf of a book:
+which passes with the kind alone in its credit,
+also where the two readings differ in their marks,
+where the legend names the young bird by its year,
+and with words of the plate's own page or of its book's text under a machine of the Internet Archive,
+and is refused in the kind for a sheet that letters a male and a female and in the kind for a young bird that was told by its plumage,
+with a sentence or a field typed into it that says which bird is which,
+with a figure inside the picture in a field of its own,
+with the place of such a figure in a reading,
+with a legend that says where each bird stands,
+with a legend that names one bird,
+with a second reading that names one bird,
+with a legend of two young birds,
+with two readings whose words differ,
+with one reading,
+with nothing quoted,
+with words of a second book or of the page of another file,
+on a record that says what its plate shows,
+beside the kind for a young bird that was told by its plumage,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -18696,6 +18717,37 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside a note on a year,
   and with a part of the work or a sentence typed into it.
   Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_PART_OF_WORK_NOT_NAMED` and `NOTE_PART_OF_WORK_NOT_NAMED_GROUND` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 15 December 2026 is for a sheet whose own legend names two birds of one kind that differ by age.**
+  `ages-not-told`:
+  the legend under the picture,
+  as two readings give its words alike,
+  names an adult bird and a young one;
+  the card names no age and no sex;
+  and which bird of the picture is which was not read for certain,
+  because the small figures inside the picture that say it were found by one reading and not by the other;
+  the note has the legend as each of the two readers read it and words of the plate's own book or page,
+  and nothing of a figure inside the picture;
+  the credit's sentence says that the sheet shows two birds,
+  by its own legend an adult and a young one,
+  that the card names no age and no sex,
+  and that which bird is which was not read for certain.
+  It does not say which bird of the picture is the adult and which the young one.
+  The kind for a sheet that letters a male and a female (`sex-not-told`) asks for the sheet's word for each sex,
+  and the kind for a young bird that was told by its plumage (`age-from-plumage`) is for a print that letters no word of an age:
+  neither takes such a legend.
+  The import refuses the note where a reading has a word for where a bird or a figure stands in the picture (`WHERE_IN_A_PICTURE`),
+  where a reading does not name two birds,
+  an adult one and a young one,
+  where the words of the two readings differ,
+  with one reading,
+  with nothing quoted,
+  with words of another page than the plate's own or a text of its own book,
+  on a record that says what its plate shows (`shows`),
+  beside `age-from-plumage` or `sex-from-plumage`,
+  and with anything else in it,
+  a figure inside the picture or a sentence on which bird is which among it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_AGES_NOT_TOLD` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

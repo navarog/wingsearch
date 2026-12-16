@@ -182,6 +182,7 @@ export type PlateNote =
   | { kind: 'maker-lines-in-doubt', did: string }
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'part-of-work-not-named', rests?: boolean }
+  | { kind: 'ages-not-told' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -756,6 +757,16 @@ export const NOTE_PART_OF_WORK_NOT_NAMED = phrase('The year in the credit is the
 export const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = phrase('The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.')
 
 /**
+ * A sheet whose own legend names two birds of one kind that differ by age (answered on 15 December
+ * 2026): the legend under the picture, as two readings give its words alike, names an adult bird
+ * and a young one, and which bird of the picture is which was not read for certain. The sentence
+ * says that, and that this card names no age and no sex. It has no place, and it does not say
+ * which bird is the adult and which the young one.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AGES_NOT_TOLD = phrase('The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -858,6 +869,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'maker-lines-in-doubt': return { text: NOTE_MAKER_LINES_IN_DOUBT, place: '{did}', fill: note.did }
     case 'maker-by-page-lines-unread': return { text: NOTE_MAKER_BY_PAGE_LINES_UNREAD, place: '{did}', fill: note.did }
     case 'part-of-work-not-named': return { text: NOTE_PART_OF_WORK_NOT_NAMED }
+    case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
     default: return null
   }
 }

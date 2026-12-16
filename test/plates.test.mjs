@@ -221,10 +221,13 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // given nothing but, where the plate's ground rests on that year, that it does; the note holds the words of the page's
 // date field and its words for the work, as the record quotes them, and what each of two readers found lettered on
 // the scan).
+// And a sheet whose own legend names an adult bird and a young one, where which bird of the picture is which was not
+// read for certain (answered on 15 December 2026: the credit is given nothing; the note holds the legend as each of two
+// readers read it and words of the plate's own book or page, and nothing of a figure inside the picture).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
-    'part-of-work-not-named']
+    'part-of-work-not-named', 'ages-not-told']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4327,6 +4330,10 @@ const MADE_UP_NOTES = {
     'part-of-work-not-named': { kind: 'part-of-work-not-named',
         readings: ['the name of the bird under the picture and a line of who drew it; no number anywhere', 'a name and a maker\'s line under the picture, and no figure'],
         quotes: [{ field: 'date', words: '1862' }, { field: 'title', words: 'A made-up history of shore birds' }] },
+    // A sheet whose own legend names an adult bird and a young one: the legend as each of two readers read it, alike in
+    // its words, and words of the plate's own book.
+    'ages-not-told': { kind: 'ages-not-told', readings: ['1. Adult Male. 2. Young.', '1[.] Adult Male, 2. Young[.]'],
+        quotes: [{ in: MADE_UP_BOOK_TEXT, words: 'The young bird is of a duller brown than the adult, and is more closely streaked beneath.' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4401,6 +4408,8 @@ const MADE_UP_NOTE_RECORD = {
     'dedication-beside-ground': () => {},
     // The record quotes the words of the date field and the page's words for the work as they are.
     'part-of-work-not-named': () => {},
+    // The note holds the legend itself: the record needs nothing beside it.
+    'ages-not-told': () => {},
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4470,6 +4479,7 @@ const NOTE_SENTENCES = {
     'maker-lines-in-doubt': ['NOTE_MAKER_LINES_IN_DOUBT', 'Beside the line of the one this credit names, the print letters its {did} in small lines that were each read with a letter in doubt. The credit names nobody from those lines.'],
     'maker-by-page-lines-unread': ['NOTE_MAKER_BY_PAGE_LINES_UNREAD', 'The print has two small lines under its picture, and neither was read for certain; one of them is its {did}\'s. The credit names the one whom the page of this plate names as having drawn it.'],
     'part-of-work-not-named': ['NOTE_PART_OF_WORK_NOT_NAMED', 'The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.'],
+    'ages-not-told': ['NOTE_AGES_NOT_TOLD', 'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -7312,6 +7322,77 @@ test('a credit says that no maker\'s line was found on the picture and whom its 
                 /"notes" \(picture-of-a-painting\): the words quoted call the file a photograph or name who photographed it \('a faithful photographic reproduction of a two-dimensional work of art'\)/],
             ['a sentence typed into the note of a picture of a painting', withPainting(note => { note.sentence = 'It is a reproduction.' }),
                 /"notes" \(picture-of-a-painting\): the kind and "quotes", and nothing else/],
+        ])
+    })
+})
+
+// A sheet whose own legend names two birds of one kind that differ by age (answered on 15 December 2026). The legend
+// under the picture, as two readings give its words alike, names an adult bird and a young one; the card names no age
+// and no sex; and which bird of the picture is which was not read for certain. The note holds the legend as each of
+// the two readers read it and words of the plate's own book or page, and nothing else: no figure inside the picture,
+// no place of one, and no word on which bird is the adult and which the young one. The base's kind for a sheet that
+// letters a male and a female asks for the sheet's word for each sex, and its kind for a young bird that was told by
+// its plumage is for a print that letters no word of an age: such a legend is held against both first, and neither
+// takes it. Shown on the made-up leaf of a book.
+test('a note says that a sheet shows an adult and a young bird by its own legend, and that which is which was not read for certain', needsPython, async () => {
+    const KIND = 'ages-not-told'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const NOTHING_ELSE = say('the kind, "readings" and "quotes", and nothing else: no figure inside the picture and no place of one is given, and the note does not say which bird of the picture is the adult and which the young one')
+    const legend = '1. Adult Male. 2. Young.'
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the kind alone: the sentence has no place.
+        const taken = await tried(withNote(KIND))
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND], MADE_UP_RECORD), { kind: KIND })
+        // The two readings give the legend's words alike, whatever marks stand between them and whichever mark one of
+        // them doubted; the young bird may be named by its year; the words may be of a field of the plate's own page, or
+        // of the book's text under a machine of the Archive.
+        const item = MADE_UP_RECORD.source.page.split('/').pop()
+        const machine = `https://ia800605.us.archive.org/20/items/${item}/${item}_hocr_searchtext.txt.gz`
+        assert.equal((await tried(withNote(KIND, note => { note.readings = ['1. Male adult Spring Plumage 2, Young second Year.', '1[,] Male adult Spring Plumage 2. Young second Year[.]'] }))).code, 0)
+        assert.equal((await tried(withNote(KIND, note => { note.quotes[0].in = machine }))).code, 0)
+        assert.equal((await tried(withNote(KIND, note => { note.quotes = [{ field: 'description', words: 'Adult and young.' }] }))).code, 0)
+        await refused([
+            // Neither kind of before takes such a legend.
+            ['the legend in the kind for a sheet that letters a male and a female', plate => { plate.notes = [{ kind: 'sex-not-told', readings: [legend, legend] }] },
+                /"notes" \(sex-not-told\): "readings", the sheet's words for the two birds as each of two readers read them: two readings, each with the sheet's word for the male and its word for the female/],
+            ['the legend in the kind for a young bird that was told by its plumage', plate => { plate.read.name = [{ on: 'plate', words: legend }]; plate.notes = [{ kind: 'age-from-plumage', age: 'young', readings: [legend, legend], quotes: [{ field: 'title', words: 'Botaurus lentiginosus' }] }] },
+                /"notes" \(age-from-plumage\): the print's lettering holds 'adult', a word for an age: the print says the bird's age itself/],
+            // And the rule can fail.
+            // The note does not say which bird of the picture is the adult and which the young one.
+            ['a sentence typed into the note that says which bird is which', withNote(KIND, note => { note.sentence = 'The large bird in front is the adult and the small white one the young bird.' }), NOTHING_ELSE],
+            ['which bird is the adult, typed into a field', withNote(KIND, note => { note.adult = 'the large bird' }), NOTHING_ELSE],
+            // Nothing of a figure inside the picture, and no place of one.
+            ['a figure inside the picture, in a field of its own', withNote(KIND, note => { note.figures = ['2'] }), NOTHING_ELSE],
+            ['the place of a figure inside the picture, in a reading', withNote(KIND, note => { note.readings[0] += '; a small 2 beside the far bird' }),
+                say('a reading holds \'beside\', a word for where a bird or a figure stands in the picture: the note has the legend\'s own words and nothing of a figure inside the picture\\. '
+                    + 'A legend that says where each bird stands says which bird is which: then the record says what the plate shows, and the note is left out')],
+            ['a legend that says where each bird stands', withNote(KIND, note => { note.readings = ['Upper figure, adult. Lower figure, young.', 'Upper figure, adult. Lower figure, young.'] }),
+                say('a reading holds \'Upper\', a word for where a bird or a figure stands in the picture')],
+            // Both readings name two birds, an adult one and a young one.
+            ['a legend that names one bird', withNote(KIND, note => { note.readings = ['Adult Male.', 'Adult Male.'] }),
+                say('the reading \'Adult Male\\.\' does not name two birds, an adult one and a young one: the note is for a sheet whose legend, as each of two readers read it, has a word for an adult bird and a word for a young one')],
+            ['a second reading that names one bird', withNote(KIND, note => { note.readings[1] = '1. Adult Male.' }),
+                say('the reading \'1\\. Adult Male\\.\' does not name two birds, an adult one and a young one')],
+            ['a legend of two young birds', withNote(KIND, note => { note.readings = ['1. Young of the first year. 2. Young of the second year.', '1. Young of the first year. 2. Young of the second year.'] }),
+                say('the reading \'1\\. Young of the first year\\. 2\\. Young of the second year\\.\' does not name two birds, an adult one and a young one')],
+            // The two readings give the legend's words alike.
+            ['two readings whose words differ', withNote(KIND, note => { note.readings[1] = '1. Adult Male. 2. Young Female.' }),
+                say('the two readings do not give the legend\'s words alike \\(\'1\\. Adult Male\\. 2\\. Young\\.\' and \'1\\. Adult Male\\. 2\\. Young Female\\.\'\\): the note is for a legend whose words two readers read alike, whatever marks stand between them')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the sheet\'s legend as each of two readers read it: two readings')],
+            // The words quoted are of the plate's own book or page.
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            ['words of a second book', withNote(KIND, note => { note.quotes[0].in = MADE_UP_OTHER_BOOK }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), or of a text of the plate\'s own book \\("in": its address, a file of [\\w.-]+ at the Internet Archive\\), and of no other page: what another page says of the two birds is not what the note rests on')],
+            ['words of the page of another file', withNote(KIND, note => { note.quotes.push({ in: MADE_UP_OTHER_FILE, field: 'Description', words: 'The adult is the large bird in front.' }) }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), or of a text of the plate\'s own book')],
+            // The record does not say what the plate shows, by a field or by its plumage.
+            ['a record that says what the plate shows', withNote(KIND, (note, plate) => { plate.shows = 'female' }),
+                say('the record says what the plate shows \\("shows"\\), and the note says that which of the sheet\'s two birds is which was not read for certain: one or the other')],
+            ['the kind beside the kind for a young bird that was told by its plumage', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['age-from-plumage'])) },
+                say('the record also has the note "age-from-plumage", which says what the picture shows by its plumage: this note says that which bird is which was not read for certain, and stands beside no such note')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
         ])
     })
 })

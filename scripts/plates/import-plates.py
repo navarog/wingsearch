@@ -197,7 +197,12 @@ one kind is for a year from the page, whose part of the work the page does not n
 field, the page names the work and no volume, part or plate number of it, and the print letters
 none, so which part of the work the plate came out in was not read ("part-of-work-not-named":
 the words of the page's date field and its words for the work, as the record quotes them, and
-what each of two readers found lettered on the scan). The
+what each of two readers found lettered on the scan). And one kind is for a sheet whose own
+legend names two birds of one kind that differ by age (answered on 15 December 2026): the
+legend, as two readings give its words alike, names an adult bird and a young one, the card
+names no age and no sex, and which bird of the picture is which was not read for certain
+("ages-not-told": the legend as each of the two readings gives it, and words of the plate's own
+book or page; nothing of a figure inside the picture, and no word on which bird is which). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -2044,7 +2049,24 @@ ROMAN_NUMBER = r'(?=[ivxlcdm])m{0,3}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv
 NAMES_A_PART = re.compile(r'\b(?:vol(?:ume)?s?|tomes?|t|b(?:an)?d|parts?|pt|livr(?:aison)?s?|lief(?:erung)?|heft|plates?|planches?|pl|tab(?:ula)?|taf(?:el)?)\b\.?\s*'
                           rf"(?:\d+|{ROMAN_NUMBER})(?![\w'’])"
                           r'|(?:\b(?:no|nr|num(?:ber|éro)?)\b\.?|\bn°|№)\s*\d+', re.I)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, PART_OF_WORK_NOT_NAMED)
+# A sheet whose own legend names two birds of one kind that differ by age (answered on 15 December 2026). The legend
+# under the picture, as two readings give its words alike, names an adult bird and a young one; the card names no age
+# and no sex; and which bird of the picture is which was not read for certain (small figures inside the picture say
+# it, and one reading found them where the other listed none). The note has the legend as each of the two readers
+# read it ("readings"), and words of the plate's own book or page ("quotes"). It has nothing of a figure inside the
+# picture and no word on where a bird stands, in a reading or in a field of its own, and it does not say which bird
+# is the adult and which the young one: a legend, a book or a page that says so is read for that, and then the
+# record says what the plate shows and the note is left out. The kind for a sheet that letters a male and a female
+# (SEX_NOT_TOLD) asks for the sheet's word for each sex, and the kind for a young bird that was told by its plumage
+# (AGE_FROM_PLUMAGE) is for a print that letters no word of an age: neither is this kind.
+AGES_NOT_TOLD = 'ages-not-told'
+# The words of AGE_WORDS that say an adult bird. Every other word of that list, and every pair of AGE_PHRASES, says
+# a young one.
+ADULT_WORDS = ('adult', 'adults', 'ad', 'old', 'adulte', 'adultes', 'vieux', 'adultus', 'adulta', 'alt', 'altes', 'alter', 'oud', 'alterskleid')
+# A word for where a bird or a figure stands in a picture. A legend has none where it does not say which bird is which.
+WHERE_IN_A_PICTURE = re.compile(r'\b(?:upper|lower|left|right|above|below|beneath|beside|behind|foreground|background|front|top|bottom|middle|'
+                                r'inside|within|near|nearer|far|farther|further|next to)\b', re.I)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD)
 # The kinds of note on a year: a record has the first alone, and the last two stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -4543,6 +4565,70 @@ def part_of_work_problems(record, note, kinds):
     return found
 
 
+def legend_words(reading):
+    """The words and figures of a legend as a reader read it, as two readings are compared: small letters, without the
+    marks over them, the marks between the words aside, and a letter or a mark that the reader doubted (in square
+    brackets) taken as it was read."""
+    return re.findall(r'[^\W_]+', unmarked(plain(reading.replace('[', '').replace(']', ''))))
+
+
+def ages_named(reading):
+    """The words of a reading that say an adult bird, and those that say a young one (ADULT_WORDS, and the rest of
+    AGE_WORDS with the pairs of AGE_PHRASES)."""
+    aged = age_words(reading.replace('[', '').replace(']', ''))
+    return [word for word in aged if word in ADULT_WORDS], [word for word in aged if word not in ADULT_WORDS]
+
+
+def ages_not_told_problems(record, note, kinds):
+    """A note on a sheet whose own legend names two birds of one kind that differ by age (AGES_NOT_TOLD, answered on
+    15 December 2026). "readings" is the sheet's legend as each of two readers read it: the two give its words alike,
+    marks aside, each has a word for an adult bird and a word for a young one, and neither has a word for where a
+    bird or a figure stands in the picture. "quotes" are words of the plate's own book (a text of its scan, "in") or
+    of its own page ("field"), and of no other page. A card is a kind of bird and names no age and no sex. The note
+    holds nothing else: no figure inside the picture, no place of one, and no word on which bird of the picture is
+    the adult and which the young one. So the credit says that the sheet shows two birds, by its own legend an adult
+    and a young one, and that which bird is which was not read for certain."""
+    kind, found = note['kind'], []
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the sheet\'s legend as each of two readers read it: two readings')
+    else:
+        placed = next((found_word.group(0) for reading in readings for found_word in [WHERE_IN_A_PICTURE.search(reading)] if found_word), None)
+        one = next((reading for reading in readings if not all(ages_named(reading))), None)
+        if placed:
+            found.append(f'"notes" ({kind}): a reading holds {placed!r}, a word for where a bird or a figure stands in the picture: the '
+                         f'note has the legend\'s own words and nothing of a figure inside the picture. A legend that says where each '
+                         f'bird stands says which bird is which: then the record says what the plate shows, and the note is left out')
+        elif one is not None:
+            found.append(f'"notes" ({kind}): the reading {one!r} does not name two birds, an adult one and a young one: the note is for '
+                         f'a sheet whose legend, as each of two readers read it, has a word for an adult bird and a word for a young one')
+        elif legend_words(readings[0]) != legend_words(readings[1]):
+            found.append(f'"notes" ({kind}): the two readings do not give the legend\'s words alike ({readings[0]!r} and {readings[1]!r}): '
+                         f'the note is for a legend whose words two readers read alike, whatever marks stand between them')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+        of_the_page = lambda quote: bool(text(quote.get('field'))) and 'in' not in quote
+        of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                          or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+        if not all(of_the_page(quote) or of_the_book(quote) for quote in note_quotes(note)):
+            found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"), or of a text '
+                         f'of the plate\'s own book ("in": its address, a file of {item.group(1) if item else "the book"} at the '
+                         f'{ARCHIVE}), and of no other page: what another page says of the two birds is not what the note rests on')
+    if 'shows' in record:
+        found.append(f'"notes" ({kind}): the record says what the plate shows ("shows"), and the note says that which of the sheet\'s two '
+                     f'birds is which was not read for certain: one or the other')
+    beside = [other for other in (AGE_FROM_PLUMAGE, SEX_FROM_PLUMAGE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says what the picture shows by its plumage: '
+                     f'this note says that which bird is which was not read for certain, and stands beside no such note')
+    if set(note) - {'kind', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else: no figure inside the picture and no place '
+                     f'of one is given, and the note does not say which bird of the picture is the adult and which the young one')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -5051,6 +5137,9 @@ def notes_problems(record):
         elif kind == YEAR_WITH_FILE_TIME:
             # The words of the page's date field, and the row of the file's embedded data whose day and hour they hold.
             found += year_with_file_time_problems(record, note, kinds)
+        elif kind == AGES_NOT_TOLD:
+            # The sheet's legend as each of two readers read it, which names an adult bird and a young one, and words of the plate's own book or page.
+            found += ages_not_told_problems(record, note, kinds)
         elif kind == PART_OF_WORK_NOT_NAMED:
             # The words of the page's date field and its words for the work, and what each of two readers found lettered on the scan.
             found += part_of_work_problems(record, note, kinds)
@@ -5188,7 +5277,8 @@ def notes_credit(record):
     description names gives the licence of the page's box and of the review, and the one the description names.
     Small lines that were each read with a letter in doubt give what their words say their makers did, and so do
     two small lines that were not read for certain where the page names who drew the plate. A year from the page
-    whose part of the work is not named gives nothing but, where the plate's ground rests on that year, that it does."""
+    whose part of the work is not named gives nothing but, where the plate's ground rests on that year, that it does.
+    A sheet whose legend names an adult bird and a young one has nothing to give: its sentence has no place."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
