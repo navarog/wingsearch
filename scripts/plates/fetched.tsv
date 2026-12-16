@@ -1416,3 +1416,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 315	rendition	https://upload.wikimedia.org/wikipedia/commons/3/3b/Biziura_lobata_1838.jpg	2026-12-15T18:45:23Z	1924380	51decbf4409f604fe15e3f5c293c079144f256ddc7f4e11b0756ca77aa554ef2
 645	rendition	https://ia800508.us.archive.org/BookReader/BookReaderImages.php?id=birdsofamericafr06audu&itemPath=%2F14%2Fitems%2Fbirdsofamericafr06audu&server=ia800508.us.archive.org&page=n198_w960.jpg	2026-12-11T23:45:40Z	425156	919a28293027b6843a99c7ce3f76883f12826970dba4a8acaf944888a18a550d
 -	species	https://species.wikimedia.org/wiki/Egretta_caerulea	2026-12-05T00:46:11Z	86934	eaafbdf389bd947ec6b21f8fbe1f8c1e7994ee46d87e30f8fa3c5c7c96f6d73e
+629	page	https://commons.wikimedia.org/wiki/File:Cuvier-58-Hocco_et_Hocco_%C3%A0_pierre.jpg	2026-12-12T01:57:50Z	100547	3c8240bee95345847ada59972a15297ae7f082ce98ed3c7128a0a2aeef1ba6f3
+629	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Cuvier-58-Hocco_et_Hocco_%C3%A0_pierre.jpg/960px-Cuvier-58-Hocco_et_Hocco_%C3%A0_pierre.jpg	2026-12-12T11:30:01Z	180922	aae9420fa2277220966c9a30e15c42047bb35e155f3b83b6806d54a29dbd3bb6
+-	book	https://archive.org/stream/birdsofworldpopu00knowrich/birdsofworldpopu00knowrich_djvu.txt	2026-12-09T16:40:50Z	3116476	c4be841b5f4bbee610c058c6a29c525e4cab44a615db89ff73b2cc2413a77012

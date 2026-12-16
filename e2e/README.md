@@ -2986,7 +2986,7 @@ in a browser profile of its own where every address of another host is answered 
 nothing leaves the site before the link is pressed,
 each press opens the licence's address in a new tab that cannot reach the page it came from,
 and no request reaches Creative Commons.
-Two plates of the pack are under a ShareAlike licence and one of them rests on its licence alone,
+Four plates of the pack are under a ShareAlike licence and one of them rests on its licence alone,
 and the tests of those credits serve made-up ones all the same,
 so that they hold whatever the pack has ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on each record).
 One serves a museum's scan that rests on its licence alone:
