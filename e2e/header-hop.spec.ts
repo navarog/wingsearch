@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { Locator, Page } from '@playwright/test'
 import { DOORS_FROM, THIN_FROM } from '../src/app/band/head-widths'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { CONTROL_NAMES, counted, leave } from './count-stand-in'
 import { test, expect, expectPath, searchBox, tiles, filtersButton } from './fixtures'
 
@@ -18,6 +19,12 @@ import { test, expect, expectPath, searchBox, tiles, filtersButton } from './fix
 // of it is; two other languages; the widths between 1024 and 1240px; the row's button "Filters";
 // and a window that changes its width.
 //
+// The thin head has the bird and the doors only while the doors are two, which they are while the
+// site has no rules question page (src/app/store/rules-page.ts). With that page they are three:
+// the thin head then holds the name alone, and the bird and the doors stay the band's, as in a
+// window narrower than 1240px. The tests of the bird and the doors in the row run without the
+// page, and the last test here holds the head with it.
+//
 // No wait here is a wait for a time. A change of form is waited for by what a visitor then meets
 // (the link with the site's name in the search row, or in the band) and by the page's own list of
 // animations coming to be empty; where the hop itself is looked at, the page's clock for
@@ -30,6 +37,10 @@ const LOGO = /BAND_LOGO = '([^']+)'/.exec(readFileSync('src/app/band/band.compon
 const PAST = 17
 const BETWEEN = [12, 9, 15, 10, 16]
 const ABOVE = 8
+
+/** How many doors the band has: "Cards", Birdle's, and the rules question page's while the site has that page. */
+const DOORS = RULES_PAGE ? 3 : 2
+const NAME_ALONE = 'the site has the rules question page: the thin head holds the name alone, which the last test of this file holds'
 
 type Box = { x: number, y: number, width: number, height: number }
 
@@ -144,6 +155,7 @@ async function paceOf(page: Page) {
 
 test('scrolled several screens, the search row is the whole head: the site\'s name, the search field, the bird and the doors "Cards" and "Birdle", none over another and none cut', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has a thin form from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await open(page)
   for (const depth of [800, 1600, 2400]) await scrollTo(page, depth)
   await standsThin(page)
@@ -217,7 +229,9 @@ test('back at the page\'s top the tall form stands as before any scroll: the ban
   for (const [what, part] of Object.entries(parts)) await expect(part, `${what} is shown`).toBeVisible()
   await expect(nameIn(band(page))).toHaveAccessibleName(HOME_NAME)
   await expect(parts.line).toHaveText('Unofficial fan site')
-  await expect(doorsIn(band(page)).getByRole('link')).toHaveText(['Cards', /^Birdle\s*Guess today's bird/])
+  await expect(doorsIn(band(page)).getByRole('link')).toHaveCount(DOORS)
+  await expect(doorsIn(band(page)).getByRole('link').first()).toHaveText('Cards')
+  await expect(doorsIn(band(page)).getByRole('link').last()).toHaveText(/^Birdle\s*Guess today's bird/)
   // Nothing of the small form is shown, said or given a key.
   await expect(row(page).getByRole('link')).toHaveCount(0)
   await expect(row(page).getByRole('navigation')).toHaveCount(0)
@@ -328,6 +342,7 @@ test('the head goes thin past the lower of its two lines, stays thin and starts 
 
 test('while the form changes only transform and opacity move; the doors are not shown at the middle of the bird\'s way; at its end the bird stands at its place and nothing runs', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await open(page)
   const perch = await box(birdIn(band(page)))
   const pace = await paceOf(page)
@@ -381,6 +396,7 @@ test('while the form changes only transform and opacity move; the doors are not 
 
 test('for a visitor who asked for less motion each form stands at once, and the page lists no animation at the change or after it', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await open(page)
   await watchTheHead(page)
@@ -411,6 +427,7 @@ test('for a visitor who asked for less motion each form stands at once, and the 
 
 test('a scroll back while the bird is on its way ends in the tall form with the bird on its perch, and the bird never jumps', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await open(page)
   const perch = await box(birdIn(band(page)))
   const pace = await paceOf(page)
@@ -465,6 +482,7 @@ test('a scroll back while the bird is on its way ends in the tall form with the 
 
 test('Tab goes through the thin head in the order of the screen, each stop with its ring, and nothing that is not shown takes it', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   const ring = await (async () => {
     await open(page)
     return page.evaluate(() => {
@@ -543,6 +561,7 @@ test('Tab goes through the thin head in the order of the screen, each stop with 
 
 test('a caret in the search field keeps its text and its selection through a change of form, and a link that has the keyboard hands it to its twin without a scroll', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await open(page)
   const field = searchBox(page)
   await field.fill('heron')
@@ -585,6 +604,7 @@ test('a caret in the search field keeps its text and its selection through a cha
 
 test('the thin head\'s name and "Cards" bring the page to its top and keep the search and the filters, with nothing added to the history, and "Birdle" opens the puzzle', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   const view = '?habitat=wetland&nest=platform'
   await open(page, `./${view}`)
   const address = () => page.url().replace(/^.*\/wingsearch\//, '')
@@ -622,6 +642,7 @@ test('the thin head\'s name and "Cards" bring the page to its top and keep the s
 
 test('the count is told nothing for a scroll through both forms, and the band\'s names for a press on the thin head\'s name, "Cards" and "Birdle", each once', async ({ browser, baseURL, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   const told = await counted(browser, baseURL)
   const { page } = told
   const soon = { timeout: 15_000, intervals: [200] }
@@ -670,6 +691,7 @@ test('the count is told nothing for a scroll through both forms, and the band\'s
 
 test('in each form a screen reader\'s tree holds one link with the site\'s name and one navigation "Parts of the site", and never the bird', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await open(page)
   const tree = () => page.locator('body').ariaSnapshot()
   const count = (within: string, what: string) => within.split(what).length - 1
@@ -728,7 +750,7 @@ test('in a window narrower than 1024px the search row holds the field alone at e
     expect(await held(), `the search row with the page at ${depth}px`).toEqual(none)
     // The band is as it is at the top: its bird and its doors are shown and can be pressed, and it has left with the page.
     await expect(birdIn(band(page))).toBeVisible()
-    await expect(doorsIn(band(page)).getByRole('link')).toHaveCount(2)
+    await expect(doorsIn(band(page)).getByRole('link')).toHaveCount(DOORS)
     expect(await band(page).locator('header.band').evaluate(head => Math.round(head.getBoundingClientRect().top + scrollY)), 'the band is the page\'s first thing').toBe(0)
   }
   expect(await page.evaluate(() => (window as unknown as { started: string[] }).started), 'animations of the head that started').toEqual([])
@@ -737,7 +759,7 @@ test('in a window narrower than 1024px the search row holds the field alone at e
   await scrollTo(page, 900)
   await page.keyboard.press('Tab')
   await expect(doorsIn(band(page)).getByRole('link', { name: 'Cards', exact: true })).toBeFocused()
-  await page.keyboard.press('Tab')
+  for (let door = 1; door < DOORS; door++) await page.keyboard.press('Tab')
   await page.keyboard.press('Tab')
   await expect(searchBox(page)).toBeFocused()
 })
@@ -747,6 +769,7 @@ test('in a window narrower than 1024px the search row holds the field alone at e
 for (const [code, language] of [['de', 'German'], ['ja', 'Japanese']] as const) {
   test(`in ${language} the thin head's doors hold their words whole, inside the search row`, async ({ page, context, baseURL, isMobile }) => {
     test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+    test.skip(RULES_PAGE, NAME_ALONE)
     await context.addCookies([{ name: 'language', value: code, url: baseURL }])
     await open(page)
     await expect(page.locator('html')).toHaveAttribute('lang', code)
@@ -781,7 +804,7 @@ for (const [code, language] of [['de', 'German'], ['ja', 'Japanese']] as const) 
 // ---- 15. The narrow desktop ----
 
 for (const [width, height] of [[THIN_FROM, 768], [DOORS_FROM - 1, 800], [DOORS_FROM, 800]] as const) {
-  const withDoors = width >= DOORS_FROM
+  const withDoors = width >= DOORS_FROM && !RULES_PAGE
   test(`at ${width}px of window the thin head holds the name and the field${withDoors ? ', the bird and the doors' : ', and the bird and the doors stay the band\'s'}, with nothing over the field`, async ({ page, isMobile }) => {
     test.skip(isMobile, 'a window this wide is tried in the desktop project')
     await page.setViewportSize({ width, height })
@@ -794,7 +817,7 @@ for (const [width, height] of [[THIN_FROM, 768], [DOORS_FROM - 1, 800], [DOORS_F
       await expect(band(page).locator('nav'), 'the band\'s doors').toBeHidden()
     } else {
       await expect(birdIn(band(page)), 'the band\'s bird').toBeVisible()
-      await expect(doorsIn(band(page)).getByRole('link')).toHaveText(['Cards', /^Birdle/])
+      await expect(doorsIn(band(page)).getByRole('link')).toHaveCount(DOORS)
       const door = doorsIn(band(page)).getByRole('link', { name: 'Cards', exact: true })
       const middle = await box(door)
       expect(await page.evaluate(([x, y]) => document.elementFromPoint(x, y)?.textContent.trim(), [middle.x + middle.width / 2, middle.y + middle.height / 2]), 'what a press at the middle of the band\'s "Cards" meets').toBe('Cards')
@@ -850,7 +873,7 @@ test('Birdle\'s page has no thin head: its band is tall at every depth and leave
     await rests(page)
     await expect(band(page).locator('.wordmark')).toBeVisible()
     await expect(birdIn(band(page))).toBeVisible()
-    await expect(doorsIn(band(page)).getByRole('link')).toHaveText(['Cards', /^Birdle/])
+    await expect(doorsIn(band(page)).getByRole('link')).toHaveCount(DOORS)
     await expect(band(page).locator('nav.doors')).toHaveCSS('opacity', '1')
     expect(await band(page).locator('header.band').evaluate(head => Math.round(head.getBoundingClientRect().top + scrollY)), 'the band is the page\'s first thing').toBe(0)
     await expect(page.locator('.bird')).toHaveCount(1)
@@ -888,6 +911,7 @@ test('with the filters hidden and the page scrolled the button "Filters" stands 
 
 test('a window made narrower than 1024px while the head is thin shows the row with the field alone, and made wider again the thin form at once, with no hop', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
   await open(page)
   await scrollTo(page, 800)
   await scrollTo(page, 1200)
@@ -912,4 +936,34 @@ test('a window made narrower than 1024px while the head is thin shows the row wi
   const seen = await headSeen(page)
   expect(seen.started, 'animations of the head that the changes of width started').toEqual([])
   expect(seen.forms.map(form => form.split(',')[0]), 'the forms the band said: tall in the narrow window, and thin again with no way between').toEqual(['tall', 'thin'])
+})
+
+// ---- With the rules question page ----
+
+test('with the rules question page the doors are three: the thin head holds the name alone, and the bird and the doors stay the band\'s', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts): the thin head has the bird and the doors, which the tests above hold')
+  await open(page)
+  await scrollTo(page, 40)
+  await standsThin(page)
+  // A little way down the band is still in the window: its name is the row's now, and its bird and its three doors are its own.
+  await expect(nameIn(band(page))).toBeHidden()
+  await expect(birdIn(band(page))).toBeVisible()
+  await expect(doorsIn(band(page)).getByRole('link')).toHaveCount(3)
+  expect(await band(page).locator('[inert]').count(), 'parts of the band that take no key').toBe(1)
+  await expect(row(page).getByRole('navigation')).toHaveCount(0)
+  await expect(row(page).locator('.bird')).toHaveCount(0)
+  // One door to the rules question page, which opens that page: a second one would open it twice.
+  await expect(page.locator('app-ruling-finder-link')).toHaveCount(1)
+  await expect(page.locator('app-daily-link')).toHaveCount(1)
+
+  await scrollTo(page, 600)
+  await standsThin(page)
+  const whole = await box(row(page))
+  const name = await box(nameIn(row(page)).locator('.wordmark'))
+  expect(inside(name, whole) && apart(name, await box(pill(page))), 'the name is inside the row and clear of the field').toBe(true)
+  await expect(doorsIn(page.locator('body')), 'one navigation in the page').toHaveCount(1)
+  await nameIn(row(page)).click()
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(0)
+  await standsTall(page)
 })

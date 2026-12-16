@@ -14,6 +14,9 @@ import { TranslatePipe } from '../translate.pipe'
 import { ViewAddressService } from '../view-address.service'
 import { WORDS } from '../words.directive'
 import { BAND_LOGO, BandComponent, SITE_NAME } from './band.component'
+import { HeadForm } from './head-form'
+import { headStandIns } from './head-form.fake'
+import { DOORS_FROM, THIN_FROM } from './head-widths'
 
 // The band at the head of the page, the list's and Birdle's alike: the site's name with what the
 // site is, which together are one link to the list, the logo's bird, and the doors to the parts of
@@ -314,6 +317,127 @@ describe('BandComponent', () => {
 
   // On the list the router is at the list's address already, whatever is searched for, so a press
   // on either link moves nothing in the address: it brings the page to its top.
+  // The band is the tall form of the head of the list's page (head-form.ts). In a window from
+  // 1024px wide it draws the two lines the head's form goes by, and while the head is thin it
+  // shows, says and gives a key to what the form leaves it: not its name, and not its bird and its
+  // doors where the thin head has them. The window's width and the lines' watcher are the spec's.
+  describe('the head\'s two forms', () => {
+    let stand: ReturnType<typeof headStandIns>
+    const head = () => TestBed.inject(HeadForm)
+    const header = () => one('header.band')
+    const lines = () => Array.from(band.querySelectorAll<HTMLElement>('.head-line'))
+    const hidden = (selector: string) => getComputedStyle(one(selector)).visibility === 'hidden'
+    /** The band above the list or above Birdle, in a window of a width. */
+    function drawn(width: number, puzzle = false) {
+      stand = headStandIns(width)
+      draw('/', ShellWithPuzzleComponent)
+      if (puzzle) {
+        (fixture.componentInstance as ShellWithPuzzleComponent).puzzle.set(true)
+        fixture.detectChanges()
+      }
+    }
+    /**
+     * The page is scrolled past both lines, or back above both, and what the band's stylesheet
+     * moves for the change has come to its end. The first word of the watcher is where the page
+     * stands as it opens.
+     */
+    const scrolled = async (down: boolean) => {
+      const [lower, upper] = lines()
+      stand.watcher().sees([lower, down], [upper, down])
+      band.getAnimations({ subtree: true }).forEach(moving => moving.finish())
+      await new Promise<void>(done => setTimeout(done))
+    }
+
+    afterEach(() => {
+      fixture.destroy()
+      stand.restore()
+    })
+
+    it('draws the two lines, before everything the band holds, and has them watched, above the list in a window from 1024px', () => {
+      drawn(THIN_FROM)
+      expect(lines().map(line => line.className)).toEqual(['head-line goes-thin', 'head-line goes-tall'])
+      expect(Array.from(header().children, part => part.className.split(' ')[0])).toEqual(['head-line', 'head-line', 'band-in'])
+      expect(stand.watcher().watched).toEqual(lines())
+      expect(header().getAttribute('data-head')).toBe('tall')
+      // Nothing is drawn of a line: it has no height.
+      expect(lines().map(line => getComputedStyle(line).height)).toEqual(['0px', '0px'])
+    })
+
+    it('draws no line and watches nothing in a narrower window, and follows a window that changes its width', () => {
+      drawn(THIN_FROM - 1)
+      expect(lines()).toEqual([])
+      expect(stand.watchers().filter(watcher => watcher.watched.length)).toEqual([])
+      stand.becomes(THIN_FROM)
+      fixture.detectChanges()
+      expect(lines().length).toBe(2)
+      expect(stand.watcher().watched).toEqual(lines())
+      stand.becomes(THIN_FROM - 1)
+      fixture.detectChanges()
+      expect(lines()).toEqual([])
+      expect(stand.watchers().filter(watcher => watcher.watched.length)).toEqual([])
+    })
+
+    it('draws no line above Birdle, whose page has no thin head, and is tall there whatever the head was above the list', async () => {
+      drawn(DOORS_FROM)
+      await scrolled(false)
+      await scrolled(true)
+      expect(header().getAttribute('data-head')).toBe('thin')
+      ;(fixture.componentInstance as ShellWithPuzzleComponent).puzzle.set(true)
+      fixture.detectChanges()
+      expect(lines()).toEqual([])
+      expect(header().getAttribute('data-head')).toBe('tall')
+      expect(band.querySelectorAll('[inert]').length).toBe(0)
+      expect([hidden('a.home'), hidden('.logobird'), hidden('nav.doors')]).toEqual([false, false, false])
+      expect(head().phase()).toBe('tall')
+      expect(stand.watchers().filter(watcher => watcher.watched.length)).toEqual([])
+    })
+
+    it('does not show its name while the head is thin, nor say it or give it a key, and keeps its bird and its doors where the thin head has none', async () => {
+      drawn(THIN_FROM)
+      await scrolled(false)
+      expect([home().hasAttribute('inert'), hidden('a.home')]).toEqual([false, false])
+      await scrolled(true)
+      expect(header().getAttribute('data-head')).toBe('thin')
+      expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([true, true, true])
+      // The bird and the doors are the band's own in this window: shown, said and given a key as at the top.
+      expect(header().classList).not.toContain('flies')
+      expect([one('.mid').hasAttribute('inert'), hidden('.logobird'), hidden('nav.doors'), getComputedStyle(one('nav.doors')).opacity]).toEqual([false, false, false, '1'])
+      await scrolled(false)
+      expect(header().getAttribute('data-head')).toBe('tall')
+      expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([false, false, false])
+    })
+
+    it('does not show, say or give a key to its bird and its doors either, while the head is thin and the thin head has them', async () => {
+      drawn(DOORS_FROM)
+      // The thin head has its doors in the search row.
+      head().join('doors', { root: document.createElement('div'), draw: () => {} })
+      fixture.detectChanges()
+      await scrolled(false)
+      expect(header().classList).toContain('flies')
+      expect([one('.mid').hasAttribute('inert'), hidden('.logobird'), hidden('nav.doors')]).toEqual([false, false, false])
+      await scrolled(true)
+      expect([home().hasAttribute('inert'), one('.mid').hasAttribute('inert')]).toEqual([true, true])
+      expect([hidden('a.home'), hidden('.logobird'), hidden('nav.doors'), hidden('nav.doors > a.door')]).toEqual([true, true, true, true])
+      await scrolled(false)
+      expect(band.querySelectorAll('[inert]').length).toBe(0)
+      expect([hidden('a.home'), hidden('.logobird'), hidden('nav.doors')]).toEqual([false, false, false])
+    })
+
+    it('draws the form in the same call that changes it, and lets go of the watcher when it leaves the page', async () => {
+      drawn(THIN_FROM)
+      await scrolled(false)
+      const watcher = stand.watcher()
+      const [lower, upper] = lines()
+      watcher.sees([lower, true], [upper, true])
+      // On its way, or there already where the stylesheet has nothing to move in this window.
+      expect(['thinning', 'thin']).toContain(header().getAttribute('data-head'))
+      expect(home().hasAttribute('inert')).toBe(true)
+      fixture.destroy()
+      expect(watcher.watched).toEqual([])
+      expect(head().phase()).toBe('tall')
+    })
+  })
+
   describe('a press on a link to the list', () => {
     beforeEach(() => draw())
 
