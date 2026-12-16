@@ -1,0 +1,802 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Rockhoppers are named for the way they get about: they try to jump over a boulder or across a crack that lies in their way.",
+   "key_sha256": "cacf13515e62356083116995b378da55962f2a90feeae010c4cfaf69ecb231fd",
+   "note": "The grounds say 'Their common name […]'. 'In their way' plainly restates the grounds' 'obstacles'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Many other penguins slide on their bellies to get round an obstacle, or climb awkwardly with their flipper-like wings to help them.",
+   "key_sha256": "4a51d2566accdd25603f9a0a2ddded5d011e3f1d5f45536b3cdfe0e3db0b264f",
+   "note": "The grounds say 'many other penguins […]'. The line keeps the hedge 'many'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Hopping is not this bird’s habit alone: the other crested penguins of its genus, Eudyptes, hop around rocks too.",
+   "key_sha256": "f837642d9c57874932aa5a1c3fe612c9286e0ac97f7d30003e7eab5f600361d8",
+   "note": "The grounds say 'by no means […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Yet this is the species in which the hopping was first noted. Rockhopper penguins live in places that explorers and whalers have visited since early modern times, while the other penguins of the genus live on remote islands of the New Zealand region.",
+   "key_sha256": "b5da95b746350115a9f011e1e68f8ed7f40e7c37ff6afa978d23266a6ebe7a67",
+   "note": "The grounds say 'it is this […]'. They add that rockhoppers are 'found in […]', while congeners 'occur on […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "len",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "How long: 45–58 cm",
+   "key_sha256": "5beee882ca04a47393e03b5d2ded2c93293e5ac6a016edc9777604beb9fd70bd",
+   "note": "The grounds say 'It reaches a […]'. The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "How heavy: usually 2–3.4 kg",
+   "key_sha256": "1d335186ddc0d49c220b52ac601178f3b99d8899a501b9af8dd9691645a301b3",
+   "note": "The grounds say 'typically weighs 2 […]'. 'Usually' keeps the hedge of 'typically'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "weight-big",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Very large ones on record: 4.5 kg",
+   "key_sha256": "a74233dafbec84804f0aa9524572d6462ab517fcb61b9fa0996086d2e4ba67cf",
+   "note": "The grounds say 'there are records […]'. The figure and the 'on record' framing match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "look1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "It is smaller than any other black-and-white penguin with a yellow crest in the genus Eudyptes.",
+   "key_sha256": "2fb511c715e0619574d31d806000f8528749040e29a677f6e16b4541f9c71bd8",
+   "note": "The grounds say 'the smallest of […]'. 'Smaller than any other' restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "look2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Behind the red eye, long yellowish plumes stick out sideways: they are the ends of its straight, bright yellow eyebrows. Its upper parts are slate-grey.",
+   "key_sha256": "2a6fef41b780a626b9b3bcb37c5d57724920e1875bd494fe6ba51701e9f6f75e",
+   "note": "The grounds say 'slate-grey upper […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "It is a bird of subantarctic waters.",
+   "key_sha256": "923a4418285a7ac09ea76b4931cc3827604d3be6e35cd1897f625b87ff8d96a0",
+   "note": "The grounds say 'It occurs in […]'. The line only leaves out the places named.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Out of the breeding season, these penguins roam the waters off their colonies and can be found there.",
+   "key_sha256": "4f4d66969c0ed9b3e2f3d11a597e24cc5b7f12d6ac2f11a80e54e97792a5fa70",
+   "note": "Grounds: 'Outside the breeding […].' The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "food1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Crustaceans are its main food. It also takes squid, octopus and cuttlefish, lantern fish, krill, mollusks and plankton.",
+   "key_sha256": "925c39060a965d7aefe4a9bb5c999f48c9ffaa4067e6baf9d14f51e147ca3b7f",
+   "note": "Grounds: 'feed on krill […].' The line keeps 'mainly' as 'main food' and lists the same prey.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "food2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "For their young, females typically bring back mostly crustaceans, and now and then some fish.",
+   "key_sha256": "c77160de6d321eeba90cbb814fd86742c6f76e99fd24d008f90584b542626b92",
+   "note": "Grounds: 'Typically, females will […].' 'Typically', 'mostly' and 'now and then' keep the source's hedges.",
+   "rests_on": [
+    "wp:Benthic_and_pelagic_dives/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "When food is scarce, females can go without eating for a very long time; sometimes they look for food only for the chick’s sake.",
+   "key_sha256": "cc188c42e74282195b52b3ae6d18bf3e7afc92689bf4bc3874bd646c67e771e0",
+   "note": "Grounds: 'If food is […].' The line keeps 'can' and 'sometimes'.",
+   "rests_on": [
+    "wp:Benthic_and_pelagic_dives/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "c344756633801d09ef95cd4c515870e2f10fbf884662843cf6ae90c1bb5e6629",
+   "note": "Grounds: 'Two eggs are laid.' The figure of 2 eggs per clutch matches.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Days on the eggs: 35 days",
+   "key_sha256": "cd7cb4fe289cac24cde72a9fd01e964a19b1e1ebcd54edd4db76f9fa3e28421d",
+   "note": "Grounds: 'Incubation lasts 35 days.' The figure and its name match.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "brood",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Brooding the chicks: 26 days",
+   "key_sha256": "6ce8099541df3c47dbb9073f2564d64c08110f70d14242ab344b87bb407236be",
+   "note": "Grounds: 'their chicks are […].' The figure and its name match.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Of the two eggs, usually only one is sat on.",
+   "key_sha256": "1155ca47214351f005a7bb153db1080d904d46e2d83375ab37736667f5b92c48",
+   "note": "Grounds: 'Two eggs are […].' The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The season for breeding starts in September; in November it ends.",
+   "key_sha256": "ff7007a928b713cfc21fef6c594a3046b451edf242cb9973a5ff16d49cb13cc2",
+   "note": "Grounds: 'Their breeding season […].' The months match.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "They nest in colonies, which lie from sea level to the tops of cliffs, and sometimes inland.",
+   "key_sha256": "a446b16c115c92eea84f46391d9d053e466249f79ca2b7ac1a469a5104724ddd",
+   "note": "Grounds: 'Their breeding colonies […].' The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "While they are brooding, females keep to a much more fixed timetable for finding food: they set out and come back to the colony at about the same time every day.",
+   "key_sha256": "d3de5b7772a304c09c10e8e6d2c755b006cc01176be5e29ac5512872b1a06557",
+   "note": "The ground says \"much more fixed […]\" and \"leaving and returning […]\". The line gives both faithfully, with \"about\" for \"roughly\".",
+   "rests_on": [
+    "wp:Dive_limitations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Rockhoppers typically go out to find food in groups, and in groups they come back to their colonies.",
+   "key_sha256": "63911b7d9c187d9d245dce74555c487bca888a82e404833ddb6a8365e7d9f5c6",
+   "note": "The ground says \"typically leave and […]\" on foraging trips. The line keeps \"typically\" and covers both leaving and returning.",
+   "rests_on": [
+    "wp:Variation_in_foraging_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Females typically look for food by day, on trips of 11–12 hours with many dives in them; now and then they go at night.",
+   "key_sha256": "8f712bf777eddd849b34fb9014728a23e0b0e2ebac23a922cb27ccaaf25972f5",
+   "note": "The ground says \"typically forage during […]\" and \"occasionally forage at night\". The line keeps both the hedge and the figure.",
+   "rests_on": [
+    "wp:Variation_in_foraging_behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "far",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Distance from the colony, one study: up to 157 km",
+   "key_sha256": "cf7f0c9deb783aaf73612b96b6418a5e13154229f70342482620aa024fb26b42",
+   "note": "The ground says \"One study showed … up to 157 km … away from their […]\". The number, unit, \"up to\" and \"one study\" all match.",
+   "rests_on": [
+    "wp:Variation_in_foraging_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "deep",
+   "kind": "fig",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Depth of a benthic dive: up to 100 m",
+   "key_sha256": "3dc870567371843fae9b91c9f7e6b0ec9c1dee2fa8df18147b056dafefe32750",
+   "note": "The ground says benthic dives go \"up to 100 m\" deep. The name and figure match.",
+   "rests_on": [
+    "wp:Benthic_and_pelagic_dives/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Rockhopper penguins use two kinds of dive when they look for food: pelagic dives and benthic dives.",
+   "key_sha256": "846071be61acb7feec0146af6998013c9ca70345d4eb2fcad36d69cfb5033069",
+   "note": "The ground says \"employ two different […]\". The line matches.",
+   "rests_on": [
+    "wp:Benthic_and_pelagic_dives/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The pelagic kind is typically short and fairly shallow, and is used very often. The benthic kind goes much deeper, near the seafloor, and typically lasts longer.",
+   "key_sha256": "9c3315d3839781f2ac54ac33d5dd21712fa0f45c4e5525e1d238169c2ab2f031",
+   "note": "The grounds say pelagic dives are […]\" and benthic dives are […] … near the seafloor … typically last longer\". The line keeps the hedges and leaves out the bottom time, which is allowed.",
+   "rests_on": [
+    "wp:Benthic_and_pelagic_dives/p1/s2",
+    "wp:Benthic_and_pelagic_dives/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "For an aerobic dive, about 110 seconds is the longest that rockhoppers can manage; but a dive can take 180–190 seconds or more.",
+   "key_sha256": "537036f399634ca73f51269bb5a4ac68386cb99bca1ceb39388fafac40e3696c",
+   "note": "The ground says \"The longest aerobic dive … is about 110 […]\" and \"dives can last […]\". \"Or more\" renders \"upwards of\", and \"about\" is kept.",
+   "rests_on": [
+    "wp:Dive_limitations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "By night the dives are typically far less deep than by day.",
+   "key_sha256": "9aaa1b836e065101fd4cdef419ece4dea0103c9cdfcb7ced04e15728d2832fb1",
+   "note": "The ground says \"Night dives are […]\". \"Far less deep\" is a plainer wording of \"much shallower\", and \"typically\" is kept.",
+   "rests_on": [
+    "wp:Variation_in_foraging_behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "which",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The Falkland Islands are filled whole, as a breeding place: a sentence says the bird breeds on them. No other land is filled.",
+   "key_sha256": "4b0335fdf1ce777dcc4783de48a63082f2e25c301a1e19b64820d4e8448e6b06",
+   "note": "The sentence \"It breeds on […] the legend show the Falklands filled whole under Breeds, as T4 and T5 ask. \"Islands off Patagonia\" names a group of islands and no land of the list, so \"No other land is filled\" is true of the map (T1).",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Its waters lie round South America’s southern coast and the islands nearby.",
+   "key_sha256": "fa28c237b353debfcb0abff20b30e2843a23495e602b87e5b478882538038cc1",
+   "note": "Grounds: 'subantarctic waters around […]'. Leaving out 'subantarctic' only omits detail.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The places where it breeds are islands off Patagonia, and the Falkland Islands.",
+   "key_sha256": "e2a89c8553f467c02fc3502b4cb822e1cf58b3e37d2a18ea1479b22f49605197",
+   "note": "Grounds: 'breeds on the […]'. The line says the same.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The western and the eastern species differ in where they live: the western one is found in the Falkland Islands, and at Cape Horn, South America.",
+   "key_sha256": "17e82327f2cdaca6690b8e3db98a20ddf7dc28fc636b64d0151a7a531e79ec06",
+   "note": "Grounds: 'differ in their […]'. The line only reorders these.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "con1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Roughly 1 million pairs: that is the world population the article gives for the western group of rockhopper penguins.",
+   "key_sha256": "f63a48b6676ac3872ad7ef4cb8b3a2e160a4cc0a7770029f26e3ebf0c8b231ed",
+   "note": "Grounds: 'The western rockhopper […]'. The hedge 'roughly' is kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "con2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Its numbers have dropped by about a third within the past thirty years.",
+   "key_sha256": "29632f4d7bc936d72eb5804180547693c58e30a51f1c65613ac46dd5e1e2154e",
+   "note": "Grounds: 'declined by about […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Oil spills and commercial fishing are among the threats to it.",
+   "key_sha256": "1bfbc1da671b09e97593aa243fa062bf1ac105cd83b7503639875f03537c9717",
+   "note": "Grounds: 'Threats to their […]'. 'Among' matches 'include'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "con3",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Rocky, a rockhopper penguin, lived to the age of 29 years and 4 months at the aquarium of Bergen, Norway, and died in October 2003.",
+   "key_sha256": "86dfa8c5f4ac45026567c11129b844f48252fbebd0c95a7538b0bb6a6e579354",
+   "note": "Grounds: 'Rocky' in Bergen […]' and 'died in October 2003'.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Among rockhopper penguins that age is the record, and Rocky was possibly the oldest penguin known.",
+   "key_sha256": "5a5698059608e4cc653ca77692f94f8dc7014bdef96f31fb8fb738fe07d42fc9",
+   "note": "Grounds: 'the age record […]'. The hedge 'possibly' is kept.",
+   "rests_on": [
+    "wp:Ecology/p3/s3",
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The Yahgan people of Tierra del Fuego, whose land overlaps with where this penguin lives, often hunted it for food, with a slingshot or a dart.",
+   "key_sha256": "938f541815e89d8ed2008fceaf1e3d9d62cd7ea9342b6c8966d61893c2dd0ef5",
+   "note": "Grounds: Yahgan territory in Tierra […]'; they 'often hunted them […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, put this penguin in 1758 into the genus Phaethon, beside the red-billed tropicbird.",
+   "key_sha256": "d35cb1b0afd608d6c87f9e55060a3790484cce29215cd5fd3a0096da0c0bd712",
+   "note": "Grounds: in 1758 the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "He named it Phaethon demersus, a name that later ornithologists did not take up.",
+   "key_sha256": "046f288f2ef6079b94004cb942382143b150750d1cb8c04c8096933d4278f8aa",
+   "note": "Grounds: Linnaeus 'coined the binomial […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Many tourists come today to watch the antics of rockhopper penguins at their breeding colonies, namely the ones around South America.",
+   "key_sha256": "529deb42ea9f11df13a79f28c42eed6759571ac1a2ae2721ec188e5fa8e30275",
+   "note": "Grounds: 'Their breeding colonies […].' The line adds nothing to this.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s2",
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Its genus name, Eudyptes, is put together from two Ancient Greek words: eu, which means fine, and dyptes, a diver.",
+   "key_sha256": "98045994fa1a5eb3ed544217791db490cc07df09ec51e5f41ffec7ef372dbab4",
+   "note": "Grounds: 'The genus name […]\".'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Chrysocome, the second word of its scientific name, means golden-haired: Ancient Greek khrusokomos, from khrusos, gold, and komē, hair.",
+   "key_sha256": "b9608984e47e2ef536553766142f5b384637c9d7aac7e868865f315d3e29b3c3",
+   "note": "The line matches 'chrysocome is from […]\")'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "George Edwards, an English naturalist, pictured and described it in 1743, in volume one of his book on uncommon birds.",
+   "key_sha256": "71de085547da0054971346ba8323a2a44c8fcaa7f913b2e058094c41d5d3abe5",
+   "note": "Grounds: 'In 1743 the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Johann Reinhold Forster, a naturalist from Germany, formally described it in 1781 and named it Aptenodytes chrysocome.",
+   "key_sha256": "36a43f2feff51fdfeac6388ab8b1b53d8ec20b054e73c4f5d8c7699a3c274b75",
+   "note": "Grounds: 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Today it stands in the genus Eudyptes, which Louis Pierre Vieillot, an ornithologist from France, introduced in 1816.",
+   "key_sha256": "544dcf9ace49c635527b6ddba133cfedfc0e5fa648f836fb90c5679cff20da27",
+   "note": "Grounds: 'now placed in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "This bird and the eastern rockhopper penguin used to be counted as one species, which in English was called the southern rockhopper penguin.",
+   "key_sha256": "54dbff871205646b98e8ffb115245fdd3d8d71a1bd08831c915300f2fc091514",
+   "note": "Grounds: 'formerly treated as […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "23001",
+   "verdict": "true",
+   "line": "A molecular study of the birds’ family tree, published in 2021, is why it now counts as a species of its own.",
+   "key_sha256": "d0fdd30f577490d9871cc924c4cc3e334bc4ee78612d5195fc2e777430a54585",
+   "note": "Grounds: 'now considered as […]'. The line's plainer wording keeps that meaning.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Western rockhopper penguin”, the revision of 5 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q688641, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "481a54f8489631729b289846e2e8dca7e348dd015edecae4e6b70c9276257d3f",
+   "note": "No sentence, caption, list or box row of the article gives a wingspan; the only measures are length 45–58 cm and weight. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The map is filled from Wikipedia’s words alone, and it shows less than the lines below say. Cape Horn, the islands off Patagonia and the islands near South America’s southern coast are no areas of the map’s set. South America itself, which one line names right after Cape Horn, is left plain: the bird’s waters are those round its southern coast, a small part of the continent.",
+   "key_sha256": "d07ed06901461517dfafb0d6a17186555ec11ce1b95dc9b727533a4e85cc4011",
+   "note": "The map fills only the Falkland Islands. The sentences name Cape Horn, islands off Patagonia and islands near the southern coast. 'Cape Horn, South […]' make South America a small part named in passing, which T10 and T11 allow to stay unfilled when the line says which, as this line does.",
+   "rests_on": [
+    "wp:Ecology/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Ecology/p1/s2",
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "23001",
+   "verdict": "true",
+   "line": "On the map the area “Falkland Islands (Malvinas)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Falkland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4f89027399699b7b49f5ed43101008090cb97207374dc49284e77449d56aab20",
+   "note": "'It breeds on […]' names the land as a breeding place with no hedge, so the fill under 'Breeds' is right, and T4 has the land filled whole.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "36fe5e2a6a582ffc63b62ac4ede334573a2e317d1068d87131142150bcad7f08",
+   "note": "'classified as vulnerable […]' states the same status, vulnerable, and gives no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2f8aed65b1174dd27b19bb67949ff80e78880fc1f92d00a684047ff322552fc1",
+   "note": "'classification of a […]' states vulnerable and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "23001",
+   "verdict": "true",
+   "line": "The rock hop",
+   "key_sha256": "d0587c088106521f8b4b1ebe4f5ce8016f96cdd3e2041a9d8e4835486cad67dc",
+   "note": "The part tells of the common name: rockhoppers 'try to jump […]'. 'The rock hop' claims nothing more than that.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Typical weight",
+   "key_sha256": "fbb67844a64c1f5778a32b4bf1f28b7312e20d0a73c8e3df91675a5c1c486312",
+   "note": "'typically weighs 2 […]' carries the name 'Typical weight'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Adult weight on Wikidata",
+   "key_sha256": "51817eb7df5114333ffa569e4b86a8b67228e3ffd89a795a200577171799f6f5",
+   "note": "Wikidata gives 'mass: 2.47 kilogram' with the role 'adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8f31943f2843220ba84eb08d09d4f5e87f3a005ee82f4d5be18eb8ea81391902",
+   "note": "The part gives length, weights and plumage (slate-grey upper parts, yellow eyebrows, red eye), so 'Size and look' fits what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "23001",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "5ec5b490f2822065c02e30acd69579b7507ade2757e1dbc463f3fe467829b739",
+   "note": "Wikidata gives 'mass: 95.8 gram' with the role 'birth weight'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Eudyptes chrysocome",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "23001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

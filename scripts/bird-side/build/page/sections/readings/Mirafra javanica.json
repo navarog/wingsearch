@@ -1,0 +1,966 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mirafra javanica",
+   "fact": "song1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "In the breeding season this lark sings at any hour, by day or by night. It sings from the ground, from a low perch, or while it hovers high above its territory.",
+   "key_sha256": "be8e39c583a8c8e5ec4807e31a81257b0b01741c68e192fffd571d650eeb5a46",
+   "note": "Grounds: 'During the breeding […].' The line restates this and adds nothing.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "song2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "It can keep a tuneful song going, and it typically mixes in skilful copies of many other species.",
+   "key_sha256": "75e110adba765ccdf782ab78027cdb21fb9af3b510acc37876f1a916ba9991c0",
+   "note": "Grounds: 'can sustain a […].' The hedges 'can' and 'typically' are both kept.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "song3",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "An 1848 book says it often climbs high into the air as the Skylark of Europe does, singing very sweetly all the while, though less strongly than that bird. Now and then, the book adds, it sings from the branches of a tree.",
+   "key_sha256": "40710bf738c8ee5d068f6a33564abe1477a6951249c83b9511bea3051902fd43",
+   "note": "The ground is Gould's book of 1848: 'frequently mounts high in the air after the manner of the Skylark of Europe, singing all the time very melodiously, but with a weaker strain' and 'occasionally utters its pleasing song while perched on the branches of the trees.' The line keeps 'often' and 'now and then', and names the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Weight, on average: 18–25 g",
+   "key_sha256": "3c3b754cbf4b259d47f0d89fa305d9dfb3f13da27f3d9b40d846dd5d820255cc",
+   "note": "Grounds: 'The average lengths for ... weight 18–25 grams.' The number, unit and span match, and 'on average' is the sentence's own.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Wing, on average: 61–81 mm",
+   "key_sha256": "c96c0c74ec5b28e2b080179dc986000ad43a617f62f6086f25fc390101581750",
+   "note": "Grounds: 'The average lengths […].' This is said of the wing, not the wingspan, so the name matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Tail, on average: 40–56 mm",
+   "key_sha256": "41f711fcc5deb9f65abd33a078147a5968f551c37d5807f7eca800b06c301200",
+   "note": "Grounds: 'tail 40–56 mm', given as an average length. The figure and name match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "billlen",
+   "kind": "fig",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Bill, on average: 12–16 mm",
+   "key_sha256": "43650bb9ceac87860b3a63b6e5af85cc597986d8780baa1188d62887e0c1f756",
+   "note": "Grounds: 'bill 12–16 mm', given as an average length. The figure and name match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Small and stocky, it has a big head and a short bill like a sparrow’s. Its little crest can be seen only when the bird lifts it.",
+   "key_sha256": "8ebe244e8581464a5a83dd425e13ad0ddae3cfc7c167a7c23a789a1c546b81d7",
+   "note": "Grounds: 'small, thickset bird […].' The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On its short, rounded wings is a rufous, or reddish-brown, panel that marks the bird out.",
+   "key_sha256": "bfb1be671c2e93c301f2fed608e8a4d6e04b3adad5250703e9d26584df1db948",
+   "note": "Grounds: 'The wings are […].' 'Reddish-brown' is a plain gloss of rufous, and 'marks the bird out' renders 'distinctive'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Its back may be sandy, reddish or brown, each feather with a darker streak down its middle. The underside is pale and the tail brown; the breast has streaks or mottling, and the eyebrow is buff.",
+   "key_sha256": "17ab430172880c2bffed4d421f78065c9f36a4cb0e6da5e8a83517509ed6dbc1",
+   "note": "Grounds: 'dorsal plumage colour […]', 'buff eyebrow' and 'underparts are pale […]'. The line keeps the alternatives with 'may be' and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "An 1848 book says male and female are alike in colour and in size.",
+   "key_sha256": "f8f59d3c9a784986ff539ebc65943d72919a6a1ac7d88fb5fa472525e98417a5",
+   "note": "Gould, The Birds of Australia, 1848: \"The sexes are alike in colour and size.\" The kind of source and the year match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "In Australia it lives in grassland, of native grasses or of foreign ones, in temperate parts and in the tropics, and in shrubland of chenopod bushes. Heath by the coast, dunes and mudflats have it too, and so does open land that people have changed, such as crops and pasture.",
+   "key_sha256": "78d2d44a52cf4de9466c6af44208619957e71d2d1a37b39c1c664a0c464532a7",
+   "note": "Every habitat in the line is in the sentence: chenopod shrublands, native […].",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Golf courses, playing fields, salt marshes and roadsides have it less often, and places with trees only rarely.",
+   "key_sha256": "7495e1873da2e2a81913570dfe01d3df0c09965a9713b78eaa81b93ac60be194",
+   "note": "\"found less commonly […]\". Leaving out the other shrublands and heathland is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Grass seeds and invertebrates are its main food, insects in particular during the breeding season.",
+   "key_sha256": "490d9cfb71d30f3980e01cec4b4ce17fefb0a157eb6c1e51784b5ec08ae2cec2",
+   "note": "\"eat mainly grass […]\". The hedge \"mainly\" is kept as \"main food\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "doubt",
+   "line": "It forages on the ground and eats plants and animals alike. Its bill, stout and short, suits it for crushing seeds.",
+   "key_sha256": "e2fc4805767dc0987d6e24eade021657c7980a85cac603cbac700c3e35cc1f9c",
+   "note": "The ground says \"Bush larks are […]\". It speaks of bush larks as a group, and the line says it of this species alone.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "food3",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "It gets most of its food by picking and probing, at the surface of the ground or just under it.",
+   "key_sha256": "be6d93acd1267cd33e5294a7de6f74ac1d6897ff4fc80cbabe53b0d9dd4f325c",
+   "note": "\"By gleaning and […].\" The hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "It mostly feeds alone, though small groups are sometimes found.",
+   "key_sha256": "f39cd735e31e1dbdbe4f783a908b2cf6fed47bbc3c6c11fb86ea953ba48cccf5",
+   "note": "\"Mostly they forage […].\" Both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nestdays",
+   "kind": "fig",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Nest time, or longer: up to 12 […]",
+   "key_sha256": "eedac373d84ee8aef393d37282f8798a5c8141db9e4d7c92caf230dbedee54b5",
+   "note": "\"remain in the […]\". The line keeps the number, the span, \"up to\" and \"or longer\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nestdays-early",
+   "kind": "fig",
+   "round": "22201",
+   "verdict": "true",
+   "line": "If disturbed, may leave: 7–8 days",
+   "key_sha256": "fd84abe17e62fdf0cca24de908e004c34ceb47db87722e79532cbb56fac3f86e",
+   "note": "\"if disturbed, may […]\". The line keeps the condition and the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "An account of 1865, which the article quotes, calls the nest a loose, ragged cup made of nothing but grasses. It lies in a small hollow that is scraped beside a clump of straw or grass, or at the back of a lump of earth.",
+   "key_sha256": "ae5dd30fb789578113007afada26616e60412f69511227a2337c7440c51f4966",
+   "note": "The 1865 Proceedings of the […] account is quoted: \"loose ragged structures\", \"cup-shaped ... composed wholly of grasses\", \"a little hollow […] account speaks of the subspecies M. j. horsfieldii, which belongs to this species.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The same account tells of a nest with three eggs: light earthy brown, with much darker freckles thick all over them.",
+   "key_sha256": "c44b839062b58ae2749ae4a7d2a7648eb1276a346ec5f0f0d8967af0385d0ce2",
+   "note": "The 1865 account says \"a nest ... containing three eggs\" that are \"of a light […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, feed the young in the nest and after they leave it, and carry their droppings away.",
+   "key_sha256": "372d640f2fc18a9c2b07b2046e5e0356688b3c9ee70f59c3c15dd0f461373381",
+   "note": "The ground says \"both parents incubate […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Once out of the nest, the young still depend on their parents for almost a month.",
+   "key_sha256": "6367b5040ab0d7b11f0c9d1f0d33d470c73e9d1c94abe3e12c36f01312a2efa5",
+   "note": "The ground says \"For almost a […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "An 1848 book says it keeps to the ground more than to trees. Often it will let a walker almost step on it before it rises, and then it flies only a short way and comes down again.",
+   "key_sha256": "1c3fcc2b606008c432e7c8382c0920f566643ef3843eb5aed805e42c64e78c17",
+   "note": "Gould's 1848 book says \"more terrestrial than arboreal\" and \"will frequently allow itself to be almost trodden upon ... merely flies to a short distance and descends again\". The year matches the ground.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "doubt",
+   "line": "The same book often saw it perched on strong blades of grass, and now and then on trees.",
+   "key_sha256": "53f12352d747154d68ef980615ce0e8c7c2c8fc01d898b81127a59918a6434b7",
+   "note": "The book says \"it may often be seen perched upon the strong blades of grass and occasionally on the trees\". The line turns this general, hedged \"may often be seen\" into something the book itself \"often saw\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "When it is flushed it gives a slurred, chirping call. It flies with jerky beats of its wings, head a little raised and tail held down, and hovers or flutters for a moment before it lands or drops into cover.",
+   "key_sha256": "a8a5982da3dfdf5d10d5d5b6babb558b8c144fd6db3662f1bd3ce280f7018edf",
+   "note": "The ground says \"When flushed the […]\". The left-out \"often sufficient for identification\" is an allowed omission.",
+   "rests_on": [
+    "wp:Similar_species/p1/s4",
+    "wp:Similar_species/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "It can be taken for the Australian pipit, which is very like it in looks and size. The pipit stands more upright, struts on long legs and keeps bobbing its tail, and when it flies down into cover it does not hover first.",
+   "key_sha256": "2f3bb0b20d8f710585ff8eb6169bcaa7c04caed6eb3ce66e2f0918436856d388",
+   "note": "The grounds say \"very similar to […]\" in appearance and size, and that it \"can also be mistaken\". They also say the pipit has a […]\".",
+   "rests_on": [
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s6",
+    "wp:Similar_species/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "which",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book of 1848 puts the bird on its plains and open districts. Moreton Bay and Port Essington are not drawn: the book names them for two single specimens, which it thinks will probably prove to be another kind. The article also tells of larks whose range reaches from the west of Africa as far as India, and which have at times been counted as a species of their own; no land is filled for them.",
+   "key_sha256": "5dcbb64547adef6bd51f2dff4460f4409528aef04e22c0d839676ef8077c0647",
+   "note": "New South Wales is filled whole for \"all the plains and open districts\", as T4 and T11 allow. Moreton Bay and Port Essington are listed as \"Named in the book, not drawn\", and the book gives one specimen each that \"will probably hereafter prove them to be distinct\". The cantillans group \"ranges from west […] has \"sometimes been considered […] map fills no land for it.",
+   "rests_on": [
+    "name1",
+    "wp:Taxonomy/p6/s1",
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Grassland is its home, in much of Southeast Asia and over most of Australia. The article has its range run from Myanmar as far as Australia.",
+   "key_sha256": "94ec8209f1ca17a198d99fdfbd4486772fec336ad3ad9b225a562b34ef711ca9",
+   "note": "The grounds say it \"inhabits grassland throughout […]\" and that M. javanica ranges \"from Myanmar to Australia\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p6/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Larks are spread widely over Europe, Africa and Asia, but this is the only one found naturally in Wallacea, on New Guinea and in Australia.",
+   "key_sha256": "34148a3843766cf5cccdc036836b0ed0d228365b36716ed2c4096765013bf166",
+   "note": "The ground says the family is \"distributed widely across […]\" but this is \"the only […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Its Australian range runs from the Eyre Peninsula in South Australia round to Shark Bay in Western Australia, by way of Victoria and New South Wales, then Queensland and the Northern Territory.",
+   "key_sha256": "2f08c89dc28613710739db3a33c7823e6feba3f466678bb477b234f5f7f9b810",
+   "note": "Grounds: 'from the Eyre […]'. The line gives the same route; Western Australia is implied by Shark Bay.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "To the south-east of the Australian mainland it comes as a summer migrant. Tasmania it reaches only as a vagrant, a bird that has strayed.",
+   "key_sha256": "22fdb1a16d94ca0479330cb08ef0ab074a0a435be6e9e9918e1f2ba73f20fbc3",
+   "note": "Grounds: 'a summer migrant […]'. The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "An 1848 book found it thinly spread over all the plains and open country of New South Wales, and commoner on the inland side of the mountain ranges than between the ranges and the sea.",
+   "key_sha256": "c0f2b38c8939272cdd8cf0021f55e9cca42e190ccfda88436f92c000bec97816",
+   "note": "Gould, The Birds of Australia, vol. 3, 1848, says 'sparingly dispersed over all the plains and open districts of New South Wales, but is more abundant on the inner side of the mountain ranges … than between the ranges and the sea'. The year and the kind of source are right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Its nests can do poorly: the share that succeeds can be low. Most of the losses are to predators, mammals that people brought in.",
+   "key_sha256": "56dfd19190ee242fd9580852b930648d7ef38826c56ebdc053140b4356c66b56",
+   "note": "Grounds: 'Nesting success can […]'. The line keeps the hedges 'can be low' and 'most', and 'introduced' is rendered as 'brought in' by people.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "In the 1930s a writer told of one that sang the call of another kind of bird, long after that bird had vanished from the district.",
+   "key_sha256": "a2e239af046a11323072a944069e51792edd1bd0a1a999db3fa163573ebf846d",
+   "note": "Grounds: 'An account from […]' tells of 'his rendering of […]'.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s3",
+    "wp:Vocalisation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The writer’s guess: it had heard the notes on its wanderings, or had taken them from what another lark sang.",
+   "key_sha256": "fcf239203760bf22e7d75ba50e3d5aa8f75be589430b64acbcfb592639ea23b9",
+   "note": "Grounds: the account 'suggested' that 'the notes … must have been […]'. Calling a suggestion a guess is fair.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s3",
+    "wp:Vocalisation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "In Australia’s dry country it is known to nest after a good deal of rain has fallen.",
+   "key_sha256": "971c40cc61f810d8dab62271ab4db8ace4fbddcf4a81744f2179e06fc0924080",
+   "note": "Grounds: 'In Australia the […]'. The line matches this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Its nestlings wear thick down, and their tongues and mouths carry dark spots that stand out.",
+   "key_sha256": "3e9e57fc67baee90b9fa30652ab2d1f8f34ccfa69c632d4ba9326a6a6c22bbf3",
+   "note": "Grounds: 'Nestlings have dense […]'. The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Another English name for it is the singing bush lark.",
+   "key_sha256": "9ce822738e1f3a7da7414bd8ae8dd25ffeb4a9cd3f1280b5500b7b87ad6cc719",
+   "note": "Grounds: 'The singing bush […])'. The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "It has other names too, among them Javan lark, Horsfield’s lark, eastern lark, Australian lark and Australasian bushlark.",
+   "key_sha256": "4eb1c5ff6d50c6a5df5f574587ef4aa68aa86717cfd0762d75155860f2e9b846",
+   "note": "All five names in the line stand in the grounds' list of alternate names: Australasian bushlark, Australian […].",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Thomas Horsfield, an American naturalist, described it formally in 1821. His specimen had been collected on Java, an island, and he gave the bird its scientific name.",
+   "key_sha256": "89e3b010b5cc8d2ed8e9ac1407b9e31e9ff60641fc922e50ffe497771714e288",
+   "note": "The grounds say it was 'formally described […]' and that he 'coined the binomial […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "An 1848 book calls the bird of New South Wales Horsfield’s Mirafra.",
+   "key_sha256": "24496b44a3f1d1606a02422c0bef617b83703f891e8c6b14f05bcab766babcf3",
+   "note": "Gould's Birds of Australia, vol. 3, 1848, heads the account 'Horsfield's Mirafra', and the species is 'sparingly dispersed over all the plains and open districts of New South Wales'. The kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Its writer says he named it in honour of the founder of the genus.",
+   "key_sha256": "7701b269f1c9bd51ce836b9791b39ec3dd8492f0b94f1aeee9527328743c59ab",
+   "note": "The book says 'which I have named Horsfieldii in honour of the founder of the genus'.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia’s article in its revision of 12 October 2026: it gives the length of the wing and no span across both wings. Wikidata, item Q1083050, revision 2568316014: no wingspan. The passages of Gould’s book of 1848 that this page rests on: no measure.",
+   "key_sha256": "1a2f05e93f8cd8071c05ec58950df6d648515b0fdca4163dad0269d81d317a89",
+   "note": "The article gives only 'average lengths for […]' and no span across both wings. Wikidata has no P2050 statement, and the book passages (size1, size2) give no measure."
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "322501f3455c4a8ee065246980397bc20d4bfc3bb49da939843fd7d4df18ba88",
+   "note": "The 'insects' picture is a scarab beetle, judged a 'stand-in' for the word, so 'a beetle stands for insects' is fair. The ground 'particularly insects during […]' carries the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Young that leave so early cannot fly yet.",
+   "key_sha256": "62103b2ae47e0249f6f61534ca1c9f0ebd5625a9b2bac33fbb29635178861701",
+   "note": "The source says the young 'may depart the […]'. The line is said only of the young that leave early.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The book names “overland expedition from Moreton Bay”, and the map does not draw it: the bay is where an expedition set out, on which one specimen was got; the book thinks that specimen will probably prove to be another kind, and no area of the map’s set has the bay’s name.",
+   "key_sha256": "ec494115e9bacac0efb8952e191d391d7e53bba599a0bafb8849c14e1cd28b4f",
+   "note": "The book has 'a specimen procured during Dr. Leichardt's overland expedition from Moreton Bay' and says these 'will probably hereafter prove them to be distinct'. The hedge 'probably' is kept, and these words are not a stated place where the bird lives. The map's set of areas is not among the grounds, so I took the claim that it holds no such name as given.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The book names “one from the neighbourhood of Port Essington”, and the map does not draw it: the place one specimen came from; the book thinks that specimen will probably prove to be another kind, and no area of the map’s set has that name.",
+   "key_sha256": "dc0d87f455061261bf34c4e99c66deb18737e816b11aa473b0e4f069e642f1db",
+   "note": "The book has 'one from the neighbourhood of Port Essington', a single specimen that 'will probably hereafter prove' distinct. The line keeps 'probably'. The map's set of areas is not among the grounds, so I took the claim that it holds no such name as given.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The book names “the Liverpool Plains”, and the map does not draw it: plains that the book puts in New South Wales, which is drawn; no area of the map’s set has their name.",
+   "key_sha256": "c21f1c62eabfdf9f5be42e0afedfdec8697582596d01b91c3b221b6473f6658c",
+   "note": "The book says 'from New South Wales, where I found it more abundant on the Liverpool Plains', which puts the plains in NSW. Elsewhere the book has the bird dispersed over NSW, so 'which is drawn' is consistent, though the map itself is not among the grounds. The map's set of areas is not given either, so I took the claim that it holds no such name as given.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The book names “the district of the Upper Hunter”, and the map does not draw it: a district; no area of the map’s set has that name.",
+   "key_sha256": "3af68d09bbea0d7adc96747fd02c9245b676b8ebc9bb148bf65f3c51c1bebfa9",
+   "note": "The book says 'I also met with solitary individuals in the district of the Upper Hunter', so calling it 'a district' is right. The map's set of areas is not among the grounds, so I took the claim that it holds no such name as given.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "22201",
+   "verdict": "false",
+   "line": "New South Wales is filled from a book of 1848; five more parts of Australia, and Myanmar, for sentences of Wikipedia’s. Australia is filled in those six parts only, so Tasmania, which only stray birds reach, stays plain. South Australia is filled whole for its Eyre Peninsula, and Myanmar as one end of the range, far from the other fills. Southeast Asia, of which the first line below gives the bird much, and Wallacea are regions, and New Guinea is an island that two lands share: none is filled, since no line names a land of theirs. The south-east of the mainland, a summer land in the second line below, is filled like the rest: the legend has no word for a summer visitor.",
+   "key_sha256": "4cf699afe3d28cfa0e96a9896879e1364c9b024bdb35a8d61974d130187279d5",
+   "note": "The line says Southeast Asia is not filled 'since no line names a land of theirs'. But Myanmar is a land of Southeast Asia, is named ('from Myanmar to Australia') and is filled on this very map. The rest matches the map's list and T3/T11.",
+   "rests_on": [
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p6/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p6/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “all the plains and open districts of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99b3befbbb10d0620253b4088d32ad78f85fd4f8c9a5a09ad31b4cb218a95ea0",
+   "note": "Gould 1848 says the bird is 'sparingly dispersed over all the plains and open districts of New South Wales', so it is found there; 'sparingly' is not a straggler (T2). Filling it whole under 'Lives' fits T4.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Western Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "113a5fb7161e268950ca10a60af27488145f2ff7508479156174f6bec6bfcdc6",
+   "note": "'the bush lark occurs ... through ... Western Australia to […]' names Western Australia as land the range runs through. Shark Bay limits it to a part, but a whole fill is allowed (T4, T11).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On the map the area “Northern Territory” is filled and listed under “Lives”, for these words of Wikipedia’s: “Northern Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8cd91a84622e2f02b70ae4bf43d7706ac997a859b878d31ca5251939b815e580",
+   "note": "'occurs ... through ... Northern Territory' names the land as a place of the bird, with no hedge; filled whole under 'Lives'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f382d04ac65adc18efb9998f0ce5de3d27c0daa60753792cd8569be219dd884e",
+   "note": "'occurs ... through ... Queensland' names the land as a place of the bird, with no hedge; filled whole under 'Lives'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f7260bcec3d71df77026df7044f02493f9a43cc954292898e1a043646205d3b7",
+   "note": "'occurs ... through Victoria' names the land as a place of the bird. That the south-east has it as a summer migrant does not make a 'Lives' fill a fault (T3).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "doubt",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e1eb147b8208fc4d349521abf3bbd440845813757175448649513bd631c1c4d3",
+   "note": "'occurs from the […]' gives the peninsula as the starting limit of the range ('from ... to Shark Bay'). Limits are not drawn, though 'occurs from' may include it; a whole fill for a part would be allowed by T4/T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "22201",
+   "verdict": "false",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8c8ee658017d3386fb21694a9d8b45929f301682eb601ce83f700794a0a7a36c",
+   "note": "'widely distributed M […]' gives Myanmar only as a limit of the range, which is not drawn. The line's claim that it 'joins the other fills' is also untrue: Myanmar lies far from the Australian fills.",
+   "rests_on": [
+    "wp:Taxonomy/p6/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "22201",
+   "verdict": "true",
+   "line": "The song",
+   "key_sha256": "f8f8a65d45d3df045f7a4cec7a19e6bfe20c3e13efdae1c4ca18f0ec8b7cfce5",
+   "note": "Everything under the title is about the song: singing day or night, song-flights, melodious song with mimicry, and Gould's 1848 account of it singing in the air and on trees.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1",
+    "wp:Vocalisation/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a7a43ca6c20f4c659a2ee88c66e3a81b36eb33981f2831769d1acf9ee6332ded",
+   "note": "Under the title stand weight, wing, tail and bill measures and the plumage and shape description ('small, thickset bird...', 'sexes are alike in colour and size'), all size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "22201",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "3f410f5715d68eb456470df33ec9216ef75a28395aefec56b99490e4456aa7ff",
+   "note": "The book says the nest held \"three eggs, which […]\". A clutch is the eggs of one nest, and the figure under the label keeps the hedge \"usual\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "22201",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "22202",
+   "verdict": "true",
+   "line": "Bush larks forage on the ground and eat plants and animals alike. Their bill, stout and short, suits them for crushing seeds.",
+   "key_sha256": "cac7f8ab428afd67ea7e79d8edea964fd836f873344e49350d08027a8e78819f",
+   "note": "The source says bush larks are […]\". The line only puts this in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "22202",
+   "verdict": "true",
+   "line": "It may often be seen perched on strong blades of grass, the same book says, and now and then on trees.",
+   "key_sha256": "852a340932902e9a88ed41317e91c8d3b1aee7ec47e86ed114eef12380ed6676",
+   "note": "Gould 1848 says it \"may often be seen perched upon the strong blades of grass and occasionally on the trees\". The hedges \"often\" and \"occasionally\" are kept as \"often\" and \"now and then\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "which",
+   "kind": "say",
+   "round": "22202",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book of 1848 puts the bird on its plains and open districts. Moreton Bay and Port Essington are not drawn: the book names them for two single specimens, which it thinks will probably prove to be another kind. The article also tells of larks whose range reaches from the west of Africa as far as India, and which have at times been counted as a species of their own; no land is filled for them.",
+   "key_sha256": "e698311b02a209c395c4d6d593a7ce2ed6421da676753a07f011aa3109499683",
+   "note": "The whole fill of New South Wales for \"all the plains and open districts\" follows T4, T5 and T11. Moreton Bay and Port Essington are each a single specimen that \"will probably hereafter prove them to be distinct\", and the map lists both as not drawn. The article says M. cantillans ranges \"from west […] that those subspecies \"have sometimes been […] map fills nothing for them.",
+   "rests_on": [
+    "name1",
+    "wp:Taxonomy/p6/s1",
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "22202",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848, and five more parts of Australia for a sentence of Wikipedia’s. Australia is filled in those six parts only, so Tasmania, which only stray birds reach, stays plain. South Australia, where that sentence begins the range on the Eyre Peninsula, is filled whole as an end that joins the other fills. Nothing is filled in Asia or on New Guinea. Southeast Asia and Wallacea are regions, and New Guinea is an island that two lands share; Myanmar is named only as the far end of the range and lies apart from the fills. The south-east of the mainland, a summer land in the second line below, is filled like the rest: the legend has no word for a summer visitor.",
+   "key_sha256": "5d5449d1fafc05456cf98c23c8007e1caabf4686c2c5fc126db3f75023007116",
+   "note": "The note matches the map: six Australian parts are filled, Tasmania (\"vagrant to the […]\") is left plain, and Myanmar appears only as the end of \"from Myanmar to Australia\". It says truly that South Australia is filled whole as a range end, and the south-east summer-migrant fill under Lives is allowed by T3. That fill is itself questionable (see map-6), but the note describes it accurately.",
+   "rests_on": [
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p6/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "22202",
+   "verdict": "doubt",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Australia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4edd4ada9614f3bd5d582aaeef213cdf8eca14c40eea737d1ecdfd7b1f6bfb87",
+   "note": "The sentence names South Australia only to place the Eyre Peninsula, the start of the range in \"occurs from the […] ... to Shark Bay\". Words given only as a limit of a range are not drawn, so a whole fill on that end alone is open to doubt, even though T11 allows a whole fill for a named part where the bird does occur.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "which",
+   "kind": "say",
+   "round": "22203",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book of 1848 puts the bird on its plains and open districts. Moreton Bay and Port Essington are not drawn: the book names them for two single specimens, which it thinks will probably prove to be another kind. The article also tells of larks whose range reaches from the west of Africa as far as India, and which have at times been counted as a species of their own; no land is filled for them.",
+   "key_sha256": "815980394f9bccd96472bccd79b663b8d7490202eac3d33e37eb289d160945e0",
+   "note": "Under T4 and T5, New South Wales is filled whole for \"all the plains and open districts of New South Wales\". Moreton Bay and Port Essington rest on \"a specimen … and one from\", which \"will probably hereafter prove them to be distinct\", and the map lists them as not drawn. The cantillans sentences carry \"ranges from west […]\", and the map fills only Australian lands.",
+   "rests_on": [
+    "name1",
+    "wp:Taxonomy/p6/s1",
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mirafra javanica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "22203",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848, and four more parts of Australia for a sentence of Wikipedia’s. Australia is filled in those five parts only. South Australia is left plain: that sentence names it only to place the Eyre Peninsula, where the range starts. Tasmania, which only stray birds reach, stays plain too. Nothing is filled in Asia or on New Guinea. Southeast Asia and Wallacea are regions, and New Guinea is an island that two lands share; Myanmar is named only as the far end of the range and lies apart from the fills. The south-east of the mainland, a summer land in the second line below, is filled like the rest: the legend has no word for a summer visitor.",
+   "key_sha256": "0e97103ba75b9ff00d9ac01237937fc504cda8428f9848cb70ec3fc252d84aa9",
+   "note": "The legend fills New South Wales from the book and Victoria, Queensland, Northern Territory […] from \"occurs from the […] …\". Tasmania is a vagrant, and \"from Myanmar to Australia\" is only a range limit, so neither is drawn. The south-east, a \"summer migrant\" land, is filled under Lives, which T3 allows, as the legend has no summer word.",
+   "rests_on": [
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p6/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "name1"
+   ]
+  }
+ ]
+}

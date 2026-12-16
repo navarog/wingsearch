@@ -1,0 +1,566 @@
+{
+ "bird": "Phainopepla nitens",
+ "slug": "phainopepla",
+ "name": "Phainopepla",
+ "sources": {
+  "wikipedia": "Phainopepla_nitens",
+  "wikidata": "Q1188364"
+ },
+ "why": [
+  "The lead is the desert mistletoe: the article tells nothing else so fully as how the bird eats the plant’s berries and spreads its seeds.",
+  "The 1903 book has a short entry: it gives the clutch, some words on the nest, the eggs and the bird’s ways, and an old name. The map is filled state by state: the Baja peninsula from the book’s words, three states of the United States from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mistletoe berries",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is closely tied to a plant, the desert mistletoe. Nothing spreads the seeds of that plant so well.",
+      "on": [
+       "wp:Symbiosis_with_desert_mistletoe/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a mistletoe specialist. Berries pass through it very quickly, and its gizzard does not crush the seeds.",
+      "on": [
+       "wp:Symbiosis_with_desert_mistletoe/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A berry comes out again 12 to 45 minutes after the bird ate it.",
+      "on": [
+       "wp:Symbiosis_with_desert_mistletoe/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In one day a single bird can deal with hundreds of berries.",
+      "on": [
+       "wp:Symbiosis_with_desert_mistletoe/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "One berry gives it fewer calories than it gives a bird that is no specialist. Eating so many so fast, it still gets what it needs for the day.",
+      "on": [
+       "wp:Symbiosis_with_desert_mistletoe/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It leaves its droppings on the branches of trees. So the mistletoe seeds inside land on a tree that can be their host when they sprout.",
+      "on": [
+       "wp:Symbiosis_with_desert_mistletoe/p1/s5",
+       "wp:Symbiosis_with_desert_mistletoe/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–20",
+        "unit": "cm",
+        "as": "16–20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight of an adult",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a striking, slender bird that perches upright. It has a long tail and a crest that is easy to notice.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It has a short, thin bill.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male is shiny black, and a white patch on his wing shows in flight.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A female is plain grey; her wing patch is a paler grey. The eyes of both are red, and hers are the easier to notice.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in hot places; oases in the desert are among them.",
+      "on": [
+       "wp:Range_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "For nesting it picks thickets, or open woodland that has water close by.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are from a book of 1903."
+    },
+    {
+     "line": {
+      "id": "diet1",
+      "say": "It eats berries and other fruits, small insects of any kind, and vegetables.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest1",
+        "from": "2–5",
+        "to": "2–5"
+       },
+       "whose": "From a book of 1903."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "The nest is loosely made of twigs, moss and plant fibres. It sits on a branch of a tree, usually less than 20 feet above the ground.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "A 1903 book calls it “a slight shallow structure”, “saddled on a bough”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "Its eggs are speckled, and grey or pink in colour.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "egg1b",
+      "say": "A 1903 book has them greenish-white, thickly speckled with blackish or dark brown.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nst2",
+      "say": "It nests in spring. Male and female both sit on the eggs, for fifteen days.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nst2b",
+      "say": "After that the parents go on raising the young for up to nineteen days.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A 1903 book calls it “restless and vigilant” and says it “sings beautifully”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MX-BCN",
+       "MX-BCS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Lower California",
+       "to": "Lower California"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Middle and Western Provinces, U. S.",
+       "to": "Middle and Western Provinces, U. S."
+      },
+      "why": "these words name a wide part of the United States, and the map’s set has no area for such a part; the land is not filled whole for them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "from Utah, Nevada, and Colorado southward",
+       "to": "from Utah, Nevada, and Colorado southward"
+      },
+      "why": "the northern limit of the book’s range, not a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "Mexico",
+       "to": "Mexico"
+      },
+      "why": "the whole land, named in one word; here the map shows less than the book says"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Nevada and California are filled whole, though the sentence names only the south of each. For the 1903 book’s “Lower California”, an older name of the Baja peninsula, both of the peninsula’s states are filled.",
+    "on": [
+     "range1",
+     "wp:Range_and_habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-NV",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_and_habitat/p1/s2",
+      "from": "Nevada"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range_and_habitat/p1/s2",
+      "from": "California"
+     }
+    },
+    {
+     "area": "US-AZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Range_and_habitat/p1/s2",
+      "from": "Arizona"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Baja peninsula’s two states are filled from a 1903 book, which names the peninsula “Lower California”. Nevada, California and Arizona are filled from a sentence of Wikipedia’s. The book gives a wider range, “Middle and Western Provinces, U. S., from Utah, Nevada, and Colorado southward in Lower California and Mexico”; the United States and Mexico are not filled whole for it, so Colorado and the mainland of Mexico stay plain. Utah and central Mexico, in the first line below, are named only as how far the range reaches and are not filled. Nor is Canada, which the third line below names for birds that strayed far.",
+    "of": [
+     "map1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "nd2",
+     "nd4",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the north its range reaches southern Utah and the middle of California, where the San Joaquin Valley lies. In the south it reaches central Mexico, on the plateau of the country’s interior.",
+      "on": [
+       "wp:Range_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Outside the breeding season its home is the southern rim of that plateau, in the transverse mountains.",
+      "on": [
+       "wp:Range_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The deserts of southern California, southern Nevada and Arizona are places where it is easy to see.",
+      "on": [
+       "wp:Range_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It also lives on the Baja peninsula, in both of its states.",
+      "on": [
+       "wp:Range_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Some birds have wandered a very long way, even into Canada. One reached Brampton, in Ontario, in 2009.",
+      "on": [
+       "wp:Range_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been found to imitate twelve other kinds of bird: it copies their calls. The red-tailed hawk and the northern flicker are two of them.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its gizzard peels the berries it eats.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The skins come off the fruit and go on into the gut in a pack of their own, which makes digesting work better.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name comes from Greek and means a shining robe: the robe is the male’s plumage.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book calls it the Shining Fly-snapper. It says that nitens, in the bird’s Latin name, means shining.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is also called the northern phainopepla.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its family is the silky flycatchers, birds mainly of the tropics of Central America. No other of them lives so far north.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Birds that are no berry specialists may not get enough from mistletoe berries alone.",
+   "on": [
+    "wp:Symbiosis_with_desert_mistletoe/p1/s4"
+   ],
+   "why": "it is said of other birds, not of this one"
+  },
+  {
+   "say": "A 1903 book gives the bird’s length, the spread of its wings and the size of its nest and eggs as bare numbers.",
+   "on": [
+    "size1",
+    "nest1"
+   ],
+   "why": "the book prints them without a unit and a line may not add one; a bare number tells a child nothing"
+  },
+  {
+   "say": "A 1903 book says the nest is made of twigs, plant fibres and down.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the nest says nearly the same; the book’s other words on the nest are shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The map, the United States: the 1903 book names the land with words for a part of it (its middle and western provinces), and the map’s set has no area for such a part. The map does not fill the land whole for these words. It fills the three states that a sentence of the article names (Nevada, California, Arizona), and the book’s words stand in the line under the map.",
+  "The map, Utah, Nevada and Colorado: the book names them as the states from which its range runs southward, a northern limit and not places of their own. Nevada is filled for a sentence of the article that names its south. Colorado, which only the book names, stays plain.",
+  "The map, Utah: the article names the south of Utah, and only as how far north the bird ranges. An end of a range may be filled where it joins the other fills, as Utah would. It is left plain, because both sources give it as a limit and nothing more; the line under the map says so.",
+  "The map, the Baja peninsula: the book’s Lower California is an older name of the peninsula, which the map’s set has as two states. Both are filled for the book’s words. The article names the two states as well, by their names of today.",
+  "The map, Mexico: the book names the whole land beside the peninsula. The article names the two Baja states, and central Mexico only as how far south the range reaches. Mexico is not filled whole for the book’s one word: the peninsula alone is filled, the mainland stays plain, and the line under the map says so.",
+  "The map, Canada: the article names Canada and Ontario only for birds that strayed far north, one of them in 2009. Neither is filled; the line under the map says so in the page’s own words.",
+  "The Baja peninsula: one clause of the article seems to call the birds breeding residents there, and its wording is unclear. The page says only that the bird lives there, and the legend’s word is Lives.",
+  "Egg colour: the article has speckled eggs of grey or pink, the 1903 book greenish-white ones speckled with blackish or dark brown. Both are shown, each as its source’s.",
+  "The clutch is the 1903 book’s (2–5): the article gives no number of eggs. Wikidata’s litter size of 2.8 has a fraction and is not shown.",
+  "Days on the eggs: the article says fifteen, in words, and the page says it in a line. Wikidata says 14 days and names as its source a work that this site links and never copies; it is not shown.",
+  "The book’s measures (the bird’s length and extent, the nest, the eggs) are printed without a unit. None is shown as a figure and no line turns them into another unit. The book’s extent of 11.50 is a wingspan; the article gives none, and the page shows none.",
+  "The weight is Wikidata’s, marked there as an adult weight; the article gives none.",
+  "Food: the article’s list of foods ends with vegetables, and the page repeats the list as the article has it."
+ ],
+ "status_read": []
+}

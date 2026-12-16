@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: NOTORNIS MANTELLI. with its full stop, then (MANTELL'S NOTORNIS.) in brackets with a curly apostrophe and the full stop inside the bracket, as the words have it. A small speck stands above and to the left of the first N; it is a blemish of the paper, not a printed mark.",
+   "words": "NOTORNIS MANTELLI. (MANTELL’S NOTORNIS.)"
+  },
+  "range9-1": {
+   "same": true,
+   "note": "All the words are in the picture, from 'It is a curious fact' in the second line to 'thirty-five years.' in the fourth. The comma after 'extinct' stands at the very end of the line and is a little heavy, but it reads as a comma.",
+   "words": "It is a curious fact, illustrating the wide range of a bird supposed to be nearly extinct, that the three known examples have been obtained at localities nearly a hundred miles apart from each other, and over an interval of thirty-five years."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "All the words are in the picture, from 'As the species' in the first whole line to 'Southern naturalist.' with a capital S and a full stop.",
+   "words": "As the species belongs to a gregarious family, and as the general character of its habitat is rough and inaccessible in the extreme, I think it may be fairly inferred that many yet survive to reward the future search of the Southern naturalist."
+  },
+  "range15-1": {
+   "same": true,
+   "note": "The print has the italic 'Hab.' before the words, which is not part of them; 'South-west portion of South Island.' agrees, hyphen, small w and full stop.",
+   "words": "South-west portion of South Island."
+  },
+  "habitat11-1": {
+   "same": true,
+   "note": "All the words are in the picture. Both dates read 1849 and 1879, both in brackets; the comma follows the second bracket; the asterisk stands after 'Lake' and before the full stop, as in the words.",
+   "words": "As already mentioned, the first recorded specimen (in 1849) was obtained on Resolution Island, the second, nearly three years later, on Secretary Island in Thompson Sound, and the third, which has formed the subject of this paper (in December 1879), on the eastern side of Te Anau Lake *."
+  },
+  "range16-1": {
+   "same": true,
+   "note": "All the words are in the picture, from 'Taking these three localities' to 'rugged country.'; Notornis is in italics, which is not counted.",
+   "words": "Taking these three localities as marking the points of a triangle describing the ascertained limits of its occurrence, we have before us the present range of Notornis over a considerable area of very broken and rugged country."
+  },
+  "range18-1": {
+   "same": true,
+   "note": "All the words are in the picture; 'Notornis mantelli' is in italics with a small m, 'South Island' with capitals, as in the words.",
+   "words": "Since the casual discovery of the third example of Notornis mantelli mentioned above, an active search for this bird has been prosecuted in many parts of the South Island, but hitherto without success."
+  },
+  "range20-1": {
+   "same": true,
+   "note": "All the words are in the picture. 'Resolution' is divided at the line end (Resolu-tion) and is one word; the date reads 1849; a semicolon stands after 'Dusky Sound'; 'Hon.' has its full stop.",
+   "words": "The two fine specimens now in the British Museum (supposed to be male and female) were obtained through the exertions of our former President, the Hon. Walter Mantell, after whom the bird was named. The first of these was captured alive in 1849 by a party of sealers at Duck Cove, on Resolution Island, Dusky Sound; the second was caught by the Maoris on Secretary Island, opposite to Deas Cove, Thompson Sound."
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "All the words are in the picture. The print has curly double quotation marks round 'rabbiting', set off with spaces, which agree with the curly marks of the words; 'Maruroa Flat' and 'ridge pole' (two words, no hyphen) as given.",
+   "words": "A man who was engaged “rabbiting” on the run had camped on the Maruroa Flat, not far from the homestead. One day his dogs ran down a large bird, and on coming up he found it alive and unharmed. Taking the bird from the dogs, he deliberately killed it, took it to his tent, and hung it up to the ridge pole."
+  },
+  "habits5-1": {
+   "same": true,
+   "note": "All the words are in the picture. Notornis is in italics; 'Mantell's' has a curly apostrophe as in the words; the brackets round 'as already mentioned' are there.",
+   "words": "The weather had been exceptionally severe, and it is supposed that this was how the Notornis came to be found on the flats, having been driven down from the high country. The man who caught it said that it seemed quite tame, whereas Mantell’s bird (as already mentioned) made a vigorous resistance on being taken."
+  }
+ }
+}

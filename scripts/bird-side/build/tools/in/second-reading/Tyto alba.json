@@ -1,0 +1,125 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of heading: 'BARN OWL.' in capitals with a full stop, then 'Strix pratincola.' with a full stop. Clear print.",
+   "words": "BARN OWL. Strix pratincola."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Clear print; 're-lated' is divided at a line end. The picture runs on with the next sentence, not compared.",
+   "words": "The bird which forms the subject of the present paper is found in the warmer parts of the United States and Mexico, while closely related geographical races occur in the West Indies, Central and South America."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Clear print. 'America.' before and 'From' after are outside the words given.",
+   "words": "Along the Atlantic coast of the United States it is found casually as far north as southern New England and New York."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "Clear print; 'abun-dant' is divided at a line end. The marks after 'States' and after 'numerous' are small but have a tail and read as commas.",
+   "words": "From southern Virginia south and westward, including the southern tier of States, it is not numerous, although in California it is the most abundant Owl."
+  },
+  "range7-1": {
+   "same": true,
+   "note": "In the second line ('in the northern part') the last letter of 'the' is worn: only a left-hand curve like '(' or 'c' is left of it; it fits an 'e' but cannot be read for certain. All else is clear; 'appreci-able' is divided at a line end.",
+   "words": "It migrates more or less in the northern part of its range and there is an appreciable increase in the number of individuals to the southward during the fall months."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Clear print; commas after 'meadow', 'prairie' and 'lands' as in the words.",
+   "words": "It commonly resorts to the low meadow, prairie, and marsh lands, where its favorite prey abounds."
+  },
+  "food6-1": {
+   "same": true,
+   "note": "Clear print; no comma after 'rodents', commas after 'which' and 'habits', as in the words. A small speck stands under the 'e' of 'numbers'; it is not a mark of punctuation.",
+   "words": "Its food undoubtedly consists principally of several species of rodents which, from their great numbers and destructive habits, are a curse to the country they inhabit."
+  },
+  "food8-1": {
+   "same": true,
+   "note": "A very small dot stands at the foot of the line directly after 'of' in 'species of pouched'; it is much smaller and fainter than the full stops in the same lines and looks like a speck, but I cannot rule out a mark for certain. All else is clear.",
+   "words": "In California the favorite food of the Barn Owl is a species of pouched gopher."
+  },
+  "food13-1": {
+   "same": true,
+   "note": "Clear print; 'de-stroys' is divided at a line end.",
+   "words": "In the East its food consists largely of mice and rats, which it destroys with as much energy as it does the gophers in the West."
+  },
+  "nest8-1": {
+   "same": true,
+   "note": "Clear print; commas after 'range' and 'June', full stop after 'March'.",
+   "words": "Except in the more northern parts of its range, where it breeds as late as June, it is probable that the majority of eggs are deposited in March."
+  },
+  "nest10-1": {
+   "same": true,
+   "note": "Clear print; 'barrancas' is in italics (type style, not counted) and has a full stop after it.",
+   "words": "The most usual nesting site in the West is in cavities in the sides of gullies, which in California are called barrancas."
+  },
+  "nest13-1": {
+   "same": true,
+   "note": "Clear print; comma after 'States', full stop after 'chosen'.",
+   "words": "In the East the habit of nesting in buildings is more frequent than elsewhere in the United States, though various other locations are also chosen."
+  },
+  "range12-1": {
+   "same": true,
+   "note": "Clear print; 'ice-houses' has its hyphen inside the line, 'Smith-sonian' is divided at a line end.",
+   "words": "Barns, churches, cupolas of town halls, and ice-houses are used, and in the city of Washington a pair breeds in one of the towers of the Smithsonian Institution."
+  },
+  "nest14-1": {
+   "same": true,
+   "note": "A very small dot stands at the foot of the line directly after 'than' in 'more than a few'; it is much smaller than the full stop after 'hollow' and looks like a speck, but I cannot rule out a mark for certain. No comma after 'proper'; commas after 'cavity', 'bank' and 'bird', as in the words.",
+   "words": "The nest proper when placed in a cavity, whether of a tree or a bank, is usually nothing more than a few feathers from the parent bird, together with the accidental material found in the hollow."
+  },
+  "nest15-1": {
+   "same": true,
+   "note": "Clear print; 'Prof.' and 'Cal.' with full stops, commas after 'seven' and 'County'.",
+   "words": "The number of eggs in a nest is usually from four to seven, though Prof. Evermann found sets containing as many as ten in Ventura County, Cal."
+  },
+  "nest16-1": {
+   "same": true,
+   "note": "Clear print; no comma after 'deposited', comma after 'days'. A small speck stands in the space after 'first.' and before 'This', outside the words given.",
+   "words": "As a bird will occasionally begin to set soon after the first egg is deposited and as eggs are laid on alternate days, the last one will not hatch until two weeks after the first."
+  },
+  "habitat5-1": {
+   "same": true,
+   "note": "A very small dot stands at the foot of the line directly after 'bridge' in 'a bridge or among'; it is much smaller than the full stops in the picture and looks like a speck, but I cannot rule out a mark for certain. All else is clear.",
+   "words": "It usually sleeps during the day, sitting upright in a dark nook or crevice, in the shadow of a bridge or among the dense foliage of some grove or reedy marsh."
+  },
+  "nest18-1": {
+   "same": true,
+   "note": "In the third line a small dark speck stands just above and to the left of the 'a' of 'and' ('together, and colonies'), shaped rather like a grave accent or a turned comma; it looks like a blemish, not a quotation mark or accent, but I cannot be certain. 'con-sidered' is divided at a line end. All else is clear.",
+   "words": "Except in the breeding season the Barn Owl may be considered more or less gregarious, families of seven or ten individuals being often found together, and colonies of fifty or more have been observed."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Clear print. The print has single quotation marks of the curly form, a turned comma to open and an apostrophe to close, round 'snore.' and 'Monkey-faced Owl,' with the full stop and the comma inside the closing mark, as in the words. 'half-closed' and 'Monkey-faced' have their hyphens inside the line; semicolon after 'monkey'.",
+   "words": "Besides its shrieking or screeching note, which is heard more often in spring, it has a nasal one which has been termed a ‘snore.’ The peculiar and almost ludicrous expression of the physiognomy of this bird, as it sits upright with half-closed eyes, has suggested to the minds of many a fanciful resemblance to a monkey; hence the origin of the name ‘Monkey-faced Owl,’ which is a common appellation for the bird in many parts of the country, especially Florida."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "Clear print; commas after 'Owls', 'flight' and 'possible'.",
+   "words": "The plumage of this bird is even softer and more silky than that of the other Owls, and its flight, if possible, is more silent."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Clear print: 'wing, 13 to 14 inches', followed in the print by '(330 to 355mm);', which is outside the words given.",
+   "words": "wing, 13 to 14 inches"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Clear print: 'extent, about 45 inches'. The cut-out shows only these words of the line.",
+   "words": "extent, about 45 inches"
+  },
+  "habits4-1": {
+   "same": true,
+   "note": "Clear print; one comma, after 'appear'; 'Owl' with a capital.",
+   "words": "Soon after the sun has passed the horizon and the first indications of twilight appear, this Owl emerges from its retreat and hurries to the hunting ground."
+  },
+  "nest19-1": {
+   "same": true,
+   "note": "Clear print; 'one-half' has its hyphen inside the line.",
+   "words": "The period of incubation is from three to three and one-half weeks."
+  }
+ }
+}

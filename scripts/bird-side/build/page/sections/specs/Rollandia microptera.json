@@ -1,0 +1,789 @@
+{
+ "bird": "Rollandia microptera",
+ "slug": "titicaca-grebe",
+ "name": "Titicaca Grebe",
+ "sources": {
+  "wikipedia": "Titicaca_grebe",
+  "wikidata": "Q933705"
+ },
+ "why": [
+  "Both sources begin with the same thing: a grebe that cannot fly, tied to one high lake. So the lead is its flightlessness, told first by the article and then by the two writers of the 1869 book, who guessed it from the small wings; the book’s wood-cut of the head stands beside it.",
+  "The article is short and hedges much, so figures stand where it gives them (length, weight, two water depths, the share of pupfish, the burst speed, the estimate of 2003) and the lines keep every “probably” and “apparently”. The map rests on the article’s one sentence that names lands, because the book names a lake and a range of mountains only."
+ ],
+ "hero": {
+  "figure": "sclater1869-sclater1869-leaf391",
+  "alt": "A black-and-white engraving of a bird’s head seen from the side, facing right. The bill is long and pointed, the eye is round with a pale ring, and the feathers at the back of the head are drawn as a dark, shaggy tuft.",
+  "credit": "From P. L. Sclater and Osbert Salvin, 1869, p. 189, in the middle of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A grebe that cannot fly",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This grebe cannot fly at all. It lives on the altiplano of Bolivia and Peru, and its main population is on Lake Titicaca.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It will still run for considerable distances, using its wings to help.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1869 book calls its wings perfectly formed, yet remarkably small.",
+      "on": [
+       "size21"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The book’s two writers found them hardly larger than a Dabchick’s, and thought they could hardly be of use for flight.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–45",
+        "unit": "cm",
+        "as": "from 28 to 45 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "wt",
+        "fig": "600",
+        "unit": "g",
+        "as": "up to 600 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1869 book says it is rather smaller than Europe’s well-known Podiceps cristatus.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its colours are much like a red-necked grebe’s. Its belly is darker, though, and its throat patch is white and reaches down the neck almost to the breast.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Because the wings are short, its reddish-brown flanks usually show.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The iris of its eye is yellow, and so is the lower part of its bill.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Its head has dark ornamental plumes, a reduced remnant of a white-tufted grebe’s.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in fairly shallow water, in a patchwork of different habitats.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Water depth, reed belt",
+        "stat": {
+         "id": "reed-d",
+         "fig": "4",
+         "unit": "m",
+         "as": "up to 4 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Deepest water it lives in",
+        "other": true,
+        "stat": {
+         "id": "max-d",
+         "fig": "10",
+         "unit": "m",
+         "as": "up to about 10 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The reed belt consists mainly of totora.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high the lake lies, in an 1869 book",
+       "stat": {
+        "id": "elev",
+        "word": "size1",
+        "from": "upwards of 12,800 feet",
+        "to": "above the level of the sea"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Orestias pupfish, of its prey by mass",
+       "stat": {
+        "id": "pup",
+        "fig": "95",
+        "unit": "%",
+        "as": "Nearly 95%",
+        "on": [
+         "wp:Diet/p1/s2"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like every grebe, it lives mainly on fish.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Attacks on the Titicaca lake frog are known as well.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Whatever it eats is smaller than about 15 cm.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "So grown pejerrey, the fish of commercial interest, are far too large to be its food.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure; its source is a work on clutch size in birds."
+      },
+      {
+       "kicker": "Young in a clutch",
+       "stat": {
+        "id": "young",
+        "fig": "2",
+        "unit": "young",
+        "as": "usually 2 young",
+        "on": [
+         "wp:Reproduction/p1/s3"
+        ],
+        "q": "usually"
+       },
+       "whose": "It may be as many as 4."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Around December, more of the birds are found sitting on eggs than at any other time.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Still, about half of the adults seem to be breeding or looking after young at any one time.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "A pair with a territory of its own probably tries to breed once each year.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "breed1b",
+      "say": "Breeding possibly has no fixed season.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds in the reed belt. The game card gives its nest as a ground nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "card:nest"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "As a diver it is excellent.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Burst speed it reaches",
+       "stat": {
+        "id": "speed",
+        "fig": "3.5",
+        "unit": "km/h",
+        "as": "3.5 km/h",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Since it cannot fly, it presumably stays fairly much in one place.",
+      "on": [
+       "wp:Conservation_status/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The parents probably look after their young for a rather long time.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "The young are probably on their own at somewhat less than a year old.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "PER",
+      "BOL"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "altiplano of Peru and Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru and Bolivia are filled whole, though the sentence speaks only of their altiplano, and the bird’s main population is on one lake.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a sentence of Wikipedia’s that names Peru and Bolivia for their altiplano; both lands are filled whole. Lake Titicaca and the Andes, where an 1869 book places the bird (“among the Bolivian and Peruvian Andes”), are a lake and a range of mountains and are not drawn. The lakes Uru Uru, Poopó, Umayo and Arapa and the Rio Desaguadero, a river, all named below, are not drawn either. Europe, named in that book only as the home of another bird, is not filled.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng-book",
+     "size-book"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It spills over into other waters: the Rio Desaguadero, the lakes Poopó and Uru Uru, and small lakes that are joined to Lake Titicaca when a year is wet.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the past there were more birds. Several of those lakes, Umayo and Arapa among them, apparently had large permanent colonies, and may have them still.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-book",
+      "say": "An 1869 book says it was discovered on the Lake of Titicaca, and is in all probability confined to that one enormous lake, among the Andes of Bolivia and Peru.",
+      "on": [
+       "habitat1",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "the same status, Endangered. Its sentence puts the population at under 750 adults and names a source of 2006.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "All birds, estimated in 2003",
+        "stat": {
+         "id": "pop-all",
+         "fig": "2,500",
+         "unit": "birds",
+         "as": "individuals was estimated to be over 2,500",
+         "on": [
+          "wp:Conservation_status/p1/s5"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Mature birds, in that estimate",
+        "other": true,
+        "stat": {
+         "id": "pop-mat",
+         "fig": "750",
+         "unit": "birds",
+         "as": "more than 750 mature birds",
+         "on": [
+          "wp:Conservation_status/p1/s5"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Both bars come from one estimate, of 2003. Possibly there were up to 1,500 mature birds."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Grebes drown in gill nets. It was confirmed that this toll is considerable: potentially thousands of birds a year, in 2003.",
+      "on": [
+       "wp:Conservation_status/p1/s2",
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Counts late in the 20th century showed a fall from several thousand birds, at the time when gill nets of monofilament line came in, in the 1990s.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Apparently its numbers were lowest in 1999, after a severe drought brought them down, and have recovered somewhat since.",
+      "on": [
+       "wp:Threats/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Other threats than the nets probably matter only for a short while, in one place, or when several come together.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People do not usually hunt the grown birds, because their taste is of rancid fish, as with all grebes.",
+      "on": [
+       "wp:Threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The two writers of an 1869 book had met with only one other bird of this kind. It was in the Gallery of the British Museum, and Mr. Forbes had got it on Lake Titicaca as well.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Several spells of rather strong climate change have not ended this species, which evolved on the lake.",
+      "on": [
+       "wp:Threats/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are short-winged grebe and Titicaca flightless grebe.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Locally it is called zampullín del Titicaca.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1869 book calls it the Little-winged Grebe, Centropelma micropterum.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its two writers say the wings are so small that the species name Mr. Gould gave it fits particularly well.",
+      "on": [
+       "size21"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The book’s two writers gave it the genus name Centropelma themselves, for a striking thing about its tarsus: at the back, the scales stand out as two rows of spines.",
+      "on": [
+       "name21"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Sometimes it is put in Podiceps, or in Centropelma, a genus of this one species.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "By the book, Mr. David Forbes discovered the bird on the Lake of Titicaca, and Mr. Gould described it at a meeting of the Zoological Society of London on the 26th of March, 1868.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s1",
+   "why": "the same status (EN, Endangered) with the letters of its criteria; no year. The sentence adds that one letter of the listing does not fit the latest results."
+  },
+  {
+   "on": "wp:Conservation_status/p2/s2",
+   "why": "it tells why that letter was added (a dark reading of field data of 2001); it states no other status, and 2001 is older than Wikidata’s year."
+  },
+  {
+   "on": "wp:Conservation_status/p2/s3",
+   "why": "the same category, EN, with other criteria that the article thinks fitter; no other status and no year of listing."
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Young birds and adults out of breeding dress are duller and lack the head plumes; the young also have reddish stripes along each side of the head.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "Its genus holds one other species, the white-tufted grebe, which does not look much like it.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length; the white-tufted grebe is named with the head plumes"
+  },
+  {
+   "say": "Pondweeds (Potamogeton) rule the deeper parts of the lake, as far down as 14 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a fact of the lake’s plants, deeper than the water the grebe is said to live in; a third row would make the ruler say less clearly where the bird is"
+  },
+  {
+   "say": "A study found that grebes feel changes of their surroundings strongly.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the sentence speaks of grebes, not plainly of this species"
+  },
+  {
+   "say": "The survey of 2003 found the birds split into groups, with probably about 100 pairs at most in any single area.",
+   "on": [
+    "wp:Conservation_status/p2/s4"
+   ],
+   "why": "Conservation has its four tiles: the status, the estimate, the nets and the low point"
+  },
+  {
+   "say": "Local people may take eggs on a small scale, which is probably sustainable.",
+   "on": [
+    "wp:Threats/p1/s2"
+   ],
+   "why": "a lesser threat; the part says in one line that the other threats probably matter little"
+  },
+  {
+   "say": "Around Puno it may give up habitat because of pollution and boats; cutting too many reeds drives it off as well.",
+   "on": [
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5"
+   ],
+   "why": "lesser threats, left out for length"
+  },
+  {
+   "say": "Finer nets set for pupfish still drown young birds above all, and probably even draw them in, since the nets hold the food they like best.",
+   "on": [
+    "wp:Threats/p2/s2"
+   ],
+   "why": "a hard fact for a child’s page, and the nets already have two lines"
+  },
+  {
+   "say": "If fishermen turned from pupfish to the silversides, they, the grebes and the whole lake would likely gain.",
+   "on": [
+    "wp:Threats/p2/s4"
+   ],
+   "why": "a forecast of the article’s, not a fact about the bird"
+  },
+  {
+   "say": "The article judges that a survey of 2001, which found very few birds, must have gone wrong.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "the article’s own reasoning about its sources; told in doubts, not on the page"
+  },
+  {
+   "say": "It seems to recover quite well from falls in its numbers, as the lake keeps flooding and drawing back.",
+   "on": [
+    "wp:Threats/p1/s7"
+   ],
+   "why": "the line on the low point of 1999 already says the numbers came back somewhat"
+  },
+  {
+   "say": "The 1869 book says the tarsus is considerably shorter than the middle toe without the nail.",
+   "on": [
+    "name21"
+   ],
+   "why": "a measure for the specialist; the spines of the tarsus stand under Its names"
+  },
+  {
+   "say": "Among the other plants are water weeds under the surface, and duckweeds and Azolla that float.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a list of plants, left out for length"
+  },
+  {
+   "say": "The pejerrey is an introduced silverside, and the grebe does not usually take it.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the line on the size of its prey already says that grown pejerrey are too large"
+  },
+  {
+   "say": "Nobody knows how much the birds wander before they take up territories for breeding.",
+   "on": [
+    "wp:Conservation_status/p2/s5"
+   ],
+   "why": "left out for length; the line above it keeps the article’s “presumably”"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Titicaca grebe”, the revision of 11 October 2026: no wingspan in a sentence, a list, a table, a caption or the box. Sclater and Salvin, 1869, pp. 189–190, the passages held: the wings are called very small, with no measure. Wikidata, item Q933705: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the book’s wood-cut on p. 189 shows a head only, without lettering; the description says what is seen and does not name the bird.",
+  "The nest: no sentence of the article and no passage of the book describes a nest. The checker asks Nesting for a line with the word nest, so that line gives where the bird breeds (the article) and the nest type the game card prints, named as the card’s; the card’s own tile stands under it.",
+  "The clutch: the article counts young, not eggs, in a clutch (usually 2, at most 4). Wikidata’s 2, whose source is a work on clutch sizes, stands under “Eggs in a clutch”, and the article’s figure beside it under a name of its own.",
+  "How many birds: the sentence that gives the status has under 750 adults (its source is of 2006); the estimate of 2003 has over 2,500 birds with over 750 mature, possibly 1,500; and the article itself calls an earlier survey of 2001 faulty. The first stands beside the status as the article’s, the second on a ruler; they are not made to agree.",
+  "S3: four sentences speak of the status. The first (the IUCN’s class, with a source of 2006) stands beside Wikidata’s status; the three on the criteria are named in status_read, the second and third of them by the writer’s reading, since the generator’s words do not find them.",
+  "The 1869 book holds the species in all probability confined to Lake Titicaca; the article has its main population there and names more lakes and a river as overflow. Both are told in Range, each as its source’s.",
+  "The map: the book names the Lake of Titicaca and “the Bolivian and Peruvian Andes”, a lake and a range of mountains named by two lands’ adjectives; by the rule of names neither fills an area, so the page has no fill of the book’s and no list of the book’s places. Peru and Bolivia are filled whole, as one place, for the article’s sentence (clause: part, the altiplano; ruling 4 of 7 Dec 2026). The line under the map says so, and names the lake, the mountains, four more lakes, a river and Europe as not drawn or not filled, each with its reason. Whether the altiplano is small beside either land the sources do not say; both are filled.",
+  "Kind of fill: “lives”, not “all year”: the article only presumes that the bird stays in place.",
+  "The frog: the sentence gives a reason for the attacks that cannot be followed as written; the page tells only that attacks are known.",
+  "The deaths in nets: the sentence says thousands potentially, in a year, and dates it 2003; the line keeps the hedge and the year as they stand.",
+  "The weight’s place (Description, paragraph 1, sentence 2) holds two sentences of the article in one; the figure is read in the first.",
+  "Food pictures: the build has no picture of a fish, and the frog is said to be attacked, not eaten; so Food has lines and a figure, and no picture.",
+  "Podiceps cristatus and the Dabchick are left as the book names them; the passages do not give other names for them.",
+  "Length: 58 statements and 1074 words on the face (the legend, the fixed lines and the long line under the map are counted); fifteen more facts stand under candidates.",
+  "The picture’s description and credit are not yet read by a reader of pictures; that reading comes after the writing."
+ ]
+}

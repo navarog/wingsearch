@@ -1,0 +1,30 @@
+{
+ "bird": "Porphyrio hochstetteri",
+ "fills": [
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "South-west portion of South Island",
+   "fact": "map1",
+   "why": "“the ascertained limits of its occurrence”",
+   "why_fact": "map1w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Resolution Island",
+   "why": "an island; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "Secretary Island in Thompson Sound",
+   "why": "an island in a sound; no area of the map’s set has either name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the eastern side of Te Anau Lake",
+   "why": "one side of a lake; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

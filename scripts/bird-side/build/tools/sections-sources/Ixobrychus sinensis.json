@@ -1,0 +1,26 @@
+{
+ "bird": "Ixobrychus sinensis",
+ "files": {
+  "sections/wikipedia/Yellow_bittern.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow_bittern",
+   "fetched": "2026-12-06T16:58:17Z",
+   "bytes": 172181,
+   "sha256": "6ecaef1a7ee9c81d3d341880da256fd55a82372075d2301cc33e7bb85b754c30",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q888536.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q888536.json",
+   "fetched": "2026-12-05T05:29:07Z",
+   "bytes": 162838,
+   "sha256": "7566ae0b787c9b1c6693ca2d19649989e5cf20fd599defcae0ae694754601753",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q888536.html": {
+   "url": "https://www.wikidata.org/wiki/Q888536",
+   "fetched": "2026-12-06T16:58:43Z",
+   "bytes": 586174,
+   "sha256": "f880e9450f66a6530f810492281088e296e27854c945ea1da36415e9b5974044",
+   "licence": "CC0 1.0"
+  }
+ }
+}
