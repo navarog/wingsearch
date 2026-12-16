@@ -1,0 +1,38 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "D. æsti'va.",
+     "picture_has": "D. æsti′va.",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark stands at the same place in both (after 'æsti'), but its form differs: the print has a slanted stroke like a prime or acute stress mark, the words have a straight typewriter apostrophe (U+0027). Nothing is left out or added; it is only the form of the mark. All else agrees: the three ligatures are æ (the two italic ones, 'æstiva' and 'æstas', are small and an italic æ is close to an italic œ, I read them as æ like the clear bold one); the English names are printed in capitals and small capitals as type style and agree with the words in their large capitals (Summer Warbler, Summer Yellow-bird divided 'YEL-LOW-BIRD' at a line end, Yellow-poll Warbler, Blue-eyed Yellow Warbler, Golden Warbler); 'Wild Canary.' stands in curly double quotation marks with the full stop inside. The cut-out goes on with 'Adult ...', which is not compared.",
+   "words": "D. æsti'va. (Lat. æstiva, summery; æstas, summer.) Summer Warbler. Summer Yellow-bird. Yellow-poll Warbler. Blue-eyed Yellow Warbler. Golden Warbler. “Wild Canary.”",
+   "then": "kept: looked at again on the cut-out of the heading’s lines: the mark after “æsti” is the book’s stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Figures 4.75–5.00, 7.50–7.75, 2.50, 2.00 agree; the decimal points stand on the line as full stops, not raised; short dashes between the figures of a range; semicolons after 5.00, 7.75 and 2.50, full stop after 2.00.",
+   "words": "Length 4.75–5.00; extent 7.50–7.75; wing 2.50; tail 2.00."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Clear print, every character agrees; 'N. Am.,' with both full stops and the comma.",
+   "words": "N. Am., everywhere in woodland, gardens, orchards, parks, and even city streets, a beautiful, abundant, and familiar little bird."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Every character agrees. Figures 4–5, 0.64–0.69 × 0.48–0.53 with decimal points on the line. 'grayish-' stands at a line end before 'or greenish-white': a hanging hyphen, kept in the words. The last figure of 0.53 is printed a little heavy but reads as 3.",
+   "words": "Nests throughout its range, in fruit or shade trees, shrubbery and brushwood, building a neat, compact, and durable nest of soft vegetable and animal substances felted together; eggs commonly 4–5, 0.64–0.69 × 0.48–0.53, grayish- or greenish-white, variously dotted and blotched with reddish-brown and lilac shades."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Clear print, every character agrees; hyphens in 'rose-tinted', 'fruit-orchard' and 'bird-life' stand inside their lines.",
+   "words": "The color of this precious gem makes a pretty spot as it flits through the verdure of the grove or plays amidst the rose-tinted blossoms of the fruit-orchard; and its sprightly song is one of the most familiar sounds of bird-life during the season when the year renews its youth."
+  }
+ }
+}

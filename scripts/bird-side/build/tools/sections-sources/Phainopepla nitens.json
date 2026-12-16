@@ -1,0 +1,26 @@
+{
+ "bird": "Phainopepla nitens",
+ "files": {
+  "sections/wikipedia/Phainopepla_nitens.html": {
+   "url": "https://en.wikipedia.org/wiki/Phainopepla_nitens",
+   "fetched": "2026-12-16T02:08:54Z",
+   "bytes": 239846,
+   "sha256": "430241c4c0f646ce1620cc0a3c92a9d682c6ba5a7af7812eca768d112e5e5870",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1188364.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1188364.json",
+   "fetched": "2026-12-05T05:49:53Z",
+   "bytes": 132768,
+   "sha256": "335bf15c9aace05f3fc0b1e8b5461a0a532fe6c165a703ad045abcc12d3621d4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1188364.html": {
+   "url": "https://www.wikidata.org/wiki/Q1188364",
+   "fetched": "2026-12-16T03:33:13Z",
+   "bytes": 482395,
+   "sha256": "69d2d583e4411d6fa7c63bf175124f0883b1ebefe845af1fc4a115720c0106a7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

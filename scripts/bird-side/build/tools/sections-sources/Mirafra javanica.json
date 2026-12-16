@@ -1,0 +1,40 @@
+{
+ "bird": "Mirafra javanica",
+ "files": {
+  "sections/wikipedia/Horsfield%27s_bush_lark.html": {
+   "url": "https://en.wikipedia.org/wiki/Horsfield%27s_bush_lark",
+   "fetched": "2026-12-07T14:12:44Z",
+   "bytes": 179527,
+   "sha256": "541fa921e62a1e6e3c698ec045dd44fec8364518c7902c6311173a6804bb24fb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1083050.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1083050.json",
+   "fetched": "2026-12-05T03:02:48Z",
+   "bytes": 132037,
+   "sha256": "e6ef0d0086e81cbfdd549b7403044edfecca33974f016798ea9209038a008269",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1083050.html": {
+   "url": "https://www.wikidata.org/wiki/Q1083050",
+   "fetched": "2026-12-16T02:08:17Z",
+   "bytes": 473601,
+   "sha256": "f5b1caf0ff658c08c24cbabffc92066a40a482f04dab226483bd26caf410973b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2743822.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2743822.json",
+   "fetched": "2026-12-14T06:25:48Z",
+   "bytes": 114745,
+   "sha256": "8363bf8fbea7eded46875d98af0b1d18f752927c0cafce0d43616c9b10d8548b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q2743822.html": {
+   "url": "https://www.wikidata.org/wiki/Q2743822",
+   "fetched": "2026-12-16T02:08:22Z",
+   "bytes": 413547,
+   "sha256": "edf8c911e5c5b9045af497045adfccb86c154a5656cfc3a4b8a7cea1981cf0eb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

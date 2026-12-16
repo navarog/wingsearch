@@ -1,0 +1,308 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phainopepla nitens",
+ "common": "Phainopepla",
+ "card": {
+  "id": 589,
+  "common": "Phainopepla",
+  "set": "promoUS",
+  "points": 3.0,
+  "wingspan_cm": 28,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Ornithologists have recorded this striking silky- flycatcher mimicking several other species.",
+  "power": "Activate a “When Activated” (brown) power on an adjacent bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 417,
+   "page": "361",
+   "lines": [
+    [
+     417,
+     8
+    ],
+    [
+     417,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "361",
+     "text_layer": "P. ni'tens. (Lat. nitens, shining.) Shining Fly-snapper.",
+     "text": "P. ni'tens. (Lat. nitens, shining.) Shining Fly-snapper.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. nitens, “Shining Fly-snapper”: the card’s bird, under the species name it has today; the P. is the genus of the heading before it (Phainopepla, on the page before)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark after “ni” is the book's stress mark, a short slanted stroke set high after the stressed syllable; it is set as ' here as in every heading of this book in the build, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "ni'tens (straight apostrophe after \"ni\")",
+        "picture_has": "ni′tens (a stress mark after \"ni\": a short straight slanting stroke, like a prime, with no round head)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is neither left out nor added, but the words set it as a straight apostrophe where the print has a prime-shaped stress mark; this is a difference of the form of the mark only. Everything else agrees: letters, the full stops, the brackets, the comma, the hyphen. The English name is printed in capitals and small capitals (large S and F, the rest small capitals, the s of SNAPPER a small capital), which I took as type style and so as agreeing with \"Shining Fly-snapper\". The mark is small in the cut-out; I can see it is a slanting stroke but cannot measure its shape more finely than that.",
+      "words": "P. ni'tens. (Lat. nitens, shining.) Shining Fly-snapper.",
+      "then": "kept: enlarged to 400 %, the mark after “ni” is the book's stress mark, a short slanted stroke set high after the stressed syllable; it is set as ' here as in every heading of this book in the build, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 417,
+   "page": "361",
+   "lines": [
+    [
+     417,
+     10
+    ],
+    [
+     417,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "361",
+     "text_layer": "Length about 7.50; extent 11.50; wing 3.50-3.70; tail 3.50- 4.12; bill 0.40-0.50; tarsus 0.60-0.66; middle toe and claw 0.66-0.75.",
+     "text": "Length about 7.50; extent 11.50; wing 3.50–3.70; tail 3.50–4.12; bill 0.40–0.50; tarsus 0.60–0.66; middle toe and claw 0.66–0.75.",
+     "differences": [
+      {
+       "text_layer": "3.50-3.70",
+       "scan": "3.50–3.70"
+      },
+      {
+       "text_layer": "3.50- 4.12",
+       "scan": "3.50–4.12"
+      },
+      {
+       "text_layer": "0.40-0.50",
+       "scan": "0.40–0.50"
+      },
+      {
+       "text_layer": "0.60-0.66",
+       "scan": "0.60–0.66"
+      },
+      {
+       "text_layer": "0.66-0.75",
+       "scan": "0.66–0.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 417,
+   "page": "361",
+   "lines": [
+    [
+     417,
+     16
+    ],
+    [
+     417,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "361",
+     "text_layer": "Middle and Western Provinces, U. S., from Utah, Nevada, and Colorado southward in Lower California and Mexico.",
+     "text": "Middle and Western Provinces, U. S., from Utah, Nevada, and Colorado southward in Lower California and Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 417,
+   "page": "361",
+   "lines": [
+    [
+     417,
+     17
+    ],
+    [
+     417,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "361",
+     "text_layer": "A bird of remarkable characters and appearance, restless and vigilant; feeds on berries and insects; sings beautifully.",
+     "text": "A bird of remarkable characters and appearance, restless and vigilant; feeds on berries and insects; sings beautifully.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 417,
+   "page": "361",
+   "lines": [
+    [
+     417,
+     19
+    ],
+    [
+     417,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "361",
+     "text_layer": "Nest a slight shallow structure, about 4.00 in diameter by 2.50 high, with a cavity about 2.00 deep, saddled on a bough, loosely fabricated of twigs, plant- fibres, and down; eggs 2-5",
+     "text": "Nest a slight shallow structure, about 4.00 in diameter by 2.50 high, with a cavity about 2.00 deep, saddled on a bough, loosely fabricated of twigs, plant-fibres, and down; eggs 2–5",
+     "differences": [
+      {
+       "text_layer": "plant- fibres",
+       "scan": "plant-fibres"
+      },
+      {
+       "text_layer": "2-5",
+       "scan": "2–5"
+      }
+     ]
+    },
+    {
+     "leaf": 417,
+     "page": "361",
+     "text_layer": "averaging 0.93 X 0.65, greenish-white, distinctly and profusely speckled with blackish or dark brown.",
+     "text": "averaging 0.93 × 0.65, greenish-white, distinctly and profusely speckled with blackish or dark brown.",
+     "differences": [
+      {
+       "text_layer": "0.93 X 0.65",
+       "scan": "0.93 × 0.65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "food1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "range1",
+  "food1",
+  "nest1"
+ ]
+}

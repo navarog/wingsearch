@@ -1,0 +1,789 @@
+{
+ "bird": "Tyto alba",
+ "slug": "barn-owl",
+ "name": "Barn Owl",
+ "sources": {
+  "wikipedia": "American_barn_owl",
+  "wikidata": "Q468015",
+  "wikidata_status": "Q25317"
+ },
+ "why": [
+  "The barn owl is the owl that hunts by ear: the article has it finding prey in complete darkness and flying without a sound, and the 1893 book praises its silent flight too. So the lead is the hunt by ear. The page has no picture: no figure of the book is offered.",
+  "The 1893 book is an account of what this owl eats and how it nests, so Food and Nesting carry the book’s lines beside the article’s. The book’s two measures of the wings stand on one ruler. The map is the book’s two lands, with South America from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hunting by ear",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It hunts by night. Even in complete darkness it can find its prey: it goes by its sharp hearing and does not need to see.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Diet_and_feeding/p5/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its ears are not set evenly on its head, which helps it tell where a sound comes from and how far off it is.",
+      "on": [
+       "wp:Diet_and_feeding/p5/s1",
+       "wp:Diet_and_feeding/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Like most owls, a barn owl flies silently. Its flight feathers carry tiny saw-teeth in front and a hair-like fringe behind, which help to cut down the noise.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1893 book: its feathers are even softer and more silky than other owls’, and its flight, if possible, more silent.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Barn owls live nearly all over the world. This page tells of the barn owl of North and South America: usually counted as one group of barn owls, by a few authorities as a species of its own.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "One wing",
+       "stat": {
+        "id": "wing",
+        "number": "number1"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "number2"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "wing",
+        "label": "One wing"
+       },
+       {
+        "of": "span",
+        "label": "Wings spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a pale owl of middling size. Its wings are long, and its tail is short and rather square.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its pale face is shaped like a heart, with black eyes. On a flying bird it looks like a flat mask.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Within a population the female is, on average, the larger. Among barn owls a large subspecies’ strong female weighs over 550 g; a male is typically lighter by about 10%.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open country is its home: farmland, for one, or grassland broken by some woodland. It usually lives below 2,000 metres.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1893 book: it commonly goes to low meadows, prairies and marshes, where its favourite prey is plentiful.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Among its roosts are chimneys, hay sheds, unused buildings, cracks in cliffs and holes in trees.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1893 book: it usually sleeps by day, upright in a dark nook, in the shadow of a bridge, or among thick leaves in a grove or reedy marsh.",
+      "on": [
+       "habitat5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food6",
+        "from": "rodents",
+        "to": "rodents"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”, an 1893 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Of what it eats in the United States, 95% is usually small mammals, such as rodents.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Voles are what it eats most in North America; shrews are next.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1893 book: in California its favourite food is a kind of pouched gopher. In the East it lives largely on mice and rats.",
+      "on": [
+       "food8",
+       "food13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A barn owl hunts on the wing: it flies slowly to and fro over the ground and hovers above spots where prey may hide.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–9",
+        "unit": "eggs",
+        "as": "eggs (range two to nine)",
+        "on": [
+         "wp:Breeding/p5/s4"
+        ]
+       },
+       "whose": "About five on average.",
+       "also": {
+        "label": "An 1893 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest15",
+         "from": "usually from four to seven",
+         "to": "usually from four to seven"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:Breeding/p5/s7"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1893 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest19",
+         "from": "from three to three and one-half weeks",
+         "to": "from three to three and one-half weeks"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Barn owls nest in holes: the big nest of another bird, a crack in a cliff face, a hole in a tree, or some other structure.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1893 book: in the West its most usual nesting place is a hole in the side of a gully; in the East it nests in buildings more often than elsewhere in the United States.",
+      "on": [
+       "nest10",
+       "nest13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It gathers nothing for a nest. But the sitting female pulls in the furry, dry matter of her pellets, and the chicks hatch onto a carpet of torn-up pellets.",
+      "on": [
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are white and chalky. The female lays one every second day, and she starts to sit once the first egg is there.",
+      "on": [
+       "wp:Breeding/p5/s4",
+       "wp:Breeding/p5/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "So the hatching drags on, and several weeks may lie between the oldest chick and the youngest.",
+      "on": [
+       "wp:Breeding/p5/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Often it starts to stir a little before dusk. Now and then one is seen in daylight, on its way from one roost to another.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Barn owls are usually faithful to a single mate as long as both birds live.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1893 book tells of a shrieking or screeching note, heard more often in spring, and of a nasal one that has been called a snore.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An angry barn owl, disturbed at its roost, sways its lowered head from side to side. Otherwise it may stretch the head forward, droop its wings, hiss and snap its beak.",
+      "on": [
+       "wp:Predators_and_parasites/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1893 book: outside the breeding season families of seven or ten are often found together, and colonies of fifty or more have been seen.",
+      "on": [
+       "nest18"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "MEX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the warmer parts of the United States and Mexico",
+       "to": "the warmer parts of the United States and Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "closely related geographical races",
+       "to": "Central and South America"
+      },
+      "why": "the book gives these lands to closely related races, not to the bird of its own account, so these words fill nothing; South America is filled for a sentence of Wikipedia’s instead"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "as far north as",
+       "to": "New York"
+      },
+      "why": "a limit of the range, where the book has the bird only “casually”"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "From southern Virginia south and westward",
+       "to": "the southern tier of States"
+      },
+      "why": "a starting point, two directions and a row of states that is no area of the map’s set; all of it lies inside the filled main part of the United States"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (its main part) and Mexico are filled whole, though the 1893 book speaks of their “warmer parts”. It names neither Alaska nor Hawaii, and they are not filled. Not drawn: the lands the book gives to “closely related geographical races”, and its limits and directions.",
+    "on": [
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States and Mexico are filled from a book of 1893, South America for a sentence of Wikipedia’s, on which the first line below rests. That sentence names North America too; there only the book’s two lands are filled. Hawaii is left plain: people brought the bird there.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The American barn owl has North America and South America as its native lands.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "People have brought it to Hawaii: to the island of Kauai, to keep rodents down. It took hold there, but was found to feed on native birds as well.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1893 book found it in the warmer parts of the United States and Mexico: not numerous from southern Virginia south and west, yet the most abundant owl in California.",
+      "on": [
+       "range2",
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1893 book: in the northern part of its range it migrates more or less, and in the fall months its numbers grow noticeably towards the south.",
+      "on": [
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Barn owls are fairly common through most of their range. But numbers have fallen in many areas of the United States, most sharply in the Midwest.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Wisconsin and in Iowa people consider it endangered locally.",
+      "on": [
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Of the causes of the decline, loss of habitat may do the most harm. In much of North America, more intensive farming has often meant the loss of rough grassland, where it finds food best.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Poisons brought severe local declines to some populations, and particularly to those of North America: DDT and its kind in the mid-1900s, rat poisons late in that century.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Nest boxes, set up below the eaves of a building or elsewhere, can be very successful: they raise the number of owls in a place.",
+      "on": [
+       "wp:Status_and_conservation/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "The oldest wild barn owl on record in America lived 11 and a half years.",
+      "on": [
+       "wp:Lifespan/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Studies have shown that one barn owl may eat a vole or more each night, or as much of other food: about 23% of its own weight.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "For their weight, barn owls eat more rodents than, possibly, any other animal.",
+      "on": [
+       "wp:Diet_and_feeding/p5/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1893 book: in the city of Washington a pair was breeding in one of the towers of the Smithsonian Institution.",
+      "on": [
+       "range12"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In North America it tends to nest in higher holes. The reason given: raccoons may prey on the nests.",
+      "on": [
+       "wp:Breeding/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1893 book calls it the Barn Owl and gives it the scientific name Strix pratincola.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1893 book: in many parts of the country, especially Florida, it was commonly called the Monkey-faced Owl. Sitting upright with half-closed eyes, it reminded many people of a monkey.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In many places country people traditionally took barn owls for birds of evil omen. Common names such as ghost owl, death owl and demon owl show it.",
+      "on": [
+       "wp:Status_and_conservation/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Within one population males tend, on average, to be paler than females and to have fewer spots underneath.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a fine point of plumage; Size and look has its four tiles"
+  },
+  {
+   "say": "For hunting it likes best the edge of a wood, or a strip of rough grass next to pasture.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the line on open country says where it lives; the page ran long"
+  },
+  {
+   "say": "It may also watch from a branch, a fence post or another lookout.",
+   "on": [
+    "wp:Diet_and_feeding/p3/s2"
+   ],
+   "why": "the line on hunting on the wing stands; the page ran long"
+  },
+  {
+   "say": "When a pair chase each other in flight they screech often; the male’s screech is high and trembling, and the female screeches lower and more harshly.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the voice keeps to the 1893 book’s two notes; the page ran long"
+  },
+  {
+   "say": "An 1893 book: soon after sunset, at the first signs of twilight, it comes out of its retreat and hurries to its hunting ground.",
+   "on": [
+    "habits4"
+   ],
+   "why": "the article’s line on dusk says the same hour; the page ran long"
+  },
+  {
+   "say": "An 1893 book: along the Atlantic coast it was found casually as far north as southern New England and New York.",
+   "on": [
+    "range3"
+   ],
+   "why": "a limit of the range in 1893; the line under the map’s legend names the book’s limits; the page ran long"
+  },
+  {
+   "say": "In the United States birds that move away typically go 80 and 320 km, and the farthest travellers end some 1,760 km from where they began.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "the sentence joins its two usual distances with “and”, so it cannot be told whether a span is meant; not shown"
+  },
+  {
+   "say": "Farmers, the article says, often get more from these owls than from poison against rodent pests.",
+   "on": [
+    "wp:Diet_and_feeding/p5/s8"
+   ],
+   "why": "near to the fun fact on rodents; the page ran long"
+  },
+  {
+   "say": "By their sixth week the young are of adult size, by the ninth they are fully fledged; they still depend on their parents up to an age of about 13 weeks.",
+   "on": [
+    "wp:Breeding/p6/s8",
+    "wp:Breeding/p6/s9"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "A female is ready to breed when she is 10 to 11 months old; a male sometimes waits until the next year.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "An 1893 book: most eggs are probably laid in March, and as late as June in the more northern parts of its range. The article has most nesting in North America between March and June.",
+   "on": [
+    "nest8",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the two sources agree; Nesting has its four tiles"
+  },
+  {
+   "say": "An 1893 book: Prof. Evermann found sets of as many as ten eggs in Ventura County, California.",
+   "on": [
+    "nest15"
+   ],
+   "why": "one collector’s find; the book’s usual four to seven stands under the figure"
+  },
+  {
+   "say": "An 1893 book: a nest in a hole is usually nothing more than a few feathers of the parent bird and whatever happened to lie in the hollow.",
+   "on": [
+    "nest14"
+   ],
+   "why": "the article’s line on the pellets tells what lies under the eggs; the page ran long"
+  },
+  {
+   "say": "An 1893 book: eggs are laid on alternate days and a bird will occasionally begin to sit soon after the first, so the last does not hatch until two weeks after the first.",
+   "on": [
+    "nest16"
+   ],
+   "why": "the article’s line tells the same of the laying; for the hatching it gives several weeks, the book two; the page keeps the newer source"
+  },
+  {
+   "say": "It seems to leave earthworms alone, even when there are plenty of them and other prey is scarce.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ],
+   "why": "what it does not eat; the page ran long"
+  },
+  {
+   "say": "A wild barn owl lives about four years on average; captive birds may reach twenty years or more.",
+   "on": [
+    "wp:Lifespan/p1/s5",
+    "wp:Lifespan/p1/s2"
+   ],
+   "why": "Conservation has its four tiles; the American record for a wild bird stands there"
+  },
+  {
+   "say": "Great horned owls are noted hunters of barn owls; in one study from Washington, barn owls were 10.9% of what the great horned owls there ate.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s2",
+    "wp:Predators_and_parasites/p1/s3"
+   ],
+   "why": "a figure about another bird’s food; the page ran long"
+  },
+  {
+   "say": "The largest-bodied barn owls are an island race, of Cuba and Jamaica.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a detail of one race; the sentence begins with a “However” whose other half the article no longer has"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Which barn owl: the card’s name is used for barn owls of nearly every continent. The article is about the barn owl of North and South America; the 1893 book’s account is of the barn owl of the United States and Mexico. The page tells of that bird. One line of the lead says so, from the article’s opening, with its hedges and without a scientific name. A line that rests on a sentence about barn owls at large says “barn owls” and no more than the sentence does.",
+  "Sentences that tell of birds of other lands carry no line: the two on the spotting of birds of continental Europe (wp:Description/p2/s5 and s6), the one on how prey is eaten, whose examples are animals of Africa (wp:Diet_and_feeding/p4/s1), and those on breeding and moult in the tropics (wp:Breeding/p1/s1 to s3, wp:Moulting/p2/s5 and s6).",
+  "The data set AnAge: no line of it is asked for. Its row stands under the card’s scientific name, which takes in the barn owls of other continents, so its figures are not taken as this page’s bird’s. Nesting has the article’s clutch as its figure.",
+  "The clutch: the article gives about five eggs on average, with two to nine as the range; the 1893 book has usually four to seven, and sets of as many as ten in one county of California. The figure is the article’s range, with its average in the small line and the book’s usual number in the book’s words under it.",
+  "The days on the eggs: the article has about 30 days, the 1893 book three to three and a half weeks. Both are shown, each as its source’s.",
+  "The hatching: the article has the youngest chick several weeks behind the oldest; the 1893 book has the last egg hatch two weeks after the first. The line gives the article’s; the book’s is among the candidates.",
+  "The weight: the only weight in the article’s sentences is one of over 550 g, said of a strong female of a large subspecies of barn owls at large. It stands in a line that says so, not as a figure.",
+  "The wings: the two measures are the 1893 book’s, 13 to 14 inches for the wing and about 45 inches for the extent, turned into centimetres. “Extent” is taken as the spread of both wings. The article’s sentences give no length and no wingspan.",
+  "The sounds: the article sets two words for the chicks’ sounds in quotation marks; the page shows neither. The voice is told from the 1893 book, in plain words.",
+  "The map, the book: its bird is found in “the warmer parts of the United States and Mexico”. The United States is drawn as its main part, for the book names neither Alaska nor Hawaii, and Mexico whole; “warmer parts” is no area of the map’s set. The West Indies, Central America and South America are given by the book to closely related races, so they are not the book’s fill for this bird.",
+  "The map, the article: South America is filled for the sentence that gives the bird both Americas as its native lands (clause: named). The same sentence names North America; a fill of that continent would cover both of the book’s fills, which the generator does not build, so the book’s two lands stand there and Canada, Central America and the Caribbean stay plain. The line under the map says so. Hawaii, to which people brought the bird, is not filled.",
+  "Named by a source and not filled: southern New England and New York (a limit, and “casually”); Virginia and the southern tier of states (a starting point and directions, inside the filled main part); California (the book’s most abundant owl there; it lies inside the filled main part and has no fill of its own); Florida (where a name is used); Ventura County (where sets of eggs were found); the city of Washington (where one pair bred); Kauai in Hawaii (brought there by people); Cuba and Jamaica (named for the size of an island race); Iowa and Wisconsin (a listing); Washington (a study of another owl’s food).",
+  "The status: Wikidata’s least concern, of the Red List’s edition 2021.3. Two sentences of the article speak of a status and are named in status_read; the listing in Iowa and Wisconsin stands as an ordinary line of Conservation.",
+  "Wikidata: the one other statement the reader tool knows is a range map image without a source. It is not shown, and nothing is read from a map of someone else’s.",
+  "Length: the map with its legend and its lines takes a good part of the words on the face. The facts cut for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "says only that barn owls are not counted as threatened across the world: no other status than least concern, and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s5",
+   "why": "a listing in two states of the United States, not the Red List’s; it names no year"
+  }
+ ]
+}
