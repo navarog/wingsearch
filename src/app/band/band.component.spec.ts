@@ -18,6 +18,15 @@ import { HeadForm } from './head-form'
 import { headStandIns } from './head-form.fake'
 import { DOORS_FROM, THIN_FROM } from './head-widths'
 
+/**
+ * Whether a part takes no key and is not said to a screen reader: `inert`, and `aria-hidden` with
+ * it, which is what a reader of roles goes by. The two go together, or the answer is neither word.
+ */
+function kept(part: Element): boolean | string {
+  const [inert, unsaid] = [part.hasAttribute('inert'), part.getAttribute('aria-hidden') === 'true']
+  return inert === unsaid ? inert : `inert: ${inert}, aria-hidden: ${unsaid}`
+}
+
 // The band at the head of the page, the list's and Birdle's alike: the site's name with what the
 // site is, which together are one link to the list, the logo's bird, and the doors to the parts of
 // the site. The first door, "Cards", is the band's own; the others are handed in by the page's shell.
@@ -396,17 +405,17 @@ describe('BandComponent', () => {
       async () => {
         drawn(THIN_FROM)
         await scrolled(false)
-        expect([home().hasAttribute('inert'), hidden('a.home')]).toEqual([false, false])
+        expect([kept(home()), hidden('a.home')]).toEqual([false, false])
         await scrolled(true)
         expect(header().getAttribute('data-head')).toBe('thin')
-        expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([true, true, true])
+        expect([kept(home()), hidden('a.home'), hidden('.wordmark')]).toEqual([true, true, true])
         // The bird and the doors are the band's own in this window: shown, said and given a key as at the top.
         expect(header().classList).not.toContain('flies')
-        expect([one('.mid').hasAttribute('inert'), hidden('.logobird'), hidden('nav.doors'), getComputedStyle(one('nav.doors')).opacity])
+        expect([kept(one('.mid')), hidden('.logobird'), hidden('nav.doors'), getComputedStyle(one('nav.doors')).opacity])
           .toEqual([false, false, false, '1'])
         await scrolled(false)
         expect(header().getAttribute('data-head')).toBe('tall')
-        expect([home().hasAttribute('inert'), hidden('a.home'), hidden('.wordmark')]).toEqual([false, false, false])
+        expect([kept(home()), hidden('a.home'), hidden('.wordmark')]).toEqual([false, false, false])
       })
 
     it('does not show, say or give a key to its bird and its doors either, while the head is thin and the thin head has them', async () => {
@@ -416,9 +425,9 @@ describe('BandComponent', () => {
       fixture.detectChanges()
       await scrolled(false)
       expect(header().classList).toContain('flies')
-      expect([one('.mid').hasAttribute('inert'), hidden('.logobird'), hidden('nav.doors')]).toEqual([false, false, false])
+      expect([kept(one('.mid')), hidden('.logobird'), hidden('nav.doors')]).toEqual([false, false, false])
       await scrolled(true)
-      expect([home().hasAttribute('inert'), one('.mid').hasAttribute('inert')]).toEqual([true, true])
+      expect([kept(home()), kept(one('.mid'))]).toEqual([true, true])
       expect([hidden('a.home'), hidden('.logobird'), hidden('nav.doors'), hidden('nav.doors > a.door')]).toEqual([true, true, true, true])
       await scrolled(false)
       expect(band.querySelectorAll('[inert]').length).toBe(0)
@@ -433,7 +442,7 @@ describe('BandComponent', () => {
       watcher.sees([lower, true], [upper, true])
       // On its way, or there already where the stylesheet has nothing to move in this window.
       expect(['thinning', 'thin']).toContain(header().getAttribute('data-head'))
-      expect(home().hasAttribute('inert')).toBe(true)
+      expect(kept(home())).toBe(true)
       fixture.destroy()
       expect(watcher.watched).toEqual([])
       expect(head().phase()).toBe('tall')

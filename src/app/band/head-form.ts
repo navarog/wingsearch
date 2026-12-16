@@ -108,12 +108,15 @@ export class HeadForm {
   private turn(thin: boolean, moving: boolean) {
     if (thin === this.thin()) return
     const turn = ++this.turns
+    // The keyboard goes with a link, to its twin in the form that takes over. The link lets go of
+    // it before it is kept from a screen reader; a link that has no twin there keeps it.
     const held = this.links(!thin).indexOf(document.activeElement as HTMLElement)
+    const twin = held >= 0 ? this.links(thin)[held] : undefined
+    if (twin) (document.activeElement as HTMLElement).blur()
     if (moving) this.measure()
     this.phase.set(moving ? (thin ? 'thinning' : 'growing') : (thin ? 'thin' : 'tall'))
     this.draw()
-    // The keyboard goes with the link, to its twin in the form that takes over.
-    if (held >= 0) this.links(thin)[held]?.focus({ preventScroll: true })
+    twin?.focus({ preventScroll: true })
     if (moving) void this.settle(turn, thin)
   }
 

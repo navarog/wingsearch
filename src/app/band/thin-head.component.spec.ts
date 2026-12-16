@@ -12,6 +12,15 @@ import { headStandIns } from './head-form.fake'
 import { DOORS_FROM, THIN_FROM } from './head-widths'
 import { ThinHeadComponent } from './thin-head.component'
 
+/**
+ * Whether a part takes no key and is not said to a screen reader: `inert`, and `aria-hidden` with
+ * it, which is what a reader of roles goes by. The two go together, or the answer is neither word.
+ */
+function kept(part: Element): boolean | string {
+  const [inert, unsaid] = [part.hasAttribute('inert'), part.getAttribute('aria-hidden') === 'true']
+  return inert === unsaid ? inert : `inert: ${inert}, aria-hidden: ${unsaid}`
+}
+
 // The head's thin form: the twins of the band's name, bird and doors, which the search row holds.
 // Drawn here by a stand-in for the row, with the window's width and the watcher of the head's two
 // lines in the spec's hands.
@@ -180,7 +189,7 @@ describe('ThinHeadComponent', () => {
     it('is laid out and not shown while the head is tall, and takes no key and is not said then', () => {
       for (const part of [name(), twin()]) {
         expect(part.getAttribute('data-head')).toBe('tall')
-        expect(part.hasAttribute('inert')).toBe(true)
+        expect(kept(part)).toBe(true)
         expect(shown(part)).toBe(false)
         // Not shown, and still a box of the row: nothing is taken out of the layout for it.
         expect(getComputedStyle(part).display).not.toBe('none')
@@ -192,14 +201,14 @@ describe('ThinHeadComponent', () => {
       scrolled(true)
       for (const part of [name(), twin()]) {
         expect(part.getAttribute('data-head')).toBe('thin')
-        expect(part.hasAttribute('inert')).toBe(false)
+        expect(kept(part)).toBe(false)
         expect(shown(part)).toBe(true)
       }
       expect([shown(cards()), shown(one('.bird'))]).toEqual([true, true])
       scrolled(false)
       for (const part of [name(), twin()]) {
         expect(part.getAttribute('data-head')).toBe('tall')
-        expect(part.hasAttribute('inert')).toBe(true)
+        expect(kept(part)).toBe(true)
         expect(shown(part)).toBe(false)
       }
     })
