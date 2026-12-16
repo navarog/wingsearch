@@ -1,0 +1,650 @@
+{
+ "bird": "Anthus novaeseelandiae",
+ "slug": "australasian-pipit",
+ "name": "Australasian Pipit",
+ "sources": {
+  "wikipedia": "New_Zealand_pipit",
+  "wikidata": "Q782023"
+ },
+ "why": [
+  "The lead is the tail: Wikipedia’s description and the 1888 book both tell of it. Its second line says which of two pipits the page tells of, because the name on the card is wider than the bird of the article and of the book.",
+  "The 1888 book carries the habits, the nest and the flocks; Wikipedia carries the measures, the food and the fall in numbers. The book’s rise in numbers and the article’s fall stand side by side under Conservation."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The wagging tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "tail1",
+      "say": "A fairly small bird of open country that often wags its long tail up and down.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "tail1b",
+      "say": "An 1888 book says it runs ahead of a traveller on roads and beaten paths, flicking its tail upwards all the time.",
+      "on": [
+       "habits8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "whichbird",
+      "say": "The game card calls this bird the Australasian Pipit. Many authors count that pipit as two species, one in New Guinea and Australia and one in New Zealand. This page tells of New Zealand’s, which bears the scientific name Anthus novaeseelandiae.",
+      "on": [
+       "card:common",
+       "wp:lead/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–19",
+        "unit": "cm",
+        "as": "16 to 19 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "40",
+        "unit": "g",
+        "as": "about 40 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Total length in an 1888 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "Adult weight on Wikidata",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "The two sources do not give the same weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is slender. Its upper side is pale brown with dark streaks; underneath it is pale, with streaks on its breast.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The outer feathers of the tail are white, and above the eye it has a pale stripe.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open places such as open woodland, sand dunes, dry river beds, roadsides, farmland and grassland.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1888 book says it is never met with in the woods.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In open country it was rarely seen to settle on a green tree or shrub, the book says, but often balanced on slender stalks or on a bunch of fern.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The same book says it frequents the mountain tops and is often met with above the snow-line.",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "It sometimes goes to the dry sands along the sea-shore too, the book says.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s2",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Ecology/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A scarab with its wings spread stands for beetles."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for food on the ground and takes small invertebrates; spiders are among them.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Seeds are eaten too, grass seeds among them.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1888 book lists its food as insects and their larvae, small earthworms and, now and then, tiny seeds.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size6",
+        "from": "usually four",
+        "to": "usually four"
+       },
+       "whose": "An 1888 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is made of dry grass and other fibres, loosely put together, and always lies on the ground, an 1888 book says.",
+      "on": [
+       "nest9"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is generally in a horse’s footprint or a natural hollow, sheltered by a tussock or a clump of rushes.",
+      "on": [
+       "nest9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are marked all over with many spots or freckles of dark grey on a paler or ashy ground, the book says.",
+      "on": [
+       "size6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "By the 1888 book the breeding season runs from October to February or March, and the bird appears to rear two broods.",
+      "on": [
+       "nest8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season the male often soars high into the air, an 1888 book says, then comes down with trembling wings and a spread tail, giving a long trilling note.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the autumn months it goes about in flocks of twenty to fifty birds or more, the same book says.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "By turns they gather and rise into the air with a loud cheerful note, then scatter over the open ground to look for food.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its ordinary flight is fast and wavy, the book says, as if made by a row of jerks.",
+      "on": [
+       "habits5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "The book’s writer often saw a number of them chase and harass the Bush-Hawk, which he had no doubt was their worst natural enemy.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "As a traveller on a road comes on, it rises into the air with a sharp but pleasant chirp, then settles and runs forward again, the 1888 book says.",
+      "on": [
+       "habits8"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "In the summer months, the book says, they may be seen perched in large parties on the roofs of country houses, or on the fences and outbuildings round them.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits6",
+       "from": "the Hastings-Napier railway line",
+       "to": "the Hastings-Napier railway line"
+      },
+      "why": "a railway line, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole, for a sentence of Wikipedia’s that puts the bird there and on outlying islands, which it does not name. The map’s area of that name holds the North and South Islands, the Chatham Islands, the subantarctic islands and Tokelau. The railway line that an 1888 book names is not drawn.",
+    "on": [
+     "wp:lead/p1/s1",
+     "habits6"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, the one the first line below rests on, which names New Zealand. Australia and New Guinea are not filled: Wikipedia’s article gives them to the Australian pipit, which many authors count as a species of its own.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "whichbird"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand is its home, along with outlying islands.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1888 book on the birds of New Zealand calls it common throughout the country.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Parts of New Zealand have fewer of these birds than they once had.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The article names three causes: pastures were improved, pesticides are used, and introduced species prey on the bird.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1888 book says it was one of the few species that seemed to thrive and increase where the land was farmed.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In places where it had been only fairly plentiful, the book says, it grew more abundant every year, keeping pace with colonization.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1888 book tells of a habit of following the train: in autumn its writer saw a hundred birds keep level with a fast-moving train, or a little ahead of it, for two or three miles at a stretch.",
+      "on": [
+       "habits6",
+       "habits7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then the writer of the 1888 book saw it roll in the dust and then shake its feathers.",
+      "on": [
+       "food3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "His guess: it probably does this to free its body of insects that live on it.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "London’s Natural History Museum now keeps Georg Forster’s painting of this bird, and that picture is the holotype of the species.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Forster had gone with James Cook on the second voyage that Cook made to the Pacific.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Pīhoihoi is another name for the New Zealand pipit.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book gives the names Pihoihoi and Whioi, and “Ground-Lark” as the colonists’ name.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789. He put the bird with the larks, as Alauda novaeseelandiae.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Anthus, holds more than 40 pipits today. The bird itself has four recognised subspecies.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The heading of the 1888 book calls it the New-Zealand Pipit.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It used to be lumped with the Paddyfield, Mountain, African and Richard’s pipits as one species, Richard’s pipit, under the scientific name it still bears.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book gives the size of an egg in parts of an inch.",
+   "on": [
+    "size6"
+   ],
+   "why": "the measure stands inside a sentence of the book and would have to be shown in the book’s own words and old units; the clutch and the colour say more to a child"
+  },
+  {
+   "say": "Wikidata gives a mass of 3.36 gram marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "for a bird that hatches from an egg the item’s word does not say what was weighed, the egg or the chick; not shown"
+  },
+  {
+   "say": "It has dark stripes on the face, long pinkish-brown legs and a slender brownish bill.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the names of the two face stripes cannot be said plainly without adding to the sentence; the look has its two lines already"
+  },
+  {
+   "say": "Joseph Banks gave John Latham the painting, and Latham described the bird in 1783 as a lark of New Zealand; the genus Anthus dates from 1805.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a chain of names and years that a child would not repeat; the painting itself is a fun fact"
+  },
+  {
+   "say": "The painted bird came from Queen Charlotte Sound, in the South Island.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a place name inside the story of the painting; left out to keep that fact short"
+  },
+  {
+   "say": "It belongs to the family Motacillidae.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "a family name with nothing said of it; the genus is named under Its names"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “New Zealand pipit”, the revision of 7 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q782023, as it stood on 15 November 2026: no wingspan. Buller, 1888, vol. 1, pp. 63–65: the passages this page holds give a total length and no wingspan."
+  }
+ ],
+ "doubts": [
+  "Which bird: the card’s English name is that of a wider species, which many authors (the article’s hedge) split in two. The article and the 1888 book both tell of New Zealand’s bird, and so does the page; the lead says so in one line.",
+  "The weight: Wikipedia says about 40 grams, Wikidata’s item gives an adult weight of 32 gram from a paper on body sizes. Both are shown, on one ruler. The item does not say which pipit that paper weighed under this scientific name.",
+  "The length: Wikipedia gives 16 to 19 cm, the 1888 book a total length of 8 inches (20.3 cm), a little above the article’s span. Both are shown on one ruler.",
+  "The clutch: no sentence of the article gives one; the figure is the 1888 book’s words. Wikidata’s litter size is 3.2, a number with a fraction and by its look a mean; it is not shown.",
+  "Wikidata gives an incubation of 13 days and names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "The numbers: the 1888 book says the bird grew more abundant every year on farmed land; the article says that some parts of New Zealand now have fewer of the birds. Both stand under Conservation, each with its source.",
+  "The names: the article writes pīhoihoi, the 1888 book Pihoihoi and Whioi. Neither says on these lines whose names they are, so the page does not either.",
+  "The map: the 1888 book names no land of the map’s set in its own words (it speaks of the country without naming it, and names one railway line), so the map is filled from a sentence of the article alone. That sentence names the land and unnamed outlying islands; the land is filled whole, and the map’s area of that name holds the two main islands, the Chatham Islands, the subantarctic islands and Tokelau. The set has the two main islands as areas of their own as well; they were not used because the sentence names the land and not its parts.",
+  "Australia and New Guinea are named in the article only for the Australian pipit, which many authors count apart; no source of this page names them for New Zealand’s bird, and they are not filled. The lands of the older, still wider species are not filled either.",
+  "The painting: the article says where the painted bird was collected and places that sound on the South Island; the page leaves the place out."
+ ]
+}

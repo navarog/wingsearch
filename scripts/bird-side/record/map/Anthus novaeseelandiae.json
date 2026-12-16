@@ -1,0 +1,19 @@
+{
+ "bird": "Anthus novaeseelandiae",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Hastings-Napier railway line",
+   "why": "a railway line, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}

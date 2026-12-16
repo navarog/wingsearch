@@ -1,0 +1,966 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passerina cyanea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On migration it often flies by night, and it uses the stars to find its way.",
+   "key_sha256": "93e30af2d5db6c90a3e79837124e958c9c45be39484c58f74b5d9e260cb7b061",
+   "note": "The grounds say \"It often migrates […]\". The line keeps \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Research with buntings in funnel cages indicates this: in an artificial planetarium, or outdoors when an autumn night was cloudless, the birds more often chose a southern direction.",
+   "key_sha256": "e07b08faa65aaaf5627da9caf85abfce1c73c2acf1eed68087f0345523e3f13a",
+   "note": "The grounds say \"Research indicates that […]\". The line keeps the hedge \"indicates\" and both conditions.",
+   "rests_on": [
+    "wp:Migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "When they met more and more overcast nights, many buntings became less able to make clear turns to the south.",
+   "key_sha256": "263be23b1d5219c8c4793368a40ef9cf46cc7c49970819e35e560213051cc6cb",
+   "note": "The grounds say \"When introduced to […]\". The line keeps \"many\" and only leaves out the hedged Zugunruhe correlation, which is allowed.",
+   "rests_on": [
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It does not rely on single stars, nor on how bright groups of stars are in general; it uses them as clues. The northern sky helps it navigate in spring and in fall alike.",
+   "key_sha256": "fd73466f345647d16119a44684989053e799d1190a85e9703d45c9caa32b300e",
+   "note": "Both sentences match the grounds: \"do not rely […]\", and they \"use the northern […]\".",
+   "rests_on": [
+    "wp:Migration/p3/s1",
+    "wp:Migration/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: 11.5–15 cm",
+   "key_sha256": "23648fb61300bc3f48981b04c507de43366acf713066f30549eaee37ccef61ff",
+   "note": "The grounds say \"It measures 11.5 […] ... long\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wings spread: 18–23 cm",
+   "key_sha256": "2887948e759fbb1c1fef3830aae1d4134e44c2f469e8e187ac21b712188f41b4",
+   "note": "The grounds give \"a wingspan of […]\". The figure and unit match, and the name means wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy (reported range): 11.2–21.4 g",
+   "key_sha256": "9283f8c1477311843ac70868638dee1d2e941933d4348f72abbcff3db7c8738b",
+   "note": "The grounds give \"with a reported […]\". The figure matches, and the name keeps \"reported range\" rather than presenting it as the average.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "bsize",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book gives its measures in inches: “Length 5¼ inches, extent of wings 7½”. That length is about 13.3 cm.",
+   "key_sha256": "e50384269ab286441e0db385e34136a41777684390fac11bff326de6d493801f",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, says \"Length 5¼ inches, extent of wings 7½\", so \"an 1840s book\" is right. 5¼ in is about 13.3 cm.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "bname",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "That book names the bird Spiza cyanea; the genus name used now is Passerina.",
+   "key_sha256": "9c16271757b88d309406388ce8c16ff6a5e809e1e47bf082dd6b5325bcc01347",
+   "note": "The book heads the entry \"INDIGO BUNTING. SPIZA CYANEA, Wils.\". Wikipedia says \"The current genus […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the breeding season a grown male looks mostly a vivid cerulean blue. Only his head is indigo, and his black wings and tail are edged with cerulean.",
+   "key_sha256": "eeae48d3c2ccacfb1aa200ecce6f5e6bfddf7fa76dc4b0f65c39436df6cc6f70",
+   "note": "The grounds say \"the adult male […]\", and \"The wings and […]\". The line follows them closely.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In fall and winter he looks mostly brown: brown edges on his blue feathers overlap. The female is brown all year, lighter below.",
+   "key_sha256": "b6b5c8e58fb00ba8f2c496d357363076cb1d4aad6331c63f55a707b5707bcbbd",
+   "note": "Grounds: 'brown edges to […]'. The line adds nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its home is farmland, open deciduous woods, the brushy edges of forest and second-growth woodland.",
+   "key_sha256": "5e474a3282ae91b56c80944143e9ffdd9dc0bdf818e6afc68ee835914a8c2525",
+   "note": "Grounds: 'brushy forest edges […]'. The line lists the same four habitats.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book: it is not a forest bird, but prefers the skirts of the woods, little thickets in and along the fields, meadows, gardens and orchards.",
+   "key_sha256": "ebb8f0f97b885550111b5cfafe84546ae4f784bef6da347539ab991b2d286630",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, matches 'An 1840s book'. The line gives 'not a forest bird, but prefers the skirts of the woods, the little detached thickets... meadows, gardens, and orchards' faithfully, dropping only 'detached'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Where forest was cleared and land was turned into farms, its numbers have been seen to grow.",
+   "key_sha256": "f5f70d0b18edcc59afc1cab0737b21f66212bcd80de12cadf28805c468c00187",
+   "note": "Grounds: 'Increases in population […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "While it breeds it eats insects, among them beetles, true bugs, grasshoppers and caterpillars, and also spiders, berries, and the seeds of herbs and grasses.",
+   "key_sha256": "f946754c28e8abbe64e4f102436612018c390afdced5f0555d70bd56ebe709e7",
+   "note": "Grounds: 'During the breeding season... seeds of grasses […].' Every item in the line is there.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In winter grass seeds are the mainstay; it eats buds and insects when it can get them.",
+   "key_sha256": "1f43eda37fabb418e9a17ec8e5164143029bd696b0dc9f9325a19579104fc7ce",
+   "note": "Grounds: 'seeds of grasses […].' 'When it can get them' keeps the condition.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It forages on the ground, and in shrubs and trees as well.",
+   "key_sha256": "179dbf8740a771ec5464db12dc5a43a27e917ff30568ae37257ee5022f882e60",
+   "note": "Grounds: 'forages for food […]'. The line matches.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book says it eats small seeds and insects, and occasionally pursues some of the insects on the wing “with great vigour”.",
+   "key_sha256": "c0e518a00352659ee6f2eababbd874872cded8b5cb6775884924e60094592a94",
+   "note": "Audubon 1840–44: 'small seeds of various kinds, as well as insects, some of which it occasionally pursues on wing with great vigour.' The line keeps both 'some' and 'occasionally'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "08e34362275e1284ef55bb7f42d5065aba1c5710d1d5e7d87ff5f90b9856eb64",
+   "note": "Grounds: 'one to four […]'. The span 1–4 and the name 'eggs in a clutch' match; leaving out the usual 3–4 is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–13 days",
+   "key_sha256": "8af3f099670cfaf231a83404ec9a299016a8dc5bda57519dd8079a05c0eb6fe2",
+   "note": "Grounds: 'The eggs are […]'. 'Days the eggs are sat on' names incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The female builds the nest alone, in a low tree or dense shrub. It is made of bark strips, stems, coarse grasses and leaves, bound with spider web; the lining is deer hair or soft grass.",
+   "key_sha256": "0c37b3d8577f7e3c08eb3190d9fde2ff1b0d878441d3b953b703a7349f5f81fc",
+   "note": "Grounds say the nest is […] and that nest-building is done 'solely by […]'. Grounds name the 'dense shrub or […]' site and the materials: leaves, coarse grasses, stems, bark strips, spider web, and a lining of soft grass or […].",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book: the nest is usually fixed among the rankest stalks of weeds or grass, and formed of coarse grasses, hemp stalks and flax.",
+   "key_sha256": "b306044ea0ed6c326f6fd6c8d08a88b5daef0190441d897a336d652e84c536bd",
+   "note": "The 1840–44 Audubon text says the nest is 'usually fixed amongst the rankest stalks of weeds or grass' and 'formed of coarse grasses, hemp stalks, and flax'. The hedge 'usually' is kept, and '1840s book' fits.",
+   "rests_on": [
+    "nest1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "White eggs, usually with no markings; some may bear brownish spots. A clutch usually holds three or four.",
+   "key_sha256": "935d781c272e87aef347243172ebfdae4998570a941add28247021999d203fe1",
+   "note": "'white and usually […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book calls the eggs blue, “with a spot or two of purple at the larger end”.",
+   "key_sha256": "fddd1182ab8b0b534b99fd9d98b1e6eb60921b766336bdd0076c9ff90ee9dd52",
+   "note": "Audubon 1840–44 says the eggs 'are blue, with a spot or two of purple at the larger end'. The quote is exact.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Most pairs bring up two broods in a year. The male may feed the young that have just fledged while the female sits on the next clutch.",
+   "key_sha256": "ef398cbd4f53687b96d80b39123c7e3ed56b4a8ac62e515ecba2b8e42737ab25",
+   "note": "The line follows 'Most pairs raise […]', with 'most' and 'may' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "song1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "He sings it to attract females and to mark his territory against other males. Each male has one complex song and sings it from raised perches such as bush-tops, wires and posts.",
+   "key_sha256": "ad10f7ab7a36c9a967b08447d3b2a5f2a7672327ad4c6063b9696c904882f29f",
+   "note": "Grounds say the song is 'sung to mark […]'. They also say 'a single complex song' is sung 'perched on elevated […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "calls",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both sexes use a sharp “chip!” call, which also serves as an alarm when a chick or a nest is under threat. In flight the contact call is a buzzed, high-pitched “zeeep”.",
+   "key_sha256": "c8794697c7594bce808f0f213ef03ab2de1a707252cda7a23d1c3b328b39186a",
+   "note": "Grounds say the 'chip!' is 'used by […]'. They also say the 'buzzed zeeep' is a 'contact call' in flight.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "song-book2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "So says an 1840s book. The whole song, it adds, consists of eight or ten notes; to sing, the bird prefers the highest top of a lone tree, where it sings at short intervals for half an hour at a time.",
+   "key_sha256": "738a40ff5a1385d47803c665ade60e31ed2b074b0e1f205c9b5a982439e68cbd",
+   "note": "Audubon 1840–44 says 'The whole consists of eight or ten notes'. It also says 'The highest top of a detached tree is ... preferred for this purpose ... singing at short intervals for half an hour at a time'. 'So says' points to the preceding line, which is not shown; judged on what is shown.",
+   "rests_on": [
+    "voice4",
+    "voice5",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "flocks",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book: towards fall the young gather into loose flocks, or parties of eight or ten, and go south.",
+   "key_sha256": "8d71fc38a78a8068e6897477aa037505643e898dd42af1529236b808889ca046",
+   "note": "The line matches 'Towards fall, the young congregate into loose flocks or parties of eight or ten individuals, and proceed southward' (Audubon 1840–44).",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii, as “Lives”: the book has the bird there during summer. The Atlantic shores and the great lakes, which it also names, are not drawn.",
+   "key_sha256": "e1eb3569efb6120b74e13e52cab8674bbdc8455b2cbb0b64e75de7449c26ee26",
+   "note": "The book says 'Distributed throughout the United States during summer', and the legend fills United States (main part) under Lives without Alaska and Hawaii (T13). T4 allows a summer visitor's land under Lives when the line says so, and the line does. The Atlantic shores and great lakes are given only as limits ('from the borders of ... to those of ...'), so leaving them undrawn is right, as the map's own note says.",
+   "rests_on": [
+    "range6",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its breeding range runs from the south of Canada to Maine, southward to eastern Texas and the north of Florida, and west to southern Nevada.",
+   "key_sha256": "516fc15d707364492405258f93662d8a81cb9e9bc8f280dab2405370be27ed78",
+   "note": "Matches 'from southern Canada […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its winter range begins in central Mexico and southern Florida. It reaches south through Central America and the West Indies, as far as the north of South America.",
+   "key_sha256": "c5adddb4f748c81d52fe87aa9218d863cb324e46ec26045cd107d07fba2d0c59",
+   "note": "Matches 'begins in southern […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It migrates during two spells of the year: April to May, and September to October.",
+   "key_sha256": "26ebb6b0d627affdea585cb59bc4e0677b7714c9909a9b793304121d8cae823b",
+   "note": "Matches 'Migration takes place […].'",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Heading for South America, some buntings go round the Gulf of Mexico, while a majority choose the path across it.",
+   "key_sha256": "a3f309ff640208f0ea9c18079a3ebd418de53188dd2b288fbd05c06cbb88fa2a",
+   "note": "The grounds say buntings fly 'both over the […]' it, 'with a majority […]'. That carries 'some go round, a majority across'.",
+   "rests_on": [
+    "wp:Migration/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "fly-fat",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its range with 5 g of extra fat: 1,107 km",
+   "key_sha256": "dfb6f40291c415206d8b3c5072cd3f23b62a7d72befb7b07bfd299208755be27",
+   "note": "'5 extra grams […] ... (1,107 km)'. The line drops the stated 20 mph average speed, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Migration/p7/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "fly-gulf",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From Florida, crossing the Gulf of Mexico, roughly: 966 km",
+   "key_sha256": "4789120fb4ce0cd4b445d85c27f1f44e2a93a91a14164c03190c4a6977694ec5",
+   "note": "'the trip across […])'. The line keeps the hedge as 'roughly'.",
+   "rests_on": [
+    "wp:Migration/p7/s5"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its population is put at 28 million birds.",
+   "key_sha256": "a04a8313385706c2026d0d06066f826a9704ac38fdf80303a7ce8047533b3fc9",
+   "note": "'a population of […]' in an IUCN estimate. 'Put at' keeps the sense of an estimate.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "World-wide trends in its numbers have not been measured, but it is not believed to be close to a decline that would change its status.",
+   "key_sha256": "db17acbdcb00728334ec54aa3655dba8d2445d925025208b8926909b3375aebe",
+   "note": "Matches 'Global population trends […].'",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its nests are open to a range of predators that climb or fly: raccoon, blue jay, domestic cat, red fox and Virginia opossum among them.",
+   "key_sha256": "7d63bcd3ff9d9d9bcdb2d20a3d85e4b2b79fe38140ecfbf4c4fec5487ce1a4d1",
+   "note": "'vulnerable to a […]' opossum, red fox, domestic cat, blue jay, eastern racer and raccoon. The line names five of them with 'among them', leaving out the eastern racer, which is allowed.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A captive bunting cannot migrate. When its enclosure gives it no view of the stars, it becomes disoriented at migration time: April, May, September and October.",
+   "key_sha256": "3e15b60088326857773133343cb00989d0cf251cacab9d5f3e6cc6cfbc8a2e46",
+   "note": "The grounds say 'In captivity, since […].' The second ground makes these months the migration time.",
+   "rests_on": [
+    "wp:Migration/p4/s1",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "If a cowbird’s egg turns up before the buntings have laid any egg of their own, they abandon the nest. Once they have laid, they accept such an egg.",
+   "key_sha256": "ba79fc1ae2ff8d07b39035d74bc112d776383ed84937207e993cfbb9c71c1ead",
+   "note": "The line restates 'abandon their nest […]' and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It does not drink often: generally the food it eats gives it enough water.",
+   "key_sha256": "8844fb2c33d15bfcca3abe8d184149a0e50cedcbd953f6c840330fd636519ca5",
+   "note": "The line keeps 'does not drink […]', with its hedge 'generally'.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Linnaeus was the first to describe it, in the 1700s, in his work Systema Naturae; he called it Tanagra cyanea.",
+   "key_sha256": "d8d748dbc170c248c3e45725d9325b76b6e57def50db2b28465d010935c7be13",
+   "note": "'Originally described as […]' carries 'first to describe it, in the 1700s'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Cyanea means cyan in Latin: the colour of the male’s plumage when breeding. Passerina comes from the Latin word passer, used for true sparrows and small birds like them.",
+   "key_sha256": "58b8f28a381ae0527152f80cd073ac44be434d2b2cc6547a2df80418f210f5b9",
+   "note": "'Cyanea, is Latin […]' and 'Passerina … from the Latin […]' are restated faithfully.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book says the Creoles of Louisiana knew it best as “Petit Papebleu”: the first settlers of that State called all finches, buntings and orioles “Papes”.",
+   "key_sha256": "b5966ab37939e514db18e03e3424e0cb3918e3f9380981ac36295957b14df26c",
+   "note": "Audubon, 1840–44, says 'best known to the Creoles of Louisiana by the name of Petit Papebleu' and that the first settlers 'named all the Finches, Buntings, and Orioles, Papes'. The kind of source and the decade are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” and “insects” are an 1840s book’s words; “berries” is Wikipedia’s word.",
+   "key_sha256": "9840cee64103d60b440a7a418787e123f23dc06f1ad0a9081a30a7397dc961a7",
+   "note": "The insects picture is a scarab beetle, judged a stand-in. 'Seeds' and 'insects' come from Audubon's 1840–44 book ('small seeds … as well as insects'), and 'berries' from the Wikipedia sentence.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “from the borders of our Atlantic shores to those of our great lakes”, and the map does not draw it: the two ends of a stretch (“from … to …”), and they are shores and lakes; no area of the map’s set has either name.",
+   "key_sha256": "0c78e528d2d24f6d4b56c2452f3fa74a06e7a692eb62932a54ac86a8af43e2ae",
+   "note": "'Extending from the borders of our Atlantic shores to those of our great lakes' gives the two ends of a stretch, shores and lakes, and the map lists it under 'Named in the book, not drawn'. The line says nothing of a ruling that is not so.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of the 1840s, though the first line below takes the breeding range west only as far as southern Nevada. For sentences of Wikipedia’s the map fills Canada and Mexico whole (they name only southern Canada and central Mexico), the Caribbean for “West Indies”, and the lands of Central America. Southern Florida is not marked as a winter land, and the north of South America, where the second line below ends the winter range, is not drawn.",
+   "key_sha256": "ee50f54cce90aadc9c18f571ab86a41d1970c0b2c93194a377dbc11e9ab655b4",
+   "note": "The map lists 'Lives: United States (main part)', 'Breeds: Canada' and 'Winters: Mexico, Caribbean, Belize … Panama', and draws no South America or separate southern Florida. The sentences do say 'southern Canada', 'central Mexico' and 'westward to […]'. The Central America fill rests on T14, a reading not ruled by the owner, which I judged by; the line's 'lands of Central America' is accurate to it.",
+   "rests_on": [
+    "range6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The first figure supposes a bird flying 20 miles an hour on average. A bunting that weighs 18 g or more could make the crossing without stopping.",
+   "key_sha256": "f8a62b7c11ce9257d52f49ce5d17c49a2f0b28d16699c1520ec022d691789bc7",
+   "note": "The 1,107 km figure is given 'with an average […]', and the source says 'buntings weighing at […]'.",
+   "rests_on": [
+    "wp:Migration/p7/s3",
+    "wp:Migration/p7/s5"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Distributed throughout the United States during summer”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d243b553edb47baf580abef89be258cccd335d9071f1fbba231a8298f87b34aa",
+   "note": "The book's 'Distributed throughout the United States during summer' names the land and says the bird is found there. Filling it under 'Lives' for a summer presence is no fault by itself per T3, and drawing the main part without Alaska and Hawaii follows T12.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6e06b225eb51005910597deec4a698a2a853c2f216186594d1a66a4e2c77e9dd",
+   "note": "\"The breeding range […]\" puts southern Canada inside the breeding range, not only at its limit. Under T4 and T10 a named part fills the land whole, so \"Breeds\" is right.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “central Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "064f2df835860eb639667369a3f1da763e100851142c5f3979d1f004ebd44d29",
+   "note": "\"The winter range […] ... central Mexico\" makes central Mexico part of the winter range. Under T4 and T10 the part fills Mexico whole under \"Winters\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2a7e8416704af8d06f30b3fe3f0d038c34f75a0e432c527984492488785f5df6",
+   "note": "\"stretches south through […]\" places the West Indies within the winter range, with no hedge. The area \"Caribbean\" is the same land, so \"Winters\" is right.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "481892cc323d900e2267d7d24c3719cf2c6ac9e0764b3f1cf6f3dc514da8f2e2",
+   "note": "\"through ... Central America\" places Central America within the winter range. I judged by T11's entry (seven lands from Belize to Panama, without Mexico), which is the writers' reading and not the owner's ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "187349bcf10a00fd96fe795dd2f2a8eb123b74c7a122634007c95a07aabc918e",
+   "note": "The sentence states \"least concern\" per the IUCN and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d7f9aa5826c6def1d3053e6d1436e853b4203c9fff6876787cca05a5db803ba7",
+   "note": "The sentence gives only the criteria for […] status (\"a decline of […]\"). It states no Red List status of the bird and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "443e73bd84191c056f2f55e4aa6419c6f35e4c6eeb437dcbf233ab9ecb7ecb07",
+   "note": "\"not believed to […] ... warranting an upgrade\" states no other status and no year for one.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Finding its way by the stars",
+   "key_sha256": "3e286850285d7440dbdba516c2f3da3ba66080b112fc76c25c109bd052bd1eca",
+   "note": "The grounds say \"using the stars […]\" and describe how it uses stars as clues. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4",
+    "wp:Migration/p3/s1",
+    "wp:Migration/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8ed16f541e4b0e00d6780dc06428c0832b34e0220ee43d8215392ce0b817fcee",
+   "note": "\"It measures 11.5 […] ... long\": the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "3b153e4b6fe861b257a45e39b0fc02efd473a5acfcddf78bd83fb45195043329",
+   "note": "\"with a wingspan […]\": \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "307dd204a47605d52a860eee20bcf630e8dfb17f5b7589dd9002c9611ff7d0ef",
+   "note": "The title covers length, wingspan, mass, the 1840s book's measures (5¼ inches is about 13.3 cm) and the plumage of male and female, all of which the grounds give. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size4",
+    "H:s",
+    "wp:Taxonomy/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1840s book says:",
+   "key_sha256": "a418eedf10c4fff068758cf67f51dd30d7cb2443b3ebafd7d1da0349cf1f09d4",
+   "note": "The quotation \"from four to six eggs\" is from Audubon's The Birds of America, vol. 3, 1840–44. \"An 1840s book\" names the right kind of source and decade.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The male’s song, in Wikipedia’s words",
+   "key_sha256": "2a0b768d789d91cd51a8dfcc8515086339de8884c8cc99dbfc65e1f98dd14d25",
+   "note": "The block quotes Wikipedia's sentence \"The song of […]\", so it is the male's song in Wikipedia's words.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a38ade6f9c89f398007a6e9e700db53b83a15cf3f3722349aa825923ffdac3f6",
+   "note": "Under the title stand the song, the chip and zeeep calls, the perching habits and the fall flocking and southward movement, all of which are voice or behaviour. The 1840s attributions match Audubon 1840–44, and \"lone tree\" fairly renders \"detached tree\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "voice4",
+    "voice4",
+    "voice5",
+    "voice3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "song0",
+   "kind": "say",
+   "round": "7004",
+   "verdict": "true",
+   "line": "The male’s song takes between two and four seconds; it is buzzed and high in pitch.",
+   "key_sha256": "dbcf067a41206e649cc1e4491581b4f1e79c8873a3a89cedbb2741bf9f5ffb1a",
+   "note": "The grounds say \"high-pitched buzzed\" and \"lasting two to […]\" of the male's song. The line says the same.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "calls",
+   "kind": "say",
+   "round": "7004",
+   "verdict": "true",
+   "line": "Both sexes use a sharp call, which also serves as an alarm when a chick or a nest is under threat. In flight the contact call is buzzed and high-pitched.",
+   "key_sha256": "67e071c392ee592c8b5c93a37c7d5d2cf92dbf55c3078d5fe99efdae9df570cf",
+   "note": "\"A sharp chip […]\" and \"high-pitched, buzzed zeeep ... contact call ... in flight\" carry both sentences.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d0908f09d9e5c2d4408f1cc7255dde0a5ecf213ad0c5fba6b33c66fed6b44ef5",
+   "note": "Under the title stand the song, the calls, the singing perches and, from Audubon's 1840–44 book, the song and the young gathering in fall flocks and going south. These are voice and behaviour, so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "voice4",
+    "voice4",
+    "voice5",
+    "voice3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passerina cyanea",
+   "fact": "len-lead",
+   "kind": "fig",
+   "round": "19001",
+   "verdict": "true",
+   "line": "How long: 11.5–13 cm",
+   "key_sha256": "d04ee7d5bab02f05017d2b30d42425d7af33280bb850d0c963d512dc8d24bc75",
+   "note": "The sentence says \"measuring 11.5–13 […]\"; the line gives the same span and unit, with no hedge lost, and calls it the length.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

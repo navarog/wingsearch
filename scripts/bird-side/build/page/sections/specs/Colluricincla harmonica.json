@@ -1,0 +1,463 @@
+{
+ "bird": "Colluricincla harmonica",
+ "slug": "grey-shrikethrush",
+ "name": "Grey Shrikethrush",
+ "sources": {
+  "wikipedia": "Grey_shrikethrush",
+  "wikidata": "Q605763"
+ },
+ "why": [
+  "The lead is the voice: the article gives the bird a ringing melody that can be recognised, and the 1865 book finds the name harmonica fitting for its powerful swelling notes. Nothing else in the sources sets this bird apart; by the article it has no bright colours.",
+  "The article has nine sentences, so the page is short and leans on the 1865 book for food, nest and eggs. Only the length comes with a unit, so no ruler is drawn. The map has the book’s two states and, for one sentence of the article, the rest of Australia; New Guinea stands in a line under it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The ringing melody",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This songbird of Australasia has a ringing melody that can be recognised.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book finds the name harmonica very fitting for it: the bird often pours out a number of powerful, swelling notes.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The 1865 book adds that it has no continued song, and that these notes are louder but less varied than those of the Song-Thrush of Europe.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "24",
+        "unit": "cm",
+        "as": "about 24 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a medium-sized bird and has no bright colours.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "By an 1865 book, male and female look very nearly alike.",
+      "on": [
+       "sexes"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The only difference it names: the female’s bill is browner, and she has a hint of a white stripe over the eye.",
+      "on": [
+       "sexes"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1865 book finds it in the brushes near the coast and on the plains of the interior alike.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The 1865 book calls it a very active bird that lives much among the branches.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1865 book’s."
+    },
+    {
+     "line": {
+      "id": "eats1",
+      "say": "By an 1865 book it feeds on insects of various kinds, on caterpillars and on their larvae.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size1",
+        "from": "three in number",
+        "to": "three in number"
+       },
+       "whose": "An 1865 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1865 book calls the eggs a beautiful pearly white, thinly sprinkled with large blotches of light chestnut-brown and dull bluish grey.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Once the book’s writer found a nest with eggs that were brownish white instead of pearly white.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "site1",
+      "say": "The 1865 book says the place of the nest varies a great deal: sometimes a hollow in the upright trunk of a small tree, at other times the ledge of a decayed branch, a rock, or some place like these.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "build1",
+      "say": "By the 1865 book the nest is cup-shaped and rather slight. Its outside is made of the outer and inner bark of trees and of leaves, its lining of fibrous roots.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "build1b",
+      "say": "Now and then the book’s writer saw wool mixed in with the outer materials.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-NSW",
+       "AU-SA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "an inhabitant of New South Wales and South Australia",
+       "to": "an inhabitant of New South Wales and South Australia"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales and South Australia, the two lands the book gives the bird, are each filled whole for its words. The rest of Australia is filled for a sentence of Wikipedia’s. No place that the book names is left undrawn.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales and South Australia are filled from a book of 1865, the rest of Australia for a sentence of Wikipedia’s. Australia is filled whole, though the first line below leaves out its driest inland deserts. New Guinea, named under that line, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most parts of Australia have this bird; the driest deserts of the inland do not.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "New Guinea has it as well.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1865 book says it is spread so widely over its home lands that few places are without it.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In most of Australia it is common, or moderately common.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1865 book thinks it “somewhat singular” that the bird gives out its powerful notes while it feeds, and while it searches for its insect food.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book calls it one of the oldest-known birds of Australia: Latham’s “Index Ornithologicus” had described it, and White’s “Voyage” had a picture of it.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On its eggs the dull bluish grey looks as if it lay beneath the surface of the shell, an 1865 book says.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name is also written “grey shrike-thrush”. It used to be commonly known as the grey thrush.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In casual talk people usually just say “thrush”.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Among its other names are the brown, the buff-bellied, the northern and the south-western shrike-thrush, and the grey shrike-flycatcher.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book calls it the Harmonious Shrike-Thrush.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "When first described, it was put in the genus Turdus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Five subspecies of it are recognised.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives its daily rhythm as diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a hard word that the page cannot explain from its sources, and Wikidata names the source only by an item number"
+  },
+  {
+   "say": "An 1865 book gives an egg as one inch and two lines long by ten lines broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s “line” is a unit that no source in hand explains, and the data holds no conversion for it"
+  },
+  {
+   "say": "An 1865 book says every writer after Latham and White included the bird in his works.",
+   "on": [
+    "range1"
+   ],
+   "why": "says little to a child; the fun fact keeps the two old works the book names"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Grey shrikethrush”, the revision of 12 October 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q605763, as it stood on 26 November 2026: no mass. Gould, 1865, vol. 1, pp. 220–221, in the passages held for this page: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Grey shrikethrush”, the revision of 12 October 2026: no sentence, list, caption or row of the box gives one. Wikidata, item Q605763, as it stood on 26 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 220–221, in the passages held for this page: no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The clutch: the article gives none. The 1865 book says the eggs are three in number, and its words stand as the figure. Wikidata’s “litter size” is 2.8, from a paper on clutch sizes: a count with a fraction, by its look a mean, which a page may not show.",
+  "Days on the eggs: Wikidata has 17 days, but its source is a work this site links and never copies. Not shown.",
+  "The voice: the article speaks of a ringing melody; the 1865 book says the bird has no continued song, only powerful swelling notes. Both stand in the lead, and the page calls the notes a song nowhere in its own words.",
+  "The lead: the voice is taken as what the bird is known for. The card’s own line about the bird is the game’s and is not used.",
+  "The card prints a wingspan of 26 cm and two foods, invertebrates and rodents. Only its nest type is shown. No source in hand has the bird eat rodents: the 1865 book names insects, caterpillars and larvae.",
+  "The egg’s size is not shown: the book gives it in inches and lines, and no source in hand explains the line.",
+  "“Brushes” is the 1865 book’s word for a kind of country near the coast. The page keeps the word and cannot explain it from its sources.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s one sentence on it says the same and names no year.",
+  "The map, Australia: the 1865 book names New South Wales and South Australia, and both are filled for its words. The article’s second sentence has the bird in most of Australia, so the country is filled whole for it (clause “part”). The generator took the fill: the two states are areas of their own inside the country. The driest inland deserts, where that sentence has no birds, lie inside the fill; the set has no area for them, and the line under the map says so.",
+  "The map, New Guinea: not drawn. The article names the island whole. No area of the map’s set has that name (the set has Papua New Guinea and two provinces of Indonesia), and the sentence does not say which part of the island has the bird. The line under the map says so.",
+  "The article’s list of subspecies and the captions of its gallery name more places than its sentences do. They are no sentences, and the page rests on sentences alone: nothing is drawn or said for them.",
+  "Not used from Wikidata: “diel cycle: diurnality”, whose source is given only as an item number (a candidate)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

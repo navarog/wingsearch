@@ -311,7 +311,10 @@ disk, boxes and all, against every sentence of the pinned revision, cited or not
   names in the map's legend, how figures are written), and in the page's own text (every word that stands in
   a row of five or more which a sentence of the article has too; a book's passage that meets one by chance
   is counted as well, the names of the point before in their places are not). On a short article 5% is 20 to 40 words: the writer spends them on the figures that
-  matter and says the rest in a line.
+  matter and says the rest in a line. One line more is left out of the second count, there and nowhere else
+  (answered on 14 December 2026): the line the generator prints in a box from the reference of a statement of
+  Wikidata's (“Wikidata names its source: …”). Its words are Wikidata's name for a source; the same words in any
+  other place of the box or of the page are counted.
 
 **How a reader is told which words are under which licence.** Three places, and they say the same:
 the block itself carries the mark and the link to the revision; every box behind an "i" that rests on

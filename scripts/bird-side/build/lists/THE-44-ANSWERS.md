@@ -24,3 +24,15 @@ the report of that search (neither is kept here). The answer that was given, wor
   Wikidata holds it. The tie itself is never shown as a fact.
 - The 21 birds without a status with a reference keep "Wikidata gives no status with a reference".
 - Nothing else of the batch rules changes (sources, one style, every fact cited, no map with a border).
+
+## Three birds more, answered on 13 December 2026
+Three birds that were held back by a name take a line of the list each, after the 44 and made as they were, from the items'
+data: the card's name and the article that the site links are held by two items of Wikidata that no statement ties.
+- **Cards 22 and 707 (kind UNTIED) are taken as cards 211, 399 and 708 are** (answered on 13 December 2026): 22 takes its
+  status from the card's own item and its article from the other item; 707 takes its status from the card's own item and
+  its article from the other item. Each page says that the tie is the site's own species link.
+- **Card 297 (kind NO-ARTICLE) takes the link as it stands, as card 99 does** (answered on 13 December 2026): the article
+  is the one the title leads to, the page says under which title the article stands, and the status of the card's own
+  item is kept. The page the title leads to is the article of the line's other item, and is taken only where it names
+  that item as its own.
+- Card 672 has no line of the list.

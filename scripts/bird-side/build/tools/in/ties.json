@@ -1,8 +1,8 @@
 {
- "about": "The list of ties: for each of the 44 birds whose Wikidata item is odd, what its page takes from where. Made by tools/ties.py make from the two files named under “from”; never typed. tools/ties.py says what each field is.",
+ "about": "The list of ties: for each of the 44 birds whose Wikidata item is odd, and for the 3 birds held by a name that were answered on 13 December 2026, what its page takes from where. Made by tools/ties.py make from the two files named under “from”; never typed. tools/ties.py says what each field is.",
  "from": {
-  "lists/THE-44.tsv": "5a3a311ff39539c2b4f4bcd94c6a91296ba8d96a463cd06207313b16552376b4",
-  "lists/THE-44-ANSWERS.md": "06cb25d5590de833cf809be0892aadfa4c9ca2652c5ef690f7290d9229d29519"
+  "lists/THE-44.tsv": "f8e8b4bebdff93dd9a7d21f659690d9568db537561e9b3ad2a1f786404d9295c",
+  "lists/THE-44-ANSWERS.md": "2e77273d47a1f30075a0b2164508889d104154846e139f1be42f928e19cfe8a2"
  },
  "birds": {
   "Ichthyaetus audouinii": {
@@ -2493,6 +2493,153 @@
      ],
      "rank": "species",
      "english_link": "Yellow-headed caracara",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "site-link"
+   ],
+   "by": "the note’s change to the lines of kind UNTIED: no longer held back, the site’s own species link is tie enough"
+  },
+  "Tyto alba": {
+   "card": "22",
+   "name": "Barn Owl",
+   "kind": "UNTIED",
+   "card_item": "Q25317",
+   "other_item": "Q468015",
+   "through_item": "",
+   "status_item": "Q25317",
+   "status_statement": "Q25317$FEDF0958-2636-4514-859C-6811892C6089",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Tyto alba",
+   "article_item": "Q468015",
+   "article": "American barn owl",
+   "article_held_under_the_name": "Tyto furcata",
+   "article_link_is": "an article",
+   "tie": "the site’s own species link",
+   "tie_statements": [],
+   "items": {
+    "Q25317": {
+     "is": "the card’s own item",
+     "revision": 2567770650,
+     "taxon_names": [
+      "Tyto alba"
+     ],
+     "rank": "species",
+     "english_link": "Western barn owl",
+     "english_link_is": "an article"
+    },
+    "Q468015": {
+     "is": "the other item",
+     "revision": 2560104354,
+     "taxon_names": [
+      "Tyto furcata"
+     ],
+     "rank": "species",
+     "english_link": "American barn owl",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "article-name",
+    "site-link"
+   ],
+   "by": "the note’s change to the lines of kind UNTIED: no longer held back, the site’s own species link is tie enough"
+  },
+  "Mirafra javanica": {
+   "card": "297",
+   "name": "Horsfield's Bushlark",
+   "kind": "NO-ARTICLE",
+   "card_item": "Q1083050",
+   "other_item": "Q2743822",
+   "through_item": "",
+   "status_item": "Q1083050",
+   "status_statement": "q1083050$A240428E-1D9C-455A-8A75-498D2AC94146",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Mirafra javanica",
+   "article_item": "Q1083050",
+   "article": "Horsfield's bush lark",
+   "article_held_under_the_name": "Mirafra javanica",
+   "article_link_is": "a redirect",
+   "tie": "the link of the card’s own item, which leads to the other item’s article",
+   "tie_statements": [],
+   "leads_to_item": "Q2743822",
+   "items": {
+    "Q1083050": {
+     "is": "the card’s own item",
+     "revision": 2568316014,
+     "taxon_names": [
+      "Mirafra javanica"
+     ],
+     "rank": "species",
+     "english_link": "Horsfield's bush lark",
+     "english_link_is": "a redirect"
+    },
+    "Q2743822": {
+     "is": "the other item",
+     "revision": 2560067198,
+     "taxon_names": [
+      "Mirafra cantillans"
+     ],
+     "rank": "species",
+     "english_link": "Singing bush lark",
+     "english_link_is": "an article"
+    }
+   },
+   "says": [
+    "status-name",
+    "title"
+   ],
+   "by": "the note’s change to the line of card 297: the link is taken as it stands, the status of the card’s own item is kept, and the page the link leads to is the article of the other item"
+  },
+  "Setophaga petechia": {
+   "card": "707",
+   "name": "Yellow Warbler",
+   "kind": "UNTIED",
+   "card_item": "Q21962227",
+   "other_item": "Q12267348",
+   "through_item": "",
+   "status_item": "Q21962227",
+   "status_statement": "Q21962227$D529DEE1-3170-4C2C-BC18-D2A08B378EA5",
+   "status": "least concern",
+   "status_id": "Q211005",
+   "status_year": "2021",
+   "status_year_is": "edition",
+   "status_held_under_the_name": "Setophaga petechia",
+   "article_item": "Q12267348",
+   "article": "American yellow warbler",
+   "article_held_under_the_name": "Setophaga aestiva",
+   "article_link_is": "an article",
+   "tie": "the site’s own species link",
+   "tie_statements": [],
+   "items": {
+    "Q21962227": {
+     "is": "the card’s own item",
+     "revision": 2576890798,
+     "taxon_names": [
+      "Setophaga petechia"
+     ],
+     "rank": "species",
+     "english_link": "Mangrove warbler",
+     "english_link_is": "an article"
+    },
+    "Q12267348": {
+     "is": "the other item",
+     "revision": 2547717184,
+     "taxon_names": [
+      "Setophaga aestiva"
+     ],
+     "rank": "species",
+     "english_link": "American yellow warbler",
      "english_link_is": "an article"
     }
    },

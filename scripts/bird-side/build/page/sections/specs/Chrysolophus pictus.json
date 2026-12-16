@@ -1,0 +1,748 @@
+{
+ "bird": "Chrysolophus pictus",
+ "slug": "golden-pheasant",
+ "name": "Golden Pheasant",
+ "sources": {
+  "wikipedia": "Golden_pheasant",
+  "wikidata": "Q335113"
+ },
+ "why": [
+  "The article and the old book both dwell on the male’s colours, and the bird’s names (golden, painted, rainbow) speak of them. So the lead is the male’s gold and red, with the lengths of the two sexes on one ruler; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (53 sentences) and gives a good third of them to birds that people set free far from China. The page keeps the native bird first, shows the British numbers under Conservation, and draws the map from the China of the 1850–83 book alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s gold and red",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male’s crest and rump are golden, and his body is bright red.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The female is far plainer than he is: mottled brown, and duller.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "100",
+         "unit": "cm",
+         "as": "about 100 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A grown female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "60–80",
+         "unit": "cm",
+         "as": "60–80 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail",
+      "say": "Two-thirds of a male’s length is his tail; of a female’s, roughly half.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "500–700",
+         "unit": "g",
+         "as": "around 500–700 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "350",
+         "unit": "g",
+         "as": "around 350 g",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings, spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Green covers the male’s upper back; the remainder of the back, and the rump, are golden yellow. His breast is scarlet, and the tertiary feathers of his wings are blue.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A book of 1850–83 describes the male’s crest as silky, “of fine amber-yellow feathers”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The book of 1850–83 calls the female “rusty brown”, barred with very dark brown on her head, neck and back.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Legs and bill are yellow in male and female alike.",
+      "on": [
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its native home is forest, in mountainous areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter, flocks tend to look for food near where people have settled, by the forest’s edge.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s1",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Ecology/p2/s2",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground: leaves, grain and invertebrates.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Grubs, seeds, berries and other plant matter tend to be eaten too.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter the flocks take mainly wheat leaves and seeds.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "8–12",
+        "unit": "eggs",
+        "as": "8 to 12 eggs",
+        "on": [
+         "wp:Ecology/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22–23",
+        "unit": "days",
+        "as": "around 22–23 days",
+        "on": [
+         "wp:Ecology/p2/s1"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "birth",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is 8 to 12 eggs, then sat on for about 22 to 23 days.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The game card gives this bird a nest on the ground.",
+      "on": [
+       "card:nest"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its flight is clumsy and comes in short bursts. It prefers to run, and spends most of its time on the ground.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The male has a ruff of orange on his back, also called a cape. Spread in display, it looks like a fan of black and orange by turns, and hides all of his face but the eyes.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A book of 1850–83 says the long feathers at the back of the head and neck can be raised at the bird’s will and brought forward, till they nearly meet in front of the neck.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "At night it roosts in trees.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CHN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the districts of China it inhabits",
+       "to": "the districts of China it inhabits"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "It is reported to frequent the northern rather than the southern portion of China",
+       "to": "It is reported to frequent the northern rather than the southern portion of China"
+      },
+      "why": "a report that the book only passes on (“It is reported”), and a direction within China, the north rather than the south, not a land of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "China is filled whole, though the book names no district of it. The report it passes on, of the north rather than the south of China, is not drawn by itself.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "China is filled whole for the words “the districts of China it inhabits” in a book of 1850–83; the first line below gives the west of China. The report the same book passes on, of the north rather than the south of China, is not drawn. Not filled: the eighteen lands where the second line below has feral populations, not native birds (Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand and Australia).",
+    "of": [
+     "map1",
+     "nd1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native land is the west of China. Wikidata lists it as endemic to the People’s Republic of China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Feral populations, birds living wild, have taken hold in eighteen other lands, among them the United Kingdom, Canada and Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation, and Britain’s birds",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "British birds at their high",
+       "stat": {
+        "id": "pop-gb",
+        "fig": "1,000–2,000",
+        "unit": "birds",
+        "as": "1,000–2,000 individuals",
+        "on": [
+         "wp:Introduced_populations/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The British high was reached by the decades of the 1980s and the 1990s. Then numbers fell sharply: fewer birds were being released, and goshawks, whose own numbers were growing, preyed on them.",
+      "on": [
+       "wp:Introduced_populations/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "People released the birds at a number of places in England and Scotland. Scotland’s have died out; those of England live mostly in Norfolk and Suffolk.",
+      "on": [
+       "wp:Introduced_populations/p1/s2",
+       "wp:Introduced_populations/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1845 a golden pheasant was recorded living free in Norfolk, the first in England. It was first taken for a cross between a red-legged partridge and a common pheasant.",
+      "on": [
+       "wp:Introduced_populations/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Some hens that are not as usual may, later in life, grow some of the male’s plumage.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1850–83 says the bird had been “a denizen of our aviaries for upwards of a hundred years”, and yet no more was known of its history than when it was named Phasianus pictus.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. The name he gave it was Phasianus pictus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus name, Chrysolophus, comes from an Ancient Greek word that means “with golden crest”. The Latin word pictus means “painted”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Other names for it are the rainbow pheasant and the Chinese pheasant.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Chrysolophus, which it shares with Lady Amherst’s pheasant. John Edward Gray, a zoologist from England, introduced the genus in 1834.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Zoos and aviaries commonly keep it, yet often the bird kept is a hybrid: Lady Amherst’s pheasant, a similar bird, is among its forebears.",
+      "on": [
+       "wp:In_captivity/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1850–83 has it under the scientific name Thaumalea picta, and the English name Golden Pheasant.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "People who keep the bird call its wild type “red-golden”, to tell it from mutations such as silver, peach, salmon, cinnamon and yellow.",
+   "on": [
+    "wp:In_captivity/p2/s1",
+    "wp:In_captivity/p2/s2"
+   ],
+   "why": "left out for length; a fact about kept birds, and Its names has four tiles"
+  },
+  {
+   "say": "After 1845, over some decades, people released golden pheasants at a number of places in England and Scotland.",
+   "on": [
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s2"
+   ],
+   "why": "the releases in England and Scotland are told in the small line under the British fall; that they began after 1845 and went on for decades is left out for length"
+  },
+  {
+   "say": "People brought it to Maui, in Hawaii, some time before 1996, the year it was first detected there. There the birds live in areas from 1,700 to 2,400 m, on the island’s windward slope.",
+   "on": [
+    "wp:Introduced_populations/p2/s1",
+    "wp:Introduced_populations/p2/s4"
+   ],
+   "why": "detail of one island’s introduced birds; left out for length, and Hawaii is not filled on the map either way (a small flock cut off from the rest)"
+  },
+  {
+   "say": "A book of 1850–83 passes on a report that it frequents the northern rather than the southern portion of China.",
+   "on": [
+    "range2"
+   ],
+   "why": "the line under the map’s legend already tells of this report, and the legend’s box keeps the book’s words"
+  },
+  {
+   "say": "Faced with a predator it seems to prefer running off and hiding to flying.",
+   "on": [
+    "wp:Ecology/p1/s5"
+   ],
+   "why": "the line above it already says that the bird prefers running to flying"
+  },
+  {
+   "say": "A book of 1850–83 speaks of “the great difference in the colouring of the sexes”, which its plate was to show.",
+   "on": [
+    "size3"
+   ],
+   "why": "the lead already sets the male’s colours beside the plain female; the page has no plate to point at"
+  },
+  {
+   "say": "The article gives the male a bright yellow eye with a pupil like a pinpoint; the 1850–83 book gives the male’s irides as orange and the female’s as hazel.",
+   "on": [
+    "wp:Description/p1/s4",
+    "size4",
+    "size2"
+   ],
+   "why": "the two sources differ on the eye’s colour, and neither can be ranked; kept under doubts, not shown, for length"
+  },
+  {
+   "say": "The article has the male’s face, chin, throat and neck sides rusty tan, his wattles and the skin round the eye yellow, and his scapulars dark red.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8"
+   ],
+   "why": "left out for length; the back, the breast and the blue tertiaries stand for the colours"
+  },
+  {
+   "say": "The 1850–83 book describes the male’s wing and tail feather by feather: tertiaries deep rich blue, all the under surface intense scarlet, bill yellow at the tip and horny at the base, feet pale yellow.",
+   "on": [
+    "size4"
+   ],
+   "why": "left out for length; the passage is the second piece of a sentence cut in two, and the page rests no line on both pieces at once"
+  },
+  {
+   "say": "The hen’s sides and breast carry bars of blackish brown and buff, her belly is plain buff, and so are her face and throat; she is like a hen common pheasant, only darker and slimmer.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length; the book’s “rusty brown” line stands for the female"
+  },
+  {
+   "say": "Its way of flying is put down to a missing deep layer of one breast muscle and of that muscle’s tendon; other ground birds flee from enemies in the same way.",
+   "on": [
+    "wp:Ecology/p1/s4",
+    "wp:Ecology/p1/s5"
+   ],
+   "why": "anatomy in words no child of ten would follow; the line on the clumsy flight says what matters"
+  },
+  {
+   "say": "The colour of a male’s feathers can point to his genetic quality: in one measure, the variety at an immune-system gene went with how strong and how bright the colour was.",
+   "on": [
+    "wp:In_captivity/p3/s1",
+    "wp:In_captivity/p3/s3"
+   ],
+   "why": "a fourth fun fact, and hard to say truly in plain words"
+  },
+  {
+   "say": "By 1979 the biggest stable British populations were in the Breckland and in Galloway, with 250 birds counted for Kirroughtree Forest; smaller ones were recorded on the Isles of Scilly, on Anglesey, in Norfolk and in Cardrona Forest.",
+   "on": [
+    "wp:Introduced_populations/p1/s5",
+    "wp:Introduced_populations/p1/s6"
+   ],
+   "why": "a list of British places and one forest’s count; the page shows the British high as its one figure"
+  },
+  {
+   "say": "Some of the British releases held Lady Amherst’s pheasants and crosses of the two kinds, which often bred with each other; most golden pheasants of Great Britain still show traces of that descent.",
+   "on": [
+    "wp:Introduced_populations/p1/s3",
+    "wp:Introduced_populations/p1/s10"
+   ],
+   "why": "the line on hybrids in zoos says the like once; twice is too much on a short page"
+  },
+  {
+   "say": "Released birds, and birds that wander, still turn up in Britain now and then.",
+   "on": [
+    "wp:Introduced_populations/p1/s9"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "On Maui the first birds were set free in the Waikamoi Preserve, where they have shown signs of breeding; later groups in two more protected areas most probably spread from there.",
+   "on": [
+    "wp:Introduced_populations/p2/s2",
+    "wp:Introduced_populations/p2/s3"
+   ],
+   "why": "detail of one island’s introduced birds; left out for length"
+  },
+  {
+   "say": "Linnaeus gave China as the type location.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length; the Range says where the bird is native"
+  },
+  {
+   "say": "A gamebird: its order is Galliformes, its family the pheasants, Phasianidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikidata has a litter size of 7.7.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so: not shown, by the rule; the article’s 8 to 12 eggs is the figure"
+  },
+  {
+   "say": "Wikidata has a grown male at 725 g and a grown female at 525 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "their source is a work this site links and never copies: not shown. They are heavier than the article’s figures, which stand on the ruler"
+  },
+  {
+   "say": "The 1850–83 book says the figures of its plate are about two-thirds of the natural size.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page shows no plate"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book’s part: Gould’s passage range1 speaks of “the districts of China it inhabits” while owning that no more was known of them than in Linnaeus’s day. By the rule of names that fills China whole (the area CHN, the whole land: the book names no far part by itself). The passage range2, a report of the north rather than the south of China, is hearsay and a direction: not drawn (nd1), told in the line under the map’s legend.",
+  "The map, the article’s part: one sentence gives the native range as forests of mountainous western China. The set has no area of that name (it has regions named Northwest China and Southwest China, which are not the sentence’s words), so by the ruling on a part the set lacks the land stays filled whole, as the book already fills it, and the line under the map says which part the article names. No place rests on a sentence (map_wikipedia is empty): the generator refuses a second fill of China with the same kind.",
+  "The map, the lands of feral birds: the same sentence lists eighteen lands where feral populations exist (here in another order than the sentence’s: Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand, Australia), and other sentences tell of released birds in England and Scotland and of birds that people brought to the island of Maui (Hawaii). None is filled. Each is a population started by people and cut off from the bird’s range in China, and the guide’s rule keeps a land plain that is named for a cut-off population; the generator counts the word for introduced birds among the words that tell such a population. The line under the map names the eighteen lands as not filled; England and Scotland lie in the United Kingdom and Hawaii in the United States, both of which it names. The other reading, which the writer did not take: the sentence names each land as a place of the bird, and each would be filled whole (France and the Netherlands as their main parts, the United Kingdom as England where the sentences name its parts). The map would then show most of the Americas, western Europe and Australia for a bird that Wikidata calls endemic to China.",
+  "England, Scotland and Hawaii: the article has the Scottish birds died out, the English ones mostly in two counties after a sharp fall, and the Maui birds on one slope of one island: small flocks cut off from the rest, not filled. Hawaii is named by no line of the page (the Maui line stands under candidates), so the line under the map does not name it.",
+  "The book’s aviaries (range1: kept birds in “our aviaries” for upwards of a hundred years) name no land and are no place of the bird; told as a fun fact.",
+  "Nesting: no sentence of the article and no passage of the book says anything of the nest itself. The line on the nest rests on the game card alone (nest: ground) and says so; the card’s own tile stands beside it.",
+  "The clutch: the article gives 8 to 12 eggs; Wikidata’s litter size of 7.7 is a number with a fraction and is not shown. Days on the eggs: the article has about 22 to 23, Wikidata 22; both are shown.",
+  "Weights: the article has the male at about 500 to 700 g and the female at about 350 g; Wikidata’s 725 g and 525 g cite the Handbook of the Birds of the World and are not shown. Wikidata’s 26.7 g, marked as a birth weight, is shown as Wikidata’s.",
+  "The wingspan: no sentence of the article gives one. Wikidata’s 70 cm (its source is the British Trust for Ornithology’s BirdFacts page) is shown as Wikidata’s; the game card prints 70 cm too.",
+  "The eye: the article calls it bright yellow, the 1850–83 book gives the male’s irides as orange and the female’s as hazel. Neither is shown.",
+  "The upper tail-coverts: the article gives them the colour of the central tail feathers (black, spotted with cinnamon); the 1850–83 book calls them long, narrow and of a rich crimson. Neither is shown.",
+  "The face and throat: rusty tan in the article; in the book the cheeks are flesh-coloured and the throat light orange-brown. Neither is shown.",
+  "The female’s tail: the article calls it proportionally longer and then gives it as roughly half her length, against two-thirds for the male. The page gives the two shares and leaves the comparison out.",
+  "The book’s description of the male stands in two pieces (size1, size4) with a clause left out between them. The page rests lines on size1 only; size4 is used for no line, so nothing joins the two.",
+  "The book uses the scientific name Thaumalea picta; the page says so under Its names as the book’s heading, without calling the name older, since the heading does not say that.",
+  "The British high (1,000 to 2,000 birds) and the fall after it stand under Conservation: they tell of introduced birds, not of the species at home, and the part’s title says whose they are. The article has no sentence on threats to the bird in China and none that names a Red List status.",
+  "Food pictures: wheat under “grain”, a blackcurrant under “berries” and grain under “seeds” are pairs a reader of pictures has held before (each “fits”). Leaves, invertebrates and grubs have no picture and are said in lines.",
+  "The sentence on the British high gives its cause as fewer releases together with predation by goshawks whose populations were growing; the line keeps both.",
+  "The line under the map (map_note): four earlier readings each faulted a different clause of an earlier wording. Round 601, false: a closing sentence that gave every named land feral or released birds, against the Scottish birds having died out, and called the populations cut off, which no ground says. Round 602, doubt: the reason given for England. Round 603, doubt: that the book names no district, and that the English and Scottish birds are feral birds of the United Kingdom. Round 604, doubt: whether the fill of China comes from the book. The line was then written anew: it gives the book’s own words that fill China, says in a sentence of its own that the book’s report of the north is not drawn, keeps the west of China and the eighteen lands, and has no clause on England or Scotland. As it stands it was read true in round 16500."
+ ]
+}

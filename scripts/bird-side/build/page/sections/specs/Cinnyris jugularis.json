@@ -1,0 +1,453 @@
+{
+ "bird": "Cinnyris jugularis",
+ "slug": "olive-backed-sunbird",
+ "name": "Olive-Backed Sunbird",
+ "sources": {
+  "wikipedia": "Garden_sunbird",
+  "wikidata": "Q766717"
+ },
+ "why": [
+  "The lead is the bird’s life beside people, which the article tells of this species itself; right under it one line says which of the birds once counted under the card’s English name the page tells of.",
+  "Behaviour has no part of its own: the article’s sentences on hovering and perching speak of sunbirds as a group, and one line of Food says so. Nesting has no figure of the eggs, because no source gives a whole number of them."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "At home near people",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This sunbird has taken well to life beside people. It is common where fairly many people live close together, and it nests in the places where people have settled.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "onebird",
+      "say": "The game card names this bird the Olive-Backed Sunbird. Birds once counted under that name are counted as eight species today. This page tells of the one that kept the scientific name Cinnyris jugularis: the garden sunbird, a bird of the Philippines.",
+      "on": [
+       "card:common",
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Small and bright: its back and wings are olive-green, and its chest is a bright yellow.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How big",
+       "stat": {
+        "id": "len",
+        "fig": "10–11.4",
+        "unit": "cm",
+        "as": "10–11.4 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of males",
+        "stat": {
+         "id": "weight-male",
+         "fig": "6.7–11.9",
+         "unit": "g",
+         "as": "6.7–11.9 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Weight of females",
+        "stat": {
+         "id": "weight-female",
+         "fig": "6–10",
+         "unit": "g",
+         "as": "6–10 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male of the form called jugularis is olive above. Dark and shimmering with changing colours are his throat, his chin and his breast, and he has yellow tufts on the chest.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "His wing feathers are black with green edges, and his black tail has white tips.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The female is greenish olive above and deep yellow below. A pale yellowish stripe runs over her eyes.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Young birds resemble her, but tend to look browner and paler.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forests, in shrublands and in grasslands, and also in places made by people.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food. It also takes insects and spiders, above all when it has chicks to feed.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its long bill curves downward. With it the bird takes nectar and catches insects.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Of sunbirds as a group the article says: most kinds can hover to take nectar, but most of the time they usually feed from a perch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work. She builds it of plant fibres, bits of leaf, lichens, moss, cotton and grass, and lines it with feathers or bark.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nest hangs. It is an oval pouch, and the opening in its side is sheltered.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The months in which she lays her eggs are May and June.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "the Philippines"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The Philippines are filled whole. The sentence takes the Palawan group of islands out of the bird’s range; the map has no area of its own for those islands, so they are filled with the rest.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives on the islands of the Philippines, but not on the Palawan group of islands.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On those islands lives a similar bird, the Palawan sunbird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which names the Philippines. It cannot show what the first line below says: the Palawan group of islands, where the bird is missing, is coloured with the rest, because the map has no area of its own for it.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The article gives the reason: the bird is common all over its wide range.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Often a beard dangles from the nest. That is the article’s own word for it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Spider webs are part of the building stuff too: the female works them into her nest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An older name for it is the olive-backed sunbird; the article now calls it the garden sunbird.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Under the older name it took in 21 forms (subspecies), and its range then ran from Southeast Asia as far as Australia. Three forms are counted to it today.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Mathurin Jacques Brisson, a zoologist from France, described the bird in 1760. He worked from a specimen that had been collected in the Philippines.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1766 Carl Linnaeus took the bird into his own book and gave it the two-part name Certhia jugularis.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In the Latin of the Middle Ages, jugularis means: of the throat.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its group (genus) is Cinnyris, which Georges Cuvier, a naturalist from France, set up in 1816. The article counts 64 species in it today.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives an adult weight of 8.5 g and a weight at birth of 1.17 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ],
+   "why": "the adult weight lies inside the article’s spans for both sexes, which stand on the face; the item does not say where its birds were weighed, and the name once covered birds that are counted as eight species today"
+  },
+  {
+   "say": "Outside the breeding season a male’s glossy black is often only a stripe down the middle of the throat.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a fine point of plumage that the sentence joins to a guess about young birds; too much for a page of this length"
+  },
+  {
+   "say": "Dark brown are the eyes, and black the bill and the legs; below, the male is a dark yellow, and a brown band may cross it.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "plain details of colour; the part on the look has its four tiles"
+  },
+  {
+   "say": "Brisson gave the bird a French name and a Latin one, which do not count as scientific names today.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the names are long and in other languages, and the article does not translate them"
+  },
+  {
+   "say": "Linnaeus added 240 of Brisson’s species to his book in 1766.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a fact about the book, not about the bird"
+  },
+  {
+   "say": "The split into eight species rests on the plumage of the males and on a study of genes.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the reason for the split is more than the line in the lead needs"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a whole number of eggs in a clutch.",
+   "looked": "Wikipedia, “Garden sunbird”, the revision of 6 December 2026: it names the months in which the eggs are laid and gives no number of them. Wikidata, item Q766717: only a “litter size” of 2.4, a number with a fraction, which is by its look a mean; this site does not show such a number as a count."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Garden sunbird”, the revision of 6 December 2026: no sentence gives one, and neither do its lists, its captions or its box. Wikidata, item Q766717: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Which bird: the card prints the older English name with the scientific name Cinnyris jugularis. The article’s bird is the narrower species that keeps that scientific name, found in the Philippines; the line “onebird” in the lead says so. The card’s continents (Asia and Oceania) go with the older, wider name and are not shown.",
+  "The range that the older name had (Southeast Asia and on as far as Australia) is told once, in Its names, as the older name’s. No land is filled for it and no line of Range rests on it.",
+  "The map: the Philippines are filled whole for the opening’s first sentence, which names the land outright as the bird’s. The same sentence leaves out the Palawan group of islands; the map’s set has the Philippines as one area and none for that group, so the group lies inside the fill, and the line under the map and the line under the legend both say so.",
+  "“How big”: the sentence gives 10–11.4 cm as the bird’s size and does not say what is measured; the name over the figure keeps to that.",
+  "The look of the male is the article’s description of the form jugularis; it does not describe the males of the other two forms.",
+  "Hovering and perching: the sentence speaks of most species of sunbirds, not of this bird by name. The line in Food says that it is said of sunbirds as a group.",
+  "The months of laying (May and June) stand in the article without a place; the Philippines reach over many islands, and the page says no more than the sentence.",
+  "Wikidata’s “litter size” of 2.4 is a number with a fraction and is not shown; no source gives a whole number of eggs, so Nesting has a note in the sources and no figure.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status and no year."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}
