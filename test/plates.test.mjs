@@ -239,12 +239,16 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // And the kind for a name tied in two steps through the plate's own book and a list of names has a second form
 // (answered on 15 December 2026), for an earlier name whose second word the book spells with one letter more or less
 // than the list does: the note gives the list's spelling as well ("listed"), and the credit is given it too.
+// And an artist's line that is no person's name (answered on 16 December 2026: the name in the credit is the name the
+// author field of the plate's own page gives for whoever drew the unsigned sheets of an album; the note quotes that
+// field and the page's words that the sheets are unsigned and, where it has them, that they are the work of several,
+// and holds nothing else; the credit is given the kind alone, and its sentence names nobody).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4602,6 +4606,7 @@ const NOTE_SENTENCES = {
     'part-of-work-not-named': ['NOTE_PART_OF_WORK_NOT_NAMED', 'The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.'],
     'ages-not-told': ['NOTE_AGES_NOT_TOLD', 'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.'],
     'volume-margins-cropped': ['NOTE_VOLUME_MARGINS_CROPPED', 'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.'],
+    'maker-not-a-person': ['NOTE_MAKER_NOT_A_PERSON', 'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4941,7 +4946,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -4950,7 +4955,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + 'and the maker whom the page names where the print\'s lines were not read, which is for a file of Wikimedia Commons too'
             + ', and what the page says of the one its author field names, which is for a credit that names nobody, which figure of a sheet is the card\'s bird, '
             + 'which is for a sheet of more than one kind, a book that says its stones were drawn by the lettered maker or under that maker\'s direction, which quotes the '
-            + 'plate\'s own book, and a bird of another kind that was left out of the picture, which is for a record with an edit: each of these four has a test of its own')
+            + 'plate\'s own book, and a bird of another kind that was left out of the picture, which is for a record with an edit: each of these four has a test of its own'
+            + ', and an artist\'s line that is no person\'s name, which is for a credit whose artist the author field of a file\'s page gives: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -9880,6 +9886,94 @@ test('a made-up drawing that was made by 1849 and whose page states the public d
     const spanInPrint = await runImport(changed(PLAIN_COMMONS_BY_1849, plate => { plate.date = '1791–1792'; plate.evidence.latest = 1792; plate.read.date = [{ field: 'Date', words: '1791-1792' }] }))
     assert.notEqual(spanInPrint.code, 0)
     assert.match(spanInPrint.stderr, /"date": the one year the plate was in print, from the volume's title page/)
+})
+
+// An artist's line that is no person's name (answered on 16 December 2026). The author field of a page can hold, in
+// brackets, a name for whoever drew the unsigned sheets of an album, where the page says that the sheets are
+// unsigned and, perhaps, that they are the work of several. The credit gives the page's name, and the note says
+// that it is the page's name for whoever drew the album's unsigned sheets, that it is not the name of a known
+// person, and that who drew this sheet is not known. The note holds the page's author field as quoted and the
+// page's words that the sheets are unsigned, and where it quotes them its words that they are the work of
+// several; it holds no name, no reading and no sentence, and the credit is given the kind alone. To whom the
+// sheets were attributed before is not the page's own attribution, and goes into no note. Shown on the made-up
+// drawing of the eighth ground, whose artist is made the name its page's author field gives in brackets.
+const UNSIGNED_SHEETS = [{ field: 'Author', words: '(Example Bird Painter)' }, { field: 'Album attributions', words: 'The watercolours are unsigned.' },
+    { field: 'Album attributions', words: 'it is probable that they are the work of a number of artists' }]
+const asAnAlbumSheet = plate => {
+    asADrawing(plate)
+    plate.artist = 'Example Bird Painter'
+    plate.read.artist = [{ field: 'Author', words: '(Example Bird Painter)' }]
+    plate.pageSays.artist = '(Example Bird Painter)'
+    delete plate.pageSays.people
+    plate.notes = [{ kind: 'maker-not-a-person', quotes: structuredClone(UNSIGNED_SHEETS) }]
+}
+test('a note says that the artist\'s line is its page\'s name for whoever drew an album\'s unsigned sheets, and no known person\'s', needsPython, async () => {
+    const drawn = changed(PLAIN_COMMONS_BY_1849, asAnAlbumSheet)
+    const madeUp = drawn[PLAIN_COMMONS_BY_1849]
+    const tried = change => { const plate = structuredClone(madeUp); change(plate); return runImport({ [PLAIN_COMMONS_BY_1849]: plate }, { mode: [] }) }
+    const run = await tried(() => {})
+    assert.equal(run.code, 0, run.stderr)
+    // The credit gives the page's name and the kind alone: the sentence has no place, so it can name nobody.
+    assert.equal(run.written.credits[PLAIN_COMMONS_BY_1849].artist, 'Example Bird Painter')
+    assert.deepEqual(run.written.credits[PLAIN_COMMONS_BY_1849].notes, [{ kind: 'maker-not-a-person' }])
+    assert.doesNotMatch(NOTE_SENTENCES['maker-not-a-person'][1], /\{/)
+    assert.match(NOTE_SENTENCES['maker-not-a-person'][1], /not the name of a known person, and who drew this sheet is not known\.$/)
+    // It passes without the page's words on several hands, and beside the note for a sheet on which no maker's line was found.
+    const unsignedAlone = await tried(plate => { plate.notes[0].quotes.pop() })
+    assert.equal(unsignedAlone.code, 0, unsignedAlone.stderr)
+    const unlettered = { kind: 'maker-not-lettered', readings: ['a pencil number at the upper right and no signature', 'a pencil number and nothing else at the edges'],
+        role: 'author', quotes: [{ field: 'Author', words: '(Example Bird Painter)' }] }
+    const both = await tried(plate => { plate.notes.unshift(structuredClone(unlettered)) })
+    assert.equal(both.code, 0, both.stderr)
+    assert.deepEqual(both.written.credits[PLAIN_COMMONS_BY_1849].notes, [{ kind: 'maker-not-lettered', role: 'author' }, { kind: 'maker-not-a-person' }])
+
+    // And the rule can fail.
+    const note = plate => plate.notes.find(each => each.kind === 'maker-not-a-person')
+    const refused = [
+        ['a record whose artist is not the name in the quoted author field', plate => { plate.artist = 'Ann Example'; plate.read.artist.push({ field: 'Description', words: 'drawn by Ann Example' }) },
+            /"notes" \(maker-not-a-person\): the credit names 'Ann Example', and the page's author field holds, the brackets aside, 'Example Bird Painter': the note is for a credit whose artist is the name in the quoted author field, and for no other/],
+        ['an author field that holds more than the name', plate => { note(plate).quotes[0].words = '(Example Bird Painter), formerly attributed to Ann Example'; plate.read.artist[0].words = note(plate).quotes[0].words },
+            /"notes" \(maker-not-a-person\): the credit names 'Example Bird Painter', and the page's author field holds, the brackets aside, 'Example Bird Painter\), formerly attributed to Ann Example'/],
+        ['without the page\'s words that the sheets are unsigned', plate => { note(plate).quotes.splice(1, 1) },
+            /"notes" \(maker-not-a-person\): no words quoted say that the sheets are unsigned/],
+        ['with the author field alone', plate => { note(plate).quotes.length = 1 }, /"notes" \(maker-not-a-person\): no words quoted say that the sheets are unsigned/],
+        ['without the author field', plate => { note(plate).quotes.shift() }, /"notes" \(maker-not-a-person\): one quote of the author field of the plate's own page/],
+        ['with the name in another field of the page', plate => { note(plate).quotes[0].field = 'Description' }, /"notes" \(maker-not-a-person\): one quote of the author field of the plate's own page/],
+        ['with words of the author field that the record does not quote for its artist', plate => { plate.read.artist = [{ field: 'Creator', words: '(Example Bird Painter)' }] },
+            /"notes" \(maker-not-a-person\): the words of the author field are not words the record quotes for its artist/],
+        ['with the page\'s words on to whom the sheets were attributed before', plate => { note(plate).quotes.push({ field: 'Album attributions', words: 'Formerly attributed to Ann Example' }) },
+            /"notes" \(maker-not-a-person\): the words quoted speak of an attribution \('Formerly attributed to Ann Example'\): to whom the sheets were attributed before is not the page's own attribution, and it goes into no note and no credit/],
+        ['with other words of the page', plate => { note(plate).quotes.push({ field: 'Description', words: 'A bird on a branch' }) },
+            /"notes" \(maker-not-a-person\): 'A bird on a branch' says neither that the sheets are unsigned nor that they are the work of several/],
+        ['with words of another page', plate => { note(plate).quotes[1] = { in: 'https://commons.wikimedia.org/wiki/Category:Example_Bird_Painter', words: 'The watercolours are unsigned.' } },
+            /"notes" \(maker-not-a-person\): the words quoted are of the plate's own page, each with its field/],
+        ['with nothing quoted', plate => { delete note(plate).quotes }, /"notes" \(maker-not-a-person\): "quotes", the words of a fetched page the note rests on/],
+        // A name that is no person's has no year of death, and no ground rests on it.
+        ['on a record that gives a year of death for its artist', plate => { plate.read.died = [{ who: 'Example Bird Painter', died: 1800, field: 'Author', words: 'died 1800' }] },
+            /"notes" \(maker-not-a-person\): the record gives a year of death \("evidence\.last", "evidence\.died", "evidence\.painter" or "read\.died"\): a name that is no known person's has none/],
+        ['on a record whose evidence names who died last', plate => { plate.evidence.last = 'Example Bird Painter'; plate.evidence.died = 1800 },
+            /"notes" \(maker-not-a-person\): the record gives a year of death/],
+        // No name, no reading and no sentence is typed into it: its sentence names nobody.
+        ['with a person\'s name typed into it', plate => { note(plate).name = 'Ann Example' }, /"notes" \(maker-not-a-person\): the kind and "quotes", and nothing else: the credit's sentence names nobody/],
+        ['with to whom the sheets were attributed typed into it', plate => { note(plate).attributed = 'Ann Example' }, /"notes" \(maker-not-a-person\): the kind and "quotes", and nothing else/],
+        ['with a sentence typed into it', plate => { note(plate).sentence = 'The sheet was drawn by Ann Example.' }, /"notes" \(maker-not-a-person\): the kind and "quotes", and nothing else/],
+        ['with readings', plate => { note(plate).readings = ['no signature', 'no signature'] }, /"notes" \(maker-not-a-person\): the kind and "quotes", and nothing else/],
+        ['on a sheet whose record quotes a maker\'s line read on it', plate => { plate.read.artist.push({ on: 'plate', words: 'A. Example del.' }) },
+            /"notes" \(maker-not-a-person\): the record quotes a line of the print that says who made it/],
+        ['twice in a record', plate => { plate.notes.push(structuredClone(note(plate))) }, /"notes": one note of a kind/],
+    ]
+    const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+    refused.forEach(([what, , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+    })
+    // On a ground that rests on who made the plate the note is refused: shown on a plate of the pack that stands on its artist's year.
+    const onTheArtist = some(plate => plate.ground === 'artist' && plate.source.name === COMMONS && plate.notes === undefined && plate.licence === undefined)
+    const onAMaker = await runImport(changed(onTheArtist, plate => {
+        plate.notes = [{ kind: 'maker-not-a-person', quotes: [{ field: 'Author', words: plate.artist }, { field: 'Description', words: 'The watercolours are unsigned.' }] }]
+    }))
+    assert.notEqual(onAMaker.code, 0, 'a note that the name is no person\'s, on the ground of the artist\'s year')
+    assert.match(onAMaker.stderr, /"notes" \(maker-not-a-person\): the ground "artist" rests on who made the plate and on when they died, and the note says that the name in the credit is no known person's/)
 })
 
 // A plate can print another name for its bird than the card has: an older name, or the name of a race. The record

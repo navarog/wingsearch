@@ -3138,7 +3138,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `part-of-work-not-named` | its year is the one its own page gives in its date field; the page names the work and, in words, no volume, part or plate number of it, and none is lettered on the scan | the words of the page's date field and its words for the work, each as the record quotes it, and what each of two readers found lettered on the scan, in plain words | "The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read." |
 | `ages-not-told` | its sheet shows two birds of one kind, whose legend names an adult and a young one, and which bird of the picture is which was not read for certain | the sheet's legend, as each of two readers read it, alike in its words, and words of the plate's own book or page; nothing of a figure inside the picture | "The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain." |
 | `volume-margins-cropped` | a leaf of a book whose record at the Internet Archive, the library's record of the scanned copy, says that some of its plates have cropped margins, and does not say which | the record's words, with their field | "The library's record of the scanned book says: "…". It does not say which plates, so whether this plate is one of them is not known.", with the record's own words on the margins |
-
+| `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." |
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
 of the site and of its own list to each other, and holds the import's check of the credits file
@@ -4377,6 +4377,40 @@ a ground that does not rest on its year, `artist` or `cc0`, or on a licence alon
 refuses the note beside any other ground, beside a year, and a record that says "year not known"
 without it. A record with no word at all where the year stands is refused as before. No plate of
 the pack has the note, and the rule is shown on a made-up record.
+
+**`maker-not-a-person`: the artist's line is the page's name for whoever drew an album's unsigned
+sheets, and no known person's** (answered on 16 December 2026). The author field of a file's page
+can hold, in brackets, a name that a library gave to whoever drew the sheets of an album, where
+the same page says that the sheets are unsigned and, perhaps, that they are the work of several:
+
+```json
+"artist": "Example Bird Painter",
+"notes": [{ "kind": "maker-not-a-person",
+            "quotes": [{ "field": "Author", "words": "(Example Bird Painter)" },
+                       { "field": "Album attributions", "words": "The watercolours are unsigned." },
+                       { "field": "Album attributions", "words": "it is probable that they are the work of a number of artists" }] }]
+```
+
+The quotes are words of the plate's own page, each with its field. One is of the author field,
+is a quote the record has for its artist (`read.artist`, with that field) and holds, the
+brackets aside, exactly the name the credit gives. One says that the sheets are unsigned
+(`UNSIGNED` in the import). Every other one says that the sheets are the work of several
+(`SEVERAL_HANDS`). The credit is given the kind alone, and its sentence has no place: it says
+that the name is its page's name for whoever drew the unsigned sheets of an album, that it is
+not the name of a known person, and that who drew this sheet is not known. **It names
+nobody.** To whom the sheets were attributed before is not the page's own attribution: the
+import refuses a quote that speaks of an attribution, and no credit says it. The import also
+refuses the note where the credit's artist is not the name in the quoted author field, without
+the page's words that the sheets are unsigned, with words of another page or with other words
+of the page, on a record that gives a year of anybody's death (a name that is no person's has
+none), on a ground that rests on who made the plate (`artist`, `died-by-1955`), on a record that
+quotes a maker's line read on the sheet, beside the notes `maker-by-signature`,
+`maker-lettered-not-named` and `author-not-credited`, and with a name, a reading or a sentence
+typed into it. **It stands beside the note `maker-not-lettered`**, which says what two readings
+found on the sheet itself, that no signature and no maker's line is on it, and that the credit
+names the one its page gives: the two say different things, and a record of such a sheet
+carries both. No plate came in with the kind itself, and the rule is shown on a made-up
+drawing.
 
 ### How a name is tied
 

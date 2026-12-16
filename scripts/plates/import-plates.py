@@ -2352,7 +2352,20 @@ VOLUMES_NAMED = re.compile(r'\b(?:vol(?:ume)?s?|tomes?|b(?:an)?d|bände)\b\.?\s*
 # A record's word for some of its plates, and its word for all of them.
 SOME_PLATES = re.compile(r'\b(?:several|some|a few|few|many|certain|various|a number of|most|occasional)\b', re.I)
 ALL_PLATES = re.compile(r'\b(?:all|every|each|throughout|whole|entire)\b', re.I)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED)
+# An artist's line that is no person's name (answered on 16 December 2026). The name in the credit is the name the
+# author field of the plate's own page gives for whoever drew the unsigned sheets of an album: the page says that the
+# sheets are unsigned and, where the note quotes that too, that they are the work of several. The note quotes those
+# words of the page and holds nothing else; the credit's sentence says that the name is its page's name for whoever
+# drew the album's unsigned sheets, that it is not the name of a known person, and that who drew this sheet is not
+# known. It names nobody. It stands beside the note for a sheet on which no maker's line was found
+# (MAKER_NOT_LETTERED), which says what two readings found on the sheet itself.
+MAKER_NOT_A_PERSON = 'maker-not-a-person'
+# The page's words that the sheets bear no maker's name, and its words that they are the work of several.
+UNSIGNED = re.compile(r'\b(?:unsigned|not signed|no signature|without (?:a )?signature)\b', re.I)
+SEVERAL_HANDS = re.compile(r'\b(?:a number of|several|various|different|more than one|many)\s+(?:\w+\s+)?(?:artists|painters|hands|draughtsmen)\b', re.I)
+# The page's words on to whom a sheet was attributed: that is not the page's own attribution, and no word of a note.
+ATTRIBUTED = re.compile(r'\battribut(?:ed|ion|ions)\b', re.I)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -6090,6 +6103,76 @@ def sexes_by_the_book_problems(record, note):
     return found
 
 
+def maker_not_a_person_problems(record, note, kinds):
+    """A note on an artist's line that is the page's name for whoever drew the unsigned sheets of an album, and not the
+    name of a known person (MAKER_NOT_A_PERSON, answered on 16 December 2026).
+
+    "quotes" are words of the plate's own page, each with its field: one is of the author field (NAMES_THE_AUTHOR), is
+    a quote the record has for its artist ("read.artist", with that field) and holds, the brackets aside, exactly the
+    name the credit gives; one says that the sheets are unsigned (UNSIGNED); and every other one says that the sheets
+    are the work of several (SEVERAL_HANDS). The note holds nothing else: to whom the sheets were attributed before
+    is not the page's own attribution and is no word of a note or of a credit, and the credit's sentence names nobody.
+
+    The note is for a record that gives no year of anybody's death and whose ground does not rest on who made the
+    plate: a name that is no person's has no year of death. It stands beside the note for a sheet on which no maker's
+    line was found (MAKER_NOT_LETTERED), which says what two readings found on the sheet itself, and beside no note
+    for a maker whom the print letters, whose signature names them or whom the credit does not name."""
+    kind, found = note['kind'], []
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    artist, evidence, read = text(record.get('artist')), record.get('evidence') or {}, record.get('read') or {}
+    if not unquoted:
+        quotes = note_quotes(note)
+        author = [quote for quote in quotes if NAMES_THE_AUTHOR.search(text(quote.get('field')))]
+        others = [quote for quote in quotes if quote not in author]
+        bare = lambda words: re.sub(r'^[\s(\[]+|[\s)\]]+$', '', words)
+        attributed = next((quote['words'] for quote in quotes if ATTRIBUTED.search(quote['words'])), None)
+        neither = next((quote['words'] for quote in others if not UNSIGNED.search(quote['words']) and not SEVERAL_HANDS.search(quote['words'])), None)
+        if not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"): the note says what '
+                         f'that page gives as the name of whoever drew the sheets, and quotes no other page')
+        elif len(author) != 1:
+            found.append(f'"notes" ({kind}): one quote of the author field of the plate\'s own page ("field": Author or Creator), which '
+                         f'holds the name the credit gives')
+        elif bare(author[0]['words']) != artist:
+            found.append(f'"notes" ({kind}): the credit names {artist!r}, and the page\'s author field holds, the brackets aside, '
+                         f'{bare(author[0]["words"])!r}: the note is for a credit whose artist is the name in the quoted author field, and for '
+                         f'no other')
+        elif not any(isinstance(entry, dict) and entry.get('field') == author[0]['field'] and text(entry.get('words')) == author[0]['words']
+                     for entry in (read.get('artist') if isinstance(read.get('artist'), list) else [])):
+            found.append(f'"notes" ({kind}): the words of the author field are not words the record quotes for its artist ("read.artist", '
+                         f'with that field): the note quotes the field the credit\'s name is from')
+        elif attributed:
+            found.append(f'"notes" ({kind}): the words quoted speak of an attribution ({attributed!r}): to whom the sheets were attributed '
+                         f'before is not the page\'s own attribution, and it goes into no note and no credit')
+        elif not any(UNSIGNED.search(quote['words']) for quote in others):
+            found.append(f'"notes" ({kind}): no words quoted say that the sheets are unsigned: the note is for a name that the page gives for '
+                         f'whoever drew unsigned sheets, and quotes the page\'s words that they are unsigned')
+        elif neither:
+            found.append(f'"notes" ({kind}): {neither!r} says neither that the sheets are unsigned nor that they are the work of several: the '
+                         f'note quotes the page\'s author field, its words that the sheets are unsigned and, where it has them, its words '
+                         f'that they are the work of several, and nothing else')
+    if any(evidence.get(name) is not None for name in ('last', 'died', 'painter')) or read.get('died') is not None:
+        found.append(f'"notes" ({kind}): the record gives a year of death ("evidence.last", "evidence.died", "evidence.painter" or '
+                     f'"read.died"): a name that is no known person\'s has none, and a record that reads a year of death for its artist '
+                     f'names a person')
+    if record.get('ground') in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the ground "{record["ground"]}" rests on who made the plate and on when they died, and the note says '
+                     f'that the name in the credit is no known person\'s: such a plate stands on another ground '
+                     f'({", ".join(ground for ground in GROUNDS if ground not in GROUNDS_ON_THE_MAKERS)}) or under a licence alone')
+    if lettered_makers(record):
+        found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), so '
+                     f'the sheet letters its maker: the note is for sheets that are unsigned')
+    beside = [other for other in (MAKER_BY_SIGNATURE, MAKER_LETTERED_NOT_NAMED, AUTHOR_NOT_CREDITED) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which is for a maker whom the sheet letters or signs, or '
+                     f'for a credit that names nobody: this note is for a credit that gives the page\'s name for whoever drew unsigned sheets')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: the credit\'s sentence names nobody, and no name, no '
+                     f'reading and no sentence is typed into the note')
+    return found
+
+
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -6428,6 +6511,9 @@ def notes_problems(record):
         elif kind == ONE_FIGURE_OF_SEVERAL:
             # The picture's figure number, the sheet's legend as two readings give it alike, and the page's words that name the birds of the sheet.
             found += figure_of_several_problems(record, note, kinds)
+        elif kind == MAKER_NOT_A_PERSON:
+            # The page's author field, whose name the credit gives, and the page's words that the sheets are unsigned and the work of several.
+            found += maker_not_a_person_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -6573,7 +6659,9 @@ def notes_credit(record):
     file's page ties gives the title the plate letters beside it, where the note has one. A year from the page
     whose part of the work is not named gives nothing but, where the plate's ground rests on that year, that it does.
     A sheet whose legend names an adult bird and a young one has nothing to give: its sentence has no place.
-    A record of the book that says some of its plates have cropped margins gives the record's own words on them."""
+    A record of the book that says some of its plates have cropped margins gives the record's own words on them.
+    An artist's line that is the page's name for whoever drew an album's unsigned sheets has nothing to give: its
+    sentence has no place, and names nobody."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',

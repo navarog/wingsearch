@@ -53,6 +53,7 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
+  NOTE_MAKER_NOT_A_PERSON,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2121,6 +2122,34 @@ describe('historical plates', () => {
           const ages: PlateNote = { kind: 'ages-not-told' }
           expect(groundFacts(noted(ages, note), english).slice(-1)).toEqual([told])
           expect(groundFacts(noted(ages, note), english).length).toBe(2)
+        })
+      })
+
+      // The kind for an artist's line that is no person's name (answered on 16 December 2026).
+      describe('an artist\'s line that is the page\'s name for whoever drew an album\'s unsigned sheets', () => {
+        const note: PlateNote = { kind: 'maker-not-a-person' }
+        const told = 'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; '
+          + 'it is not the name of a known person, and who drew this sheet is not known.'
+
+        it('says whose name the credit gives, that it is no known person\'s, and that who drew this sheet is not known', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          // It has no place, so it can name nobody: not a person, and not to whom the sheets were attributed before.
+          expect(NOTE_MAKER_NOT_A_PERSON.match(/\{\w+\}/g)).toBeNull()
+          expect(told).not.toMatch(/attribut/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Der Name ist der, den die Seite für die Zeichner der unsignierten Blätter eines Albums angibt; '
+            + 'wer dieses Blatt zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(note), (words: string) => words === NOTE_MAKER_NOT_A_PERSON ? german : words)).toEqual([german])
+        })
+
+        it('stands after the note for a sheet on which no maker\'s line was found, each said once', () => {
+          const unlettered: PlateNote = { kind: 'maker-not-lettered', role: 'author' }
+          const both = groundFacts(noted(unlettered, note), english)
+          expect(both.length).toBe(2)
+          expect(both[0]).toBe('No signature and no maker\'s line was found on the picture, so the credit names the author its page gives.')
+          expect(both[1]).toBe(told)
         })
       })
 

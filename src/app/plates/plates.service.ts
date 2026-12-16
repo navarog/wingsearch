@@ -217,6 +217,7 @@ export type PlateNote =
   | { kind: 'part-of-work-not-named', rests?: boolean }
   | { kind: 'ages-not-told' }
   | { kind: 'volume-margins-cropped', says: string }
+  | { kind: 'maker-not-a-person' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -927,6 +928,16 @@ export const NOTE_AGES_NOT_TOLD = phrase('The sheet shows two birds, by its own 
 export const NOTE_VOLUME_MARGINS_CROPPED = phrase('The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.')
 
 /**
+ * An artist's line that is no person's name (answered on 16 December 2026): the name in the credit
+ * is the name the author field of the plate's page gives for whoever drew the unsigned sheets of an
+ * album. The sentence has no place and names nobody: it says whose name the credit gives, that it
+ * is not the name of a known person, and that who drew this sheet is not known. To whom the sheets
+ * were attributed before is not the page's own attribution, and no credit says it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_NOT_A_PERSON = phrase('The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1077,6 +1088,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'part-of-work-not-named': return { text: NOTE_PART_OF_WORK_NOT_NAMED }
     case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
+    case 'maker-not-a-person': return { text: NOTE_MAKER_NOT_A_PERSON }
     default: return null
   }
 }

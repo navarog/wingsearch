@@ -3028,6 +3028,27 @@ with words of a text of the book,
 with nothing quoted,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on the kind for an artist's line that is the page's name for whoever drew an album's unsigned sheets,
+on the made-up drawing of the eighth ground,
+whose artist is made the name its page's author field gives in brackets:
+which passes with the kind alone in its credit,
+also without the page's words on several hands and beside the note for a sheet on which no maker's line was found,
+and is refused on a record whose artist is not the name in the quoted author field,
+with an author field that holds more than the name,
+without the page's words that the sheets are unsigned,
+without the author field or with the name in another field,
+with words of the author field that the record does not quote for its artist,
+with the page's words on to whom the sheets were attributed before,
+with other words of the page,
+with words of another page,
+with nothing quoted,
+on a record that gives a year of death for its artist,
+with a person's name,
+an attribution,
+a sentence or readings typed into it,
+on a sheet whose record quotes a maker's line read on it,
+twice in a record,
+and on a plate of the pack that stands on its artist's year.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19455,6 +19476,39 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A note without `listed` is held as it was.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST_SPELLED` in `plates.service.ts`).
   No plate came in with the form itself.
+  **Kinds of note that were answered on 16 December 2026** say what a visitor has to be told of a drawing from an album.
+  `maker-not-a-person`:
+  the artist's line of the credit is the name that the author field of the plate's own page gives,
+  in brackets,
+  for whoever drew the unsigned sheets of an album,
+  and it is not the name of a known person;
+  the note quotes that field,
+  as the record quotes it for its artist,
+  the page's words that the sheets are unsigned and,
+  where the page has them,
+  its words that they are the work of several,
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the name is its page's name for whoever drew the unsigned sheets of an album,
+  that it is not the name of a known person,
+  and that who drew this sheet is not known.
+  It names nobody.
+  To whom the sheets were attributed before is not the page's own attribution, and it goes into no note and no credit.
+  The import refuses the note where the credit's artist is not the name in the quoted author field,
+  the brackets aside,
+  without the page's words that the sheets are unsigned,
+  with a quote that speaks of an attribution,
+  with other words of the page or words of another page,
+  on a record that gives a year of anybody's death,
+  on a ground that rests on who made the plate,
+  on a record that quotes a maker's line read on the sheet,
+  beside the notes for a maker whom a signature names,
+  whom the print letters or whom the credit does not name,
+  and with a name,
+  a reading or a sentence typed into it.
+  It stands beside the note for a sheet on which no maker's line was found (`maker-not-lettered`), which says what two readings found on the sheet itself: a record of such a sheet carries both.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_A_PERSON` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
