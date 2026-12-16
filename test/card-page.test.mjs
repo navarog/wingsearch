@@ -91,6 +91,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The scan ends before the bird does, and what is beyond its edge is not shown: {part}.',
     'The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.',
     'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.',
+    'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit.',
     'The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.',
     'The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.',
     'The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',

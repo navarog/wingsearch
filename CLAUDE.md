@@ -2289,6 +2289,19 @@ beside the kind for a tie through a list,
 beside the kind for a tie through the plate's own book and beside the name the plate prints,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the second form of the note on a maker's line that was not read for certain,
+on the made-up leaf of a book:
+which passes with the credit told that the letters fit none of its names,
+also with the print's long s and with a mark over a letter,
+and with letters that stand in the credited name where the first of them does not stand at the place the note gives,
+and is refused with a letter that one reading doubts,
+with letters that can be read in the name the credit gives or across its two words,
+with such letters whose first stands at the place the note gives,
+with a place that is no whole number or without the letters,
+with a piece of a name in a letter's place,
+with one list of letters,
+with the letters laid among the readings,
+and with a word typed into the note that says that the line fits none of the names.
 It runs the import on the kind for one numbered figure of a sheet of several,
 on the made-up leaf of a book:
 which passes with the figure's number and the number of the legend's figures in its credit,
@@ -17628,6 +17641,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with anything else in it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ONE_FIGURE_OF_SEVERAL` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **The note on a maker's line that was not read for certain has a second form** (`maker-unsure`),
+  for a line of which what was read for certain fits none of the names the credit gives:
+  the page's field names the people of the book and does not say who made this plate,
+  and the letters of the name in the print's line that both readers are sure of cannot be read in any of their names.
+  The note then also holds those letters (`letters`):
+  two lists of single letters,
+  one for each reader,
+  alike,
+  in the order they stand in the line,
+  and,
+  where both readers are sure of it,
+  the place of the first of them in the name (`first`).
+  A letter that one reading doubts is given nowhere, and the name is not given.
+  The credit is told that the letters fit none of its names (`fitsNone`), and its sentence says so in a second wording, after the first: it gives no letter of the line and names nobody as the maker.
+  The import refuses the form with two lists that differ,
+  with anything in a list that is more than a single letter,
+  with one list,
+  with a place that is no whole number from 1 on,
+  and where the letters can be read,
+  in their order and with the first at its place where the note gives one,
+  in a word of a name the credit gives,
+  in several of its words run together or in those with every word but the last cut to its first letter.
+  The second wording is a row of the translators' sheets that no language has translated (`NOTE_MAKER_UNSURE_FITS_NONE` in `plates.service.ts`).
+  No plate came in with the form itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

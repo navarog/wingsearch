@@ -256,7 +256,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the name of the second book whose species word is the card's, beside the lettered name that this book ties
     ...(note.kind === 'name-tie-other-book' ? { older: note.older } : {}),
     // how many figures the sheet's legend numbers, beside the number of the one the picture shows
-    ...(note.kind === 'one-figure-of-several' ? { figures: String(note.readings[0].length) } : {}) })
+    ...(note.kind === 'one-figure-of-several' ? { figures: String(note.readings[0].length) } : {}),
+    // that the letters both readers are sure of in the print's line fit none of the credit's names (the kind's second form)
+    ...(note.kind === 'maker-unsure' && note.letters !== undefined ? { fitsNone: true } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -4180,6 +4182,10 @@ const NOTE_SENTENCES = {
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
 const NOTE_NAME_TIE_OLDER_ALSO = 'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.'
+// A maker's line that was not read for certain has a second wording, with the same place (answered on 15 December 2026):
+// for a note in the kind's second form, which holds the letters both readings are sure of and tells the credit that they
+// fit none of its names.
+const NOTE_MAKER_UNSURE_FITS_NONE = 'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit.'
 // A maker whom the print does not letter has a second wording too, without a place: for a note that gives no role,
 // because the page names the one the credit names and does not say what they did.
 const NOTE_MAKER_NOT_LETTERED_UNSAID = 'No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.'
@@ -4232,6 +4238,16 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         'the site does not say a name tied in two steps with its second wording where the note names another bird')
     assert.ok(NOTE_NAME_TIE_OLDER_ALSO.startsWith(NOTE_SENTENCES['name-tie-older'][1].slice(0, -1)) && NOTE_NAME_TIE_OLDER_ALSO.includes('{another}'),
         'the second wording is the first with what Wikispecies says of another bird after it')
+    // The second wording of a maker's line that was not read for certain: a string of the pack with the same place, written
+    // in one piece, and the site says it for a note that tells the credit that the letters fit none of its names. It is
+    // the first wording with that said after it, gives no letter of the line and names nobody as the maker.
+    assert.ok(strings.includes(NOTE_MAKER_UNSURE_FITS_NONE), 'the second wording of a maker\'s line that was not read for certain is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_MAKER_UNSURE_FITS_NONE = phrase('${NOTE_MAKER_UNSURE_FITS_NONE.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_MAKER_UNSURE_FITS_NONE is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'maker-unsure\' && note.fitsNone)\n    return { text: NOTE_MAKER_UNSURE_FITS_NONE, place: \'{role}\', fill: note.role }'),
+        'the site does not say a maker\'s line that was not read for certain with its second wording where the note says that the letters fit none of the credit\'s names')
+    assert.equal(NOTE_MAKER_UNSURE_FITS_NONE, `${NOTE_SENTENCES['maker-unsure'][1].slice(0, -1)}; the letters that two readings of that line are both sure of fit none of the names in the credit.`,
+        'the second wording is the first with what the letters read for certain do not fit said after it')
+    assert.doesNotMatch(NOTE_MAKER_UNSURE_FITS_NONE, /painted by|drawn by|"/)
     // The second wording of a maker whom the print does not letter: a string of the pack without a place, written in one
     // piece, and the site says it for a note that gives no role. It begins as the first wording does.
     assert.ok(strings.includes(NOTE_MAKER_NOT_LETTERED_UNSAID), 'the second wording of a maker whom the print does not letter is no string of the pack')
@@ -6082,6 +6098,25 @@ test('a credit names the one the plate prints as its maker, or says that the pri
         const shortWord = await tried(withNote('maker-unsure', note => { note.readings = [['d.'], ['d.']] }))
         assert.equal(shortWord.code, 0, shortWord.stderr)
         assert.deepEqual(shortWord.written.credits[MADE_UP_ID].notes, [{ kind: 'maker-unsure', role: 'creator' }])
+        // The kind's second form (answered on 15 December 2026): the note also holds the letters of the name in the print's
+        // line that both readers are sure of, in their order, which cannot be read in a name of the credit; the credit is
+        // told that they fit none of its names. The letters of both lists are the same: a letter that one reading doubts
+        // is given nowhere.
+        const sure = letters => note => { note.letters = letters }
+        const fitsNone = await tried(withNote('maker-unsure', sure([['l', 'i', 'i'], ['l', 'i', 'i']])))
+        assert.equal(fitsNone.code, 0, fitsNone.stderr)
+        assert.deepEqual(fitsNone.written.credits[MADE_UP_ID].notes, [{ kind: 'maker-unsure', role: 'creator', fitsNone: true }])
+        assert.deepEqual(noteCredit({ ...MADE_UP_NOTES['maker-unsure'], letters: [['l', 'i', 'i'], ['l', 'i', 'i']] }), fitsNone.written.credits[MADE_UP_ID].notes[0])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES['maker-unsure']), { kind: 'maker-unsure', role: 'creator' })
+        // The print's long s is the letter s, and a mark over a letter does not make it another letter.
+        assert.equal((await tried(withNote('maker-unsure', sure([['ſ', 'ü'], ['ſ', 'ü']])))).code, 0)
+        // Where both readers are sure of the place of the first of the letters in the name, the note gives it ("first"),
+        // and the letters are held to the credited names with it: an a as a name's second letter and an x after it fit
+        // no way of writing Ann Example, though the two letters stand in that name in that order.
+        const placed = (letters, first) => note => { note.letters = letters; note.first = first }
+        const second = await tried(withNote('maker-unsure', placed([['a', 'x'], ['a', 'x']], 2)))
+        assert.equal(second.code, 0, second.stderr)
+        assert.deepEqual(second.written.credits[MADE_UP_ID].notes, [{ kind: 'maker-unsure', role: 'creator', fitsNone: true }])
         // The author of the book in the maker's place, where the print letters another.
         const author = plate => {
             plate.artist = 'Ben Author'
@@ -6097,6 +6132,32 @@ test('a credit names the one the plate prints as its maker, or says that the pri
                 /"notes" \(maker-unsure\): the record quotes a line of the print that says who made it \("read\.artist", "on": "plate"\), so the line was read: the credit names that one, and the note is left out/],
             ['a note with a name in it', withNote('maker-unsure', note => { note.readings = [['A. Example del.', 'lith.'], ['del.', 'lith.']] }),
                 /"notes" \(maker-unsure\): 'A\. Example del\.' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            // The second form, and the rule can fail: a letter that one reading doubts, letters that can be read in the
+            // name the credit gives, a piece of a name in the letters' place, one list, and a letter among the readings.
+            ['the second form with a letter that one reading doubts', withNote('maker-unsure', sure([['l', 'i', 'n', 'i'], ['l', 'i', 'i']])),
+                /"notes" \(maker-unsure\): the two readings are not sure of the same letters \('lini' and 'lii'\): a letter that one reading doubts is not given, in a note either/],
+            ['the second form with letters that can be read in the name the credit gives', withNote('maker-unsure', sure([['x', 'm', 'l'], ['x', 'm', 'l']])),
+                /"notes" \(maker-unsure\): the letters both readings are sure of \(x, m, l\) can be read, in that order, in Ann Example, whom the credit names: the note's second form says that what was read for certain of the print's line fits none of the names the credit gives/],
+            ['the second form with letters that can be read across the credited name\'s two words', withNote('maker-unsure', sure([['n', 'x'], ['n', 'x']])),
+                /"notes" \(maker-unsure\): the letters both readings are sure of \(n, x\) can be read, in that order, in Ann Example, whom the credit names/],
+            ['the second form with letters that stand in the credited name, without the place of the first', withNote('maker-unsure', sure([['a', 'x'], ['a', 'x']])),
+                /"notes" \(maker-unsure\): the letters both readings are sure of \(a, x\) can be read, in that order, in Ann Example, whom the credit names/],
+            ['the second form with letters whose first stands at its place in the credited name', withNote('maker-unsure', placed([['n', 'x'], ['n', 'x']], 2)),
+                /"notes" \(maker-unsure\): the letters both readings are sure of \(n, x\) can be read, in that order, the first of them as letter 2 of the name, in Ann Example, whom the credit names/],
+            ['the second form with letters that fit the credited name with its first word cut to a letter', withNote('maker-unsure', placed([['e', 'p'], ['e', 'p']], 2)),
+                /"notes" \(maker-unsure\): the letters both readings are sure of \(e, p\) can be read, in that order, the first of them as letter 2 of the name, in Ann Example, whom the credit names/],
+            ['the second form with a place that is no whole number from 1 on', withNote('maker-unsure', placed([['l', 'i', 'i'], ['l', 'i', 'i']], 0)),
+                /"notes" \(maker-unsure\): "first", the place of the first of the letters in the name, counted from the name's first letter, where both readers are sure of it: a whole number from 1 on/],
+            ['the place of a first letter without the letters', withNote('maker-unsure', note => { note.first = 2 }),
+                /"notes" \(maker-unsure\): "letters", the letters of the name in the print's line that each of two readers is sure of, in the order they stand in: two lists of single letters/],
+            ['the second form with a piece of a name in a letter\'s place', withNote('maker-unsure', sure([['Kl', 'i'], ['Kl', 'i']])),
+                /"notes" \(maker-unsure\): "letters", the letters of the name in the print's line that each of two readers is sure of, in the order they stand in: two lists of single letters/],
+            ['the second form with one list of letters', withNote('maker-unsure', sure([['l', 'i', 'i']])),
+                /"notes" \(maker-unsure\): "letters", the letters of the name in the print's line that each of two readers is sure of, in the order they stand in: two lists of single letters/],
+            ['the letters laid among the readings and not in the second form\'s own field', withNote('maker-unsure', note => { note.readings = [['l', 'i', 'i', 'del.'], ['l', 'i', 'i', 'del.']] }),
+                /"notes" \(maker-unsure\): 'l' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            ['a word typed into the note that says that the line fits none of the names', withNote('maker-unsure', note => { note.fits = 'none' }),
+                /"notes" \(maker-unsure\): the kind, "readings", "role" and "quotes", and nothing else but, in the kind's second form, "letters" and "first"/],
             // And the rule of the single "d." can fail: a piece of a name beside it, another single letter in its place,
             // and the note beside a maker's line that the record quotes as read on the plate are refused as before.
             ['a reading that holds a piece of a name beside the print\'s short word for who drew it', withNote('maker-unsure', note => { note.readings = [['L. Bev', 'd.'], ['d.']] }),
@@ -7120,7 +7181,7 @@ test('a translation keeps the places for the numbers and the names', () => {
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
         ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'],
-        ['{figures}', '{figure}'], ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
+        ['{figures}', '{figure}'], ['{role}'], ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {

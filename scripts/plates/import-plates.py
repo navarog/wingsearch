@@ -85,7 +85,10 @@ scan ends before the figure does ("scan-cuts-figure", with a measure: the figure
 scan's edge); the plate shows the female alone and neither the sheet nor a fetched page says so, so
 that it was read from the plumage ("sex-from-plumage", in the place of the words under
 "read.shows"); the print names its maker in a line that was not read for certain ("maker-unsure":
-the pieces two readers read alike, and never a name); and no page and no lettering gives the plate's
+the pieces two readers read alike, and never a name; in a second form, answered on 15 December
+2026, also the letters of the name that both readers are sure of, with the place of the first
+of them where both are sure of it, where those fit none of the names the credit gives, and the
+credit says so); and no page and no lettering gives the plate's
 year ("year-not-known", with what was read; the credit then says "year not known" where the year
 stands, and the plate stands on a ground that does not rest on its year). Two more kinds say what
 could not be read at all (answered on 13 December 2026): the print has a line where such a print
@@ -1491,6 +1494,15 @@ SCAN_CUTS_FIGURE = 'scan-cuts-figure'    # the scan ends before the figure does
 SEX_FROM_PLUMAGE = 'sex-from-plumage'    # the plate shows the female alone, and nothing says so: read from the plumage
 SEX_NOT_TOLD = 'sex-not-told'            # the sheet letters a male and a female, and nothing says which of the two the picture shows
 MAKER_UNSURE = 'maker-unsure'            # the print names its maker in a line that was not read for certain
+# The kind has a second form (answered on 15 December 2026), for a line of which what both readers are sure of fits
+# none of the names the credit gives: the page's field names the people of the book and does not say who made this
+# plate, and the letters of the name in the print's line that both readers read for certain cannot be read in any of
+# those names. The note then holds those letters too ("letters": two lists, one for each reader, alike, of single
+# letters in the order they stand in the line), and, where both readers are sure of it, the place of the first of
+# them in the name, counted from the name's first letter ("first": 2 for a name whose second letter was read). A
+# letter that one reader doubts is given nowhere, so the two lists are the same; the name itself is not given, and
+# no painter is named. The credit is told that the letters fit none of its names ("fitsNone"), for the sentence's
+# second wording.
 MAKER_LINE_UNREAD = 'maker-line-unread'  # the print has a line where such a print names its maker, and no piece of it could be read
 YEAR_NOT_KNOWN_NOTE = 'year-not-known'   # no fetched page and no lettering gives the plate's year
 # How a name is tied, where the plate letters another name than the card's (answered on 12 December 2026). Each
@@ -1747,6 +1759,54 @@ def lettered_makers(record):
     entries = (record.get('read') or {}).get('artist')
     lines = [plain(text(entry.get('words'))) for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate'] if isinstance(entries, list) else []
     return [line for line in lines if LETTERED_MAKER.search(line)]
+
+
+def sure_letters_problems(record, note):
+    """The second form of the note "maker-unsure" (answered on 15 December 2026): "letters", the letters of the name
+    in the print's line that each of two readers is sure of, in the order they stand in, and, where both readers are
+    sure of it, "first", the place of the first of those letters in the name, counted from the name's first letter.
+    Two lists of single letters, alike: a letter that one reader doubts is not given, in a note either. The note says
+    that those letters fit none of the names the credit gives, so the import holds them to that: they cannot be read,
+    in their order and with the first of them at its place where the note gives one, in a name of the credit as a
+    print can write it: one word of the name, several of its words run together, or those with every word but the
+    last cut to its first letter. A name is not given, and letters that fit a credited name are refused with that
+    name."""
+    kind, letters, first = note['kind'], note.get('letters'), note.get('first')
+    single = lambda piece: isinstance(piece, str) and len(piece) == 1 and piece.isalpha()
+    if not (isinstance(letters, list) and len(letters) == 2
+            and all(isinstance(reading, list) and reading and all(single(piece) for piece in reading) for reading in letters)):
+        return [f'"notes" ({kind}): "letters", the letters of the name in the print\'s line that each of two readers is sure of, in the '
+                f'order they stand in: two lists of single letters']
+    if letters[0] != letters[1]:
+        return [f'"notes" ({kind}): the two readings are not sure of the same letters ({"".join(letters[0])!r} and {"".join(letters[1])!r}): '
+                f'a letter that one reading doubts is not given, in a note either']
+    if first is not None and not (isinstance(first, int) and not isinstance(first, bool) and first >= 1):
+        return [f'"notes" ({kind}): "first", the place of the first of the letters in the name, counted from the name\'s first letter, '
+                f'where both readers are sure of it: a whole number from 1 on']
+    sure = [unmarked(letter.lower()).replace('ſ', 's') for letter in letters[0]]
+
+    def holds(word):
+        if first is not None and word[first - 1:first] != sure[0]:
+            return False
+        at = 0 if first is None else first
+        for letter in sure if first is None else sure[1:]:
+            at = word.find(letter, at) + 1
+            if not at:
+                return False
+        return True
+
+    def written(name):
+        # a name as a print can write it: one of its words, several run together, or those with all but the last cut to a letter
+        words = [word for word in lettered(name).split() if word]
+        runs = [words[i:j] for i in range(len(words)) for j in range(i + 1, len(words) + 1)]
+        return {''.join(run) for run in runs} | {''.join(word[0] for word in run[:-1]) + run[-1] for run in runs}
+    fits = [name for name in drew(record) or [] if any(holds(form) for form in written(name))]
+    if fits:
+        where = '' if first is None else f', the first of them as letter {first} of the name'
+        return [f'"notes" ({kind}): the letters both readings are sure of ({", ".join(letters[0])}) can be read, in that order{where}, in '
+                f'{fits[0]}, whom the credit names: the note\'s second form says that what was read for certain of the print\'s line fits '
+                f'none of the names the credit gives']
+    return []
 
 
 def maker_problems(record):
@@ -3080,8 +3140,12 @@ def notes_problems(record):
             if lettered_makers(record):
                 found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), '
                              f'so the line was read: the credit names that one, and the note is left out')
-            if set(note) - {'kind', 'readings', 'role', 'quotes'}:
-                found.append(f'"notes" ({kind}): the kind, "readings", "role" and "quotes", and nothing else')
+            if 'letters' in note or 'first' in note:
+                # The kind's second form: the letters of the name that both readers are sure of, which fit none of the credit's names.
+                found += sure_letters_problems(record, note)
+            if set(note) - {'kind', 'readings', 'role', 'quotes', 'letters', 'first'}:
+                found.append(f'"notes" ({kind}): the kind, "readings", "role" and "quotes", and nothing else but, in the kind\'s second '
+                             f'form, "letters" and "first"')
         elif kind == MAKER_LINE_UNREAD:
             # Where the line stands on the print; what each of two readers made of it, with no name; whom the page names, as what.
             where = text(note.get('where'))
@@ -3316,7 +3380,9 @@ def notes_credit(record):
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
     name of that book whose species word is the card's. A year of which the page does not say whether it is the
     plate's or its volume's has nothing to give: its sentence has no place. One numbered figure of a sheet of
-    several gives the figure's number and how many figures the legend numbers."""
+    several gives the figure's number and how many figures the legend numbers. A maker's line that was not read
+    for certain tells the credit, in its second form, that the letters both readers are sure of fit none of the
+    credit's names."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
@@ -3340,6 +3406,8 @@ def notes_credit(record):
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
               # the name of the second book whose species word is the card's, beside the lettered name that this book ties
               **({'older': note['older'].strip()} if note['kind'] == NAME_TIE_OTHER_BOOK else {}),
+              # that the letters both readers are sure of in the print's line fit none of the names the credit gives
+              **({'fitsNone': True} if note['kind'] == MAKER_UNSURE and 'letters' in note else {}),
               # how many figures the sheet's legend numbers, beside the number of the one the picture shows
               **({'figures': str(len(note['readings'][0]))} if note['kind'] == ONE_FIGURE_OF_SEVERAL else {}),
               # the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"

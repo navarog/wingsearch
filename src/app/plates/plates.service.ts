@@ -110,7 +110,7 @@ export type PlateNote =
   | { kind: 'scan-cuts-figure', part: string }
   | { kind: 'sex-from-plumage' }
   | { kind: 'sex-not-told' }
-  | { kind: 'maker-unsure', role: string }
+  | { kind: 'maker-unsure', role: string, fitsNone?: boolean }
   | { kind: 'maker-line-unread', role: string }
   | { kind: 'year-not-known' }
   | { kind: 'name-tie-list', name: string, listed?: string }
@@ -342,6 +342,15 @@ export const NOTE_SEX_FROM_PLUMAGE =
 export const NOTE_MAKER_UNSURE =
   phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.')
 /**
+ * The second wording of that sentence (answered on 15 December 2026), with the same place: for a
+ * line of which the letters both readings are sure of fit none of the names the credit gives.
+ * The page's field names the people of the book and does not say who made this plate, and the
+ * sentence says that what was read for certain of the print's line is none of their names. It
+ * gives no letter of the line and names nobody as the maker.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_UNSURE_FITS_NONE = phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit.')
+/**
  * Two more of what is not known (answered on 13 December 2026): the sheet letters a male and a
  * female and nothing says which the picture shows; and the print has lettering where such a print
  * names its maker, of which nothing at all could be read, where the sentence above is for a line
@@ -532,13 +541,17 @@ export const NOTE_ONE_FIGURE_OF_SEVERAL = phrase('This picture is figure {figure
  * Its second wording, for a page that spells that name with one letter more or less, is the one
  * sentence with a third place, for the page's spelling. A name that a list of names ties has a
  * second wording with a second place too: for a list that spells the name with one letter more
- * or less at its end, whose spelling goes there.
+ * or less at its end, whose spelling goes there. A maker's line that was not read for certain
+ * has a second wording, with the same place: for a note that says that the letters both readings
+ * are sure of fit none of the names in the credit.
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
+  if (note.kind === 'maker-unsure' && note.fitsNone)
+    return { text: NOTE_MAKER_UNSURE_FITS_NONE, place: '{role}', fill: note.role }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   if (note.kind === 'year-of-the-work' && note.rests)

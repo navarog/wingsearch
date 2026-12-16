@@ -30,7 +30,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
-  NOTE_YEAR_PLATE_OR_VOLUME, NOTE_ONE_FIGURE_OF_SEVERAL,
+  NOTE_YEAR_PLATE_OR_VOLUME, NOTE_ONE_FIGURE_OF_SEVERAL, NOTE_MAKER_UNSURE_FITS_NONE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1209,6 +1209,35 @@ describe('historical plates', () => {
         it('stands beside the names of the sheet\'s other birds, which the credit gives in a line of its own', () => {
           const credit = { ...noted(second), also: ['Parus salicarius', 'Parus borealis'] }
           expect(groundFacts(credit, english)).toEqual([told])
+        })
+      })
+
+      // The second wording of a maker's line that was not read for certain (answered on 15 December 2026).
+      describe('a maker\'s line of which what was read for certain fits none of the credited names', () => {
+        const unsure: PlateNote = { kind: 'maker-unsure', role: 'author' }
+        const none: PlateNote = { kind: 'maker-unsure', role: 'author', fitsNone: true }
+        const lead = 'The print names its maker in a line that could not be read for certain, so the credit names the author its page gives'
+        const first = lead + '.'
+        const told = lead + '; the letters that two readings of that line are both sure of fit none of the names in the credit.'
+
+        it('says the first wording and, after it, that the letters read for certain fit none of the names in the credit', () => {
+          expect(groundFacts(noted(none), english)).toEqual([told])
+          expect(groundFacts(noted(unsure), english)).toEqual([first])
+          expect(told.startsWith(first.slice(0, -1) + '; ')).toBeTrue()
+          expect(NOTE_MAKER_UNSURE_FITS_NONE.match(/\{\w+\}/g)).toEqual(['{role}'])
+          // It gives no letter of the line and names nobody as the maker.
+          expect(told).not.toMatch(/painted by|drawn by|"|pinx|del\./)
+        })
+
+        it('puts what the page says the credited one is where a language\'s own sentence has its place', () => {
+          const german = 'Die Zeile passt zu keinem Namen; genannt wird, wen die Seite als {role} angibt.'
+          expect(groundFacts(noted(none), words => words === NOTE_MAKER_UNSURE_FITS_NONE ? german : words))
+            .toEqual(['Die Zeile passt zu keinem Namen; genannt wird, wen die Seite als author angibt.'])
+        })
+
+        it('is the English sentence where a translation has lost the place', () => {
+          const lost = 'Die Zeile passt zu keinem Namen.'
+          expect(groundFacts(noted(none), words => words === NOTE_MAKER_UNSURE_FITS_NONE ? lost : words)).toEqual([told])
         })
       })
 

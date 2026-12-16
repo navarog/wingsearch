@@ -2811,6 +2811,13 @@ read which of them are races of the card's bird and which are of another kind
 (`one-figure-of-several`; `another-bird` is for a page that says that its plate shows another bird
 than the card's, and `sex-not-told` for a sheet that letters a male and a female of one bird).
 
+*A maker's line of which what was read for certain fits none of the credited names.* A print whose
+line on its maker could not be read for certain, where the credit names the people its page gives
+and the letters of that line that both readers are sure of cannot be read in any of their names:
+`maker-unsure` has a second form for it, which holds those letters and, where both readers are
+sure of it, the place of the first of them in the name, and its sentence a second wording, which
+says that they fit none of the names in the credit.
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2826,7 +2833,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `scan-cuts-figure` | the scan ends before the figure does | a measure: the size of the scan and the box of the figure in it, which touches the scan's edge | "The scan ends before the bird does, and what is beyond its edge is not shown: …", with the part of the bird |
 | `sex-from-plumage` | it shows the female alone, and neither the sheet nor a fetched page says so | what the figure shows, in plain words, and a description of the two sexes where one was found, quoted | "The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so." |
 | `sex-not-told` | its sheet letters a male and a female, and nothing that was read says which of the two the picture shows | the sheet's words for the two birds, as each of two readers read them | "The sheet letters a male and a female, and nothing that was read says which of the two this picture shows." |
-| `maker-unsure` | the print letters who made it, in a line that could not be read for certain | the two readings of that line, piece by piece, and the page's words for the one the credit names | "The print names its maker in a line that could not be read for certain, so the credit names the … its page gives.", with what the page says that one is |
+| `maker-unsure` | the print letters who made it, in a line that could not be read for certain | the two readings of that line, piece by piece, and the page's words for the one the credit names | "The print names its maker in a line that could not be read for certain, so the credit names the … its page gives.", with what the page says that one is; in the kind's second form, which also holds the letters of the name that both readers are sure of (`letters`, and `first` for the place of the first of them), "… its page gives; the letters that two readings of that line are both sure of fit none of the names in the credit." |
 | `maker-line-unread` | the print has a line where such a print names its maker, and no piece of it could be read | where the line stands on the print, what each of two readers made of it, with no name, and the page's words for the one the credit names | "The print's small lettering where a print names its maker could not be read, so the credit names the … its page gives.", with what the page says that one is |
 | `year-not-known` | no fetched page and no lettering gives its year | what was read for the year, named | "year not known", where the year stands in the credit's first line; no sentence |
 | `name-tie-list` | it letters another name than its card's, and the page of Wikispecies for the card's bird lists that name, letter for letter or with a last "i" against "ii" | the name as each of two readers read it on the plate, the words of that page, quoted, and the list's spelling (`listed`) where it has that one letter more or less | "The plate letters this bird …, a name that Wikispecies, which volunteers write, lists for this card's bird."; with the list's spelling: "The plate letters this bird …, and Wikispecies, which volunteers write, lists for this card's bird the name …, which differs from the plate's by one letter at its end." |
@@ -3101,6 +3108,34 @@ answers: cards 372, 433, 628, 637, 640, 643, 661, 676, 686, 705, 2001 and 2007",
 Variable Seedeater's (card 699: "The plate that was cut again to one figure of its sheet: card 699",
 below); another that needed it, the file the Laughing Kookaburra (card
 303) had from the first import, is no record of the pack any more ("The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303", below), and the rule is shown on a made-up record.
+
+**The kind has a second form** (answered on 15 December 2026), for a line of which what was read
+for certain fits none of the names the credit gives. A page's author field can name the people
+of a book and say nothing of who made this plate, while the letters of the print's own line that
+both readers are sure of are letters of none of their names. The note then also holds those
+letters:
+
+```json
+"notes": [{ "kind": "maker-unsure", "readings": [["pinx."], ["pinx."]], "letters": [["l", "i", "i"], ["l", "i", "i"]], "first": 2, "role": "author",
+            "quotes": [{ "field": "Author", "words": "<the page's words that name the people the credit gives>" }] }]
+```
+
+`letters` are the letters of the name in the print's line that each of two readers is sure of, in
+the order they stand in: two lists of single letters, alike. `first` is the place of the first
+of them in the name, counted from the name's first letter, and is given only where both readers
+are sure of it (2 where the name's second letter was read). **A letter that one reader doubts is
+given nowhere**, so the import refuses two lists that differ; it refuses anything that is more
+than a single letter in a list, and letters laid among `readings`, which hold the print's words
+for who did what as before. The note says that the letters fit none of the credited names, and
+the import holds them to that: it refuses the note where they can be read, in their order and
+with the first at its place where the note gives one, in a credited name as a print can write
+it: one word of the name, several of its words run together, or those with every word but the
+last cut to its first letter (the print's long s counts as s, and a mark over a letter does not
+make it another letter). The credit is told so
+(`fitsNone`), and its sentence says in its second wording, after the first, that the letters that
+two readings of that line are both sure of fit none of the names in the credit. It gives no
+letter and names no maker: who made the plate stays unknown. No plate came in with the form
+itself, and the rule is shown on a made-up record.
 
 **`maker-line-unread`: no piece of the print's line on its maker could be read.** Answered on
 13 December 2026. Where a print has small lettering at the place where such a print names who
