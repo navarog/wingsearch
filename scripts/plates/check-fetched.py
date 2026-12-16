@@ -123,6 +123,11 @@ page have to stand on the fetched page outside its categories and outside its tw
 pages that use the file: a name that the page has only as a category it is filed under, or as the
 title of a page that shows the file, is no word of the page's own, whatever field the record
 types for it.
+A note on what the page says of the one its author field names, where the credit names nobody
+("author-not-credited", answered on 15 December 2026), quotes that field of the plate's own page:
+on a file page of Wikimedia Commons each such quote has to stand in the author field of the fetched
+page, which holds the name and the box about the one it names, and words that stand elsewhere on
+the page are not enough.
 
 A note on a name that a printed catalogue's list of names ties, against the page of the scan
 ("name-tie-catalogue", answered on 14 December 2026), says that the catalogue has its names in one
@@ -259,6 +264,64 @@ def other_versions(raw):
     field = page[label.end():]
     end = re.search(r'(?is)</tr\s*>', field)
     return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', field[:end.start()] if end else field))
+
+
+# The heading of an account in the text of a book's scan, as the check knows it: a line of its own in round brackets, in
+# capitals ("(NEW-ZEALAND PIPIT.)").
+HEADING_LINE = re.compile(r'\([^a-z()]*[A-Z][^a-z()]*\)')
+
+
+def account_under(words, heading):
+    """The account that a heading opens in the text of a book's scan: from the line that is the heading, which stands
+    once and is a line of the form HEADING_LINE, up to the next line of that form. None where the text does not have
+    the heading so."""
+    lines = words.split('\n')
+    at = [n for n, line in enumerate(lines) if squash(line) == squash(heading)]
+    if len(at) != 1 or not HEADING_LINE.fullmatch(lines[at[0]].strip()):
+        return None
+    end = next((n for n in range(at[0] + 1, len(lines)) if HEADING_LINE.fullmatch(lines[n].strip())), len(lines))
+    return '\n'.join(lines[at[0]:end])
+
+
+def author_field(raw):
+    """The words of the author field of a file page of Wikimedia Commons, whole: the name it gives and, where the page
+    has one, the box about that one (what the page says they are, their dates), without its styles. None without the field."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    page = raw.decode('utf-8', 'replace')
+    # The field's own cell follows the cell that names it ("Author", "Artist"). It ends where that cell is closed:
+    # the box about the one it names is a table of its own inside the cell, so the cells are counted as they open and
+    # close. Where the author's row is the last of the page's table, nothing after the table is the field's: not the
+    # licence boxes, not the categories, not the page's foot.
+    label = re.search(r'(?is)<td\b[^>]*\bid="fileinfotpl(?:_|&#95;)aut"[^>]*>', page)
+    if not label:
+        return None
+    rest = page[label.end():]
+    cells, opened, start, end = 0, False, None, None
+    for tag in re.finditer(r'(?is)<td\b[^>]*>|</td\s*>', rest):
+        if not opened:
+            if tag.group(0).startswith('</'):
+                opened = True      # the cell that names the field is closed; the next cell is the field's own
+            continue
+        if not tag.group(0).startswith('</'):
+            cells += 1
+            start = tag.end() if start is None else start
+        elif start is not None:
+            cells -= 1
+            if cells == 0:
+                end = tag.start()
+                break
+    if start is None:
+        return None
+    if end is None:
+        # a cell that is never closed: the field ends where the next field is named or, at the latest, where a table ends
+        stops = [found.start() for found in (re.search(r'(?is)<td\b[^>]*\bclass="[^"]*\bfileinfo-paramfield\b', rest[start:]),
+                                             re.search(r'(?is)</table\s*>', rest[start:])) if found]
+        if not stops:
+            return None
+        end = start + min(stops)
+    field = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', rest[start:end])
+    return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', field))
 
 
 def info_fields(raw):
@@ -719,6 +782,59 @@ def main():
                                 f'fetched page names: the print letters that maker ({readings[0]!r}) and the page names them, so the '
                                 f'credit has a page to name them by ({record["fetched"]["page"]["address"]})')
 
+    # A note on what the page says of the one its author field names, where the credit names nobody ("author-not-credited",
+    # answered on 15 December 2026), quotes the author field of the plate's own page: the name it gives and the page's
+    # words for what that one is. On a file page of Wikimedia Commons words that stand somewhere on the page are not
+    # enough: each quote the note marks with that field stands in the author field of the fetched page, which holds
+    # the name and the box about the one it names. (The field of a book's record is held below, like every such quote.)
+    in_the_author_field = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'author-not-credited' or (record.get('source') or {}).get('name') != 'Wikimedia Commons':
+                continue
+            path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
+            if path is None:
+                continue    # the missing file is named above
+            field = author_field(path.read_bytes())
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict) or 'in' in entry or not re.fullmatch(r'(?i)author|creator', str(entry.get('field', ''))):
+                    continue
+                in_the_author_field += 1
+                if field is None:
+                    problems.append(f'{key} notes (author-not-credited): the fetched page has no author field, and the note quotes '
+                                    f'{entry.get("words")!r} from it ({record["fetched"]["page"]["address"]})')
+                elif squash(entry.get('words', '')) not in squash(field):
+                    problems.append(f'{key} notes (author-not-credited): {entry.get("words")!r} does not stand in the author field of the '
+                                    f'fetched page: the note gives the name that field gives and what the page says that one is, as the '
+                                    f'fetched page has them ({record["fetched"]["page"]["address"]})')
+
+    # A name that the plate's own book ties through a name of its list under another genus ("name-tie-book" with "under",
+    # answered on 15 December 2026) quotes the heading of the bird's account and lines of that account's list of names.
+    # That the words stand somewhere in the text is not enough: each quoted line of the list stands in the account
+    # that the heading opens, up to the next heading. A list quoted from another account ties nothing.
+    in_the_account = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-book' or 'under' not in note:
+                continue
+            entries = [entry for entry in note.get('quotes') or [] if isinstance(entry, dict)]
+            heading = next((entry for entry in entries if entry.get('heading') is True), None)
+            if heading is None or by_address.get(heading.get('in')) is None:
+                continue    # the import names a note without its heading, and the missing file is named above
+            account = account_under(page_words(by_address[heading['in']].read_bytes()), str(heading.get('words', '')))
+            for entry in entries:
+                if entry.get('list') is not True or entry.get('in') != heading['in']:
+                    continue
+                in_the_account += 1
+                if account is None:
+                    problems.append(f'{key} notes (name-tie-book): the text of the scan does not have {heading.get("words")!r} once as a line '
+                                    f'of its own in round brackets and capitals, which is how the heading of an account is known '
+                                    f'({heading["in"]})')
+                elif squash(str(entry.get('words', ''))) not in squash(account):
+                    problems.append(f'{key} notes (name-tie-book): {entry.get("words")!r} does not stand in the account that '
+                                    f'{heading.get("words")!r} opens, up to the next such heading: a list of names quoted from another '
+                                    f'account than the lettered bird\'s ties nothing ({heading["in"]})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -925,7 +1041,9 @@ def main():
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')
           + (f' {unnamed} pages of plates that letter a maker whom the credit does not name do not name that maker.' if unnamed else '')
           + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else '')
-          + (f' {of_passages} passages that notes quote from the page of another file for a name\'s tie stand among that page\'s own words.' if of_passages else ''))
+          + (f' {of_passages} passages that notes quote from the page of another file for a name\'s tie stand among that page\'s own words.' if of_passages else '')
+          + (f' {in_the_author_field} passages that notes quote from the author field of a file\'s page stand in that field.' if in_the_author_field else '')
+          + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else ''))
 
 
 if __name__ == '__main__':
