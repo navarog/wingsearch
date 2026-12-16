@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 692 plates: 652 birds and 40 hummingbirds; 548 are files of Wikimedia Commons and 144 are leaves of books at the Internet Archive. The scans of 48 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 3 under a ShareAlike licence, and their credits name it. 6 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 9 more have a record and are held back: 2 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, and 5 held to be looked at again. 414 credits name who the scan comes from.
+The pack holds 692 plates: 652 birds and 40 hummingbirds; 548 are files of Wikimedia Commons and 144 are leaves of books at the Internet Archive. The scans of 48 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 3 under a ShareAlike licence, and their credits name it. 6 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 8 more have a record and are held back: 2 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, and 5 held to be looked at again. 414 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -5408,16 +5408,15 @@ way.
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)", and that "the specimen was later shown to come from King Island instead"). The Emu's record has the note that lets a credit name the other bird, and its plate is
   held back for a second thing, which its line says after the page's words: its ground
   ("The plates that came in after the answers: cards 186, 286, 312, 649 and 679", above).
-- **The cut loses a pale bird with the paper**.
 - **The plate is to be looked at again**: a plate that the pack's files hold, held back until a look has settled what
   its line names ("A plate that the pack's files hold can be held back to be looked at again", below).
 <!-- /held -->
 
-A line looks like this:
+A line looks like this (a line that rests on what a look showed has `seen` in the place of `words`, as the line of a
+plate that is to be looked at again has, below):
 
 ```json
 "309": { "bird": "Major Mitchell's Cockatoo", "why": "The file is not the scan as it was made. …", "words": "Vlek verwijderd" }
-"505": { "bird": "Common Tern", "why": "The cut loses the bird. …", "seen": "the terns' white bodies are cut away, and patches of the rock behind them are left in their place" }
 ```
 
 **A plate that the pack's files hold can be held back to be looked at again.** Its record, and
