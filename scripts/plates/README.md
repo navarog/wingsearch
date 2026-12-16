@@ -1093,11 +1093,11 @@ its own, "Painted scenes" below, and is not counted in this table):
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
 import needed another value than the cutter's own, and of the plates from books that were cut
-plainly seven did: the Dickcissel's and the European Goldfinch's, each a smaller `holeArea`, the
-Orange-Breasted Bunting's and the Greylag Goose's, each a larger `minArea`, Cassin's Finch's, a
-`threshold` and a `holeArea`, and the Double-Crested Cormorant's and the Red-Legged Seriema's, each
-a `threshold` (the table above). The plates whose painted scene was left out have settings of their
-own ("Painted scenes", below).
+plainly six did: the Dickcissel's and the European Goldfinch's, each a smaller `holeArea`, the
+Orange-Breasted Bunting's, a larger `minArea`, Cassin's Finch's, a `threshold` and a
+`holeArea`, and the Double-Crested Cormorant's and the Red-Legged Seriema's, each a `threshold`
+(the table above). The plates whose painted scene was left out have settings of their own ("Painted
+scenes", below).
 
 A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
 a whole leaf with its lettering, a sheet with two prints pasted on it, or a picture already

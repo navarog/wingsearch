@@ -16087,11 +16087,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   for nine of the files found by the bird's name,
   one of the cutter's own numbers (`threshold` where a pale part of the bird went with the paper, `holeArea` where paper was kept between a bird's legs or a white part of the bird was not).
   Two plates from books have a `holeArea` of their own too, the Dickcissel's and the European Goldfinch's, where the first cut kept bare paper that the drawing closes in.
-  Two have a `minArea` of their own:
-  the Orange-Breasted Bunting's,
-  where the first cut kept two strips of the page's edge,
-  and the Greylag Goose's,
-  whose plain cut keeps the number that its cut with the scene left out had.
+  One has a `minArea` of its own, the Orange-Breasted Bunting's, where the first cut kept two strips of the page's edge.
   Cassin's Finch's has a box around the lower of its plate's two figures, a `threshold` that keeps the pale belly and a `holeArea` that opens a patch of bare paper.
   Two more have a `threshold` of 30: the Double-Crested Cormorant's, cut from a box that ends the page above the initials under the picture, and the Red-Legged Seriema's.
   A plate whose painted scene was left out has settings of its own (`wash`, `white`, `leaveOut`; see "A painted scene is left out, and the credit says so" below).
