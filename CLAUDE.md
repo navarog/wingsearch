@@ -9536,6 +9536,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   The check holds each skeleton to the rule the generator gives the card's name, and to nothing after the style sheets where it gives none.
   The tests give a page such a title in memory, by a made-up long word before its card's name.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
+  The check keeps what its search for a path of a machine found in a text for as long as its process runs, under the SHA-256 of the text's bytes, and writes nothing of it to a file.
+  So the test of the faults, which runs the check once for each fault in one process, searches a text once, and a text that a fault changed again.
+  A name is never the key, because the same name has other bytes in the next fault, and no name is kept with an answer: the build's two READMEs are let off by name after the memory has answered.
+  Six measures of the test hold it from both sides, over one sequence of runs on one bird in which the searches are counted.
+  A text that was searched is not searched again, and a text changed at the same length is, also after a run in which the file changed while the check ran.
+  The text as it was is not judged by the changed one, a path is named under the name whose bytes hold it, a name that is let off lets off no other, and a text that is no UTF-8 stops every run.
+  On one machine, on 15 Dec 2026 with 713 birds, the test took about 23 minutes before and about 5 after, and a run of the check after the first took 5.1 seconds before and 1.1 after.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
   In the workflow,
