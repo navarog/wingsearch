@@ -17094,6 +17094,9 @@
     },
     "The plate letters this bird {name}, with the title {title}, and the page of this plate files it under this card's bird.": {
       "Translated": null
+    },
+    "The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card's bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.": {
+      "Translated": null
     }
   },
   "parameters": {

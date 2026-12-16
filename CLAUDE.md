@@ -2861,7 +2861,7 @@ with an assistant's name,
 beside the note that no maker's line was found,
 with a sentence typed into it,
 and twice in a record.
-It runs the import on the kind for which figure of a sheet of more than one kind is the card's bird, in its two forms.
+It runs the import on the kind for which figure of a sheet of more than one kind is the card's bird, in its two forms of 15 December 2026.
 By the order of the print's two lines,
 on the made-up leaf of a book,
 whose sheet is made to letter a second bird:
@@ -2899,6 +2899,42 @@ with a line of the print that says where its figure stands,
 with which line is the card's,
 by the order of the lines on a file of Wikimedia Commons,
 and on a sheet of one kind alone.
+It runs the import on that kind's third form,
+by the order of the names and of the figures,
+on the made-up leaf of a book,
+whose sheet is made to letter three kinds on two lines and to show four birds:
+which passes with the figure,
+what the choice rests on and how many birds of how many kinds the sheet shows in its credit,
+also with a mark that one reader was not sure of,
+for the other name of the second line and for three figures of two kinds,
+and is refused on a record that names no other kind of the sheet or one kind too few,
+with a figure number in a name,
+with a number alone before a name,
+with a place of the card's figure that the two readers do not give alike,
+with a figure that the order does not give or that is in words of the note's own,
+with places that are not in the order of the figures,
+that are no places,
+that one reader gives more of or that are more than the names stand for,
+with places of one reader alone,
+with two readings that differ in a letter,
+with a letter in square brackets,
+with one reading,
+with the lines of the kind's form for two lines,
+with a card's name or another name that the record does not quote as read on the plate,
+with a card's name that letters a male and a female,
+on a sheet of two names and two figures,
+with a quote of one account alone,
+with a quote that does not say what it is of,
+with a quote of another book or of a field of the plate's own page,
+with nothing quoted,
+with a sentence typed into it that says the figure is the card's bird for certain or that tells one figure from another by its plumage,
+with which line is the card's,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+every quote is found in the made-up text of the book's scan,
+and words that the text does not hold are refused,
+and so is a quote of a text that is no row of the fetch table.
 It runs the import on the kind for what the page says of the one its author field names,
 where the credit names nobody,
 on the made-up plate that stands on its year and its place,
@@ -19095,7 +19131,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as its record tells it under `also`,
   and the picture shows one figure alone;
   the note says which figure that is (upper, lower, left or right) and what that rests on,
-  in two forms.
+  in two forms,
+  and since 16 December 2026 in a third,
+  which is told after these two.
   By the order of the lines,
   for a leaf of a book:
   the print letters two names on two lines without figure numbers,
@@ -19131,6 +19169,53 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   No plate came in with the kind itself.
   The Australasian Pipit's plate (card 264) carries the note, by the order of the lines, since 15 December 2026, which came into the pack with it.
   The North Island Kōkako's plate (card 534) carries it by the page since that day, which came into the pack with it.
+  **That kind has a third form,
+  by the order of the names and of the figures** (answered on 16 December 2026),
+  for a leaf of a book whose sheet letters more than two names,
+  or shows more figures than it letters names,
+  without figure numbers.
+  The form for two lines refuses such a sheet only for that, so it is one more form of the kind and no kind of its own (`"by": "names"`).
+  The note holds the names the print letters,
+  line by line and from left to right in a line,
+  as each of two readers read them,
+  alike letter for letter;
+  a mark in square brackets is one that a reader was not sure of and is not compared,
+  and a letter in square brackets is refused.
+  It holds where each figure stands,
+  as each of the two readers gives it,
+  from the top down and from left to right,
+  which figure the picture shows,
+  and words of the plate's own book:
+  of its accounts of the card's bird and of another bird of the sheet,
+  and,
+  where the note has them,
+  of the volume's list of its plates and of the leaf's own text.
+  The names stand for the figures in their order,
+  one figure a name and two for a name that letters a male and a female,
+  so the card's name gives the place of the card's figure,
+  and the import holds the note's figure to that place.
+  The credit is given the figure,
+  how many birds the sheet shows and of how many kinds,
+  and its sentence says that the figure is taken for the card's bird by the order of the names and of the figures alone,
+  and that nothing else on the sheet says which figure is which;
+  it never says that the figure is the card's bird,
+  and it tells no figure from another by its plumage.
+  The import refuses the form on a record that names no other kind of the sheet,
+  on a file of Wikimedia Commons,
+  with a figure number in a name,
+  with readings that differ in a letter,
+  with a name that the record does not quote as read on the plate,
+  with places that are not in the order of the figures,
+  with a place of the card's figure that the two readers do not give alike,
+  with a figure that the order does not give,
+  on a sheet of two names and two figures,
+  with a quote of another page than a text of the plate's own book or without one of the two accounts,
+  and with anything else in it,
+  a sentence typed into it among that.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_WHICH_FIGURE_NAMES` in `plates.service.ts`),
+  and the kind's two other forms,
+  their words and their test stand as they were.
+  No plate came in with the form itself.
   **One kind is for a book that says its stones were drawn by the lettered maker or under that maker's direction** (answered on 15 December 2026).
   `maker-or-direction`:
   the print letters one maker,

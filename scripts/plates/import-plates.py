@@ -238,7 +238,13 @@ second as each of two readers read it). And the kind for a name that only a cate
 file's page ties can hold a title that the plate letters beside that name (answered on 15
 December 2026), where the title is spelled otherwise than the card's name and no page says
 that the two are one name: the credit shows the title as it is spelled ("name-tie-category"
-with "title" and "titleReadings", the title as each of two readers read it). The
+with "title" and "titleReadings", the title as each of two readers read it). And the kind
+for which figure of a sheet is the card's bird has one more form (answered on 16 December
+2026), for a leaf of a book whose sheet letters more than two names, or shows more figures
+than names, without figure numbers: which figure the picture shows then rests on the order
+of the names and of the figures alone ("which-figure" with "by": "names": the names line
+by line as each of two readers read them, the place of each figure as each reader gives it,
+the figure, and the words of the plate's own book). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -2052,6 +2058,28 @@ FIGURE_BY = ('order', 'page')
 FIGURE_NUMBER = re.compile(r'\bfig|\d', re.I)
 # A word of a print's lettering or of a page for where a figure stands on the sheet.
 FIGURE_PLACE = re.compile(r'\b(?:upper|lower|left|right|above|below|top|bottom)\b', re.I)
+# One more form of WHICH_FIGURE: by the order of the names and of the figures (answered on 16 December 2026), for a
+# leaf of a book whose sheet letters more than two names, or shows more figures than it letters names. The print
+# letters the names of its birds line by line without figure numbers, and no word of the print and none found in
+# its book says which figure is which. The note ("by": "names") holds the names as each of two readers read them,
+# line by line and from left to right in a line; where each figure stands, as each reader gives it, from the top
+# down and from left to right ("places"); which figure the picture shows ("figure"); and words of the plate's own
+# book: of its accounts of the card's bird and of another bird of the sheet, so that the figures can be held to
+# them, and, where the note has them, of the volume's list of its plates and of the leaf's own text. The names
+# stand for the figures in their order, one figure a name and two for a name that letters a male and a female, so
+# the card's name gives the place of the card's figure, and the import holds "figure" to it. Its sentence says how
+# many birds of how many kinds the sheet shows, which figure the picture shows, and that this rests on the order of
+# the names and of the figures alone; it never says that the figure is the card's bird.
+FIGURE_BY_NAMES = 'names'
+# Where a figure stands on such a sheet, as a reader gives it: from the top down, from left to right, or both
+# ("middle left").
+FIGURE_ROWS = ('upper', 'middle', 'lower')
+FIGURE_COLUMNS = ('left', 'middle', 'right')
+# In a reading of a print's lettering, a mark in square brackets is one that the reader was not sure of. A mark that
+# is no letter and no figure may stand so and is not compared; a letter or a figure that a reader doubts is given
+# nowhere, in a note either.
+DOUBTED_MARK = re.compile(r'\[[^\]\w]*\]')
+DOUBTED_LETTER = re.compile(r'\[[^\]]*[^\W_][^\]]*\]')
 # The words in which a book says that its plate figures a male and a female, and the words that say which bird of a
 # plate is which: where it stands, what it does, or its figure's number (a second form of SEX_NOT_TOLD).
 MALE_SAID = re.compile(r'\bmales?\b', re.I)
@@ -5124,6 +5152,163 @@ def places_at(words, names):
     return out
 
 
+def place_rank(place):
+    """Where a place of a figure stands in the order of a sheet's figures: its rank from the top down and its rank from
+    left to right, as a pair. A place is one word of FIGURE_ROWS, one of FIGURE_COLUMNS, or one of the first and one
+    of the second ("middle left"); a place that names no height stands at the middle height, and one that names no
+    side in the middle. None for anything else."""
+    words = text(place).split(' ')
+    if len(words) == 1 and words[0] in FIGURE_ROWS:
+        return (FIGURE_ROWS.index(words[0]), 1)
+    if len(words) == 1 and words[0] in FIGURE_COLUMNS:
+        return (1, FIGURE_COLUMNS.index(words[0]))
+    if len(words) == 2 and words[0] in FIGURE_ROWS and words[1] in FIGURE_COLUMNS:
+        return (FIGURE_ROWS.index(words[0]), FIGURE_COLUMNS.index(words[1]))
+    return None
+
+
+def figure_by_names_problems(record, note, kinds):
+    """A note on which figure of a sheet is the card's bird, by the order of the names and of the figures (the form
+    "by": "names" of WHICH_FIGURE, answered on 16 December 2026), for a leaf of a book whose sheet letters more than
+    two names, or shows more figures than it letters names; the record names the sheet's other kinds ("also").
+
+    "readings" are the names the print letters for its birds, as each of two readers read them: for each reader a
+    list of the print's lines, each line a list of the names it letters, from left to right. The two are alike,
+    letter for letter; a mark in square brackets is one that a reader was not sure of and is not compared
+    (DOUBTED_MARK), and a letter or a figure in square brackets is refused (DOUBTED_LETTER). No name holds a figure
+    number. One of the names holds what the record quotes as read on the plate for the card's name ("read.name",
+    "on": "plate"), and each of the others holds what it quotes there for another bird of the sheet ("read.also"):
+    the sheet letters one name for the card's bird and one for each other kind the record names ("also").
+
+    "places" are where the figures of the sheet stand, as each of the two readers gives it: for each reader a list
+    of places (place_rank), in the order of the figures, from the top down and from left to right at one height.
+    The names stand for the figures in that order: a name stands for one figure, and a name that letters a male
+    and a female for two. So the card's name gives the place of the card's figure, which both readers give alike,
+    and "figure" is that place. The choice rests on the order of the names and of the figures alone.
+
+    "quotes" are words of a text of the plate's own book, each with the address of that text ("in") and with what
+    it is of: the book's account of the card's bird or of another bird of the sheet ("account": "card" or
+    "other"), the volume's list of its plates ("list": true) or the leaf's own text ("leaf": true). The note
+    quotes both accounts, so that the figures can be held to them.
+
+    The credit is given the figure, how many birds the sheet shows (the places) and of how many kinds (the names).
+    Its sentence says that the figure is taken for the card's bird by the order of the names and of the figures
+    alone, and never that it is. A sentence typed into the note is refused, as in every kind."""
+    kind, found = note['kind'], []
+    figure, readings, places = text(note.get('figure')), note.get('readings'), note.get('places')
+    also = record.get('also')
+    others = [text(other) for other in also if text(other)] if isinstance(also, list) else []
+    if not others:
+        found.append(f'"notes" ({kind}): the record names no other bird on the sheet ("also"): the note is for a sheet that shows '
+                     f'birds of more than one kind, and a sheet that shows one kind alone, as its record tells it, has no such note')
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): by the order of the names the note is for a leaf of a book, whose accounts it quotes; '
+                     f'a file of {COMMONS} whose own page says which figure is which has the note with "by": "page"')
+    sure = lambda words: re.sub(r'\s+', ' ', DOUBTED_MARK.sub('', words)).strip()
+    names = None
+    if not (isinstance(readings, list) and len(readings) == 2
+            and all(isinstance(reading, list) and reading
+                    and all(isinstance(line, list) and line and all(text(name) for name in line) for line in reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the names the print letters for its birds as each of two readers read them: two '
+                     f'lists of lines, each line a list of the names it letters, from left to right')
+    else:
+        doubted = [name for reading in readings for line in reading for name in line if DOUBTED_LETTER.search(name)]
+        flat = [[sure(name) for line in reading for name in line] for reading in readings]
+        if doubted:
+            found.append(f'"notes" ({kind}): {doubted[0]!r} holds a letter or a figure in square brackets, one that a reader was not sure '
+                         f'of: a name or a letter that was not read alike by both is given nowhere, in a note either; only a mark that '
+                         f'is no letter stands in square brackets')
+        elif ([len(line) for line in readings[0]] != [len(line) for line in readings[1]]
+              or [lettered(name) for name in flat[0]] != [lettered(name) for name in flat[1]]):
+            found.append(f'"notes" ({kind}): the two readings of the print\'s names differ ({readings[0]!r} and {readings[1]!r}): the note '
+                         f'holds the names as two readers read them alike, letter for letter (a mark in square brackets is one that a '
+                         f'reader was not sure of, and is not compared)')
+        else:
+            names = flat[0]
+    stands = None
+    if not (isinstance(places, list) and len(places) == 2
+            and all(isinstance(each, list) and each and all(text(place) for place in each) for each in places)):
+        found.append(f'"notes" ({kind}): "places", where each figure of the sheet stands as each of two readers gives it: two lists of '
+                     f'places, from the top down and from left to right')
+    else:
+        wrong = [place for each in places for place in each if place_rank(place) is None]
+        ranks = [[place_rank(place) for place in each] for each in places]
+        if wrong:
+            found.append(f'"notes" ({kind}): {wrong[0]!r} is no place of a figure: one of {", ".join(FIGURE_ROWS)}, one of '
+                         f'{", ".join(FIGURE_COLUMNS)}, or one of the first with one of the second ("middle left")')
+        elif len(places[0]) != len(places[1]):
+            found.append(f'"notes" ({kind}): one reader gives {len(places[0])} places and the other {len(places[1])}: the note holds the '
+                         f'place of each figure of the sheet as both readers give it')
+        elif any(each != sorted(set(each)) for each in ranks):
+            found.append(f'"notes" ({kind}): the places are not in the order of the figures ({next(given for given, each in zip(places, ranks) if each != sorted(set(each)))!r}): '
+                         f'from the top down, and from left to right at one height, each place once; the choice rests on that order')
+        else:
+            stands = [[text(place) for place in each] for each in places]
+    on_the_plate = lambda name: [text(entry.get('words')) for entry in (record.get('read') or {}).get(name) or []
+                                 if isinstance(entry, dict) and entry.get('on') == 'plate']
+    holds = lambda name, words: bool(lettered(words)) and lettered(words) in lettered(name)
+    if names is not None:
+        numbered = [name for name in names if FIGURE_NUMBER.search(name)]
+        own = [at for at, name in enumerate(names) if any(holds(name, words) for words in on_the_plate('name'))]
+        unnamed = [name for at, name in enumerate(names) if at not in own and not any(holds(name, words) for words in on_the_plate('also'))]
+        if numbered:
+            found.append(f'"notes" ({kind}): {numbered[0]!r} holds a figure number: a print that numbers its figures says which figure is '
+                         f'which, and the note by the order of the names is for a print that letters its names without figure numbers')
+        elif len(own) != 1:
+            found.append(f'"notes" ({kind}): {len(own)} of the names the readings give hold what "read.name" quotes as read on the plate '
+                         f'("on": "plate"): the name the note takes for the card\'s bird is the one lettered name that holds the '
+                         f'lettering the record quotes for the card\'s name')
+        elif unnamed:
+            found.append(f'"notes" ({kind}): "read.also" quotes nothing of {unnamed[0]!r} as read on the plate ("on": "plate"): each other '
+                         f'name is the lettering the record quotes for another bird of the sheet')
+        elif others and len(names) != 1 + len(others):
+            found.append(f'"notes" ({kind}): the readings give {len(names)} names and the record names {len(others)} other kinds of the '
+                         f'sheet ("also"): the sheet letters one name for the card\'s bird and one for each other kind')
+        elif stands is not None:
+            birds = [2 if MALE_PRINTED.search(plain(name)) and FEMALE_PRINTED.search(plain(name)) else 1 for name in names]
+            at = sum(birds[:own[0]])
+            if sum(birds) != len(stands[0]):
+                found.append(f'"notes" ({kind}): the names stand for {sum(birds)} figures (one each, and two for a name that letters a male '
+                             f'and a female) and the readers give {len(stands[0])} places: the choice rests on the order of the names and '
+                             f'of the figures, so each figure has its name')
+            elif len(names) == 2 and len(stands[0]) == 2:
+                found.append(f'"notes" ({kind}): two names and two figures: such a sheet has the note by the order of its two lines '
+                             f'("by": "order"); this form is for a sheet that letters more than two names, or shows more figures than '
+                             f'it letters names')
+            elif birds[own[0]] != 1:
+                found.append(f'"notes" ({kind}): the card\'s name ({names[own[0]]!r}) letters a male and a female, which are two figures: '
+                             f'the note is for a picture that shows one figure, and the order of the names does not say which of the two it is')
+            elif stands[0][at] != stands[1][at]:
+                found.append(f'"notes" ({kind}): the two readers do not give the place of the card\'s figure alike ({stands[0][at]!r} and '
+                             f'{stands[1][at]!r}): the note holds where the figure stands as both readers give it')
+            elif figure != stands[0][at]:
+                found.append(f'"notes" ({kind}): "figure" is {figure!r}, and by the order of the names and of the figures the card\'s name '
+                             f'({names[own[0]]!r}) is the figure at {stands[0][at]!r}: the choice rests on that order alone')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                      or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+    of_what = lambda quote: [each for each in ('account', 'list', 'leaf') if each in quote]
+    said = lambda quote: (of_what(quote) == ['account'] and quote['account'] in ('card', 'other')) or (of_what(quote) in (['list'], ['leaf']) and quote[of_what(quote)[0]] is True)
+    if quotes and not all(of_the_book(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): by the order of the names the words quoted are of a text of the plate\'s own book ("in": its '
+                     f'address, a file of {item.group(1) if item else "the book"} at the Internet Archive), and of no other page')
+    elif quotes and not all(said(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): each quote says what it is of: the book\'s account of the card\'s bird or of another bird of the '
+                     f'sheet ("account": "card" or "other"), the volume\'s list of its plates ("list": true) or the leaf\'s own text '
+                     f'("leaf": true)')
+    elif quotes and not {'card', 'other'} <= {quote.get('account') for quote in quotes}:
+        found.append(f'"notes" ({kind}): the note quotes the book\'s account of the card\'s bird and its account of another bird of the '
+                     f'sheet ("account": "card" and "other"), so that the figures can be held to them')
+    if set(note) - {'kind', 'figure', 'by', 'readings', 'places', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "figure", "by", "readings", "places" and "quotes", and nothing else: the credit\'s '
+                     f'sentence is the kind\'s own, and a sentence typed into the note, one that says for certain which figure is the '
+                     f'card\'s bird or that tells one figure from another by its plumage among them, is not what the credit says')
+    return found
+
+
 def which_figure_problems(record, note, kinds):
     """A note on which figure of a sheet is the card's bird, and what that rests on (WHICH_FIGURE, answered on 15
     December 2026), for a sheet that shows birds of more than one kind, as its record tells it ("also").
@@ -5916,6 +6101,9 @@ def notes_problems(record):
         elif kind == MAKER_OR_DIRECTION:
             # The lettered maker, the print's line as two readings give it, and the book's words that its stones were drawn by that maker or under that maker's direction.
             found += maker_or_direction_problems(record, note, kinds)
+        elif kind == WHICH_FIGURE and note.get('by') == FIGURE_BY_NAMES:
+            # The kind's form for a sheet of more than two names or more figures than names: the names and the places as two readers give them.
+            found += figure_by_names_problems(record, note, kinds)
         elif kind == WHICH_FIGURE:
             # Which figure of a sheet of more than one kind the picture shows, and what that rests on: the order of the print's lines, or the page.
             found += which_figure_problems(record, note, kinds)
@@ -6042,7 +6230,8 @@ def notes_credit(record):
     credit's names.
     What the page says of the one its author field names, where
     the credit names nobody, gives that name and the page's words for what that one is. Which figure of a sheet
-    is the card's bird gives the figure and what that rests on. A book that says its stones were drawn by the
+    is the card's bird gives the figure and what that rests on, and, where that is the order of the names and of
+    the figures, how many birds the sheet shows and of how many kinds. A book that says its stones were drawn by the
     lettered maker or under that maker's direction gives the maker's name as the print letters it and, where
     the quoted words thank an assistant, that they do. A name that the plate's own book ties through a name
     of its list under another genus gives that name beside the lettered one. A male and a female that the plate's
@@ -6120,6 +6309,9 @@ def notes_credit(record):
               # what the choice of the figure rests on: the order of the print's two lines, or the words of the file's own page;
               # and that it is the plate's own book that says that the plate figures a male and a female
               **({'by': note['by']} if note['kind'] == WHICH_FIGURE or (note['kind'] == SEX_NOT_TOLD and 'by' in note) else {}),
+              # how many birds the sheet shows and of how many kinds, where the choice rests on the order of the names and of the figures
+              **({'birds': str(len(note['places'][0])), 'kinds': str(sum(len(line) for line in note['readings'][0]))}
+                 if note['kind'] == WHICH_FIGURE and note.get('by') == FIGURE_BY_NAMES else {}),
               # the title the plate letters beside the name of a tie that rests on a category, as it is spelled
               **({'title': note['title'].strip()} if note['kind'] == NAME_TIE_CATEGORY and text(note.get('title')) else {}),
               # the title the sheet letters for the other bird, which was left out of the picture

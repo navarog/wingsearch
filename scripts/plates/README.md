@@ -3103,7 +3103,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `year-plate-or-volume` | the date in its credit is the one in the date field of its own page, which names the work and a volume of it and does not say whether the year is the plate's own or its volume's; the print letters no year | the page's word for the volume (`volume`), and the words of the page's date field and of the field that names the volume, quoted; the readings of the print that the record holds, none of which has a year | "The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year." |
 | `one-figure-of-several` | it is one numbered figure of a sheet of several, whose legend letters the other figures with other names, and it was not read which of those are races of the card's bird and which are of another kind | the picture's figure number (`figure`), the sheet's legend as each of two readers read it, line by line, alike (a figure whose name either reader doubts by its number alone), and the words of the plate's own page that name the birds of the sheet, quoted | "This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card's bird and which are another kind of bird." |
 | `author-not-credited` | its credit names nobody; its own page names somebody in its author field and says what that one is, and does not say what they did for this plate; a small line of the print that two readings take for its printer's line was not read for certain | the name the author field gives and the page's words for what that one is, each quoted from the plate's own page; where the small line stands, what both readings take it for, and what each of two readers made of it, with no letter of it | "The page of this plate names … as its author and describes that one as "…"; it does not say what that one did for this plate. A small line on the print, which two readings take for a printer's line, could not be read for certain. Who drew the bird is not known.", with the name and the page's own words |
-| `which-figure` | its sheet shows birds of more than one kind, and the picture shows one figure alone: which figure that is rests on the order of the two lines the print letters, or on the words of the file's own page | the figure and what the choice rests on; the print's lines as each of two readers read them; by the order of the lines, which line is the card's and words of the two accounts of the plate's own book; by the page, the page's words for the card's figure and for the other | "The sheet shows two birds of two kinds and letters a name for each, on two lines without figure numbers. The picture shows the … bird, which is taken for this card's bird by the order of the two lines alone: no word that was read says which figure is which. The other bird is not in the picture.", or, by the page, "The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the … bird, which the page of this plate names as this card's bird. The other bird is not in the picture.", with the figure |
+| `which-figure` | its sheet shows birds of more than one kind, and the picture shows one figure alone: which figure that is rests on the order of the two lines the print letters, or on the words of the file's own page, or, on a sheet of more than two names or of more figures than names, on the order of the names and of the figures | the figure and what the choice rests on; the print's lines as each of two readers read them; by the order of the lines, which line is the card's and words of the two accounts of the plate's own book; by the page, the page's words for the card's figure and for the other; by the order of the names, the names line by line as each of two readers read them, where each figure stands as each reader gives it, and words of the plate's own book, both accounts among them | "The sheet shows two birds of two kinds and letters a name for each, on two lines without figure numbers. The picture shows the … bird, which is taken for this card's bird by the order of the two lines alone: no word that was read says which figure is which. The other bird is not in the picture.", or, by the page, "The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the … bird, which the page of this plate names as this card's bird. The other bird is not in the picture.", with the figure, or, by the order of the names and of the figures, "The sheet shows … birds of … kinds and letters their names without figure numbers. The picture shows the … bird, which is taken for this card's bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.", with the two numbers and the figure |
 | `maker-or-direction` | its print letters one maker, whom the credit names, and its own book says that its stones were drawn either by that maker or under that maker's direction | the maker's name as the print letters it; the print's line as two readings give it, which the record quotes as read on the plate; the book's words, of a text of its scan; and that those words thank an assistant, where they do | "The print letters … as its maker, and the credit names that one. The plate's own book says that its stones were drawn either by that maker or under that maker's direction, so whose hand drew the stone of this plate is not said.", with the name; where the book thanks an assistant, the sentence says so before its last clause |
 | `other-kind-left-out` | its sheet shows the card's bird under one title and a bird of another kind under a title of its own, and the picture shows the bird of the first title alone | the two titles: the card's bird's, which the record quotes as read on the plate, and the other bird's, as each of two readers read it | "The sheet shows this card's bird under the title … and, under a title of its own, …, a bird of another kind. That bird was left out of this picture.", with the two titles |
 
@@ -3653,7 +3653,9 @@ says what the page says of the one it names and no more. No plate came in with t
 Answered on 15 December 2026. A sheet can show birds of more than one kind, and the picture then
 shows the card's bird alone; the record names the other bird under `also`. Where the print
 numbers its figures, or its caption says which is which, the print itself says which figure is
-the card's, and no note is needed. This kind is for a sheet that does not say it, in two forms.
+the card's, and no note is needed. This kind is for a sheet that does not say it, in three forms;
+the third, by the order of the names and of the figures, was answered on 16 December 2026 and is
+told after the two.
 
 *By the order of the lines* (`"by": "order"`), for a leaf of a book. The print letters two names
 on two lines without figure numbers, and no word of the print and none found in its book says
@@ -3705,13 +3707,73 @@ that give the figures in an order ("left to right") and no place for each bird a
 lower, above, below, top, bottom): the print would then say it itself. The sentence says that the
 page of the plate names the figure as the card's bird.
 
-In both forms the import refuses the note on a record whose sheet shows one kind alone as the
+In both of these forms the import refuses the note on a record whose sheet shows one kind alone as the
 record tells it (no `also`), with readings that differ or with one reading, with a `figure` that
 is none of upper, lower, left and right, and with anything else in it. The credit is given the
 figure and what the choice rests on, and both sentences end by saying that the other bird is not
 in the picture. The note for a plate whose own page says that it shows another bird than the
 card's (`another-bird`) is another kind and is not touched by this one. No plate came in with
 the kind itself.
+
+*By the order of the names and of the figures* (`"by": "names"`), for a leaf of a book. Answered
+on 16 December 2026: one more form of the kind, for a sheet that the form for two lines refuses
+only because it letters more than two names, or shows more figures than it letters names. The
+print letters the names of its birds line by line without figure numbers, and no word of the
+print and none found in its book says which figure is which: that the card's bird is one figure
+and not another rests on the order of the names and of the figures alone.
+
+```json
+"also": ["Ardea herodias", "Rallus elegans"],
+"read": { "name": [{ "on": "plate", "words": "THE BITTERN." }, { "on": "plate", "words": "BOTAURUS LENTIGINOSUS." }],
+          "also": [{ "on": "plate", "words": "ARDEA HERODIAS." }, { "on": "plate", "words": "RALLUS ELEGANS." }] },
+"notes": [{ "kind": "which-figure", "figure": "middle left", "by": "names",
+            "readings": [[["THE HERON[,] ARDEA HERODIAS. (MALE AND FEMALE.)"], ["THE BITTERN. BOTAURUS LENTIGINOSUS.", "THE RAIL. RALLUS ELEGANS."]],
+                         [["THE HERON[,] ARDEA HERODIAS. (MALE AND FEMALE.)"], ["THE BITTERN. BOTAURUS LENTIGINOSUS.", "THE RAIL[.] RALLUS ELEGANS."]]],
+            "places": [["upper left", "upper right", "middle left", "lower right"],
+                       ["upper left", "upper right", "middle left", "lower right"]],
+            "quotes": [{ "in": "<a text of the plate's own book>", "list": true, "words": "<the volume's list of its plates>" },
+                       { "in": "<the same text>", "account": "other", "words": "<words of the rail's account>" },
+                       { "in": "<the same text>", "account": "card", "words": "<words of the bittern's account>" }] }]
+```
+
+`readings` are the names the print letters, as each of two readers read them: for each reader a
+list of the print's lines, and each line a list of the names it letters, from left to right. The
+two are alike, letter for letter. **A mark in square brackets is one that a reader was not sure
+of**: a mark that is no letter may stand so and is not compared, and a letter or a figure in
+square brackets is refused, because a name or a letter that was not read alike by both is given
+nowhere. One of the names holds what the record quotes as read on the plate for the card's name
+(`read.name`), and each other name holds what it quotes there for another bird of the sheet
+(`read.also`): the sheet letters one name for the card's bird and one for each other kind the
+record names under `also`. `places` are where the figures stand, as each of the two readers gives
+it: one of upper, middle and lower, one of left, middle and right, or one of the first with one of
+the second ("middle left"), in the order of the figures, from the top down and from left to right
+at one height. **The names stand for the figures in that order**: a name stands for one figure,
+and a name that letters a male and a female for two. So the card's name gives the place of the
+card's figure, both readers give that place alike, and the import refuses a `figure` that is not
+that place. `quotes` are words of a text of the plate's own book, each with what it is of: the
+book's account of the card's bird or of another bird of the sheet (`account`: `card` or `other`),
+the volume's list of its plates (`"list": true`) or the leaf's own text as a machine read it
+(`"leaf": true`); the note quotes both accounts, so that whoever looks at the plate can hold the
+figures to them. The credit is given the figure, what the choice rests on, and how many birds of
+how many kinds the sheet shows (the places and the names), and its sentence says that the figure
+is *taken for* the card's bird by the order of the names and of the figures alone, and that
+nothing else on the sheet says which figure is which. **It never says that the figure is the
+card's bird for certain, and it tells no figure from another by its plumage.**
+
+In this form the import refuses the note on a record that names no other kind of the sheet, on a
+file of Wikimedia Commons, with a figure number in a name (a digit, or "Fig."), with two
+readings that differ in a letter or with one, with a letter in square brackets, with a name of
+the card that the record does not quote as read on the plate or another name that it does not
+quote there for another bird, with as many names as do not go with the record's `also`, with
+places that are not in the order of the figures or that are no places, with more or fewer places
+than the names stand for, with a place of the card's figure that the two readers do not give
+alike, with a `figure` that the order does not give, on a sheet of two names and two figures,
+which has the form for two lines, with a quote of another page than a text of the plate's own
+book, with a quote that does not say what it is of, without one of the two accounts, and with
+anything else in it, a sentence that says for certain which figure is the card's bird or that
+tells one figure from another by its plumage among that. `check-fetched.py` finds every quote in
+the text it names, which is a row of the fetch table. The kind's two other forms, their words in
+the import and their test stand as they were. No plate came in with the form itself.
 
 **`maker-or-direction`: the plate's own book says that its stones were drawn by the lettered maker or under that maker's direction.**
 Answered on 15 December 2026. The print letters one maker, as the one who drew it and put it

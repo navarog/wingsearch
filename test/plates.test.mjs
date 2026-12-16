@@ -221,6 +221,9 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // 2026: the credit is given the name that field gives and the page's own words for what that one is).
 // And which figure of a sheet of more than one kind is the card's bird (answered on 15 December 2026: the credit is
 // given the figure and what that rests on, the order of the print's two lines or the file's own page).
+// That kind has one more form (answered on 16 December 2026), for a sheet that letters more than two names or shows
+// more figures than names: the choice then rests on the order of the names and of the figures, and the credit is given
+// besides how many birds the sheet shows and of how many kinds.
 // And a book that says its stones were drawn by the lettered maker or under that maker's direction (answered on 15
 // December 2026: the credit is given the maker's name as the print letters it and, where the book's quoted words
 // thank an assistant, that they do).
@@ -333,6 +336,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'author-not-credited' ? { called: note.called } : {}),
     // what the choice of the figure rests on: the order of the print's two lines, or the words of the file's own page
     ...(note.kind === 'which-figure' || (note.kind === 'sex-not-told' && note.by !== undefined) ? { by: note.by } : {}),
+    // how many birds the sheet shows and of how many kinds, where the choice rests on the order of the names and of the
+    // figures (the kind's form of 16 December 2026): the places one reader gives, and the names that reader read
+    ...(note.kind === 'which-figure' && note.by === 'names' ? { birds: String(note.places[0].length), kinds: String(note.readings[0].flat().length) } : {}),
     // that the book thanks an assistant beside the lettered maker, whom no credit names
     ...(note.kind === 'maker-or-direction' && note.assistant === true ? { assistant: true } : {}),
     // the name of the book's list that gives the card's species word under another genus, as the text of the scan has it
@@ -4612,6 +4618,10 @@ const NOTE_NAME_TIE_LIST_SPELLED = 'The plate letters this bird {name}, and Wiki
 // Which figure of a sheet is the card's bird has a second wording, with the same place: for a choice that rests on
 // the words of the file's own page, where the first rests on the order of the print's two lines.
 const NOTE_WHICH_FIGURE_PAGE = 'The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the {figure} bird, which the page of this plate names as this card\'s bird. The other bird is not in the picture.'
+// And it has a third wording, with three places (answered on 16 December 2026): for a sheet that letters more than two
+// names, or shows more figures than names, where the choice rests on the order of the names and of the figures. The
+// site puts in how many birds the sheet shows, of how many kinds, and where the figure of the picture stands.
+const NOTE_WHICH_FIGURE_NAMES = 'The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card\'s bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.'
 // A book that says its stones were drawn by the lettered maker or under that maker's direction has a second wording,
 // with the same place: for a book whose quoted words thank an assistant beside the maker.
 const NOTE_MAKER_OR_DIRECTION_ASSISTANT = 'The print letters {maker} as its maker, and the credit names that one. The plate\'s own book says that its stones were drawn either by that maker or under that maker\'s direction, and thanks that maker and an assistant, so whose hand drew the stone of this plate is not said.'
@@ -4740,6 +4750,19 @@ test('a note of a credit has one form for every kind: its kind and what the kind
     assert.ok([NOTE_SENTENCES['which-figure'][1], NOTE_WHICH_FIGURE_PAGE].every(sentence => sentence.endsWith(' The other bird is not in the picture.') && !/for certain/.test(sentence))
         && /is taken for this card's bird by the order of the two lines alone/.test(NOTE_SENTENCES['which-figure'][1]) && /the page of this plate names/.test(NOTE_WHICH_FIGURE_PAGE)
         && !/the page of this plate/.test(NOTE_SENTENCES['which-figure'][1]), 'the two wordings end alike, and each says what the choice of the figure rests on')
+    // The third wording of which figure of a sheet is the card's bird (answered on 16 December 2026): a string of the pack
+    // with three places, written in one piece, and the site says it for a note whose choice rests on the order of the
+    // names and of the figures. It says that the figure is taken for the card's bird, never that it is, tells no figure
+    // by its plumage, and ends as the two other wordings end, for a sheet with more than one other bird.
+    assert.ok(strings.includes(NOTE_WHICH_FIGURE_NAMES), 'the third wording of which figure is the card\'s bird is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_WHICH_FIGURE_NAMES = phrase('${NOTE_WHICH_FIGURE_NAMES.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_WHICH_FIGURE_NAMES is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'which-figure\' && note.by === \'names\')\n    // eslint-disable-next-line max-len\n'
+        + '    return { text: NOTE_WHICH_FIGURE_NAMES, place: \'{figure}\', fill: note.figure, second: { place: \'{birds}\', fill: note.birds }, third: { place: \'{kinds}\', fill: note.kinds } }'),
+        'the site does not say which figure is the card\'s bird with its third wording where the choice rests on the order of the names and of the figures')
+    assert.ok(/is taken for this card's bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which\./.test(NOTE_WHICH_FIGURE_NAMES)
+        && NOTE_WHICH_FIGURE_NAMES.endsWith(' The other birds are not in the picture.') && !/for certain|plumage|is this card's bird|the page of this plate|two lines/.test(NOTE_WHICH_FIGURE_NAMES),
+        'the third wording says what the choice rests on, and no more than that')
+    assert.deepEqual(NOTE_WHICH_FIGURE_NAMES.match(/\{\w+\}/g), ['{birds}', '{kinds}', '{figure}'], 'the three places of the third wording')
     // The second wording of a book that says its stones were drawn by the lettered maker or under that maker's direction:
     // a string of the pack with the same place, written in one piece, and the site says it for a note that says that the
     // book thanks an assistant. It is the first wording with the thanks said in it, and neither names an assistant or
@@ -7339,6 +7362,186 @@ test('a note says which figure of a sheet of more than one kind the picture show
         assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
         assert.match(runs[at].stderr, message, what)
     })
+})
+
+// One more form of that kind (answered on 16 December 2026): by the order of the names and of the figures, for a leaf
+// of a book whose sheet letters more than two names, or shows more figures than it letters names, without figure
+// numbers. The note holds the names line by line as each of two readers read them (a mark in square brackets is one a
+// reader was not sure of, and is not compared), where each figure stands as each reader gives it, from the top down
+// and from left to right, which figure the picture shows, and words of the plate's own book: of its accounts of the
+// card's bird and of another bird of the sheet, and, where the note has them, of the volume's list of its plates and
+// of the leaf's own text. The names stand for the figures in their order, one figure a name and two for a name that
+// letters a male and a female: so the card's name gives the place of the card's figure, and the import holds the
+// note's figure to it. The credit is given the figure, what the choice rests on, and how many birds of how many kinds
+// the sheet shows. Shown on the made-up leaf of a book, whose sheet is made to letter three kinds on two lines and to
+// show four birds. The kind's two other forms, and their test above, stand as they were.
+test('a note says which figure of a sheet of several the picture shows, by the order of the names and of the figures', needsPython, async () => {
+    const KIND = 'which-figure'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const source = read(script)
+    assert.match(source, /^FIGURE_BY_NAMES = 'names'$/m, 'what the choice of the figure rests on in this form')
+    assert.match(source, /^FIGURE_ROWS = \('upper', 'middle', 'lower'\)$/m, 'where a figure stands from the top down')
+    assert.match(source, /^FIGURE_COLUMNS = \('left', 'middle', 'right'\)$/m, 'where a figure stands from left to right')
+    // The form is asked before the kind's two others, whose function and whose two words for what a choice rests on stand as they were.
+    assert.match(source, /^        elif kind == WHICH_FIGURE and note\.get\('by'\) == FIGURE_BY_NAMES:\n(?: {12}#[^\n]*\n)+ {12}found \+= figure_by_names_problems\(record, note, kinds\)\n        elif kind == WHICH_FIGURE:\n/m,
+        'the form by the order of the names is asked before the kind\'s two other forms')
+    assert.match(source, /^FIGURE_BY = \('order', 'page'\)$/m, 'the kind\'s two other forms')
+    // The made-up leaf: a pair of herons above, on the first line; under them the card's bird at the middle left and a
+    // rail at the lower right, side by side on the second line.
+    const heron = 'THE HERON[,] ARDEA HERODIAS. (MALE AND FEMALE.)', bittern = 'THE BITTERN. BOTAURUS LENTIGINOSUS.', rail = 'THE RAIL. RALLUS ELEGANS.'
+    const names = () => [[heron], [bittern, rail]]
+    const stand = () => ['upper left', 'upper right', 'middle left', 'lower right']
+    const byNames = { kind: KIND, figure: 'middle left', by: 'names', readings: [names(), names()], places: [stand(), stand()],
+        quotes: [{ in: MADE_UP_BOOK_TEXT, list: true, words: 'The Bittern ( Botaurus lentiginosus).' },
+            { in: MADE_UP_BOOK_TEXT, account: 'other', words: 'The rail is rufous on the breast, and its flanks are barred.' },
+            { in: MADE_UP_BOOK_TEXT, account: 'card', words: 'The bittern is streaked with brown and buff on the neck.' }] }
+    const threeKinds = plate => {
+        plate.also = ['Ardea herodias', 'Rallus elegans']
+        plate.read.also = [{ on: 'plate', words: 'ARDEA HERODIAS.' }, { on: 'plate', words: 'RALLUS ELEGANS.' }]
+        plate.read.name = [{ on: 'plate', words: 'THE BITTERN.' }, { on: 'plate', words: 'BOTAURUS LENTIGINOSUS.' }]
+    }
+    const onTheLeaf = (change = () => {}) => plate => { threeKinds(plate); plate.notes = [structuredClone(byNames)]; change(plate.notes[0], plate) }
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the figure, what that rests on, and how many birds of how many kinds.
+        const taken = await tried(onTheLeaf())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, figure: 'middle left', by: 'names', birds: '4', kinds: '3' }])
+        assert.deepEqual(noteCredit(byNames, MADE_UP_RECORD), taken.written.credits[MADE_UP_ID].notes[0])
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].also, ['Ardea herodias', 'Rallus elegans'], 'the names of the sheet\'s other birds stay where the record has them')
+        // A mark that one reader was not sure of, and the other read, does not make two readings: it is not compared.
+        const oneUnsure = await tried(onTheLeaf(note => { note.readings[1][1][1] = 'THE RAIL[.] RALLUS ELEGANS.' }))
+        assert.equal(oneUnsure.code, 0, oneUnsure.stderr)
+        // The other name of the second line is the card's as well: the lower right figure, by the same order.
+        const lowerRight = await tried(onTheLeaf((note, plate) => {
+            note.figure = 'lower right'
+            plate.read.also = [{ on: 'plate', words: 'ARDEA HERODIAS.' }, { on: 'plate', words: 'THE RAIL. RALLUS ELEGANS.' }]
+            note.readings = [[[heron], [rail, bittern]], [[heron], [rail, bittern]]]
+        }))
+        assert.equal(lowerRight.code, 0, lowerRight.stderr)
+        // Three figures of two kinds, a pair above and the card's bird below: more figures than names.
+        const threeFigures = await tried(onTheLeaf((note, plate) => {
+            plate.also = ['Ardea herodias']; plate.read.also = [{ on: 'plate', words: 'ARDEA HERODIAS.' }]
+            note.figure = 'lower'; note.readings = [[[heron], [bittern]], [[heron], [bittern]]]; note.places = [['upper left', 'upper right', 'lower'], ['upper left', 'upper right', 'lower']]
+        }))
+        assert.equal(threeFigures.code, 0, threeFigures.stderr)
+        assert.deepEqual(threeFigures.written.credits[MADE_UP_ID].notes, [{ kind: KIND, figure: 'lower', by: 'names', birds: '3', kinds: '2' }])
+        // And the rule can fail.
+        await refused([
+            // The note is for a sheet of more than one kind, as its record tells it.
+            ['the note on a record that names no other kind of the sheet', onTheLeaf((note, plate) => { delete plate.also; delete plate.read.also }),
+                say('the record names no other bird on the sheet \\("also"\\): the note is for a sheet that shows birds of more than one kind, and a sheet that shows one kind alone, as its record tells it, has no such note')],
+            ['a record that names one other kind where the sheet letters two other names', onTheLeaf((note, plate) => { plate.also = ['Ardea herodias'] }),
+                say('the readings give 3 names and the record names 1 other kinds of the sheet \\("also"\\): the sheet letters one name for the card\'s bird and one for each other kind')],
+            // The print has no figure numbers.
+            ['readings that hold a figure number', onTheLeaf(note => { note.readings.forEach(reading => { reading[1][0] = `Fig. 3. ${bittern}` }) }),
+                say('\'Fig\\. 3\\. THE BITTERN\\. BOTAURUS LENTIGINOSUS\\.\' holds a figure number: a print that numbers its figures says which figure is which, and the note by the order of the names is for a print that letters its names without figure numbers')],
+            ['readings with a number alone before a name', onTheLeaf(note => { note.readings.forEach(reading => { reading[1][1] = `4. ${rail}` }) }),
+                say('\'4\\. THE RAIL\\. RALLUS ELEGANS\\.\' holds a figure number')],
+            // The two readers give the place of the card's figure alike, and the figure is the one the order gives.
+            ['a place of the card\'s figure that the two readings do not give alike', onTheLeaf(note => { note.places[1][2] = 'lower left' }),
+                say('the two readers do not give the place of the card\'s figure alike \\(\'middle left\' and \'lower left\'\\): the note holds where the figure stands as both readers give it')],
+            ['a figure that the order of the names and of the figures does not give', onTheLeaf(note => { note.figure = 'lower right' }),
+                say('"figure" is \'lower right\', and by the order of the names and of the figures the card\'s name \\(\'THE BITTERN\\. BOTAURUS LENTIGINOSUS\\.\'\\) is the figure at \'middle left\': the choice rests on that order alone')],
+            ['a figure in words of the note\'s own', onTheLeaf(note => { note.figure = 'the bittern, by its streaked neck' }),
+                say('"figure" is \'the bittern, by its streaked neck\', and by the order of the names and of the figures')],
+            ['places that are not in the order of the figures', onTheLeaf(note => { note.places = [['middle left', 'upper left', 'upper right', 'lower right'], ['middle left', 'upper left', 'upper right', 'lower right']]; note.figure = 'upper right' }),
+                say('the places are not in the order of the figures \\(\\[\'middle left\', \'upper left\', \'upper right\', \'lower right\'\\]\\): from the top down, and from left to right at one height, each place once; the choice rests on that order')],
+            ['a place in words of the note\'s own', onTheLeaf(note => { note.places.forEach(each => { each[2] = 'on the mound' }) }),
+                say('\'on the mound\' is no place of a figure: one of upper, middle, lower, one of left, middle, right, or one of the first with one of the second \\("middle left"\\)')],
+            ['one reader who gives a place more', onTheLeaf(note => { note.places[1].push('lower') }), say('one reader gives 4 places and the other 5: the note holds the place of each figure of the sheet as both readers give it')],
+            ['more places than the names stand for', onTheLeaf(note => { note.places.forEach(each => each.splice(3, 0, 'middle right')) }),
+                say('the names stand for 4 figures \\(one each, and two for a name that letters a male and a female\\) and the readers give 5 places: the choice rests on the order of the names and of the figures, so each figure has its name')],
+            ['places of one reader alone', onTheLeaf(note => { note.places.pop() }), say('"places", where each figure of the sheet stands as each of two readers gives it: two lists of places, from the top down and from left to right')],
+            // The names are read alike, letter for letter, and a letter that a reader doubts is given nowhere.
+            ['two readings that differ in a letter', onTheLeaf(note => { note.readings[1][1][1] = 'THE RAIL. RALLUS ELEGAN.' }),
+                say('the two readings of the print\'s names differ .*: the note holds the names as two readers read them alike, letter for letter')],
+            ['a name with a letter that a reader was not sure of', onTheLeaf(note => { note.readings.forEach(reading => { reading[1][1] = 'THE RAIL. RALLUS ELEGAN[S].' }) }),
+                say('\'THE RAIL\\. RALLUS ELEGAN\\[S\\]\\.\' holds a letter or a figure in square brackets, one that a reader was not sure of: a name or a letter that was not read alike by both is given nowhere, in a note either')],
+            ['one reading', onTheLeaf(note => { note.readings.pop() }), say('"readings", the names the print letters for its birds as each of two readers read them: two lists of lines, each line a list of the names it letters, from left to right')],
+            ['the lines of the kind\'s form for two names, a name a line', onTheLeaf(note => { note.readings = [[heron, bittern, rail], [heron, bittern, rail]] }),
+                say('"readings", the names the print letters for its birds as each of two readers read them: two lists of lines, each line a list of the names it letters')],
+            // The card's name and the other names are the lettering the record quotes from the plate.
+            ['a card\'s name that the record does not quote as read on the plate', onTheLeaf((note, plate) => { plate.read.name = [{ on: 'plate', words: 'THE BITTERN OF AMERICA.' }] }),
+                say('0 of the names the readings give hold what "read\\.name" quotes as read on the plate \\("on": "plate"\\): the name the note takes for the card\'s bird is the one lettered name that holds the lettering the record quotes for the card\'s name')],
+            ['another name that the record does not quote for another bird of the sheet', onTheLeaf((note, plate) => { plate.read.also.pop() }),
+                say('"read\\.also" quotes nothing of \'THE RAIL\\. RALLUS ELEGANS\\.\' as read on the plate \\("on": "plate"\\): each other name is the lettering the record quotes for another bird of the sheet')],
+            ['a card\'s name that letters a male and a female', onTheLeaf((note, plate) => {
+                plate.also = ['Rallus elegans']; plate.read.also = [{ on: 'plate', words: 'RALLUS ELEGANS.' }]
+                note.readings = [[['THE BITTERN. BOTAURUS LENTIGINOSUS. (MALE AND FEMALE.)'], [rail]], [['THE BITTERN. BOTAURUS LENTIGINOSUS. (MALE AND FEMALE.)'], [rail]]]
+                note.places = [['upper left', 'upper right', 'lower'], ['upper left', 'upper right', 'lower']]; note.figure = 'upper left'
+            }), say('the card\'s name \\(\'THE BITTERN\\. BOTAURUS LENTIGINOSUS\\. \\(MALE AND FEMALE\\.\\)\'\\) letters a male and a female, which are two figures: the note is for a picture that shows one figure')],
+            // A sheet of two names and two figures has the kind's form for two lines.
+            ['a sheet of two names and two figures', onTheLeaf((note, plate) => {
+                plate.also = ['Rallus elegans']; plate.read.also = [{ on: 'plate', words: 'RALLUS ELEGANS.' }]
+                note.readings = [[[rail], [bittern]], [[rail], [bittern]]]; note.places = [['upper', 'lower'], ['upper', 'lower']]; note.figure = 'lower'
+            }), say('two names and two figures: such a sheet has the note by the order of its two lines \\("by": "order"\\); this form is for a sheet that letters more than two names, or shows more figures than it letters names')],
+            // The words of the plate's own book, each with what it is of, and both accounts.
+            ['a quote of one account alone', onTheLeaf(note => { note.quotes.splice(1, 1) }),
+                say('the note quotes the book\'s account of the card\'s bird and its account of another bird of the sheet \\("account": "card" and "other"\\), so that the figures can be held to them')],
+            ['a quote that does not say what it is of', onTheLeaf(note => { delete note.quotes[0].list }),
+                say('each quote says what it is of: the book\'s account of the card\'s bird or of another bird of the sheet \\("account": "card" or "other"\\), the volume\'s list of its plates \\("list": true\\) or the leaf\'s own text \\("leaf": true\\)')],
+            ['a quote of another book', onTheLeaf(note => { note.quotes[1].in = MADE_UP_OTHER_BOOK }),
+                say('by the order of the names the words quoted are of a text of the plate\'s own book \\("in": its address, a file of madeuphistoryofshorebirds at the Internet Archive\\), and of no other page')],
+            ['a quote of a field of the plate\'s own page', onTheLeaf(note => { note.quotes.push({ field: 'title', account: 'card', words: 'A made-up history of shore birds' }) }),
+                say('by the order of the names the words quoted are of a text of the plate\'s own book')],
+            ['nothing quoted', onTheLeaf(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The credit's sentence is the kind's own: it never says that the figure is the card's bird for certain, and tells no figure by its plumage.
+            ['a sentence typed into the note that says the figure is the card\'s bird for certain', onTheLeaf(note => { note.sentence = 'The middle left bird is the bittern.' }),
+                say('the kind, "figure", "by", "readings", "places" and "quotes", and nothing else: the credit\'s sentence is the kind\'s own, and a sentence typed into the note, one that says for certain which figure is the card\'s bird or that tells one figure from another by its plumage among them, is not what the credit says')],
+            ['a sentence typed into the note that tells one figure from another by its plumage', onTheLeaf(note => { note.plumage = 'The rail is rufous below, so the streaked bird is the bittern.' }),
+                say('the kind, "figure", "by", "readings", "places" and "quotes", and nothing else')],
+            ['which line is the card\'s, as in the kind\'s form for two lines', onTheLeaf(note => { note.line = 2 }), say('the kind, "figure", "by", "readings", "places" and "quotes", and nothing else')],
+            ['the kind twice', plate => { onTheLeaf()(plate); plate.notes.push(structuredClone(byNames)) }, /"notes": one note of a kind/],
+        ])
+    })
+    // The form is for a leaf of a book: on a file of the pack that was found by the bird's name it is refused.
+    const id = foundByName.find(key => key in plates && !everything[key].notes && !everything[key].also && !everything[key].printedName && !everything[key].nameOfAnother)
+    assert.ok(id, 'no file of the pack to try the form on')
+    const onAFile = await runImport(changed(id, plate => {
+        plate.also = ['Ardea herodias', 'Rallus elegans']
+        plate.read.also = [{ field: 'Description', words: 'Ardea herodias and Rallus elegans' }]
+        plate.notes = [structuredClone(byNames)]
+    }), { mode: [] })
+    assert.notEqual(onAFile.code, 0, 'the import took the form by the order of the names on a file of Wikimedia Commons')
+    assert.match(onAFile.stderr, say('by the order of the names the note is for a leaf of a book, whose accounts it quotes; a file of Wikimedia Commons whose own page says which figure is which has the note with "by": "page"'))
+    // The check of the fetched files, on a folder the test makes: the made-up leaf, the record of its book and the text of
+    // the book's scan. Every quote of the note is found in that text, which is a row of the fetch table.
+    const folder = mkdtempSync(join(tmpdir(), 'plates-names-'))
+    try {
+        mkdirSync(join(folder, 'files'))
+        const bookFile = Buffer.from(JSON.stringify({ metadata: {
+            title: 'A made-up history of shore birds', creator: 'Example, Ann, 1815-1890', date: '1862',
+            contributor: 'Example Town Library', 'possible-copyright-status': 'NOT_IN_COPYRIGHT',
+        } }))
+        const leaf = flatPicture(960, 1200)
+        const text = Buffer.from(`A MADE-UP HISTORY OF SHORE BIRDS.\n\n${byNames.quotes.map(quote => quote.words).join('\n\n')}\n`)
+        const check = (change = () => {}, withTheText = true) => {
+            const plate = structuredClone(MADE_UP_RECORD)
+            onTheLeaf(change)(plate)
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile],
+                ...(withTheText ? [['-', 'book', MADE_UP_BOOK_TEXT, text]] : [])]
+            files.forEach(([, , , data], at) => writeFileSync(join(folder, `files/${at}`), data))
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                ...files.map(([card, what, address, data]) => [card, what, address, '2026-12-12T00:00:00Z', data.length, sha256(data)].join('\t')), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const found = check()
+        assert.equal(found.status, 0, found.stderr)
+        // And the rule can fail: words that the book's text does not hold, and a quote of a page that is no row of the fetch table.
+        const notThere = check(note => { note.quotes[2].words = 'The bittern is the bird at the middle left of the plate.' })
+        assert.notEqual(notThere.status, 0, 'words that the text of the book does not hold went unnoticed')
+        assert.match(notThere.stderr, new RegExp(`^${MADE_UP_ID} notes \\(${KIND}\\)`, 'm'))
+        const noRow = check(() => {}, false)
+        assert.notEqual(noRow.status, 0, 'a quote of a page that is no row of the fetch table went unnoticed')
+        assert.match(noRow.stderr, new RegExp(`^${MADE_UP_ID} notes \\(${KIND}\\)`, 'm'))
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
 })
 
 // What the page says of the one its author field names, where the credit names nobody (answered on 15 December 2026).
@@ -10080,6 +10283,8 @@ test('the strings of the switch and of the info button the plates once had, and 
 // the sheet letters, the card's bird's and the other bird's: a translation that has lost either falls back to English.
 // `{title}` in the second wording of a name that only a category ties is the title the plate letters beside the name,
 // as it is spelled: a translation that has lost it falls back to English.
+// `{birds}`, `{kinds}` and `{figure}` in the third wording of which figure of a sheet is the card's bird are how many
+// birds the sheet shows, of how many kinds, and where the figure stands: a translation that has lost one falls back to English.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
@@ -10087,7 +10292,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

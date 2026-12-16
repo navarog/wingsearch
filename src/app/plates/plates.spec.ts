@@ -49,6 +49,7 @@ import {
   NOTE_MAKER_BY_PAGE_LINES_UNREAD,
   NOTE_YEAR_PLATE_OR_VOLUME, NOTE_ONE_FIGURE_OF_SEVERAL, NOTE_MAKER_UNSURE_FITS_NONE,
   NOTE_AUTHOR_NOT_CREDITED, NOTE_WHICH_FIGURE, NOTE_WHICH_FIGURE_PAGE, NOTE_MAKER_OR_DIRECTION, NOTE_MAKER_OR_DIRECTION_ASSISTANT,
+  NOTE_WHICH_FIGURE_NAMES,
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
@@ -1825,6 +1826,45 @@ describe('historical plates', () => {
             .toEqual(['Das Bild zeigt den Vogel, der hier steht: left.'])
           expect(groundFacts(noted(byOrder), words => words === NOTE_WHICH_FIGURE ? 'Das Bild zeigt einen der beiden Vögel.' : words))
             .toEqual([groundFacts(noted(byOrder), english)[0]])
+        })
+      })
+
+      // The kind's form for a sheet of more than two names, or of more figures than names (answered on 16 December 2026):
+      // which figure the picture shows rests on the order of the names and of the figures.
+      describe('which figure of a sheet of several the picture shows, by the order of the names and of the figures', () => {
+        const byNames: PlateNote = { kind: 'which-figure', figure: 'middle left', by: 'names', birds: '4', kinds: '3' }
+
+        it('says how many birds of how many kinds the sheet shows, which figure the picture shows and what that rests on', () => {
+          expect(groundFacts(noted(byNames), english)).toEqual([
+            'The sheet shows 4 birds of 3 kinds and letters their names without figure numbers. The picture shows the middle left '
+            + 'bird, which is taken for this card\'s bird by the order of the names and of the figures alone: nothing else on the '
+            + 'sheet says which figure is which. The other birds are not in the picture.'])
+          expect(NOTE_WHICH_FIGURE_NAMES.match(/\{\w+\}/g)).toEqual(['{birds}', '{kinds}', '{figure}'])
+        })
+
+        it('says that the figure is taken for the card\'s bird, never that it is, and tells no figure by its plumage', () => {
+          expect(NOTE_WHICH_FIGURE_NAMES).toMatch(/is taken for this card's bird by the order of the names and of the figures alone/)
+          expect(NOTE_WHICH_FIGURE_NAMES).toMatch(/nothing else on the sheet says which figure is which/)
+          expect(NOTE_WHICH_FIGURE_NAMES).not.toMatch(/bird, which is this card's bird|shows this card's bird|for certain|plumage|colou?r/)
+          expect(NOTE_WHICH_FIGURE_NAMES).toMatch(/The other birds are not in the picture\.$/)
+        })
+
+        it('is another sentence than the two of the kind\'s other forms, which stand as they were', () => {
+          const byOrder: PlateNote = { kind: 'which-figure', figure: 'lower', by: 'order' }
+          const byPage: PlateNote = { kind: 'which-figure', figure: 'left', by: 'page' }
+          expect(groundFacts(noted(byOrder), english)[0]).toContain('by the order of the two lines alone')
+          expect(groundFacts(noted(byPage), english)[0]).toContain('which the page of this plate names')
+          expect(groundFacts(noted(byNames), english)[0]).not.toContain('two lines')
+        })
+
+        it('puts each of its three values where a language\'s own sentence has its place, and is English where a place is lost', () => {
+          const german = 'Das Blatt zeigt {birds} Vögel aus {kinds} Arten; das Bild zeigt den Vogel, der hier steht: {figure}.'
+          expect(groundFacts(noted(byNames), words => words === NOTE_WHICH_FIGURE_NAMES ? german : words))
+            .toEqual(['Das Blatt zeigt 4 Vögel aus 3 Arten; das Bild zeigt den Vogel, der hier steht: middle left.'])
+          const losses = ['Das Blatt zeigt {birds} Vögel; das Bild zeigt: {figure}.', 'Das Blatt zeigt {birds} Vögel aus {kinds} Arten.']
+          for (const lost of losses)
+            expect(groundFacts(noted(byNames), words => words === NOTE_WHICH_FIGURE_NAMES ? lost : words))
+              .toEqual([groundFacts(noted(byNames), english)[0]])
         })
       })
 
