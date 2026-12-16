@@ -47,6 +47,7 @@ import {
   NOTE_LICENCE_VERSION_DESCRIBED,
   NOTE_MAKER_LINES_IN_DOUBT,
   NOTE_MAKER_BY_PAGE_LINES_UNREAD,
+  NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1677,6 +1678,48 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a year from the page, whose part of the work the page does not name (answered on 15 December 2026).
+      describe('a year from the page, whose part of the work the page does not name', () => {
+        const plain: PlateNote = { kind: 'part-of-work-not-named' }
+        const resting: PlateNote = { kind: 'part-of-work-not-named', rests: true }
+        const tail = 'that page names no volume, part or plate number of the work and the print letters none, '
+          + 'so which part of the work the plate came out in was not read.'
+        const told = { plain: `The year in the credit is the one its page gives; ${tail}`,
+          resting: `The year in the credit is the one its page gives, and the plate's public-domain ground rests on it; ${tail}` }
+
+        it('says that the year is its page\'s, that page and print name no part of the work, and that the part was not read', () => {
+          expect(groundFacts(noted(plain), english)).toEqual([told.plain])
+          expect(groundFacts(noted({ kind: 'part-of-work-not-named', rests: false }), english)).toEqual([told.plain])
+          // It has no place, and it names no volume, part or plate by a number.
+          expect(NOTE_PART_OF_WORK_NOT_NAMED.match(/\{\w+\}/g)).toBeNull()
+          expect(told.plain).not.toMatch(/\d|\b(?:volume|part|plate) [IVXLC]+\b/)
+          // It puts no doubt on the year: it does not say that the year was not read.
+          expect(told.plain).not.toMatch(/year (?:is not known|was not read|was read nowhere)/)
+        })
+
+        it('says that the plate\'s ground rests on that year where it does, in the words a date of the work says it', () => {
+          expect(groundFacts(noted(resting), english)).toEqual([told.resting])
+          expect(NOTE_PART_OF_WORK_NOT_NAMED_GROUND.match(/\{\w+\}/g)).toBeNull()
+          const [before, after] = NOTE_PART_OF_WORK_NOT_NAMED.split('; ')
+          expect(NOTE_PART_OF_WORK_NOT_NAMED_GROUND).toBe(`${before}, and the plate's public-domain ground rests on it; ${after}`)
+          expect(NOTE_YEAR_OF_THE_WORK_GROUND).toContain(', and the plate\'s public-domain ground rests on it; ')
+        })
+
+        it('is said in a language\'s own words where the language has them, each wording by itself', () => {
+          const german = 'Das Jahr ist das der Seite; welcher Teil des Werks es war, wurde nicht gelesen.'
+          const first = (words: string) => words === NOTE_PART_OF_WORK_NOT_NAMED ? german : words
+          expect(groundFacts(noted(plain), first)).toEqual([german])
+          // A language that has the first wording alone says the second in English.
+          expect(groundFacts(noted(resting), first)).toEqual([told.resting])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const unlettered: PlateNote = { kind: 'maker-not-lettered' }
+          expect(groundFacts(noted(unlettered, resting), english).slice(-1)).toEqual([told.resting])
+          expect(groundFacts(noted(unlettered, resting), english).length).toBe(2)
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1884,7 +1927,8 @@ describe('historical plates', () => {
           'initials-not-read',
           'name-tie-other-file-category',
           'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature',
-          'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread']
+          'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
+          'part-of-work-not-named']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

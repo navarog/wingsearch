@@ -2720,6 +2720,33 @@ with a sentence typed into it,
 with nothing quoted,
 and on a leaf of a book.
 It holds the pack's records with that note to a `person` row of the fetch table for the other page they quote, and tries that rule on a page that is no row and on a page of another kind.
+It runs the import on the kind for a year from the page,
+whose part of the work the page does not name,
+on the made-up leaf of a book:
+which passes with the kind alone in its credit,
+also where the title of the work has a word for a plate without a number,
+and is refused with quoted words of the page that name a volume,
+a part by a Roman number,
+a plate number or a livraison,
+with a reading that holds the number of a plate or names a part by a Roman number,
+with lettering of the plate,
+quoted in the record,
+that names a plate by its number,
+with a part of the work or a sentence typed into it,
+with one reading,
+with nothing quoted,
+with words of another page,
+without the words of the date field or without words for the work,
+with words of the date field that the record does not quote,
+with a date field that does not hold the record's year,
+on a record whose date is a span of years,
+with words for the work that the record does not quote,
+beside the kind for a date of the volume and beside the kind for a page's two years,
+and twice in a record;
+and on the made-up plate that stands on its year and its place:
+which passes with the credit told that the ground rests on the year,
+is refused beside a ground that the import refuses in the words the import has for that ground without the note,
+and is refused with a date field that does not hold the year the ground counts.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -18629,6 +18656,41 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_PAGE_LINES_UNREAD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
+  **One kind of 15 December 2026 is for a year from the page, whose part of the work the page does not name.**
+  `part-of-work-not-named`:
+  the year in the credit is the one the plate's own page gives in its date field,
+  and nothing that was read puts it in doubt;
+  the page names the work and no volume,
+  part or plate number of it,
+  and the print letters none,
+  so which part of the work the plate came out in was not read;
+  the note quotes the words of the page's date field and the page's words for the work,
+  each as the record quotes it (`read.date`, `read.work`),
+  and has what each of two readers found lettered on the scan,
+  in plain words;
+  the credit's sentence says that the year is the one its page gives,
+  that the page names no volume,
+  part or plate number of the work and the print letters none,
+  and that which part of the work the plate came out in was not read.
+  Where the record's ground rests on the year,
+  the import tells the credit so,
+  and the sentence says in a second wording that the plate's public-domain ground rests on it,
+  in the words the kind for a date of the work says it.
+  **The note makes no ground hold**: the record's ground is held by its own rules, as without the note.
+  The kind for a date of the volume, the edition or the whole work (`year-of-the-work`) is not bent to such a page: it says which of the three the date is the date of, and the page says none.
+  The import refuses the note where a quoted word of the page names a volume,
+  a part or a plate by its number (`NAMES_A_PART`),
+  where a reading holds a figure or names one,
+  where the record quotes lettering of the plate that names one,
+  with one reading,
+  with words of another page,
+  without the words of the date field or without words for the work,
+  with words that the record does not quote under `read.date` or `read.work`,
+  on a record whose date is not the one year of the date field,
+  beside a note on a year,
+  and with a part of the work or a sentence typed into it.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_PART_OF_WORK_NOT_NAMED` and `NOTE_PART_OF_WORK_NOT_NAMED_GROUND` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

@@ -3049,6 +3049,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `licence-version-described` | its page states a licence in its licence box, the review of the upload says that this licence was confirmed at the place the file came from, and the description that came with the file names another version of the same licence | the licence the description names, with its version; and four passages of the plate's own page, each with its field: the words of the licence box, the words of the review, the words of the description that name the other version, and the name the author field gives | "The page of this plate states CC BY 2.0 in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, CC BY 4.0. This credit gives the licence of the box and of the review." |
 | `maker-lines-in-doubt` | the print letters who painted or drew it in a line that both readings give, from which the credit names that one; beside it the print letters others, an engraver or a printer, in small lines of which each was read with one letter of its name in doubt, and no page names them | the print's words for who did what in those lines ("sc.", "imp."), as each of two readers gives them, with no letter of a name; and what the plate's own page says of who made the work, with its field | "Beside the line of the one this credit names, the print letters its engraver and printer in small lines that were each read with a letter in doubt. The credit names nobody from those lines." |
 | `maker-by-page-lines-unread` | a file of Wikimedia Commons whose print has two small lines under its picture; no letter of one was read, and of the other only its word for who did what, with letters of its name in doubt; the plate's own page says who drew the plate | what each of two readers read of each of the two lines, the print's word for who did what or nothing, with no name; the words of the plate's own page that name the one the credit names, each with its field; and words of the page that Wikimedia Commons has for that one | "The print has two small lines under its picture, and neither was read for certain; one of them is its engraver's. The credit names the one whom the page of this plate names as having drawn it." |
+| `part-of-work-not-named` | its year is the one its own page gives in its date field; the page names the work and no volume, part or plate number of it, and the print letters none | the words of the page's date field and its words for the work, each as the record quotes it, and what each of two readers found lettered on the scan, in plain words | "The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3750,6 +3751,52 @@ that is not named after the one the credit names; beside another note on who mad
 and with anything else in it. `test/plates.test.mjs` fails on such a note whose other page is
 no `person` row of the fetch table. The sentence is a row of the translators' sheets that no
 language has translated. No plate came in with the kind itself.
+
+**`part-of-work-not-named`: the year is the page's, and the page names no part of the work**
+(answered on 15 December 2026). A work of plates can come out in parts over many years. The page
+of a plate from such a work can give one year in its date field and name the work, and name no
+volume, no part and no plate number of it, while the scan letters none:
+
+```json
+"read": { "date": [{ "field": "Date", "words": "<the year, as the date field has it>" }],
+          "work": [{ "field": "Source", "words": "<the page's words for the work>" }] },
+"notes": [{ "kind": "part-of-work-not-named",
+            "readings": ["<what the first reader found lettered on the scan>", "<what the second found>"],
+            "quotes": [{ "field": "Date", "words": "<the year, as the date field has it>" },
+                       { "field": "Source", "words": "<the page's words for the work>" }] }]
+```
+
+The year in the credit is then the page's, and nothing that was read puts it in doubt; what was
+not read is which part of the work the plate came out in. `year-of-the-work` does not say that
+without bending a word: it says WHICH of three things the date is the date of (the volume, the
+edition, the whole work) and that the plate's own year was read nowhere, and a page that says
+neither gives no word for its `of`. This kind quotes two things from the plate's own page, each
+as the record quotes it: the words of the date field (`read.date`), which hold the one year the
+record gives, and the page's words for the work (`read.work`). `readings` is what each of two
+readers found lettered on the scan, in plain words. The credit's sentence says that the year is
+the one its page gives, that the page names no volume, part or plate number of the work and the
+print letters none, and that which part of the work the plate came out in was not read. Where
+the record's ground rests on the year (every ground but `artist` and `cc0`), the date field's
+words hold the year the ground counts, the import tells the credit so (`rests`), and the
+sentence says in a second wording that the plate's public-domain ground rests on it, in the
+words in which `year-of-the-work` says that. **The note makes no ground hold**: the ground of the
+record is held by its own rules, as on a record without the note, and for a file of Wikimedia
+Commons on `printed-by-1849` that is a year quoted from the date field of its page. **The note
+names no part of the work.** The import refuses it where a quoted word of the page names a
+volume, a part or a plate by its number (`NAMES_A_PART` in the import: a word such as "vol.",
+"tome", "part", "livraison", "plate", "planche" or "pl." before a figure or a Roman number, or
+"No." before a figure; such a word without a number after it, as in the title of a work, names
+none): a page that says of what its date is the date has `year-of-the-work`. It refuses it where
+a reading holds a figure or names such a part, and where the record quotes lettering of the
+plate that does: a print that letters its number says which part of the work it is. It also
+refuses the note with one reading, with nothing quoted, with words of another page, without the
+words of the date field or without words for the work, with words that the record does not quote
+under `read.date` or `read.work`, on a record whose date is not the one year of the date field,
+beside a note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`,
+`year-with-file-time`, `year-in-a-span`: the year is not in doubt here), twice in a record, and
+with anything else in it, a part of the work or a typed sentence among it. The two sentences are
+rows of the translators' sheets that no language has translated. No plate came in with the kind
+itself.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the

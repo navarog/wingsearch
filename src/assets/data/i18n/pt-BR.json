@@ -15532,6 +15532,12 @@
     },
     "The print has two small lines under its picture, and neither was read for certain; one of them is its {did}'s. The credit names the one whom the page of this plate names as having drawn it.": {
       "Translated": null
+    },
+    "The year in the credit is the one its page gives; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.": {
+      "Translated": null
+    },
+    "The year in the credit is the one its page gives, and the plate's public-domain ground rests on it; that page names no volume, part or plate number of the work and the print letters none, so which part of the work the plate came out in was not read.": {
+      "Translated": null
     }
   },
   "parameters": {
