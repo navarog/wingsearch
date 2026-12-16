@@ -1,0 +1,61 @@
+{
+ "bird": "Mirafra javanica",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "all the plains and open districts of New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "Western Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-NT",
+   "kind": "lives",
+   "words": "Northern Territory",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "Queensland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "overland expedition from Moreton Bay",
+   "why": "the bay is where an expedition set out, on which one specimen was got; the book thinks that specimen will probably prove to be another kind, and no area of the map’s set has the bay’s name",
+   "fact": "nd1"
+  },
+  {
+   "words": "one from the neighbourhood of Port Essington",
+   "why": "the place one specimen came from; the book thinks that specimen will probably prove to be another kind, and no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Liverpool Plains",
+   "why": "plains that the book puts in New South Wales, which is drawn; no area of the map’s set has their name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the district of the Upper Hunter",
+   "why": "a district; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

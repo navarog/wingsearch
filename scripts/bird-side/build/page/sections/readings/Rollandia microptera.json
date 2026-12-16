@@ -1,0 +1,922 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rollandia microptera",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "This grebe cannot fly at all. It lives on the altiplano of Bolivia and Peru, and its main population is on Lake Titicaca.",
+   "key_sha256": "fdc279aefb4f4095168fdb7dcfbad7cf7a488bf85fefa77c4d9e819fab68042a",
+   "note": "'entirely flightless', 'found on the […]' and 'its main population […]' carry every part of the line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It will still run for considerable distances, using its wings to help.",
+   "key_sha256": "71fe4edb9aaf297c2c1b5c9d7b06d96ba89a029fbdca5034bd95b222acbf3db8",
+   "note": "'will use wing […]' is restated faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1869 book calls its wings perfectly formed, yet remarkably small.",
+   "key_sha256": "25d671a4676bde7be9e6699f73778ebbdcf65dc5bb7491d2ab099b833e616752",
+   "note": "The 1869 Exotic Ornithology says 'although perfectly formed, are remarkably diminutive'; 'remarkably small' is a plain rendering.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book’s two writers found them hardly larger than a Dabchick’s, and thought they could hardly be of use for flight.",
+   "key_sha256": "432ef03722ddad998418938b9686df50c954a1cb5c9381d6b94dcaf9dda6614e",
+   "note": "The two authors write 'hardly larger than those of our common Dabchick' and 'can hardly, we should think, be available for flight', so the hedge is kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "len",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How long: 28–45 cm",
+   "key_sha256": "7cdd9062c09405f8d66817381038b65958c7f6d000ca6735fe5927bf55b8c698",
+   "note": "'varying from 28 […]' matches the number, unit, span and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How heavy: up to 600 g",
+   "key_sha256": "9882007fc9096c0bec9b8e7b1c9c2a0fd9b7d8435299e23b7cfb06b9aa32af02",
+   "note": "'It weighs up […]' matches, and the 'up to' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1869 book says it is rather smaller than Europe’s well-known Podiceps cristatus.",
+   "key_sha256": "3fbed25a7d3db9c53e26b04f7f337f87619b0ad7a5cf3ad9c8954dafab71e1f8",
+   "note": "'rather less than that of the well-known Podiceps cristatus of Europe' in the 1869 book is matched by 'rather smaller'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its colours are much like a red-necked grebe’s. Its belly is darker, though, and its throat patch is white and reaches down the neck almost to the breast.",
+   "key_sha256": "f36330d0ac5d30e506d710422af39ae69f5f56e200303712018fce55d6bc8f5a",
+   "note": "'altogether similar to […]' carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Because the wings are short, its reddish-brown flanks usually show.",
+   "key_sha256": "ed081f520bb7420274f9bea23294aa143d7186c63f9380be42f16360d81059cb",
+   "note": "'Due to the […]'; 'reddish-brown' renders 'rufous', and 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The iris of its eye is yellow, and so is the lower part of its bill.",
+   "key_sha256": "de5c3dd50da45a5f80bea76437683ff0a42fea468e650d933094f71e7e38d664",
+   "note": "'Iris and the […].'",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its head has dark ornamental plumes, a reduced remnant of a white-tufted grebe’s.",
+   "key_sha256": "35b9e4533125a4918c4333284aa5eec2ad6c5953b369114edd83d47d84260d1d",
+   "note": "The ground says the head plumes are 'a vestigial […]'; 'reduced remnant' is a plain rendering of 'vestigial'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It lives in fairly shallow water, in a patchwork of different habitats.",
+   "key_sha256": "a6dbe23ca61335a3480b14a8614236c5e82d7c1ed554a3bcd9e0f67120b2a11d",
+   "note": "The ground says 'occurs in a […]'; 'fairly shallow' keeps the hedge of 'relatively', and 'patchwork of different habitats' renders 'habitat mosaic'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "reed-d",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Water depth, reed belt: up to 4 m",
+   "key_sha256": "f1ca57e5d9db5822065989330db572dcba37b47514b2d4cb45bce416492cda0f",
+   "note": "The ground says 'The reed belt […]'; the number, unit, 'up to' and the thing measured all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "max-d",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Deepest water it lives in: about 10 m",
+   "key_sha256": "a72951c9b789863cd506da48fa5a8dca4503c0f3b79f97ba611cb60ff9229868",
+   "note": "The ground says 'relatively shallow waters […])'; the line keeps 'about' and gives it as the deepest water the bird occurs in.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The reed belt consists mainly of totora.",
+   "key_sha256": "c2d5621d0c70ea961ab27790350dbc191bbaa15fcd4189b936e4b2cb8744132b",
+   "note": "The ground says the reed belt 'is made up […]'; the line keeps 'mainly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "pup",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Orestias pupfish, of its prey by mass: nearly 95%",
+   "key_sha256": "8fa720957730e4e99e3306b4847099cfc8d14794ba4a0e0ca6693f418b56470c",
+   "note": "The ground says 'Nearly 95% of […]'; the figure, 'nearly' and the basis (prey mass) all match.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Like every grebe, it lives mainly on fish.",
+   "key_sha256": "9ba01bed23bea6ef4a43c40e3b31841a7da749ea8019cda124c9f5f121f18864",
+   "note": "The ground says 'like all grebes […]'; the line keeps 'mainly' and 'all'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Attacks on the Titicaca lake frog are known as well.",
+   "key_sha256": "5593d6e1347c7e59a16b6142bd70fc55c10ef5b96d03e7dd00997bddee6fa126",
+   "note": "The ground says 'has also been […]'; the line leaves out the stated reason, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "food2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Whatever it eats is smaller than about 15 cm.",
+   "key_sha256": "9360bbcb2bea6f723905f4ae736416ff9a19b46a2a0f01104106098f7a49371b",
+   "note": "The ground says 'eats only prey […]'; 'about' keeps the hedge of 'some', and 'whatever it eats' renders 'only'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "So grown pejerrey, the fish of commercial interest, are far too large to be its food.",
+   "key_sha256": "5377bd605c35734cfc41413ea16fcab749279db18c51450166b231340926f5e1",
+   "note": "The ground says 'the adult pejerrey […]'; 'grown pejerrey, the fish of commercial interest' matches this.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "young",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Young in a clutch: usually 2 young",
+   "key_sha256": "31019fdd1c56996c88a64c352ab1e12e3558137d21c34272df552943623e7125",
+   "note": "The ground says \"there are usually […]\". The line keeps \"usually\" and only leaves out \"up to 4\", which is allowed.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Around December, more of the birds are found sitting on eggs than at any other time.",
+   "key_sha256": "4a1a0c3d47e520accdabf5113a57a803419be7d6585e9ec66368b7b174b70e74",
+   "note": "The ground says \"more birds are […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Still, about half of the adults seem to be breeding or looking after young at any one time.",
+   "key_sha256": "13d7fbae37b7dcc5fa21728bd449f221d6b46be3f37ef8250d1ea83cfb2f0ecb",
+   "note": "The ground says \"about half the […]\". The line keeps both \"about\" and \"seems\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A pair with a territory of its own probably tries to breed once each year.",
+   "key_sha256": "6c59059804fe6e424779dddb47107626233c48e8c710dd4d989b61bf4e32eb7c",
+   "note": "The ground says \"It is likely […]\". \"Probably\" keeps the hedge of \"likely\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "breed1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Breeding possibly has no fixed season.",
+   "key_sha256": "ec5c3fd14fc5c87584eea602e7da497f5dbbc801f6029b2dbe55d2a67e8020ae",
+   "note": "The ground says \"there is possibly […]\", and the line keeps \"possibly\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "The reed belt is where these grebes breed and nest.",
+   "key_sha256": "a7223976db1d2693f401f076cdcdfc46963c37e7f6e38a7b5e46e6d7c0d28215",
+   "note": "The ground says only that the reed belt \"constitutes the breeding habitat\". It does not name nests, so \"and nest\" may say more than the ground does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "As a diver it is excellent.",
+   "key_sha256": "31d422e6146d3ba77636f7596be8313fe6926bee8572e855266b20fcb1009dbd",
+   "note": "The ground says \"It is an […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Burst speed it reaches: 3.5 km/h",
+   "key_sha256": "262f3ccd5b70f938e25b848482d729d4e7c01bc6e5ec9afc6e0a2b586e94cc8d",
+   "note": "The ground says \"reaching a burst […]\". The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Since it cannot fly, it presumably stays fairly much in one place.",
+   "key_sha256": "b322ca4978ae3bbf54ec2b15c1a0a379371b5bea59eb734f54bd9c9a6dc310b2",
+   "note": "The ground says \"presumably, the species […]\". The line keeps \"presumably\" and gives the same reason.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The parents probably look after their young for a rather long time.",
+   "key_sha256": "b2284457325c18c8f58979e133f66cfe9147c2a796e9bf449b8b643132758c15",
+   "note": "The ground says \"The period in […] the line keeps \"probably\" and \"rather\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The young are probably on their own at somewhat less than a year old.",
+   "key_sha256": "cf0780fd2962384ea910f7ca35e558f9fe7ba84dc077b5f2c6bd1a29f27f317b",
+   "note": "The grounds say young become independent \"probably […] the line keeps \"probably\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Peru and Bolivia are filled whole, though the sentence speaks only of their altiplano, and the bird’s main population is on one lake.",
+   "key_sha256": "54b6d37f027d7d71b67e961f7594cfadc6b7ccb37871bbf76174616f83f07a41",
+   "note": "The sentence names the \"altiplano of […]\", and the main population is on Lake Titicaca. T11 lets a writer fill the land whole for a named part if the line under the map says which, and this line does so.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It spills over into other waters: the Rio Desaguadero, the lakes Poopó and Uru Uru, and small lakes that are joined to Lake Titicaca when a year is wet.",
+   "key_sha256": "cd979171ada8ccd4ff4c1e50e8ba8f1b0b14c6875d456b1bfeee44461dfbaf98",
+   "note": "The line gives the same places as the grounds: \"Lake Uru Uru […] spillover territory.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the past there were more birds. Several of those lakes, Umayo and Arapa among them, apparently had large permanent colonies, and may have them still.",
+   "key_sha256": "031e97f63996c91e930b9fa869757203e0cfe143c3b3da014b09d2d31084c7f4",
+   "note": "The line keeps the hedges \"apparently had and […]\", and the past larger population is as the grounds say.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1869 book says it was discovered on the Lake of Titicaca, and is in all probability confined to that one enormous lake, among the Andes of Bolivia and Peru.",
+   "key_sha256": "21d6bfec0eceff899c44285739cb670a0bdb6b3e7f5d365efb88d17548e2093c",
+   "note": "Exotic Ornithology is dated 1869. It says the bird was \"discovered … on the Lake of Titicaca\" and is \"in all probability, exclusively confined to this enormous Alpine lake … among the Bolivian and Peruvian Andes\".",
+   "rests_on": [
+    "habitat1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "the same status, Endangered. Its sentence puts the population at under 750 adults and names a source of 2006.",
+   "key_sha256": "1d6c53750f116ffa53c61775e354c2561c094a99a1191fe25308b48ee1fa8313",
+   "note": "The sentence reads \"classified by the […])\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "pop-all",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "All birds, estimated in 2003: over 2,500 birds",
+   "key_sha256": "ee7fd3f2744fbeb5a880f5ee195ceed7ba6636412e328c30664e0c00c6e0b08b",
+   "note": "The sentence reads \"In 2003, the […]\", so the year, the hedge and the figure match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "pop-mat",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Mature birds, in that estimate: over 750 birds",
+   "key_sha256": "45fe94660210591b0659c6a05b4f90f62009fba65a953b064aa54e1e8e7bac8a",
+   "note": "The sentence says \"more than 750 […]\". The line leaves out \"possibly as many […]\", which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Grebes drown in gill nets. It was confirmed that this toll is considerable: potentially thousands of birds a year, in 2003.",
+   "key_sha256": "0d21ffaba4f641f9525a4a92e484b4b4e81da28c269786f7f01c5869bd3ee1d1",
+   "note": "The sentence says it \"was confirmed … that the mortality […]\", and the line keeps \"potentially\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Counts late in the 20th century showed a fall from several thousand birds, at the time when gill nets of monofilament line came in, in the 1990s.",
+   "key_sha256": "a69366ae66c854bd94213f80e88ec07bae075e2a235d86219310e557ad3d1ac7",
+   "note": "The grounds say censuses in the […] showed a decline \"from several thousand […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Apparently its numbers were lowest in 1999, after a severe drought brought them down, and have recovered somewhat since.",
+   "key_sha256": "c82aea163ca73038937f3520e11563717e87ff6f01a1938c6cb5feab1aaa8ef2",
+   "note": "Grounds: 'Apparently, population numbers […].' The line keeps the hedge, the year and the cause.",
+   "rests_on": [
+    "wp:Threats/p1/s8"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Other threats than the nets probably matter only for a short while, in one place, or when several come together.",
+   "key_sha256": "9c043a39e64cc126401583819c35c22b3cb20c1e63975b904de2b5942dfa2b18",
+   "note": "Grounds: 'other threats are […].' The line keeps 'probably' and all three conditions.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "People do not usually hunt the grown birds, because their taste is of rancid fish, as with all grebes.",
+   "key_sha256": "29b1d233cc1881a8d125dc6832ce89479120002e6527059bbb49ca5865b9284a",
+   "note": "Grounds: 'Adult birds are […].' The line keeps 'usually', the reason and the comparison.",
+   "rests_on": [
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The two writers of an 1869 book had met with only one other bird of this kind. It was in the Gallery of the British Museum, and Mr. Forbes had got it on Lake Titicaca as well.",
+   "key_sha256": "c9d908227a91b39f5b3dba778e114444a90e8dc6ca5536cb6448cb79d8094dbc",
+   "note": "Grounds: 'The only other individual we have met with, which is in the Gallery of the British Museum, was also obtained by Mr. Forbes on Lake Titicaca.' The book is by Sclater and Salvin, 1869, so the two writers and the year are right.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Several spells of rather strong climate change have not ended this species, which evolved on the lake.",
+   "key_sha256": "fe9e987ac5913b35edcfcb37ed16b333c84b328f4ac84465a14540b6cca760ca",
+   "note": "Grounds: 'the species evolved […].' 'Have not ended' is a plain rendering of 'sustained', and leaving out ENSO is only an omission.",
+   "rests_on": [
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Other names for it are short-winged grebe and Titicaca flightless grebe.",
+   "key_sha256": "dfbd99600c720899c75b90603a294a7220d3e359d5749f0d7ffd8f637516d1d7",
+   "note": "Grounds: 'also known as […].'",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Locally it is called zampullín del Titicaca.",
+   "key_sha256": "caffd1a327b5ab03acc83292d2c5acb300699e13999c2a1b2afbbd8af69d4f65",
+   "note": "Grounds: 'Its local name […].'",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1869 book calls it the Little-winged Grebe, Centropelma micropterum.",
+   "key_sha256": "3a71ec9e2fc5936012808b35ba2854759c8c04b15742848d44a2263f75d6740f",
+   "note": "Grounds: 'CENTROPELMA MICROPTERUM. (LITTLE-WINGED GREBE).' This is from Exotic Ornithology, 1869, a book, so the kind of source and the year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its two writers say the wings are so small that the species name Mr. Gould gave it fits particularly well.",
+   "key_sha256": "7b84b8a7cfb7fa1c2ba14fafc13424c1e3b7da42cad18033c866d28d68f002fd",
+   "note": "Grounds: 'remarkably diminutive, so as to render the specific name which Mr. Gould has bestowed upon it particularly apposite.' Leaving out 'perfectly formed' is only an omission.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book’s two writers gave it the genus name Centropelma themselves, for a striking thing about its tarsus: at the back, the scales stand out as two rows of spines.",
+   "key_sha256": "9450ef43a7420eec9b37e0f9dd5fe8bbcd88770f9d6e5f8569081a53e4908793",
+   "note": "Grounds: 'a double series of scales … so as to constitute two rows of projecting spines, which run up the back of the tarsus … This striking peculiarity has induced us to bestow upon the bird the generic name Centropelma.'",
+   "rests_on": [
+    "name21"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Sometimes it is put in Podiceps, or in Centropelma, a genus of this one species.",
+   "key_sha256": "78eb221539ad9ac60dfbb1525d1077da1889b517d589a7ffae3be4fcc572819a",
+   "note": "\"sometimes placed in […]\": the line renders \"monotypic\" as a genus of this one species and keeps \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "By the book, Mr. David Forbes discovered the bird on the Lake of Titicaca, and Mr. Gould described it at a meeting of the Zoological Society of London on the 26th of March, 1868.",
+   "key_sha256": "2df9fb50f9001e134180c066009c72089a5a5d1b6fc96a41f2d45d8b872d76f0",
+   "note": "The 1869 book says the bird was \"discovered by Mr. David Forbes, F.R.S., on the Lake of Titicaca\" and \"described by Mr. Gould at a meeting of the Zoological Society of London on the 26th of March, 1868\". Leaving out \"some years ago\" is only an omission.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Titicaca grebe”, the revision of 11 October 2026: no wingspan in a sentence, a list, a table, a caption or the box. Sclater and Salvin, 1869, pp. 189–190, the passages held: the wings are called very small, with no measure. Wikidata, item Q933705: none.",
+   "key_sha256": "424f32c3b3cdd5431b4e2bb983f62c23c827a02420aac1788896bb537f96899d",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan, and Wikidata has no P2050. The book calls the wings \"remarkably diminutive\" and \"hardly larger than those of our common Dabchick\" but gives no measure."
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The map is filled from a sentence of Wikipedia’s that names Peru and Bolivia for their altiplano; both lands are filled whole. Lake Titicaca and the Andes, where an 1869 book places the bird (“among the Bolivian and Peruvian Andes”), are a lake and a range of mountains and are not drawn. The lakes Uru Uru, Poopó, Umayo and Arapa and the Rio Desaguadero, a river, all named below, are not drawn either. Europe, named in that book only as the home of another bird, is not filled.",
+   "key_sha256": "0af6b5417ecccaa5215bb199550e2bab2ea05ebdf23874eec0ffbe1fe76b3718",
+   "note": "Lead s1 names \"the altiplano of […]\", and the line says both lands are filled whole, as T11 allows when the line under the map says which. The book's Andes is only the setting of the lake, a lake and a range are not drawn, the other lakes and the river are not lands, and Europe is named only for Podiceps cristatus, so the line says nothing untrue of the map or its sources.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "habitat1",
+    "size1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Both bars come from one estimate, of 2003. Possibly there were up to 1,500 mature birds.",
+   "key_sha256": "8496158b2aa9a58390db140e38f9650b8bb0ccd82798349cfb82d2f6b3d72fe7",
+   "note": "\"In 2003, the […]\": both bars come from that one estimate, and the hedge \"possibly\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the areas “Peru” and “Bolivia” are filled and listed under “Lives”, for these words of Wikipedia’s: “altiplano of Peru and Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f09cfa1cf7facbaa812f4ce7d536b4ff2b62ef01103737e47895e7022c5eb56e",
+   "note": "\"found on the […]\" says the bird lives in a named part of each land. T11 says a writer fills the land whole for a named part, with the line under the map saying which, so a whole fill under \"Lives\" agrees with the rulings.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eed3c11e920d16df35f36b13ee0f317620b47921b3952cabca474c609008578d",
+   "note": "\"EN A2 […]\" is Endangered, the same status Wikidata gives. \"currently\" gives no year, and the remark on the \"D\" qualifier states no other category.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "15493ebda4a9c18016c31156d3240e0e36ba64c5b0cd2e216468859694bfb4e0",
+   "note": "The sentence speaks only of the basis for the \"D\" qualifier (2001 field data); it states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "63481265970afa0b2721572079440e3d6cb40c846bf8848b623605f8c49fb086",
+   "note": "\"the classification would […])\" is a hypothetical set of criteria within Endangered; it states no other category and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A grebe that cannot fly",
+   "key_sha256": "ba5c2e9f06b8728662afe7c65533a1aee970d8a36a8b4ee6443d193047e67dd3",
+   "note": "\"It is entirely flightless\" and \"a flightless species […]\" carry the title \"A grebe that cannot fly\"; the lines under it stay within their grounds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "size21",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "182ed77f4af38b971fe4ffeb1711554c6fa9059bf7553a947560b07b070374dc",
+   "note": "Everything under the title is about size or look: the length 28–45 cm, the weight up to 600 g, size against Podiceps cristatus, colour pattern, flanks, iris and bill, and head plumes.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "range2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How high the lake lies, in an 1869 book",
+   "key_sha256": "f30f92696d8145ceff6c76e46991bd8972256519987d3cb7afd496ffccfc908d",
+   "note": "The 1869 Exotic Ornithology says the lake is 'situated … at an elevation of upwards of 12,800 feet above the level of the sea'. The figure is the lake's height and the book's year is right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "d24e8831e4623e1a8164a70eed633c7109cb43b7e8e7606c5f79728a7bc52f19",
+   "note": "Wikidata gives 'litter size: 2', and its source is a work on 'avian clutch size', so for a bird the figure is the number of eggs in a clutch.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata’s figure; its source is a work on clutch size in birds.",
+   "key_sha256": "90776af8ee43bb9e1849ede165e5bd0006dfcfce4159795968dfd18eebc0bfc0",
+   "note": "Wikidata says 'stated in: The worldwide variation in avian clutch size across species and space', which is a work on clutch size in birds.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It may be as many as 4.",
+   "key_sha256": "a2e3a8a01ead8d7e7bd5669f623cc65e7510258c3ef887a34272ddd75a9a9ca0",
+   "note": "The article says 'there are usually […]'. 'May be as many as 4' keeps the hedge.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the line only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10005",
+   "verdict": "doubt",
+   "line": "These grebes breed, and so nest, in the reed belt.",
+   "key_sha256": "ac7cb01d50c1162b12c478d2a87915a7c77b5b46fbb34763cf15fb45a7487d3f",
+   "note": "The grounds say only that the reed belt 'constitutes the breeding habitat'. They never mention nests, so the line's 'and so nest' is the writer's inference. It may be right, but the grounds do not state it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10006",
+   "verdict": "true",
+   "line": "These grebes nest in the reed belt, which is their breeding habitat.",
+   "key_sha256": "5476c4ab1324edf6045550d28ed44bbcad8440a6b58aa4cb2266fed0a7fb685c",
+   "note": "The ground says the reed belt 'constitutes the breeding habitat', and the line says no more than that. 'Nest in' is a plain rewording of breeding there; the line drops the depth detail, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rollandia microptera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "21001",
+   "verdict": "true",
+   "line": "It breeds in the reed belt. The game card gives its nest as a ground nest.",
+   "key_sha256": "d8c5699992c03da39228b25daa5d1af87584cca46d6e7e00fc3d545306c345fd",
+   "note": "'The reed belt ... constitutes the breeding habitat' carries 'It breeds in the reed belt', and the card's 'nest: ground' carries 'a ground nest'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "card:nest"
+   ]
+  }
+ ]
+}

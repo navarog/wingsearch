@@ -1,0 +1,306 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mirafra javanica",
+ "common": "Horsfield's Bushlark",
+ "card": {
+  "id": 297,
+  "common": "Horsfield's Bushlark",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 22,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "There are 90 species of larks in the world, but this is the only one native to Australia.",
+  "power": "Discard 1 [seed]. If you do, lay up to 2 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-3",
+   "leaf": 317,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     317,
+     0
+    ],
+    [
+     317,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 317,
+     "page": "unnumbered page",
+     "text_layer": "MIRAFRA HORSFIELDII, Gould. Horsfield’s Mirafra.",
+     "text": "MIRAFRA HORSFIELDII, Gould. Horsfield’s Mirafra.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Horsfield’s Mirafra”, Mirafra Horsfieldii: the bush lark of New South Wales, as the account says where it tells the bird’s range; the card’s bird in Australia, under the name the book gave it there",
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 317,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     317,
+     3
+    ],
+    [
+     317,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 317,
+     "page": "unnumbered page",
+     "text_layer": "This species, which I have named Horsfeldii in honour of the founder of the genus, is sparingly dispersed over all the plains and open districts of New South Wales, but is more abundant on the inner side of the mountain ranges towards the interior than between the ranges and the sea; I have also a specimen procured during Dr. Leichardt’s overland expedition from Moreton Bay, and one from the neighbourhood of Port Essington: both of these, although possessing characters common to each other, differ from specimens obtained in New South Wales in being larger, redder in colour, and in having a stouter bill — features which will probably hereafter prove them to be distinct, and which exhibit a near alliance to the true Mirafra Javanica.",
+     "text": "This species, which I have named Horsfieldii in honour of the founder of the genus, is sparingly dispersed over all the plains and open districts of New South Wales, but is more abundant on the inner side of the mountain ranges towards the interior than between the ranges and the sea; I have also a specimen procured during Dr. Leichardt’s overland expedition from Moreton Bay, and one from the neighbourhood of Port Essington: both of these, although possessing characters common to each other, differ from specimens obtained in New South Wales in being larger, redder in colour, and in having a stouter bill—features which will probably hereafter prove them to be distinct, and which exhibit a near alliance to the true Mirafra Javanica.",
+     "differences": [
+      {
+       "text_layer": "Horsfeldii",
+       "scan": "Horsfieldii"
+      },
+      {
+       "text_layer": "bill — features",
+       "scan": "bill—features"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 317,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     317,
+     11
+    ],
+    [
+     317,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 317,
+     "page": "unnumbered page",
+     "text_layer": "The bird here figured is from New South Wales, where I found it more abundant on the Liverpool Plains than elsewhere; I also met with solitary individuals in the district of the Upper Hunter.",
+     "text": "The bird here figured is from New South Wales, where I found it more abundant on the Liverpool Plains than elsewhere; I also met with solitary individuals in the district of the Upper Hunter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 317,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     317,
+     13
+    ],
+    [
+     317,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 317,
+     "page": "unnumbered page",
+     "text_layer": "In its habits it is more terrestrial than arboreal, and will frequently allow itself to be almost trodden upon before it will rise, and then it merely flies to a short distance and descends again; it may often be seen perched upon the strong blades of grass and occasionally on the trees; it frequently mounts high in the air after the manner of the Skylark of Europe, singing all the time very melodiously, but with a weaker strain than that favourite bird; it also occasionally utters its pleasing song while perched on the branches of the trees.",
+     "text": "In its habits it is more terrestrial than arboreal, and will frequently allow itself to be almost trodden upon before it will rise, and then it merely flies to a short distance and descends again; it may often be seen perched upon the strong blades of grass and occasionally on the trees; it frequently mounts high in the air after the manner of the Skylark of Europe, singing all the time very melodiously, but with a weaker strain than that favourite bird; it also occasionally utters its pleasing song while perched on the branches of the trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 317,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     317,
+     20
+    ],
+    [
+     317,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 317,
+     "page": "unnumbered page",
+     "text_layer": "General plumage ashy brown, the centre of the feathers dark brown, the latter colour predominating on the head, lower part of the back and tertiaries; wings brown margined with rufous; over the eye a stripe of buff; chin white; under surface pale buff; throat crossed by a series of dark brown spots arranged in a crescentic form; under surface of the wing rufous; bill flesh-brown at the base and dark brown at the tip; feet fleshy brown.",
+     "text": "General plumage ashy brown, the centre of the feathers dark brown, the latter colour predominating on the head, lower part of the back and tertiaries; wings brown margined with rufous; over the eye a stripe of buff; chin white; under surface pale buff; throat crossed by a series of dark brown spots arranged in a crescentic form; under surface of the wing rufous; bill flesh-brown at the base and dark brown at the tip; feet fleshy brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 317,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     317,
+     19
+    ],
+    [
+     317,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 317,
+     "page": "unnumbered page",
+     "text_layer": "The sexes are alike in colour and size.",
+     "text": "The sexes are alike in colour and size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n316/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "habitat1",
+     "voice1",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "name1",
+  "habitat1",
+  "voice1",
+  "size1",
+  "size2"
+ ]
+}

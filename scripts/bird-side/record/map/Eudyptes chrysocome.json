@@ -1,0 +1,13 @@
+{
+ "bird": "Eudyptes chrysocome",
+ "fills": [
+  {
+   "area": "FLK",
+   "kind": "breeds",
+   "words": "Falkland Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}
