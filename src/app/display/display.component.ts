@@ -1,4 +1,6 @@
-import { AfterViewInit, Component, DestroyRef, ElementRef, Injector, OnInit, ViewChild, afterNextRender, inject } from '@angular/core'
+import {
+  AfterViewInit, Component, DestroyRef, ElementRef, Injector, OnInit, ViewChild, afterEveryRender, afterNextRender, inject
+} from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
@@ -6,10 +8,10 @@ import {
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
-import { distinctUntilChanged, filter, map } from 'rxjs/operators'
+import { distinctUntilChanged, filter, map, take } from 'rxjs/operators'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { Overlay } from '@angular/cdk/overlay'
-import { scroll } from '../store/app.actions'
+import { changeLanguage, resetLanguage, scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind, wishesToLeave } from '../bird-card/card-page-dialog'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
@@ -17,6 +19,8 @@ import { WayBackService } from '../way-back.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { Title } from '@angular/platform-browser'
 import { TranslatePipe } from '../translate.pipe'
+import { ListBack, ListPlace, ListPlaceService } from '../list-place'
+import { SearchComponent } from '../search/search.component'
 
 // The <title> of src/index.html. A card page (tools/card-pages) is served with that card's own
 // title instead; once the person moves off the card they landed on, the tab goes back to this.
@@ -26,6 +30,13 @@ export const HOME_TITLE = 'Wingsearch - Wingspan cards search'
 const AUTOMA = /^\[automa\]\s*(.*)$/
 
 interface ListCount { shown: number, found: number }
+
+/**
+ * For how long a list that came back from the daily puzzle is brought to its place once more when
+ * it begins anew, in milliseconds, unless the visitor touches the page first: a language's file
+ * that arrives after the list begins the list anew.
+ */
+export const PLACE_HELD_FOR = 8000
 
 @Component({
   standalone: false,
@@ -45,6 +56,9 @@ export class DisplayComponent implements OnInit, AfterViewInit {
   private overlay = inject(Overlay)
   private injector = inject(Injector)
   private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
+  private places = inject(ListPlaceService)
+  /** The search form the list is drawn in, which shows and hides the filters. A list that is drawn by itself has none. */
+  private form = inject(SearchComponent, { optional: true })
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -128,6 +142,106 @@ export class DisplayComponent implements OnInit, AfterViewInit {
       if ('scrollRestoration' in history)
         history.scrollRestoration = onCard || isRulingsUrl(url) ? 'manual' : 'auto'
     })
+    // The list says where it stands for as long as it is on the page, and stands again where it
+    // stood when it was left for the daily puzzle and a door of the band has led back (ListPlaceService).
+    this.cards$.pipe(takeUntilDestroyed()).subscribe(cards => this.drawn = cards.length)
+    this.destroyRef.onDestroy(this.places.says(() => this.place()))
+    this.back = this.places.again()
+    if (this.back) {
+      // The filters shown or hidden as they were left, before the list is first laid out beside them or across the page.
+      this.form?.filtersOpen.set(this.back.filters)
+      this.inLanguage(this.back.language)
+    }
+  }
+
+  /** Where the list is to stand again: handed over when the list is drawn anew after the daily puzzle, and used once. */
+  private back: ListBack | null = null
+  /** How much of the list is drawn: its cards, and the rulings that stand before them where the list shows its rulings. */
+  private drawn = 0
+
+  /**
+   * Where the list stands: how far down the page, how much of it is drawn (its cards, and its
+   * rulings with them), and whether the filters are shown. Behind a card's page the dialog holds
+   * the list at the window's top and keeps its place as an offset.
+   */
+  private place(): ListPlace {
+    const page = document.documentElement
+    const pinned = page.classList.contains('cdk-global-scrollblock')
+    return {
+      y: Math.max(0, Math.round(pinned ? -parseFloat(page.style.top || '0') || 0 : window.scrollY)),
+      cards: this.drawn,
+      filters: this.form ? this.form.filtersOpen() : true,
+    }
+  }
+
+  /**
+   * The view that came back is in `language`. The page shows another where it was loaded anew on
+   * the puzzle, which is drawn in the visitor's own: the list's language is then asked for, as the
+   * form asks for the language of a view that Back or Forward brings.
+   */
+  private inLanguage(language: string) {
+    this.store.select(({ app }) => app).pipe(take(1)).subscribe(({ language: shown, query }) => {
+      if (shown === language)
+        return
+      this.store.dispatch(language === 'en'
+        ? resetLanguage({ expansion: query.expansion })
+        : changeLanguage({ language, expansion: query.expansion, promoPack: query.promoPack }))
+    })
+  }
+
+  /**
+   * Brings the list back to where it stood: what it had drawn, and then the page to its place, once
+   * the page is that long.
+   *
+   * The page is brought there once each time the list has become as whole as it was left, and at
+   * no other pass: what scrolls the page afterwards is the visitor's, also where no wheel, touch,
+   * pointer or key began it (a screen reader that moves on down the list, a find in the page).
+   * A list that begins anew meanwhile, as it does when a language's file arrives after it, is made
+   * whole and brought there once more, until the visitor touches the page or presses a key, and no
+   * longer than `PLACE_HELD_FOR`.
+   */
+  private standAgain(place: ListPlace) {
+    const touches = ['wheel', 'touchstart', 'pointerdown', 'keydown']
+    // Whether the list is as whole as it was left, and whether the page is still to be brought to its place for it.
+    let whole = false
+    let due = false
+    const letGo = () => {
+      touches.forEach(type => window.removeEventListener(type, letGo, true))
+      window.clearTimeout(timer)
+      list.unsubscribe()
+      placed.destroy()
+    }
+    touches.forEach(type => window.addEventListener(type, letGo, { capture: true, passive: true }))
+    const timer = window.setTimeout(letGo, PLACE_HELD_FOR)
+    // The page goes to its place when the list is drawn whole: not before it is long enough to stand there.
+    const placed = afterEveryRender(() => {
+      if (!due || document.documentElement.scrollHeight - window.innerHeight < place.y)
+        return
+      due = false
+      if (Math.abs(window.scrollY - place.y) > 1)
+        window.scrollTo(0, place.y)
+    }, { injector: this.injector })
+    const list = this.store.select(({ app }) => app).pipe(
+      map(({ displayedCards, displayedCardsHidden }) => ({
+        drawn: displayedCards.length,
+        cards: displayedCards.filter(card => !isRulingCard(card)).length,
+        more: displayedCardsHidden.length,
+      })),
+      distinctUntilChanged((before, now) => before.drawn === now.drawn && before.cards === now.cards && before.more === now.more),
+    ).subscribe(({ drawn, cards, more }) => {
+      const lacks = more ? place.cards - drawn : 0
+      if (lacks <= 0) {
+        due ||= !whole
+        whole = true
+        return
+      }
+      whole = false
+      // Exactly what was drawn. The store takes cards by the row: with a card drawn, what a row of
+      // as many cards as the list had lacks, in one step. While nothing but rulings is drawn, which
+      // stand before the cards and are no cards of a row, it takes a whole page.
+      this.store.dispatch(cards ? scroll({ across: cards + lacks, rowOnly: true }) : scroll())
+    })
+    this.destroyRef.onDestroy(letGo)
   }
 
   ngOnInit(): void {
@@ -277,6 +391,9 @@ export class DisplayComponent implements OnInit, AfterViewInit {
       if (drawn) this.wholeRow()
     })
     drawn = true
+    if (this.back)
+      this.standAgain(this.back)
+    this.back = null
     if (typeof ResizeObserver === 'undefined') return
     const rows = new ResizeObserver(() => this.wholeRow())
     rows.observe(this.grid.nativeElement)

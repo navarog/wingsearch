@@ -3,6 +3,8 @@
 
     python3 -I scripts/bird-side/test_check.py            every fault; exit 1 when one is not found
     python3 -I scripts/bird-side/test_check.py --list     the faults, without running them
+    python3 -I scripts/bird-side/test_check.py --part 2/3            the second of three shares of the faults
+    python3 -I scripts/bird-side/test_check.py --list --part 2/3     that share's faults, without running them
 
 A fault is a change to one or two files of the repository that take-in.py wrote, made in memory (pieces.Repo): no
 file on the disk is changed. Every such change is found by the hash of its file, which is the first thing check.py
@@ -29,7 +31,14 @@ read for the status, and its measure and its faults are tried on the page of eac
 wordings are read from the build when the test runs. For each such page a measure says the other side of its
 faults: the page as the build makes it is named for nothing but its hashes.
 
-`npm run test:data` runs this (test/bird-side.test.mjs). Standard library only. No request.
+A share is for a run that is one of several, side by side: fault number i of the list, counted from 0, is of
+share i mod n + 1. So the shares of one n hold every fault once, each in the list's order, whatever the list
+holds, and a fault that is added to the list changes no line of a share. The measures are not shared: every share
+tries all of them, and tries the test's own measure once, on its first fault that changes one statement. What is
+no share (`--part 0/3`, `--part 4/3`, `--part x`) ends with 2 and plants nothing. Without `--part` the list is whole.
+
+`npm run test:data` runs this (test/bird-side.test.mjs), and the workflow's job bird-pages runs it as the shares
+its matrix names (test/ci-bird-pages-parts.test.mjs holds them to the list). Standard library only. No request.
 """
 import html
 import json
@@ -1229,6 +1238,145 @@ def f_machine_path_in_a_working_list():
     return BIRDS[0], {rel: REPO.text(rel).replace('{', '{"kept at": "%s", ' % path, 1)}, rel
 
 
+# ---- the search for a path of a machine, from one run of the check to the next ----
+# This test runs the check once for each fault, in one process, and a fault changes one or two of the texts that were
+# taken in. The check keeps what its search for a path of a machine found in a text for as long as its process runs,
+# under the SHA-256 of the text's bytes, so that a text is searched once and a text with other bytes again. The six
+# measures below hold that from both sides, over one sequence of runs of the check on one bird, made once: a text that
+# was searched is not searched again, and what was kept is never the answer for other bytes, for another name or for
+# a text that was not read. The searches are counted where they are made: while the sequence runs, a stand-in that
+# counts and passes on takes the place of the check's pattern.
+class CountedSearch:
+    """Stands in for the check's pattern of a machine's path: counts the searches of a run, keeps the first few texts
+    that were searched, and passes each search on to the pattern."""
+
+    def __init__(self, pattern):
+        self.pattern, self.count, self.texts = pattern, 0, []
+
+    def search(self, text):
+        self.count += 1
+        if len(self.texts) < 8:
+            self.texts.append(text)
+        return self.pattern.search(text)
+
+
+class ChangedUnderTheCheck(pieces.Repo):
+    """The repository with one file that is another at its second read than at its first, and from then on: what a
+    file is to the check when it is changed on the disk while the check runs."""
+
+    def __init__(self, rel, first, then):
+        pieces.Repo.__init__(self)
+        self.rel, self.reads = rel, [first.encode('utf-8'), then.encode('utf-8')]
+
+    def bytes(self, rel):
+        if rel != self.rel:
+            return pieces.Repo.bytes(self, rel)
+        return self.reads.pop(0) if len(self.reads) > 1 else self.reads[0]
+
+
+def the_runs_of_the_search():
+    """The sequence of runs, and what each of the six statements asks of it: {'a': whether it is so, …}."""
+    slug, _, rel = f_machine_path_in_a_working_list()
+    readme = pieces.BUILD + '/README.md'
+    others = [r for r in sorted(MANIFEST['files']) if r.startswith(pieces.BUILD + '/tools/') and r.endswith('.json') and r != rel]
+    # The path is put together here, as in the faults above, and written over as many letters of the working list:
+    # the text has as many bytes as before, and a memory that knew a text by its name and its length would not see it.
+    path = '/' + 'home' + '/reader/scans'
+    text = REPO.text(rel)
+    room = re.search(r'[A-Za-z ]{%d,}' % len(path), text)
+    if not others or not REPO.has(readme) or not room:
+        raise CannotPlant('no second working list of the build, no README of the build, or no run of letters in %s to write a path over' % rel)
+    other, planted = others[0], text[:room.start()] + path + text[room.start() + len(path):]
+    # The build's README holds no path. The bytes that hold one, for it and another name in one run, are its text and a line more.
+    with_a_line = REPO.text(readme) + 'Kept at %s.\n' % path
+    d = doc(slug)
+    own = [d['part'] + d['boxes'], REPO.text(facts(slug)), REPO.text(texts(slug))]      # what the check searches of the bird itself, in its order
+    counted = CountedSearch(check.MACHINE)
+
+    def run(changed, repo=None):
+        """One run of the check on the bird: (its findings of a path, how many searches it made, the first texts it searched)."""
+        counted.count, counted.texts = 0, []
+        said = check.problems(repo or REPO.with_(changed), only=[slug])
+        return [w for k, w in said if k == 'path'], counted.count, counted.texts
+
+    def stops(changed):
+        try:
+            run(changed)
+        except UnicodeDecodeError:
+            return True
+        return False
+
+    def names(paths, name):
+        """The one finding of a path names this file, at its beginning."""
+        return len(paths) == 1 and paths[0].startswith(name + ' holds ')
+
+    check.MACHINE = counted
+    try:
+        run({})
+        second, third = run({}), run({})
+        # Before the changed text is run: a run in which the file has the changed bytes when the check first reads it
+        # and is as it is from then on. What that run searched, if it searched, is the text as it is; an answer kept
+        # from it under the sum of the changed bytes would be the answer for a text that was not searched.
+        changed_while_it_ran = run(None, ChangedUnderTheCheck(rel, planted, text))
+        with_the_path = run({rel: planted})
+        as_it_is_again = run({})
+        under_another_name = run({other: planted})
+        readme_alone = run({readme: planted})
+        both = run({readme: with_a_line, other: with_a_line})
+        # Bytes that are no UTF-8: under the working list's name, and in the next run under the README's, which is let
+        # off only after its text was read and searched.
+        not_utf8 = text.encode('utf-8') + b'\xff'
+        unread = [stops({rel: not_utf8}), stops({readme: not_utf8})]
+    finally:
+        check.MACHINE = counted.pattern
+    return {
+        'a': second[1:] == (len(own), own) and third[1:] == (len(own), own),
+        'b': (len(planted.encode('utf-8')) == len(text.encode('utf-8')) and not changed_while_it_ran[0]
+              and with_the_path[1] == second[1] + 1 and with_the_path[2][len(own):] == [planted] and names(with_the_path[0], rel) and path in with_the_path[0][0]),
+        'c': as_it_is_again == ([],) + second[1:],
+        'd': names(under_another_name[0], other),
+        'e': names(both[0], other) and names(under_another_name[0], other) and not readme_alone[0],
+        'f': unread == [True, True],
+    }
+
+
+SEARCH_RUNS = {}
+
+
+def of_the_search(statement):
+    """Whether a statement of the sequence is so. The sequence is run at the first asking, and once."""
+    if not SEARCH_RUNS:
+        try:
+            SEARCH_RUNS.update(the_runs_of_the_search())
+        except CannotPlant:
+            SEARCH_RUNS.update(dict.fromkeys('abcdef', False))
+    return SEARCH_RUNS[statement]
+
+
+def a_text_is_searched_once_a_process():
+    return of_the_search('a')
+
+
+def a_text_changed_at_the_same_length_is_searched():
+    return of_the_search('b')
+
+
+def the_text_as_it_was_is_not_judged_by_the_changed_one():
+    return of_the_search('c')
+
+
+def a_path_is_named_under_the_name_whose_bytes_hold_it():
+    return of_the_search('d')
+
+
+def a_name_that_is_let_off_lets_off_no_other():
+    return of_the_search('e')
+
+
+def a_text_that_cannot_be_read_stops_every_run():
+    return of_the_search('f')
+
+
 def f_file_changed_by_hand():
     rel = sorted(r for r in MANIFEST['files'] if r.startswith(pieces.BUILD + '/page/sections/specs/'))[0]
     return BIRDS[0], {rel: REPO.text(rel).replace('"', '“', 1)}, rel
@@ -1400,6 +1548,22 @@ MEASURES = (
     ('a page whose map no book fills, and whose box “About this map” lists what the bird’s book names and the map does not draw, is named for '
      'nothing but its hashes', a_map_no_book_fills_may_list_what_its_book_names),
     ('the check reads that list by the pattern of the build’s own checker', the_list_is_read_as_the_builds_checker_reads_it),
+)
+# What the check keeps of its search for a path of a machine from one run to the next of one process (the sequence of
+# runs above, made once for the six of them).
+MEASURES += (
+    ('a text that was searched for a path of a machine is not searched again in the same process: after one run of the repository as it is, a second run '
+     'and a third search the bird’s own three texts and no other', a_text_is_searched_once_a_process),
+    ('a text changed to hold a path of a machine, with as many bytes as before, is searched: one search more, and one finding of a path, which names that '
+     'file and holds the path; and so it is after a run in which the file had those bytes when it was first read and was as it is when it was searched',
+     a_text_changed_at_the_same_length_is_searched),
+    ('the repository as it is, run after that, is searched as before the change and is named for no path', the_text_as_it_was_is_not_judged_by_the_changed_one),
+    ('the changed text’s bytes under another text’s name, the first text as it is, are named once: under the other name', a_path_is_named_under_the_name_whose_bytes_hold_it),
+    ('a name that is let off lets off no other: the build’s README and another text with the same bytes, which hold a path, are named once in one run, '
+     'under the other name; and the other text in one run, then the README alone with the same bytes in the next, are named once and then not at all',
+     a_name_that_is_let_off_lets_off_no_other),
+    ('a text that cannot be read as UTF-8 stops the run, and so do the same bytes in the next run, under the name of the build’s README, which is let off',
+     a_text_that_cannot_be_read_stops_every_run),
 )
 
 
@@ -2468,11 +2632,35 @@ MEASURES += (
 )
 
 
+def share(argv):
+    """The share that `--part k/n` names, as (k, n), and None without the option. What is no share is a ValueError
+    with the words that were given: anything but two whole numbers with 1 <= k <= n, the option twice, or the
+    option written another way (`--part=2/3`), which would otherwise be read as no option and plant the whole list."""
+    given = [a for a in argv if a.startswith('--part')]
+    if not given:
+        return None
+    value = argv[argv.index('--part') + 1] if given == ['--part'] and argv.index('--part') + 1 < len(argv) else None
+    numbers = re.fullmatch(r'([1-9][0-9]*)/([1-9][0-9]*)', value or '')
+    if not numbers or int(numbers.group(1)) > int(numbers.group(2)):
+        raise ValueError(' '.join(given + [value or '']).strip())
+    return int(numbers.group(1)), int(numbers.group(2))
+
+
 def main(argv):
+    try:
+        part = share(argv)
+    except ValueError as e:
+        print('test_check: --part takes k/n, two whole numbers with 1 <= k <= n (--part 2/3 is the second of three shares), and was given “%s”' % e)
+        return 2
+    # A share's faults: every n-th fault of the list from the k-th, in the list's order. Without a share, the list.
+    faults = FAULTS if part is None else tuple(fault for i, fault in enumerate(FAULTS) if i % part[1] == part[0] - 1)
     if '--list' in argv:
-        for words, kinds, _ in FAULTS:
+        for words, kinds, _ in faults:
             print('%s  [%s]' % (words, ', '.join(kinds)))
         return 0
+    if part:
+        print('test_check: share %d of %d: %d of the list’s %d faults (fault number i of the list, counted from 0, is of share i mod %d + 1), '
+              'and every measure' % (part[0], part[1], len(faults), len(FAULTS), part[1]))
     off = [words for words, right in MEASURES if not (right() if callable(right) else right)]
     if off:
         print('test_check: a measure of the check is not what it should be:')
@@ -2490,7 +2678,7 @@ def main(argv):
             print('  [%s] %s' % (kind, words))
         return 1
     missed, placed, measured = 0, 0, None
-    for words, kinds, plant in FAULTS:
+    for words, kinds, plant in faults:
         try:
             slug, changed, where = (plant() + (None,))[:3]
         except CannotPlant as e:
@@ -2513,7 +2701,7 @@ def main(argv):
         if measured is None and where and where.strip(' :') in {r['fact'] for r in rows(facts(slug))[1]}:
             other = next(r['fact'] for r in rows(facts(slug))[1] if r['fact'] != where.strip(' :') and where.strip(' :') not in r['fact'])
             measured = (words, where.strip(' :'), other, not named(said, kinds, ' %s ' % other) and not named(said, kinds, ' %s:' % other))
-    print('test_check: %d faults planted, %d found%s' % (len(FAULTS), len(FAULTS) - missed, '' if not missed else ', %d NOT FOUND' % missed))
+    print('test_check: %d faults planted, %d found%s' % (len(faults), len(faults) - missed, '' if not missed else ', %d NOT FOUND' % missed))
     print('test_check: %d of them are known by their place too (a statement, a text or a file), the others by their kind on their bird' % placed)
     if not measured:
         print('test_check: THE MEASURE WAS NOT TRIED: no fault changes one statement')

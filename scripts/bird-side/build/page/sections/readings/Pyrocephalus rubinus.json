@@ -1,0 +1,1131 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A grown male scarlet flycatcher has an intense poppy red on his forehead and over the top of his head, as far down as the eye.",
+   "key_sha256": "9f333d57112f9dfdd4be65a27c731ff91e0940eca30ce62e4509ae9d00639eac",
+   "note": "Grounds: \"Adult males have […].\" The line restates this in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "His lower face, his throat and his underparts are poppy red as well, only a touch lighter than the crown and sometimes tinged with orange.",
+   "key_sha256": "928973ea2d95df17525ee63a90a225a7302e7e73dfb0e8db8ad28fada61de4ae",
+   "note": "Grounds: \"a slightly lighter […].\" The hedge \"sometimes\" is kept, and \"a touch lighter\" matches \"slightly lighter\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The name of its genus, Pyrocephalus, is made of two Ancient Greek parts: one means “flame-coloured” or “red”, the other “-headed”.",
+   "key_sha256": "574e24e229c55f1015ae6fc8fe35a219aa1c04b6e8f95151990aa8fa9965e8c4",
+   "note": "Grounds: \"combines the Ancient […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Rubinus, the second word of its scientific name, comes from Medieval Latin and means “ruby-coloured”.",
+   "key_sha256": "b70fb5739c5faf0cb04171d515ed15f894a85999dbbd3a9dd2ca42dfc963eb3d",
+   "note": "Grounds: \"The specific epithet […] the second word of Pyrocephalus rubinus.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "This page tells of the bird that Wikipedia’s article calls the scarlet flycatcher; the article’s other name for it is austral vermilion flycatcher. Early in 2025 the Clements taxonomy, among others, still counted it as a subspecies inside one wide species, the vermilion flycatcher, whereas the IOC adopted a split in January 2017.",
+   "key_sha256": "9d0376f296fb164b24fe3f9a09739d812c043ef1bdaec9b9b899070497034312",
+   "note": "Grounds: \"As of early […] Clements taxonomy ... continue this classification\" (the nominate subspecies […]), and \"The IOC adopted […].\" The other name is given as \"austral vermilion flycatcher\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "For a long time it was held to be a subspecies, the “nominate” one, inside a vermilion flycatcher taken in the wide sense.",
+   "key_sha256": "fbbe944e6a04a7f3260c5a173b0f28d465e22a7e3240736b93c4c8b17b2c1c57",
+   "note": "Grounds: \"It was long […].\" \"In the wide sense\" renders \"sensu lato\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A 1903 book, writing of a form it calls mexicanus, speaks of a very showy little bird.",
+   "key_sha256": "3fb3212c9c4b9e8152317b400ca59befbed494f6107dcfa1588b58436c94e72c",
+   "note": "Grounds: Coues, Key to North American Birds, 1903, of the form mexicanus: \"a very showy little bird\". The kind of source and the year are right.",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The grown male of the book has a full, globe-like crest, and all his under parts are scarlet or vermilion.",
+   "key_sha256": "e8d16c77da44c84825e12dad7f86e10d30ca92f2a85dc265cfaaded26c46903f",
+   "note": "Grounds: \"Adult ♂: ... full globular crest, and all under parts scarlet or vermilion\" (Coues 1903).",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "12001",
+   "verdict": "true",
+   "line": "How long: about 14 cm",
+   "key_sha256": "3d8b0ca4a56008a8760a20e4c8115060f134a3cbac165984fcf7c92ce34b5642",
+   "note": "Grounds: \"is about 14 […]\". The hedge \"about\", the number and the unit are kept, and the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "12001",
+   "verdict": "true",
+   "line": "How heavy: 12–15 g",
+   "key_sha256": "d075bdf94d6a53023561ab6dde3c48a33c421987d28700dc572e2765f9220abd",
+   "note": "Grounds: \"weighs 12 to […]\". The span and the unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lookm",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The grown male scarlet flycatcher has a mask of dark greyish brown on his face. His nape, his upper side and his tail are blackish, and so are his wings, apart from paler edges on some feathers.",
+   "key_sha256": "fca42709cc0f3f7762ac4cc2813de482725dee45d38939a8fe209c050ac3fae4",
+   "note": "The grounds say the lores and ear […]\". They say the nape, upperparts and […] the wings are \"blackish […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lookf",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A grown female is greyish brown on head, back and rump, with a faint whitish stripe over the eye; her tail is a duskier greyish brown.",
+   "key_sha256": "6887b7c01e85b5f9c32f2d23c6e20f8910bbf22fcfe493a910ebb611e9e1954f",
+   "note": "The grounds say the head is \"grayish brown\" with \"an indistinct whitish supercilium\", the back and rump […]\", and the tail is \"a duskier grayish brown\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lookfb",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Underneath she is dull white, streaked all over with greyish brown; sometimes her belly has a pale yellow tinge.",
+   "key_sha256": "05bb6c4602a3c15c2e894afa015f5e15b1ef8ab0b0c05f5f5f4739dc4b660142",
+   "note": "The grounds say the underparts are \"dull […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "By Wikipedia’s article on the scarlet flycatcher, most of its food is insects. It flies out from a perch and catches them in the air, a way of hunting known as hawking; it takes some from the ground as well.",
+   "key_sha256": "8287e4663b8e030de18288d660d7508dc85ed1495d57af57e978d23518cd8421",
+   "note": "The grounds say \"feeds mostly on […]\". The line keeps \"mostly\" and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Wikipedia’s article adds that what the scarlet flycatcher eats, and how it looks for food, is not known in detail.",
+   "key_sha256": "718e92110bec00dfcc4a8627d8f7ef6c587c0fc762513fa5c5ab3f7a9867d5dd",
+   "note": "The grounds say \"diet and foraging […]\", which the line restates.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nestwp",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "How the scarlet flycatcher breeds is unknown, Wikipedia’s article says.",
+   "key_sha256": "4469a544ba0e2195de386d2ca0cf3537be31f5d9e8d7d02ba4f0f0f00fb42db4",
+   "note": "The grounds say \"Nothing is known […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nest",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A 1903 book, on its form mexicanus: the nest is in a tree or bush, at very different heights, set in a level fork; it is flat, frail and flimsy.",
+   "key_sha256": "6c8ef917ef8680ce7b8c60d457ea3678d3275b9f5a47290c7cec8353fb43586a",
+   "note": "The grounds are Coues, 1903, on the form mexicanus: \"in trees or bushes at very variable height, set in a horizontal fork, flat, frail, flimsy\". The book's year, its form and its words all match the line.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nestb",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "By the book this form breeds from late April to early July, and may raise two broods.",
+   "key_sha256": "87aca1a8dcf09d0f8e8c101464ac48817c59f127d1609a327dee2e3e703fe19f",
+   "note": "The grounds say \"Breeds from late April to early July, and may raise two broods\", for the form mexicanus. The line keeps the hedge \"may\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "eggs",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The eggs of the book’s form are pale buff or creamy, with bold spots and blotches of dark brown and neutral tints, which tend to gather at the large end or to form a wreath round it.",
+   "key_sha256": "a7993bd6c588ab5ce9654a52401e8f8a594d308b77d3bf02ec67bfc50d39373e",
+   "note": "The grounds say \"pale buff or creamy, boldly spotted and blotched with various dark brown and neutral tints, the markings tending to aggregate at or wreathe around the large end\". The line matches and only leaves things out.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "mov1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the scarlet flycatcher highly migratory.",
+   "key_sha256": "3e8b51b2806c116aaa1623d351652ac308606c43a7ab027382d3d43dd0b0a4f1",
+   "note": "The grounds say \"The scarlet flycatcher […]\", word for word as the line has it.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "mov1b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "In one stretch of land it stays the whole year: from eastern Bolivia and the far north of Argentina eastward, across Paraguay and the south of Brazil.",
+   "key_sha256": "05cc931a6b796e3d5bbbffde3dcd037727be8736fcdf030fb4356bd0d04cf57c",
+   "note": "The line matches \"a year-round […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "mov2",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Farther south it is a breeding bird as well: across Uruguay, and in Argentina down to about the province of Río Negro.",
+   "key_sha256": "c6da61c98f83ac174d93ed20e1252301a59685a553a911adcdcdacf0c45b3f5a",
+   "note": "\"Also breeds further […]\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "mov2b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "When the southern winter comes, it leaves that breeding land in the south.",
+   "key_sha256": "0e3b941c1f1cfc5efed31d3371b7bc658f980a0982b8226bba31e3fba3170323",
+   "note": "This restates \"In the austral […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "mov3",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "It migrates north from there, and from inside the year-round range as well: into most of Brazil’s Amazon country and into Amazonian Peru, Colombia and Ecuador.",
+   "key_sha256": "09fcde5bcfe389416092852a9c87abcae0d52c52f88f710818e3b2fbfb1b51b2",
+   "note": "\"From there and […]\". The line keeps \"most\" and \"Amazonian\".",
+   "rests_on": [
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "By Wikipedia’s article the scarlet flycatcher has an extremely high song, whose ending may slide upward, and a call that is extremely high as well.",
+   "key_sha256": "dfa79498837d85e332eccca6581e9e9298ce1a618f8de1e5ddb2a42df8d60eec",
+   "note": "This matches \"extr. high tic […] the call \"extr. high psi\". The hedge \"may\" is kept and the source is rightly named as Wikipedia's article.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Arizona and Mexico are filled whole; of Arizona the 1903 book says only that the bird is common there “on the Gila”. For “Lower California” the map fills Baja California and Baja California Sur. South America’s eight lands are filled whole for a sentence of Wikipedia’s. “About this map” lists what the book names and the map leaves out.",
+   "key_sha256": "78f86fcc77ca72fe97db4234b5e95ad9debf4c629e7cc63d8c9d23468ef72542",
+   "note": "The legend fills Arizona (\"common in Arizona on the Gila\"), Mexico, Baja California and Baja California Sur (\"Lower California\"), and the eight South American lands named in \"It is found […], …, and Uruguay\". These are whole fills per the 6 Dec rulings (T4, T5, T11); Ecuador holds its main part and the Galapagos (T12). The Arizona words are the book's only naming of Arizona. The not-drawn words are listed under \"Named in the book, not drawn\"; the grounds do not show the section title \"About this map\", which I took as given.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Over the year, the article finds the scarlet flycatcher from south-eastern Colombia eastward across central Brazil, and from there southward through the east of Ecuador, of Peru and of Bolivia and through southern Brazil, into Paraguay, Uruguay and northern Argentina.",
+   "key_sha256": "876937e362d376e25163a61f3c7ee187db3d47c6666b46cc048ee581c0a6bfbb",
+   "note": "This follows \"found over the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "It lives in open and half-open country, for example farmland, pastures dotted with trees, open woodland and the edges of thicker woods.",
+   "key_sha256": "92beec5441b95a6f29c6913f1c83188410a9f0e34e0893b5433a8e55539735f3",
+   "note": "This matches \"semi-open to […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "rngbook",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A 1903 book places the form it calls mexicanus in the valleys of the Rio Grande and the Colorado, north to the borders of Utah, and south in Lower California and Mexico as far as Guatemala; in Arizona, on the Gila, it calls the bird common.",
+   "key_sha256": "b7022221040cd621ed1cfbe597aa9792cae6748222c8da68d4b5a5fd331dfb60",
+   "note": "This matches Coues 1903, p. 533, of P. rubineus mexicanus: \"Valleys of the Rio Grande and Colorado, and N. to the borders of Utah, S. in Lower California and Mexico to Guatemala; common in Arizona on the Gila\".",
+   "rests_on": [
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "rngbookb",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Of the same form the book says: some winter “over our border”, but most come in there in March and leave in October.",
+   "key_sha256": "8f86f363c8f74804bb5094481dc6c541ba0a5c6b2e40bb54683b002a090251e2",
+   "note": "This matches \"Some individuals winter over our border, but most enter there in March and depart in October\". The hedges \"some\" and \"most\" are kept.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "There is no assessment by the IUCN of the scarlet flycatcher apart from the vermilion flycatcher, because the IUCN goes by the HBW taxonomy.",
+   "key_sha256": "80416ff3b782b1e28610010c7c16db202443ada0deabd6d8f55f5f533d694d4e",
+   "note": "The line matches 'The IUCN follows […].'",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "HBW is the handbook of BirdLife International. Early in 2025 it still kept the scarlet flycatcher inside the vermilion flycatcher, as did the Clements taxonomy and the American Ornithological Society’s two classification committees.",
+   "key_sha256": "aa435aeeac7dc1f75ab93d4a6b003ff59614393d25765e052891cc5d3516ac63",
+   "note": "'BirdLife International's Handbook […])' carries 'the handbook of BirdLife International'. 'As of early […] ... HBW continue this classification' carries the rest.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Nearly all that is on record of how the widespread vermilion flycatcher, in the wide sense, breeds comes from Arizona.",
+   "key_sha256": "22f67e11522be755a5135bc3bddc768f8f64e662af8fd079dcec3a54960650b4",
+   "note": "The line matches 'Almost all of […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The scarlet flycatcher had its picture before it had a scientific name: a hand-coloured plate showed it, and neither Buffon’s description of 1779 nor the caption of the plate gave it one.",
+   "key_sha256": "b3fb1a6b26bd3309ca8c14295dec9307807ac871fe320a6358e7460db38277ab",
+   "note": "'Neither the plate […] ... Boddaert coined the binomial ... in his catalogue […].' The name came in a catalogue of the plates, so the picture came before it.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The name came in 1783: Pieter Boddaert, a Dutch naturalist, made a catalogue of those plates and coined Muscicapa rubinus in it.",
+   "key_sha256": "e06a2d9a6914fc084abdc08fec88a380d13526488d98a638fb48c2973369ec9b",
+   "note": "The line matches 'in 1783 the […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A 1903 book lists what the nest of its form mexicanus is made of: twigs, plant fibres and down, and also cobwebs, feathers, fur, hair and more.",
+   "key_sha256": "a2232c8a43823c8db3c2f372f4f3e21079d39691f3728df165a7414cdaa557ac",
+   "note": "Coues 1903, of the form mexicanus: 'of twigs, plant fibres and down, cobwebs, feathers, fur, hair, etc.' The line's 'and more' renders 'etc.'",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A molecular study of the birds’ family tree, published in 2016, suggested treating the scarlet flycatcher as a full species. The IOC took up that split in January 2017.",
+   "key_sha256": "d9294f2e902ca59ef574eddc5bd69279ffd9691373aa0994df2894834758e280",
+   "note": "The grounds say 'a molecular phylogenetic […]' and 'The IOC adopted […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s4",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "With the split, the IOC gave the vermilion flycatcher, now a smaller group, the scientific name Pyrocephalus obscurus.",
+   "key_sha256": "db12f2a549c6528380f96ff6c46a9cb315a9fb4bcc83b728371bd33bff2e154b",
+   "note": "The line matches 'the IOC assigned […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "John Gould, an English ornithologist and artist of birds, introduced its genus, Pyrocephalus, in 1839.",
+   "key_sha256": "ddf3a59c23113efe25017572834a6a61a92358a5a5d056b3c3e8132ffecc15fd",
+   "note": "The line matches 'the genus Pyrocephalus […].'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A 1903 book names its form P. rubineus mexicanus, in English the Vermilion Flycatcher, and explains the Latin rubineus as ruby-red.",
+   "key_sha256": "63b1701d9013497e6a60e52387da5450e1a5d2cf14afee8a9431400cb4f9c9d9",
+   "note": "Coues 1903 p. 533: 'P. rubi'neus mexica'nus. (Lat. rubineus, ruby-red.) Vermilion Flycatcher.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "nowingspan",
+   "kind": "none",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Scarlet flycatcher”, the revision of 14 July 2026: no sentence gives one. Wikidata, item Q572657, as it stood on 14 November 2026: no wingspan. The passages of Coues, 1903, vol. 1, p. 533, that this page holds: a length alone, without a unit.",
+   "key_sha256": "6154ff84111b36b1cbb0bdf7087f69d3c8bc9cfaad5156a7dca437b999bf1fe6",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan, and Wikidata has no P2050. The book passage gives only “Length about 6.00”, with no unit, which matches “a length alone, without a unit”."
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word.",
+   "key_sha256": "aff3c3ff7dec6f4e115c5f20ca910c6cbd5cb43fffe7c9441675c445faa74297",
+   "note": "Wikipedia's word is “insects” (“It feeds mostly […]…”), and the scarab-beetle picture is recorded as a stand-in for that word.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The book names “Valleys of the Rio Grande and Colorado”, and the map does not draw it: the valleys of two rivers, and a river is not filled; “Colorado” is the river here, not the state.",
+   "key_sha256": "fe4de119a968dc62c868b22faad5e5fa0626aede79a3f32816345d864826257a",
+   "note": "“Valleys of the Rio Grande and Colorado” names the valleys of two rivers, so “Colorado” reads as the river. A river is not filled, and the map lists these words as named in the book and not drawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The book names “N. to the borders of Utah”, and the map does not draw it: a limit (“N. to”): the book says how far north the form goes.",
+   "key_sha256": "b03a5d91126defb0cd5bca2c9ef7af187b39a1537b609c7556338fa24db92b38",
+   "note": "“N. to the borders of Utah” is a northern limit, not a place where the bird is said to be. The map leaves it undrawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The book names “to Guatemala”, and the map does not draw it: a limit (“to”): the southern end of the stretch the book gives.",
+   "key_sha256": "0f42621c4fc7e6718cf0dd8ea2b06c8873dd7debc070af2a11f237cc186fbfb0",
+   "note": "“S. in Lower California and Mexico to Guatemala” makes Guatemala the southern end of the stretch, a limit. It is listed as not drawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Arizona, Mexico and Lower California are filled from a 1903 book on its form mexicanus; South America’s eight lands for one sentence of Wikipedia’s on the scarlet flycatcher, each whole, though the first line below names only parts of most. Utah and Guatemala, ends of the book’s stretch (the book’s line below), stay unfilled.",
+   "key_sha256": "baaa183d4cc3bc7e0e94deb96ce77c970cd9dd9adfb825a64458964b9dee860a",
+   "note": "The line matches the map as described: Baja California, Baja California Sur, Mexico and Arizona come from the 1903 book on mexicanus; the eight lands come from the lead sentence, filled whole per T5 (Ecuador with the Galapagos, T12); the distribution sentence names parts of six of the eight; Utah and Guatemala stay unfilled. Whether the book's lands should be filled at all is judged in the map items, not here (T1).",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "doubt",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54d01e9ce08e7b94c0c9441c355d7697d00f615718f72339a5ac9cf36232abab",
+   "note": "The book does say the form is found “in Lower California”, and that name covers the whole peninsula, both Baja states. But T7 says “A far land named only by an old book is not filled”, and Lower California is named only by the book, far from the article's South American range. T9 does not forbid the fill, since the article never says the birds of this land are counted apart, so the matter stays open.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "doubt",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "64b28f544f6be990ba3a5e2c0e1a4e290d2b2af2946bf7630560fc6358ec9fe7",
+   "note": "Same as map-1: “Lower California” covers Baja California Sur and the book places the form there. Yet under T7 a far land named only by an old book is not filled, and this land is named only by the book, far from the article's range; T9 does not settle it.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e60a67a3968d01ced338f24e63c8a1725c8e68300da87b80c8f855171f83bf54",
+   "note": "The book places the form “S. in … Mexico”, so it says the bird is found there. But Mexico is named only by the 1903 book, far from the South American range the article gives, so T7 (“not filled”) seems to touch it; the article never says Mexico's birds are counted apart (T9).",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "doubt",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in Arizona on the Gila”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ae51edcb1d15a6b969df21df804dfb1f733c4b2b185fbd90881bcd7ed43db25",
+   "note": "“common in Arizona on the Gila” says the bird is found in Arizona; that only a part is meant is no fault under the rule. But Arizona is a far land named only by the old book, so T7 seems to forbid the fill; the article names Arizona only for breeding data of the vermilion […], not as a land of this bird.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e97505ff4f614ef3d7074d713f9ae4eb601a34cc3e0f52917d263acd676f1252",
+   "note": "\"It is found in ... Colombia ...\" names Colombia as a place of the bird, with no hedge. Under T4 and T5 the named land is filled whole under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fd321f9017e1b9b937552f693b585cf3ca7895d9265c868768dba2753c4d5046",
+   "note": "\"It is found in ... Ecuador ...\" names Ecuador as a place of the bird, with no hedge. The whole land is filled under Lives, as T4 and T5 say.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9dc7367035221c0f7bf9839a18b1e4755dd29ea6f0e65d73e1a34613c2fa2f94",
+   "note": "\"It is found in ... Peru ...\" names Peru as a place of the bird, with no hedge. The whole land is filled under Lives, as T4 and T5 say.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d4be4d799c63c5a6fed94269e8c3d4f11a52c80e2d05a9fc1a48f4bdf924bbe7",
+   "note": "\"It is found in ... Brazil ...\" names the whole land and no part of it, so the whole land is filled under T5 and T10. No hedge is given.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "49488eb8aed3c6d17cafc892bd83ea169878ba3d9e261677ba618488464a358c",
+   "note": "\"It is found in ... Bolivia ...\" names Bolivia as a place of the bird, with no hedge. The whole land is filled under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c2ef218995587f64a833ee545f57985e8503e6bde2a5cb5bcfe323aa150bfe5d",
+   "note": "\"It is found in ... Paraguay ...\" names Paraguay as a place of the bird, with no hedge. The whole land is filled under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c6d8d4ca45e27d7f94c2bab1477fd73ac906133150f02794a430593719d3df84",
+   "note": "\"It is found in ... Uruguay ...\" names Uruguay as a place of the bird, with no hedge. The whole land is filled under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0ea6e3bcf327e4e218f615632c8eab09bc673c1a039c5348802ea19b7f0d68a7",
+   "note": "\"It is found […] ...\" names Argentina as a place of the bird, with no hedge. The whole land is filled under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "The flame-coloured head",
+   "key_sha256": "790d334f0e0728548312feae090ad4af530f1620744185b36d898d588ff2e6eb",
+   "note": "The generic name \"combines ... purrhos meaning 'flame […]\". The title claims no more than the name and the male's crown, which the part speaks of.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "habits1",
+    "H:s",
+    "male"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "4cc4cd30d95fea53ed4e67f3ebc52ea470727dece43c6ccadd51ca7c5382ad99",
+   "note": "The row name stands over \"12–15 g\", which matches \"weighs 12 to […]\" in the article.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a3f621053f40de77b8fe6d6b154d6868b1a341e723df674ac76ee73967e54e8c",
+   "note": "The part gives the length (\"about 14 cm\"), the weight (\"12 to 15 g\") and the plumage of males and females. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a2b2b50b4f3d98dcbd90d2c9ba101580af640aa297ab5d08ec567ab687c276c5",
+   "note": "The 1903 book says \"Eggs 3, sometimes only 2\", a count of eggs laid. \"Eggs in a clutch\" names that figure without adding anything.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "A 1903 book’s words, of its form mexicanus.",
+   "key_sha256": "a4f52b6ca4716dd96ed68a40d08ab8cefbc73a08e67e8488451681aeaa909055",
+   "note": "The ground is Coues, Key to North American Birds, 1903, p. 533, \"of the form mexicanus\". The line names a 1903 book and that form, as the ground shows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\". The words before it say only that this is the card's nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Travel and voice",
+   "key_sha256": "b7acfb2e2065d5813ae2f2f4cc7c9e2b5b4162350817e7f0a025828aabc6ea7e",
+   "note": "The part covers migration (\"highly migratory\", the year-round, breeding and austral-winter ranges) and the song and call. \"Travel and voice\" fits both and adds nothing.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3",
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s5",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "12001",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "2661bdaa13c23bd4e681650b688c2be23b5038993593c522597ea05d9838f8b4",
+   "note": "The part gives Wikipedia's range (\"It is found […]...\"), the habitat, the 1903 book's range for mexicanus and its note on wintering and arrival. \"Where it lives\" is a plain title for these and claims nothing more.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habits1",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "15012",
+   "verdict": "true",
+   "line": "This page tells of the bird that Wikipedia’s article calls the scarlet flycatcher; the article’s other name for it is austral vermilion flycatcher. Early in 2025 the Clements taxonomy, among others, still counted it as a subspecies inside one wide species, the vermilion flycatcher, whereas the IOC has counted more than one species there since January 2017.",
+   "key_sha256": "5ff7c4dc2c728ed57bcf39de0833403e5d2e0f9cd263b6dd3a149d8e109a637b",
+   "note": "The grounds say it 'was long […]'. They say that 'as of early 2025' Clements and others 'continue this classification', and that 'The IOC adopted […].' The line says no more than these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "15012",
+   "verdict": "true",
+   "line": "South America’s eight lands are filled whole for a sentence of Wikipedia’s. Nothing is filled for the 1903 book: Arizona, Mexico and Lower California, which it names for its form mexicanus, lie far to the north of those eight lands, and the page does not fill a far land for an old book’s words alone. “About this map” lists what the book names and the map leaves out.",
+   "key_sha256": "b7112c744a4c49dad58274195a88aee21438994fb7b7d362906d301449166c98",
+   "note": "'It is found […]' names only the lands, so they are filled whole (T5). Leaving the book's Arizona, Mexico and Lower California unfilled follows T7 ('A far land named only by an old book is not filled'). The map's text does list these as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "15012",
+   "verdict": "true",
+   "line": "The book names “Lower California”, and the map does not draw it: a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone.",
+   "key_sha256": "450bb21bba94e5afe38259689932002bda144b29a902794515a5493ad5c88dc0",
+   "note": "The book says 'S. in Lower California and Mexico' of the form mexicanus. Leaving that place undrawn as a far land named only by an old book follows T7.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "15012",
+   "verdict": "true",
+   "line": "The book names “Mexico”, and the map does not draw it: a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone.",
+   "key_sha256": "e4dba5f1d43a21adf312facbd4da24246f903bf606bf16e6e2ae7b57e6d25353",
+   "note": "The book names 'Mexico' ('S. in Lower California and Mexico to Guatemala') for the form mexicanus. Not filling it follows T7.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "15012",
+   "verdict": "true",
+   "line": "The book names “common in Arizona on the Gila”, and the map does not draw it: a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone.",
+   "key_sha256": "742d5240fae4a1168a13d5f1c28df4ffabd7adfbab64f45cc5a1537ec60e7aeb",
+   "note": "The book says 'common in Arizona on the Gila' of the form mexicanus. T7 leaves a far land named only by an old book unfilled, and T2 does not apply because the land is not filled at all.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "15012",
+   "verdict": "true",
+   "line": "South America’s eight lands are filled for one sentence of Wikipedia’s on the scarlet flycatcher, each whole, though the first line below names only parts of most. Arizona, Mexico and Lower California, which a 1903 book names for its form mexicanus, are not filled: they lie far from the lands the article gives this page’s bird, and the page does not fill a far land for an old book’s words alone. Utah and Guatemala, ends of the book’s stretch, stay unfilled too.",
+   "key_sha256": "f13a3e2891f38de9ff7070a8b5341e94fbe42f59f6022a7e67a651dfb5e2b00d",
+   "note": "The eight lands are filled whole for the sentence that names only the lands (T5). The year-round sentence names parts of six of the eight (south-eastern Colombia, eastern Ecuador, Peru and Bolivia, central and southern Brazil, northern Argentina), so 'parts of most' holds. The book's lands are unfilled per T7, and 'N. to the borders of Utah' and 'to Guatemala' are only limits, so they are not drawn.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "15012",
+   "verdict": "true",
+   "line": "The flame-coloured head",
+   "key_sha256": "2901750a3193a55d3de4a96c3884d9f0bd6f99eee17a14b518516c003715dd6a",
+   "note": "Under the title: 'Adult males have […]', and the genus name combines Greek for 'flame-colored' or 'red' with '-headed'. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s7",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3",
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "habits1",
+    "H:s",
+    "male"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "15012",
+   "verdict": "doubt",
+   "line": "Where it lives",
+   "key_sha256": "ce10f6984c9c8564e23d6ccacc09d8f516c5e9aa65d34e435d4926d7945a61e1",
+   "note": "The title stands over the article's lands for the scarlet flycatcher. It also stands over the book's bare place-words ('Valleys of the Rio Grande and Colorado', 'Lower California', 'Mexico'), which the book gives 'of the form mexicanus'. The grounds do not show that form to be this page's bird, so 'Where it lives' can be read to claim those places for it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habits1",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pyrocephalus rubinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "15013",
+   "verdict": "true",
+   "line": "Range and habitat",
+   "key_sha256": "eb8855f8f68f4b7a90a76ed599c5cd84c8fe6074f169e2bdec054848c3c7f437",
+   "note": "The title fits what stands under it: range lines from Wikipedia ('It is found […] from the 1903 book, plus a habitat line from 'It inhabits semi […]…'. It claims nothing beyond range and habitat.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "habits1",
+    "H:s",
+    "range1"
+   ]
+  }
+ ]
+}

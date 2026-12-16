@@ -1,0 +1,93 @@
+{
+ "bird": "Pyrocephalus rubinus",
+ "fills": [
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Valleys of the Rio Grande and Colorado",
+   "why": "the valleys of two rivers, and a river is not filled; “Colorado” is the river here, not the state",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to the borders of Utah",
+   "why": "a limit (“N. to”): the book says how far north the form goes",
+   "fact": "nd2"
+  },
+  {
+   "words": "to Guatemala",
+   "why": "a limit (“to”): the southern end of the stretch the book gives",
+   "fact": "nd3"
+  },
+  {
+   "words": "Lower California",
+   "why": "a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone",
+   "fact": "map1"
+  },
+  {
+   "words": "Mexico",
+   "why": "a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone",
+   "fact": "map2"
+  },
+  {
+   "words": "common in Arizona on the Gila",
+   "why": "a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone",
+   "fact": "map3"
+  }
+ ]
+}

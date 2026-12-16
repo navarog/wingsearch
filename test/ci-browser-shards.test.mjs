@@ -393,8 +393,8 @@ test('the check on the shards finds what it is there for', () => {
   // The tests in the build job as well, the whole suite there; and in no job.
   one(/^( {6})(- name: Test card pages)$/m, '$1- name: Browser smoke tests\n$1  run: npm run test:e2e\n\n$1$2', /it is build and browser-tests/)
   one(tests, '', /here it is none/)
-  one(/^( {6}fail-fast: )false$/m, '$1true', /fail-fast: false/)
-  one(/^ {6}fail-fast: false\n/m, '', /fail-fast: false/)
+  one(/^( {2}browser-tests:\n(?:.*\n)*? {6}fail-fast: )false$/m, '$1true', /fail-fast: false/)
+  one(/^( {2}browser-tests:\n(?:.*\n)*?) {6}fail-fast: false\n/m, '$1', /fail-fast: false/)
 
   // The build: not the build job's, not checked, not whole, not where the tests look for it, not
   // there in time.

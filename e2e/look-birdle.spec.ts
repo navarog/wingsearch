@@ -179,7 +179,7 @@ for (const [width, height, phone] of SIZES) {
   })
 }
 
-test('"Cards" leads from the puzzle to the list at the site\'s own address, Back brings the game back as it was left, and the puzzle\'s page has no way to the list of its own', async (
+test('"Cards" leads from the puzzle to the list as it was left for the puzzle, Back brings the game back as it was left, and the puzzle\'s page has no way to the list of its own', async (
   { page },
 ) => {
   // From a list that was searched, by Birdle's door.
@@ -207,11 +207,12 @@ test('"Cards" leads from the puzzle to the list at the site\'s own address, Back
   await page.evaluate(() => scrollTo(0, 300))
   await cardsDoor(page).click()
 
-  // The list at the site's own address, which carries nothing of the search it was left with, at its top.
-  await expect(tiles(page)).toHaveCount(firstPage(page))
+  // The list as it was left for the puzzle (since December 2026; until then the plain list): at
+  // the list's own address, which says the search again, with the cards it showed, at its top.
+  await expect(searchBox(page)).toHaveValue('heron')
   await expectPath(page, '')
-  expect(new URL(page.url()).search, 'what the address says of a search').toBe('')
-  await expect(searchBox(page)).toHaveValue('')
+  expect(new URL(page.url()).search, 'what the address says of a search').toBe('?find=heron')
+  await expect(tiles(page).locator('.title')).toHaveText(listed)
   await expect(cardsDoor(page)).toHaveAttribute('aria-current', 'page')
   await expect(page.locator('app-daily-page')).toHaveCount(0)
   await expect.poll(() => page.evaluate(() => scrollY), 'where the list stands').toBe(0)
@@ -234,14 +235,14 @@ test('"Cards" leads from the puzzle to the list at the site\'s own address, Back
   await expect(searchBox(page)).toHaveValue('heron')
   expect(await tiles(page).locator('.title').allTextContents()).toEqual(listed)
 
-  // Forward twice: the game, and the list at the site's own address.
+  // Forward twice: the game, and the list's second entry, with the view that came back.
   await page.goForward()
   await expectPath(page, 'birdle')
   await expect(rows(page)).toHaveCount(2)
   await page.goForward()
   await expectPath(page, '')
-  await expect(tiles(page)).toHaveCount(firstPage(page))
-  await expect(searchBox(page)).toHaveValue('')
+  await expect(searchBox(page)).toHaveValue('heron')
+  await expect(tiles(page).locator('.title')).toHaveText(listed)
 
   // Birdle's door on the puzzle is the page's own: it leaves the address and the game and brings the page to its top.
   await page.goBack()

@@ -1,0 +1,789 @@
+{
+ "bird": "Pyrocephalus rubinus",
+ "slug": "vermilion-flycatcher",
+ "name": "Vermilion Flycatcher",
+ "sources": {
+  "wikipedia": "Scarlet_flycatcher",
+  "wikidata": "Q572657"
+ },
+ "why": [
+  "The lead is the red of the male, which the names carry too: the genus name is built from words for flame-coloured or red and for headed, the species name means ruby-coloured, and the 1903 book speaks of a very showy little bird. Three names meet on this page (the card’s, the article’s, the book’s), so the lead also says what the article calls the bird, and every line from the book names its form, mexicanus.",
+  "The article is short and has no breeding facts for its bird, so Nesting is the book’s, said of its form line by line. Habitat was one sentence and stands with Range under “Range and habitat”; the journeys of the year stand with the song under “Travel and voice”. The map has, from one sentence of the article, eight lands of South America; the book’s lands in the north are far from them and are not filled."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The flame-coloured head",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male scarlet flycatcher has an intense poppy red on his forehead and over the top of his head, as far down as the eye.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "His lower face, his throat and his underparts are poppy red as well, only a touch lighter than the crown and sometimes tinged with orange.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The name of its genus, Pyrocephalus, is made of two Ancient Greek parts: one means “flame-coloured” or “red”, the other “-headed”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Rubinus, the second word of its scientific name, comes from Medieval Latin and means “ruby-coloured”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s7",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "This page tells of the bird that Wikipedia’s article calls the scarlet flycatcher; the article’s other name for it is austral vermilion flycatcher. Early in 2025 the Clements taxonomy, among others, still counted it as a subspecies inside one wide species, the vermilion flycatcher, whereas the IOC has counted more than one species there since January 2017.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s3",
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "For a long time it was held to be a subspecies, the “nominate” one, inside a vermilion flycatcher taken in the wide sense.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1903 book, writing of a form it calls mexicanus, speaks of a very showy little bird.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "The grown male of the book has a full, globe-like crest, and all his under parts are scarlet or vermilion.",
+      "on": [
+       "male"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14",
+        "unit": "cm",
+        "as": "about 14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "12–15",
+        "unit": "g",
+        "as": "12 to 15 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lookm",
+      "say": "The grown male scarlet flycatcher has a mask of dark greyish brown on his face. His nape, his upper side and his tail are blackish, and so are his wings, apart from paler edges on some feathers.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lookf",
+      "say": "A grown female is greyish brown on head, back and rump, with a faint whitish stripe over the eye; her tail is a duskier greyish brown.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lookfb",
+      "say": "Underneath she is dull white, streaked all over with greyish brown; sometimes her belly has a pale yellow tinge.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "By Wikipedia’s article on the scarlet flycatcher, most of its food is insects. It flies out from a perch and catches them in the air, a way of hunting known as hawking; it takes some from the ground as well.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Wikipedia’s article adds that what the scarlet flycatcher eats, and how it looks for food, is not known in detail.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nestwp",
+      "say": "How the scarlet flycatcher breeds is unknown, Wikipedia’s article says.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "3, sometimes only 2",
+        "to": "3, sometimes only 2"
+       },
+       "whose": "A 1903 book’s words, of its form mexicanus."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest",
+      "say": "A 1903 book, on its form mexicanus: the nest is in a tree or bush, at very different heights, set in a level fork; it is flat, frail and flimsy.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nestb",
+      "say": "By the book this form breeds from late April to early July, and may raise two broods.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs",
+      "say": "The eggs of the book’s form are pale buff or creamy, with bold spots and blotches of dark brown and neutral tints, which tend to gather at the large end or to form a wreath round it.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Travel and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "mov1",
+      "say": "Wikipedia’s article calls the scarlet flycatcher highly migratory.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "mov1b",
+      "say": "In one stretch of land it stays the whole year: from eastern Bolivia and the far north of Argentina eastward, across Paraguay and the south of Brazil.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mov2",
+      "say": "Farther south it is a breeding bird as well: across Uruguay, and in Argentina down to about the province of Río Negro.",
+      "on": [
+       "wp:Movement/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "mov2b",
+      "say": "When the southern winter comes, it leaves that breeding land in the south.",
+      "on": [
+       "wp:Movement/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mov3",
+      "say": "It migrates north from there, and from inside the year-round range as well: into most of Brazil’s Amazon country and into Amazonian Peru, Colombia and Ecuador.",
+      "on": [
+       "wp:Movement/p1/s4",
+       "wp:Movement/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "By Wikipedia’s article the scarlet flycatcher has an extremely high song, whose ending may slide upward, and a call that is extremely high as well.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Range and habitat",
+   "with": [
+    "habitat"
+   ],
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "Valleys of the Rio Grande and Colorado",
+       "to": "Valleys of the Rio Grande and Colorado"
+      },
+      "why": "the valleys of two rivers, and a river is not filled; “Colorado” is the river here, not the state"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "N. to the borders of Utah",
+       "to": "N. to the borders of Utah"
+      },
+      "why": "a limit (“N. to”): the book says how far north the form goes"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "to Guatemala",
+       "to": "to Guatemala"
+      },
+      "why": "a limit (“to”): the southern end of the stretch the book gives"
+     },
+     {
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "Lower California",
+       "to": "Lower California"
+      },
+      "why": "a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone"
+     },
+     {
+      "word": {
+       "id": "map2",
+       "word": "habits1",
+       "from": "Mexico",
+       "to": "Mexico"
+      },
+      "why": "a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone"
+     },
+     {
+      "word": {
+       "id": "map3",
+       "word": "habits1",
+       "from": "common in Arizona on the Gila",
+       "to": "common in Arizona on the Gila"
+      },
+      "why": "a far land that the 1903 book gives its form mexicanus; the page does not fill a far land for an old book’s words alone"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America’s eight lands are filled whole for a sentence of Wikipedia’s. Nothing is filled for the 1903 book: Arizona, Mexico and Lower California, which it names for its form mexicanus, lie far to the north of those eight lands, and the page does not fill a far land for an old book’s words alone. “About this map” lists what the book names and the map leaves out.",
+    "on": [
+     "habits1",
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America’s eight lands are filled for one sentence of Wikipedia’s on the scarlet flycatcher, each whole, though the first line below names only parts of most. Arizona, Mexico and Lower California, which a 1903 book names for its form mexicanus, are not filled: they lie far from the lands the article gives this page’s bird, and the page does not fill a far land for an old book’s words alone. Utah and Guatemala, ends of the book’s stretch, stay unfilled too.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng1",
+     "rngbook"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Over the year, the article finds the scarlet flycatcher from south-eastern Colombia eastward across central Brazil, and from there southward through the east of Ecuador, of Peru and of Bolivia and through southern Brazil, into Paraguay, Uruguay and northern Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open and half-open country, for example farmland, pastures dotted with trees, open woodland and the edges of thicker woods.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngbook",
+      "say": "A 1903 book places the form it calls mexicanus in the valleys of the Rio Grande and the Colorado, north to the borders of Utah, and south in Lower California and Mexico as far as Guatemala; in Arizona, on the Gila, it calls the bird common.",
+      "on": [
+       "habits1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "rngbookb",
+      "say": "Of the same form the book says: some winter “over our border”, but most come in there in March and leave in October.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "There is no assessment by the IUCN of the scarlet flycatcher apart from the vermilion flycatcher, because the IUCN goes by the HBW taxonomy.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "HBW is the handbook of BirdLife International. Early in 2025 it still kept the scarlet flycatcher inside the vermilion flycatcher, as did the Clements taxonomy and the American Ornithological Society’s two classification committees.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nearly all that is on record of how the widespread vermilion flycatcher, in the wide sense, breeds comes from Arizona.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The scarlet flycatcher had its picture before it had a scientific name: a hand-coloured plate showed it, and neither Buffon’s description of 1779 nor the caption of the plate gave it one.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The name came in 1783: Pieter Boddaert, a Dutch naturalist, made a catalogue of those plates and coined Muscicapa rubinus in it.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book lists what the nest of its form mexicanus is made of: twigs, plant fibres and down, and also cobwebs, feathers, fur, hair and more.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A molecular study of the birds’ family tree, published in 2016, suggested treating the scarlet flycatcher as a full species. The IOC took up that split in January 2017.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s4",
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "With the split, the IOC gave the vermilion flycatcher, now a smaller group, the scientific name Pyrocephalus obscurus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Gould, an English ornithologist and artist of birds, introduced its genus, Pyrocephalus, in 1839.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book names its form P. rubineus mexicanus, in English the Vermilion Flycatcher, and explains the Latin rubineus as ruby-red.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives its form mexicanus a length of “about 6.00”, with no unit beside the figure.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure without a unit says little to a child; told in the doubts"
+  },
+  {
+   "say": "The 1903 book says only that its form mexicanus has the usual habits of a flycatcher.",
+   "on": [
+    "habits1"
+   ],
+   "why": "says little by itself; Food keeps what the article tells of the hunt"
+  },
+  {
+   "say": "The 1903 book’s male of the form mexicanus is pure dark brown above, a stripe on the side of the head included, with blackish wings and tail that have slight pale edgings, and a black bill and feet.",
+   "on": [
+    "male"
+   ],
+   "why": "the lead has the book’s crest and red under parts; the page ran long"
+  },
+  {
+   "say": "A 1903 book describes the female of its form mexicanus as dull brown, and white below with a tinge of red, reddish or orange in some places; breast and sides have slight dusky streaks.",
+   "on": [
+    "female"
+   ],
+   "why": "Size and look has its four tiles with the ruler, which a page that shows figures must have; the article’s female stands there, and the book’s male in the lead"
+  },
+  {
+   "say": "The 1903 book gives two figures for the egg of its form mexicanus, 0.70 by 0.52, with no unit.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a measure without a unit; the egg’s colour and marks are shown"
+  },
+  {
+   "say": "Male and female alike are dark of eye, bill, leg and foot; the article gives each its own shade of brown or black.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "the page ran long; Size and look keeps what tells male from female"
+  },
+  {
+   "say": "Most of the female’s wing is darker than her back, in the same greyish brown; the male’s rump is blackish brown.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s3"
+   ],
+   "why": "details; each sex has its lines already"
+  },
+  {
+   "say": "The article counts the bird among the tyrant flycatchers, a family of perching birds.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the lead ran long with four tiles; the name on the card says flycatcher"
+  },
+  {
+   "say": "The article also writes out the call, a single syllable.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "the page writes no sound out in letters; its line on the voice says of the call what plain words can say"
+  },
+  {
+   "say": "In 1941 John T. Zimmer fixed the place the species was named from: Tefé, which lies on the Amazon.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "needs “type locality” explained; not for a child of ten"
+  },
+  {
+   "say": "François-Nicolas Martinet engraved the plate that showed the bird; the set of plates was made to go with Buffon’s text.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "two names more; the fun fact keeps to the picture that came before the name"
+  },
+  {
+   "say": "A study of 2020 gave the split more support, and the IOC cited it afterwards.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s7"
+   ],
+   "why": "Its names has the study of 2016 and the split; one more study adds little for a child"
+  },
+  {
+   "say": "As the IOC defines it, the scarlet flycatcher has no subspecies, and the article goes by the IOC.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "needs “monotypic” explained; Its names says whose split it is"
+  },
+  {
+   "say": "The article calls the bird’s further classification unsettled.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "the lines on the split and on who has not followed it show as much"
+  },
+  {
+   "say": "In BirdLife International’s handbook the species has the name common vermilion flycatcher.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ],
+   "why": "one name more on a page that has three to keep apart"
+  },
+  {
+   "say": "Wikidata gives a litter size of 2.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it"
+  },
+  {
+   "say": "Wikidata calls the bird diurnal (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a hard word for a child, its source is given only as an item number, and neither the article nor the book speaks of the time of day"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nowingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Scarlet flycatcher”, the revision of 14 July 2026: no sentence gives one. Wikidata, item Q572657, as it stood on 14 November 2026: no wingspan. The passages of Coues, 1903, vol. 1, p. 533, that this page holds: a length alone, without a unit."
+  }
+ ],
+ "doubts": [
+  "Three names: the card’s bird is the Vermilion Flycatcher, Pyrocephalus rubinus. The article, “Scarlet flycatcher”, treats Pyrocephalus rubinus as the IOC cut it in 2017, a bird of South America, and says the IOC’s vermilion flycatcher now has another scientific name. The 1903 book treats a form it calls mexicanus under the name Vermilion Flycatcher. The page says whose each statement is. It does not say to which of today’s species the book’s form belongs: no sentence of the article says it.",
+  "Because of that, the page’s facts are of two birds: look, food, journeys and the lands of South America are the article’s scarlet flycatcher; nest, eggs, breeding time and the lands from Arizona to Mexico are the book’s form. The article itself says it has no breeding facts for its bird and that nearly all such data of the wide species come from Arizona.",
+  "The length: the article has about 14 cm. The book’s “about 6.00” names no unit in its passage and is not shown; it is of another form in any case.",
+  "The clutch is the book’s alone (“3, sometimes only 2”), of the form mexicanus. Wikidata’s litter size of 2.4 has a fraction and is not shown. The card’s wingspan, habitats and food are not shown: a page shows the card’s nest alone.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. The article’s one sentence on the status states no category and no year; it says the IUCN has made no assessment of the scarlet flycatcher by itself. That stands beside the status as the article’s, so that a reader sees of which bird the status may be; the page does not say so in words of its own.",
+  "The map, the book: Arizona, Mexico and, for Lower California, the two states of the peninsula are not filled. The book names them for its form mexicanus; the article gives this page’s bird eight lands of South America and names Arizona once, for where the breeding data of the wide species come from, not as a land of this bird. So they are far lands that an old book alone gives the bird (answered on 14 December 2026), and the book’s words stand in “About this map” with that reason. Guatemala and Utah are ends of the book’s stretch and are not filled; the two river valleys are not lands of the set. The card counts Central America among the bird’s continents; the map shows none of it.",
+  "The map, the article: its opening names eight countries outright, and all eight are filled whole as “Lives” (clause “named”), two more than the guide’s about six: leaving two out would have been a choice without a ground. Later sentences give parts of six of them and the seasons (all year, breeding only, winter only); the map does not show those, and the line under it says so. Río Negro Province is no area of the map’s set.",
+  "The pinned text runs three statements together as the first sentence of Description (the length, the weight, the male’s crown): the figures and the lead’s first line all rest on that one place.",
+  "The voice: the article writes the song and the call out in letters, with a short form that is read here as “extremely”. The page shows no letters of either; one line tells in plain words what the article says of the two sounds.",
+  "The book’s “over our border” is kept in quotation marks: the passage does not say which border.",
+  "Length: 59 statements and about 1,270 words on the face, above the guide’s aim. The legend lists eight places, and nearly every line has to say whose bird it speaks of.",
+  "The ruler has one row, the weight with its two ends: the checker asks a bar of every page that shows figures, and the page’s two figures have different units. The book’s only measures name no unit and are not drawn.",
+  "The places of the map that rest on the article stand in the legend from north to south, not in the order of the article’s list: in that order the map’s words for a screen reader would have run along the sentence for seven words."
+ ],
+ "status_read": []
+}
