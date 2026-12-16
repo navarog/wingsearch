@@ -3130,13 +3130,17 @@ known. **It says neither that this plate is cropped nor that it is not**, and th
 nothing but its quotes: the import refuses a field or a sentence that says either. **A record
 that names the cropped plates says which.** The import refuses the note where a clause that
 speaks of cropped margins names plates by their numbers (`PLATES_NAMED`: "plate 269", "Plates
-268 and 471", "PLATE CCCLXXII."). Where one of them is the plate's own number, as the record of
+268 and 471", "PLATE CCCLXXII."), where such a clause holds any other number that is no volume's
+("several plates (372, 380)", "nos. 372 and 380"), and where the clause after it names a plate
+by its number, which can say which they are ("These are plates 372 and 380"). Where one of them is the plate's own number, as the record of
 the plate quotes it from the print or from its book, the record of the book says that this
 plate is cropped: that is another fact, which no sentence of the pack says, and the plate does
 not come in with this note. Where none is, the record says that this plate is not one of them,
-and the note has nothing to say. A plate that the record names in another clause, as lacking or
+and the note has nothing to say. A plate that the record names in a clause before, as lacking or
 as bound twice, is not among the cropped ones, and volumes named by their numbers are no
-plates. The import also refuses the note on a file of Wikimedia Commons, with nothing quoted,
+plates. **The record says that it is some of the plates.** A clause that speaks of cropped
+margins has a word for some of them (several, some, a few, many, certain) and none for all of
+them: a record that says it of every plate says it of this one, which is that other fact. The import also refuses the note on a file of Wikimedia Commons, with nothing quoted,
 with words of another page than the record of the book, a text of the book among them, with
 quoted words that say nothing of cropped margins, and twice in a record. `scan-cuts-figure` is
 not the kind: it is a measure of the scan, which says that the figure touches the scan's edge.
@@ -3258,9 +3262,13 @@ or of the plate's own page, each with its field, and of no other page. **The not
 of a figure inside the picture and does not say which bird is which.** The import refuses a
 reading with a word for where a bird or a figure stands in the picture (upper, lower, left,
 right, above, below, beside, behind, foreground, background, front, top, bottom, middle, inside,
-near, far, next to: `WHERE_IN_A_PICTURE` in the import): such a word is no word of a legend that
+near, far, next to, by, at, between: `WHERE_IN_A_PICTURE` in the import): such a word is no word of a legend that
 leaves open which bird is which, and a legend that says where each bird stands says it, so that
-the record then says what the plate shows and has no such note. It refuses a reading that does
+the record then says what the plate shows and has no such note. It refuses in the same way a
+reading that tells one bird of the picture from the other by its size or its colour (large,
+small, white, blue), or that points at a bird or a figure of the picture ("the large bird", "the
+white one", "the figure 2": `TELLS_A_BIRD_APART`), in one reading or in both alike: a reading is
+the legend's own words, and no word of a reader on the picture. It refuses a reading that does
 not name two birds, an adult one and a young one, two readings whose words differ, one reading,
 nothing quoted, words of another page, a record that says what its plate shows (`shows`), the
 note beside `age-from-plumage` or `sex-from-plumage`, which say what the picture shows, twice in
@@ -3870,8 +3878,15 @@ names no part of the work.** The import refuses it where a quoted word of the pa
 volume, a part or a plate by its number (`NAMES_A_PART` in the import: a word such as "vol.",
 "tome", "part", "livraison", "plate", "planche" or "pl." before a figure or a Roman number, or
 "No." before a figure; such a word without a number after it, as in the title of a work, names
-none): a page that says of what its date is the date has `year-of-the-work`. It refuses it where
-a reading holds a figure or names such a part, and where the record quotes lettering of the
+none): a page that says of what its date is the date has `year-of-the-work`. Beside the work's
+own title, as the record gives it, the quoted words hold no word for a volume, a part or a plate
+and no number at all, whether a number follows the word or not: a page can cite a plate some
+words before its number ("Pl. col. 406"), name a part with its number first ("68e livraison")
+or name a volume in words ("cinquième volume"). The title itself may hold such a word
+("planches coloriées"), so it is taken out of the page's words first. It refuses it where
+a reading holds a figure or names such a part, where a reading says in words that a number is
+lettered ("a plate number at the upper right"; a reading says "no number" where none stands),
+and where the record quotes lettering of the
 plate that does: a print that letters its number says which part of the work it is. It also
 refuses the note with one reading, with nothing quoted, with words of another page, without the
 words of the date field or without words for the work, with words that the record does not quote

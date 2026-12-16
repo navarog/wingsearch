@@ -7462,7 +7462,9 @@ test('a credit says that no maker\'s line was found on the picture and whom its 
 // of those words that speaks of the margins, and its sentence says that the record does not say which plates, so that
 // whether this plate is one of them is not known. Where the quoted words name plates by their numbers among the
 // cropped ones the note is refused: the record then says which, and where the plate's own number, as the record of
-// the plate quotes it, is among them, that is another fact, which no sentence of the pack says. The kind for a scan
+// the plate quotes it, is among them, that is another fact, which no sentence of the pack says. A number that is no
+// volume's in a clause that speaks of cropped margins, or a plate's number in the clause after it, is such a number;
+// and a record that says it of all its plates, or does not say that it is some of them, is refused. The kind for a scan
 // that ends before the figure does is a measure of the scan and is not this kind. Shown on the made-up leaf of a book,
 // and refused on a file of the pack.
 test('a note says what the library\'s record of the book says of cropped margins, and that whether this plate is one of them is not known', needsPython, async () => {
@@ -7471,6 +7473,11 @@ test('a note says what the library\'s record of the book says of cropped margins
     const NOTHING_ELSE = say('the kind and "quotes", and nothing else: the note does not say that this plate is cropped, or that it is not')
     const OWN = say('the words quoted name plate 12 among the plates with cropped margins, and 12 is the plate\'s own number, as the record quotes it: '
         + 'then the library\'s record says that this plate is cropped, which is another fact than this note\'s and which no sentence of the pack says')
+    const WHICH = say('the words quoted name the plates with cropped margins by their numbers \\(3, 9\\): the note is for a record that says that some plates are cropped and not which\\. '
+        + 'Where the record names them, it says whether this plate is one of them')
+    const NOT_SOME = clause => say(`the words quoted do not say that it is some of the plates whose margins are cropped \\('${clause}'\\): `
+        + 'the note is for a record that says that some plates are cropped and not which\\. A record that says it of all its plates says it of this one, '
+        + 'which is another fact than this note\'s and which no sentence of the pack says')
     await onTheMadeUpPlate(async ({ tried, refused }) => {
         // In its form it passes, and the credit has the record's own words on the margins: the clause that speaks of them.
         const taken = await tried(withNote(KIND))
@@ -7496,9 +7503,18 @@ test('a note says what the library\'s record of the book says of cropped margins
             ['quoted words that name the plate\'s own number among the cropped ones, as its book has it in a Roman number',
                 withNote(KIND, (note, plate) => { plate.read.name.push({ in: MADE_UP_BOOK_TEXT, words: 'PLATE XII. ARDEA MINOR.' }); note.quotes[0].words = 'Plate 12 has closely cropped margins.' }), OWN],
             // The record says which plates are cropped: then it says whether this plate is one of them.
-            ['quoted words that name the cropped plates by their numbers, of which none is quoted as the plate\'s own', withNote(KIND, note => { note.quotes[0].words = 'Plates 3 and 9 have closely cropped margins' }),
-                say('the words quoted name the plates with cropped margins by their numbers \\(3, 9\\): the note is for a record that says that some plates are cropped and not which\\. '
-                    + 'Where the record names them, it says whether this plate is one of them')],
+            ['quoted words that name the cropped plates by their numbers, of which none is quoted as the plate\'s own', withNote(KIND, note => { note.quotes[0].words = 'Plates 3 and 9 have closely cropped margins' }), WHICH],
+            // A number that is no volume's, in a clause that speaks of cropped margins or in the clause after it, is a
+            // plate's: in brackets, after "nos.", or in a sentence of its own that says which plates they are.
+            ['the cropped plates\' numbers in brackets, the plate\'s own among them',
+                withNote(KIND, (note, plate) => { plate.read.name.push({ on: 'plate', words: 'Pl. 12.' }); note.quotes[0].words = 'several plates (12, 14) in vols. 6 & 7 have closely cropped margins' }), OWN],
+            ['the cropped plates\' numbers without the word for a plate', withNote(KIND, note => { note.quotes[0].words = 'nos. 3 and 9 have closely cropped margins' }), WHICH],
+            ['a sentence after the one on the margins that names the cropped plates', withNote(KIND, note => { note.quotes[0].words = 'Several plates have closely cropped margins. These are plates 3 and 9' }), WHICH],
+            // The record says that it is some of the plates, and not all of them.
+            ['a record that says it of all its plates', withNote(KIND, note => { note.quotes[0].words = 'All plates of this volume have closely cropped margins' }),
+                NOT_SOME('All plates of this volume have closely cropped margins')],
+            ['a record that does not say that it is some of them', withNote(KIND, note => { note.quotes[0].words = 'Imperfect: plate 7 lacking; margins closely cropped' }),
+                NOT_SOME('margins closely cropped')],
             // The note does not say that this plate is cropped, or that it is not.
             ['a sentence typed into the note that says that this plate is cropped', withNote(KIND, note => { note.sentence = 'The margins of this plate are closely cropped.' }), NOTHING_ELSE],
             ['a sentence typed into the note that says that this plate is not cropped', withNote(KIND, note => { note.sentence = 'This plate is not one of the cropped ones.' }), NOTHING_ELSE],
@@ -7524,7 +7540,9 @@ test('a note says what the library\'s record of the book says of cropped margins
 // under the picture, as two readings give its words alike, names an adult bird and a young one; the card names no age
 // and no sex; and which bird of the picture is which was not read for certain. The note holds the legend as each of
 // the two readers read it and words of the plate's own book or page, and nothing else: no figure inside the picture,
-// no place of one, and no word on which bird is the adult and which the young one. The base's kind for a sheet that
+// no place of one, and no word on which bird is the adult and which the young one: a reading that says where a bird
+// or a figure stands, that tells one bird from the other by its size or its colour, or that points at a bird or a
+// figure of the picture is refused, in one reading or in both alike. The base's kind for a sheet that
 // letters a male and a female asks for the sheet's word for each sex, and its kind for a young bird that was told by
 // its plumage is for a print that letters no word of an age: such a legend is held against both first, and neither
 // takes it. Shown on the made-up leaf of a book.
@@ -7564,6 +7582,17 @@ test('a note says that a sheet shows an adult and a young bird by its own legend
                     + 'A legend that says where each bird stands says which bird is which: then the record says what the plate shows, and the note is left out')],
             ['a legend that says where each bird stands', withNote(KIND, note => { note.readings = ['Upper figure, adult. Lower figure, young.', 'Upper figure, adult. Lower figure, young.'] }),
                 say('a reading holds \'Upper\', a word for where a bird or a figure stands in the picture')],
+            // Two readings that are alike are held like one: a figure placed by a bird, the two birds told apart by their
+            // size and colour, a figure of the picture pointed at. A reading is the legend's own words.
+            ['a figure placed by a bird, in both readings alike', withNote(KIND, note => { note.readings = Array(2).fill('1. Adult Male. 2. Young; the figure 2 stands by the small white bird') }),
+                say('a reading holds \'by\', a word for where a bird or a figure stands in the picture')],
+            ['the two birds told apart by their size and colour, in both readings alike', withNote(KIND, note => { note.readings = Array(2).fill('1. Adult Male. 2. Young. The large blue bird is the adult, the small white one the young') }),
+                say('a reading holds \'The large blue bird\', which tells one bird of the picture from the other by its size or its colour, or points at a bird or a figure of the picture: '
+                    + 'the note has the legend\'s own words and no word of a reader on the picture\\. A legend that tells the two birds apart says which bird is which: then the record says what the plate shows, and the note is left out')],
+            ['a legend that tells the two birds apart by their colour', withNote(KIND, note => { note.readings = Array(2).fill('1. Adult, blue. 2. Young, white.') }),
+                say('a reading holds \'blue\', which tells one bird of the picture from the other by its size or its colour, or points at a bird or a figure of the picture')],
+            ['a figure of the picture pointed at, in both readings alike', withNote(KIND, note => { note.readings = Array(2).fill('1. Adult Male. 2. Young (the figure 2 marks the young)') }),
+                say('a reading holds \'the figure\', which tells one bird of the picture from the other by its size or its colour, or points at a bird or a figure of the picture')],
             // Both readings name two birds, an adult one and a young one.
             ['a legend that names one bird', withNote(KIND, note => { note.readings = ['Adult Male.', 'Adult Male.'] }),
                 say('the reading \'Adult Male\\.\' does not name two birds, an adult one and a young one: the note is for a sheet whose legend, as each of two readers read it, has a word for an adult bird and a word for a young one')],
@@ -7599,7 +7628,8 @@ test('a note says that a sheet shows an adult and a young bird by its own legend
 // that is the volume's, the edition's or the whole work's says WHICH of the three the date is the date of, and that
 // the plate's own year was read nowhere: of a page that says neither, that kind's "of" would be a typed word. This
 // kind names no part of the work: a quoted word of the page, a reading or a lettering of the record that names a
-// volume, a part or a plate by its number is refused, and so is anything typed into the note. It stands beside no
+// volume, a part or a plate by its number is refused, and so are a word for one or a number beside the work's own
+// title, a reading that says in words that a number is lettered, and anything typed into the note. It stands beside no
 // note on a year. Where the record's ground rests on the year, the credit is told so ("rests"), for the sentence's
 // second wording; the note makes no ground hold. Shown on the two made-up records, the one on the ground of the
 // artist and the one on a year.
@@ -7612,11 +7642,16 @@ test('a note says that the year is its page\'s and that the part of the work the
         assert.equal(taken.code, 0, taken.stderr)
         assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
         assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND], MADE_UP_RECORD), { kind: KIND })
-        // A word for a plate without a number after it names none: the title of a work may hold one.
+        // The title of a work may hold a word for a plate: the work's own title, as the record gives it, is taken out
+        // of the page's words before they are held to naming no part.
         const titled = 'A made-up history of shore birds, with plates coloured by hand'
-        const withPlates = await tried(withNote(KIND, (note, plate) => { plate.read.work = [{ field: 'title', words: titled }]; note.quotes[1].words = titled }))
+        const withPlates = await tried(withNote(KIND, (note, plate) => { plate.work = titled; plate.read.work = [{ field: 'title', words: titled }]; note.quotes[1].words = titled }))
         assert.equal(withPlates.code, 0, withPlates.stderr)
         const named = words => (note, plate) => { plate.read.work = [{ field: 'title', words }]; note.quotes[1].words = words }
+        const beside = (word, words) => say(`beside the title of the work, the words quoted from the page hold '${word}', a word for a volume, a part or a plate or a number \\('${words.replaceAll('.', '\\.')}'\\): `
+            + 'the note is for a page that names the work and, in words, no part of it\\. A page can name a part with its number before the word, in words, or some words on')
+        const worded = (reading, word) => say(`the reading '${reading}' says in words that a number, a volume, a part or a plate is lettered \\('${word}'\\): `
+            + 'the note is for a scan on which no number of a plate or of a part was read\\. A reading says "no number" where none stands, and a number that was read is quoted in the record as read on the plate')
         await refused([
             // And the rule can fail.
             // The page names a volume, a part or a plate by its number.
@@ -7629,12 +7664,33 @@ test('a note says that the year is its page\'s and that the part of the work the
                 say('the words quoted from the page name a volume, a part or a plate by its number \\(\'Plate 12 of the work\'\\)')],
             ['quoted words of the page that name a livraison', withNote(KIND, note => { note.quotes.push({ field: 'description', words: 'Livraison 97, planche 578' }) }),
                 say('the words quoted from the page name a volume, a part or a plate by its number \\(\'Livraison 97, planche 578\'\\)')],
+            // Beside the work's own title the page's words hold no word for a volume, a part or a plate and no number,
+            // whether a number follows the word or not: a plate cited as the work's plates are cited, a part with its
+            // number before the word, a volume in words, a bare number.
+            ['quoted words of the page that cite a plate some words before its number', withNote(KIND, note => { note.quotes.push({ field: 'description', words: 'Pl. col. 406' }) }),
+                beside('Pl', 'Pl. col. 406')],
+            ['quoted words of the page that name a part with its number before the word', withNote(KIND, note => { note.quotes.push({ field: 'description', words: '68e livraison' }) }),
+                beside('livraison', '68e livraison')],
+            ['quoted words of the page that name a volume in words', withNote(KIND, named('A made-up history of shore birds, cinquième volume')),
+                beside('volume', 'A made-up history of shore birds, cinquième volume')],
+            ['a figure beside the title of the work, with no word for a part', withNote(KIND, named('A made-up history of shore birds, 406')),
+                beside('406', 'A made-up history of shore birds, 406')],
+            ['a Roman number beside the title of the work', withNote(KIND, named('A made-up history of shore birds, XII')),
+                beside('XII', 'A made-up history of shore birds, XII')],
+            ['a word for a plate beside the title, where the record gives the work by a shorter title', withNote(KIND, named(titled)), beside('plates', titled)],
+            ['a part named in the words of the date field', withNote(KIND, (note, plate) => { plate.read.date = [{ field: 'date', words: '1862 (tome cinquième)' }]; note.quotes[0].words = '1862 (tome cinquième)' }),
+                beside('tome', '1862 \\(tome cinquième\\)')],
             // A reading, or lettering that the record quotes, holds a number of a plate or of a part.
             ['a reading that holds the number of a plate', withNote(KIND, note => { note.readings[1] = 'a name under the picture, and pl. 12 at the upper right' }),
                 say('the reading \'a name under the picture, and pl\\. 12 at the upper right\' holds a figure or names a volume, a part or a plate by its number: '
                     + 'the note is for a print that letters no number of a plate or of a part')],
             ['a reading that names a part by a Roman number', withNote(KIND, note => { note.readings[0] = 'a name under the picture and, above it, part iv' }),
                 say('the reading \'a name under the picture and, above it, part iv\' holds a figure or names a volume, a part or a plate by its number')],
+            // A reading that says in words that a number is lettered: the note is for a scan on which none was read.
+            ['a reading that says in words that a plate number stands on the print', withNote(KIND, note => { note.readings[1] = 'a name under the picture and a plate number at the upper right' }),
+                worded('a name under the picture and a plate number at the upper right', 'number')],
+            ['a reading that says in words that a Roman numeral stands on the print', withNote(KIND, note => { note.readings[0] = 'the name of the bird, and a Roman numeral above the picture' }),
+                worded('the name of the bird, and a Roman numeral above the picture', 'numeral')],
             ['lettering of the plate, quoted in the record, that names a plate by its number', withNote(KIND, (note, plate) => { plate.read.name.push({ on: 'plate', words: 'Pl. 12.' }) }),
                 say('the record quotes lettering of the plate that names a volume, a part or a plate by its number \\(\'Pl\\. 12\\.\'\\): the print says which part of the work it is, and the note is left out')],
             // A part of the work, or a sentence, typed into the note.

@@ -2738,11 +2738,17 @@ It runs the import on the kind for a year from the page,
 whose part of the work the page does not name,
 on the made-up leaf of a book:
 which passes with the kind alone in its credit,
-also where the title of the work has a word for a plate without a number,
+also where the title of the work has a word for a plate,
 and is refused with quoted words of the page that name a volume,
 a part by a Roman number,
 a plate number or a livraison,
+with quoted words that cite a plate some words before its number,
+that name a part with its number before the word or a volume in words,
+with a figure,
+a Roman number or a word for a plate beside the title of the work,
+with a part named in the words of the date field,
 with a reading that holds the number of a plate or names a part by a Roman number,
+with a reading that says in words that a number stands on the print,
 with lettering of the plate,
 quoted in the record,
 that names a plate by its number,
@@ -2772,6 +2778,9 @@ with a sentence or a field typed into it that says which bird is which,
 with a figure inside the picture in a field of its own,
 with the place of such a figure in a reading,
 with a legend that says where each bird stands,
+with a figure placed by a bird in both readings alike,
+with readings or a legend that tell the two birds apart by their size or their colour,
+with a reading that points at a figure of the picture,
 with a legend that names one bird,
 with a second reading that names one bird,
 with a legend of two young birds,
@@ -2785,11 +2794,14 @@ and twice in a record.
 It runs the import on the kind for a library's record of the book that says some of its plates have cropped margins,
 on the made-up leaf of a book:
 which passes with the record's own words on the margins in its credit,
-also where the record names volumes by their numbers and names a plate in another clause,
+also where the record names volumes by their numbers and names a plate in a clause before,
 and where the record says it in a sentence of its own,
 and is refused with quoted words that name the plate's own number among the cropped ones,
 as the print letters it and as its book has it in a Roman number,
 with quoted words that name the cropped plates by their numbers,
+in brackets,
+without the word for a plate or in a sentence after the one on the margins,
+with a record that says it of all its plates or does not say that it is some of them,
 with a sentence typed into it that says that this plate is cropped or that it is not,
 with a field that says that it is cropped,
 with quoted words that say nothing of cropped margins,
@@ -18751,7 +18763,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The kind for a date of the volume, the edition or the whole work (`year-of-the-work`) is not bent to such a page: it says which of the three the date is the date of, and the page says none.
   The import refuses the note where a quoted word of the page names a volume,
   a part or a plate by its number (`NAMES_A_PART`),
-  where a reading holds a figure or names one,
+  where the quoted words hold a word for one or a number beside the work's own title,
+  whether a number follows the word or not,
+  where a reading holds a figure,
+  names one or says in words that a number is lettered,
   where the record quotes lettering of the plate that names one,
   with one reading,
   with words of another page,
@@ -18781,6 +18796,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the kind for a young bird that was told by its plumage (`age-from-plumage`) is for a print that letters no word of an age:
   neither takes such a legend.
   The import refuses the note where a reading has a word for where a bird or a figure stands in the picture (`WHERE_IN_A_PICTURE`),
+  where a reading tells one bird of the picture from the other by its size or its colour or points at a bird or a figure of the picture (`TELLS_A_BIRD_APART`),
   where a reading does not name two birds,
   an adult one and a young one,
   where the words of the two readings differ,
@@ -18807,13 +18823,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so that whether this plate is one of them is not known.
   It says neither that this plate is cropped nor that it is not.
   The kind for a scan that ends before the figure does (`scan-cuts-figure`) is a measure of the scan and is not this kind.
-  The import refuses the note where a clause of the quoted words that speaks of cropped margins names plates by their numbers:
+  The import refuses the note where a clause of the quoted words that speaks of cropped margins holds a number that is no volume's,
+  or the clause after it names a plate by its number:
   where one of them is the plate's own number,
   as the record of the plate quotes it from the print or from its book,
   the record says that this plate is cropped,
   which is another fact and which no sentence of the pack says;
   where none is,
   the record says which plates are cropped and the note has nothing to say.
+  It refuses the note where such a clause does not say that it is some of the plates, or says it of all of them: a record that says it of every plate says it of this one.
   It also refuses the note on a file of Wikimedia Commons,
   with quoted words that say nothing of cropped margins,
   with words of another page than the record of the book,
