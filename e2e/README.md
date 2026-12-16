@@ -4222,6 +4222,112 @@ The search field is the stop after the band: it draws no ring of its own, and it
 Every text of the band is held to its line against its ground with [contrast.ts](contrast.ts).
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door is cut, none lies over another and the page is no wider than its window.
 
+[header-hop.spec.ts](header-hop.spec.ts) is about the two forms of the head of the list's page in a window from 1024px wide (`src/app/band/head-form.ts`):
+tall at the page's top,
+the band over the search row,
+and thin once the page is scrolled,
+the search row alone with twins of the band's name,
+bird and doors.
+It runs in the desktop project, at 1280x800 unless a test says a size of its own; one test runs on both screens.
+A change of form is waited for by what a visitor then meets,
+the link with the site's name in the search row or in the band,
+and by the page's own list of animations (`document.getAnimations()`) holding nothing of the head any more.
+No test waits for a time.
+Down the list the search row is as tall as the look's measure for it,
+at the window's top,
+and holds the link with the site's name,
+the search field,
+the bird and the navigation "Parts of the site" with "Cards",
+which says that it is the page a visitor is on,
+and Birdle's door,
+which is the puzzle's name alone there and is told whole to a screen reader:
+each inside the row,
+none over another,
+no door under 44px,
+no word cut,
+the line "Unofficial fan site" not shown,
+and the band's own three not shown.
+Back at the page's top every part of the tall form has the box it had before any scroll, and the row holds no link and no navigation.
+Nothing under the head lies elsewhere for a form:
+the row's box,
+the field's place in the row,
+the hint,
+the row with the count,
+the first card and the filters are read at the top,
+a little way down,
+far down and back at the top,
+the filters are held under the row at the row's height and 12px,
+the page is as long at the top as far down with the same cards,
+and a scroll to a place arrives there and stays there.
+The head goes thin with the page at 17px, stays thin and starts no animation with the page at 12, 9, 15, 10 and 16px, and is tall at 8px; from there it stays tall up to 16px.
+The test writes down in the page every animation of the head that starts and every form the band says the head has (`watchTheHead`): one change each way.
+For the hop the page's clock for animations is held by the browser's own switch (`Animation.setPlaybackRate`, by a session of the browser's debugging interface),
+the page is scrolled past the line,
+and every animation the page then lists moves `transform` or `opacity` and nothing else;
+each is set to the middle of the bird's way,
+where the bird is past its perch,
+short of its place and clear of the search field,
+and the doors are not shown,
+nor are they as the bird lands;
+the clock then runs again,
+and at the end the bird stands at its place and the list is empty.
+The way home is held the same way.
+With `prefers-reduced-motion` each form stands at once, no animation of the head starts, and the page's list holds none at any change.
+A scroll back while the bird is in the air,
+at a tenth of the pace,
+ends with the bird on its perch:
+the page writes down where the one bird that is shown stands in every frame,
+and no step from one frame to the next is longer than a quarter of the bird's way.
+Tab goes through the thin head from left to right,
+with the filters open and with them hidden,
+where the row's button "Filters" is a stop:
+each stop is in the row,
+shows the look's ring and leaves the page where it was;
+Shift+Tab goes back through them;
+and at the page's top the stops are the band's.
+The search field keeps its text,
+its caret and its selection through a change of form,
+and each of the band's three links that has the keyboard hands it to its twin in the row and back,
+with the page not scrolled for it.
+A press on the thin head's name and on "Cards" brings the page to its top with the address, the list and the history as they were, and "Birdle" opens the puzzle.
+Under the published name,
+with the counter's stand-in ([count-stand-in.ts](count-stand-in.ts)),
+a scroll through both forms twice tells the count nothing,
+and those three presses tell it `home-link`,
+`cards-link` and `birdle-link`,
+each once.
+A screen reader's tree (`ariaSnapshot`) holds one link with the site's name and one navigation "Parts of the site" in each form,
+in the band while the head is tall and in the search row while it is thin,
+and both birds are kept from it.
+In a window narrower than 1024px,
+at 390x844 in the phone project and at 800x1000 in the desktop project,
+the search row holds nothing that is drawn outside the field's pill,
+no link,
+no navigation and no bird at the top and at three depths,
+no animation of the head starts,
+and Tab from down the list goes to the band's first door,
+as it always did.
+In German and in Japanese the small doors hold their words whole inside the row.
+At 1024 and at 1239px the thin head holds the name and the field,
+and the band's bird and doors are shown and take a press while the band is still in the window;
+at 1240px the row holds the bird and the doors as well;
+at each the field's pill is the box it is without a thin head and takes a press at its middle and just inside either end.
+Birdle's page has no search row: its band is tall at every depth, leaves with the page, and starts no animation.
+With the filters hidden and the page scrolled the row's button "Filters" stands at the end of the field's pill, 5px from the pill's end and top and 4px after the field, and shows the filters.
+A window made 1000px wide under a thin head shows the row with the field alone and the band as it is at that width,
+and made 1280px wide again the thin form at once,
+with no animation started and no form between.
+At the middle of the bird's way, each way, a reader of roles finds one link with the site's name and one navigation "Parts of the site": the set that is leaving says `aria-hidden` as well as `inert`.
+**A test of another file that presses a link of the band from down the list has the page at its top for it,
+or finds the link by its role and name**:
+from 1024px of window the band's own name is not shown down the list,
+and from 1240px its doors are not,
+so a locator that names the band (`cardsDoor` and `birdleDoor` of [daily.ts](daily.ts)) waits in vain there,
+and `app-daily-link` alone is two elements of the list's page.
+The tests of the bird and the doors in the row run only while the site has no rules question page (`RULES_PAGE`).
+With that page the doors are three and the thin head holds the name alone, which the file's last test holds and which is skipped today.
+The pictures of a window narrower than 1024px and of Birdle's page are not compared here: two builds are needed for that, and the visual comparison shoots the list scrolled as one of its views.
+
 [look-birdle.spec.ts](look-birdle.spec.ts) is about Birdle in the site's look (`src/app/daily`, and the shell that draws the band above it),
 on both screens,
 with the page's clock held at the day [daily.ts](daily.ts) fixes.
