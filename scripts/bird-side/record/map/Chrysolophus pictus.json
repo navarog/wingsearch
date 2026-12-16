@@ -1,0 +1,18 @@
+{
+ "bird": "Chrysolophus pictus",
+ "fills": [
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "the districts of China it inhabits",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "It is reported to frequent the northern rather than the southern portion of China",
+   "why": "a report that the book only passes on (“It is reported”), and a direction within China, the north rather than the south, not a land of its own",
+   "fact": "nd1"
+  }
+ ]
+}

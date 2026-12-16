@@ -1,0 +1,104 @@
+{
+ "bird": "Argusianus argus",
+ "fills": [
+  {
+   "area": "ID-AC",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KB",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KT",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KS",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-KI",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRN",
+   "kind": "lives",
+   "words": "Borneo",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Malay Peninsula",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}
