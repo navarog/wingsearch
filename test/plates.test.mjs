@@ -5648,7 +5648,8 @@ test('a note says which numbered figure of its sheet a picture is, and that it w
 // has the page's word for the volume and quotes the page: its date field, with the record's date, and another field,
 // with the volume's word. The credit is given the kind alone, and its sentence says those three things. It is not the
 // kind for a date that is the volume's, the edition's or the whole work's, which says which of the three: words that
-// name the volume with the year say of what the year is the year, and are refused here. It is allowed only on a
+// name the volume with the year say of what the year is the year, and are refused here, and so are words of the date
+// field that hold the volume's word. It is allowed only on a
 // ground that does not rest on the year, and only where no reading of the print that the record holds has a year.
 // Built on the two made-up records, the one on the ground of the artist and the one on a year.
 test('a note says that the page gives a year and does not say whether it is the plate\'s or its volume\'s, and that the print letters none', needsPython, async () => {
@@ -5689,6 +5690,9 @@ test('a note says that the page gives a year and does not say whether it is the 
                 say('no words quoted from another field of the plate\'s own page than its date field hold \'v\\. 2\'')],
             ['words that name the volume with the year', withNote(KIND, note => { note.quotes[1].words = 'A made-up history of shore birds. v. 2 (1862)' }),
                 say('the words that name the volume hold the year the credit shows \\(\'A made-up history of shore birds\\. v\\. 2 \\(1862\\)\'\\): the page says of what the year is the year, and the note for that is "year-of-the-work"')],
+            // The same said in the date field itself: its words hold the volume's word, however that is spaced.
+            ['words of the date field that say that the year is the volume\'s', withNote(KIND, note => { note.quotes[0].words = '1862 (the year of v.2)' }),
+                say('the words quoted from the date field hold the page\'s word for the volume \\(\'1862 \\(the year of v\\.2\\)\'\\): the page says of what the year is the year, and the note for that is "year-of-the-work"')],
             ['a volume\'s word that holds a year', withNote(KIND, note => { note.volume = 'v. 2, 1862' }),
                 say('"volume" is \'v\\. 2, 1862\', which holds a year: it is the page\'s word for the volume, and a volume that the page names with its year is what the note "year-of-the-work" is for')],
             ['no word for the volume', withNote(KIND, note => delete note.volume), say('"volume", the page\'s own word for the volume the plate is in')],

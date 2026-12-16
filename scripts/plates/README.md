@@ -3920,7 +3920,9 @@ sentence says that the date is the one its page gives, that the page does not sa
 the year of the plate itself or of its volume, and that the print letters no year. It does not
 say that the plate was printed in that year. **It is not `year-of-the-work`**, which says which
 of three the date is the date of: words that name the volume with the year say of what the year
-is the year, and the import refuses them here and names that kind. **That the print letters no
+is the year, and so do words of the date field that hold the volume's word ("1897 (the year of
+v.2)"), which is looked for by its letters and its figures; the import refuses both here and
+names that kind. **That the print letters no
 year rests on the readings the record holds of its lettering**: what it quotes as read on the
 plate (`"on": "plate"`) and the readings of its other notes. The import refuses the note where
 one of them holds a year (four figures that begin with 1) and where the record holds no reading

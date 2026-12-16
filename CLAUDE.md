@@ -2767,6 +2767,7 @@ with a sentence typed into it that says that the plate was printed in that year,
 without the words of the date field or with words of it that hold another year,
 without words that name the volume or with the volume named in the date field alone,
 with words that name the volume with the year,
+with words of the date field that hold the volume's word,
 with a volume's word that holds a year or with none,
 with nothing quoted,
 with words of another page,
@@ -18718,6 +18719,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   that the page does not say whether it is the year of the plate itself or of the volume the plate is in,
   and that the print letters no year.
   It is not `year-of-the-work`, which says which of three the date is the date of: words that name the volume with the year are refused here.
+  So are words of the date field that hold the volume's word, which is looked for there by its letters and its figures (since 16 December 2026).
   That the print letters no year rests on the readings the record holds of its lettering,
   what it quotes as read on the plate and the readings of its other notes:
   the import refuses the note where one of them holds a year and where the record holds none.

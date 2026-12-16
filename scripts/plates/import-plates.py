@@ -4633,6 +4633,14 @@ def readings_of_the_print(record):
     return read + [piece for note in notes_of(record) for piece in pieces(note.get('readings'))]
 
 
+def holds_the_words(words, some):
+    """Whether words hold some others, by their letters and their figures alone, piece for piece: "the year of v.2"
+    holds "v. 2", and "1897" does not hold "7"."""
+    pieces = lambda said: re.findall(r'[^\W\d_]+|\d+', said.lower())
+    held, wanted = pieces(text(words)), pieces(text(some))
+    return bool(wanted) and any(held[at:at + len(wanted)] == wanted for at in range(len(held) - len(wanted) + 1))
+
+
 def year_plate_or_volume_problems(record, note, kinds):
     """A note on a year of which the page does not say whether it is the plate's or its volume's (YEAR_PLATE_OR_VOLUME,
     answered on 15 December 2026). The note has the page's word for the volume ("volume") and words of the plate's own
@@ -4640,8 +4648,8 @@ def year_plate_or_volume_problems(record, note, kinds):
     another field, which hold the volume's word. So the credit says that the date is the one its page gives, that the
     page does not say whether it is the plate's own year or its volume's, and that the print letters none. It is
     refused on a ground that rests on the year, beside another note on a year (NOTES_ON_A_YEAR), where a reading of
-    the print that the record holds has a year, and where the words that name the volume give it the year: those say
-    of what the year is the year."""
+    the print that the record holds has a year, and where the words that name the volume give it the year or the
+    words of the date field hold the volume's word: those say of what the year is the year."""
     kind, found = note['kind'], []
     volume, years = text(note.get('volume')), years_of(record.get('date'))
     unquoted = quotes_problems(kind, note)
@@ -4674,6 +4682,10 @@ def year_plate_or_volume_problems(record, note, kinds):
         said = next(quote['words'] for quote in named if any(year in quote['words'] for year in years))
         found.append(f'"notes" ({kind}): the words that name the volume hold the year the credit shows ({said!r}): the page says of what '
                      f'the year is the year, and the note for that is "{YEAR_OF_THE_WORK}"')
+    elif any(holds_the_words(quote['words'], volume) for quote in dated):
+        said = next(quote['words'] for quote in dated if holds_the_words(quote['words'], volume))
+        found.append(f'"notes" ({kind}): the words quoted from the date field hold the page\'s word for the volume ({said!r}): the page '
+                     f'says of what the year is the year, and the note for that is "{YEAR_OF_THE_WORK}"')
     readings = readings_of_the_print(record)
     lettered_years = [reading for reading in readings if YEAR_IN_FIGURES.search(reading)]
     if lettered_years:
