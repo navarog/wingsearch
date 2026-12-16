@@ -160,6 +160,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.',
     'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.',
     'The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.',
+    'A note written by hand on the print seems to name a book; it was not read for certain, and the credit names the collection that the page of this plate names.',
     'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone

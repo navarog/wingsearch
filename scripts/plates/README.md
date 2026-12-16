@@ -3154,6 +3154,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `volume-margins-cropped` | a leaf of a book whose record at the Internet Archive, the library's record of the scanned copy, says that some of its plates have cropped margins, and does not say which | the record's words, with their field | "The library's record of the scanned book says: "…". It does not say which plates, so whether this plate is one of them is not known.", with the record's own words on the margins |
 | `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." |
 | `date-of-the-album` | the date of its credit is a span of two years that the date field of its own page gives, which is the span the title of the album ends with, and no reading of the sheet found a year on it | the words of the page's date field and the title of the album, each as the record quotes it; no year of the sheet and nothing else | "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." |
+| `hand-note-of-a-book` | somebody wrote a note on the print by hand that seems to name a book the print belongs to; two readings give it with doubt, and which book the print was made for was read on no page | what each of two readers read for certain of the note by hand, as two lists of its pieces that are alike (`readings`), and the words of the plate's own page for the work the credit names, as the record quotes them (`read.work`) | "A note written by hand on the print seems to name a book; it was not read for certain, and the credit names the collection that the page of this plate names." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4491,6 +4492,38 @@ The kind's name, its first form and that form's sentence are as they were. No pl
 with the form itself, and the rule is shown on a changed copy of a file of the pack and on a
 made-up file page. The Willie-Wagtail's plate (card 356) carries a note of this form since
 16 December 2026, which came into the pack with it.
+
+**`hand-note-of-a-book`: a note by hand on the print seems to name a book, and was not read for
+certain** (answered on 16 December 2026). Somebody can have written a note on a print, in pencil
+or in ink, that seems to name a book the print belongs to, where two readings of the scan, made
+apart, give the note with doubt and no page that was read names that book:
+
+```json
+"work": "Iconographia Zoologica",
+"notes": [{ "kind": "hand-note-of-a-book",
+            "readings": [["Ex. Gal", "de", "Ois"], ["Ex. Gal", "de", "Ois"]],
+            "quotes": [{ "field": "Notes", "words": "This object is part of the collection Iconographia Zoologica" }] }]
+```
+
+`readings` is what each of the two readers read for certain of the note by hand: two lists of
+its pieces, in the order they stand, and the two lists are alike. **What one reader alone gives,
+or gives with a doubt, is in neither list**, and no piece has a mark of doubt (a square bracket,
+a question mark). The quotes are of the plate's own page, each with its field: the words the
+record quotes for its work (`read.work`), which hold the work the credit names. The credit is
+given the kind alone, and its sentence has no place: it says that a note written by hand on the
+print seems to name a book, that it was not read for certain, and that the credit names the
+collection that the page of the plate names. **It gives no word of the note by hand, and it never
+says that the plate is from that book.** The kinds for a word of a name that was not read for
+certain (`name-word-unsure`), for a name that the plate's own book ties (`name-tie-book`) and for
+a year whose part of the work is not named (`part-of-work-not-named`) each refuse such an entry:
+the first is for the first word of the card's scientific name, the second for a leaf of a book,
+the third for a record with one year. The import refuses the note with a piece that one reader
+alone gives, with the same pieces in another order, with a piece that has a mark of doubt, with
+the two readings as two lines and with one reading, with words that the record does not quote
+for its work or words of another page, where the quoted words do not hold the work the credit
+names, on a record that names no work, and with a name of a book, a work, a sentence or anything
+else typed into it. No plate came in with the kind itself, and the rule is shown on a file of
+the pack whose record quotes its page for its work.
 
 ### How a name is tied
 

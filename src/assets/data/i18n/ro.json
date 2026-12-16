@@ -15473,6 +15473,9 @@
     },
     "The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.": {
       "Translated": null
+    },
+    "A note written by hand on the print seems to name a book; it was not read for certain, and the credit names the collection that the page of this plate names.": {
+      "Translated": null
     }
   },
   "parameters": {
