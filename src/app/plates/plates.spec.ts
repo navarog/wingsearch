@@ -2424,7 +2424,8 @@ describe('historical plates', () => {
           'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-          'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped']
+          'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
+          'maker-not-a-person', 'date-of-the-album']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
