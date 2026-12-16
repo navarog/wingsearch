@@ -1387,3 +1387,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	species	https://species.wikimedia.org/wiki/Argusianus_argus	2026-12-12T10:41:03Z	85102	9ed68f1ab3de69c4834bf46f896f50a983f8fa0a30b24d161112bc464266f1ae
 460	page	https://commons.wikimedia.org/wiki/File:Cuvier-21_Drongo_%C3%A0_raquettes_et_Phibalure_%C3%A0_queue_fourchue.jpg	2026-12-11T23:45:54Z	102356	3e3a842098c6970757582c719e1156427acbd56d583865c81aa10f983f75649a
 460	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Cuvier-21_Drongo_%C3%A0_raquettes_et_Phibalure_%C3%A0_queue_fourchue.jpg/960px-Cuvier-21_Drongo_%C3%A0_raquettes_et_Phibalure_%C3%A0_queue_fourchue.jpg	2026-12-09T15:52:43Z	123189	91903765589086029900dda65601051fbeda3003a2ec800025176d634bcf256e
+315	page	https://commons.wikimedia.org/wiki/File:Biziura_lobata_1838.jpg	2026-12-09T15:38:56Z	112594	3ee2a3d335ad2642da0029b51922633dd71286a7c0f8e89ad3d9f17689bb6742
+315	rendition	https://upload.wikimedia.org/wikipedia/commons/3/3b/Biziura_lobata_1838.jpg	2026-12-15T18:45:23Z	1924380	51decbf4409f604fe15e3f5c293c079144f256ddc7f4e11b0756ca77aa554ef2
