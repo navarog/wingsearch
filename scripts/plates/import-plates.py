@@ -386,7 +386,22 @@ PUBLISHED_BEFORE = US_PUBLISHED_BEFORE
 # The grounds that name who died last of those who drew the plate, and the year ("evidence.last",
 # "evidence.died"), with the latest year each allows.
 DIED_BY = {'artist': ARTIST_DIED_BY, DIED_BY_1955: PAINTER_DEAD_BY}
-GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', DIED_BY_1955)
+# 'made-by-1849': a drawing or a painting whose page tells of no print and no publication of it, made in 1849 or
+# earlier, where its page states the public domain (answered on 16 December 2026, README). Every older ground
+# rests on a print or a publication, on a year of death or on rights that were given up, and such a sheet has
+# none of them: its page says what it is and when it was made. The arithmetic is that of 'printed-by-1849', and
+# the ground types no number of its own: whoever made a sheet by PRINTED_BY was by then no younger than 16, so
+# died by PAINTER_DEAD_BY. No year of a death is asked and none is claimed. The ground does not say that the
+# sheet was never printed, which no page can show: it holds where the record quotes no print and no publication.
+# The record says which of the two the sheet is ("evidence.made"), in words of its own page ("read.made"), and
+# its date is the year, or the span of years, of making as the page's date field gives it.
+MADE_BY_1849 = 'made-by-1849'
+MADE = ('drawing', 'painting')
+MADE_WORDS = {'drawing': re.compile(r'\b(?:drawings?|sketch(?:es)?)\b', re.I), 'painting': re.compile(r'\bpaintings?\b', re.I)}
+# The words by which a quoted passage speaks of a print or of a publication.
+PRINT_OR_PUBLICATION = re.compile(r'\b(?:print(?:s|ed|er|ers|ing)?|publish(?:ed|er|ers|ing)?|publications?|engrav(?:ed|er|ers|ing|ings)|'
+                                  r'lithograph(?:s|ed|er|ers|y)?|etch(?:ed|ing|ings)|editions?)\b', re.I)
+GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', DIED_BY_1955, MADE_BY_1849)
 # 'cc0': whoever made the picture gave up their rights in it with Creative Commons' CC0 1.0. That is
 # no licence that asks for anything: the record quotes the page's statement of it and names the
 # maker, and the credit says it as a ground. Its text was read on 9 December 2026 (README).
@@ -741,6 +756,8 @@ def ground_problems(record):
 
     if ground == CC0:
         return cc0_problems(record)
+    if ground == MADE_BY_1849:
+        return made_problems(record)
 
     found = []
     if not text(evidence.get('read')):
@@ -835,6 +852,71 @@ def ground_problems(record):
         elif not any(isinstance(entry, dict) and entry.get('who') == painter['who'] and entry.get('died') == painter['died']
                      and str(painter['died']) in text(entry.get('words')) for entry in (record.get('read') or {}).get('died') or []):
             found.append('"read.died": the words that give the year in "evidence.painter" for that person')
+    return found
+
+
+def made_problems(record):
+    """What the ground 'made-by-1849' needs (answered on 16 December 2026): a drawing or a painting, made in 1849 or
+    earlier, whose page states the public domain and of which the record quotes no print and no publication.
+
+    Each of the four things is the plate's own page's: (a) its statement of the public domain ("pageSays.licence",
+    as the import reads every page's statement of rights: a notice that no known restrictions exist is none); (b)
+    its words that the sheet is a drawing or a painting ("read.made", each with its field), and the record says
+    which of the two ("evidence.made"); (c) the year of making, or the span of years, in its date field ("date",
+    "read.date" with the field "Date"), whose latest year is PRINTED_BY or earlier and stands under
+    "evidence.latest", where the grounds that rest on a year hold theirs; (d) the record is of a file's page and
+    not of a leaf of a book, and nothing it holds or quotes speaks of a publisher, a place or a year of a
+    publication, or of a print. No year of a death is asked, and a record that gives one as what the ground rests
+    on is refused: such a plate stands on a ground that rests on its makers. A licence does not stand beside it."""
+    evidence, says, read = record.get('evidence') or {}, record.get('pageSays') or {}, record.get('read') or {}
+    found, date = [], text(record.get('date'))
+    if not text(evidence.get('read')):
+        found.append('"evidence.read": where the year the ground rests on was read')
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"source.name": the ground {MADE_BY_1849} is for a drawing or a painting whose own page at {COMMONS} says '
+                     f'what it is and when it was made; a leaf of a book is a print and stands on a ground of a print')
+    if not PUBLIC_DOMAIN.search(text(says.get('licence'))):
+        found.append(f'"pageSays.licence": the ground {MADE_BY_1849} rests on the page\'s own statement that the sheet is in the '
+                     f'public domain; a notice that no known restrictions exist is none')
+    made, entries = evidence.get('made'), read.get('made')
+    if made not in MADE:
+        found.append(f'"evidence.made": which of the two the sheet is ({" or ".join(MADE)}), as its own page says it in words')
+    elif not (isinstance(entries, list) and entries and all(
+            isinstance(entry, dict) and text(entry.get('words')) and text(entry.get('field')) and 'in' not in entry and 'on' not in entry
+            for entry in entries)):
+        found.append(f'"read.made": the words of the plate\'s own page that say that the sheet is a {made}, each with its field ("field")')
+    elif not any(MADE_WORDS[made].search(entry['words']) for entry in entries):
+        found.append(f'"read.made": the words quoted do not say that the sheet is a {made}: the ground {MADE_BY_1849} is for a sheet '
+                     f'whose own page says in words that it is one')
+    latest, year = evidence.get('latest'), latest_year(date)
+    dated = ' | '.join(text(entry.get('words')) for entry in read.get('date') or [] if in_the_date_field(entry)) if isinstance(read.get('date'), list) else ''
+    years = years_of(date)
+    if not re.fullmatch(r'(?:\d{4}–)?\d{4}', date):
+        found.append(f'"date": {date!r} is not a year, or a span of years, of making that was read: the ground {MADE_BY_1849} takes '
+                     f'no "c.", no year in brackets and no "before"')
+    elif latest != year:
+        found.append(f'"evidence.latest": {latest!r} is not the latest year of {date!r}, which is {year}')
+    elif year > PRINTED_BY:
+        found.append(f'"evidence.latest": made in {year}, not by {PRINTED_BY}')
+    elif not all(each in dated or (i > 0 and re.search(rf'{years[0]}\D{{1,3}}{each[2:]}(?!\d)', dated)) for i, each in enumerate(years)):
+        found.append(f'"read.date": on the ground {MADE_BY_1849} the year of making, or each year of its span, is quoted from the '
+                     f'date field of the plate\'s own page ("field": "Date"): no field of the page holds {date!r} so')
+    if evidence.get('publishedIn') is not None or read.get('publishedIn') is not None or any(name in says for name in ('publisher', 'volume')):
+        found.append(f'"evidence.publishedIn", "read.publishedIn", "pageSays.publisher" or "pageSays.volume": the record names a '
+                     f'publisher or a place of publication, and the ground {MADE_BY_1849} is for a sheet of which the record quotes no '
+                     f'print and no publication; a plate that was published stands on a ground of a print')
+    spoken = next(((name, text(entry.get('words'))) for name, quotes in read.items() if isinstance(quotes, list)
+                   for entry in quotes if isinstance(entry, dict) and PRINT_OR_PUBLICATION.search(text(entry.get('words')))), None)
+    if spoken:
+        found.append(f'"read.{spoken[0]}": the words quoted speak of a print or of a publication ({spoken[1]!r}), and the ground '
+                     f'{MADE_BY_1849} is for a sheet of which the record quotes no print and no publication')
+    if any(evidence.get(name) is not None for name in ('last', 'died', 'names', 'painter', 'others')) or read.get('died') is not None:
+        found.append(f'"evidence.last", "evidence.died", "evidence.names", "evidence.painter", "evidence.others" or "read.died": the '
+                     f'ground {MADE_BY_1849} asks no year of a death and rests on none; a plate whose maker\'s year of death was read '
+                     f'stands on a ground that rests on its makers ({", ".join(DIED_BY)})')
+    if record.get('licence') is not None:
+        found.append(f'"licence": the ground {MADE_BY_1849} stands alone: a sheet whose page states a licence that asks for credit '
+                     f'is told by that licence, on a ground that takes one beside it or on the licence alone')
     return found
 
 
@@ -6779,6 +6861,8 @@ def credit(record):
         'scan': record['scan'].get('cite') or record['scan'].get('by'),
         'page': record['scan']['page'],
         'ground': ground,
+        # On the ground 'made-by-1849', which of the two the sheet is, a drawing or a painting: the line about the ground says it.
+        'made': evidence.get('made') if ground == MADE_BY_1849 else None,
         # For the artist ground and for 'died-by-1955', who died last of those who drew the plate
         # (last_counted()), which the line about the ground names with the year; beside a ground that
         # rests on a year alone, the painter who is known to have died less than 100 years ago.
@@ -6919,6 +7003,8 @@ def summary(record):
         others = ''.join(f"; {other['who']} ({other['what']}): {other['died']}" for other in evidence.get('others') or [])
         rests = (f"{DIED_BY_1955}: {evidence['last']} died in {evidence['died']} (names: {evidence['names']}), "
                  f"published in {record['date']}{others}")
+    elif ground == MADE_BY_1849:
+        rests = f"{MADE_BY_1849}: a {evidence['made']}, made in {record['date']} by the date field of its page"
     else:
         place = f", in the {evidence['publishedIn']}" if evidence.get('publishedIn') else ''
         painter = f"; {evidence['painter']['who']} died in {evidence['painter']['died']}" if evidence.get('painter') else ''

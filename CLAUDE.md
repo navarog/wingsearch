@@ -2065,6 +2065,18 @@ with a second person under `read.died` who died in 1960,
 and with a year of publication that is missing,
 that is 1929,
 "c. 1910" or a span that ends in 1930,
+on a made-up drawing that was made by 1849 and whose page states the public domain,
+which passes with the word for what the sheet is in its credit,
+also with a span of years of making and as a painting,
+and is refused with a year of making after 1849,
+with a date that the page's date field does not hold,
+with a page that states no public domain or only that no known restrictions exist,
+without the page's words for a drawing or a painting,
+as a leaf of a book,
+with a publisher,
+a place of publication or quoted words that speak of a print,
+with a year of death given as what the ground rests on,
+and with a licence beside the ground,
 on a made-up plate that prints another name than its card's,
 whose credit says which,
 on an edited picture under a licence,
@@ -16317,7 +16329,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   - **The ground is said plate by plate.**
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
-    one of seven sentences (`GROUND_TEXT`),
+    one of eight sentences (`GROUND_TEXT`),
+    of which the eighth has a second form for a sheet that is a painting (`GROUND_TEXT_PAINTING`),
     with the one who died last of those who drew the plate,
     and the year,
     after the `artist` ground.
@@ -16593,7 +16606,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons and leaves of books at the Internet Archive,
   and a plate from another source passes with the same record;
   `test/plates.test.mjs` runs the import on two made-up plates from a book.
-  A plate passes on one of the seven public-domain grounds,
+  A plate passes on one of the eight public-domain grounds,
   on a licence the script's `ALLOWED_LICENCES` lists,
   or on both;
   the sixth ground,
@@ -16603,6 +16616,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the seventh,
   `died-by-1955`,
   rests on two years that were read ("The ground of the two years" below);
+  the eighth,
+  `made-by-1849`,
+  is for a drawing or a painting that its page tells no print of ("The ground of a drawing or a painting" below);
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
@@ -17025,6 +17041,38 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The import reads one record and cannot tell which ground would also carry it: that is for whoever writes the record.
   The credit says both years, under the plate and in the list.
   The import takes it only with the two years quoted, and `test/plates.test.mjs` runs it on a made-up plate with each fault.
+  **The ground of a drawing or a painting.**
+  The eighth ground,
+  `made-by-1849`,
+  was answered on 16 December 2026:
+  a drawing or a painting that was never printed may come into the pack where its page states the public domain and says the year of making in words,
+  1849 or earlier.
+  Every older ground rests on a print or a publication, on a year of death or on rights that were given up.
+  The arithmetic is that of the ground for a plate in print by 1849,
+  and the ground types no number of its own:
+  whoever made a sheet by 1849 was by then no younger than 16,
+  so died by 1955 (`PRINTED_BY` and `PAINTER_DEAD_BY` in the import).
+  No year of a death is asked, and none is claimed.
+  The ground holds only where four things stand in the record,
+  each the plate's own page's:
+  its statement of the public domain (`pageSays.licence`; a notice that no known restrictions exist is none),
+  its words that the sheet is a drawing or a painting (`read.made`, with which of the two under `evidence.made`),
+  the year of making,
+  or the span of years,
+  in its date field (the latest year under `evidence.latest`),
+  and that the record is of a file's page,
+  not of a leaf of a book,
+  and names no publisher,
+  no place and no year of a publication and quotes no print.
+  **The ground does not say that the sheet was never printed**, which no page can show: it holds where the record quotes no print and no publication, and its line speaks of the making alone.
+  The credit's line says that the sheet is a drawing,
+  or a painting,
+  that its date is when it was made,
+  as its page gives it,
+  and why that makes it free to show;
+  it names nobody and no year of anybody's death.
+  A licence does not stand beside the ground, and a record that gives a year of death as what the ground rests on is refused.
+  No plate of the pack stood on it when it came, and `test/plates.test.mjs` runs the import on a made-up drawing with each fault.
 - **The pictures are cut by `scripts/plates/cut-plate.py`**,
   the survey's cutter,
   in the repository so that a picture can be made again from its scan:
@@ -19931,6 +19979,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
   no workbook has them.
   Nor has one the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
+  Nor the two lines of the eighth ground, for a drawing and for a painting that was made by 1849.
   Five wordings were retired on 9 December 2026:
   the note's first paragraph and the list's first paragraph ("all in the public domain"),
   the list's third paragraph ("nothing in it was redrawn, recoloured, flipped or retouched"),

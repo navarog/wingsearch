@@ -403,6 +403,8 @@ const creditOf = plate => ({
     ...(scanOf(plate) === undefined ? {} : { scan: scanOf(plate) }),
     page: plate.scan.page,
     ...(plate.ground === undefined ? {} : { ground: plate.ground }),
+    // On the ground of a drawing or a painting that was made by 1849, which of the two the sheet is.
+    ...(plate.ground === 'made-by-1849' ? { made: plate.evidence.made } : {}),
     ...(DIED_BY_A_YEAR.includes(plate.ground) ? { last: plate.evidence.last, died: plate.evidence.died } : {}),
     ...(painterOf(plate) ? { last: painterOf(plate).who, died: painterOf(plate).died } : {}),
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
@@ -530,7 +532,7 @@ test('a credit under a licence names one the site owner allowed, the address of 
 //
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
 // still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
-const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', 'died-by-1955']
+const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', 'died-by-1955', 'made-by-1849']
 const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
@@ -2352,7 +2354,7 @@ const REFUSED = [
     ['a Commons plate without the file\'s address', changed(ONE, plate => delete plate.scan.original), /"scan\.original"/],
     ['no statement of the source that the plate is in the public domain', changed(ONE, plate => { plate.pageSays.licence = 'CC-BY-SA-4.0' }),
         /"pageSays\.licence": the source's own statement that the plate is in the public domain/],
-    ['no ground', changed(ONE, plate => delete plate.ground), /"ground": None is none of artist, before-1870, us-before-1929, old-publication, printed-by-1849, cc0, died-by-1955/],
+    ['no ground', changed(ONE, plate => delete plate.ground), /"ground": None is none of artist, before-1870, us-before-1929, old-publication, printed-by-1849, cc0, died-by-1955, made-by-1849$/m],
     ['a ground nobody decided', changed(ONE, plate => { plate.ground = 'old' }), /"ground": 'old' is none of/],
     ['no word on where the evidence was read', changed(ONE, plate => delete plate.evidence.read), /"evidence\.read"/],
 
@@ -3380,7 +3382,7 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
         const run = await runImport({ [LICENSED_ID]: licensed }, { pictures, mode: [] })
         assert.equal(run.code, 0, run.stderr)
         assert.deepEqual(run.written.credits, { [LICENSED_ID]: LICENSED_CREDIT })
-        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 0 died-by-1955; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; 1 picture files offered under a ShareAlike licence; /m)
+        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 0 died-by-1955, 0 made-by-1849; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; 1 picture files offered under a ShareAlike licence; /m)
         assert.equal(manifest[LICENSED].licence.offered, undefined, 'CC BY 2.0 asks for no licence on a changed picture')
 
         // It is held to the rule for licences: without whom to name, or under NC, it is refused.
@@ -3847,7 +3849,7 @@ test('a person\'s own picture under CC BY 4.0 passes without the marks of ShareA
         assert.equal(cc0.code, 0, cc0.stderr)
         assert.deepEqual(cc0.written.credits, { [LICENSED_ID]: WAIVED_CREDIT })
         assert.deepEqual(creditOf(waived), WAIVED_CREDIT)
-        assert.match(cc0.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 1 cc0, 0 died-by-1955; 0 under a licence that asks for credit; /m)
+        assert.match(cc0.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 1 cc0, 0 died-by-1955, 0 made-by-1849; 0 under a licence that asks for credit; /m)
 
         const refused = [
             ['no words of the page for CC0', plate => delete plate.read.cc0, /"read\.cc0": the words of the page that state CC0 1\.0, with its version or the address of its text/],
@@ -9663,7 +9665,7 @@ test('a made-up plate whose painter died by 1955 and that was published before 1
         assert.equal(MADE_UP_1955_CREDIT.year, '1912')
         const listed = await runImport({ [MADE_UP_ID]: madeUp }, { pictures })
         assert.match(listed.stdout, /died-by-1955: Cora Example died in 1941 \(names: printed\), published in 1912; W\. Sample \(put the plate on stone\): year not read$/m)
-        assert.match(listed.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 1 died-by-1955; /m)
+        assert.match(listed.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 1 died-by-1955, 0 made-by-1849; /m)
 
         // The latest years the ground takes: a painter who died in 1955 and a plate of a span that ends in 1928.
         const atTheEdge = await tried(plate => {
@@ -9748,6 +9750,136 @@ test('a made-up plate whose painter died by 1955 and that was published before 1
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }
+})
+
+// The eighth ground, 'made-by-1849' (answered on 16 December 2026): a drawing or a painting whose page tells of no
+// print and no publication of it, made in 1849 or earlier, where its page states the public domain. Every older
+// ground rests on a print or a publication, on a year of death or on rights that were given up. This one holds
+// where four things stand in the record, each the plate's own page's: its statement of the public domain (a
+// notice that no known restrictions exist is none); its words that the sheet is a drawing or a painting, with
+// which of the two it is; the year of making, or the span of years, in its date field, the latest of them 1849
+// or earlier; and that the record is of a file's page, not of a leaf of a book, and quotes no print and no
+// publication. The arithmetic is that of the ground for a plate in print by 1849 (whoever made a sheet by 1849
+// died by 1955), and no year of a death is asked or claimed. The ground does not say that the sheet was never
+// printed. No plate of the pack stood on it when the rule came, so the rule is shown on a made-up drawing: the
+// pack's first plain file of Wikimedia Commons on the ground of a plate in print by 1849, made into one, with
+// quotes of its own (the record of a print quotes a print).
+const PLAIN_COMMONS_BY_1849 = some(plate => plate.ground === 'printed-by-1849' && plate.source.name === COMMONS && plate.notes === undefined
+    && plate.licence === undefined && /^\d{4}$/.test(plate.date) && plate.read.date.some(entry => entry.field === 'Date' && entry.words.includes(plate.date)))
+const BOOK_BY_1849 = some(plate => plate.ground === 'printed-by-1849' && fromABook(plate) && plate.notes === undefined)
+const asADrawing = plate => {
+    plate.ground = 'made-by-1849'
+    plate.evidence = { latest: plate.evidence.latest, made: 'drawing', read: 'the date field of the scan\'s page' }
+    plate.work = 'Drawings of birds'
+    plate.read.work = [{ field: 'Album title', words: 'Collection 3: Drawings of birds' }]
+    plate.read.made = [{ field: 'Album title', words: 'Collection 3: Drawings of birds' }]
+    plate.read.name = [{ field: 'Description', words: `${plate.bird} [${plate.scientific}]` }]
+}
+test('a made-up drawing that was made by 1849 and whose page states the public domain passes, and its credit says that it is a drawing', needsPython, async () => {
+    const drawn = changed(PLAIN_COMMONS_BY_1849, asADrawing)
+    const madeUp = drawn[PLAIN_COMMONS_BY_1849]
+    const tried = change => { const plate = structuredClone(madeUp); change(plate); return runImport({ [PLAIN_COMMONS_BY_1849]: plate }) }
+    const run = await runImport(drawn)
+    assert.equal(run.code, 0, run.stderr)
+    assert.match(run.stdout, new RegExp(String.raw`made-by-1849: a drawing, made in ${madeUp.date} by the date field of its page`))
+    assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 0 died-by-1955, 1 made-by-1849; /m)
+    // The credit carries the ground and which of the two the sheet is, and no year of anybody's death.
+    const credit = creditOf(madeUp)
+    assert.equal(credit.ground, 'made-by-1849')
+    assert.equal(credit.made, 'drawing')
+    assert.equal(credit.last, undefined)
+    assert.equal(credit.died, undefined)
+    const written = await runImport(drawn, { mode: [] })
+    assert.equal(written.code, 0, written.stderr)
+    assert.deepEqual(written.written.credits, { [PLAIN_COMMONS_BY_1849]: credit })
+
+    // What the ground takes at its edges: a span of years of making, a sheet of 1849, and a painting.
+    const dated = (plate, date, latest, words = date) => { plate.date = date; plate.evidence.latest = latest; plate.read.date = [{ field: 'Date', words }] }
+    const span = await tried(plate => dated(plate, '1791–1792', 1792, '1791-1792'))
+    assert.equal(span.code, 0, span.stderr)
+    assert.match(span.stdout, /made-by-1849: a drawing, made in 1791–1792 by the date field of its page/)
+    const atTheEdge = await tried(plate => dated(plate, '1849', 1849))
+    assert.equal(atTheEdge.code, 0, atTheEdge.stderr)
+    const painted = await tried(plate => { plate.evidence.made = 'painting'; plate.read.made = [{ field: 'Medium', words: 'an oil painting on panel' }] })
+    assert.equal(painted.code, 0, painted.stderr)
+    assert.match(painted.stdout, /made-by-1849: a painting, made in/)
+
+    // And the rule can fail.
+    const refused = [
+        // (c) The year of making.
+        ['a sheet made in 1850', plate => dated(plate, '1850', 1850), /"evidence\.latest": made in 1850, not by 1849/],
+        ['a span that ends in 1850', plate => dated(plate, '1848–1850', 1850, '1848-1850'), /"evidence\.latest": made in 1850, not by 1849/],
+        ['"c. 1790" is not a year that was read', plate => dated(plate, 'c. 1790', 1790),
+            /"date": 'c\. 1790' is not a year, or a span of years, of making that was read: the ground made-by-1849 takes no "c\.", no year in brackets and no "before"/],
+        ['"before 1800"', plate => dated(plate, 'before 1800', 1800), /"date": 'before 1800' is not a year, or a span of years, of making that was read/],
+        ['the latest year is not the record\'s', plate => { plate.evidence.latest -= 1 }, /"evidence\.latest": \d+ is not the latest year of/],
+        ['a date that no field of the page holds: the year is quoted from the description', plate => { plate.read.date = [{ field: 'Description', words: `drawn in ${plate.date}` }] },
+            /"read\.date": on the ground made-by-1849 the year of making, or each year of its span, is quoted from the date field of the plate's own page \("field": "Date"\)/],
+        ['a date that no field of the page holds: one year of the span is in the date field, the other elsewhere', plate => {
+            dated(plate, '1791–1792', 1792, '1792'); plate.read.date.push({ field: 'Description', words: 'begun in 1791' })
+        }, /"read\.date": on the ground made-by-1849 the year of making, or each year of its span, is quoted from the date field/],
+        ['the year is quoted from another page', plate => { plate.read.date = [{ in: 'https://commons.wikimedia.org/wiki/Category:Drawings', words: plate.date }] },
+            /"read\.date": on the ground made-by-1849 the year of making, or each year of its span, is quoted from the date field/],
+        // (a) The page's statement of the public domain.
+        ['a page that states no public domain', plate => { plate.pageSays.licence = 'Attribution only license' },
+            /"pageSays\.licence": the ground made-by-1849 rests on the page's own statement that the sheet is in the public domain; a notice that no known restrictions exist is none/],
+        ['a page that states only that no known restrictions exist', plate => { plate.pageSays.licence = 'No known copyright restrictions' },
+            /"pageSays\.licence": the ground made-by-1849 rests on the page's own statement that the sheet is in the public domain; a notice that no known restrictions exist is none/],
+        // (b) The page's words that the sheet is a drawing or a painting.
+        ['the record does not say which of the two the sheet is', plate => delete plate.evidence.made,
+            /"evidence\.made": which of the two the sheet is \(drawing or painting\), as its own page says it in words/],
+        ['a third thing', plate => { plate.evidence.made = 'print' }, /"evidence\.made": which of the two the sheet is \(drawing or painting\)/],
+        ['no words quoted for a drawing', plate => delete plate.read.made,
+            /"read\.made": the words of the plate's own page that say that the sheet is a drawing, each with its field \("field"\)/],
+        ['the words quoted do not say that the sheet is a drawing', plate => { plate.read.made = [{ field: 'Album title', words: 'Collection 3: Birds' }] },
+            /"read\.made": the words quoted do not say that the sheet is a drawing/],
+        ['a drawing whose page\'s words say a painting', plate => { plate.read.made = [{ field: 'Medium', words: 'an oil painting on panel' }] },
+            /"read\.made": the words quoted do not say that the sheet is a drawing/],
+        ['the words are quoted without their field', plate => delete plate.read.made[0].field, /"read\.made": the words of the plate's own page that say that the sheet is a drawing, each with its field/],
+        ['the words are of another page', plate => { plate.read.made = [{ in: 'https://commons.wikimedia.org/wiki/Category:Drawings', words: 'Drawings' }] },
+            /"read\.made": the words of the plate's own page that say that the sheet is a drawing, each with its field/],
+        // (d) No publisher, no place and no year of a publication, and no print.
+        ['a record that quotes a publisher', plate => { plate.read.publishedIn = [{ field: 'Publisher', words: 'London : Longman' }] },
+            /"evidence\.publishedIn", "read\.publishedIn", "pageSays\.publisher" or "pageSays\.volume": the record names a publisher or a place of publication/],
+        ['a record that gives a place of publication', plate => { plate.evidence.publishedIn = 'United States' },
+            /the record names a publisher or a place of publication, and the ground made-by-1849 is for a sheet of which the record quotes no print and no publication/],
+        ['a title that speaks of a publication', plate => { plate.read.work = [{ field: 'Album title', words: 'Drawings of birds, published in London' }] },
+            /"read\.work": the words quoted speak of a print or of a publication \('Drawings of birds, published in London'\)/],
+        ['a description that speaks of a print', plate => { plate.read.name.push({ field: 'Description', words: 'Plate 142, engraved after this drawing' }) },
+            /"read\.name": the words quoted speak of a print or of a publication/],
+        // No year of a death, and no licence beside it.
+        ['a year of death as what the ground rests on', plate => { plate.evidence.last = plate.artist; plate.evidence.died = 1855 },
+            /"evidence\.last", "evidence\.died", "evidence\.names", "evidence\.painter", "evidence\.others" or "read\.died": the ground made-by-1849 asks no year of a death and rests on none/],
+        ['a licence beside the ground', plate => { plate.licence = structuredClone(plates[LICENSED].licence) },
+            /"licence": the ground made-by-1849 stands alone/],
+        ['nothing on where the year was read', plate => delete plate.evidence.read, /"evidence\.read": where the year the ground rests on was read/],
+    ]
+    const runs = []
+    for (let at = 0; at < refused.length; at += 8)
+        runs.push(...await Promise.all(refused.slice(at, at + 8).map(([, change]) => tried(change))))
+    refused.forEach(([what, , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+        assert.match(runs[at].stderr, /nothing written\.\n$/, what)
+    })
+
+    // A leaf of a book is a print: its record does not come onto this ground.
+    const leaf = await runImport(changed(BOOK_BY_1849, plate => {
+        asADrawing(plate)
+        plate.read.name = [{ on: 'plate', words: plate.bird }]
+        plate.read.date = [{ field: 'Date', words: plate.date }]
+    }))
+    assert.notEqual(leaf.code, 0, 'a leaf of a book made into a drawing: the import took it')
+    assert.match(leaf.stderr, /"source\.name": the ground made-by-1849 is for a drawing or a painting whose own page at Wikimedia Commons says what it is and when it was made; a leaf of a book is a print and stands on a ground of a print/)
+
+    // And the ground it is the sibling of says what it said: the record the drawing was made of passes as it is,
+    // on the ground of a plate in print by 1849, and a span of years is still no year of printing there.
+    const printed = await runImport({ [PLAIN_COMMONS_BY_1849]: plates[PLAIN_COMMONS_BY_1849] })
+    assert.equal(printed.code, 0, printed.stderr)
+    assert.match(printed.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 1 printed-by-1849, 0 cc0, 0 died-by-1955, 0 made-by-1849; /m)
+    const spanInPrint = await runImport(changed(PLAIN_COMMONS_BY_1849, plate => { plate.date = '1791–1792'; plate.evidence.latest = 1792; plate.read.date = [{ field: 'Date', words: '1791-1792' }] }))
+    assert.notEqual(spanInPrint.code, 0)
+    assert.match(spanInPrint.stderr, /"date": the one year the plate was in print, from the volume's title page/)
 })
 
 // A plate can print another name for its bird than the card has: an older name, or the name of a race. The record

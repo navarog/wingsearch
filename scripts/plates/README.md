@@ -104,7 +104,7 @@ One entry per plate, by card id:
 | `source.name`, `source.page` | what the source is called, and the address of its page for the plate. For a book: the book's record |
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
-| `ground` | why the plate is in the public domain: one of the seven grounds below. A plate that rests on a licence alone has none |
+| `ground` | why the plate is in the public domain: one of the eight grounds below. A plate that rests on a licence alone has none |
 | `evidence` | what the ground rests on, and `evidence.read`: where that was read. A record that rests on a licence alone needs none |
 | `licence` | the licence that asks for credit, where the page of the scan or of the picture states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them); `of`, `holder`, `title` and `notice` where they apply; and for a ShareAlike licence `offered` (the licence this site's picture is offered under) and `freer` (which freer pictures of the bird were looked at). "A licence that asks for credit", below, has each |
 | `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
@@ -321,7 +321,7 @@ The years of death of the artists these plates print (John and Elizabeth Gould, 
 Henry Constantine Richter, William Matthew Hart, John Gerrard Keulemans) are quoted from the
 people's own pages on Wikimedia Commons, which the table already had.
 
-## The seven grounds
+## The eight grounds
 
 The ground says what must be true. The record says where that was read.
 
@@ -333,7 +333,8 @@ The ground says what must be true. The record says where that was read.
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 56 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 22 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
-| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 9 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
+| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 9 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and | `made-by-1849` | the sheet is a drawing or a painting of which its page tells no print and no publication, it was made in 1849 or earlier, and its page states the public domain; so whoever made it cannot have died after 1955, which is more than 70 years ago | 0 | a file of Wikimedia Commons, never a leaf of a book; `pageSays.licence`: the page's statement of the public domain (a notice that no known restrictions exist is none); `evidence.made`: `"drawing"` or `"painting"`, and `read.made`: the page's words that say so, each with its field; a `date` that is a year, or a span of years, of making, 1849 or earlier, quoted from the date field of its page (`read.date`), and the same year in `evidence.latest`; no publisher, no place and no year of a publication, no quoted words that speak of a print, no year of a death, and no `licence` |
+`read.date`: the words that give each year, each with the page it was read on |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
@@ -417,7 +418,31 @@ plate says of them and that the year was not read (`evidence.others`:
 alone. A year that was read goes under `read.died` like anyone's, and one later than 1955 keeps
 the plate out. The firm that printed a plate ("imp.") is no artist of it and is not named.
 
-On the six other grounds the source itself has to say that the plate is in the public domain
+**`made-by-1849` is for a drawing or a painting that its page tells no print of.** It is there since 16 December
+2026, when it was answered that a drawing or a painting that was never printed may come into the pack where its
+page states the public domain and says the year of making in words, 1849 or earlier. Every older ground rests on a
+print or a publication, on a year of death or on rights that were given up; a sheet of an album has none of them.
+The arithmetic is that of `printed-by-1849`, and the ground types no number of its own: whoever made a sheet by 1849
+was by then no younger than 16, so died by 1955 (`PRINTED_BY`, `PAINTER_DEAD_BY`). No year of a death is asked, and
+none is claimed. The ground holds only where four things stand in the record, each the plate's own page's. (a) The
+page states the public domain (`pageSays.licence`), as the import reads every page's statement of rights: a notice
+that no known restrictions exist is none, and no exception of the paragraph below holds here. (b) The page says in
+words that the sheet is a drawing or a painting: `evidence.made` says which of the two, and `read.made` quotes the
+words, each with its field (a drawing by "drawing" or "sketch", a painting by "painting"). (c) The page says the year
+of making: the `date` is a year, or a span of years, quoted from the page's date field, and its latest year, 1849 or
+earlier, stands in `evidence.latest`. (d) The record is of a file's page and not of a leaf of a book, and it names
+no publisher and no place of publication and quotes no words that speak of a print or of a publication. **The
+ground does not say that the sheet was never printed**, which no page can show: it holds where the record quotes no
+print and no publication, and its line in the credit speaks of the making alone: "Public domain: a drawing, dated
+by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is
+more than 70 years ago" (a painting has the same line with "a painting"). The import refuses a date whose latest
+year is after 1849, a date that the page's date field does not hold, a page that states no public domain or only
+that no known restrictions exist, a record without the page's words for a drawing or a painting, a leaf of a book,
+a record that names a publisher or a place of publication or quotes a print, a year of death given as what the
+ground rests on, and a licence beside the ground. No plate of the pack stood on it when it came:
+`test/plates.test.mjs` shows it on a made-up drawing.
+
+On the seven other grounds the source itself has to say that the plate is in the public domain
 (`pageSays.licence`), with three exceptions. One is a book whose record gives no statement of rights
 (`pageSays.rights`). The grounds that rest on years that were read allow that (`artist`,
 `us-before-1929`, `printed-by-1849`, `died-by-1955`), and the two that rest on the source's word
@@ -430,6 +455,7 @@ there. Beside another ground a notice is for the site owner to rule on, and the 
 The third exception is a page that states a licence in its licence box, which the review of the
 upload confirms, and nothing else of rights ("A licence that the page's box states and the review confirms", below): its record holds the ground and the
 licence together as well, and the same four grounds allow it.
+`made-by-1849` takes none of the three exceptions: it rests on the page's own statement, is for no book, and stands beside no licence.
 The years are fixed numbers, not "100 years before today": a rule that loosens by itself every
 January is one nobody decided.
 
@@ -599,7 +625,7 @@ is how the import, the record and the credit hold that. Every rule of it is show
 
 Each address is the one the licence's own text prints as its "Canonical URL". CC BY-SA 1.0 is not
 listed: its text lets a changed work go out under 1.0 alone (below). CC0 asks for no credit and is
-no licence of this table: it is a ground ("The seven grounds", above).
+no licence of this table: it is a ground ("The eight grounds", above).
 
 Another version is another text: read it, then list it, with the address of its text. So is a
 port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
@@ -912,7 +938,7 @@ quoted under `read.licence`, state CC0, however the page writes it (`CC0`, `CC-Z
 Universal Public Domain Dedication", "Creative Commons Zero", the address of CC0's text): a
 person's own picture, an account's own work and a scan alike, under CC BY as under CC BY-SA. The
 other way round is refused too: a record on the ground `cc0` whose page states a licence that asks
-for credit ("The seven grounds"). Before this rule such a picture came in under the less free of the
+for credit ("The eight grounds"). Before this rule such a picture came in under the less free of the
 two, and a ShareAlike one stood in the list of files. And a public-domain statement beside a
 person's own picture or an account's own work is read however the page writes its capitals
 ("Public Domain Dedication"). The rule reads CC0 and the Creative Commons BY licences; a licence of
@@ -2795,7 +2821,7 @@ The plate went through the three steps of "The edit" (above) before it came in. 
 |---|---|---|
 | Princess Stephanie's Astrapia (326) | The page: Description "Astrarchaia stephaniae = Astrapia stephaniae , referring to Princess Stephanie's Astrapia."; the credit is Gyula Madarász · Zeitschrift für die gesammte Ornithologie · 1885. The file has two versions, and its file history says of the current one, of 06:17, 3 May 2021: "lightened". The page's description spells the old name "Astrarchaia"; the print letters it "Astrarchia". The print: one picture on a page of a journal; above it at the left the journal's short title with the year 1885 and at the right "Taf. XVIII."; under the picture at the left "Madarász del. et lith.", in the middle a small fraction, at the right the printer's line, which ends "Grund imp"; the caption under it is "Astrarchia Stephaniae" in bold type, followed in thinner letters by words that begin "Finsch in li" and end in "sp." and the sign of a male. | edited after the cut (recut, background removed): the table of "The edit", above, has its row |
 
-The Princess Stephanie's Astrapia's record stands on another ground than it had while it was held back: `died-by-1955` in place of `old-publication`. It named, beside the year of the plate, the year in which the one who drew it died (Gyula Madarász, 1931: less than 100 years ago), and no plate of the pack does that; the ground `died-by-1955` is the one for such a plate ("The seven grounds", above: the one who painted or drew it died in 1955 or earlier, and the plate was published before 1929). The record quotes both years, as the records on that ground do: his death from the page's field "Author" (`read.died`), and the plate's year, 1885, from the page's field "Description" and from the plate's own heading (`read.date`).
+The Princess Stephanie's Astrapia's record stands on another ground than it had while it was held back: `died-by-1955` in place of `old-publication`. It named, beside the year of the plate, the year in which the one who drew it died (Gyula Madarász, 1931: less than 100 years ago), and no plate of the pack does that; the ground `died-by-1955` is the one for such a plate ("The eight grounds", above: the one who painted or drew it died in 1955 or earlier, and the plate was published before 1929). The record quotes both years, as the records on that ground do: his death from the page's field "Author" (`read.died`), and the plate's year, 1885, from the page's field "Description" and from the plate's own heading (`read.date`).
 
 Eight more plates have such a page (card 113, card 186, card 302, card 303, card 309, card 318, card 322 and card 374; card 322 is a file found by the bird's name, the others are of the first import); this section brings none of them, and the list of the plates that are held back, below, says which of them are out of the pack.
 
@@ -3882,7 +3908,7 @@ and `cc0`; `GROUNDS_WITHOUT_THE_YEAR` in the import), the quoted words hold the 
 counts (`evidence.latest`), the credit is told so (`rests`), and its sentence says in its second
 wording that the plate's public-domain ground rests on that date. On the ground `printed-by-1849`
 that is the second way a file of Wikimedia Commons can quote its year, beside the date field of
-its page (the table of "The seven grounds"): a page's date field can hold the day the file was
+its page (the table of "The eight grounds"): a page's date field can hold the day the file was
 put there. The import refuses the note without `of`, with words quoted from another page than the
 plate's own, with quoted words that do not hold the record's date, beside `year-not-known` and
 with anything else in it. No plate came in with the kind itself, and the rule is shown on the two
@@ -5970,7 +5996,7 @@ that the list quotes no longer ends "; no outline was marked for it".
 ### The plates of 10 December 2026
 
 Two things were answered on 10 December 2026: that a plate may stand on the two years of
-`died-by-1955` ("The seven grounds", above), and that a file whose page speaks as the holder of
+`died-by-1955` ("The eight grounds", above), and that a file whose page speaks as the holder of
 the file may be taken where the plate itself stands on a ground ("A page that speaks as the holder
 of the file", above). The files that either lets in were then gone through card by card, for birds
 that had no plate, and with them the other files of those birds: where a file with a plain ground
@@ -7017,7 +7043,7 @@ The White-Bellied Woodstar's plate: The plain cut kept the whole plant the bird 
 - the Grassland Sparrow's (628), the Horned Guan's (637) and the Red-Billed Scythebill's (661) have the note `maker-not-lettered` without a role: no signature and no maker's line was found on the scan, the credit names the one the page names (a category of the page for the Grassland Sparrow's, "The Zoology of the Voyage of H.M.S. Beagle. Part 3. Birds. 1838–1841 (John Gould)"; the Author field for the two others, "David William Mitchell (1813–1859)" and "in Alcide Dessalines d'Orbigny"), and the page does not say who drew the plate
 - the Squirrel Cuckoo's (686) has `maker-not-lettered` with the role author, because the page's Author field names the painter, and `picture-of-a-painting`: the file is taken from an article of 2009, which the page names as its source
 - the Limpkin's (643) has `maker-line-unread`, for the two small lines under the picture's lower corners, which neither of the two readings read letter for letter, and `year-of-the-work`: the credit's date, 1827–1838, is the span of the whole work
-- the Horned Guan's (637) has `year-of-the-work` too: its year, 1849, is the volume's; since its record moved to the ground `printed-by-1849` ("The seven grounds", above), the plate's public-domain ground rests on that year, and the note's sentence in the credit says so
+- the Horned Guan's (637) has `year-of-the-work` too: its year, 1849, is the volume's; since its record moved to the ground `printed-by-1849` ("The eight grounds", above), the plate's public-domain ground rests on that year, and the note's sentence in the credit says so
 - the Bee Hummingbird's (2001) and the White-Bellied Woodstar's (2007) have `maker-unsure`, whose two readings hold the one word of the maker's line that both readers read alike, "d.", and `two-years-on-page`: the page's Date field has 1877, and its Source field ends with another year, 1861
 - the Screaming Piha's (676) has `maker-unsure`, as its record came with it, for the two small lines under the picture's corners, of which the two readings give "delt" or "del" at the left and "sc" at the right and no name, and `name-tie-other-file`: the name written by hand on the mount, Lathria cinerea, which the page of another file of Wikimedia Commons sets equal to Lipaugus vociferans
 - the White-Throated Magpie-Jay's (705) has `name-tie-page-name`: its page names the bird Calocitta formosa, and two pages of categories of Wikimedia Commons tie that name to Cyanocorax formosus
@@ -7322,7 +7348,7 @@ One more bird that had no plate has one: Franklin's Gull (card 127), from a leaf
 
 **The leaf of a book at the Internet Archive.** The leaf is n83 of the scan of *The Book of Birds* (1918), from Smithsonian Libraries. It holds four framed pictures, two by two, each of another kind of bird, with a printed caption under each pair; the card's bird stands alone in the lower right frame, one adult with a dark hood on a stone in painted grass and water. The leaf's picture is in `fetched.tsv` as it was fetched on 5 December 2026, once; it is 1,284 pixels wide. The record of the book and the text of its scan are rows the table had already. The record quotes under `read.name` the caption of the right-hand pair as it was read on the leaf's picture, which no script reads, and the heading of the bird's account in the same book, as the text of the scan has it. The caption holds the card's English name, so the plate has no line under `species` and no note on how its name is tied.
 
-**The ground of the two years.** The book's title page, as the text of its scan has it, names Louis Agassiz Fuertes as the painter of its plates, and the record of the book at the Internet Archive gives his years, "Fuertes, Louis Agassiz, 1874-1927", and the book's year, 1918. So the plate stands on the ground `died-by-1955` ("The seven grounds", above), as the pack's two other plates of this painter and this book do, the Northern Bobwhite's (card 174) and the California Scrub-Jay's (card 583), and its record accounts for who painted it in the words of theirs: `evidence.names` is `review`, and `evidence.read` says where the painter's name and the two years were read. The credit says both years. The painter's initials in the paint of the scene are taken away with the scene, and the record quotes no line of the leaf for the painter.
+**The ground of the two years.** The book's title page, as the text of its scan has it, names Louis Agassiz Fuertes as the painter of its plates, and the record of the book at the Internet Archive gives his years, "Fuertes, Louis Agassiz, 1874-1927", and the book's year, 1918. So the plate stands on the ground `died-by-1955` ("The eight grounds", above), as the pack's two other plates of this painter and this book do, the Northern Bobwhite's (card 174) and the California Scrub-Jay's (card 583), and its record accounts for who painted it in the words of theirs: `evidence.names` is `review`, and `evidence.read` says where the painter's name and the two years were read. The credit says both years. The painter's initials in the paint of the scene are taken away with the scene, and the record quotes no line of the leaf for the painter.
 
 | plate | what the source gives and the print is lettered with | what became of the cut |
 |---|---|---|
@@ -8020,7 +8046,7 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 
 The option's name, the text of the note that opens when it is chosen,
 the credit's words, the sentence that a plate's painted scene was left out, the four paragraphs
-of the list of credits (the first is two strings), the six grounds, the three sentences a ground
+of the list of credits (the first is two strings), the lines of the eight grounds (the eighth has two, for a drawing and for a painting), the three sentences a ground
 can have beside it, the sentence about a name that was first another bird's, the seven about a
 licence (four forms of the credit's line, "cut to the card", "painted scene removed" and the
 sentence about the licence a picture is offered under), and the line of an edited plate with its
@@ -8041,6 +8067,7 @@ one; no native speaker has read those translations. Lithuanian and Turkish are s
 The strings about a licence (the four forms of the credit's line, "cut to the card", "painted
 scene removed", the sentence about the licence a picture is offered under and the list's paragraph) came later and without
 translations, and show in English in every language. So does the sixth ground, CC0.
+So do the two lines of the eighth ground, for a drawing and for a painting that was made by 1849.
 So do the six about a plate that was edited after the cut: the line "Edited for Wingsearch:
 {what}", the four things that can have been done ("recut", "frame removed", "background removed",
 "edges softened", which are the words `style/plate_style.py` writes into a record and the import

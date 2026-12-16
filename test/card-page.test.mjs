@@ -81,7 +81,7 @@ test('the page takes its words from the translation, and the test finds them', (
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
     assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
-  assert.equal(grounds.length, 7, `the seven grounds: ${grounds.join(' | ')}`);
+  assert.equal(grounds.length, 8, `the eight grounds: ${grounds.join(' | ')}`);
   assert.deepEqual(facts, ['The source states no rights in its record of the book.',
     'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.',
     'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.',

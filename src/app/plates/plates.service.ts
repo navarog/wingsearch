@@ -12,9 +12,12 @@ import { PLATES } from '../store/asset-packs'
  * `cc0` is another kind than the five before it: not the age of a plate, but its maker's own word
  * that they gave up their rights in the picture. `died-by-1955` rests on two years that were read:
  * everyone who painted or drew the plate died in 1955 or earlier, and the plate was published
- * before 1929; the credit prints both years.
+ * before 1929; the credit prints both years. `made-by-1849` is for a drawing or a painting whose page
+ * tells of no print and no publication of it: its page states the public domain and gives the year,
+ * or the span of years, in which it was made, 1849 or earlier.
  */
 export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849' | 'cc0' | 'died-by-1955'
+  | 'made-by-1849'
 
 /**
  * What the cutter left out of a plate for this site besides the paper around the picture.
@@ -230,6 +233,8 @@ export interface PlateCredit {
   page: string
   /** Why the plate is in the public domain. A plate that rests on its licence alone has none. */
   ground?: PlateGround
+  /** On the ground `made-by-1849`: which of the two the sheet is, as its page says it. The line about the ground says it. */
+  made?: 'drawing' | 'painting'
   /**
    * For the `artist` ground and for `died-by-1955`: who died last of those who drew the plate, and
    * when, which the line about the ground names. Beside a ground that rests on a
@@ -349,7 +354,23 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   // string with its three places (`groundFill()`), which a translation puts where its grammar wants them.
   // eslint-disable-next-line max-len
   'died-by-1955': phrase('Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929'),
+  // A drawing whose page tells of no print of it: the date in the credit is when it was made, as its page gives it, and
+  // the arithmetic is that of a plate in print by 1849 (whoever made a sheet by 1849 was 16 or older then: 1849 - 16 + 122).
+  // A sheet that is a painting has a line of its own, `GROUND_TEXT_PAINTING`.
+  // eslint-disable-next-line max-len
+  'made-by-1849': phrase('Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago'),
 }
+
+/** The line of the ground `made-by-1849` for a sheet that is a painting: a key of the `Other` translation sheet like the lines above. */
+// eslint-disable-next-line max-len
+export const GROUND_TEXT_PAINTING = phrase('Public domain: a painting, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago')
+
+/**
+ * The words of a credit's ground, as a key of the translation sheet: the ground's line, and for a painting on
+ * the ground `made-by-1849` the painting's; nothing for a plate that rests on its licence alone.
+ */
+export const groundKey = (credit: PlateCredit): string | undefined =>
+  credit.ground === 'made-by-1849' && credit.made === 'painting' ? GROUND_TEXT_PAINTING : GROUND_TEXT[credit.ground]
 
 /**
  * What the credit of a plate whose painted scene was left out says, under the artist's name and in
@@ -1224,7 +1245,7 @@ const groundWhole = (credit: PlateCredit, translated: string): boolean =>
  * the ground rests on.
  */
 export const groundLine = (credit: PlateCredit, words: (text: string) => string): string => {
-  const key = GROUND_TEXT[credit.ground]
+  const key = groundKey(credit)
   if (!key)
     return ''
   const fill = groundFill(credit) ?? {}
@@ -1240,7 +1261,7 @@ export const groundLine = (credit: PlateCredit, words: (text: string) => string)
  * not used.
  */
 export const groundInEnglish = (credit: PlateCredit, words: (text: string) => string, inEnglish: (text: string) => boolean): boolean => {
-  const key = GROUND_TEXT[credit.ground]
+  const key = groundKey(credit)
   return !!key && (inEnglish(key) || !groundWhole(credit, words(key)))
 }
 

@@ -20,6 +20,7 @@ import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
+  GROUND_TEXT_PAINTING,
   SHOWS_FEMALE,
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
   NOTE_MAKER_LINE_UNREAD, NOTE_MAKER_LINE_UNREAD_BESIDE, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
@@ -54,7 +55,8 @@ import {
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
-  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
+  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
+  groundKey, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
   scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
@@ -217,6 +219,39 @@ describe('historical plates', () => {
       expect(GROUND_TEXT['died-by-1955'].match(/\{\w+\}/g)).toEqual(['{artist}', '{died}', '{year}'])
       for (const [ground, words] of Object.entries(GROUND_TEXT))
         if (ground !== 'died-by-1955') expect(words).withContext(ground).not.toContain('{')
+    })
+
+    // The ground of a drawing or a painting that was made by 1849 (answered on 16 December 2026): its line says
+    // which of the two the sheet is, that its date is when it was made, as its page gives it, and why that makes
+    // it free to show. It says nothing of a print, of a publication, of a person or of a year of anybody's death,
+    // and it has no place: the year stands in the credit's first line.
+    it('says of a sheet that was made by 1849 that it is a drawing, or a painting, dated by when it was made', () => {
+      const english = (words: string) => words
+      const drawn: PlateCredit = { ...plate, ground: 'made-by-1849', made: 'drawing', last: undefined, died: undefined, year: '1791–1792' }
+      const line = 'Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, '
+        + 'so whoever made it cannot have died after 1955, which is more than 70 years ago'
+      expect(GROUND_TEXT['made-by-1849']).toBe(line)
+      expect(GROUND_TEXT_PAINTING).toBe(line.replace('a drawing', 'a painting'))
+      expect(groundKey(drawn)).toBe(GROUND_TEXT['made-by-1849'])
+      expect(groundLine(drawn, english)).toBe(line)
+      expect(groundLine({ ...drawn, made: 'painting' }, english)).toBe(line.replace('a drawing', 'a painting'))
+      expect(groundKey({ ...drawn, made: 'painting' })).toBe(GROUND_TEXT_PAINTING)
+      // Only that ground has a second line: a painting on another ground is told by its ground's own.
+      expect(groundKey({ ...plate, made: 'painting' })).toBe(GROUND_TEXT.artist)
+      expect(groundDetail(drawn)).toBe('')
+      expect(groundFill(drawn)).toBeUndefined()
+      expect(groundFacts(drawn, english)).toEqual([])
+      for (const words of [GROUND_TEXT['made-by-1849'], GROUND_TEXT_PAINTING]) {
+        expect(words).toMatch(/^Public domain: /)
+        expect(words).not.toContain('{')
+        expect(words).not.toMatch(/print|publish|died in|Commons|Wikimedia|Archive/i)
+      }
+      // In another language: the translation of the sheet's own line, and English that says so where there is none.
+      const german = (words: string) => words === GROUND_TEXT_PAINTING ? 'Gemeinfrei: ein Gemälde' : words
+      expect(groundLine({ ...drawn, made: 'painting' }, german)).toBe('Gemeinfrei: ein Gemälde')
+      expect(groundLine(drawn, german)).toBe(line)
+      expect(groundInEnglish({ ...drawn, made: 'painting' }, german, words => words !== GROUND_TEXT_PAINTING)).toBeFalse()
+      expect(groundInEnglish(drawn, german, words => words !== GROUND_TEXT_PAINTING)).toBeTrue()
     })
 
     // The whole line, as the page's plate and the list of credits show it. The line with places is filled like
