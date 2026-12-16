@@ -101,6 +101,103 @@ describe('the browser\'s history, as the site uses it', () => {
     })
   })
 
+  // What the daily puzzle's entry keeps of the list that was left for it: the list's query as the
+  // address had it and where the list stood. A door of the band that leads back from the puzzle
+  // shows that list again (view-address.service.spec.ts). It is kept on the entry as the mark is.
+  describe('the list that was left for the daily puzzle, kept on the puzzle\'s entry', () => {
+    const entryIs = (state: unknown) => History.prototype.replaceState.call(history, state, '', here())
+    const LEFT = { search: '?find=heron&nest=platform', place: { y: 1200, cards: 60, filters: false } }
+    let before: unknown
+
+    beforeEach(() => before = history.state)
+    afterEach(() => entryIs(before))
+
+    it('is kept beside the mark and whatever the entry holds, and the address stays as it is', () => {
+      entryIs({ navigationId: 2, fromSite: true })
+      const address = location.href
+
+      ownHistory.keepList(LEFT)
+
+      expect(history.state).toEqual({ navigationId: 2, fromSite: true, listLeft: LEFT })
+      expect(ownHistory.listLeft()).toEqual(LEFT)
+      expect(ownHistory.fromSite()).toBe(true)
+      expect(location.href).toBe(address)
+    })
+
+    it('goes through the function the browser made, not through what a script has put on history since', () => {
+      entryIs({ navigationId: 2 })
+      const replaced = spyOn(history, 'replaceState')
+
+      ownHistory.keepList(LEFT)
+
+      expect(replaced).not.toHaveBeenCalled()
+      expect(ownHistory.listLeft()).toEqual(LEFT)
+    })
+
+    // The router writes its entry again with a state of its own, and the view is written over the entry.
+    it('is still there after the router has written its own state over the entry, and after the view has', () => {
+      entryIs({ navigationId: 2, fromSite: true })
+      ownHistory.keepList(LEFT)
+
+      ownHistory.replace({ navigationId: 7 }, here())
+      expect(history.state).toEqual({ navigationId: 7, fromSite: true, listLeft: LEFT })
+      ownHistory.replace(null, here())
+      expect(history.state).toEqual({ fromSite: true, listLeft: LEFT })
+      ownHistory.replace(history.state, here())
+      expect(ownHistory.listLeft()).toEqual(LEFT)
+    })
+
+    // After a reload the browser hands the entry's state back, and the router's first navigation
+    // writes the entry again: with the state it found and its own number, or with its number alone.
+    it('is still there after a reload\'s first navigation, on an entry with the mark and on one without', () => {
+      for (const mark of [{ fromSite: true }, {}]) {
+        entryIs({ navigationId: 5, ...mark, listLeft: LEFT })
+
+        ownHistory.replace({ ...(history.state as object), navigationId: 1 }, here())
+        expect(history.state).toEqual({ navigationId: 1, ...mark, listLeft: LEFT })
+        ownHistory.replace({ navigationId: 1 }, here())
+        expect(history.state).toEqual({ navigationId: 1, ...mark, listLeft: LEFT })
+        expect(ownHistory.fromSite()).toBe('fromSite' in mark)
+      }
+    })
+
+    it('is on no other entry: an entry that the site adds keeps nothing of it', () => {
+      entryIs({ navigationId: 2, fromSite: true })
+      ownHistory.keepList(LEFT)
+
+      ownHistory.push({ navigationId: 3 }, here())
+
+      expect(history.state).toEqual({ navigationId: 3, fromSite: true })
+      expect(ownHistory.listLeft()).toBeNull()
+    })
+
+    it('is nothing on an entry that keeps none, and what a browser hands back is read as data', () => {
+      entryIs(null)
+      expect(ownHistory.listLeft()).toBeNull()
+      entryIs({ navigationId: 1, fromSite: true })
+      expect(ownHistory.listLeft()).toBeNull()
+      entryIs({ listLeft: { search: 5 } })
+      expect(ownHistory.listLeft()).toBeNull()
+      entryIs({ listLeft: 'elsewhere' })
+      expect(ownHistory.listLeft()).toBeNull()
+      // A place that is not whole is no place: the view comes back, at the list's top.
+      entryIs({ listLeft: { search: '?find=owl', place: { y: 'far', cards: 60, filters: true } } })
+      expect(ownHistory.listLeft()).toEqual({ search: '?find=owl', place: null })
+      entryIs({ listLeft: { search: '', place: null } })
+      expect(ownHistory.listLeft()).toEqual({ search: '', place: null })
+    })
+
+    it('changes nothing of the state it is handed', () => {
+      entryIs({ navigationId: 2, fromSite: true })
+      ownHistory.keepList(LEFT)
+      const state = { navigationId: 7 }
+
+      ownHistory.replace(state, here())
+
+      expect(state).toEqual({ navigationId: 7 })
+    })
+  })
+
   describe('Back and Forward', () => {
     let page: EventTarget
     let heard: string[]
