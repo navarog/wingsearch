@@ -190,7 +190,7 @@ export type PlateNote =
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
-  | { kind: 'name-tie-book-list', name: string, earlier: string }
+  | { kind: 'name-tie-book-list', name: string, earlier: string, listed?: string }
   | { kind: 'maker-years-by-name', name: string, did: string }
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
   | { kind: 'name-tie-inferred', name: string, another?: string }
@@ -211,6 +211,9 @@ export type PlateNote =
   | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
   | { kind: 'maker-or-direction', maker: string, assistant?: true }
   | { kind: 'other-kind-left-out', title: string, other: string }
+  | { kind: 'part-of-work-not-named', rests?: boolean }
+  | { kind: 'ages-not-told' }
+  | { kind: 'volume-margins-cropped', says: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -868,6 +871,51 @@ export const NOTE_OTHER_KIND_LEFT_OUT = phrase('The sheet shows this card\'s bir
 export const NOTE_NAME_TIE_CATEGORY_TITLE = phrase('The plate letters this bird {name}, with the title {title}, and the page of this plate files it under this card\'s bird.')
 
 /**
+ * A year from the page, whose part of the work the page does not name (answered on 15 December
+ * 2026). The year in the credit is the one the plate's own page gives in its date field; the page
+ * names the work and, in words, no volume, part or plate number of it, and none is lettered on
+ * the scan. The
+ * sentence says that, and that which part of the work the plate came out in was not read. It
+ * has no place and names no part. A second wording is for a plate whose public-domain ground
+ * rests on that year, and says so in the words the date of a volume, an edition or a whole work
+ * says it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_PART_OF_WORK_NOT_NAMED = phrase('The year in the credit is the one its page gives; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.')
+// eslint-disable-next-line max-len
+export const NOTE_PART_OF_WORK_NOT_NAMED_GROUND = phrase('The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.')
+
+/**
+ * A sheet whose own legend names two birds of one kind that differ by age (answered on 15 December
+ * 2026): the legend under the picture, as two readings give its words alike, names an adult bird
+ * and a young one, and which bird of the picture is which was not read for certain. The sentence
+ * says that, and that this card names no age and no sex. It has no place, and it does not say
+ * which bird is the adult and which the young one.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AGES_NOT_TOLD = phrase('The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.')
+
+/**
+ * A library's record of the book that says some of its plates have cropped margins, and not
+ * which (answered on 15 December 2026), for a leaf of a book. The sentence gives the record's own
+ * words on the margins, in its one place, and says that the record does not say which plates, so
+ * that whether this plate is one of them is not known. It says neither that this plate is
+ * cropped nor that it is not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_VOLUME_MARGINS_CROPPED = phrase('The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.')
+
+/**
+ * A name tied in two steps through the plate's own book and a list of names has a second wording
+ * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
+ * book spells with one letter more or less than the list does. The list's spelling goes there.
+ * The sentence says besides that the book spells the name's second word otherwise than the list
+ * does and that the two are taken for one word.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.')
+
+/**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
@@ -915,12 +963,17 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_YEAR_OF_THE_WORK_LETTERED, place: '{of}', fill: note.of }
   if (note.kind === 'year-of-the-work' && note.rests)
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
+  if (note.kind === 'part-of-work-not-named' && note.rests)
+    return { text: NOTE_PART_OF_WORK_NOT_NAMED_GROUND }
   if (note.kind === 'name-tie-page-name' && note.by === 'categories')
     return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
   if (note.kind === 'race-not-told' && note.older !== undefined)
     return { text: NOTE_RACE_NOT_TOLD_OLDER, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
   if (note.kind === 'name-tie-list' && note.listed !== undefined)
     return { text: NOTE_NAME_TIE_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
+    // eslint-disable-next-line max-len
+    return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
     const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
     return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }
@@ -1000,6 +1053,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'maker-or-direction': return { text: NOTE_MAKER_OR_DIRECTION, place: '{maker}', fill: note.maker }
     // eslint-disable-next-line max-len
     case 'other-kind-left-out': return { text: NOTE_OTHER_KIND_LEFT_OUT, place: '{title}', fill: note.title, second: { place: '{other}', fill: note.other } }
+    case 'part-of-work-not-named': return { text: NOTE_PART_OF_WORK_NOT_NAMED }
+    case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
+    case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
     default: return null
   }
 }
