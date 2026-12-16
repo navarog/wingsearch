@@ -16215,7 +16215,7 @@ in `assets/cards/birds-plates/large/<id>.webp`,
 which no list names and only that page asks for ("The larger picture" below).
 548 are files of Wikimedia Commons and 144 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 48 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 8 plates have a record and are held back ("A plate can be held back" below).
+Another 7 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -16644,7 +16644,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
-  399 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
+  398 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
   The other 156 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
@@ -16725,6 +16725,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a line under `held`,
   a credit in the index,
   and a card that is on both lists.
+  The North Island Brown Kiwi's file (card 318) is the first that left this way: its record left the pack on 16 December 2026, the file is under `drop`, and the bird keeps its silhouette.
   **A file of Wikimedia Commons can be uploaded again under its name**, and its page lists every version with the uploader's words for it.
   The hand review read those entries for the first import.
   For the plates found by the bird's name nobody did, and their records were first written without a word of versions.
@@ -16773,9 +16774,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Since that answer it no longer decides whether a plate is in the pack:
   it decides under which words a record quotes a newer version,
   the turn's entry (`turned`) or what the page says was changed (`changed`).
-  `scripts/plates/decisions.json` is the hand review of those plates (57 left out for good,
+  `scripts/plates/decisions.json` is the hand review of those plates (58 left out for good,
   three of them files that were found later and stay out for a reason that the ground of the two years does not lift,
-  and three files of the first import that were the card's record until another print took its place,
+  three files of the first import that were the card's record until another print took its place,
+  and one file of the first import that was the card's record until that record left the pack,
   each with its reason;
   corrected credits;
   who each scan's Artist field names and where each year of death was read),
@@ -17852,7 +17854,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and on 15 December the American Wigeon's rendition;
   one file page on 9 December and one rendition on 15 December,
   of the one plate whose picture was cut on 15 December),
-  each once (the pictures of the first 399 were cut on 3 December from an earlier fetch of the same bytes,
+  each once (the pictures of the first 398 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -17949,8 +17951,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  8 are held back:
-  2 whose file was changed after the scan was made (the page says so, in its file history),
+  7 are held back:
+  1 whose file was changed after the scan was made (the page says so, in its file history),
   1 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
@@ -17981,7 +17983,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the import takes a record with such a row only on a ground that rests on the plate itself,
   which is every ground of the pack but `cc0`,
   and refuses it on a licence alone.
-  The plates that are still held back for the first of these two reasons wait for their plate; no plate is held back for the second.
+  The one plate that is still held back for the first of these two reasons, the Major Mitchell's Cockatoo's (card 309), waits for its plate; no plate is held back for the second.
   **A plate that the pack's files hold can be held back to be looked at again.**
   Its line begins "The plate is to be looked at again." and says what is to be looked at, in the reason and under `seen`.
   It is the one reason that the list of all credits has no clause for; the folder's README and this file count it while a plate is held back for it.

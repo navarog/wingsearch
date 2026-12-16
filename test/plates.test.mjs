@@ -531,6 +531,11 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // Commons whose history lists one version; the file of the first import is under "drop", and "again" says which print is
 // the card's.
 //
+// A fifth was taken off on 16 Dec 2026: the North Island Brown Kiwi (card 318), whose file of the first import was held
+// back because it was changed after the scan was made ("colors and contrasts", in its file history). No other print of
+// the bird was brought into the pack: the card's record left it, with its line under "held", and the card has no
+// plate. The file of the first import is under "drop", named in brackets, and the card has no line under "again".
+//
 // The hash was renewed in the same way for each: with the former line of each card that left put back in its place,
 // the 403 lines still give the first hash.
 //
@@ -549,7 +554,7 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 144 145 146 148 149 150 152 153 155 157 161 162 163 166 167 169 172 175 176 178 179 180 181 182 183 184 185 186 188
 189 190 192 194 195 196 197 200 201 202 203 205 206 207 209 212 215 216 217 218 221 224 225 229 231 234 236 239 240
 242 243 244 245 246 247 248 249 251 254 255 257 258 259 261 262 265 267 268 269 271 272 274 275 276 277 279 280 284
-286 287 291 297 298 300 302 308 309 310 311 314 318 319 320 324 327 328 333 334 336 339 341 347 348 349 350 351
+286 287 291 297 298 300 302 308 309 310 311 314 319 320 324 327 328 333 334 336 339 341 347 348 349 350 351
 353 357 358 359 360 362 363 364 365 366 367 368 369 370 371 373 374 375 376 377 378 379 380 382 383 384 386 387 388
 389 390 391 392 394 396 397 398 399 400 417 422 424 425 426 428 429 430 434 438 440 441 444 449 450 451 453 454 461
 463 464 467 471 472 473 474 475 476 480 482 486 487 488 489 492 493 494 496 497 502 503 504 506 507 509 510 511 512
@@ -557,8 +562,8 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
 2029 2030 2031 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
-const FIRST_IMPORT_KEPT_SHA256 = '5210e43eb6c9778774517f1b321a45ba77d80072e0e0ee6cb4762e4fec1a59ca'
-const FIRST_IMPORT_COUNTS = { plates: 399, good: 162, usable: 237, bytes: 12539794 }
+const FIRST_IMPORT_KEPT_SHA256 = '8d9f2b1d768ef5937f140dfd7271e28a6a8f04bed713b30d799b6f6fcadc7270'
+const FIRST_IMPORT_COUNTS = { plates: 398, good: 162, usable: 236, bytes: 12509124 }
 // The plates that left the list, each as the first import had it and with the plate it stood after, and the hash and
 // the numbers of the list with them.
 const LEFT_THE_FIRST_IMPORT = [{
@@ -608,6 +613,22 @@ const LEFT_THE_FIRST_IMPORT = [{
         printedFaces: 'L',
         bytes: 28112,
         sha256: '6fcf44a95272c85523aee6e675748fba77b3d84493e53ab5afc38e361e503800',
+    },
+}, {
+    id: '318',
+    after: '314',
+    kept: {
+        bird: 'North Island Brown Kiwi',
+        scientific: 'Apteryx mantelli',
+        file: 'History of the birds of NZ 1st ed p358-2 (cropped).jpg',
+        page: 'https://commons.wikimedia.org/wiki/File:History_of_the_birds_of_NZ_1st_ed_p358-2_(cropped).jpg',
+        original: 'https://upload.wikimedia.org/wikipedia/commons/f/ff/History_of_the_birds_of_NZ_1st_ed_p358-2_%28cropped%29.jpg',
+        grade: 'usable',
+        speciesCheck: 'yes',
+        plateFaces: 'R',
+        printedFaces: 'L',
+        bytes: 30670,
+        sha256: '84208d527658e3094c1eeb7071a90d01213605222eece1b88e452802dbd6b868',
     },
 }, {
     id: '2032',
@@ -1303,14 +1324,15 @@ test('the project notes name every plate of the pack whose file a bot turned, an
 // the answer of that day, and then its record quotes the same words in the same place ("pageSays.changed"), which
 // check-fetched.py finds there on the fetched page. So each plate of this list is held back with its words or
 // quotes them, a plate that is held back for such a file or quotes such words is on this list, and a line that is
-// taken out without the quote fails here, as does a quote of other words. A file that comes later joins the list.
+// taken out without the quote fails here, as does a quote of other words. A file that comes later joins the list,
+// and a file whose record leaves the pack leaves the list with it, as the North Island Brown Kiwi's (card 318) did on
+// 16 December 2026: the list refuses a line without a record.
 // The site changed nothing in such a file beyond what the plate's credit says: the cut, and an edit after it.
 const SAID_TO_BE_CHANGED = {
     113: ['light levels, colour balance', 'file history'],
     186: ['clean edges', 'file history'],
     302: ['I\'ve retouched the image a little.', 'file history'],
     309: ['Vlek verwijderd', 'file history'],
-    318: ['colors and contrasts', 'file history'],
     322: ['higher resolution, color, brightness', 'file history'],
     326: ['lightened', 'file history'],
     374: ['Clean, rectify, crop', 'file history'],
