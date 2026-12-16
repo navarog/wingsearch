@@ -92,9 +92,12 @@ const BARBET = 376
 // of this list came.
 // The last two say what is not known of their plates, a sentence a note: a hummingbird's with three notes,
 // the longest credit of a hummingbird's page, and a bird's whose scan is under a ShareAlike licence, whose
-// line also names the licence its picture is offered under, with four notes: the longest credit of a
-// bird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640]
+// line also names the licence its picture is offered under, with four notes: it was the longest credit of a
+// bird's page until the last of this list came.
+// The very last rests on its licence alone, so its credit has no line of a ground: its first line names three
+// people, its licence's line also says what was done after the cut, the sheet's other birds have a line of
+// their own, and it has four notes: the longest credit of a bird's page.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640, 445]
 // The languages that have words of their own for the credit: English, and every language of the
 // list whose file in the build under test has the pack's name. `m` on that row says that a machine
 // translated it.
@@ -1500,9 +1503,11 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          // The credit, the source's line and the ground, then a sentence for each thing the ground has beside it
-          // and for each note of the credit.
-          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0) + (manifest[id].printedName ? 1 : 0)
+          // The credit and the source's line, the ground where the plate stands on one (a plate that rests on its licence
+          // alone has no line of a ground), then a sentence for each thing the ground has beside it and for each note of
+          // the credit.
+          await expect(facts(dialog)).toHaveCount(2 + (manifest[id].ground ? 1 : 0)
+            + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0) + (manifest[id].printedName ? 1 : 0)
             + (manifest[id].notes?.length ?? 0))
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()

@@ -8280,7 +8280,7 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column, 556px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
+  The room of the plate's credit is held in that column, 592px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
   A page that goes on under its plate,
   with the part about the bird or with the bird's map alone,
   holds that room,
@@ -8676,14 +8676,14 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
     From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
     `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
-    The room is the height of the longest credit in any language, where a plate is narrowest: 556px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
+    The room is the height of the longest credit in any language, where a plate is narrowest: 592px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
     270px wide in a window of 1200 to 1423px and 320px in a wider one,
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
-    The longest of a bird's page is the credit of the Keel-Billed Toucan's plate (card 640),
-    517.9px in the column,
+    The longest of a bird's page is the credit of the Willow Tit's plate (card 445),
+    553.6px in the column,
     in Bulgarian,
     German,
     Italian,
@@ -8691,14 +8691,29 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     Lithuanian,
     Polish,
     Brazilian Portuguese and Ukrainian,
-    measured in a window 860px wide and in one 1424px wide (14 Dec 2026).
+    measured in a window 860px wide and in one 1424px wide (16 Dec 2026).
     Below 860px it is taller where the plate is narrowest:
-    555.6px on a phone 320px wide,
+    591.3px on a phone 320px wide,
     where the plate is 288px wide,
-    in Polish and Ukrainian,
-    480.2px on a phone 390px wide and 461.4px in a window 859px wide,
+    in German and Dutch,
+    515.9px on a phone 390px wide and 459.4px in a window 859px wide,
     where the plate is 400px wide.
     A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 38px more than the longest credit takes there.
+    The Willow Tit's scan is under a licence that asks for credit, whose line also says what this site did after the cut, and its plate rests on that licence alone, so the credit has no line of a ground.
+    Its first line names three people,
+    the sheet's other birds have a line of their own,
+    and the credit has four notes,
+    each a sentence:
+    which name the plate letters,
+    a maker's line that was not read for certain and of which what was read fits none of the credited names,
+    which figure of its sheet the picture is,
+    and a year of which its page does not say whether it is the plate's or its volume's.
+    Until that plate came the longest was the credit of the Keel-Billed Toucan's plate (card 640),
+    517.9px in the column,
+    in the same eight languages,
+    and 555.6px on a phone 320px wide,
+    in Polish and Ukrainian (14 Dec 2026),
+    and the room was 556px.
     The Toucan's scan is under a ShareAlike licence,
     whose line names the licence,
     whom it asks to be named,
@@ -8754,11 +8769,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 354 to 389px shorter (on every eighth plate of the pack,
+    A usual credit is 390 to 425px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 370 and 388px of today's),
+    which is 406 and 424px of today's),
     and that much paper stays empty under it where the room is held;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
