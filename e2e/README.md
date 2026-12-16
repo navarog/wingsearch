@@ -6566,8 +6566,8 @@ and no run of the workflow has timed it.
 With 714 birds, on the same day, it is less than a seventeen-hundredth longer again, all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 721 birds,
 on 16 Dec 2026,
-it is about a hundred-and-seventeenth longer again,
-nearly all of that tests of `bird-side.spec.ts`:
+it is about a two-hundred-and-sixtieth longer again,
+four fifths of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
