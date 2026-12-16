@@ -5911,6 +5911,10 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
 // the others are lettered with other names and that it was not read which of them are races of the card's bird and
 // which are of another kind: it says of no other figure that it is, or is not, the card's bird. Shown on the made-up
 // leaf of a book.
+// The legend's line for the picture's figure can name the card's bird by the name that another note of the record
+// ties to it. That is the name of a note whose kind ties a name to the card's bird, and of no other note (answered on
+// 16 December 2026): the "name" of a note on a maker is a person's name or a word of a signature, and it neither
+// makes a line name the card's bird nor makes the line of another figure one that letters the card's bird.
 test('a note says which numbered figure of its sheet a picture is, and that it was not read which of the other figures are of the card\'s bird', needsPython, async () => {
     const KIND = 'one-figure-of-several'
     const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
@@ -5934,6 +5938,22 @@ test('a note says which numbered figure of its sheet a picture is, and that it w
         assert.equal(also.code, 0, also.stderr)
         assert.deepEqual(also.written.credits[MADE_UP_ID].also, ['Ardea minor'])
         const both = change => withNote(KIND, note => { note.readings.forEach(reading => change(reading)) })
+        // The name of another note counts only where that note's kind ties a name to the card's bird. Beside a note on a
+        // maker's years that rest on a name, whose "name" is the maker's, a right record passes although that name
+        // stands in the line of another figure, and its credit is what it is without the maker's name in that line.
+        const besideAMaker = (lines, change = () => {}) => plate => {
+            MADE_UP_NOTE_RECORD[KIND](plate)
+            MADE_UP_NOTE_RECORD['maker-years-by-name'](plate)
+            plate.notes = [structuredClone(MADE_UP_NOTES['maker-years-by-name']), { ...structuredClone(MADE_UP_NOTES[KIND]), readings: [[...lines], [...lines]] }]
+            change(plate)
+        }
+        const makersName = MADE_UP_NOTES['maker-years-by-name'].name
+        const inAnotherLine = await tried(besideAMaker([`1 Ardea exilis. ${makersName}`, '2 Botaurus lentiginosus.', '3']))
+        assert.equal(inAnotherLine.code, 0, inAnotherLine.stderr)
+        const inNoLine = await tried(besideAMaker(['1 Ardea exilis.', '2 Botaurus lentiginosus.', '3']))
+        assert.equal(inNoLine.code, 0, inNoLine.stderr)
+        assert.deepEqual(inAnotherLine.written.credits[MADE_UP_ID], inNoLine.written.credits[MADE_UP_ID])
+        assert.deepEqual(inAnotherLine.written.credits[MADE_UP_ID].notes.at(-1), { kind: KIND, figure: '2', figures: '3' })
         // And the rule can fail.
         await refused([
             // The figure's number in both readings.
@@ -5979,6 +5999,11 @@ test('a note says which numbered figure of its sheet a picture is, and that it w
             ['a line for the figure that does not name the card\'s bird', withNote(KIND, (note, plate) => {
                 note.readings.forEach(reading => { reading[1] = '2 Ardea stellaris.' }); plate.read.name = [{ on: 'plate', words: '2 Ardea stellaris.' }] }),
                 say('the legend\'s line for figure 2 \\(\'2 Ardea stellaris\\.\'\\) holds neither a name of the card \\(Botaurus lentiginosus or American Bittern\\) nor a name that the plate prints or a note of the record ties to the card\'s bird')],
+            // A maker's name is no name that a note ties to the card's bird: beside a note on a maker's years that rest on a
+            // name, a line for the picture's figure that letters another bird and ends with the maker's name is refused.
+            ['a line for the figure that letters another bird and ends with the name of a note on a maker', besideAMaker(
+                ['1 Ardea exilis.', `2 Ardea stellaris. ${makersName}`, '3'], plate => { plate.read.name = [{ on: 'plate', words: `2 Ardea stellaris. ${makersName}` }] }),
+                say('the legend\'s line for figure 2 \\(\'2 Ardea stellaris\\. A\\. Example\'\\) holds neither a name of the card \\(Botaurus lentiginosus or American Bittern\\) nor a name that the plate prints or a note of the record ties to the card\'s bird')],
             // The words are the page's own, and name the card's bird among the birds of the sheet.
             ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
             ['words of another page', withNote(KIND, note => { note.quotes.push({ in: MADE_UP_SPECIES_PAGE, words: 'Botaurus lentiginosus minor' }) }),

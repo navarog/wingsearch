@@ -5372,13 +5372,25 @@ def year_plate_or_volume_problems(record, note, kinds):
     return found
 
 
+# The kinds of note whose "name" is a name of the bird that the note ties to the card's bird: the name the print letters
+# for it, or the name its book or its page gives it (answered on 16 December 2026). The rule for one numbered figure of
+# a sheet of several takes the name of another note of the record only where that note's kind stands here. A kind
+# whose "name" is a person's (MAKER_YEARS_BY_NAME) or a word of a signature (MAKER_BY_SIGNATURE) does not stand here: a
+# maker's name neither makes a legend's line name the card's bird nor makes the line of another figure one that
+# letters the card's bird. A kind that comes later stands here only where its own rule says that "name" is such a name.
+NAMES_TIED_TO_THE_BIRD = NAME_TIES + NAME_TIES_BY_ANOTHER_PAGE + (
+    NAME_TIE_OLDER, NAME_TIE_BOOK_OTHER_FILE, NAME_TIE_OTHER_BOOK, NAME_TIE_BOOK_LIST, NAME_TIE_INFERRED,
+    NAME_TIE_OTHER_FILE_CATEGORY, NAME_TIE_CATALOGUE)
+
+
 def figure_of_several_problems(record, note, kinds):
     """A note on one numbered figure of a sheet of several (ONE_FIGURE_OF_SEVERAL, answered on 15 December 2026). The
     note has the picture's figure number ("figure"); the sheet's legend as each of two readers read it, line by line
     ("readings": two lists, alike), each line beginning with its figure's printed number; and words of the plate's own
     page ("quotes", each with its field) that name the card's bird among the birds of the sheet. The line of the
     picture's figure is what the record quotes as read on the plate, and names the card's bird: by a name of the card,
-    by the name the plate prints, or by the name another note of the record ties to it. The lines of the other
+    by the name the plate prints, or by the name another note of the record ties to it, which is the "name" of a note
+    whose kind ties a name to the card's bird (NAMES_TIED_TO_THE_BIRD) and of no other note. The lines of the other
     figures carry other names; a figure whose name either reader doubts stands by its number alone. The lines are
     numbered from 1 on, each number once and none left out, so that their count is the count of the sheet's figures
     (that the legend has no more lines than the note gives is for whoever writes the record). So the credit says
@@ -5404,9 +5416,11 @@ def figure_of_several_problems(record, note, kinds):
         on_the_plate = [text(entry.get('words')) for entries in (record.get('read') or {}).values() if isinstance(entries, list)
                         for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate']
         # The names by which the legend's line can name the card's bird: the card's own, the one the plate prints, and
-        # the name that another note of the record ties to the card's bird.
+        # the name that another note of the record ties to the card's bird. That is the "name" of a note whose kind
+        # ties a name to the card's bird, and of no other note: a maker's name is no such name.
         names = [name for name in [scientific, bird, text(record.get('printedName'))]
-                 + [text(other.get('name')) for other in notes_of(record) if other is not note] if name]
+                 + [text(other.get('name')) for other in notes_of(record)
+                    if other is not note and other.get('kind') in NAMES_TIED_TO_THE_BIRD] if name]
         named = lambda line: [name for name in names if lettered(name) in lettered(line)]
         if unnumbered:
             found.append(f'"notes" ({kind}): the line {unnumbered[0]!r} does not begin with a figure\'s printed number: the note is for a '

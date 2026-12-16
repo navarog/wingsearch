@@ -3326,7 +3326,10 @@ it in other words is for whoever writes the record. No plate came in with the fo
 2026. The sheet shows several figures, each with a small printed number, and a legend under the
 picture that names each number. The picture is one of them alone. The legend's line for its
 number names the card's bird: by a name of the card, by the name the plate prints, or by the name
-that another note of the record ties to the card's bird, which stands as it is. The legend
+that another note of the record ties to the card's bird, which stands as it is. The name of
+another note counts only where that note's kind ties a name to the card's bird (answered on 16
+December 2026): a maker's name, which a note on a maker's years or on a signature holds under
+the same field, is no such name. The legend
 letters the other figures with other names, and nothing that was read says which of them are
 races of the card's bird and which are of another kind:
 
