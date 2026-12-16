@@ -369,6 +369,9 @@ test('while the form changes only transform and opacity move; the doors are not 
     expect(midway.x, 'the bird at the middle of its way is past its perch').toBeGreaterThan(perch.x + 50)
     expect(midway.x, 'the bird at the middle of its way is short of its place').toBeLessThan(place.x - 50)
     expect(apart(midway, await box(pill(page))), 'the bird at the middle of its way is clear of the search field').toBe(true)
+    // Also while the form changes, a reader of roles finds one link with the site's name and one navigation.
+    await expect(page.getByRole('link', { name: HOME_NAME, exact: true }), `links with the site's name by their role, on the way ${way}`).toHaveCount(1)
+    await expect(page.getByRole('navigation', { name: 'Parts of the site' }), `navigations by their role, on the way ${way}`).toHaveCount(1)
     if (way === 'to the row') {
       // The small doors come once it has landed; on the way home the band's wait for it as well.
       await expect(doorsIn(row(page))).toHaveCSS('opacity', '0')

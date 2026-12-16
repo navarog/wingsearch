@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { at, birdNamed, cardsDoor, drawn, guess, guessBox, helpSheet, rows, wrongGuesses, ZONE } from './daily'
+import { at, birdNamed, birdleDoor, cardsDoor, drawn, guess, guessBox, helpSheet, rows, wrongGuesses, ZONE } from './daily'
 import { test, expect, tiles, languageButton, languageName, openFilters, pressesMissed } from './fixtures'
 import { firstWith } from './languages-today'
 import { manyLanguages, withLanguages } from './made-up-languages'
@@ -281,7 +281,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     expect(address(page)).toBe('')
 
     // The list's link to the puzzle: the game is as it was left, under the names of the language.
-    await page.locator('app-daily-link a').click()
+    await birdleDoor(page).click()
     await expect(rowNames(page)).toHaveText(board.map(inGermanFile))
     await expect(html(page)).toHaveAttribute('lang', 'de')
     expect(await shown(page, 'birdle')).toBe('Fischadler Osprey')
@@ -316,7 +316,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await listWithItsLine(page)
 
     // The puzzle, loaded again: English, with the game as it was.
-    await page.locator('app-daily-link a').click()
+    await birdleDoor(page).click()
     await expect(rowNames(page)).toHaveText([inGermanFile(wrong)])
     await page.reload()
     await settled(page)

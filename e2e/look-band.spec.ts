@@ -324,8 +324,10 @@ test('the link with the site\'s name and the door "Cards" keep a visitor\'s sear
   const before = { names: await names(), found: await heading.textContent(), entries: await page.evaluate(() => history.length) }
   expect(address()).toBe(view)
 
+  // Each by its role and name: from 1024px of window the head is thin down the list, and the link a
+  // visitor comes to there is the search row's, the band's own twin, as "Cards" is from 1240px.
   const ways: [string, Locator][] = [['the door "Cards"', cards(page)]]
-  if (wide(page) >= NAME_FROM) ways.push(['the link with the site\'s name', home(page)])
+  if (wide(page) >= NAME_FROM) ways.push(['the link with the site\'s name', page.getByRole('link', { name: HOME_NAME, exact: true })])
   for (const [what, link] of ways) {
     // Down the list, with the keyboard put on the link without bringing it into view, as Shift+Tab from the search field does.
     await page.evaluate(() => scrollTo(0, 400))
