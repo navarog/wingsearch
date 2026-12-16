@@ -194,8 +194,9 @@ says so ("maker-by-page-lines-unread": what each of two readers read of the two 
 name, the page's words that name the maker, and the page of that one at Wikimedia Commons). And
 one kind is for a year from the page, whose part of the work the page does not name (answered on
 15 December 2026): the year in the credit is the one the plate's own page gives in its date
-field, the page names the work and no volume, part or plate number of it, and the print letters
-none, so which part of the work the plate came out in was not read ("part-of-work-not-named":
+field, the page names the work and, in words, no volume, part or plate number of it, and none
+is lettered on the scan, so which part of the work the plate came out in was not read
+("part-of-work-not-named":
 the words of the page's date field and its words for the work, as the record quotes them, and
 what each of two readers found lettered on the scan). And one kind is for a sheet whose own
 legend names two birds of one kind that differ by age (answered on 15 December 2026): the
