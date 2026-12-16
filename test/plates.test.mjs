@@ -7986,6 +7986,8 @@ test('a note says that the year is its page\'s and that the part of the work the
                 say('the record also has the note "year-of-the-work", which is a note on the year: this note says that the year is the one the page gives and that only the part of the work was not read, and stands beside no note on a year')],
             ['the note beside the note for a page\'s two years', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['two-years-on-page'])) },
                 say('the record also has the note "two-years-on-page", which is a note on the year')],
+            ['the note beside the note for a year that is the plate\'s or its volume\'s', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['year-plate-or-volume'])) },
+                say('the record also has the note "year-plate-or-volume", which is a note on the year')],
             ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
         ])
     })

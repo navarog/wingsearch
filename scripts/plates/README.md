@@ -4012,10 +4012,23 @@ refuses the note with one reading, with nothing quoted, with words of another pa
 words of the date field or without words for the work, with words that the record does not quote
 under `read.date` or `read.work`, on a record whose date is not the one year of the date field,
 beside a note on a year (`year-not-known`, `year-of-the-work`, `two-years-on-page`,
-`year-with-file-time`, `year-in-a-span`: the year is not in doubt here), twice in a record, and
+`year-with-file-time`, `year-in-a-span`, `year-plate-or-volume`: the year is not in doubt here),
+twice in a record, and
 with anything else in it, a part of the work or a typed sentence among it. The two sentences are
 rows of the translators' sheets that no language has translated. No plate came in with the kind
 itself.
+
+**This kind and `year-plate-or-volume` stand together on no record.** That kind is for a page
+that names a volume of the work and does not say whose year its date field gives, and it is
+taken only on a ground that does not rest on the year. This kind is for a page that names no
+volume in words, and its year is not in doubt. The Musk Duck's entry (card 315) was held
+against that kind on 16 December 2026, in a copy of its record: it is refused there for the
+page's own word for a volume, which the page does not have, and for its ground,
+`printed-by-1849`, which rests on the year. The Willow Tit's entry (card 445), with the words
+in which its page names the volume ("v.2"), is refused in this kind's form. **The import reads
+the record and no page**: a note of this kind that leaves out a field in which the page names
+a volume passes it. That the page names none, in any of its fields, is for whoever writes the
+record and for whoever reads the page after them.
 
 **`year-in-a-span`: the page dates the print only between two years** (answered on 14 December
 2026). The date field of a plate's page can hold a span and no year: "between 1700 and 1880", the

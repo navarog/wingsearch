@@ -18955,6 +18955,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   in the words the kind for a date of the work says it.
   **The note makes no ground hold**: the record's ground is held by its own rules, as without the note.
   The kind for a date of the volume, the edition or the whole work (`year-of-the-work`) is not bent to such a page: it says which of the three the date is the date of, and the page says none.
+  Neither is the kind for a year of which the page does not say whether it is the plate's or its volume's (`year-plate-or-volume`):
+  that page names a volume,
+  and the two kinds stand together on no record.
   The import refuses the note where a quoted word of the page names a volume,
   a part or a plate by its number (`NAMES_A_PART`),
   where the quoted words hold a word for one or a number beside the work's own title,
