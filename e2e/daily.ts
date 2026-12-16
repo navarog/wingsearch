@@ -49,7 +49,7 @@ export const birdNamed = (name: string) => birds.find(bird => bird['Common name'
 export const at = (number = TODAY, time = '10:00:00') => new Date(`${dateOf(number)}T${time}+01:00`)
 
 /**
- * The band's door "Cards": the one way from the puzzle to the list. The band stands above the
+ * The band's door "Cards": the door from the puzzle to the list. The band stands above the
  * puzzle as above the list, and the puzzle's page has no link to the list of its own.
  */
 export const cardsDoor = (page: Page) => page.locator('app-site-band nav.doors > a.door')

@@ -1103,11 +1103,13 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
       expect(scrolls()).toEqual([])
     })
 
-    // Since December 2026. A list that is drawn again asks for its faces and its symbols then, and
-    // is some pixels shorter until they are here. Where a ruling stood in the window the browser
-    // held the page by it while the list grew, and the page ended that much further down than it
-    // was left (32px on a phone and 42px in a wide window, after a reload on the puzzle).
-    describe('and once more when its faces and pictures have arrived', () => {
+    // A list that is drawn again asks for its faces and its symbols then, and is some pixels shorter
+    // until they are here. Where a ruling stood in the window the browser held the page by it while
+    // the list grew, and the page ended that much further down than it was left (32px on a phone and
+    // 42px in a wide window, after a reload on the puzzle). Since December 2026 a ruling's panel is
+    // not what the browser holds the page by, as a card's tile is none: the page stays where it was
+    // brought. The list itself brings the page nowhere a second time.
+    describe('and stays there while its faces and pictures arrive', () => {
       let y: number
 
       /** A picture of the list that is still on its way: what is handed back says that it has arrived. */
@@ -1135,73 +1137,71 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
         scrolled.and.callFake((_x: number, to: number) => { y = to })
       })
 
-      it('is brought to its place again where the page has gone elsewhere while they arrived', async () => {
+      it('holds the page by no ruling\'s panel and by no card\'s tile: by its own box, whose top does not move', () => {
+        drawn(null, { displayedCards: [...rulings(3), ...all.slice(0, 18)], displayedCardsHidden: all.slice(18) })
+        const list: HTMLElement = fixture.nativeElement
+        const panels = Array.from(list.querySelectorAll('.card-grid .ruling-tile'))
+        const tiles = Array.from(list.querySelectorAll('.card-grid .card-tile'))
+
+        expect([panels.length, tiles.length]).toEqual([3, 18])
+        for (const part of [...panels, ...tiles])
+          expect(getComputedStyle(part).overflowAnchor).withContext(part.className).toBe('none')
+        expect(getComputedStyle(list.querySelector('.card-grid')).overflowAnchor).withContext('the list\'s own box').toBe('auto')
+      })
+
+      it('is not brought there a second time when they have arrived: what has scrolled the page meanwhile is the visitor\'s', async () => {
         drawn(BACK)
         const arrives = late()
         show(40)
         expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
 
-        // The list has grown above the window, and the browser has held the page by what stood in it.
-        y = 932
-        await looked()
-        expect(scrolled.calls.count()).withContext('a picture is still on its way').toBe(1)
-        arrives()
-        await looked()
-
-        expect(scrolled.calls.allArgs()).toEqual([[0, 900], [0, 900]])
-      })
-
-      it('is left where it stands when it stands at its place', async () => {
-        drawn(BACK)
-        const arrives = late()
-        show(40)
+        // A script, a screen reader or a find in the page has moved the page on.
+        y = 5200
         arrives()
         await looked()
 
         expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+        expect(y).toBe(5200)
       })
 
-      it('goes on for as long as something is on its way: a picture that is asked for later', async () => {
-        drawn(BACK)
-        const first = late()
-        show(40)
-        const second = late()
-        y = 910
-        first()
-        await looked()
-        expect(scrolled.calls.count()).withContext('after the first picture').toBe(2)
-
-        y = 930
-        second()
-        await looked()
-
-        expect(scrolled.calls.allArgs()).toEqual([[0, 900], [0, 900], [0, 900]])
-      })
-
-      it('is not brought anywhere once the visitor has touched the page', async () => {
+      it('is brought there when they have arrived where the page was too short for its place until then, once', async () => {
+        const long = spyOnProperty(document.documentElement, 'scrollHeight').and.returnValue(window.innerHeight + 880)
         drawn(BACK)
         const arrives = late()
         show(40)
+        expect(scrolled).withContext('the page is 20px too short to stand 900px down').not.toHaveBeenCalled()
 
-        window.dispatchEvent(new Event('touchstart'))
-        y = 932
+        // The faces are here, and the rulings are as tall as they were.
+        long.and.returnValue(window.innerHeight + 920)
         arrives()
         await looked()
-
         expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+
+        y = 5200
+        show(40)
+        await looked()
+        expect(scrolled.calls.count()).withContext('and not again').toBe(1)
       })
 
-      it('is not brought anywhere once the list is off the page', async () => {
-        drawn(BACK)
-        const arrives = late()
-        show(40)
+      it('is not brought anywhere once the visitor has touched the page, or once the list is off the page', async () => {
+        const long = spyOnProperty(document.documentElement, 'scrollHeight').and.returnValue(window.innerHeight + 880)
+        for (const ends of ['a touch', 'the list taken off the page']) {
+          long.and.returnValue(window.innerHeight + 880)
+          drawn(BACK)
+          const arrives = late()
+          show(40)
 
-        fixture.destroy()
-        y = 932
-        arrives()
-        await looked()
+          if (ends === 'a touch')
+            window.dispatchEvent(new Event('touchstart'))
+          else
+            fixture.destroy()
+          long.and.returnValue(window.innerHeight + 920)
+          arrives()
+          await looked()
 
-        expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+          expect(scrolled).withContext(ends).not.toHaveBeenCalled()
+          fixture.destroy()
+        }
       })
     })
 

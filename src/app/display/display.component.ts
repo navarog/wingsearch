@@ -201,13 +201,16 @@ export class DisplayComponent implements OnInit, AfterViewInit {
    * whole and brought there once more, until the visitor touches the page or presses a key, and no
    * longer than `PLACE_HELD_FOR`.
    *
-   * And once more when what the list waits for has arrived (since December 2026): the faces its
-   * texts are set in and its pictures, which a page that was loaded anew on the puzzle asks for
-   * only now. A text is as tall as its face makes it, and a symbol takes its room when its file is
-   * here, so the list is some pixels longer once they are: where a ruling stood in the window, the
-   * browser held the page by it and the page ended that much further down than it was left. The
-   * page is brought to its place again in the frames after they have arrived, while the hold lasts.
-   * Then the list says that it stands (ListPlaceService), also where the hold ends before.
+   * The list says that it stands (ListPlaceService, since December 2026) when it is whole, at its
+   * place, and what it waits for has arrived: the faces its texts are set in and its pictures,
+   * which a page that was loaded anew on the puzzle asks for only now. A text is as tall as its
+   * face makes it, and a symbol takes its room when its file is here, so the list is some pixels
+   * longer once they are. The page is not brought anywhere for that: the browser holds it by the
+   * list's own box, whose top does not move, and by no ruling or card in the window
+   * (display.component.scss), so it stays where it was brought and what stood in the window comes
+   * to stand where it stood. A list that is whole and too short for its place, as in a window of
+   * another width, stands where it is once nothing more is on its way. And the list says that it
+   * stands where the hold ends before.
    */
   private standAgain(place: ListPlace) {
     const touches = ['wheel', 'touchstart', 'pointerdown', 'keydown']
@@ -215,7 +218,7 @@ export class DisplayComponent implements OnInit, AfterViewInit {
     let whole = false
     let due = false
     let held = true
-    // The latest placing: what was waited for after an older one brings the page nowhere.
+    // The latest wait for the list's faces and pictures: an older one says nothing any more.
     let placing = 0
     const letGo = () => {
       if (!held)
@@ -230,16 +233,19 @@ export class DisplayComponent implements OnInit, AfterViewInit {
     touches.forEach(type => window.addEventListener(type, letGo, { capture: true, passive: true }))
     const timer = window.setTimeout(letGo, PLACE_HELD_FOR)
     const longEnough = () => document.documentElement.scrollHeight - window.innerHeight >= place.y
+    // Once for each time the list has become whole: what scrolls the page afterwards is the visitor's.
     const toItsPlace = () => {
-      if (!longEnough())
+      if (!due || !longEnough())
         return
       due = false
       if (Math.abs(window.scrollY - place.y) > 1)
         window.scrollTo(0, place.y)
     }
-    // Once more when the faces and the pictures are here, and then the list stands. A text is
-    // fitted anew in the frame after its face has arrived (FitTextDirective), so the page is
-    // looked at two frames later, and again for as long as something is still on its way.
+    // The list stands once its faces and its pictures are here as well: until then a text can still
+    // be set anew and a symbol can still take its room. A text is fitted anew in the frame after its
+    // face has arrived (FitTextDirective), so the page is looked at two frames later, and again for
+    // as long as something is still on its way. A list that was too short for its place until then
+    // is brought there now.
     const whenArrived = () => {
       const turn = ++placing
       this.arrived().then(() => requestAnimationFrame(() => requestAnimationFrame(() => {

@@ -26,8 +26,9 @@ export const BAND_LOGO = 'assets/icons/pwa/512-maskable-perch.png'
  * The link to the list and the door "Cards" lead to the list's own address. On the list the router
  * is at that address already, whatever is searched for and filtered (the view is no part of what
  * the router routes on), so a press moves nothing in the address and takes nothing away: it brings
- * the page to its top. On Birdle they are the way to the list, and the band is the one way between
- * the two pages.
+ * the page to its top. On Birdle they are the way to the list, and the band's doors are the way
+ * between the two pages. (On a touch screen a finger that drags the page sideways is a second way,
+ * which leads where the door leads and tells the count the door's name: page-swipe.)
  */
 @Component({
   standalone: false,
