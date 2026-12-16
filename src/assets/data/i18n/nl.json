@@ -14498,6 +14498,72 @@
     "The plate letters no name of a bird, only its number, {number}. The text of its own book names the bird of that plate {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book's name by one letter at its end, as an older name of the bird it names by this card's scientific name; the tie rests on that one page.": {
       "Translated": null
     },
+    "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.": {
+      "Translated": null
+    },
+    "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.": {
+      "Translated": null
+    },
+    "The date in the credit is that of the {of} the plate is from, as its page gives it; the plate letters a year of its own, which two readings do not give alike.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists that name for this card's bird; neither the plate nor its book has this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate's book says that the two are one person.": {
+      "Translated": null
+    },
+    "The plate letters its {did} and nobody as having drawn it; who drew the picture is not said.": {
+      "Translated": null
+    },
+    "The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. The page of this plate files it under this card's bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card's bird.": {
+      "Translated": null
+    },
+    "The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name} and no scientific name. What ties it to this card's bird is one category: the page that Wikimedia Commons, which volunteers write, has for a picture of this same leaf of the book is filed under this card's scientific name. Nothing in print that was read gives the bird this card's name.": {
+      "Translated": null
+    },
+    "Beside the line that names who drew it, the print has small lettering where such a print names its {craft}. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.": {
+      "Translated": null
+    },
+    "The print letters the species alone, under an older name, {older}, which Wikispecies, which volunteers write, lists for {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.": {
+      "Translated": null
+    },
+    "The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate's own year was read nowhere else.": {
+      "Translated": null
+    },
+    "The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card's species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.": {
+      "Translated": null
+    },
+    "The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.": {
+      "Translated": null
+    },
+    "The page of this plate names no one who drew it. The drawing is signed {name}, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death.": {
+      "Translated": null
+    },
+    "The page of this plate states a dedication to the public domain (CC0) by {holder}, the institution the file comes from. The plate does not stand on that dedication: it stands on its own ground, which this credit gives.": {
+      "Translated": null
+    },
+    "The page of this plate states {stated} in its licence box, and the review of the file there says that this licence was confirmed at the place the file came from. The description that came with the file names another version, {described}. This credit gives the licence of the box and of the review.": {
+      "Translated": null
+    },
+    "Beside the line of the one this credit names, the print letters its {did} in small lines that were each read with a letter in doubt. The credit names nobody from those lines.": {
+      "Translated": null
+    },
+    "The print has two small lines under its picture, and neither was read for certain; one of them is its {did}'s. The credit names the one whom the page of this plate names as having drawn it.": {
+      "Translated": null
+    },
     "The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.": {
       "Translated": null
     },
