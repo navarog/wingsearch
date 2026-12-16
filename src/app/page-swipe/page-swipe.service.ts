@@ -194,7 +194,9 @@ export class PageSwipe {
     // for a browser that does not know it).
     layer.style.cssText = `position:fixed;top:0;left:0;width:${width}px;height:100vh;height:100dvh;overflow:hidden;z-index:2;`
       + 'background:var(--ws-ground);will-change:transform'
-    const drag: Drag = this.drag = { id: touch.id, x: touch.x, way: touch.way, to, width, layer, gone: 0, trail: [], slides: [], across: false }
+    const drag: Drag = this.drag = {
+      id: touch.id, x: touch.x, way: touch.way, to, width, layer, gone: 0, trail: [], slides: [], across: false,
+    }
     this.place(drag, 0)
     this.document.body.append(layer)
     this.stage.beside(to, layer)
@@ -245,7 +247,8 @@ export class PageSwipe {
     const root = this.stage.root
     if (to === drag.gone || typeof root.animate !== 'function')
       return settle()
-    const time = { duration: slideTime(Math.abs(to - drag.gone), drag.width), easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)', fill: 'forwards' as const }
+    const duration = slideTime(Math.abs(to - drag.gone), drag.width)
+    const time = { duration, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)', fill: 'forwards' as const }
     drag.slides = [
       root.animate([{ transform: this.at(drag, drag.gone) }, { transform: this.at(drag, to) }], time),
       drag.layer.animate([{ transform: this.at(drag, drag.gone - drag.width) }, { transform: this.at(drag, to - drag.width) }], time),
@@ -265,12 +268,13 @@ export class PageSwipe {
     drag.across = true
     root.style.transform = ''
     root.style.willChange = ''
-    this.count.used(drag.to === 'puzzle' ? 'birdle-link' : 'birdle-to-list')
+    const toBirdle = drag.to === 'puzzle'
+    this.count.used(toBirdle ? 'birdle-link' : 'birdle-to-list')
     const done = () => this.rest(drag)
-    if (drag.to === 'list')
+    if (!toBirdle)
       this.forget = this.places.whenStands(done)
     this.givenUp = setTimeout(done, STANDS_WITHIN)
-    this.router.navigateByUrl(drag.to === 'puzzle' ? '/' + DAILY_PATH : '/').then(arrived => { if (!arrived) done() }, done)
+    this.router.navigateByUrl(toBirdle ? '/' + DAILY_PATH : '/').then(arrived => { if (!arrived) done() }, done)
   }
 
   /** The drag is over: the layer is taken away, and the page stands as a page that no finger moved. */

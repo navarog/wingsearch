@@ -105,7 +105,8 @@ export function keepsOff(target: Element | null, root: Element): 'outside' | 'fi
 export function somethingOver(document: Document): boolean {
   if (document.documentElement.classList.contains('cdk-global-scrollblock'))
     return true
-  if (document.querySelector('.cdk-overlay-container .cdk-overlay-pane, .cdk-overlay-container .cdk-overlay-backdrop, dialog[open], [popover].shown'))
+  const over = '.cdk-overlay-container .cdk-overlay-pane, .cdk-overlay-container .cdk-overlay-backdrop, dialog[open], [popover].shown'
+  if (document.querySelector(over))
     return true
   try {
     return !!document.querySelector('[popover]:popover-open')

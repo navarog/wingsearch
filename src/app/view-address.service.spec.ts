@@ -1260,7 +1260,7 @@ describe('ViewAddressService', () => {
         // Since December 2026 the browser's Back and Forward between the puzzle and the list it was
         // left for bring the list back where it was left, as a door does. Before, the place was
         // handed over only after a door: a list that Back reached from the puzzle stood at its top.
-        it('is handed at Back to the list that was left and at Forward to the list a door made, each an entry that shows the view the puzzle\'s entry keeps', () => {
+        it('is handed at Back to the list that was left and at Forward to the list a door made, which show the view that was left', () => {
           leftForThePuzzle()
 
           moves('back', '/')
@@ -1312,7 +1312,8 @@ describe('ViewAddressService', () => {
           // history can have gone on by then: the step says itself what its entry keeps.
           const handed = { y: 300, cards: 36, filters: true }
           bar.forward()
-          routerEvents.next(new NavigationStart(++step, '/birdle', 'popstate', { navigationId: 2, listLeft: { search: LEFT, place: handed } }))
+          const state = { navigationId: 2, listLeft: { search: LEFT, place: handed } }
+          routerEvents.next(new NavigationStart(++step, '/birdle', 'popstate', state))
           routerEvents.next(new NavigationEnd(step, '/birdle', '/birdle'))
 
           moves('back', '/')
@@ -1365,7 +1366,7 @@ describe('ViewAddressService', () => {
           expect(places.again()).toBeNull()
         })
 
-        it('is handed at Back to the list after a card lay over the puzzle: the puzzle\'s entry keeps it, and the card\'s entry keeps nothing', () => {
+        it('is handed at Back to the list after a card lay over the puzzle: the puzzle\'s entry keeps it, the card\'s nothing', () => {
           leftForThePuzzle()
           // The puzzle's page adds an entry of its own for a guessed bird's card, at the puzzle's
           // address, and Back leaves that entry: the router has nothing to do either time.

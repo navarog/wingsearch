@@ -17,6 +17,7 @@ import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
 import { ListPlaceService } from './list-place'
 import { NewVersion } from './new-version/new-version.service'
+import { bandAbovePuzzle } from './page-swipe/band-beside'
 import { KeptList } from './page-swipe/kept-list'
 import { DRAWN_BESIDE, PageSwipe } from './page-swipe/page-swipe.service'
 import { SwipePage } from './page-swipe/swipe-rules'
@@ -153,6 +154,11 @@ export class AppComponent implements OnInit {
       this.loadDaily()
       const view = this.besideView = this.views.createEmbeddedView(this.puzzleBeside())
       view.detectChanges()
+      // Above the puzzle's room, the band as it stands above the puzzle: a copy of the page's own.
+      const band = this.host.querySelector('app-site-band')
+      const screen = view.rootNodes.find(node => node instanceof HTMLElement) as HTMLElement | undefined
+      if (band)
+        screen?.prepend(bandAbovePuzzle(band))
       layer.append(...view.rootNodes)
     } else if (this.kept?.fits(this.bar.left()))
       this.kept.show(layer)

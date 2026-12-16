@@ -17,6 +17,7 @@ import { initialState } from '../store/app.reducer'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, hasPlate } from '../store/asset-packs'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
+import { DRAWN_BESIDE } from '../page-swipe/page-swipe.service'
 import { NOWHERE_AFTER } from '../way-back.service'
 import { GUESS_LIMIT } from './daily-clues'
 import { answerOf, guessable, withGiveUp, withGuess } from './daily-game'
@@ -82,7 +83,7 @@ describe('DailyPageComponent', () => {
    * for a visitor whose "Bird display" is `display`.
    */
   function open({ number = TODAY, hour = 12, minute = 0, display = DEFAULT_ASSET_PACK,
-    entry = null as Record<string, unknown> | null, countsGames = false } = {}) {
+    entry = null as Record<string, unknown> | null, countsGames = false, beside = false } = {}) {
     const [year, month, day] = dateOf(number).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, hour, minute))
     pages = []
@@ -131,6 +132,8 @@ describe('DailyPageComponent', () => {
           ended: (...told: unknown[]) => games.push(['ended', ...told]),
           used: (...told: unknown[]) => { controls.push(told[0] as string); uses.push(told) },
         } },
+        // Drawn beside the list's page while a finger drags that page away: not the page yet.
+        ...(beside ? [{ provide: DRAWN_BESIDE, useValue: true }] : []),
       ],
     })
     store = TestBed.inject(MockStore)
@@ -223,6 +226,83 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('app-daily-help .done').textContent).toBe('Close')
     // The button that opens the sheet hands the count its name, and nothing else.
     expect(controls).toEqual(['birdle-sheet'])
+  })
+
+  // A finger that drags the list's page away has the puzzle drawn beside the list (PageSwipe, since
+  // December 2026). Until the drag is carried across, that puzzle is not the page: it opens no
+  // sheet, takes no keyboard, follows no entry of the history and keeps and counts nothing. Carried
+  // across, the shell draws the puzzle in the page, which is the page as its door opens it.
+  describe('drawn beside the list while a finger drags the list away', () => {
+    const sheet = () => element.querySelector<HTMLDialogElement>('app-daily-help dialog')
+    const SEEN_ONLY = '{"v":1,"days":{},"seen":true}'
+
+    it('is the puzzle as it stands: its head, its guess field and the game the browser keeps', () => {
+      open()
+      start()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      fixture.destroy()
+
+      open({ beside: true })
+
+      expect(element.querySelector('h1').textContent).toBe('Birdle')
+      expect(element.querySelector('#daily-guess')).not.toBeNull()
+      // The newest guess first, as the page shows them.
+      expect(Array.from(element.querySelectorAll('app-daily-row .name'), name => name.textContent.trim()))
+        .toEqual([second, first].map(bird => bird['Common name']))
+    })
+
+    it('opens no sheet for a newcomer, who is shown how to play when the puzzle is the page', () => {
+      open({ beside: true })
+      expect(sheet().open).withContext('beside the list').toBe(false)
+      expect(localStorage.getItem(STORAGE_KEY)).withContext('nothing is kept').toBeNull()
+      fixture.destroy()
+
+      open()
+      expect(sheet().open).withContext('as the page').toBe(true)
+    })
+
+    it('does not take the keyboard into its guess field, which it does when the puzzle is the page', () => {
+      localStorage.setItem(STORAGE_KEY, SEEN_ONLY)
+      // A device whose pointer is fine: on any other the page leaves the keyboard alone as it opens.
+      const asked = window.matchMedia.bind(window)
+      spyOn(window, 'matchMedia').and.callFake((query: string) =>
+        query === '(pointer: fine)' ? { matches: true } as MediaQueryList : asked(query))
+      open({ beside: true })
+      expect(document.activeElement).withContext('beside the list').not.toBe(element.querySelector('#daily-guess'))
+      fixture.destroy()
+
+      open()
+      expect(document.activeElement).withContext('as the page').toBe(element.querySelector('#daily-guess'))
+    })
+
+    it('follows no entry of the history: the entry is the list\'s, and a mark on it opens no card', () => {
+      open()
+      start()
+      const [first] = wrong(1)
+      guess(first)
+      fixture.destroy()
+
+      open({ beside: true, entry: { [CARD_MARK]: first.id } })
+      expect(pages.length).withContext('as it is drawn').toBe(0)
+      location.go('/birdle', '', { [CARD_MARK]: first.id })
+      location.back()
+      location.forward()
+      fixture.detectChanges()
+
+      expect(pages.length).withContext('at a step of the history').toBe(0)
+    })
+
+    it('tells the count nothing and writes nothing to the browser as it is drawn and taken away again', () => {
+      localStorage.setItem(STORAGE_KEY, SEEN_ONLY)
+      open({ beside: true, countsGames: true })
+      fixture.destroy()
+
+      expect(games).toEqual([])
+      expect(uses).toEqual([])
+      expect(localStorage.getItem(STORAGE_KEY)).toBe(SEEN_ONLY)
+      expect(store.dispatch).not.toHaveBeenCalled()
+    })
   })
 
   // The sheet opens by itself until it has been closed once in the browser, and from then on only

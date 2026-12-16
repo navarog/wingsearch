@@ -48,7 +48,7 @@ describe('KeptList', () => {
       expect(KeptList.of(document, root, PLACE)).not.toBeNull()
     })
 
-    it('not where no list is on the page, where the list does not say where it stands, or behind a dialog that holds the page still', () => {
+    it('not where no list is on the page, where the list does not say where it stands, or behind a dialog that holds the page', () => {
       expect(KeptList.of(document, root, null)).withContext('no place').toBeNull()
 
       document.documentElement.classList.add('cdk-global-scrollblock')
@@ -104,7 +104,7 @@ describe('KeptList', () => {
       expect(kept.fits(other)).toBe(false)
     })
 
-    it('is not used where nothing was noted of the puzzle\'s entry, in another language than the page had, or while the list is on the page', () => {
+    it('is not used where nothing was noted of the puzzle\'s entry, in another language, or while the list is on the page', () => {
       const unsettled = KeptList.of(document, root, PLACE)
       expect(unsettled.fits(LEFT)).withContext('not settled').toBe(false)
 
@@ -165,7 +165,8 @@ describe('KeptList', () => {
       kept.show(layer)
 
       expect(layer.querySelectorAll(':scope > style').length).toBe(sheets)
-      expect(Array.from(layer.querySelectorAll(':scope > style')).some(one => one.textContent === '.kept-list-spec { color: red }')).toBe(true)
+      const brought = Array.from(layer.querySelectorAll(':scope > style'), one => one.textContent)
+      expect(brought).toContain('.kept-list-spec { color: red }')
     })
 
     it('is taken out of the layer again whole, and shown again for the next drag', () => {

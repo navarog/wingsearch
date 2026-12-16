@@ -39,7 +39,7 @@ describe('the rules of the drag between the list and Birdle', () => {
       expect(notAFinger({ ...touch, primary: false })).toBe('second')
     })
 
-    it('not within the strip at either side, which is the browser\'s for its own Back and Forward: 24px, twice the page\'s room at its sides', () => {
+    it('not within the strip at either side, which is the browser\'s for its Back and Forward: 24px, twice the page\'s side room', () => {
       expect(EDGE_STRIP).toBe(24)
       for (const x of [0, 12, 23, 367, 380, 390])
         expect(notAFinger({ ...touch, x })).withContext(`at ${x} of 390`).toBe('side')
@@ -97,7 +97,8 @@ describe('the rules of the drag between the list and Birdle', () => {
     })
 
     it('not in a box that says something of touches itself, as the frame of a bird\'s two maps does', () => {
-      const at = page('<div class="frame" style="touch-action: pan-y pinch-zoom"><svg><path></path></svg></div><div class="plain"><span>x</span></div>')
+      const at = page('<div class="frame" style="touch-action: pan-y pinch-zoom"><svg><path></path></svg></div>'
+        + '<div class="plain"><span>x</span></div>')
 
       expect(keepsOff(at('.frame path'), root)).toBe('touches')
       expect(keepsOff(at('.frame'), root)).toBe('touches')

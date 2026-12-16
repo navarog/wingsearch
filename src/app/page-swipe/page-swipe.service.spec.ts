@@ -35,7 +35,9 @@ describe('PageSwipe', () => {
   const settled = () => new Promise<void>(done => setTimeout(done))
 
   /** A touch of the spec's own on `target`: an event as a browser sends it, with the time it is to carry. */
-  const pointer = (type: string, x: number, y: number, { on = root as Element, kind = 'touch', id = 1, primary = true, after = 16 } = {}) => {
+  const pointer = (
+    type: string, x: number, y: number, { on = root as Element, kind = 'touch', id = 1, primary = true, after = 16 } = {},
+  ) => {
     now += after
     const event = new PointerEvent(type, { pointerType: kind, pointerId: id, isPrimary: primary, clientX: x, clientY: y, bubbles: true })
     Object.defineProperty(event, 'timeStamp', { value: now })
@@ -68,7 +70,8 @@ describe('PageSwipe', () => {
     })
     holder = document.createElement('div')
     root = document.createElement('div')
-    root.innerHTML = '<main style="height: 600px"><p>a page</p><input class="field"><div class="rail" style="overflow-x: auto"><button>a chip</button></div></main>'
+    root.innerHTML = '<main style="height: 600px"><p>a page</p><input class="field">'
+      + '<div class="rail" style="overflow-x: auto"><button>a chip</button></div></main>'
     holder.append(root)
     document.body.append(holder)
     shown = 'list'
@@ -98,7 +101,7 @@ describe('PageSwipe', () => {
   })
 
   describe('a finger that goes the page\'s way', () => {
-    it('on the list, to the left: Birdle is drawn into a layer beside the list, which takes no press and is kept from a screen reader', () => {
+    it('on the list, to the left: Birdle is drawn into a layer beside it, which takes no press and is kept from a screen reader', () => {
       drags(-40)
 
       expect(layer()).not.toBeNull()
@@ -125,7 +128,8 @@ describe('PageSwipe', () => {
       pointer('pointermove', width / 2 - 150, 300)
       expect(moved(root)).toBe(-150)
       expect(moved(layer())).toBe(width - 150)
-      expect([root.style.left, root.style.marginLeft, root.style.width, root.style.position]).withContext('nothing of the page\'s layout').toEqual(['', '', '', ''])
+      expect([root.style.left, root.style.marginLeft, root.style.width, root.style.position])
+        .withContext('nothing of the page\'s layout').toEqual(['', '', '', ''])
       expect(layer().style.position).toBe('fixed')
       expect([layer().style.left, layer().style.top, layer().style.width]).toEqual(['0px', '0px', `${width}px`])
     })
@@ -296,13 +300,15 @@ describe('PageSwipe', () => {
   })
 
   describe('let go', () => {
-    it('past a third of the window\'s width: both slide the rest of the way by their transforms, and then the door is gone through', async () => {
+    it('past a third of the window\'s width: both slide the rest of the way by their transforms, and then the door is gone through',
+      async () => {
       const far = Math.ceil(width / 3) + 5
       drags(-far)
       letGo(width / 2 - far)
 
       expect(slides.map(slide => slide.on)).toEqual([root, layer()])
-      expect(slides.flatMap(slide => slide.frames.flatMap(frame => Object.keys(frame)))).withContext('what the slides move').toEqual(Array(4).fill('transform'))
+      expect(slides.flatMap(slide => slide.frames.flatMap(frame => Object.keys(frame))))
+        .withContext('what the slides move').toEqual(Array(4).fill('transform'))
       expect(slides[0].frames).toEqual([{ transform: `translateX(${-far}px)` }, { transform: `translateX(${-width}px)` }])
       expect(slides[1].frames).toEqual([{ transform: `translateX(${width - far}px)` }, { transform: 'translateX(0px)' }])
       expect(Number(slides[0].time.duration)).withContext('how long the slide takes, in ms').toBeLessThan(300)
@@ -328,7 +334,8 @@ describe('PageSwipe', () => {
       expect(navigate).toHaveBeenCalledOnceWith('/')
     })
 
-    it('short and slowly: both slide back, and nothing is left: no navigation, nothing counted, no layer, no style on the page', async () => {
+    it('short and slowly: both slide back, and nothing is left: no navigation, nothing counted, no layer, no style on the page',
+      async () => {
       drags(-60)
       letGo(width / 2 - 60)
 

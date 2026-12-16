@@ -246,6 +246,20 @@ const stands = (page: Page) => page.evaluate(([pageIs, besideIs]) => {
   }
 }, [PAGE, BESIDE])
 
+/** The band inside `holder`, the page or the layer beside it: its box and its doors' boxes from the holder's left edge, and which door says that it is the page's. */
+const bandIn = (page: Page, holder: string) => page.evaluate(within => {
+  const root = document.querySelector(within)
+  const from = root.getBoundingClientRect().left
+  const box = (element: Element) => {
+    const { left, top, width, height } = element.getBoundingClientRect()
+    return [left - from, top, width, height].map(Math.round)
+  }
+  return {
+    band: box(root.querySelector('app-site-band header.band')),
+    doors: Array.from(root.querySelectorAll('app-site-band nav.doors a'), door => ({ box: box(door), current: door.getAttribute('aria-current'), says: door.textContent.trim() })),
+  }
+}, holder)
+
 /** No page has moved and no layer stands beside it: read after a pass of the page, because nothing can be waited for. */
 async function nothingMoved(page: Page, where: string) {
   await pass(page)
@@ -348,15 +362,21 @@ test.describe('a finger that drags the page sideways', () => {
         expect(now.box, 'and by nothing of its layout: left, right, top, margins, width and position are as at rest').toBe(rest.box)
         expect(now.besideBox, 'the layer beside it stands at the window\'s corner by its layout').toBe(`0px 0px ${width}px 0px fixed`)
       }
-      // The other page is there to be seen: Birdle's heading, or the first card of the list as it was left.
+      // The other page is there to be seen: Birdle's heading under its band, or the first card of the list as it was left.
+      const bandBeside = to === TO_BIRDLE ? await bandIn(page, BESIDE) : null
       if (to === TO_BIRDLE) await expect(page.locator(`${BESIDE} app-daily-page h1`)).toHaveText('Birdle')
       else await expect(page.locator(`${BESIDE} .card-grid .card-tile [aria-label="${left.first}"]`), 'the card that stood first in the window').toHaveCount(1)
       await expect(page.locator(BESIDE), 'the page beside takes no press and is kept from a screen reader').toHaveAttribute('aria-hidden', 'true')
       expect(await page.locator(BESIDE).evaluate((layer: HTMLElement) => layer.inert)).toBe(true)
 
       await finger.letGo()
-      if (to === TO_BIRDLE) await onThePuzzle(page)
-      else await asLeft(page, left, 'after the drag back')
+      if (to === TO_BIRDLE) {
+        await onThePuzzle(page, { closeHelp: false })
+        // The band that stood above Birdle beside the list is, box for box and mark for mark, the band of Birdle's page.
+        expect(bandBeside.doors.map(door => door.current), 'in the band beside the list, the door that is the page\'s own').toEqual([null, 'page'])
+        expect(await bandIn(page, PAGE), 'the band of Birdle\'s page, against the band that stood beside the list').toEqual(bandBeside)
+        await onThePuzzle(page)
+      } else await asLeft(page, left, 'after the drag back')
       // The slide after the finger was let go: the page and the layer, each by a transform.
       const slid = await animated()
       expect(slid.filter(one => !/: (opacity|transform|opacity\+transform)$/.test(one)), `${what}: what was animated by anything but a transform or an opacity`).toEqual([])
