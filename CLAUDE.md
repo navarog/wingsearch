@@ -2749,6 +2749,8 @@ with a sentence typed into it that calls another figure a race of the card's bir
 on a sheet whose figures the print does not number,
 with a legend of one figure,
 with two lines of one number,
+with a legend whose lines are numbered 1 and 7,
+with a legend that leaves a figure out and with a line numbered 0,
 where another figure is lettered with the card's name too,
 where no other figure has a name that both readings give,
 with a line for the figure that the record does not quote as read on the plate or that does not name the card's bird,
@@ -18759,12 +18761,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with two lines of one number,
   with a legend of one figure,
   without a line for the picture's figure that has a name,
+  with lines that are not numbered from 1 on with none left out (since 16 December 2026: the credit's count of the sheet's figures is the count of the note's lines),
   where the record does not quote that line as read on the plate,
   where that line does not name the card's bird,
   where the line of another figure holds the name that ties the picture's figure,
   where no other figure has a name that both readings give,
   with words of another page or words that do not name the card's bird,
   and with anything else in it.
+  That the legend has no more lines than the note gives is for whoever writes the record: the import reads no print.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ONE_FIGURE_OF_SEVERAL` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The note on a maker's line that was not read for certain has a second form** (`maker-unsure`),

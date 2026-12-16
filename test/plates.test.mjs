@@ -5559,7 +5559,8 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
 // figure, which the record quotes as read on the plate and which names the card's bird, and the lines of the other
 // figures that both readings give letter for letter. A name of which either reading doubts a letter is not given: its
 // figure stands by its number alone. It also quotes the words of the plate's own page that name the birds of the
-// sheet. The credit is given the figure's number and how many figures the legend numbers, and its sentence says that
+// sheet. The legend's lines are numbered from 1 on, each number once and none left out, so that their count is the
+// count of the sheet's figures. The credit is given the figure's number and that count, and its sentence says that
 // the others are lettered with other names and that it was not read which of them are races of the card's bird and
 // which are of another kind: it says of no other figure that it is, or is not, the card's bird. Shown on the made-up
 // leaf of a book.
@@ -5615,6 +5616,11 @@ test('a note says which numbered figure of its sheet a picture is, and that it w
             ['a legend of one figure', both(reading => { reading.splice(2, 1); reading.splice(0, 1) }),
                 say('the readings give the legend\'s line for one figure: the note is for a sheet of several figures, and gives each figure\'s number')],
             ['two lines with one number', both(reading => { reading[2] = '1' }), say('two lines of the legend begin with the same number: each figure has one line, by its printed number')],
+            // The lines are numbered from 1 on with none left out: their count is the count of the sheet's figures, which the credit gives.
+            ['a legend whose lines are numbered 1 and 7', withNote(KIND, note => { note.figure = '7'; note.readings.forEach(reading => { reading.splice(2, 1); reading[1] = '7 Botaurus lentiginosus.' }) }),
+                say('the legend\'s lines are numbered 1, 7: the note gives the line of every figure of the sheet, numbered from 1 on with none left out, because the credit says of how many figures the picture is one')],
+            ['a legend that leaves a figure out', both(reading => { reading[2] = '4' }), say('the legend\'s lines are numbered 1, 2, 4: the note gives the line of every figure of the sheet')],
+            ['a line numbered 0', both(reading => { reading[2] = '0' }), say('the legend\'s lines are numbered 1, 2, 0: the note gives the line of every figure of the sheet')],
             // The other figures are lettered with other names.
             ['another figure that is lettered with the card\'s name too', both(reading => { reading[0] = '1 Botaurus lentiginosus, juv.' }),
                 say('the line \'1 Botaurus lentiginosus, juv\\.\' letters another figure with the name that ties the picture\'s figure to the card\'s bird \\(Botaurus lentiginosus\\): the note says that the other figures are lettered with other names')],

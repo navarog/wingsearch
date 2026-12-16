@@ -4711,7 +4711,9 @@ def figure_of_several_problems(record, note, kinds):
     page ("quotes", each with its field) that name the card's bird among the birds of the sheet. The line of the
     picture's figure is what the record quotes as read on the plate, and names the card's bird: by a name of the card,
     by the name the plate prints, or by the name another note of the record ties to it. The lines of the other
-    figures carry other names; a figure whose name either reader doubts stands by its number alone. So the credit says
+    figures carry other names; a figure whose name either reader doubts stands by its number alone. The lines are
+    numbered from 1 on, each number once and none left out, so that their count is the count of the sheet's figures
+    (that the legend has no more lines than the note gives is for whoever writes the record). So the credit says
     which figure of how many the picture is, that the others are lettered with other names, and that it was not read
     which of them are races of the card's bird and which are of another kind."""
     kind, found = note['kind'], []
@@ -4758,6 +4760,9 @@ def figure_of_several_problems(record, note, kinds):
         elif not own or not A_WORD.search(LEGEND_LINE.fullmatch(own[0]).group(2) or ''):
             found.append(f'"notes" ({kind}): the readings have no line for figure {figure} with a name: the note holds the picture\'s figure '
                          f'number and the legend\'s line for it, as both readings give it')
+        elif sorted(int(number) for number in numbers) != list(range(1, len(numbers) + 1)):
+            found.append(f'"notes" ({kind}): the legend\'s lines are numbered {", ".join(numbers)}: the note gives the line of every figure of '
+                         f'the sheet, numbered from 1 on with none left out, because the credit says of how many figures the picture is one')
         elif not any(lettered(own[0]) in lettered(words) or lettered(words) in lettered(own[0]) for words in on_the_plate if words):
             found.append(f'"notes" ({kind}): the record quotes no lettering of the plate ("on": "plate") that is the legend\'s line for figure '
                          f'{figure} ({own[0]!r}): the note rests on the lettering the record quotes as read on the plate')

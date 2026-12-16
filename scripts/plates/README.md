@@ -3263,13 +3263,18 @@ note neither says again nor changes. The import refuses the note without the fig
 with a line that does not begin with a number (a sheet whose figures the print does not number
 has no such note), with a line that one reading alone gives or that marks a doubted letter
 (square brackets, a question mark, dots), with two lines of one number, with a legend of one
-figure, without a line for the picture's figure that has a name, where the record does not quote
+figure, without a line for the picture's figure that has a name, with lines that are not numbered
+from 1 on with none left out (a legend numbered 1 and 7, one that leaves a figure out in the
+middle, a line numbered 0: the credit's "of the {figures}" is the count of the note's lines, so
+that count has to be the count of the sheet's figures), where the record does not quote
 that line as read on the plate, where that line names the card's bird by no name of the card, of
 the plate's printed name or of a note of the record, where the line of another figure holds that
 name too, where no other figure has a name that both readings give, with words quoted from
 another page than the plate's own or words that do not name the card's bird, and with anything
 else in it, a sentence on which bird another figure is among it. That the page's words do not
-say which figure is which is for whoever writes the record: the import reads no page. No plate
+say which figure is which is for whoever writes the record: the import reads no page. So is a
+legend whose last lines the note leaves out: the import reads no print, and lines 1 to 4 of a
+legend of five are numbered as a legend of four is. No plate
 came in with the kind itself, and the rule is shown on a made-up record.
 
 **`race-not-told`: the card is a race, and the print letters the species alone.** Answered on
