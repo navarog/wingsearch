@@ -1,0 +1,609 @@
+{
+ "bird": "Argusianus argus",
+ "slug": "great-argus",
+ "name": "Great Argus",
+ "sources": {
+  "wikipedia": "Great_argus",
+  "wikidata": "Q652266"
+ },
+ "why": [
+  "The article says what the bird is known for, its feathers and its courtship, and its fullest passage on the living bird is the male’s dance: so the lead is the dance, with a ruler that sets the male’s total length against his own tail, and the female’s measures in a line under it. The page has no picture, because the packet names no figure of the book.",
+  "The article is short. It names no food and describes no nest, so there is no Food part, Habitat carries the one sentence on feeding, and the nest stands as the game card’s. The book’s two kept passages speak only of where the bird lives: they stand in Range, beside a map filled from the article’s one sentence on the range."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dance with two fans",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People know this pheasant for its impressive feathers and for the way it courts. The male dances in front of a female and opens his wings into two huge fans, showing hundreds of marks that look like eyes.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Mating_dance/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Male, total length",
+        "stat": {
+         "id": "len-m",
+         "fig": "160–200",
+         "unit": "cm",
+         "as": "160–200 cm",
+         "on": [
+          "wp:Male_and_female_plumage/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Male’s tail alone",
+        "stat": {
+         "id": "tail-m",
+         "fig": "105–143",
+         "unit": "cm",
+         "as": "105–143 cm",
+         "on": [
+          "wp:Male_and_female_plumage/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "The tail is counted in the total length."
+     }
+    },
+    {
+     "line": {
+      "id": "fem1",
+      "say": "In total length a female measures 72–76 cm. Her tail accounts for 30–36 cm of that. Her weight is 1.59–1.7 kg.",
+      "on": [
+       "wp:Male_and_female_plumage/p2/s2",
+       "wp:Male_and_female_plumage/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "During the dance his head is down, bowed towards the ground, and the display hides it.",
+      "on": [
+       "wp:Mating_dance/p1/s3",
+       "wp:Mating_dance/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Male’s weight",
+       "stat": {
+        "id": "w-m",
+        "fig": "2.04–2.72",
+        "unit": "kg",
+        "as": "2.04–2.72 kg",
+        "on": [
+         "wp:Male_and_female_plumage/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Among all the pheasants, the male ranks with the largest.",
+      "on": [
+       "wp:Male_and_female_plumage/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "young",
+      "say": "A young male grows his adult plumage when he is in his third year.",
+      "on": [
+       "wp:Male_and_female_plumage/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are brown. Head and neck are blue, the upper breast is rufous red, and the legs are red. Black feathers like hairs grow on the crown and the nape.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male’s tail feathers are very long. His secondary wing feathers are huge and broad, greatly lengthened, and decorated with big eyespots.",
+      "on": [
+       "wp:Male_and_female_plumage/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "A female is smaller and duller. Her tail is shorter and she has fewer eyespots.",
+      "on": [
+       "wp:Male_and_female_plumage/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and feeding",
+   "with": [
+    "food"
+   ],
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a pheasant of the jungle.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Early in the morning and again in the evening it feeds, down on the forest floor.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "only two eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A hen lays just two eggs.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The game card gives its nest as a cavity.",
+      "on": [
+       "card:nest"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male makes himself a dancing ground: a spot in the forest that he clears until it is open.",
+      "on": [
+       "wp:Mating_dance/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "He calls loudly to announce himself and to draw females to him.",
+      "on": [
+       "wp:Mating_dance/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mono",
+      "say": "It displays much as birds with several mates do, and in the wild it was thought to have several as well. In fact, it has been discovered, it is monogamous: it keeps to one.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-BE",
+      "ID-SS",
+      "ID-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Sumatra"
+     }
+    },
+    {
+     "area": [
+      "ID-KB",
+      "ID-KT",
+      "ID-KS",
+      "ID-KI",
+      "BRN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Borneo"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Malay Peninsula"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Malaysia is filled whole for the sentence’s Malay Peninsula. Sumatra and Borneo are filled as the areas listed above for each.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. The dense forests near the Pakchan river in Tenasserim, into which a book of 1850–83 has the bird ranging north, are not drawn: they are forests by one river, and the sentence does not name Tenasserim. Siam is not filled, for a hedge: in the book the bird “is said to reach” it, “where it was obtained by the late M. Mouhot”. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Two subspecies are recognised. One lives on Sumatra and on the Malay Peninsula; the other, grayi, on Borneo.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "For William Beebe these were two separate species. They have been lumped together since.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1850–83 knows it chiefly from the Malayan peninsula. From there, it says, the bird ranges north into dense forests near the Pakchan river in Tenasserim, and it reaches the island of Sumatra too.",
+      "on": [
+       "name4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Borneo, the same book says, an allied species takes its place: Argusianus grayi. The bird itself, it adds, is said to reach Siam, where the late M. Mouhot obtained it.",
+      "on": [
+       "range21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "the same status, Vulnerable. It adds that until 2012 the IUCN had the double-banded argus, a taxon known only from a piece of one feather, on its list as extinct, and that it was taken off the Red List.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Double-banded_argus/p1/s1",
+       "wp:Double-banded_argus/p1/s5",
+       "wp:Double-banded_argus/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its habitat keeps being lost, and in some areas it is hunted.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "CITES has it in its Appendix II.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "All that is known of the “double-banded argus” is a piece of one flight feather. It was long considered a possible second species.",
+      "on": [
+       "wp:Double-banded_argus/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The piece was found in a shipment of millinery that had been imported to London. In 1871 the bird was described from it.",
+      "on": [
+       "wp:Double-banded_argus/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1992 Parkes argued that the double-banded argus is no valid species: almost certainly, he held, it is a great argus of a mutant form.",
+      "on": [
+       "wp:Double-banded_argus/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "London’s Natural History Museum now keeps the feather.",
+      "on": [
+       "wp:Double-banded_argus/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Across Borneo, Dayak people covet the male’s feathers.",
+      "on": [
+       "wp:Male_and_female_plumage/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "They adorn a headdress, the ketapu or lelanjang, that is worn at festivals called gawai.",
+      "on": [
+       "wp:Male_and_female_plumage/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus gave it its species name because of the patterns on its wings, intricate and like eyes. The name refers to Argus, a giant with a hundred eyes in Greek mythology.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its common name and the name of its genus come from that name.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its Malay name, Kuang raya, means “great pheasant”.",
+      "on": [
+       "wp:Names/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It is also called the greater argus.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The genus Argusianus dates from 1849. George Gray, an English zoologist, introduced it.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1850–83 heads its account “Great Argus Pheasant”, and also calls the bird “the common Argus”.",
+      "on": [
+       "H:s",
+       "range21"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A book of 1850–83 has it ranging north into dense forests near the Pakchan river.",
+   "on": [
+    "name4"
+   ],
+   "why": "the second line of Range tells the same passage in full; said twice it only made the page longer"
+  },
+  {
+   "say": "It should not be mixed up with its two close relatives, the crested arguses of the genus Rheinardia.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "a note for someone who knows those birds already; Its names has its four tiles"
+  },
+  {
+   "say": "The article’s own summing-up of the feather: around 1870 someone shot an argus pheasant that carried at least one feather of this kind, at a place nobody knows.",
+   "on": [
+    "wp:Double-banded_argus/p2/s2"
+   ],
+   "why": "the feather has two of the three fun facts already"
+  },
+  {
+   "say": "People guessed that the feather came from Java or from Tioman Island, since the great argus is absent from both.",
+   "on": [
+    "wp:Double-banded_argus/p1/s3"
+   ],
+   "why": "the only word of the sources on where the bird is missing, but said of a guess about the feather; on the face it would need Java and Tioman Island named under the map, and Tioman Island lies inside Malaysia, which the map fills whole (see doubts)"
+  },
+  {
+   "say": "The odd feather has an unusually thin shaft; in flying it would probably have been of no use.",
+   "on": [
+    "wp:Double-banded_argus/p1/s8"
+   ],
+   "why": "a detail of the one feather, not of the bird"
+  },
+  {
+   "say": "A fake is ruled out: the piece is one natural feather, not two halves glued together, and nothing like it has come to notice since.",
+   "on": [
+    "wp:Double-banded_argus/p2/s1"
+   ],
+   "why": "left out for length; the feather has two fun facts already"
+  },
+  {
+   "say": "In 2011 the IOC stopped counting the double-banded argus as a valid taxon; that is why it left the Red List.",
+   "on": [
+    "wp:Double-banded_argus/p1/s6"
+   ],
+   "why": "the line beside the status says that it was taken off the list; the reason is one step further from this bird"
+  },
+  {
+   "say": "The article sets the bird’s three homelands in southeast Asia.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the three lands are named in Range and drawn on the map; the wider region would be one more name to explain under the map"
+  },
+  {
+   "say": "The feather’s pattern differs from the usual one in a fairly simple way: its two vanes are nearly alike, where a normal feather’s are not.",
+   "on": [
+    "wp:Double-banded_argus/p1/s7"
+   ],
+   "why": "needs the feather explained first; too much for a fun fact"
+  },
+  {
+   "say": "It has no uropygial gland, which is unusual among the Galliformes.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "two words a child of ten does not know, and no sentence in hand explains either; a gloss would add what the source does not say"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Great argus”, the revision of 23 November 2026: no wingspan in a sentence, a list, a caption or the box. The book’s heading and its two kept passages (Gould, The Birds of Asia, vol. 7, 1850–83): they speak only of the bird’s name and of where it lives. Wikidata, item Q652266: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book is John Gould’s The Birds of Asia, vol. 7, 1850–83, as the packet’s credit gives it. The account’s text is signed R. B. S. in the print: the record of its leaf names the signer, Richard Bowdler Sharpe, and the credit of the account carries his name. The lines say “a book of 1850–83” and “the book”, never that Gould says a thing.",
+  "The map, the book’s side. The book names the Malayan peninsula, the forests near the Pakchan river in Tenasserim, the island of Sumatra, Borneo (as the home of another species) and Siam (the bird “is said to reach” it). Of these only Siam is an older name of an area of the map’s set (Thailand), and it is hedged; a peninsula, a river, a district and an island are not names of areas. So no place is filled for the book, and the spec has no map of the book’s: the checker refuses a list of the book’s places (not_drawn) in the box of a map that no book fills. The book’s Tenasserim, Siam and Borneo are named in the line under the map, each with its reason; its peninsula and its Sumatra are drawn, for the article’s sentence that names the same two.",
+  "The map, the article’s side. One sentence (wp:lead/p1/s1) names the three homelands. Sumatra is filled as the eight provinces of Indonesia on the island (Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Bengkulu, Sumatera Selatan, Lampung), as a name that holds several areas of the set; the island provinces beside it (Bangka-Belitung, Kepulauan Riau) are left plain. Borneo is filled as the four Kalimantan provinces of the set and Brunei, the areas that lie wholly on the island. Malaysia is filled whole for “Malay Peninsula” by the clause “part” (the ruling of 7 Dec 2026 on a part that the set does not have): a large part of that land lies on the peninsula and the rest on Borneo, which the same sentence names.",
+  "Not sure, and said in the hand-back: (1) the guide’s rule of names for a book says that an island two lands share is not filled; Borneo is filled here in the areas that lie wholly on it, for a sentence and not for the book. (2) Whether the book’s “island of Sumatra” should itself fill the provinces (the guide: a name that holds several areas fills each of them); the reader of a book’s fill is asked whether the words are the area’s own name, so the fill rests on the article’s word instead. (3) Thailand and Myanmar each reach into the peninsula with a small part; neither is named by the article, the book’s Siam is hedged and its Tenasserim is told by a river, so both stay unfilled and the line under the map names Tenasserim and Siam in the book’s own words. No source in hand says which land of today each is, so the line does not say it either.",
+  "Borneo and the bird’s forms. The book counts the bird of Borneo as another species, Argusianus grayi, that takes this bird’s place there. The article has grayi as one of two subspecies of this bird, the one of Borneo (wp:Taxonomy/p1/s2), and says that Beebe held the two for species and that they were lumped later (wp:Taxonomy/p1/s3). Both are told in Range, each as its source’s; the map follows the article and the line under it says so.",
+  "Java and Tioman Island: one sentence (wp:Double-banded_argus/p1/s3) gives the bird as absent from both, in passing, as the ground of a guess about the feather. No line of the page says it (it is a candidate), and a “not here” is not possible where no book’s fill covers the land. Tioman Island belongs to Malaysia and so lies inside a land the map fills whole.",
+  "Food: the article has one sentence on feeding (where and at what time of day) and names no food; the game card’s food is not shown on a page. So there is no Food part and no food picture; the sentence stands in Habitat, which carries what there is of the food under the title “Habitat and feeding”.",
+  "The nest: no sentence of the article and no kept passage describes a nest, and the checker asks for a line with the word. The line gives the game card’s nest type, named as the card’s; the card’s own tile stands under it, so the card’s word is said twice.",
+  "The clutch: the article’s two eggs and Wikidata’s 2 (its source is a work on clutch size) agree and are both shown. Wikidata’s incubation of 24 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown; the article gives none.",
+  "Wingspan: only the game card has one (72 cm). The article, the item and the kept passages have none; a note in the sources says it was looked for.",
+  "The female’s measures stand in a sentence that begins with “They”, and a figure may rest on one sentence only: a reader given that sentence alone could not tell whose measures they are. So they stand in a line that cites the sentence before it too, and the ruler shows the male alone, against his own tail.",
+  "S3: three sentences speak of a status. wp:Conservation/p1/s1 gives Wikidata’s status, Vulnerable, with no year. wp:Double-banded_argus/p1/s5 and /s6 tell that the IUCN had the double-banded argus as extinct until 2012 and then dropped it. All three stand beside the status under “also”, with wp:Double-banded_argus/p1/s1 to say which taxon is meant: the two sentences say “this taxon” and “this species”, and read alone they could be taken for a status of the great argus.",
+  "Unexplained words: CITES and its Appendix II, millinery (the line on the missing uropygial gland went to the candidates for its two unexplained words). A gloss would add what the sentences do not say.",
+  "Wikidata’s statement “endemic to: Indonesia” has no source and is not shown; it also says less land than the article does."
+ ]
+}

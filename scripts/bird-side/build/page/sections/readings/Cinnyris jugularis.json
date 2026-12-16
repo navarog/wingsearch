@@ -1,0 +1,507 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "This sunbird has taken well to life beside people. It is common where fairly many people live close together, and it nests in the places where people have settled.",
+   "key_sha256": "336aa0ec0359befb3e015958179ba75e05823dbd603f594fc18589c59cd45c8a",
+   "note": "The grounds say it 'has adapted well […]'. The line is a faithful plain rewording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "onebird",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The game card names this bird the Olive-Backed Sunbird. Birds once counted under that name are counted as eight species today. This page tells of the one that kept the scientific name Cinnyris jugularis: the garden sunbird, a bird of the Philippines.",
+   "key_sha256": "7ab16f118a46815d6fd360d9f1005af57325b3a359c9ea1deb3fa84cc026790d",
+   "note": "The card gives 'Olive-Backed Sunbird'. The grounds say the olive-backed […]', and the seven new ones carry other scientific names, so the garden sunbird keeps Cinnyris jugularis. The grounds also say it is 'found in […]'.",
+   "rests_on": [
+    "card:common",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Small and bright: its back and wings are olive-green, and its chest is a bright yellow.",
+   "key_sha256": "df6713a7aeca1b6a4e279ec6615ec55f4d14125227661f0005fc8fcca2a7933d",
+   "note": "The grounds say 'small, brightly coloured […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "16200",
+   "verdict": "true",
+   "line": "How big: 10–11.4 cm",
+   "key_sha256": "98a984c2c703f7befcaaead7a7a171c85b991cb087c713d155a38cc6ae4c4cf4",
+   "note": "The grounds say '10–11.4 cm ... in size'. The page's name 'How big' matches 'in size' and does not claim a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "weight-male",
+   "kind": "fig",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Weight of males: 6.7–11.9 g",
+   "key_sha256": "f5b51c69ff234e5c53a5572ed29b683499fdbcbffe554b255b51b59e7a739999",
+   "note": "The grounds say 'males weigh 6.7 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "weight-female",
+   "kind": "fig",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Weight of females: 6–10 g",
+   "key_sha256": "0bffbe29289ea5e6fc04453966ba939af6140b298b8a92666f462f83f58182ee",
+   "note": "The grounds say 'females 6–10 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The male of the form called jugularis is olive above. Dark and shimmering with changing colours are his throat, his chin and his breast, and he has yellow tufts on the chest.",
+   "key_sha256": "04c7fc91ab208a758ae458afa46dd6c116bc2cb18ad19d707781c4921495353a",
+   "note": "The grounds say 'nominate (jugularis) form […]' and that the 'lores, neck, chin […]'. The line only leaves out the lores and neck.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "His wing feathers are black with green edges, and his black tail has white tips.",
+   "key_sha256": "7e8525f3fa6f5d7ae8fdbd0081a28871ebfe8f00ba36e0e68371caec6cd38660",
+   "note": "The grounds say 'black wing feathers […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The female is greenish olive above and deep yellow below. A pale yellowish stripe runs over her eyes.",
+   "key_sha256": "774a084a93e5dfd06b0062ca39c7d384c830aef8315d9c3bee7ceb466ceeb985",
+   "note": "The grounds say the female has an 'upper body […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Young birds resemble her, but tend to look browner and paler.",
+   "key_sha256": "c557be34715bdc5196b6f08a20a26a31d8be4c00d364f731aa74361cdfd266fa",
+   "note": "The grounds say 'Juvenile birds resemble […]'. The hedge 'tend to' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "It lives in forests, in shrublands and in grasslands, and also in places made by people.",
+   "key_sha256": "1b1fe4359c0130682e367707945baf0c6199553e3260251c5fd5846222691f08",
+   "note": "The ground says it 'inhabits forests […]'. The line says the same; 'places made by people' is a plain wording of 'artificial habitats'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Nectar is its main food. It also takes insects and spiders, above all when it has chicks to feed.",
+   "key_sha256": "5e7ee205df5955098247c20ee9386383bef7550c9c70fd114ba9287540a60681",
+   "note": "'Primarily nectarivorous' carries 'Nectar is its main food'. 'Will take insects […]' carries 'above all when it has chicks to feed', so the hedge is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Its long bill curves downward. With it the bird takes nectar and catches insects.",
+   "key_sha256": "53a0c0b884f516012068622f5855ad3a1589ae4e6435759ba56b1c46ca87884e",
+   "note": "The ground gives 'a long downward […]', and the line says exactly that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Of sunbirds as a group the article says: most kinds can hover to take nectar, but most of the time they usually feed from a perch.",
+   "key_sha256": "40002f8d428d50abee58e59b813d6d81fb788d4e24497768950ecd10ec5f9240",
+   "note": "'Most species can […]' is given in the line with both hedges kept. The line rightly says this is about sunbirds as a group.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The nest is the female’s work. She builds it of plant fibres, bits of leaf, lichens, moss, cotton and grass, and lines it with feathers or bark.",
+   "key_sha256": "340204a2ef2f4e6ea4a8ab2511b4258b688e3723c39182df0af2672a058d6e3b",
+   "note": "'The female ... builds the nest […]'. The line leaves out spider webs, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The nest hangs. It is an oval pouch, and the opening in its side is sheltered.",
+   "key_sha256": "f2f4bdf00f8524ce5a09967d2f117d880550b85bf2238e86a463569da04bd3a4",
+   "note": "'A hanging oval […]' carries the line. The line leaves out the 'often' beard, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The months in which she lays her eggs are May and June.",
+   "key_sha256": "643c869d5e3e548525a2396790fe221b65e52a623647520a57927ffd8757d23f",
+   "note": "'She lays eggs […]' is restated in the line without change.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The Philippines are filled whole. The sentence takes the Palawan group of islands out of the bird’s range; the map has no area of its own for those islands, so they are filled with the rest.",
+   "key_sha256": "fcd48be18503c7faed1da090a03d1726b54333fa6e930696cb9a337e43c7e957",
+   "note": "The legend and map show the Philippines filled whole. The sentence says 'except on the […]', and the map's set has no area for Palawan, so the line truly says how the map was drawn. T4, T5 and T11 allow a whole fill with the line under the map saying which.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "It lives on the islands of the Philippines, but not on the Palawan group of islands.",
+   "key_sha256": "6c1c59876520f5b8041db295163f83839107a0cef77cd23f1e7106d43927998c",
+   "note": "'Found on the […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "On those islands lives a similar bird, the Palawan sunbird.",
+   "key_sha256": "15923ef5b333a68c2452165d87e4e04df0b36fa3ba7df44c5ddcf78e08a0a61f",
+   "note": "'The Palawan archipelago […]' carries the line; 'those islands' refers to the Palawan group named in the line before it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The article gives the reason: the bird is common all over its wide range.",
+   "key_sha256": "89214db27dce09422d4433dd3fafdd2b0007f44c8ebfd963704077ea81c8ed04",
+   "note": "The grounds give the reason for Least Concern: \"as it is […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Often a beard dangles from the nest. That is the article’s own word for it.",
+   "key_sha256": "418d6687bebf302011c59d1a19e4c539fbdc815231d9782f9d946cc4f0219ca2",
+   "note": "The grounds say the nest is \"often featuring a […].\\\"\" The hedge \"often\" is kept, and the quotation marks show \"beard\" is the article's own word.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Spider webs are part of the building stuff too: the female works them into her nest.",
+   "key_sha256": "478a85f8d095a649d3cecd61579c331d87d2ccdd035933364987e6f75656cd60",
+   "note": "The grounds say \"The female garden […] ... spider webs\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "An older name for it is the olive-backed sunbird; the article now calls it the garden sunbird.",
+   "key_sha256": "ebcfa64e472f88df45d25edd148feed64723934d2a9e486f2d58e84c490b9216",
+   "note": "The grounds say \"The garden sunbird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Under the older name it took in 21 forms (subspecies), and its range then ran from Southeast Asia as far as Australia. Three forms are counted to it today.",
+   "key_sha256": "cb99c9d74999680f056474d7963aa2e1e2e2ea74fa4b8c13853a1530e4a9dc7f",
+   "note": "The grounds say it \"formerly included 21 […]\" and \"Three subspecies are […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a zoologist from France, described the bird in 1760. He worked from a specimen that had been collected in the Philippines.",
+   "key_sha256": "9fde8630e4ad95440425a0c1355cf715c9ba74aead07d53218cdd8789be903d2",
+   "note": "The grounds say \"In 1760 the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "In 1766 Carl Linnaeus took the bird into his own book and gave it the two-part name Certhia jugularis.",
+   "key_sha256": "f70b69227c8741ad9fcef7230eeb7fee26c4d8fb35ae8b20c77d1d1d2a77bb33",
+   "note": "The grounds say Linnaeus in 1766 added it to the twelfth edition of Systema Naturae and \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "In the Latin of the Middle Ages, jugularis means: of the throat.",
+   "key_sha256": "1ffed75b607868ce5bd98c8b524250719093d6e061bcbf4da4c075719a6431a0",
+   "note": "The grounds say \"jugularis is Medieval […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Its group (genus) is Cinnyris, which Georges Cuvier, a naturalist from France, set up in 1816. The article counts 64 species in it today.",
+   "key_sha256": "49d1392b6861fbccfaa68160a45194a06fa4e990a0abb202c778e49c16d14459",
+   "note": "The grounds say \"one of 64 […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Looked for, and not found: a whole number of eggs in a clutch. Read for it: Wikipedia, “Garden sunbird”, the revision of 6 December 2026: it names the months in which the eggs are laid and gives no number of them. Wikidata, item Q766717: only a “litter size” of 2.4, a number with a fraction, which is by its look a mean; this site does not show such a number as a count.",
+   "key_sha256": "f9a71a0558d7eac6913bdc74051e2ef2085b6f5864ec18bc9c7249d9ee0ed988",
+   "note": "The article says only \"She lays eggs […]\" and gives no egg count in its sentences, lists, captions or box. Wikidata has only litter size 2.4, as the line says."
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Garden sunbird”, the revision of 6 December 2026: no sentence gives one, and neither do its lists, its captions or its box. Wikidata, item Q766717: no wingspan.",
+   "key_sha256": "f044d384f975f48d59b3be7cf24169a80385b7928a1b27c18e8714fd69911644",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The only size, \"10–11.4 cm … in size\", is not a wingspan. The Wikidata statements hold no P2050, only mass, litter size and status."
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "16200",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names the Philippines. It cannot show what the first line below says: the Palawan group of islands, where the bird is missing, is coloured with the rest, because the map has no area of its own for it.",
+   "key_sha256": "55a6136538ec720a9a85c0b0ede948fcc8ef8ac08482dedc151a07a3052b0298",
+   "note": "The sentence says the bird is \"found in […]\", and the map fills only \"Philippines\". The line truly says that the Palawan exclusion cannot be shown and is coloured with the rest. This goes against no ruling told (T5, T10, T11).",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "16200",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9d717b5d5488783257aa841acb01ae412997b0d9003546fbf63ab7955816c31c",
+   "note": "\"found in the Philippines\" names the land as a place where the bird lives, with no hedge. The exception \"except on the […]\" is a part the map cannot draw, and the note under the map states it, as T10 and T11 allow.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7034409278b8b8afd0b4d44f26b95270a95781c9ceb5ece687728c57d0f56e13",
+   "note": "The sentence states only \"Least Concern on […]\", with no year. It gives no other status and no newer year than Wikidata's 2021.3.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "16200",
+   "verdict": "true",
+   "line": "At home near people",
+   "key_sha256": "a24fcb4d78bf2f2af3dd4452cc6ab9d6e5a2c8c2f8bc002be3830178a16a8d6c",
+   "note": "\"has adapted well […]\" carries \"At home near people\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "card:common",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "16200",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4da9da4c673c757e3addff7ff39d70a903209974b5e5b48152f914a03986925d",
+   "note": "Under the title stand size (10–11.4 cm), weights, and the plumage of male, female and young. That is size and look, and the title claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cinnyris jugularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "16200",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

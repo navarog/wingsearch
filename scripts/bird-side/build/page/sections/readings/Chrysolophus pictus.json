@@ -1,0 +1,802 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s crest and rump are golden, and his body is bright red.",
+   "key_sha256": "32397442e94324145b60aa97b26606304298cf566237088638061bb717f34c4b",
+   "note": "\"Its coloration is […]\" follows the sentence on the adult male, so \"its\" is the male's.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is far plainer than he is: mottled brown, and duller.",
+   "key_sha256": "07152f7231e156a8b2516d8681b31f99896ecbba11ebd95bd13a2ebb0829757d",
+   "note": "\"much less showy […]\" carries \"far plainer\", \"mottled brown\" and \"duller\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s length: about 100 cm",
+   "key_sha256": "3499d07be7264e4a6a1144de24eb22e321118342227fb4bcec0d5c572d6745ef",
+   "note": "\"The adult male […]\": the figure, the unit and the hedge \"about\" match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s length: 60–80 cm",
+   "key_sha256": "e4665431d140ecd5c476aa9b79a7ace2305196688093960127f20b13072d3490",
+   "note": "\"The adult female […]\": the span and the unit match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two-thirds of a male’s length is his tail; of a female’s, roughly half.",
+   "key_sha256": "8deced3ab41f6e0febcff4236a0258527a049303351e9fdabf62737d4bca38c2",
+   "note": "\"its tail accounting […]\"; the hedge \"roughly\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight: about 500–700 g",
+   "key_sha256": "dc042170fd89bf626d97bca9373d90f400900651726c4d69683d6b9d7a0c42ee",
+   "note": "\"around 500–700 g\": the hedge \"around\" is rendered as \"about\", with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight: about 350 g",
+   "key_sha256": "6280673ee08fa031d424e4816a8306eea73b466e937048c990a3b49f89840592",
+   "note": "\"weighs around 350 g\": the figure matches and the hedge is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Green covers the male’s upper back; the remainder of the back, and the rump, are golden yellow. His breast is scarlet, and the tertiary feathers of his wings are blue.",
+   "key_sha256": "424e7cca5f13a586318448a594f1a3a4da4922a5baccf4f4f098c220116a75e3",
+   "note": "\"The upper back […]\" and \"The male also […]\". The word \"also\" ties the back description to the male.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 describes the male’s crest as silky, “of fine amber-yellow feathers”.",
+   "key_sha256": "82a639f7af0cec8655b5d6ed9e4bb760a07295f33aa12e0e8297030c63f09c98",
+   "note": "Gould, The Birds of Asia, vol. 7, 1850–83: \"ornamented with a silky crest of fine amber-yellow feathers\". The line quotes it correctly and names the right kind of source and span of years.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 calls the female “rusty brown”, barred with very dark brown on her head, neck and back.",
+   "key_sha256": "46a6f6bbc6137a7686519eb80105dc5f21225277a4b494d57cd73257e8eb403f",
+   "note": "Gould, 1850–83: \"The female is rusty brown, barred on the head, neck, and back with very dark brown\". The line matches this.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Legs and bill are yellow in male and female alike.",
+   "key_sha256": "5c2d41f39ae8f936665e08cbeba859b215adb8212d7728f3d9cf766a31f5112c",
+   "note": "Grounds: \"Both males and […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native home is forest, in mountainous areas.",
+   "key_sha256": "afbfa79cbd5118daea45ca81fec21859d898de0590502852432a4571d23846fc",
+   "note": "Grounds: \"native to forests […]\". The line leaves out the place, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, flocks tend to look for food near where people have settled, by the forest’s edge.",
+   "key_sha256": "81339311ab7c03485c4dcdee7ccc28fb891b3f74c57140fb11cc9b274c4c2d2d",
+   "note": "Grounds: \"During winter, flocks […]\". The hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground: leaves, grain and invertebrates.",
+   "key_sha256": "fb092e808caf98a5b62848ad1b56f5f9542a3356c8dd63c9fc1a5512e423ef06",
+   "note": "Grounds: \"feed on the […]\". The line matches.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grubs, seeds, berries and other plant matter tend to be eaten too.",
+   "key_sha256": "ef7a4631eed466c515eca4ce4b3eab7e1c6ce1ed49e27f00a3546944f27ffdfb",
+   "note": "Grounds: \"They tend to […].\" The hedge is kept and \"plant matter\" is a plain word for vegetation.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the flocks take mainly wheat leaves and seeds.",
+   "key_sha256": "346c4341ad36e0df99d711f2bb16b911978405c50c9929cbcc1d59d1aded2286",
+   "note": "Grounds: \"During winter, flocks ... taking primarily wheat […]\". \"Mainly\" keeps \"primarily\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–12 eggs",
+   "key_sha256": "2e62e47e54d2565d77c65ae988357ddf316ec9dee12a04e1cbecc27c95bf80b0",
+   "note": "Grounds: \"lay 8 to […]\". The number and span match, and \"at a time\" carries the name \"clutch\".",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 22–23 days",
+   "key_sha256": "227ba06e19df5165cdb089a4721e98a56ea75d9dba25d8d11086ef19fb8892ac",
+   "note": "Grounds: \"incubate them for […]\". The span matches and \"about\" keeps \"around\".",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is 8 to 12 eggs, then sat on for about 22 to 23 days.",
+   "key_sha256": "d6b1f9a3a639ec6422dfc3b9e54de8c075200aef66bac2f179bf094d1cdd1095",
+   "note": "Grounds: \"lay 8 to […]\". The figures and the hedge are kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The game card gives this bird a nest on the ground.",
+   "key_sha256": "adb42f755c71a9197d4a899e27c5cf17471828da6872d5eaae28b4e7126dcc24",
+   "note": "The game card prints \"nest: ground\", and the line names the game card as its source.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is clumsy and comes in short bursts. It prefers to run, and spends most of its time on the ground.",
+   "key_sha256": "b1b7f458ce125726e019fbe40c85704b1a04bcf423243fe9851993728eea21ba",
+   "note": "The grounds say \"they can fly […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male has a ruff of orange on his back, also called a cape. Spread in display, it looks like a fan of black and orange by turns, and hides all of his face but the eyes.",
+   "key_sha256": "62a0cdd319185ac87523bbd6e979439d105d153e3adc51d481683db81be6a0a4",
+   "note": "The grounds say \"an orange ruff […]\"; the paragraph is about the adult male. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says the long feathers at the back of the head and neck can be raised at the bird’s will and brought forward, till they nearly meet in front of the neck.",
+   "key_sha256": "f561965b52fd9f31809596842edc7ca998b2f25456267ba4b18f12143cee6e0b",
+   "note": "Gould's Birds of Asia, dated 1850–83 in the grounds: \"at the will of the bird, these feathers are capable of being raised and brought forward, so as nearly to meet at the front of the neck\". The source kind and the dates are given rightly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night it roosts in trees.",
+   "key_sha256": "c19037a5d0af00f7c197f79654852892153a45aba92cfe48c2e2b0d229256a98",
+   "note": "The grounds say \"they roost in […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "China is filled whole, though the book names no district of it. The report it passes on, of the north rather than the south of China, is not drawn by itself.",
+   "key_sha256": "7db059d178fd739d7c481cf4bd00388a2460bb446c8b748684f56441c945507c",
+   "note": "The book says \"we know no more of ... the districts of China it inhabits\", and the map fills the People's Republic of China whole under Lives. The report \"frequent the northern rather than the southern portion of China\" is listed as named but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native land is the west of China. Wikidata lists it as endemic to the People’s Republic of China.",
+   "key_sha256": "121cf1b4d8c981226f2a555aeca0b5645fe10cb86eb2ee903aa672ac80d100bb",
+   "note": "The grounds say \"native to forests […]\", and Wikidata gives \"endemic to: People's Republic of China\". Leaving out the forests and mountains is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feral populations, birds living wild, have taken hold in eighteen other lands, among them the United Kingdom, Canada and Australia.",
+   "key_sha256": "086ff83bd8a96be80ecc24fedbc34457ad3bad74994f20f5e5f2d3050a508016",
+   "note": "The sentence lists eighteen lands where \"feral populations have […]\", including the United Kingdom, Canada and Australia. The count of eighteen is correct.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "pop-gb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "British birds at their high: 1,000–2,000 birds",
+   "key_sha256": "fffd99b22f797a6f65402832a764ac3ea918a0ee97dc804aa4c01d28020b3af5",
+   "note": "The grounds say \"the British populations […]\". The number, the span and the name of the figure all match.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The British high was reached by the decades of the 1980s and the 1990s. Then numbers fell sharply: fewer birds were being released, and goshawks, whose own numbers were growing, preyed on them.",
+   "key_sha256": "f9c45dc18162596f750db92bbcbf2ef991e94861f0b4a1df78c804374e318481",
+   "note": "The grounds say \"By the 1980 […] ... reached a high ... declined sharply afterwards […]\". The line keeps the time and both causes.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland’s birds have died out; those of England live mostly in Norfolk and Suffolk.",
+   "key_sha256": "6ecb2a2aa5f0f22fd8cc6af761bc9325aedaf7d5aff950652a596764a33da867",
+   "note": "The grounds say \"mainly concentrated in […]\". The line keeps the hedge with \"mostly\".",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1845 a golden pheasant was recorded living free in Norfolk, the first in England. It was first taken for a cross between a red-legged partridge and a common pheasant.",
+   "key_sha256": "35d52979e95103965fc7c92ffa101a84faf10fa7abbf3f64f116d2384310788c",
+   "note": "The grounds say \"The first record […]\". The line matches this.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some hens that are not as usual may, later in life, grow some of the male’s plumage.",
+   "key_sha256": "4006645fa13b7fc080292eee94e6133bf39269c60e8ebc32dc65921be9634527",
+   "note": "The line keeps both hedges of \"Some abnormal females […]\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says the bird had been “a denizen of our aviaries for upwards of a hundred years”, and yet no more was known of its history than when it was named Phasianus pictus.",
+   "key_sha256": "dc853897f29a8f378672ff8bba1a8e10b76779f6dad98a7ec2858e9e3e113af5",
+   "note": "Gould's 1850–83 Birds of Asia says \"a denizen of our aviaries for upwards of a hundred years, we know no more of its history ... than we did when the illustrious Swede characterized it as Phasianus pictus\". The line quotes and paraphrases this correctly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758. The name he gave it was Phasianus pictus.",
+   "key_sha256": "19201ef0b9c05c2f66ba27a07638a6cdba6072492b63e252880bc8dbb6c61886",
+   "note": "The grounds say \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Chrysolophus, comes from an Ancient Greek word that means “with golden crest”. The Latin word pictus means “painted”.",
+   "key_sha256": "7c6ce33672d805544ec1bb6af8e90b17ac6778928f0ec156115c315cadf6940e",
+   "note": "The grounds say \"The genus name […]'\"; the first ground gives the genus Chrysolophus.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are the rainbow pheasant and the Chinese pheasant.",
+   "key_sha256": "e226f64ea8befc32a19760038ed032b3a6a61c6c7746e3a897cd231e2728a93d",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Chrysolophus, which it shares with Lady Amherst’s pheasant. John Edward Gray, a zoologist from England, introduced the genus in 1834.",
+   "key_sha256": "b0166adebdf9da109a5b1919a1f1c3655b9f04886d30c8520a37a74bb8b47571",
+   "note": "The grounds say \"now placed with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Zoos and aviaries commonly keep it, yet often the bird kept is a hybrid: Lady Amherst’s pheasant, a similar bird, is among its forebears.",
+   "key_sha256": "78f917ff47794cc6da69f3276f571230fe00fd330c814ab5c0f89499f56bda9b",
+   "note": "The grounds say \"commonly found in […]\". The line keeps \"commonly\" and \"often\".",
+   "rests_on": [
+    "wp:In_captivity/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 has it under the scientific name Thaumalea picta, and the English name Golden Pheasant.",
+   "key_sha256": "ac5cd5c268c1e4ad81cb9ce319a0239fbb073c6b7b93d751103f2bd9beea8154",
+   "note": "The book heading reads \"THAUMALEA PICTA. Golden Pheasant.\" and comes from Gould's Birds of Asia, 1850–83.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It is reported to frequent the northern rather than the southern portion of China”, and the map does not draw it: a report that the book only passes on (“It is reported”), and a direction within China, the north rather than the south, not a land of its own.",
+   "key_sha256": "7d221a5c8d7abee8d4f05f9028ccfaa5a1fdf17a322fa5003293588cb44f8810",
+   "note": "The book says \"It is reported to frequent the northern rather than the southern portion of China\". This is a passed-on report and a direction within China, which fairly explains why the map does not draw it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "China is filled whole from a book of 1850–83 that names no district of it; the first line below gives the west of China. Not filled: the eighteen lands of the feral birds in the second line below (Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand and Australia), and England and Scotland, named further down. All hold feral or released birds: populations cut off from the native range in China.",
+   "key_sha256": "3d4ac852d6d7dff50e58c4f6ce57c55a6cdb641b061fc0f1cd4249cdad19feea",
+   "note": "The eighteen lands match the Wikipedia sentence. But \"All hold feral or released birds\" goes against \"the Scottish populations […]\". \"Cut off from the native range\" is also not in the grounds.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Introduced_populations/p1/s7",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the districts of China it inhabits”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "efd9a6462dc024112354ae14b8e0ea9579f2de18c7882c3017723bb14e79f24e",
+   "note": "Gould writes of \"the districts of China it inhabits\", so the book says the bird lives in China and names the land. The book means no particular part, and the whole fill is allowed under the rule. The book's year is shown only as 1850–83.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s gold and red",
+   "key_sha256": "f8befb4993886bee1b79dbf15976fc92946c56a0fd354ae03de5a6c8e7794bf6",
+   "note": "\"Its coloration is […]\" follows the sentence on the adult male. The female is set against him as much less showy, so the title holds for what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, spread",
+   "key_sha256": "83e7081730069287bb5ac7a1d6df5d5cc25912c4374418ce61c8be4af1b101fc",
+   "note": "Wikidata gives \"wingspan: 70 centimetre\", which is what \"Wings, spread\" names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "1e00b4c0c75c6eff4e18c67843a75daa3cb631c2ddebb1350224bd40bf4645ba",
+   "note": "The 70 cm figure is from Wikidata's statement \"wingspan: 70 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e373a4f943133477cf8ffcd7363eea3bdad893e8835644a227f7562b418dad4a",
+   "note": "Under the title stand weights, the wingspan and plumage, leg and bill colours, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wd:P2050",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11",
+    "size1",
+    "size2",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "46ea2a2f567e0ddaef33032d344331865706df6427e25ad590ed7adc7e855a76",
+   "note": "The figure stands on Wikidata's \"egg incubation period: 22 day\".",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "74101f241aa6d3943eddd35e2e232509bd25b78ddf35ca4c3405ed60a69d853a",
+   "note": "Wikidata gives \"mass: 26.7 gram\" with the role \"birth weight\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "03ee4efd9abe5502ecde375a0fce97643bbffdc88e1ab94aae643e40b4d9480d",
+   "note": "The 26.7 g figure is from Wikidata's mass statement, which has the role birth weight.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation, and Britain’s birds",
+   "key_sha256": "4192573a5d37ca011971cfe9d776b4ff629deaaa18b18233445addaa6150dc2f",
+   "note": "The title covers what stands under it: the Least Concern status from Wikidata's Red List statement, and the British figures ('British populations had […]'). It claims nothing beyond them.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Introduced_populations/p1/s7",
+    "wp:Introduced_populations/p1/s7",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "China is filled whole from a book of 1850–83 that names no district of it; the first line below gives the west of China. Not filled: the eighteen lands where the second line below has feral populations, not native birds (Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand and Australia). England and Scotland, named further down, are not filled either: Scotland’s birds have died out, and England’s live mostly in Norfolk and Suffolk.",
+   "key_sha256": "b50612861c885c16d6addf3ece02975b2909b4e772794f55373dd87c29d01622",
+   "note": "Most of the note is carried by the grounds. The book of 1850–83 says we know nothing \"of the districts of China it inhabits\", the map gives \"Lives: People's Republic of China\", and the eighteen feral lands match the article's list exactly. The doubt is the reason given for leaving England unfilled: \"mainly concentrated in […]\" does not explain an unfilled England (its birds are feral, as part of the United Kingdom), so the colon makes a causal claim the grounds do not carry.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "China is filled whole from a book of 1850–83 that names no district of it; the first line below gives the west of China. Not filled: the eighteen lands where the second line below has feral populations, not native birds (Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand and Australia). England and Scotland, named further down, are not filled either: their birds are feral birds of the United Kingdom too, and Scotland’s have died out.",
+   "key_sha256": "aa74e421629e5684ef0fe06e946789746d3c74c8e59b0626bdfe2c29bef3cea7",
+   "note": "The eighteen feral lands match the Wikipedia sentence exactly, and 'native to … western China' carries 'the west of China'. Two parts go past the grounds. 'Names no district' leaves out that the book says it is 'reported to frequent the northern rather than the southern portion of China'. And no ground says the English and Scottish birds are feral birds of the United Kingdom; the sentence only says English birds are 'mainly concentrated […]' and 'the Scottish populations […]'.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "People released the birds at a number of places in England and Scotland. Scotland’s have died out; those of England live mostly in Norfolk and Suffolk.",
+   "key_sha256": "a6f04b86f2b58eb3b3ed0ad37288bebc2ce3341514c3acde2fef72dfdb74cc01",
+   "note": "The grounds say birds 'were released in […]', and English birds are 'mainly concentrated […]'. 'Live mostly' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "China is filled whole, from a book of 1850–83; the first line below gives the west of China. Not filled: the eighteen lands where the second line below has feral populations, not native birds (Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand and Australia). England and Scotland, named further down, are not filled either: the birds there were released by people and are not native, and Scotland’s have died out.",
+   "key_sha256": "bb8e3de627c9f97ba9434e05d09ea5758a7f753b0ced377de30f5ce8b4c4a038",
+   "note": "The eighteen feral lands match the article's list, and the release in England and Scotland is grounded. But it is unclear that the fill of China comes 'from a book of 1850–83': the map's rule lists the book's line 'It is reported to frequent the northern rather than the southern portion of China' as 'Named in the book, not drawn'. That line is also hedged ('reported') and speaks of only part of China, so the fill seems to rest on Wikidata's 'endemic to: People's Republic of China'.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Conservation, and Britain’s birds",
+   "key_sha256": "58e7e6a997899e02703c612f62a863241580877f74bc1afb788fcda39c83b3b5",
+   "note": "The title stands over the Red List status 'least concern' and over the British populations (releases in England and Scotland, the 1,000–2,000 high and the decline). It claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Introduced_populations/p1/s7",
+    "wp:Introduced_populations/p1/s7",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chrysolophus pictus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "16500",
+   "verdict": "true",
+   "line": "China is filled whole for the words “the districts of China it inhabits” in a book of 1850–83; the first line below gives the west of China. The report the same book passes on, of the north rather than the south of China, is not drawn. Not filled: the eighteen lands where the second line below has feral populations, not native birds (Ireland, the United Kingdom, France, Belgium, the Netherlands, Germany, Canada, Mexico, the United States, Peru, Colombia, Chile, Bolivia, Uruguay, Argentina, the Falkland Islands, New Zealand and Australia).",
+   "key_sha256": "9f18d9a6cfab98ef6910b1c1f2fe5cc1eea507b575211512346b003eb6d793c4",
+   "note": "The book's words 'the districts of China it inhabits' place the bird in China, and the map fills the People's Republic of China whole under Lives (T12: China, Hainan), as T4 and T5 allow. The northern-portion report is listed as 'Named in the book, not drawn', which T10 allows. The eighteen feral lands match the Wikipedia sentence's list exactly and are not filled.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

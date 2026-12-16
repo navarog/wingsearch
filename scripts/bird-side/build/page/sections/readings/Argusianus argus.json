@@ -1,0 +1,929 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Argusianus argus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People know this pheasant for its impressive feathers and for the way it courts. The male dances in front of a female and opens his wings into two huge fans, showing hundreds of marks that look like eyes.",
+   "key_sha256": "35b12d78d952c46b123deb0313699f2ace581dced47ca2f99fe7adb6797f4840",
+   "note": "Matches 'known for its […]' and 'dances before her […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Mating_dance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male, total length: 160–200 cm",
+   "key_sha256": "9fbca822fc5cda5940ebaf66eba035086e0e9c0b0750b067f18bae9d1e7a4521",
+   "note": "'The male ... measuring 160–200 […]': same figure, unit and span, and it is said of the male.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "tail-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male’s tail alone: 105–143 cm",
+   "key_sha256": "bd5bbf2aaf3fb9eb8dd998932be7b6b0f325f4292fadcf81ab7a1e1e26d36512",
+   "note": "'including a tail […]' is said of the male.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "fem1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In total length a female measures 72–76 cm. Her tail accounts for 30–36 cm of that. Her weight is 1.59–1.7 kg.",
+   "key_sha256": "3b63aa679c6ea23f578d241e90eb2f01db04dc02070605ee0f78ce4db43804d8",
+   "note": "'They measure 72 […]' stands with the sentence on females, so 'they' is read as the females. The figures match.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p2/s2",
+    "wp:Male_and_female_plumage/p2/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the dance his head is down, bowed towards the ground, and the display hides it.",
+   "key_sha256": "ee9a9c0fef8d860711823a846d95b8e09bb69a976820f29705d056bb411ce58a",
+   "note": "'His head is […]', set in the context of the dance.",
+   "rests_on": [
+    "wp:Mating_dance/p1/s3",
+    "wp:Mating_dance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male’s weight: 2.04–2.72 kg",
+   "key_sha256": "9b47052d31b6303b73e3c7a02d7d05eee40ee6576c43e3b42034e0052e861138",
+   "note": "'weighing 2.04–2.72 kg' is said of the male.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among all the pheasants, the male ranks with the largest.",
+   "key_sha256": "27b60ee558a5c81500b7017d72b79dfaa3d75f5b42c8043e2722b5d48871e5b6",
+   "note": "'one of the […]'. 'Ranks with the largest' keeps the 'one of' and claims no superlative.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male grows his adult plumage when he is in his third year.",
+   "key_sha256": "e707e9864641d77551ea19b7e9abaa07ed06ce69693e3fa7b30106ef8ca34de8",
+   "note": "'Young males develop […].'",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s3"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are brown. Head and neck are blue, the upper breast is rufous red, and the legs are red. Black feathers like hairs grow on the crown and the nape.",
+   "key_sha256": "4ee9bf0b868570af4d34edc1d9d9a5a78b734b04923009bb2096a7958715a8e8",
+   "note": "'brown-plumaged ... blue head and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "gland",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no uropygial gland, which is unusual among the Galliformes.",
+   "key_sha256": "b546ab8b812077739610051b09393a28dbd0e5726310d715da956ce9aead0db9",
+   "note": "'Unusual among Galliformes […].'",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s tail feathers are very long. His secondary wing feathers are huge and broad, greatly lengthened, and decorated with big eyespots.",
+   "key_sha256": "8b39ba6b8e2f8f08a86eeebe1ef55e2d65ca33e60ea9f30f643e58f0b4715d6b",
+   "note": "Matches \"very long tail […]\", said of males.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is smaller and duller. Her tail is shorter and she has fewer eyespots.",
+   "key_sha256": "ae471c4db8a4cfec0c95f37581cb2f74af038abb24190ccb9ca445616b2929ed",
+   "note": "Matches \"Females are smaller […].\"",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p2/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a pheasant of the jungle.",
+   "key_sha256": "321ff7bd185f376328f617078e62093a45f413bb4454e595b5508fe08af437ca",
+   "note": "Rests on \"a large species […]\"; the line only leaves out the places.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the morning and again in the evening it feeds, down on the forest floor.",
+   "key_sha256": "92cd1f9a68c2edb4d1b7098256d752816cfc54e5065892f75086e1591972bd66",
+   "note": "Matches \"It feeds on […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "b598e6a62f7ba4c0eca03ed907dffc0d932556065a789dc1f58cf358673bcea3",
+   "note": "\"The hen lays […]\" carries 2 eggs, with no hedge lost.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen lays just two eggs.",
+   "key_sha256": "eb5d75e1d8c9aafcdac24e2d2f255108c47f982ca323d52bc2e82125ebb60556",
+   "note": "\"just two\" renders \"only two eggs\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The game card gives its nest as a cavity.",
+   "key_sha256": "00dda2ca7b536f0933af80fcc5da043571fc751a83d2899650237ee8975c693f",
+   "note": "The game card prints \"nest: cavity\", and the line names the game card as its source.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male makes himself a dancing ground: a spot in the forest that he clears until it is open.",
+   "key_sha256": "edb6a34eb260a1ae1c65eaf51c4dbd4f1478d8ea04db400b91e26a98eda7ef25",
+   "note": "Rests on \"The male clears […]\"; it is plainly reworded with nothing added.",
+   "rests_on": [
+    "wp:Mating_dance/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He calls loudly to announce himself and to draw females to him.",
+   "key_sha256": "5f9fb9098c606bf25799fc2d418482a9e1d3f8b423d6c58ab7ca23407a43102b",
+   "note": "Rests on \"He announces himself […]\".",
+   "rests_on": [
+    "wp:Mating_dance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "mono",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It displays much as birds with several mates do, and in the wild it was thought to have several as well. In fact, it has been discovered, it is monogamous: it keeps to one.",
+   "key_sha256": "858445f4aac0a7703b6a9f5b41e876caa3fc1c89830a7eb64345a5cb7f6f600a",
+   "note": "Rests on \"displays similar to […]\" and \"it has been […]\"; \"keeps to one\" is a plain gloss.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Malaysia is filled whole for the sentence’s Malay Peninsula. Sumatra and Borneo are filled as the areas listed above for each. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "3b2a4b75a61626bb8661967db46cc24a4ec77e1180f5971d3740549ef06429d3",
+   "note": "The line matches the legend: \"Malay Peninsula\" is shown as Malaysia, and the Sumatra and Borneo areas are listed for each. The book's Tenasserim, Borneo/grayi and Siam passages appear under \"Named in the book, not drawn\". Malaysia also holds Bornean lands, but those are covered by \"Borneo\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised. One lives on Sumatra and on the Malay Peninsula; the other, grayi, on Borneo.",
+   "key_sha256": "9ee087d887336afacabf7764f5649e2ce1a2f7fab5110223a4d7965bdb8a6a68",
+   "note": "\"There are two […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For William Beebe these were two separate species. They have been lumped together since.",
+   "key_sha256": "60194604275e5db27b516a9fe4920b08a10ded4b507b9f6682cc662da5bc8825",
+   "note": "\"William Beebe considered […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 knows it chiefly from the Malayan peninsula. From there, it says, the bird ranges north into dense forests near the Pakchan river in Tenasserim, and it reaches the island of Sumatra too.",
+   "key_sha256": "6bac76a0a16574ecbdf65e61b9c51afec3a7de05ea9a3c3443343651f5d95028",
+   "note": "Gould's The Birds of Asia (1850–83) says \"chiefly known as an inhabitant of the Malayan peninsula, whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim, and it also extends into the island of Sumatra\". The hedge \"chiefly\" is kept.",
+   "rests_on": [
+    "name4"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Borneo, the same book says, an allied species takes its place: Argusianus grayi. The bird itself, it adds, is said to reach Siam, where the late M. Mouhot obtained it.",
+   "key_sha256": "fe30644b930531e622debfa62c7df17003af6f0689568973ade8b6f3742099ad",
+   "note": "\"In Borneo its place is taken by the allied species Argusianus grayi; but the common Argus is said to reach to Siam, where it was obtained by the late M. Mouhot.\" The hedge \"is said to\" is kept.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the same status, Vulnerable. It adds that until 2012 the IUCN had the double-banded argus, a taxon known only from a piece of one feather, on its list as extinct, and that it was taken off the Red List.",
+   "key_sha256": "770c44641a9f96c508871846bdd830bc33c7e0c14bbc2e9e4d3e7a34f548dbc1",
+   "note": "Grounds: \"evaluated as Vulnerable […]\" and \"removed from the […]\". The line's start is cut off, but what it shows is carried by these words.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Double-banded_argus/p1/s1",
+    "wp:Double-banded_argus/p1/s5",
+    "wp:Double-banded_argus/p1/s6"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habitat keeps being lost, and in some areas it is hunted.",
+   "key_sha256": "6ef0f28b2d6ae28ffbfb802adaa5a81ab59bb549741376b60178fdd9032f766c",
+   "note": "\"Due to ongoing […] hedge \"some areas\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "CITES has it in its Appendix II.",
+   "key_sha256": "7ed25d73ff0adcaa9114b8d24488e38606af3c1a516296743f21b26b09f2e521",
+   "note": "\"It is listed […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All that is known of the “double-banded argus” is a piece of one flight feather. It was long considered a possible second species.",
+   "key_sha256": "8d29005bc11bed7518fb48ce90cebe9ad4fde62686197e1ed0f8ab1290753e98",
+   "note": "\"known only from […]\". Saying \"flight feather\" for \"primary flight feather\" is plainer wording, not a fault.",
+   "rests_on": [
+    "wp:Double-banded_argus/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The piece was found in a shipment of millinery that had been imported to London. In 1871 the bird was described from it.",
+   "key_sha256": "6190b3cefd53afdfc776a586253f15bba95857d939469e4a1fb143631e556f29",
+   "note": "\"It was described […].\"",
+   "rests_on": [
+    "wp:Double-banded_argus/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1992 Parkes argued that the double-banded argus is no valid species: almost certainly, he held, it is a great argus of a mutant form.",
+   "key_sha256": "cc75dc44610e7e7ef8873ae0bcfe9b784e98072d4c2366e6cb58249c1e8bfdc7",
+   "note": "The grounds say \"Parkes (1992) rejected […]\". The line keeps the year and the hedge \"almost certainly\".",
+   "rests_on": [
+    "wp:Double-banded_argus/p1/s4"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "London’s Natural History Museum now keeps the feather.",
+   "key_sha256": "11d1106d2d7e22559429d4047ca0f308bd1795e3d5754e627ae1b6b3bb60dee3",
+   "note": "The grounds say \"The feather is […].\"",
+   "rests_on": [
+    "wp:Double-banded_argus/p2/s4"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across Borneo, Dayak people covet the male’s feathers.",
+   "key_sha256": "8a00c7694d973e9e61fae79f0414681393c1d5e14d9761cea5f839c9f1dc7854",
+   "note": "The grounds say \"Male argus feathers ... are coveted among […]\". The line leaves out the purpose, which is allowed.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p3/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They adorn a headdress, the ketapu or lelanjang, that is worn at festivals called gawai.",
+   "key_sha256": "b49b51945fde246961c35adbb158751c73cce2bd97f0a6fb2c3d9abf3a78ffae",
+   "note": "The grounds say the feathers \"adorn the ketapu […])\".",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p3/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus gave it its species name because of the patterns on its wings, intricate and like eyes. The name refers to Argus, a giant with a hundred eyes in Greek mythology.",
+   "key_sha256": "f301c2bd88b95c0d59af11c9770658bc66c0569723d116b15cf6d2de69037ca6",
+   "note": "The grounds say Linnaeus gave the specific name \"because of the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its common name and the name of its genus come from that name.",
+   "key_sha256": "659e4d010e8a70f609cc5342356075089edd3721d411ccd837cfa1331ba9a5c5",
+   "note": "The grounds say \"specific name (from […])\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Malay name, Kuang raya, means “great pheasant”.",
+   "key_sha256": "835fc46405988d45215c49e390e9c93ff8715a183db02fa67180caa261d9b2c3",
+   "note": "The grounds say \"known in the […]\\\"\".",
+   "rests_on": [
+    "wp:Names/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the greater argus.",
+   "key_sha256": "330da5830d2f96ddcc6ea8a600d04af2165de02015d324598f0a28663255a19c",
+   "note": "The grounds say \"The great argus […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus Argusianus dates from 1849. George Gray, an English zoologist, introduced it.",
+   "key_sha256": "4dec93147e683688b7d32424001959b4e1b02a3f6de3e11e8826e362155bc68f",
+   "note": "The grounds say \"The genus Argusianus […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 heads its account “Great Argus Pheasant”, and also calls the bird “the common Argus”.",
+   "key_sha256": "d29dd891191fe5a56395d91ae092ff5d4af6586c9c2c8b89d1f0879ff83d9cf5",
+   "note": "Gould's Birds of Asia, vol. 7, 1850–83, has the heading \"ARGUSIANUS ARGUS. Great Argus Pheasant.\" and calls the bird \"the common Argus\". The grounds give only the 1850–83 span, not the year of this page, and the line rightly says only that.",
+   "rests_on": [
+    "H:s",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Great argus”, the revision of 23 November 2026: no wingspan in a sentence, a list, a caption or the box. The book’s heading and its two kept passages (Gould, The Birds of Asia, vol. 7, 1850–83): they speak only of the bird’s name and of where it lives. Wikidata, item Q652266: none.",
+   "key_sha256": "7ee00637048ebc42f269bd7a37de7c38338a2c4477dfb949f94c1bec93259ea5",
+   "note": "No wingspan appears in any sentence, list, caption or box row of the article. Wikidata has no P2050 statement, and the two Gould passages speak only of the bird's name and range."
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is counted in the total length.",
+   "key_sha256": "7ada466b9bd4e47510e7cc4a56f3a4f2e8fb7b15f7b7f755df51f640c76c3032",
+   "note": "The sentence says \"160–200 cm ... in total length […]\".",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim”, and the map does not draw it: a direction and a river: the book has the bird ranging northwards into the forests near one river, and names Tenasserim only as the place of that river.",
+   "key_sha256": "1d15fe9dd408cda4ebc6441cd0f041627fdf5e278341803c79da24c919b17518",
+   "note": "The book says the bird \"ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim\". That puts the bird in forests within Tenasserim, so \"names Tenasserim only as the place of that river\" may understate what the book says.",
+   "rests_on": [
+    "name4"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Borneo its place is taken by the allied species Argusianus grayi”, and the map does not draw it: the book says the bird of its account is missing from Borneo, where another species, as it counts them, takes its place.",
+   "key_sha256": "264c7b9be045f91fc53dfd6fb538729170b5ee904a69186115387a99b8196b7c",
+   "note": "The book says \"In Borneo its place is taken by the allied species Argusianus grayi\", so the bird of its account is missing from Borneo.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “is said to reach to Siam”, and the map does not draw it: the book only passes on what is said (“is said to reach”); it does not itself say that the bird lives there.",
+   "key_sha256": "35b7322a67bb48afd1f312b136a3ef7dc14efe0dd731d098d111c9e26a701acf",
+   "note": "Besides \"is said to reach to Siam\", the book itself states \"where it was obtained by the late M. Mouhot\". The line's \"only passes on what is said\" therefore leaves out that specimen record, though the book does not say the bird lives there.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. Tenasserim, where a book of 1850–83 has the bird ranging north into forests near the Pakchan river, is not drawn: a direction and a river tell the place. Siam is not filled: the book only says the bird “is said to reach” it. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+   "key_sha256": "2a439d8998deb3d30618da0e84b8d9f1cec47c47b9c0014188cf58ebe21ceed2",
+   "note": "The map rows match the lead sentence (\"Borneo, Sumatra and […]\") and show Malaysia filled. But \"a direction and a river tell the place\" understates \"into the dense forests ... in Tenasserim\", and the Siam reason leaves out \"where it was obtained by the late M. Mouhot\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "name4",
+    "range21",
+    "range21",
+    "wp:Taxonomy/p1/s2",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Bengkulu”, “Sumatera Selatan” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "897fe3056ef11efc912b44dea208f14a6283680c36edee716fecad9d43485507",
+   "note": "The sentence says the bird is \"native to the […] ... Sumatra\", with no hedge. The eight provinces listed are on Sumatra.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Kalimantan Barat”, “Kalimantan Tengah”, “Kalimantan Selatan”, “Kalimantan Timur” and “Brunei” are filled and listed under “Lives”, for these words of Wikipedia’s: “Borneo”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4d740a5def4a2c1a2ac14714983defe9659c00098ff6099b91a58a50e0efb7c7",
+   "note": "The sentence says the bird is \"native to the […]\", with no hedge. The four Kalimantan provinces and Brunei are on Borneo; leaving one out is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Malay Peninsula”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b1e4208e6eda2e542af10651556e3cdd40267da33d65330a5d509df06b96ccc5",
+   "note": "The sentence says the bird is \"native to the […] ... the Malay Peninsula\". Under the page's part-fills-whole clause, that fills Malaysia, whose Bornean part the same sentence also covers.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dance with two fans",
+   "key_sha256": "aad44b71fde4114f7e5fc1ece67fa73c27f2812cd4d4a24a934daaf17948e324",
+   "note": "The title rests on \"dances before her […]\" and on \"known for its […]\". It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Mating_dance/p1/s2",
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p2/s2",
+    "wp:Male_and_female_plumage/p2/s1",
+    "wp:Mating_dance/p1/s3",
+    "wp:Mating_dance/p1/s2"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "92fcecaaadbbe6e5643d655c3b397adfaf7b8abf1172438d3dd52cd670a326d4",
+   "note": "The title stands over the size figures (male 160–200 cm, 2.04–2.72 kg, 'one of the […]') and the plumage lines (brown plumage, blue head and neck, eyespots, smaller duller females). It claims nothing beyond them; the uropygial-gland line is anatomy rather than look, but the title asserts nothing false of it.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Male_and_female_plumage/p1/s2",
+    "wp:Male_and_female_plumage/p2/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "1f7213a017034972f1b7768e6c42a654b2738c61ddc825416b1eadc2663f4757",
+   "note": "The words introduce '2', and the ground is Wikidata Q652266 'litter size: 2', stated in 'The worldwide variation in avian clutch size across species and space'. So the figure is indeed what Wikidata has.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The label introduces 'cavity', and the game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim”, and the map does not draw it: the book tells the place by the forests near one river; Tenasserim, where it puts them, is not the name of any area of the map’s set.",
+   "key_sha256": "e75bc23cfd29eb5715c24d2273e211ed27e1a839e8cce3d21a8206ffb42a2bf2",
+   "note": "The book says \"ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim\". The map's rule lists that passage under \"Named in the book, not drawn\" and names no Tenasserim area; the full set of area names is not given, so this rests on the map's own listing.",
+   "rests_on": [
+    "name4"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “is said to reach to Siam”, and the map does not draw it: the book gives it with a hedge (“is said to reach”), adding that the late M. Mouhot obtained the bird there; it does not say that the bird lives there.",
+   "key_sha256": "7a402d59d577a64a7f73dd5606b67865ac1372daf0456315fd533652ab16640b",
+   "note": "The book says \"the common Argus is said to reach to Siam, where it was obtained by the late M. Mouhot\". The line keeps the hedge \"is said to reach\" and the Mouhot detail, and claims nothing more.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. Tenasserim, where a book of 1850–83 has the bird ranging north into dense forests near the Pakchan river, is not drawn: no area of the map’s set has that name. Siam is not filled, for a hedge: the book says the bird “is said to reach” it, and adds that the late M. Mouhot obtained it there. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+   "key_sha256": "c271edc242742432ac7690cff69721f3cf8bc88fa52d41e5bb02f1cc3926b838",
+   "note": "The Wikipedia sentence names \"Borneo, Sumatra and […]\", and the map's Lives list fills the Sumatran provinces, the Kalimantan provinces, Brunei and Malaysia whole. The book's \"In Borneo its place is taken by the allied species Argusianus grayi\" and the hedged \"is said to reach to Siam\" are reported faithfully, and Tenasserim is listed as not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "name4",
+    "range21",
+    "range21",
+    "wp:Taxonomy/p1/s2",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. Tenasserim, where a book of 1850–83 has the bird ranging north into dense forests near the Pakchan river, is not drawn: no area of the map’s set has that name. Siam is not filled, for a hedge: in the book the bird “is said to reach” it, “where it was obtained by the late M. Mouhot”. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+   "key_sha256": "9396ae4452da02f56cf2d2c9177e8a2c67e3e0a6b4eafa9e7faf3f56576fa18c",
+   "note": "The sentence says \"native to the […]\", and the map's Lives list holds Malaysia, the Kalimantan provinces, Brunei and the Sumatran provinces. Gould's words carry the rest: \"ranges northwards … Pakchan river in Tenasserim\", \"In Borneo its place is taken by … Argusianus grayi\", and the hedged \"is said to reach to Siam, where it was obtained by the late M. Mouhot\". The map's own words list these as \"Named in the book, not drawn\"; the set's names are not given, so the claim that none of them is Tenasserim cannot be checked.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "name4",
+    "range21",
+    "range21",
+    "wp:Taxonomy/p1/s2",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9a1a035e3b356c4c049b9133c7b2128c337310b1f00cc6574b1872d4d7d166df",
+   "note": "Under the title stand the weight (2.04–2.72 kg), the male's rank among the largest pheasants, and the plumage, tail, eyespots and female's duller look. All of these are size or look, as the title says.",
+   "rests_on": [
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p1/s1",
+    "wp:Male_and_female_plumage/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Male_and_female_plumage/p1/s2",
+    "wp:Male_and_female_plumage/p2/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Malaysia is filled whole for the sentence’s Malay Peninsula. Sumatra and Borneo are filled as the areas listed above for each.",
+   "key_sha256": "c227cfab9cf56bb9ca909a9fe955e9285c3d8ea0be730f706d7c6a0ba1585b98",
+   "note": "This matches the legend, which gives \"Malay Peninsula\" → Malaysia, \"Sumatra\" → the eight Sumatran provinces and \"Borneo\" → the four Kalimantan provinces and Brunei. Malaysia's Bornean part is also covered by the sentence's \"Borneo\", so filling Malaysia whole claims nothing the sentence lacks.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. Tenasserim, where a book of 1850–83 has the bird ranging north into dense forests near the Pakchan river, is not drawn: no area of the map’s set has that name. Siam is not filled, for a hedge: in the book the bird “is said to reach” it, “where it was obtained by the late M. Mouhot”. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+   "key_sha256": "762e09aced9b90c6d94c917e333a6082e3f7154d1dc8ff192087d5f2af460713",
+   "note": "Most of the note is borne out: the Wikipedia sentence (Borneo, Sumatra, Malay Peninsula), Gould 1850–83 on \"dense forests in the neighbourhood of the Pakchan river in Tenasserim\", the hedge \"is said to reach to Siam, where it was obtained by the late M. Mouhot\", and \"In Borneo its place is taken by the allied species Argusianus grayi\". However, the claim that \"no area of the map's set has that name\" (Tenasserim) cannot be checked, because the map's set of names is not among the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. The dense forests near the Pakchan river in Tenasserim, into which a book of 1850–83 has the bird ranging north, are not drawn: they are forests by one river, and the sentence does not name Tenasserim. Siam is not filled, for a hedge: in the book the bird “is said to reach” it, “where it was obtained by the late M. Mouhot”. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+   "key_sha256": "91c7dafd338ead297849c465906fc7a50c3016bdf18f142dcaee33cdbb2098b4",
+   "note": "The map's Lives list matches the Wikipedia sentence (\"native to the […]\"), with Malaysia filled whole and no Tenasserim or Siam area. The quotes from Gould are given as the book has them: \"ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim\", \"is said to reach to Siam, where it was obtained by the late M. Mouhot\" and \"In Borneo its place is taken by the allied species Argusianus grayi\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "16001",
+   "verdict": "true",
+   "line": "A book of 1850–83 knows it chiefly from the Malayan peninsula. From there, it says, the bird ranges north into dense forests near the Pakchan river in Tenasserim, and it reaches the island of Sumatra too.",
+   "key_sha256": "a0191565dd04357b87e5f25bd830ca50d16bbdc8d4012bf16387be7d85dbffff",
+   "note": "The book says the bird is \"chiefly known as an inhabitant of the Malayan peninsula, whence it ranges northwards into the dense forests in the neighbourhood of the Pakchan river in Tenasserim, and it also extends into the island of Sumatra\". The line keeps \"chiefly\" and adds nothing.",
+   "rests_on": [
+    "name4"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "16001",
+   "verdict": "true",
+   "line": "In Borneo, the same book says, an allied species takes its place: Argusianus grayi. The bird itself, it adds, is said to reach Siam, where the late M. Mouhot obtained it.",
+   "key_sha256": "f7b493b93e79bb0f2ce7cab921fde732eddadf6c5db2e0d239d7715d8c0ff33a",
+   "note": "The book says \"In Borneo its place is taken by the allied species Argusianus grayi; but the common Argus is said to reach to Siam, where it was obtained by the late M. Mouhot\". The line keeps the hedge \"is said to\".",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "16001",
+   "verdict": "true",
+   "line": "A book of 1850–83 heads its account “Great Argus Pheasant”, and also calls the bird “the common Argus”.",
+   "key_sha256": "45547d8bd16dc5e0c568141e66515b4c5fc865c42967d09243b127c13d3ac567",
+   "note": "The book's heading reads \"Great Argus Pheasant\", and its text says \"the common Argus\".",
+   "rests_on": [
+    "H:s",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "16001",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. The dense forests near the Pakchan river in Tenasserim, into which a book of 1850–83 has the bird ranging north, are not drawn: they are forests by one river, and the sentence does not name Tenasserim. Siam is not filled, for a hedge: in the book the bird “is said to reach” it, “where it was obtained by the late M. Mouhot”. In that book the bird of Borneo is another species; Borneo is filled for the sentence.",
+   "key_sha256": "2adede39030edc2113efaeb3557f3a6ba3bc9d7bfece66a0600552c50da4af5f",
+   "note": "The sentence names \"Borneo, Sumatra and […]\", and the map lists Malaysia whole, as T4 and T11 allow for a named part. The book's \"is said to reach\" is a hedge, so Siam stays unfilled, and Tenasserim is named only by the book (T7). Borneo is filled for the sentence under T9, since the article counts grayi only as a subspecies, not as a bird counted apart.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "name4",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Argusianus argus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "16003",
+   "verdict": "true",
+   "line": "Habitat and feeding",
+   "key_sha256": "e8d49a0bd52db64b5ed6460f3043a46a14f955b110409d02038831929cb43d8b",
+   "note": "The title claims only habitat and feeding, and the lines under it give just those: 'native to the jungles' (habitat) and 'feeds on the […]' (feeding).",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  }
+ ]
+}

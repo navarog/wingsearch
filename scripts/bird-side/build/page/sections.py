@@ -2166,6 +2166,17 @@ class SBird(make.Bird):
                     'range': 'where no sentence names a land the map has, the Range is one note in the map’s place (not_found: "what": "%s")' % NOT_FOUND_MAP,
                     'conservation': 'where Wikidata gives no status with a reference, its one tile says so ("no_status")'}[k]))
 
+    def others_gate(self):
+        """A figure of Wikipedia's may stand in the box of another statement, as what another source says of the same thing
+        (the spec's "others"). A second reader is given it under the name that statement is shown under (read_as): the name
+        over a figure of a tile, the name of a row of a ruler. A statement that is shown under no name (a plain line) gives
+        it none, and no reader could be told what the figure is a figure of: such a page is not made."""
+        for f in self.facts:
+            if f['kind'] == 'fig' and f.get('other_of') and not self.fact(f['other_of']).get('label'):
+                raise SystemExit('%s: %s is a figure of Wikipedia’s in the box of %s, which the page shows under no name (it is no figure of a tile and no row of a ruler): '
+                                 'a second reader is given a figure with what the page says it is, and here the page does not say it. Show the figure in a tile of its '
+                                 'own, under its name, or take it out of “others”' % (self.name, f['id'], f['other_of']))
+
     # ---- the page ----
     def html(self):
         d = self.data
@@ -2204,6 +2215,7 @@ class SBird(make.Bird):
         self.least_gate(keys)
         self.status_gate()
         self.count_gate()
+        self.others_gate()
         sources = self.part_sources()
         self.tie_gate()
         self.dataset_gate()
@@ -2267,7 +2279,8 @@ def sentence_sha256(text):
 
 
 def read_as(bird, fact):
-    """What a second reader is given for a statement: a plain sentence as it stands; a figure with what the page says it is.
+    """What a second reader is given for a statement: a plain sentence as it stands; a figure with what the page says it is
+    (its own name, or for a figure in the box of another statement the name of that statement: others_gate).
     None for a statement that needs no reader (exact words, a value of Wikidata's, the card's)."""
     if fact.get('first_layout'):
         return None
@@ -2275,6 +2288,10 @@ def read_as(bird, fact):
         return fact['shown']
     if fact['kind'] == 'fig' and fact.get('label'):
         return '%s: %s' % (fact['label'], fact['shown'])
+    if fact['kind'] == 'fig' and fact.get('other_of') and bird.fact(fact['other_of']).get('label'):
+        # a figure of Wikipedia's that stands in the box of another statement, as what another source says of the same thing ("others"):
+        # an item of its own, with its own id and its own sentence, read under the name that statement is shown under
+        return '%s: %s' % (bird.fact(fact['other_of'])['label'], fact['shown'])
     if fact['kind'] == 'none':
         return '%s %s Read for it: %s' % (NOT_SHOWN if fact.get('stands') else NOT_FOUND, fact['shown'], fact['looked'])
     return None

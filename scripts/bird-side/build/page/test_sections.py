@@ -301,6 +301,78 @@ def page_measured(b, page):
     return page
 
 
+# ---- the one line that is left out of the count of Wikipedia's words on a page, there and nowhere else ----
+# In the box of a statement of Wikidata's the generator prints what the statement's reference names (sections.py,
+# wd_ref_line: “Wikidata names its source: …”; the words are tools/wikidata_entity.py's reference_words, read in the
+# pinned data of the item). They are Wikidata's label of a source, shown as Wikidata's, and set by no writer; an
+# article that names the same work shares the words by need. The count of the words of a page that stand in rows a
+# sentence of the article has too (test_the_words_of_wikipedias_on_a_page_are_few, its second count) leaves them
+# out: the words of the reference alone, in the element the generator marked with the statement's own key
+# (data-wd="wd:…"), and only where that element's text is, letter for letter, the line the generator makes for that
+# statement of the bird's. The rows are found on the whole page as before, so that every other word is counted as it
+# was: the box's other lines, the line's neighbours, the same words in a line or a note of the page, and a line that
+# merely begins with the generator's words. No other measure leaves the line out.
+SOURCE_LINE = ('zqsourcelinebeginsqz', 'zqsourcelineendsqz')         # stand before and after the words that are left out, while they are told from the page's other words; no article has either
+
+
+def source_lines(b):
+    """{the key of a statement of Wikidata's that a line of the page rests on: (the line the generator prints from its
+    reference, the words of the reference in that line)}; a statement that names no source of its own has no such line."""
+    out = {}
+    for f in b.facts:
+        for ref in f['refs']:
+            if ref.startswith('wd:'):
+                st = b.entry(ref)['st']
+                words = wikidata_entity.reference_words(st) if st['referenced'] and not st.get('imported_only') else ''
+                line = b.wd_ref_line(st)
+                if words and line.endswith(words + '.'):
+                    out[ref] = (line, words)
+    return out
+
+
+def source_line_words_in_rows(b, page, sentences, row=overlap.RUN_LIMIT):
+    """How many of the words that words_in_rows_of_wikipedias counts on a page are words of a statement's reference, in
+    the line the generator printed them in. `page` is the page as the count takes it (page_measured)."""
+    lines = source_lines(b)
+
+    def told(m):
+        key, text = html.unescape(m.group(3)), html.unescape(m.group(4))
+        line, words = lines.get(key, ('', ''))
+        if not line or text != line:
+            return m.group(0)
+        return ''.join([m.group(1), html.escape(line[:-len(words) - 1]), ' %s ' % SOURCE_LINE[0], html.escape(words), ' %s ' % SOURCE_LINE[1], '.', m.group(5)])
+    told_apart = re.sub(r'(<(\w+)\b[^<>]*? data-wd="(wd:[^"]*)"[^<>]*>)([^<]*)(</\2>)', told, page)
+    w, inside, at = [], [], False
+    for x in overlap.words(sections.page_text(told_apart)):
+        if x in SOURCE_LINE:
+            at = x == SOURCE_LINE[0]
+        else:
+            w.append(x)
+            inside.append(at)
+    if w != overlap.words(sections.page_text(page)):
+        raise AssertionError('%s: the words of the page are other words once the lines of Wikidata’s sources are told from the rest' % b.slug)
+    rows_of = set()
+    for s in sentences:
+        ws = overlap.words(s)
+        rows_of.update(tuple(ws[i:i + row]) for i in range(len(ws) - row + 1))
+    marked = [False] * len(w)
+    for i in range(len(w) - row + 1):
+        if tuple(w[i:i + row]) in rows_of:
+            marked[i:i + row] = [True] * row
+    if sum(marked) != words_in_rows_of_wikipedias(sections.page_text(page), sentences, row)[0]:
+        raise AssertionError('%s: the rows of Wikipedia’s words are found otherwise here than the count finds them' % b.slug)
+    return sum(1 for m, i in zip(marked, inside) if m and i)
+
+
+def counted_on_the_page(b, page, sentences):
+    """The second count of the measure of Wikipedia's own words on a page: (the words of the page that stand in rows of
+    five words or more which a sentence of the article has too, the names left out and the words of Wikidata's sources
+    in their own lines left out; the rows; how many words were left out in those lines)."""
+    in_rows, which = words_in_rows_of_wikipedias(sections.page_text(page_measured(b, page)), sentences)
+    left = source_line_words_in_rows(b, page_measured(b, page), sentences)
+    return in_rows - left, which, left
+
+
 def titles_and_names(b):
     """Every string a spec gives as a title, a name or a note: (the key it stands under, the string)."""
     found = []
@@ -1497,7 +1569,8 @@ class TheWords(unittest.TestCase):
         under food pictures, and how each figure is written in its sentence. And as the page on the disk has them: every
         word of the page's text, boxes and all, that stands in a row of five words or more which a sentence of the pinned
         revision has too (a book's passage may meet one by chance; that is counted as well; a title in its own citation
-        and the card's name at the head of the page are left out: page_measured). Each count is at
+        and the card's name at the head of the page are left out: page_measured; and so are the words that Wikidata names
+        as a statement's source, in the one line the generator prints them in: counted_on_the_page). Each count is at
         most %d words, and at most %d%% of the words of the article's text.""" % (
             MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE, round(100 * MOST_OF_AN_ARTICLE))
         for b, page in pages():
@@ -1508,7 +1581,7 @@ class TheWords(unittest.TestCase):
             self.assertLessEqual(shown, MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE, '%s shows %d words of Wikipedia’s' % (b.slug, shown))
             self.assertLessEqual(shown, MOST_OF_AN_ARTICLE * of_the_article, '%s shows %d words of Wikipedia’s, of %d in the article’s text' % (b.slug, shown, of_the_article))
             # and counted in the page on the disk, whatever the generator says it shows: the words that stand in a row a sentence of the article has too
-            in_rows, which = words_in_rows_of_wikipedias(sections.page_text(page_measured(b, page)), [s['text'] for s in reading['sentences'].values()])
+            in_rows, which, _ = counted_on_the_page(b, page, [s['text'] for s in reading['sentences'].values()])
             self.assertLessEqual(in_rows, MOST_WORDS_OF_WIKIPEDIAS_ON_A_PAGE, '%s: %d words of the page stand in rows of %d words or more that Wikipedia’s sentences have too: %s'
                                  % (b.slug, in_rows, overlap.RUN_LIMIT, ' | '.join(' '.join(w.split()[:4]) + ' …' for w in which)[:400]))
             self.assertLessEqual(in_rows, MOST_OF_AN_ARTICLE * of_the_article, '%s: %d words of the page stand in rows that Wikipedia’s sentences have too, of %d in the article’s text'
@@ -1930,7 +2003,7 @@ class TheTies(unittest.TestCase):
         self.assertEqual(slurp(ties.LIST), ties.text_of(ties.make()), 'tools/in/ties.json is not what tools/ties.py makes of lists/THE-44.tsv and lists/THE-44-ANSWERS.md')
         doc = json.loads(slurp(ties.LIST))
         self.assertEqual(doc['from'], {'lists/THE-44.tsv': sha(ties.THE_44), 'lists/THE-44-ANSWERS.md': sha(ties.ANSWERS)})
-        self.assertEqual(len(doc['birds']), 44)
+        self.assertEqual(len(doc['birds']), 47)       # the 44, and the three birds held by a name that were answered on 13 December 2026
         for name, row in doc['birds'].items():
             self.assertLessEqual(set(row['says']), set(ties.SAYS), name)
         # every fixed word a row can ask for is a line of the generator's, and none of the generator's is asked for by no row

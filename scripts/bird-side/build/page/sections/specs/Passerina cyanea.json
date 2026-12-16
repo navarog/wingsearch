@@ -1,0 +1,899 @@
+{
+ "bird": "Passerina cyanea",
+ "slug": "indigo-bunting",
+ "name": "Indigo Bunting",
+ "sources": {
+  "wikipedia": "Indigo_bunting",
+  "wikidata": "Q1049642"
+ },
+ "why": [
+  "The article’s opening says in one short sentence that this bird flies at night and steers by the stars, and its longest section is on the experiments behind that. So the lead is the star compass, and it holds nothing else: a second reader would not have a ruler of flight distances under a title about the stars. That ruler (how far a fattened bird can fly, against the width of the Gulf it has to cross) stands in the Range, under the line on the way across the Gulf. The packet names no figure of the book, so the page has no picture.",
+  "The book of the 1840s (Audubon) is used where its writer watched the bird himself: its measures in inches, its haunts, the nest, the eggs, the song from a tree top, the young going south in small parties, and the name the Creoles of Louisiana gave it. Where the book and the article differ (the eggs, the clutch, the nest’s place) both are shown, each as what it is."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Finding its way by the stars",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "On migration it often flies by night, and it uses the stars to find its way.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Migration/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Research with buntings in funnel cages indicates this: in an artificial planetarium, or outdoors when an autumn night was cloudless, the birds more often chose a southern direction.",
+      "on": [
+       "wp:Migration/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "When they met more and more overcast nights, many buntings became less able to make clear turns to the south.",
+      "on": [
+       "wp:Migration/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It does not rely on single stars, nor on how bright groups of stars are in general; it uses them as clues. The northern sky helps it navigate in spring and in fall alike.",
+      "on": [
+       "wp:Migration/p3/s1",
+       "wp:Migration/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.5–15",
+        "unit": "cm",
+        "as": "11.5–15 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-lead",
+          "fig": "11.5–13",
+          "unit": "cm",
+          "as": "11.5–13 cm",
+          "on": [
+           "wp:lead/p2/s1"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "18–23",
+        "unit": "cm",
+        "as": "18–23 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy (reported range)",
+       "stat": {
+        "id": "weight",
+        "fig": "11.2–21.4",
+        "unit": "g",
+        "as": "11.2–21.4 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "bsize",
+      "say": "An 1840s book gives its measures in inches: “Length 5¼ inches, extent of wings 7½”. That length is about 13.3 cm.",
+      "on": [
+       "size4"
+      ]
+     },
+     "more": {
+      "id": "bname",
+      "say": "That book names the bird Spiza cyanea; the genus name used now is Passerina.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In the breeding season a grown male looks mostly a vivid cerulean blue. Only his head is indigo, and his black wings and tail are edged with cerulean.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In fall and winter he looks mostly brown: brown edges on his blue feathers overlap. The female is brown all year, lighter below.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:lead/p2/s3",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is farmland, open deciduous woods, the brushy edges of forest and second-growth woodland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1840s book: it is not a forest bird, but prefers the skirts of the woods, little thickets in and along the fields, meadows, gardens and orchards.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where forest was cleared and land was turned into farms, its numbers have been seen to grow.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Seeds” and “insects” are an 1840s book’s words; “berries” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "While it breeds it eats insects, among them beetles, true bugs, grasshoppers and caterpillars, and also spiders, berries, and the seeds of herbs and grasses.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In winter grass seeds are the mainstay; it eats buds and insects when it can get them.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It forages on the ground, and in shrubs and trees as well.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1840s book says it eats small seeds and insects, and occasionally pursues some of the insects on the wing “with great vigour”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "one to four eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1840s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "from four to six eggs",
+         "to": "from four to six eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12 to 13 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest alone, in a low tree or dense shrub. It is made of bark strips, stems, coarse grasses and leaves, bound with spider web; the lining is deer hair or soft grass.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1840s book: the nest is usually fixed among the rankest stalks of weeds or grass, and formed of coarse grasses, hemp stalks and flax.",
+      "on": [
+       "nest1",
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "White eggs, usually with no markings; some may bear brownish spots. A clutch usually holds three or four.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1840s book calls the eggs blue, “with a spot or two of purple at the larger end”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "Most pairs bring up two broods in a year. The male may feed the young that have just fledged while the female sits on the next clutch.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "song0",
+      "say": "The male’s song takes between two and four seconds; it is buzzed and high in pitch.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "He sings it to attract females and to mark his territory against other males. Each male has one complex song and sings it from raised perches such as bush-tops, wires and posts.",
+      "on": [
+       "wp:Vocalizations/p1/s4",
+       "wp:Vocalizations/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "calls",
+      "say": "Both sexes use a sharp call, which also serves as an alarm when a chick or a nest is under threat. In flight the contact call is buzzed and high-pitched.",
+      "on": [
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song-book",
+      "quote": "voice4"
+     },
+     "more": {
+      "id": "song-book2",
+      "say": "So says an 1840s book. The whole song, it adds, consists of eight or ten notes; to sing, the bird prefers the highest top of a lone tree, where it sings at short intervals for half an hour at a time.",
+      "on": [
+       "voice4",
+       "voice5",
+       "voice3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flocks",
+      "say": "An 1840s book: towards fall the young gather into loose flocks, or parties of eight or ten, and go south.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range6",
+       "from": "Distributed throughout the United States during summer",
+       "to": "Distributed throughout the United States during summer"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "from the borders of our Atlantic shores to those of our great lakes",
+       "to": "from the borders of our Atlantic shores to those of our great lakes"
+      },
+      "why": "the two ends of a stretch (“from … to …”), and they are shores and lakes; no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “the United States” the main part of the United States is filled whole, without Alaska and Hawaii, as “Lives”: the book has the bird there during summer. The Atlantic shores and the great lakes, which it also names, are not drawn.",
+    "on": [
+     "range6",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "central Mexico"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "West Indies"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled whole from a book of the 1840s, though the first line below takes the breeding range west only as far as southern Nevada. For sentences of Wikipedia’s the map fills Canada and Mexico whole (they name only southern Canada and central Mexico), the Caribbean for “West Indies”, and the lands of Central America. Southern Florida is not marked as a winter land, and the north of South America, where the second line below ends the winter range, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range runs from the south of Canada to Maine, southward to eastern Texas and the north of Florida, and west to southern Nevada.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "Its winter range begins in central Mexico and southern Florida. It reaches south through Central America and the West Indies, as far as the north of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It migrates during two spells of the year: April to May, and September to October.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Heading for South America, some buntings go round the Gulf of Mexico, while a majority choose the path across it.",
+      "on": [
+       "wp:Migration/p5/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its range with 5 g of extra fat",
+        "stat": {
+         "id": "fly-fat",
+         "fig": "1,107",
+         "unit": "km",
+         "as": "1,107 km",
+         "on": [
+          "wp:Migration/p7/s3"
+         ]
+        }
+       },
+       {
+        "label": "From Florida, crossing the Gulf of Mexico, roughly",
+        "other": true,
+        "stat": {
+         "id": "fly-gulf",
+         "fig": "966",
+         "unit": "km",
+         "as": "966 km",
+         "on": [
+          "wp:Migration/p7/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The first figure supposes a bird flying 20 miles an hour on average. A bunting that weighs 18 g or more could make the crossing without stopping."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its population is put at 28 million birds.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "World-wide trends in its numbers have not been measured, but it is not believed to be close to a decline that would change its status.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its nests are open to a range of predators that climb or fly: raccoon, blue jay, domestic cat, red fox and Virginia opossum among them.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A captive bunting cannot migrate. When its enclosure gives it no view of the stars, it becomes disoriented at migration time: April, May, September and October.",
+      "on": [
+       "wp:Migration/p4/s1",
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "If a cowbird’s egg turns up before the buntings have laid any egg of their own, they abandon the nest. Once they have laid, they accept such an egg.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It does not drink often: generally the food it eats gives it enough water.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Linnaeus was the first to describe it, in the 1700s, in his work Systema Naturae; he called it Tanagra cyanea.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Cyanea means cyan in Latin: the colour of the male’s plumage when breeding. Passerina comes from the Latin word passer, used for true sparrows and small birds like them.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1840s book says the Creoles of Louisiana knew it best as “Petit Papebleu”: the first settlers of that State called all finches, buntings and orioles “Papes”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "it tells how large a fall in numbers changes a status, in general; it names no status of this bird and no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "it says the bird is not thought to near such a fall; it names no other status and no year; the small line under the population rests on it"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "That book heads its account “Indigo Bunting”, and in the text calls the bird the Indigo-bird.",
+   "on": [
+    "H:s",
+    "voice3"
+   ],
+   "why": "cut for length when the page stood at 61 statements; the book’s scientific name is told under Size and look, where the page first quotes the book"
+  },
+  {
+   "say": "Ten to twelve days after hatching the chicks fledge.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "cut for length; Nesting keeps the clutch and the days on the eggs as its figures"
+  },
+  {
+   "say": "A nest is generally 0.3 to 1 m off the ground, and rarely as high as 9 m.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "a ruler of two rows was weighed; the line on the nest already says where it is built, and the page was long"
+  },
+  {
+   "say": "The 1840s book also has two broods, generally, in a season.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line on the two broods stands under Nesting; the book agrees with it, so nothing is lost by leaving its words out"
+  },
+  {
+   "say": "The oldest bunting on record had lived at least 13 years, with 3 months on top.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "a record by itself; Conservation is not titled for a life span on this page"
+  },
+  {
+   "say": "Louse flies may parasitize the bird itself.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "needs “parasitize” explained; the line on nest predators is enough for a child"
+  },
+  {
+   "say": "Pairs whose nest is parasitized have less success at breeding: their own chicks do hatch, yet fewer survive, since the cowbird chick competes with them for food.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the fun fact on the cowbird’s egg is the livelier half; cut for length"
+  },
+  {
+   "say": "Vagrants have been recorded in Iceland, Ireland, Germany and Serbia, among other lands.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "lands named for strays are not filled, and each would have to be named again under the map; twelve lands for one line"
+  },
+  {
+   "say": "Earlier experiments took Polaris, Cassiopeia or the Big Dipper out of the sky, with minimal effect.",
+   "on": [
+    "wp:Migration/p3/s2"
+   ],
+   "why": "the sentence says the effect was on “Zugunruhe”, a word the article does not explain; the lead says in plain words that no single star is relied on"
+  },
+  {
+   "say": "It was once thought to have an inner clock that allows for the stars’ movement; it does not use one for that.",
+   "on": [
+    "wp:Migration/p3/s4",
+    "wp:Migration/p3/s5"
+   ],
+   "why": "hard for a child of ten; the lead has three lines on the stars already"
+  },
+  {
+   "say": "A lean bird of 13 g is said to burn 0.64 kcal an hour.",
+   "on": [
+    "wp:Migration/p7/s2"
+   ],
+   "why": "a figure for a grown-up; the ruler of the lead shows what the fat is good for"
+  },
+  {
+   "say": "The lazuli bunting is close kin and interbreeds with it on the Great Plains, where both live; yet a gene study found the two are not sister taxa.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "“sister taxa” cannot be said plainly from the article’s own words; the Louisiana name is the better line for Its names"
+  },
+  {
+   "say": "Its genus, Passerina, holds seven birds; its family is the cardinals’.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p1/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "On average it weighs 14.5 g.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the reported span of weights stands as the figure; the average lies inside it"
+  },
+  {
+   "say": "From banding in North Carolina a yearly survival rate of 0.585 was reckoned, from a small pool of birds.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s5"
+   ],
+   "why": "the article itself warns that the pool is small; not for a child of ten"
+  },
+  {
+   "say": "Pairs are generally monogamous, but partners are not always faithful.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "cut for length; Behaviour and voice is given to the song, where the old book is at its best"
+  },
+  {
+   "say": "It is a lone feeder while it breeds; winter often finds it feeding in a flock of its own kind. To begin with, young birds get mainly insects, for the protein.",
+   "on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s5"
+   ],
+   "why": "Food had its tiles; cut for length"
+  },
+  {
+   "say": "Where both kinds live, male indigo and lazuli buntings defend territories against each other.",
+   "on": [
+    "wp:Vocalizations/p1/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Its beak is short and cone-shaped; the article likens the bird’s size to a small sparrow’s.",
+   "on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s1"
+   ],
+   "why": "the figures and the ruler say the size; cut for length"
+  },
+  {
+   "say": "Captures of migrants surge in August’s last ten days, and migration peaks late in September.",
+   "on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ],
+   "why": "the months of migration are in the Range; the peak is a detail"
+  },
+  {
+   "say": "In one observer’s count 7.2% of banded birds stayed as summer residents and did not migrate.",
+   "on": [
+    "wp:Migration/p1/s4"
+   ],
+   "why": "what the sentence means by staying “as summer residents” is not clear from its words"
+  },
+  {
+   "say": "The 1840s book often saw it hopping along, or perched on a fence and singing from it.",
+   "on": [
+    "voice2"
+   ],
+   "why": "Habitat keeps to the kinds of country; the song from the tree top stands under Behaviour and voice"
+  },
+  {
+   "say": "The 1840s book: now and then the nest is among the stems of a briar, or even in a small hollow in a decayed tree; its lining is of slender grasses.",
+   "on": [
+    "nest1",
+    "habitat4"
+   ],
+   "why": "the small line under the nest gives the book’s usual place and stuff; cut for length"
+  },
+  {
+   "say": "Wikidata calls it a bird of the day (“diurnality”).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source there is named only by an item number, and the article has the bird migrating by night: the two would need a line to explain them"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead; no picture file was opened.",
+  "The book’s year: the citation gives 1840–44 for the work (volume 3), so the lines say “an 1840s book” and name no single year.",
+  "The book’s name for the bird: its heading has “Spiza cyanea, Wils.” beside the English name of today, and its text says “the Indigo-bird”. The older scientific name is told once, under Size and look, where the page first quotes the book.",
+  "The length: the article’s opening has 11.5 to 13 cm, its description 11.5 to 15 cm. The description’s span stands on the face, the opening’s behind its “i” as another figure. The book’s 5¼ inches (13.3 cm) lies inside both. It stands in a line, in the book’s own words with the centimetres after them, and not as a row of the ruler: the checker’s test of a book’s figure cannot multiply a number written with a fraction sign (“5¼”) and ends in an error, so the statement of the kind “number” was taken out (a request is written).",
+  "The wingspan: the article has 18 to 23 cm; the book’s “extent of wings 7½” (inches, about 19 cm) lies inside it and is shown in the book’s own words, since the passage holds it as words and not as a number; the game card prints 20 cm.",
+  "The clutch: the article has one to four eggs, usually three or four; the 1840s book four to six. Both are shown, the book’s right under the figure.",
+  "The eggs’ colour: white and mostly without marks in the article; blue with a purple spot or two in the 1840s book. Both are shown, each as its source’s; the page does not say which is right.",
+  "The nest’s place: a low tree or a thick shrub in the article; among rank stalks of weeds or grass, as a rule, in the 1840s book. Both are shown.",
+  "The ruler of the Gulf crossing (in the Range; it stood in the lead until a second reader doubted the lead’s title over it): the article gives the Gulf crossing with a hedge that stands before the miles, not before the kilometres, so the figure itself carries none and the row’s name says “roughly”. The article’s 1,329 km beside 19 g is not used: its sentence does not say of what the figure is.",
+  "The article’s figure for the size of the range is written as a length in km with square miles in brackets: the unit is plainly garbled, and it is not used. The 28 million birds are told as the article gives them.",
+  "“Zugunruhe”: three sentences of the migration section use the word and none explains it; the lines of the lead keep to what those sentences say in plain words.",
+  "The map, the book’s fill: “Distributed throughout the United States during summer” fills the area “United States (main part)”. The main part and not the whole land: a book of the 1840s cannot mean Alaska or Hawaii, and no sentence of the article takes the range there. The legend’s word is “Lives”, not “Breeds”: the book says the bird is there in summer, and tells of nest, eggs and two broods without naming a land for them.",
+  "The map, not drawn from the book: the Atlantic shores and the great lakes (the two ends of a stretch; no area has either name). Louisiana, where the book says the Creoles had a name for the bird, is a name’s place and not a statement of range; it lies inside the fill.",
+  "The map, places from sentences: Canada as “Breeds” (clause “part”: the sentence says southern Canada, which is also the northern end of the range), Mexico as “Winters” (clause “part”: central Mexico), the Caribbean for “West Indies” and the seven lands of Central America as “Winters” (clause “named”). Each is filled whole.",
+  "The map, not filled: South America (only its north is named, as the far end of the winter range, and the map’s set has the continent alone for it); Florida as a winter land (it lies inside the book’s fill, and its north is in the breeding range); Maine, Florida, Texas and Nevada as breeding lands of their own (the sentence names them as ends of the range, inside the book’s fill); the twelve lands the article lists for vagrants.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year; its three sentences on the status are in status_read.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own) and “diel cycle: diurnality” (its source is named only by an item number).",
+  "The game card prints “forest” and “grassland” as habitats; the 1840s book says it is not a forest bird. The card’s habitats are not shown on a page; only its nest is.",
+  "Food pictures: grain under “seeds”, a beetle under “insects” (a stand-in, named under the pictures) and a raspberry under “berries” were all read before; no new pair.",
+  "Length: 60 statements; the words on the face are above the guide’s aim, a good quarter of them in the Range (the legend, the two lines of the map, four lines and a ruler). Twenty-four further facts stand under candidates."
+ ]
+}

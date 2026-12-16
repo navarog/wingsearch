@@ -1,0 +1,865 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "A fairly small bird of open country that often wags its long tail up and down.",
+   "key_sha256": "eeeaf817a671c9c387398f49c5ed22bea0f1c27ff4b36105ae4214883f7e5f10",
+   "note": "The grounds say \"fairly small passerine […]\" and \"The long tail ... is often wagged […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "tail1b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book says it runs ahead of a traveller on roads and beaten paths, flicking its tail upwards all the time.",
+   "key_sha256": "04eb93358aaa562f241771f5e4c9220d446319d5fa10c5c9aa56d51b968f18b0",
+   "note": "Buller 1888 says \"running before him as he advances\" on \"the roads and beaten paths\" and \"continually flirting the tail upwards\"; the book and year match.",
+   "rests_on": [
+    "habits8"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "whichbird",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "doubt",
+   "line": "The Australasian pipit is counted as two species by many authors. This page tells of the one in New Zealand, which kept the scientific name printed on the game card, Anthus novaeseelandiae.",
+   "key_sha256": "9aa34ab8ab0a9f6f0491dbc828083d3d66dd3285b1f46b2de93493b6f5ceb330",
+   "note": "The split into two species by \"many authors\" and the New Zealand bird being Anthus novaeseelandiae are grounded. No ground shows what the game card prints, so \"printed on the game card\" is not carried. \"Kept\" is only inferred from the former lumped name.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "16100",
+   "verdict": "true",
+   "line": "How long: 16–19 cm",
+   "key_sha256": "4754baa58c0fd9213920817a1eb42613b7a04039d426a2236137c333627eb8c8",
+   "note": "The sentence says \"16 to 19 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "16100",
+   "verdict": "true",
+   "line": "How heavy: about 40 g",
+   "key_sha256": "fd726534bdbaa9839c4d79b5cd8afea654db02240484e6e8c16cb97d5c0c20de",
+   "note": "The sentence says \"weighs about 40 grams\", and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "It is slender. Its upper side is pale brown with dark streaks; underneath it is pale, with streaks on its breast.",
+   "key_sha256": "cda4050497cf711795c50ecadaa813edc56a0974353346fc5e6c993afce27d5a",
+   "note": "The grounds say \"slender bird\", \"pale brown above […]\" and \"underparts are pale […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The outer feathers of the tail are white, and above the eye it has a pale stripe.",
+   "key_sha256": "7e2cb6a90b54ac5407db1076f23af0e0d93ab3cddf4c8fb2b70cd684166a6bdb",
+   "note": "The grounds say \"white outer-feathers\" of the tail and \"a pale stripe […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "It lives in open places such as open woodland, sand dunes, dry river beds, roadsides, farmland and grassland.",
+   "key_sha256": "a6fd6851b6b6b04bd0d2cddb40c6ab90a17e0738a85d4ac63cbcfae466d612bb",
+   "note": "The line gives the same habitats as the sentence, \"grassland, farmland, roadsides […]\", in another order.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book says it is never met with in the woods.",
+   "key_sha256": "289a5a75f115bcf8e0c1fd4f292256e6d68c1119eac9c8c8620b8a72d7adddeb",
+   "note": "Buller 1888, p. 65, says \"It is never met with in the woods\"; the book and year match.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "In open country it was rarely seen to settle on a green tree or shrub, the book says, but often balanced on slender stalks or on a bunch of fern.",
+   "key_sha256": "8b09819034fd559b609840a561d61a0c1ac6f14f39853c13592ebd448c5ee929",
+   "note": "The book says \"in the open country it is rarely seen to alight on a green tree or shrub, although often poising itself on the slender stalks of the Phormium tenax or on a bunch of fern\". Leaving out Phormium is no fault.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The same book says it frequents the mountain tops and is often met with above the snow-line.",
+   "key_sha256": "534cd49198b716aa0ad5d2f74cf491eb8a954f9ac348b3c2ebed15b5f870d35d",
+   "note": "The ground has 'It frequents the mountain-tops, being often met with above the snow-line' (Buller 1888). The hedge 'often' is kept, and 'the same book' fits the Buller source.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "It sometimes goes to the dry sands along the sea-shore too, the book says.",
+   "key_sha256": "0a755008da8247243fc29b4b750ffb7966e463ec540a507ea07086af9ef3b329",
+   "note": "The ground has 'sometimes resorting to the dry sands along the sea-shore'. 'Sometimes' is kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "It looks for food on the ground and takes small invertebrates; spiders are among them.",
+   "key_sha256": "fa7bee1eba26f2febf209b2973ade274e5a240574fa61b7329e3cf89bb2bb690",
+   "note": "The ground has 'forages on the […]'. The line names spiders only as among them.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Seeds are eaten too, grass seeds among them.",
+   "key_sha256": "859a8c8bebaebc6e9d0a7a93b39352846b80570f72e10edbd5aeae02042fec9d",
+   "note": "The ground has 'It will also […]'. The line says grass seeds are among them, which matches.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book lists its food as insects and their larvae, small earthworms and, now and then, tiny seeds.",
+   "key_sha256": "3f5c9c5aedd9d81f76dddc918acd67b4bab7ef9fbe2ecd16e5c79a4c2b85192d",
+   "note": "The ground has 'insects and their larvæ, small earthworms, and occasionally minute seeds as well' (Buller, 1888). The year and the hedge 'occasionally' (now and then) are kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The nest is made of dry grass and other fibres, loosely put together, and always lies on the ground, an 1888 book says.",
+   "key_sha256": "3ee5ee975f37b579b930ffa509f0bb0a7e0b94263094c3873665c46c2a686f13",
+   "note": "The ground has 'composed of dry grass and other fibrous substances loosely put together, and is always placed on the ground' (1888). 'Always' is the source's own word.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "It is generally in a horse’s footprint or a natural hollow, sheltered by a tussock or a clump of rushes.",
+   "key_sha256": "2e943fab268bbba712fd727b10e02db86bd452375f1a95a2276edc75b239148e",
+   "note": "The ground has 'generally in a horse's footprint or in some natural depression, and under shelter of a tussock or clump of rushes'. The hedge 'generally' is kept.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The eggs are marked all over with many spots or freckles of dark grey on a paler or ashy ground, the book says.",
+   "key_sha256": "f9b6ff3834e47c165ba3d3cefeac53bb409dcdc1b378d6fdc7085c3465868602",
+   "note": "The ground has 'marked over the entire surface with numerous spots or freckles of dark grey on a paler or ashy ground'.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "By the 1888 book the breeding season runs from October to February or March, and the bird appears to rear two broods.",
+   "key_sha256": "e6c8158c9e37b2766ea28e00411c1d8ea00dcc6eacdb53a16ffc90d68ee1300e",
+   "note": "The ground has 'extends from October to February or March' and 'it appears to rear two broods' (1888). The hedge 'appears' is kept.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "In the breeding season the male often soars high into the air, an 1888 book says, then comes down with trembling wings and a spread tail, giving a long trilling note.",
+   "key_sha256": "a3c4f8493f7546f9ee583897138a485113f62b3e23266fcb2331b8d9f9ececfb",
+   "note": "The ground has 'During the breeding-season the male bird frequently soars, mounting to a height in the air, and then descends with tremulous wings and outspread tail, uttering a prolonged trilling note' (1888). 'Often' renders 'frequently', and 'high into the air' renders 'mounting to a height'.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "In the autumn months it goes about in flocks of twenty to fifty birds or more, the same book says.",
+   "key_sha256": "d96235e0881e4809c73877cedd653a9dbbcebc88a0c4e11bafa52012a5f5f4bf",
+   "note": "Grounds: 'During the autumn months it is gregarious, and may then be observed in flocks varying in number from twenty to fifty or more'. The line keeps the number, the season and the 'or more'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "By turns they gather and rise into the air with a loud cheerful note, then scatter over the open ground to look for food.",
+   "key_sha256": "7e0957aa740865fcecb9d234336e22fb05b31cbe77cd9e065132a0e866a760d1",
+   "note": "Grounds: 'alternately collecting and mounting in the air with a loud cheerful note, and scattering themselves again on the open ground to search for their food'. The line restates this in plainer words.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Its ordinary flight is fast and wavy, the book says, as if made by a row of jerks.",
+   "key_sha256": "a3f118251ee6bd2948660fa792753e740e066131445e9e6982fadccb65402490",
+   "note": "Grounds: 'Their ordinary flight is rapid and undulating, being performed, as it were, by a succession of jerks.' 'Fast and wavy' and 'as if made by a row of jerks' are plainer words for the same.",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The book’s writer often saw a number of them chase and harass the Bush-Hawk, which he had no doubt was their worst natural enemy.",
+   "key_sha256": "ad3c54faae9aa2f68ae98180ce0c8a0b5065de3d2ff624a1bfff8059888b82fe",
+   "note": "Grounds: 'I have frequently seen a number of them pursue and harass the Bush-Hawk, which is doubtless their worst natural enemy.' 'Often' renders 'frequently', and 'had no doubt' renders 'doubtless'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "As a traveller on a road comes on, it rises into the air with a sharp but pleasant chirp, then settles and runs forward again, the 1888 book says.",
+   "key_sha256": "f3978553b16ee6b6c03fd9d341235d870866fa315535e77a0a92256d518d0ef6",
+   "note": "Grounds: 'running before him as he advances, then rising in the air with a sharp but pleasant chirp, settling down again and running forward as before'. The line leaves out the first running but adds nothing, and the 1888 book is named rightly.",
+   "rests_on": [
+    "habits8"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "In the summer months, the book says, they may be seen perched in large parties on the roofs of country houses, or on the fences and outbuildings round them.",
+   "key_sha256": "6cfeb784998aa9c99d536a383db6cf8e702c27dba0af333666cb4b033ec87439",
+   "note": "Grounds: 'may be seen during the summer months perched in large parties on the roofs of the country houses or on the surrounding fences and outbuildings'. The 'may be seen' hedge is kept.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "New Zealand is filled whole, for a sentence of Wikipedia’s that puts the bird there and on outlying islands, which it does not name. The map’s area of that name holds the North and South Islands, the Chatham Islands, the subantarctic islands and Tokelau. The railway line that an 1888 book names is not drawn.",
+   "key_sha256": "0ad2172ddc83dbe77839907e1aa11e408930df2bc17fccff3f5d4a4b610baf89",
+   "note": "The sentence 'in New Zealand […]' names the land and does not name the islands, and New Zealand is filled whole per T4/T5. The area's contents match T12, and the map lists the Hastings-Napier railway line as named in the book and not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "New Zealand is its home, along with outlying islands.",
+   "key_sha256": "413e08fddae5375926c7f8c6053f4e36724d43dd855f779e72f8d21609142e40",
+   "note": "Grounds: 'a fairly small […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book on the birds of New Zealand calls it common throughout the country.",
+   "key_sha256": "f46aa970b39ad4cb420ed92dcb5bb4ba6fd3f7bb7440486f5cf57c278d391a99",
+   "note": "Grounds: 'It is common throughout the country', from Buller's A History of the Birds of New Zealand, 1888. The kind of source and the year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Parts of New Zealand have fewer of these birds than they once had.",
+   "key_sha256": "ed1bff225fdf92ab9c0e1d061d13928f732ea101daacbd6d4a9af416cce36ff7",
+   "note": "Grounds: 'The birds' numbers […]'. The line keeps 'parts' and gives no reason.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The article names three causes: pastures were improved, pesticides are used, and introduced species prey on the bird.",
+   "key_sha256": "dd64be2d798b7e8859dc8cd3a1cb708621a2ed8fa349a5c9e95805402eaffa13",
+   "note": "The grounds give the decline in parts of […] as 'due to the […]', which are the same three causes.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book says it was one of the few species that seemed to thrive and increase where the land was farmed.",
+   "key_sha256": "7db68d4f11d3fe9fb9971fdf44a70f283646c928c368e2ee5f11c25d95f3870b",
+   "note": "'one of the few species that appear to thrive and increase in the cultivated districts' is fairly given as 'seemed to thrive and increase where the land was farmed'. The source is Buller's book of 1888.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "In places where it had been only fairly plentiful, the book says, it grew more abundant every year, keeping pace with colonization.",
+   "key_sha256": "e221465abc9aadd1334c400d87ce89f9dc318f2b58f96ab4fa71e42d1f76df36",
+   "note": "'in localities where formerly it was only tolerably plentiful it has kept pace with the progress of colonization, becoming every year more abundant' matches the line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book tells of a habit of following the train: in autumn its writer saw a hundred birds keep level with a fast-moving train, or a little ahead of it, for two or three miles at a stretch.",
+   "key_sha256": "242d883dc7b59eaef9be323c0fe84467cedc6b1d2b106c6e120e7bd438e1d010",
+   "note": "'peculiar habit … of following the train' and 'in autumn, a flight of a hundred birds keeping abreast or a little ahead of the train in rapid motion for two or three miles at a stretch' match the line. The source is the 1888 book.",
+   "rests_on": [
+    "habits6",
+    "habits7"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Now and then the writer of the 1888 book saw it roll in the dust and then shake its feathers.",
+   "key_sha256": "cc188d232593fedf92133517cb51239a933ec3b6e8d4562724d5faa68cda8450",
+   "note": "'I have occasionally seen it dusting itself … rolling in the dust … and then shaking its feathers' matches; 'now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "His guess: it probably does this to free its body of insects that live on it.",
+   "key_sha256": "5a0fb1720097f976220c2bc5687cedadcf50286cf916ca380897e7485edce93c",
+   "note": "The line keeps the hedge 'probably in order to free the body of parasitic insects', and 'insects that live on it' is a plain rendering of 'parasitic insects'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "London’s Natural History Museum now keeps Georg Forster’s painting of this bird, and that picture is the holotype of the species.",
+   "key_sha256": "b6541dd290ed7eed29b2e6025d31742d16f3f2a69033fe488b726968b1545de6",
+   "note": "'a painting of […]' and 'The picture is […]' match the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Forster had gone with James Cook on the second voyage that Cook made to the Pacific.",
+   "key_sha256": "d70f46892b7d922832a942e93558cae6ebba741bb988c58d2df20f00d87da80e",
+   "note": "'Georg Forster who […]' matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "doubt",
+   "line": "Another name for it is pīhoihoi.",
+   "key_sha256": "57be6ff6b171ff1b05486adf8bbf2f4cea62c409734f99523a4216f2dfd0958a",
+   "note": "The grounds give 'also called pīhoihoi' only for the New Zealand pipit, which many authors split off from the Australasian pipit. The line says it of the whole bird without that split.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book gives the names Pihoihoi and Whioi, and “Ground-Lark” as the colonists’ name.",
+   "key_sha256": "03175af60039e5f28aeeedc1b90bd71d86c711dee91245d287384f0541457af4",
+   "note": "'Pihoihoi and Whioi; “Ground-Lark” of the colonists' matches the line. The source is Buller's book of 1888.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789. He put the bird with the larks, as Alauda novaeseelandiae.",
+   "key_sha256": "909ce3e6bc5f1286bc41dac876d0cb0bea8857ad577a58875f82f27cf146c86b",
+   "note": "The grounds say \"formally described in […]\" and \"placed it with […] … Alauda novaeseelandiae\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Its genus, Anthus, holds more than 40 pipits today. The bird itself has four recognised subspecies.",
+   "key_sha256": "d6f220f73956bd45ab02d79acd2a528db93b95ed1569fa9c419f99de87c7c0eb",
+   "note": "The grounds say \"now one of […]\" and \"Four subspecies are recognised\". The line keeps both figures.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The heading of the 1888 book calls it the New-Zealand Pipit.",
+   "key_sha256": "fd88658d5767125b0d16dc80ca1ffbb3e600dab27ae42d3b8cdaab760d345d98",
+   "note": "The 1888 Buller heading reads \"ANTHUS NOVÆ ZEALANDIÆ. (NEW-ZEALAND PIPIT.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "16100",
+   "verdict": "true",
+   "line": "It used to be lumped with the Paddyfield, Mountain, African and Richard’s pipits as one species, Richard’s pipit, under the scientific name it still bears.",
+   "key_sha256": "d6912acb4e710b79e18bfbd174946fa8a00fa368a717fc293e2b64a14c199c02",
+   "note": "The grounds say it was \"formerly […]\". The lead gives its present name as Anthus novaeseelandiae.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “New Zealand pipit”, the revision of 7 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q782023, as it stood on 15 November 2026: no wingspan. Buller, 1888, vol. 1, pp. 63–65: the passages this page holds give a total length and no wingspan.",
+   "key_sha256": "ed4c328cc71391d06dca48f71699cbb300aab856144343ff1d81e330d401a04b",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement. The Buller passages give only \"Total length 8 inches\"."
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The two sources do not give the same weight.",
+   "key_sha256": "56a91c52b9addb750d4ae492c6771547e9699983d44ec06f9c3bf2a5168a6eff",
+   "note": "Wikipedia says \"weighs about 40 grams\" and Wikidata gives an adult weight of 32 gram. The two weights differ.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "16100",
+   "verdict": "true",
+   "line": "A scarab with its wings spread stands for beetles.",
+   "key_sha256": "3bcae0fcf6bee1b22c2d83ca87b66117a6fa519ac3ca5d03204001020c7dbadf",
+   "note": "The reader saw \"A beetle seen from above with wings spread out … looks like an Egyptian scarab\", and the picture was judged a stand-in for \"beetles\". The line says just that.",
+   "rests_on": [
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The book names “the Hastings-Napier railway line”, and the map does not draw it: a railway line, not a land; no area of the map’s set has that name.",
+   "key_sha256": "9a9d07382788df65962900502e9b91bfa1ad9db2e3b02feb4c5d26af754fdca4",
+   "note": "The book names \"the Hastings-Napier railway line\" only as a place where it saw a habit. The map lists it as \"Named in the book, not drawn\". It is a railway line, not an area of the set.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "16100",
+   "verdict": "doubt",
+   "line": "The map is filled from one sentence of Wikipedia’s, the one the first line below rests on, and shows New Zealand whole. Australia and New Guinea are not filled: Wikipedia’s article gives them to the Australian pipit, which many authors count as a species of its own.",
+   "key_sha256": "ca84e1191a40577608901cda340154e10986c6c09f89f132ffd96b8a6df8126e",
+   "note": "Filling from lead s1, and the reason for leaving Australia and New Guinea unfilled (\"Australian pipit … in Australia and […]\"), match the grounds. But by T12 the filled area holds the Chatham Islands, the SubAntarctic islands and Tokelau, while the picture spans only 164° E–179° W and 34°–47° S, so \"shows New Zealand whole\" may claim more than the picture shows.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "16100",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ed72387ec40672228e7cbfbe57760a05bdc0450eaf250d3f0382060e3b1e77e1",
+   "note": "The sentence names \"New Zealand\" without a hedge as the bird's land (\"bird of open […]\"). Filling it whole under Lives follows the rulings T4 and T5.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "The wagging tail",
+   "key_sha256": "9576bcc3282fb42e5e9ed91422702ecaa138828aeef8979cb1e3b58e26b36a79",
+   "note": "The title rests on \"The long tail ... is often wagged […]\" and the 1888 book's \"continually flirting the tail upwards\". It claims no more than these say.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5",
+    "habits8",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a4b631b6b7ae6bda0669a4039ccacee62e78bd286e81561a45ea2166f7617ef6",
+   "note": "\"16 to 19 […]\" is the bird's length, so \"Its length\" names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Total length in an 1888 book",
+   "key_sha256": "857300b2fcb7d79d411ea8d64fa824ce484d74ba22db4ded49757a1512d158ce",
+   "note": "The 1888 book (Buller, 2nd ed.) says \"Total length 8 inches\", which is 20.3 cm. The row's name matches the kind of figure and the year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "7f49cf509453da22f93e16b751d8954827a63b496f0f423207f961cbd6fc28c1",
+   "note": "\"weighs about 40 grams\" carries \"Its weight\". The hedge \"about\" is kept in the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Adult weight on Wikidata",
+   "key_sha256": "34a6500bd543a37c80727ea203ee74025362e5de9405c3617ebaa1e594fd2ce3",
+   "note": "Wikidata gives mass 32 gram with the role \"adult weight\", which is just what the row's name says.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "35219ed921bc4796c58e75d4e6e419f395af4c4909e7340bdad7b68336250c23",
+   "note": "The rows under the title are lengths, weights, plumage, tail and eye stripe. All are matters of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a89be82be44472599ee01d95c21c653669e7a1e67e56a97e3bdf433a57421863",
+   "note": "\"The eggs are usually four in number\" is the number laid together, a clutch. \"usually\" is kept in the figure.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "An 1888 book’s words.",
+   "key_sha256": "f91827ab8ebe4137ffcf84ebf667f4256abb3e62845c7a214cf574250558d092",
+   "note": "\"usually four\" is taken from the words of Buller's 1888 book, p. 65, which says \"The eggs are usually four in number\".",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "16100",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "whichbird",
+   "kind": "say",
+   "round": "16101",
+   "verdict": "true",
+   "line": "The game card calls this bird the Australasian Pipit. Many authors count that pipit as two species, one in New Guinea and Australia and one in New Zealand. This page tells of New Zealand’s, which bears the scientific name Anthus novaeseelandiae.",
+   "key_sha256": "e7e196468ddcec374ccd085cce3eb5181996630a661050bd43ba09853abb2edc",
+   "note": "The grounds say \"Many authors split […]\": the Australian pipit in Australia and […]) in New Zealand. The card's name is \"Australasian Pipit\".",
+   "rests_on": [
+    "card:common",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "16101",
+   "verdict": "true",
+   "line": "Pīhoihoi is another name for the New Zealand pipit.",
+   "key_sha256": "a5b8a244525c60608e64bb7e606bfaeec432fa82fb8e363d1f3a3206065b6998",
+   "note": "The grounds say \"New Zealand pipit […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "16101",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, the one the first line below rests on, which names New Zealand. Australia and New Guinea are not filled: Wikipedia’s article gives them to the Australian pipit, which many authors count as a species of its own.",
+   "key_sha256": "2cd0a014f10c42d1579ff4367c1e126a4dffc73de670bab7ab6753171ca27f0b",
+   "note": "The map fills only New Zealand, from the sentence \"in New Zealand […]\". The article gives \"Australian pipit (Anthus […]\" as the species many authors split off, so leaving those lands unfilled is as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "card:common",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "16101",
+   "verdict": "true",
+   "line": "The wagging tail",
+   "key_sha256": "b504c81ffb1886caaad63d30ac796eb41223c33323b0f9184b7898a4ff010164",
+   "note": "The title stands over \"The long tail ... is often wagged […]\" and the 1888 book's \"continually flirting the tail upwards\". A bare title naming the wagging tail claims no more than these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s5",
+    "habits8",
+    "card:common",
+    "wp:lead/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

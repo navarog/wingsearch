@@ -1,0 +1,1071 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthus novaeseelandiae",
+ "common": "Australasian Pipit",
+ "card": {
+  "id": 264,
+  "common": "Australasian Pipit",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 31,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This grassland bird also thrives in human-made grasslands like gardens and playing fields.",
+  "power": "Tuck 1 [card] from the deck behind each bird in your [grassland], including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1888-1",
+   "leaf": 165,
+   "page": "63",
+   "lines": [
+    [
+     165,
+     2
+    ],
+    [
+     165,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 165,
+     "page": "63",
+     "text_layer": "anthus nova: zealandia. (NEW-ZEALAND PIPIT.)",
+     "text": "ANTHUS NOVÆ ZEALANDIÆ. (NEW-ZEALAND PIPIT.)",
+     "differences": [
+      {
+       "text_layer": "anthus nova: zealandia.",
+       "scan": "ANTHUS NOVÆ ZEALANDIÆ."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Anthus novæ zealandiæ, “New-Zealand Pipit”: the card's scientific name in an older spelling; the pipit of New Zealand",
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n164/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1888-1",
+   "leaf": 165,
+   "page": "63",
+   "lines": [
+    [
+     165,
+     37
+    ],
+    [
+     165,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 165,
+     "page": "63",
+     "text_layer": "Total length 8 inches",
+     "text": "Total length 8 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n164/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n164/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "8",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 166,
+   "page": "64",
+   "lines": [
+    [
+     166,
+     17
+    ],
+    [
+     166,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 166,
+     "page": "64",
+     "text_layer": "It is common throughout the country, frequenting the open land, and sometimes resorting to the dry sands along the sea-shore.",
+     "text": "It is common throughout the country, frequenting the open land, and sometimes resorting to the dry sands along the sea-shore.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 166,
+   "page": "64",
+   "lines": [
+    [
+     166,
+     18
+    ],
+    [
+     166,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 166,
+     "page": "64",
+     "text_layer": "During the autumn months it is gregarious, and may then be observed in flocks varying in number from twenty to fifty or more, alternately collecting and mounting in the air with a loud cheerful note, and scattering themselves again on the open ground to search for their food, which consists of insects and their larvte, small earthworms, and occasionally minute seeds as well.",
+     "text": "During the autumn months it is gregarious, and may then be observed in flocks varying in number from twenty to fifty or more, alternately collecting and mounting in the air with a loud cheerful note, and scattering themselves again on the open ground to search for their food, which consists of insects and their larvæ, small earthworms, and occasionally minute seeds as well.",
+     "differences": [
+      {
+       "text_layer": "larvte",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 166,
+   "page": "64",
+   "lines": [
+    [
+     166,
+     25
+    ],
+    [
+     166,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 166,
+     "page": "64",
+     "text_layer": "They are always plentiful on the settlers’ farms, and may be seen during the summer months perched in large parties on the roofs of the country houses or on the surrounding fences and outbuildings.",
+     "text": "They are always plentiful on the settlers’ farms, and may be seen during the summer months perched in large parties on the roofs of the country houses or on the surrounding fences and outbuildings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     1
+    ],
+    [
+     167,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "I have frequently seen a number of them pursue and harass the Bush-Hawk, which is doubtless their worst natural enemy.",
+     "text": "I have frequently seen a number of them pursue and harass the Bush-Hawk, which is doubtless their worst natural enemy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     3
+    ],
+    [
+     167,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "Their ordinary flight is rapid and undulating, being performed, as it were, by a succession of jerks.",
+     "text": "Their ordinary flight is rapid and undulating, being performed, as it were, by a succession of jerks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     4
+    ],
+    [
+     167,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "During the breeding-season the male bird frequently soars, mounting to a height in the air, and then descends with tremulous wings and outspread tail, uttering a prolonged trilling note, very pleasant to the ear.",
+     "text": "During the breeding-season the male bird frequently soars, mounting to a height in the air, and then descends with tremulous wings and outspread tail, uttering a prolonged trilling note, very pleasant to the ear.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     7
+    ],
+    [
+     167,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "This is one of the few species that appear to thrive and increase in the cultivated districts; and in localities where formerly it was only tolerably plentiful it has kept pace with the progress of colonization, becoming every year more abundant.",
+     "text": "This is one of the few species that appear to thrive and increase in the cultivated districts; and in localities where formerly it was only tolerably plentiful it has kept pace with the progress of colonization, becoming every year more abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     9
+    ],
+    [
+     167,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "It frequents the mountain-tops, being often met with above the snow-line.",
+     "text": "It frequents the mountain-tops, being often met with above the snow-line.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     11
+    ],
+    [
+     167,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "It is never met with in the woods; and I have observed that in the open country it is rarely seen to alight on a green tree or shrub, although often poising itself on the slender stalks of the Phormium tenax or on a bunch of fern.",
+     "text": "It is never met with in the woods; and I have observed that in the open country it is rarely seen to alight on a green tree or shrub, although often poising itself on the slender stalks of the Phormium tenax or on a bunch of fern.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     13
+    ],
+    [
+     167,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "I have occasionally seen it dusting itself after the manner of some gallinaceous birds, rolling in the dust with evident delight, and then shaking its feathers, probably in order to free the body of parasitic insects.",
+     "text": "I have occasionally seen it dusting itself after the manner of some gallinaceous birds, rolling in the dust with evident delight, and then shaking its feathers, probably in order to free the body of parasitic insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     31
+    ],
+    [
+     167,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "On the Hastings-Napier railway line and elsewhere I have observed a peculiar habit which this species has developed of following the train.",
+     "text": "On the Hastings-Napier railway line and elsewhere I have observed a peculiar habit which this species has developed of following the train.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits7",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     32
+    ],
+    [
+     167,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "I have seen, in autumn, a flight of a hundred birds keeping abreast or a little ahead of the train in rapid motion for two or three miles at a stretch, picking up stragglers en route, and to all appearance thoroughly enjoying the excitement.",
+     "text": "I have seen, in autumn, a flight of a hundred birds keeping abreast or a little ahead of the train in rapid motion for two or three miles at a stretch, picking up stragglers en route, and to all appearance thoroughly enjoying the excitement.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     35
+    ],
+    [
+     167,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "The breeding-season of the New-Zealand Pipit extends from October to February or March, and, like the other members of the same group, it appears to rear two broods; for I have seen wellfledged young ones in November, while nests containing eggs are often met with as late in the season as January or the early part of February.",
+     "text": "The breeding-season of the New-Zealand Pipit extends from October to February or March, and, like the other members of the same group, it appears to rear two broods; for I have seen well-fledged young ones in November, while nests containing eggs are often met with as late in the season as January or the early part of February.",
+     "differences": [
+      {
+       "text_layer": "wellfledged",
+       "scan": "well-fledged"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     38
+    ],
+    [
+     167,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "The nest is composed of dry grass and other fibrous substances loosely put together, and is always placed on the ground, generally in a horse’s footprint or in some natural depression, and under shelter of a tussock or clump of rushes.",
+     "text": "The nest is composed of dry grass and other fibrous substances loosely put together, and is always placed on the ground, generally in a horse’s footprint or in some natural depression, and under shelter of a tussock or clump of rushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 167,
+   "page": "65",
+   "lines": [
+    [
+     167,
+     40
+    ],
+    [
+     167,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "65",
+     "text_layer": "The eggs are usually four in number, rather ovoid o-conical in shape, measuring, as a rule, - 9 of an inch by ’65, and marked over the entire surface with numerous spots or freckles of dark grey on a paler or ashy ground.",
+     "text": "The eggs are usually four in number, rather ovoido-conical in shape, measuring, as a rule, ·9 of an inch by ·65, and marked over the entire surface with numerous spots or freckles of dark grey on a paler or ashy ground.",
+     "differences": [
+      {
+       "text_layer": "ovoid o-conical",
+       "scan": "ovoido-conical"
+      },
+      {
+       "text_layer": "- 9 of an inch by ’65",
+       "scan": "·9 of an inch by ·65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 165,
+   "page": "63",
+   "lines": [
+    [
+     165,
+     13
+    ],
+    [
+     165,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 165,
+     "page": "63",
+     "text_layer": "Pihoihoi and Whioi; “ Ground-Lark ” of the colonists.",
+     "text": "Pihoihoi and Whioi; “Ground-Lark” of the colonists.",
+     "differences": [
+      {
+       "text_layer": "“ Ground-Lark ”",
+       "scan": "“Ground-Lark”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n164/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n164/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits8",
+   "kind": "quotation",
+   "volume": "buller1888-1",
+   "leaf": 166,
+   "page": "64",
+   "lines": [
+    [
+     166,
+     28
+    ],
+    [
+     166,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 166,
+     "page": "64",
+     "text_layer": "They love to resort to the roads and beaten paths, where they amuse the traveller by their playfulness, running before him as he advances, then rising in the air with a sharp but pleasant chirp, settling down again and running forward as before, and continually flirting the tail upwards.",
+     "text": "They love to resort to the roads and beaten paths, where they amuse the traveller by their playfulness, running before him as he advances, then rising in the air with a sharp but pleasant chirp, settling down again and running forward as before, and continually flirting the tail upwards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up",
+   "scans": [
+    "https://archive.org/details/historybirdsnew1bull/page/n165/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "number1",
+     "habitat1",
+     "food1",
+     "habits3",
+     "habitat2",
+     "habits5",
+     "nest5",
+     "range1",
+     "habitat3",
+     "habitat4",
+     "food3",
+     "habits6",
+     "habits7",
+     "nest8",
+     "nest9",
+     "size6",
+     "name1",
+     "habits8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 165,
+   "parts": [
+    [
+     "Upper parts brownish",
+     "the root."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 165,
+   "parts": [
+    [
+     "Irides very dark",
+     "yellowish brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 165,
+   "parts": [
+    [
+     "Total length 8",
+     "claw -7 5."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 166,
+   "parts": [
+    [
+     "The following is",
+     "an mcli."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 166,
+   "parts": [
+    [
+     "Of this bird",
+     "of life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 166,
+   "parts": [
+    [
+     "At sundown the",
+     "reassemble. ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 166,
+   "parts": [
+    [
+     "On the approach",
+     "breeding-season arrives."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 166,
+   "parts": [
+    [
+     "They repose at",
+     "very feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 166,
+   "parts": [
+    [
+     "When searching for",
+     "the other."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 166,
+   "parts": [
+    [
+     "From the notes",
+     "sometimes congregating."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 166,
+   "parts": [
+    [
+     "I have seen a",
+     "September 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 166,
+   "parts": [
+    [
+     "In the months",
+     "23rd October."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 166,
+   "parts": [
+    [
+     "The autumnal gathering",
+     "of June."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 166,
+   "parts": [
+    [
+     "Professor Hutton’s statement",
+     "the case."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 167,
+   "parts": [
+    [
+     "It is amusing",
+     "playful manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 167,
+   "parts": [
+    [
+     "The call of the",
+     "deliver it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 167,
+   "parts": [
+    [
+     "I have seen a",
+     "divert attention."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 167,
+   "parts": [
+    [
+     "The smallest of",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "number1",
+  "habitat1",
+  "food1",
+  "habits3",
+  "habitat2",
+  "habits5",
+  "nest5",
+  "range1",
+  "habitat3",
+  "habitat4",
+  "food3",
+  "habits6",
+  "habits7",
+  "nest8",
+  "nest9",
+  "size6",
+  "name1",
+  "habits8"
+ ]
+}
