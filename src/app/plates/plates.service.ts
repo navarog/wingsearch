@@ -137,19 +137,43 @@ export interface PlateLicence {
  * `name-tie-other-file-category` (answered on 15 December 2026) is for a leaf of a book that letters
  * an English name, `name`, and no scientific name: one category of the page that Wikimedia Commons
  * has for a picture of the same leaf ties it to the card's bird, and nothing in print that was read.
+ * `author-not-credited` (answered on 15 December 2026) is for a credit that names nobody: the
+ * author field of the plate's own page names `author` and the page says that this one is
+ * `called`, in the page's own words, and does not say what they did for this plate.
+ * `which-figure` (answered on 15 December 2026) is for a sheet that shows birds of more than one
+ * kind: `figure` is the figure the picture shows, in the record's word (upper, lower, left or
+ * right), and `by` what that rests on, the order of the print's two lines or the words of the
+ * file's own page.
+ * `maker-or-direction` (answered on 15 December 2026) is for a print that letters one maker,
+ * `maker`, whom the credit names, where the plate's own book says that its stones were drawn
+ * either by that maker or under that maker's direction; `assistant` is there where the book's
+ * quoted words thank an assistant, whom no credit names.
+ * A name that the plate's own book ties (`name-tie-book`) has `under` where that book does not
+ * have the card's scientific name and its list of names gives the card's species word under
+ * another genus and in another spelling (answered on 15 December 2026): the name as the text of
+ * the book's scan has it.
+ * A sheet of a male and a female (`sex-not-told`) has `by: 'book'` where the sheet letters neither
+ * word and it is the plate's own book that says that the plate figures a male and a female
+ * (answered on 15 December 2026).
+ * `other-kind-left-out` (answered on 15 December 2026) is for a sheet that shows the card's bird
+ * under one title, `title`, and a bird of another kind under a title of its own, `other`, where
+ * the picture shows the bird of the first title alone.
+ * A name that only a category of the file's page ties (`name-tie-category`) has `title` where the
+ * plate letters a title beside that name that is spelled otherwise than the card's name
+ * (answered on 15 December 2026): the title as the plate spells it.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
   | { kind: 'scan-cuts-figure', part: string }
   | { kind: 'sex-from-plumage' }
-  | { kind: 'sex-not-told' }
+  | { kind: 'sex-not-told', by?: 'book' }
   | { kind: 'maker-unsure', role: string, fitsNone?: boolean }
   | { kind: 'maker-line-unread', role?: string, craft?: string }
   | { kind: 'year-not-known' }
   | { kind: 'name-tie-list', name: string, listed?: string }
   | { kind: 'name-tie-page', name: string }
-  | { kind: 'name-tie-category', name: string }
-  | { kind: 'name-tie-book', name: string }
+  | { kind: 'name-tie-category', name: string, title?: string }
+  | { kind: 'name-tie-book', name: string, under?: string }
   | { kind: 'name-tie-unlettered', name: string }
   | { kind: 'name-tie-older', older: string, another?: string }
   | { kind: 'maker-not-lettered', role?: string }
@@ -183,6 +207,10 @@ export type PlateNote =
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'year-plate-or-volume' }
   | { kind: 'one-figure-of-several', figure: string, figures: string }
+  | { kind: 'author-not-credited', author: string, called: string }
+  | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
+  | { kind: 'maker-or-direction', maker: string, assistant?: true }
+  | { kind: 'other-kind-left-out', title: string, other: string }
   | { kind: 'part-of-work-not-named', rests?: boolean }
   | { kind: 'ages-not-told' }
   | { kind: 'volume-margins-cropped', says: string }
@@ -772,6 +800,75 @@ export const NOTE_YEAR_PLATE_OR_VOLUME = phrase('The date in the credit is the o
  */
 // eslint-disable-next-line max-len
 export const NOTE_ONE_FIGURE_OF_SEVERAL = phrase('This picture is figure {figure} of the {figures} on its sheet; the print letters the others with other names, and it was not read which of them are races of this card\'s bird and which are another kind of bird.')
+/**
+ * What the page says of the one its author field names, where the credit names nobody (answered
+ * on 15 December 2026). The name that field gives goes where the first braces are and the page's
+ * own words for what that one is where the second are. The sentence says that the page does not
+ * say what that one did for this plate, that a small line on the print, which two readings take
+ * for a printer's line, was not read for certain, and that who drew the bird is not known. It
+ * never says that the named one drew, engraved, lithographed or printed the plate, or that they
+ * did not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AUTHOR_NOT_CREDITED = phrase('The page of this plate names {author} as its author and describes that one as "{called}"; it does not say what that one did for this plate. A small line on the print, which two readings take for a printer\'s line, could not be read for certain. Who drew the bird is not known.')
+/**
+ * Which figure of a sheet is the card's bird, and what that rests on (answered on 15 December
+ * 2026), for a sheet that shows birds of more than one kind. The record's word for the figure the
+ * picture shows goes where the braces are. The first sentence is for a print that letters two
+ * names on two lines without figure numbers: it says that the figure is taken for the card's bird
+ * by the order of the two lines alone, and never that it is the card's bird. The second is for a
+ * print whose lettering does not say which figure is which, where the file's own page does. Both
+ * say that the other bird is not in the picture.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_WHICH_FIGURE = phrase('The sheet shows two birds of two kinds and letters a name for each, on two lines without figure numbers. The picture shows the {figure} bird, which is taken for this card\'s bird by the order of the two lines alone: no word that was read says which figure is which. The other bird is not in the picture.')
+// eslint-disable-next-line max-len
+export const NOTE_WHICH_FIGURE_PAGE = phrase('The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the {figure} bird, which the page of this plate names as this card\'s bird. The other bird is not in the picture.')
+/**
+ * A book that says its stones were drawn by the lettered maker or under that maker's direction
+ * (answered on 15 December 2026). The maker's name, as the print letters it, goes where the braces
+ * are. Both sentences say that whose hand drew the stone of this plate is not said; the second is
+ * for a book whose quoted words thank an assistant beside the maker. Neither names an assistant.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_OR_DIRECTION = phrase('The print letters {maker} as its maker, and the credit names that one. The plate\'s own book says that its stones were drawn either by that maker or under that maker\'s direction, so whose hand drew the stone of this plate is not said.')
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_OR_DIRECTION_ASSISTANT = phrase('The print letters {maker} as its maker, and the credit names that one. The plate\'s own book says that its stones were drawn either by that maker or under that maker\'s direction, and thanks that maker and an assistant, so whose hand drew the stone of this plate is not said.')
+/**
+ * The second wording of a name that the plate's own book ties (answered on 15 December 2026), for
+ * a book that does not have the card's scientific name: its list of names gives the species word
+ * of that name under another genus and in another spelling. The lettered name goes where the
+ * first braces are and the name of the list, as the text of the scan has it, where the second
+ * are. The sentence says that the list was read in the text of the scan as a machine read it and
+ * that the printed page itself was not read.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_UNDER = phrase('The plate letters this bird {name}. The list of names in its own book\'s account of the bird has {under}: the species word of this card\'s scientific name, under another genus and in another spelling. The list was read in the text of the scan as a machine read it; the printed page itself was not read.')
+/**
+ * The second wording of a sheet of a male and a female (answered on 15 December 2026), for a sheet
+ * that letters neither word: the plate's own book says that the plate figures a male and a female,
+ * and nothing that was read says which bird is which. The sentence has no place.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_NOT_TOLD_BOOK = phrase('The plate\'s own book says that the plate figures a male and a female. The sheet letters neither word, and nothing that was read says which bird is which.')
+/**
+ * A bird of another kind that the sheet shows under a title of its own and that is not in the
+ * picture (answered on 15 December 2026). The title the sheet letters for the card's bird goes
+ * where the first braces are, and the title of the other bird where the second are. The sentence
+ * says that the other bird was left out of the picture; it does not say which bird of today's
+ * lists that title means.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_OTHER_KIND_LEFT_OUT = phrase('The sheet shows this card\'s bird under the title {title} and, under a title of its own, {other}, a bird of another kind. That bird was left out of this picture.')
+/**
+ * The second wording of a name that only a category of the file's page ties (answered on 15
+ * December 2026), for a plate that letters a title beside that name which is spelled otherwise
+ * than the card's name. The lettered name goes where the first braces are and the title, as the
+ * plate spells it, where the second are. The sentence does not say that the title and the card's
+ * name are one name: no page that the note quotes says so.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATEGORY_TITLE = phrase('The plate letters this bird {name}, with the title {title}, and the page of this plate files it under this card\'s bird.')
 
 /**
  * A year from the page, whose part of the work the page does not name (answered on 15 December
@@ -836,6 +933,16 @@ export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bi
  * or less at its end, whose spelling goes there. A maker's line that was not read for certain
  * has a second wording, with the same place: for a note that says that the letters both readings
  * are sure of fit none of the names in the credit.
+   * What the page says of the one its author field
+ * names has a second place as well: for the page's words for what that one is. Which figure of
+ * a sheet is the card's bird has a second wording: for a choice that rests on the file's own
+ * page, where the first rests on the order of the print's two lines. A book that says its stones
+ * were drawn by the lettered maker or under that maker's direction has a second wording too: for
+ * a book whose quoted words thank an assistant. And a name that the plate's own book ties has a
+ * second wording with a second place: for a name of the book's list under another genus. And a
+ * sheet of a male and a female has a second wording: for a sheet that letters neither word, where
+ * the plate's own book says it. And a name that only a category of the file's page ties has a
+ * second wording with a second place: for a title the plate letters beside the name.
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
@@ -875,6 +982,16 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
   if (note.kind === 'name-tie-book-other-file' && note.older !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book }, third: { place: '{older}', fill: note.older } }
+  if (note.kind === 'name-tie-category' && note.title !== undefined)
+    return { text: NOTE_NAME_TIE_CATEGORY_TITLE, place: '{name}', fill: note.name, second: { place: '{title}', fill: note.title } }
+  if (note.kind === 'sex-not-told' && note.by !== undefined)
+    return { text: NOTE_SEX_NOT_TOLD_BOOK }
+  if (note.kind === 'name-tie-book' && note.under !== undefined)
+    return { text: NOTE_NAME_TIE_BOOK_UNDER, place: '{name}', fill: note.name, second: { place: '{under}', fill: note.under } }
+  if (note.kind === 'maker-or-direction' && note.assistant)
+    return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
+  if (note.kind === 'which-figure' && note.by === 'page')
+    return { text: NOTE_WHICH_FIGURE_PAGE, place: '{figure}', fill: note.figure }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
@@ -930,6 +1047,12 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'year-plate-or-volume': return { text: NOTE_YEAR_PLATE_OR_VOLUME }
     // eslint-disable-next-line max-len
     case 'one-figure-of-several': return { text: NOTE_ONE_FIGURE_OF_SEVERAL, place: '{figure}', fill: note.figure, second: { place: '{figures}', fill: note.figures } }
+    // eslint-disable-next-line max-len
+    case 'author-not-credited': return { text: NOTE_AUTHOR_NOT_CREDITED, place: '{author}', fill: note.author, second: { place: '{called}', fill: note.called } }
+    case 'which-figure': return { text: NOTE_WHICH_FIGURE, place: '{figure}', fill: note.figure }
+    case 'maker-or-direction': return { text: NOTE_MAKER_OR_DIRECTION, place: '{maker}', fill: note.maker }
+    // eslint-disable-next-line max-len
+    case 'other-kind-left-out': return { text: NOTE_OTHER_KIND_LEFT_OUT, place: '{title}', fill: note.title, second: { place: '{other}', fill: note.other } }
     case 'part-of-work-not-named': return { text: NOTE_PART_OF_WORK_NOT_NAMED }
     case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
