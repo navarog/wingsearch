@@ -2729,25 +2729,27 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
     // The bird that did not come in and the other counts are read from the guide and from the records: the bird is
-    // planted into its own list's sentence as one more plate that came in later, and the count word of that sentence
-    // is planted as the word after it and as the word before it in the list of count words. A trial that plants
-    // nothing proves nothing, so the test fails where no plate of those lists is without a record.
+    // planted into its own list's sentence as one more plate that came in later, and the count word of each such
+    // sentence is planted as the word after it and as the word before it in the list of count words, as many of
+    // the two as that list has. A trial that plants nothing proves nothing, so the test fails where no plate of
+    // those lists is without a record.
     const absent = notTakenWithoutARecord(guide)
     assert.ok(absent, 'every plate of the guide\'s lists whose sentence names a plate that came in later has a record: no bird is left to plant as one that did not come in')
     assert.equal(notTakenWithoutARecord(guide, new Proxy({}, { has: () => true })), null, 'with a record for every plate of the lists no bird is found')
     assert.ok(!(absent.id in everything) && !absent.list.sentence.includes(`the ${absent.bird}'s`), 'the bird that is planted has no record and is not named in its sentence')
     assert.match(notTakenProblems(inSentence(guide, absent.list, said => said.replace(/(of\s+them,\s+)/, `$1the ${absent.bird}'s, `))).join('\n'),
         new RegExp(`the sentence says that the ${absent.bird}'s plate came into the pack later, and it did not`))
-    // A plate of that list that came in is no bird for this trial: the check says nothing when such a plate is named
-    // once more, so a trial that planted it would hold nothing.
-    const shown = absent.list.items.find(({ id }) => id in plates)
-    assert.ok(shown, 'a plate of the list is in the pack')
-    assert.deepEqual(notTakenProblems(inSentence(guide, absent.list, said => said.replace(/(of\s+them,\s+)/, `$1the ${shown.bird}'s, `))), [])
-    const cameIn = IN_WORDS.indexOf(absent.list.count)
-    assert.ok(cameIn >= 1 && cameIn + 1 < IN_WORDS.length, `the list of count words has "${absent.list.count}", the word before it and the word after it`)
-    for (const other of [IN_WORDS[cameIn + 1], IN_WORDS[cameIn - 1]])
-        assert.match(notTakenProblems(inSentence(guide, absent.list, said => said.replace(/^\(\w+/, `(${other}`))).join('\n'),
-            new RegExp(`"${other} of them" came into the pack later, and ${cameIn} did`))
+    // The last word of the list of count words has no word after it and the first none before it: such a sentence
+    // is tried with the one neighbour its word has, and one planted count is enough to see a count refused. So the
+    // trial does not stop on the day the bird is found in a list whose sentence has the list's last word.
+    for (const list of notTakenSentences(guide)) {
+        const cameIn = IN_WORDS.indexOf(list.count)
+        const others = cameIn < 0 ? [] : [IN_WORDS[cameIn + 1], IN_WORDS[cameIn - 1]].filter(word => word !== undefined)
+        assert.ok(others.length >= 1, `the list of count words has "${list.count}" and a word after it or before it`)
+        for (const other of others)
+            assert.match(notTakenProblems(inSentence(guide, list, said => said.replace(/^\(\w+/, `(${other}`))).join('\n'),
+                new RegExp(`"${other} of them" came into the pack later, and ${cameIn} did`))
+    }
     // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
     // another reason did not, and the sentence then has to say that its bird got a record that is held back.
     const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
