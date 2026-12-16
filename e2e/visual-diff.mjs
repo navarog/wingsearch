@@ -89,6 +89,12 @@ const bonusList = async page => {
   await page.locator('mat-option.bonus-card-option').first().waitFor()
 }
 
+// The list scrolled down: in a window from 1024px wide the head of the page is then its thin form,
+// the search row with the site's name, the logo's bird and the doors in it (src/app/band/head-form.ts).
+const scrolledDown = async page => {
+  await page.evaluate(() => window.scrollTo(0, 600))
+}
+
 // The fixed list. Each is a path, a device, cookies set before load, and an optional action;
 // `puzzle` says that the view is the daily puzzle's page and not the list's.
 // Card order is the reducer's own sort, which only the data changes, so the grid is stable.
@@ -97,6 +103,7 @@ const VIEWS = [
   { name: 'home-phone', title: 'First visit, phone', device: PHONE, path: './' },
   { name: 'grid-desktop', title: 'Card grid, desktop', device: DESKTOP, path: './', cookies: CONSENT },
   { name: 'grid-phone', title: 'Card grid, phone', device: PHONE, path: './', cookies: CONSENT },
+  { name: 'grid-scrolled-desktop', title: 'Card grid scrolled down, desktop', device: DESKTOP, path: './', cookies: CONSENT, act: scrolledDown },
   { name: 'filters-desktop', title: 'Filter panel open, desktop', device: DESKTOP, path: './', cookies: CONSENT, act: openFilters },
   { name: 'filters-phone', title: 'Filter panel open, phone', device: PHONE, path: './', cookies: CONSENT, act: openFilters },
   { name: 'search-desktop', title: 'Search "hawk", desktop', device: DESKTOP, path: './', cookies: CONSENT, act: search('hawk') },

@@ -6885,7 +6885,8 @@ and writes `visual-diff/index.html` (base, head and the changed pixels side by s
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
-Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
+Each shot but one is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
+The one is the list scrolled 600px down on the desktop, where the head of the page is its thin form (see [header-hop.spec.ts](header-hop.spec.ts)): the window as it stands there.
 A summary that says that none of the views changed means that those screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.
