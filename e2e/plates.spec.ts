@@ -51,11 +51,11 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for the Willow Tit and is held back (scripts/plates/decisions.json): the page of
-// its scan says that the plate shows another bird than the card's. It keeps its silhouette.
-// (The Emu's plate was this example until its record had the note that lets a credit name the other bird;
-// it is held back for another thing, its ground, and would do here as well.)
-const WILLOW_TIT = { id: 445, scientific: 'Poecile montanus', names: { en: 'Willow Tit', de: 'Weidenmeise' } }
+// A plate was found for the Emu and is held back (scripts/plates/decisions.json): the page of its scan says
+// that the plate shows another bird than the card's, and its record stands on a ground that counts one of
+// the two makers its print letters. It keeps its silhouette.
+// (The Willow Tit's plate was this example while it was held back; it is in the pack since 16 December 2026.)
+const HELD_BACK = { id: 286, scientific: 'Dromaius novaehollandiae', names: { en: 'Emu', de: 'Emu' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -707,12 +707,12 @@ for (const language of ['en', 'de'] as const) {
       await expect(dialog).toHaveCount(0)
 
       // A bird whose plate is held back: as a bird without one. Nothing of the plate is asked for.
-      const tit = await find(page, WILLOW_TIT.scientific)
-      await expect(tit.locator('.title')).toHaveText(WILLOW_TIT.names[language])
-      await expect(art(tit)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${WILLOW_TIT.id}\\.webp`))
-      await expect(tit.locator('.beak')).toHaveCount(0)
-      await tit.click()
-      await expect(dialog.locator('app-bird-card .title')).toHaveText(WILLOW_TIT.names[language])
+      const heldBack = await find(page, HELD_BACK.scientific)
+      await expect(heldBack.locator('.title')).toHaveText(HELD_BACK.names[language])
+      await expect(art(heldBack)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${HELD_BACK.id}\\.webp`))
+      await expect(heldBack.locator('.beak')).toHaveCount(0)
+      await heldBack.click()
+      await expect(dialog.locator('app-bird-card .title')).toHaveText(HELD_BACK.names[language])
       await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
@@ -734,7 +734,7 @@ for (const language of ['en', 'de'] as const) {
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none')
         .not.toContain(String(BOOBY.id))
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird whose plate is held back')
-        .not.toContain(String(WILLOW_TIT.id))
+        .not.toContain(String(HELD_BACK.id))
       expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
     })
@@ -2132,7 +2132,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
   await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
-  const held = page.locator('.bird', { hasText: new RegExp(`^${WILLOW_TIT.names.en}$`) })
+  const held = page.locator('.bird', { hasText: new RegExp(`^${HELD_BACK.names.en}$`) })
   await expect(dialog.locator('li').filter({ has: held })).toHaveCount(0)
 
   // Every row: the bird, who made the plate and when, the source by name with a link to the scan's

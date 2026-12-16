@@ -612,7 +612,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 }
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
-const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
+const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // And those whose pictures were cut on 9 Dec 2026, the day their plates came into the pack.
 const CUT_ON_9_DECEMBER = ['323', '381', '405', '410', '419', '447', '452', '459', '515', '616', '630', '633', '638', '658', '689', '702']
 // And the files whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays in the folder's README: they are held with the
@@ -705,6 +705,10 @@ const CUT_BY_14_DECEMBER_CARDS_404 = ['404']
 // And the files whose pictures were cut by 14 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_14_DECEMBER_CARDS_2005 = ['2005']
+// And the file whose picture was cut on 15 Dec 2026: it is held with the files found by the bird's name, its file page is of
+// 10 Dec 2026 and its rendition of 15 Dec 2026, and the rows the fetch table has of it are held one by one in the test of the typed
+// numbers. Its record took the place of a record of another file, whose picture was cut on 7 Dec 2026 and which left the pack.
+const CUT_ON_15_DECEMBER_CARDS_445 = ['445']
 // The files told under "The plates that were edited on 11 and 12 December 2026" in the folder's README:
 // their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 5 and 11 December.
 const EDITED_ON_11_AND_12_DECEMBER = ['296', '436', '631', '668', '680', '684', '687', '695']
@@ -6036,17 +6040,18 @@ test('a record can say that the scan ends before the figure does, by a measure, 
             ['a second figure that the quoted words do not name', second({ field: 'description', words: 'Two herons on one sheet' }), /"read\.also": the words quoted do not name Ixobrychus exilis/],
         ])
     })
-    // The Willow Tit's record (card 445) is of that second kind: its sheet prints one title over both figures and no
-    // word at either, and its page says which figure is which. Held back or in the pack, its record names the other
-    // bird under "also" and quotes the page's field for it.
+    // The Willow Tit's record (card 445) is of a sheet of five numbered figures (since 16 December 2026: the record the card
+    // had before, of a sheet with one title over two kinds of tit, left the pack then). The sheet's legend names the card's
+    // figure, and its page gives the legend's lines for the others. Held back or in the pack, its record names the birds
+    // of the other figures under "also" and quotes the page's fields for them.
     const tit = everything['445']
     if (tit !== undefined) {
-        assert.deepEqual(tit.also, ['Periparus ater'])
-        assert.ok(tit.read.also.some(entry => entry.field !== undefined && /On top: Coal tit .*below: Willow/.test(entry.words)), '445: the page\'s words on which figure is which')
-        // In the pack its scan ends before the lower figure does, and the record and the credit say so.
+        assert.deepEqual(tit.also, ['Parus salicarius', 'Parus borealis', 'Parus dresseri', 'Poecile palustris'])
+        assert.ok(tit.read.also.some(entry => entry.field !== undefined && /^1 Parus salicarius Chr\. L\. Brehm\. .*Meise\.$/.test(entry.words)), '445: the page\'s words on which figure is which')
+        // In the pack its picture is one of the sheet's figures alone, and the record and the credit say which.
         if (!('445' in held)) {
-            assert.ok(noteOf(tit, 'scan-cuts-figure'), '445: the scan cuts the card\'s figure, and the record has no note "scan-cuts-figure"')
-            assert.ok(manifest['445'].notes.some(note => note.kind === 'scan-cuts-figure' && note.part), '445: the credit does not say that the scan ends before the bird does')
+            assert.ok(noteOf(tit, 'one-figure-of-several'), '445: the picture is one figure of its sheet, and the record has no note "one-figure-of-several"')
+            assert.ok(manifest['445'].notes.some(note => note.kind === 'one-figure-of-several' && note.figure), '445: the credit does not say which figure of its sheet the picture is')
         }
     }
 })
@@ -8012,12 +8017,19 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_BY_14_DECEMBER_CARDS_699, forBirdsWithoutAPlate), [], 'a plate cut by 14 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_14_DECEMBER_CARDS_404, forBirdsWithoutAPlate), [], 'a plate cut by 14 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_14_DECEMBER_CARDS_2005, forBirdsWithoutAPlate), [], 'a plate cut by 14 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CUT_ON_15_DECEMBER_CARDS_445, forBirdsWithoutAPlate), [], 'a plate cut on 15 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(EDITED_ON_11_AND_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plates that were edited on 11 and 12 December 2026" that is no file found by the bird\'s name')
     assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026: card 321" that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421_469, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER, ...CUT_BY_12_DECEMBER_CARDS_208, ...CUT_BY_12_DECEMBER_CARDS_210, ...CUT_ON_12_DECEMBER_CARDS_222, ...CUT_ON_12_DECEMBER_CARDS_299_523, ...CUT_ON_12_DECEMBER_CARDS_406_674, ...CUT_BY_12_DECEMBER_CARDS_61, ...CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, ...CUT_BY_13_DECEMBER_CARDS_301_307_537, ...CUT_BY_14_DECEMBER_CARDS_699, ...CUT_BY_14_DECEMBER_CARDS_404, ...CUT_BY_14_DECEMBER_CARDS_2005])
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421_469, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER, ...CUT_BY_12_DECEMBER_CARDS_208, ...CUT_BY_12_DECEMBER_CARDS_210, ...CUT_ON_12_DECEMBER_CARDS_222, ...CUT_ON_12_DECEMBER_CARDS_299_523, ...CUT_ON_12_DECEMBER_CARDS_406_674, ...CUT_BY_12_DECEMBER_CARDS_61, ...CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007, ...CUT_BY_13_DECEMBER_CARDS_301_307_537, ...CUT_BY_14_DECEMBER_CARDS_699, ...CUT_BY_14_DECEMBER_CARDS_404, ...CUT_BY_14_DECEMBER_CARDS_2005, ...CUT_ON_15_DECEMBER_CARDS_445])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_404.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id))))))))))))))))))))))
+    const fetchedLater = commonsFiles.filter(row => !CUT_ON_15_DECEMBER_CARDS_445.includes(row.card_id) && !CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_404.includes(row.card_id) && (!CUT_BY_14_DECEMBER_CARDS_699.includes(row.card_id) && !CUT_BY_13_DECEMBER_CARDS_301_307_537.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_61.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_406_674.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_299_523.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_222.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_210.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_208.includes(row.card_id) && (!CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421_469.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id))))))))))))))))))))))
+    // The files of the plate whose picture was cut on 15 Dec 2026 are held here, each row with its day, and are left out of the
+    // rows above: its file page is of 10 Dec 2026 and its rendition of 15 Dec 2026.
+    const fetchedForCards445 = commonsFiles.filter(row => CUT_ON_15_DECEMBER_CARDS_445.includes(row.card_id))
+    assert.deepEqual(fetchedForCards445.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-10: Willow Tit, page', '2026-12-15: Willow Tit, rendition'],
+        'the files of the plate whose picture was cut on 15 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut by 14 Dec 2026 are held here, each row with its day, and are left out of the
     // rows above: their file pages are of 11 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards2005 = commonsFiles.filter(row => CUT_BY_14_DECEMBER_CARDS_2005.includes(row.card_id))
@@ -8285,7 +8297,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 13 December[^()]*'
             + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 14 December[^()]*'
             + '; (\\w+) file pages? on 9 December and (\\w+) renditions? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 14 December[^()]*'
-            + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 14 December[^()]*\\),'),
+            + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut by 14 December[^()]*'
+            + '; (\\w+) file pages? on 10 December and (\\w+) renditions? on 15 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 15 December[^()]*\\),'),
             [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
                 fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length,
                 filesOfEditedOn11And12December.length, EDITED_ON_11_AND_12_DECEMBER.length,
@@ -8336,7 +8349,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
                 fetchedForCards699.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_14_DECEMBER_CARDS_699.length,
                 fetchedForCards404.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
                 fetchedForCards404.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_BY_14_DECEMBER_CARDS_404.length,
-                fetchedForCards2005.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_14_DECEMBER_CARDS_2005.length]],
+                fetchedForCards2005.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_BY_14_DECEMBER_CARDS_2005.length,
+                fetchedForCards445.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-10T')).length,
+                fetchedForCards445.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-15T')).length, CUT_ON_15_DECEMBER_CARDS_445.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
             + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, and those of the (\\d+) files that came on 9 December on that day, '
@@ -8369,8 +8384,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? by 13 December'
             + ', and those of the (\\w+) files? that follows? by 14 December'
             + ', and those of the (\\w+) files? that follows? by 14 December'
-            + ', and those of the (\\w+) files? that follows? by 14 December\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699.length, CUT_BY_14_DECEMBER_CARDS_404.length, CUT_BY_14_DECEMBER_CARDS_2005.length]],
+            + ', and those of the (\\w+) files? that follows? by 14 December'
+            + ', and those of the (\\w+) files? that follows? on 15 December\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421_469.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length, CUT_BY_12_DECEMBER_CARDS_208.length, CUT_BY_12_DECEMBER_CARDS_210.length, CUT_ON_12_DECEMBER_CARDS_222.length, CUT_ON_12_DECEMBER_CARDS_299_523.length, CUT_ON_12_DECEMBER_CARDS_406_674.length, CUT_BY_12_DECEMBER_CARDS_61.length, CUT_ON_12_DECEMBER_CARDS_372_433_628_637_640_643_661_676_686_705_2001_2007.length, CUT_BY_13_DECEMBER_CARDS_301_307_537.length, CUT_BY_14_DECEMBER_CARDS_699.length, CUT_BY_14_DECEMBER_CARDS_404.length, CUT_BY_14_DECEMBER_CARDS_2005.length, CUT_ON_15_DECEMBER_CARDS_445.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.
@@ -8426,7 +8442,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
     assert.deepEqual([...fetchedOn5, ...fetchedForThe9th].map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition',
+        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition',
             '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
