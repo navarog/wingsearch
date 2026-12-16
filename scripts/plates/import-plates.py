@@ -105,7 +105,13 @@ a print from a book that letters a name which only a second book ties (answered 
 December 2026): that book lists the plate by its own work under a heading with the lettered
 name, beside a name whose species word is the card's, and the card's name as it is written
 today stands in neither book ("name-tie-other-book": the lettered name, as two readers read
-it alike; that other name; and the words of the one other book that hold the three). The
+it alike; that other name; and the words of the one other book that hold the three). And one
+kind is for a year of which the plate's page does not say what it is the year of (answered on 15
+December 2026): the date in the credit is the one in the date field of the plate's own page, that
+page names the work and a volume of it and does not say whether the year is the plate's own or its
+volume's, and the print letters no year ("year-plate-or-volume": the page's word for the volume,
+the words of the date field and the words that name the volume; allowed only where the record's
+ground does not rest on the year). The
 words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
@@ -1583,10 +1589,24 @@ NAME_WORD_UNSURE = 'name-word-unsure'
 # stands in the quoted words, the tie is plain and another kind says it. That the listed plate is this plate, and
 # that the older name is the card's bird, stay judgements of the words quoted, written down in the note.
 NAME_TIE_OTHER_BOOK = 'name-tie-other-book'
+# A year of which the page does not say whether it is the plate's or its volume's (answered on 15 December 2026). The
+# date in the credit is the one in the date field of the plate's own page. That page names the work and a volume of
+# it, and no word of it says whether the year is the year in which this plate was printed or the year of the volume
+# the plate is in; the print letters no year. It is not YEAR_OF_THE_WORK, which says WHICH of three the date is the
+# date of, and not TWO_YEARS_ON_PAGE, whose page gives a second year. The note holds the page's word for the volume
+# ("volume") and quotes the page: the words of its date field, which hold the record's date, and words of another
+# field that hold the volume's word and no year of the date (words that give the volume its year say of what the
+# year is the year, and YEAR_OF_THE_WORK is the kind for them). That the print letters no year rests on the readings
+# the record holds of its lettering (what it quotes as read on the plate, and the readings of its other notes): none
+# of them holds a year. Like TWO_YEARS_ON_PAGE it is allowed only where the record's ground does not rest on the
+# year: a year of which nothing says that it is the plate's carries no ground.
+YEAR_PLATE_OR_VOLUME = 'year-plate-or-volume'
+# A year as a print letters one: four figures that begin with 1, as a whole number.
+LETTERED_YEAR = re.compile(r'(?<!\d)1\d{3}(?!\d)')
 # The text of the scan of a book at the Internet Archive, by its address: under a machine of the Archive or under
 # archive.org/stream, as the fetch table has such a row.
 BOOK_TEXT = re.compile(r'https://(?:[\w.-]+\.)?archive\.org/(?:\d+/items|stream)/([\w.-]+)/[\w.-]+_djvu\.txt')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2723,6 +2743,74 @@ def lettered_not_named_problems(record, note, kinds):
     return found
 
 
+def readings_of_the_print(record):
+    """Every reading of the print's lettering that a record holds: the words it quotes as read on the plate ("on":
+    "plate", under "read") and the readings of its notes, piece by piece."""
+    def pieces(value):
+        return [piece for part in value for piece in pieces(part)] if isinstance(value, list) else [value] if text(value) else []
+    read = [text(entry.get('words')) for entries in (record.get('read') or {}).values() if isinstance(entries, list)
+            for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))]
+    return read + [piece for note in notes_of(record) for piece in pieces(note.get('readings'))]
+
+
+def year_plate_or_volume_problems(record, note, kinds):
+    """A note on a year of which the page does not say whether it is the plate's or its volume's (YEAR_PLATE_OR_VOLUME,
+    answered on 15 December 2026). The note has the page's word for the volume ("volume") and words of the plate's own
+    page ("quotes", each with its field): of its date field, which hold every year of the record's date, and of
+    another field, which hold the volume's word. So the credit says that the date is the one its page gives, that the
+    page does not say whether it is the plate's own year or its volume's, and that the print letters none. It is
+    refused on a ground that rests on the year, where a reading of the print that the record holds has a year, and
+    where the words that name the volume give it the year: those say of what the year is the year."""
+    kind, found = note['kind'], []
+    volume, years = text(note.get('volume')), years_of(record.get('date'))
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    dated = [quote for quote in quotes if in_the_date_field(quote)]
+    elsewhere = [quote for quote in quotes if not in_the_date_field(quote)]
+    named = [quote for quote in elsewhere if volume and plain(volume) in plain(quote['words'])]
+    other = [other for other in (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE) if other in kinds]
+    if other or text(record.get('date')) == YEAR_NOT_KNOWN:
+        found.append(f'"notes" ({kind}): the record also says of its year what the note "{other[0] if other else YEAR_NOT_KNOWN_NOTE}" says, and this '
+                     f'note says that the page gives one year and does not say whether it is the plate\'s or its volume\'s: one or the other')
+    elif not volume:
+        found.append(f'"notes" ({kind}): "volume", the page\'s own word for the volume the plate is in')
+    elif LETTERED_YEAR.search(volume):
+        found.append(f'"notes" ({kind}): "volume" is {note["volume"]!r}, which holds a year: it is the page\'s word for the volume, and a '
+                     f'volume that the page names with its year is what the note "{YEAR_OF_THE_WORK}" is for')
+    elif unquoted:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"): the note says what '
+                     f'that page gives and what it does not say')
+    elif not years or not any(all(year in quote['words'] for year in years) for quote in dated):
+        found.append(f'"notes" ({kind}): no words quoted from the date field of the plate\'s own page hold {text(record.get("date")) or "a year"}, '
+                     f'the date the record gives: the credit shows the year of that field')
+    elif not named:
+        found.append(f'"notes" ({kind}): no words quoted from another field of the plate\'s own page than its date field hold {volume!r}, the '
+                     f'page\'s word for the volume: the note quotes the words in which the page names the work and its volume')
+    elif any(year in quote['words'] for quote in named for year in years):
+        said = next(quote['words'] for quote in named if any(year in quote['words'] for year in years))
+        found.append(f'"notes" ({kind}): the words that name the volume hold the year the credit shows ({said!r}): the page says of what '
+                     f'the year is the year, and the note for that is "{YEAR_OF_THE_WORK}"')
+    readings = readings_of_the_print(record)
+    lettered_years = [reading for reading in readings if LETTERED_YEAR.search(reading)]
+    if lettered_years:
+        found.append(f'"notes" ({kind}): a reading of the print that the record holds has a year ({lettered_years[0]!r}): the note is for a '
+                     f'print that letters no year, and a year read on the plate is quoted under "read.date"')
+    elif not readings:
+        found.append(f'"notes" ({kind}): the record holds no reading of the print\'s lettering (nothing quoted as read on the plate, no '
+                     f'reading in a note): that the print letters no year rests on what was read of its lettering')
+    if rests_on_the_year(record):
+        found.append(f'"ground": the ground {record.get("ground")} rests on the year of the plate, and the note says that the page does not '
+                     f'say whether its year is the plate\'s or its volume\'s: such a plate stands on a ground that does not rest on the '
+                     f'year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
+    if set(note) - {'kind', 'volume', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "volume" and "quotes", and nothing else: no sentence on when the plate was printed is '
+                     f'typed into a note')
+    return found
+
+
 def species_of(record):
     """The name of the species of a card that is a race: the first two words of its scientific name, which has three.
     None for a card whose scientific name has another number of words."""
@@ -3043,6 +3131,9 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == YEAR_PLATE_OR_VOLUME:
+            # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
+            found += year_plate_or_volume_problems(record, note, kinds)
         elif kind == NAME_TIE_OTHER_BOOK:
             # The name the print letters, a name of the second book whose species word is the card's, and that book's words that hold both.
             found += other_book_problems(record, note, kinds)
@@ -3113,7 +3204,8 @@ def notes_credit(record):
     of names ties gives the list's spelling beside the lettered name, where the two differ by that letter. An age that
     rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
     word that was read, and nothing of the other. A name that a second book ties gives the lettered name and the
-    name of that book whose species word is the card's."""
+    name of that book whose species word is the card's. A year of which the page does not say whether it is the
+    plate's or its volume's has nothing to give: its sentence has no place."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',

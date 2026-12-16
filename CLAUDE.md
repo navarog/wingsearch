@@ -2289,6 +2289,23 @@ beside the kind for a tie through a list,
 beside the kind for a tie through the plate's own book and beside the name the plate prints,
 with a sentence typed into it,
 and twice in a record.
+It runs the import on the kind for a year of which the page does not say whether it is the plate's or its volume's,
+on the made-up leaf of a book:
+which passes with the kind alone in its credit,
+also where the page gives the year a second time beside the work's title,
+and is refused with a reading of the print that holds a year,
+in what the record quotes as read on the plate or in a reading of another note,
+on a record that holds no reading of the print,
+with a sentence typed into it that says that the plate was printed in that year,
+without the words of the date field or with words of it that hold another year,
+without words that name the volume or with the volume named in the date field alone,
+with words that name the volume with the year,
+with a volume's word that holds a year or with none,
+with nothing quoted,
+with words of another page,
+beside each of the three other notes on a year,
+twice in a record,
+and on the made-up plate that stands on its year.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17526,6 +17543,34 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_OTHER_BOOK` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
+  **More kinds of note were answered on 15 December 2026**, each for something a visitor has to be told of a plate that no kind could say.
+  `year-plate-or-volume`:
+  the date in the credit is the one in the date field of the plate's own page,
+  that page names the work and a volume of it and does not say whether the year is the plate's own or its volume's,
+  and the print letters no year;
+  the note has the page's word for the volume (`volume`) and quotes the page:
+  the words of its date field,
+  which hold the record's date,
+  and words of another field,
+  which hold the volume's word;
+  the credit's sentence says that the date is the one its page gives,
+  that the page does not say whether it is the year of the plate itself or of the volume the plate is in,
+  and that the print letters no year.
+  It is not `year-of-the-work`, which says which of three the date is the date of: words that name the volume with the year are refused here.
+  That the print letters no year rests on the readings the record holds of its lettering,
+  what it quotes as read on the plate and the readings of its other notes:
+  the import refuses the note where one of them holds a year and where the record holds none.
+  **The import takes the note only on a ground that does not rest on the year,
+  or on a licence alone**,
+  and refuses it without the page's word for the volume,
+  with a volume's word that holds a year,
+  without the words of the date field,
+  with words of another page,
+  beside `year-not-known`,
+  `year-of-the-work` or `two-years-on-page`,
+  and with anything else in it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_PLATE_OR_VOLUME` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

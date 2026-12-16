@@ -214,7 +214,8 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book',
+    'year-plate-or-volume']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4060,6 +4061,10 @@ const MADE_UP_NOTES = {
     'name-tie-other-book': { kind: 'name-tie-other-book', name: 'Ardea minor', readings: ['ARDEA MINOR.', 'ARDEA MINOR.'], older: 'Ardea lentiginosus',
         quotes: [{ in: MADE_UP_OTHER_BOOK, words: 'ARDEA MINOR, Wils.' }, { in: MADE_UP_OTHER_BOOK, words: 'Ardea lentiginosus, Mont. Orn. Dict., Suppl.' },
             { in: MADE_UP_OTHER_BOOK, words: 'Ardea minor, Wils., Made-Up History of Shore Birds, vol. ii. pl. 12.' }] },
+    // A year of which the page does not say whether it is the plate's or its volume's: the page's word for the volume,
+    // the words of the page's date field, and the words of another field that name the work and its volume.
+    'year-plate-or-volume': { kind: 'year-plate-or-volume', volume: 'v. 2',
+        quotes: [{ field: 'date', words: '1862' }, { field: 'volume', words: 'A made-up history of shore birds. v. 2' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4106,6 +4111,8 @@ const MADE_UP_NOTE_RECORD = {
     },
     // The record quotes the name the print letters, as read on the plate.
     'name-tie-other-book': plate => { plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }] },
+    // The record is as it is: it quotes the print's lettering, which has no year, and stands on the ground of the artist.
+    'year-plate-or-volume': () => {},
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4157,6 +4164,7 @@ const NOTE_SENTENCES = {
     'age-from-plumage': ['NOTE_AGE_FROM_PLUMAGE', 'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.'],
     'name-word-unsure': ['NOTE_NAME_WORD_UNSURE', 'The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'],
     'name-tie-other-book': ['NOTE_NAME_TIE_OTHER_BOOK', 'The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.'],
+    'year-plate-or-volume': ['NOTE_YEAR_PLATE_OR_VOLUME', 'The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4955,6 +4963,84 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
                 /"notes" \(name-tie-page-name\): the note is for a file of Wikimedia Commons, whose own page names its bird; a plate from a book is tied by its book \("name-tie-book", "name-tie-unlettered"\) or by a list of names \("name-tie-list"\)/],
         ])
     })
+})
+
+// A year of which the page does not say whether it is the plate's or its volume's (answered on 15 December 2026). The
+// date in the credit is the one in the date field of the plate's own page; that page names the work and a volume of
+// it, and no word of it says whether the year is the plate's own or its volume's; the print letters no year. The note
+// has the page's word for the volume and quotes the page: its date field, with the record's date, and another field,
+// with the volume's word. The credit is given the kind alone, and its sentence says those three things. It is not the
+// kind for a date that is the volume's, the edition's or the whole work's, which says which of the three: words that
+// name the volume with the year say of what the year is the year, and are refused here. It is allowed only on a
+// ground that does not rest on the year, and only where no reading of the print that the record holds has a year.
+// Built on the two made-up records, the one on the ground of the artist and the one on a year.
+test('a note says that the page gives a year and does not say whether it is the plate\'s or its volume\'s, and that the print letters none', needsPython, async () => {
+    const KIND = 'year-plate-or-volume'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the kind and nothing else of the note.
+        const run = await tried(withNote(KIND))
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), run.written.credits[MADE_UP_ID].notes[0])
+        // The page may give the year a second time beside the work's title: that says nothing of the volume.
+        const beside = await tried(withNote(KIND, note => { note.quotes.push({ field: 'title', words: 'A made-up history of shore birds (1862)' }) }))
+        assert.equal(beside.code, 0, beside.stderr)
+        // A plate under a licence alone rests on no year: the note stands on it too.
+        const licensed = await tried(withNote(KIND, (note, plate) => { delete plate.ground; delete plate.evidence }))
+        assert.doesNotMatch(licensed.stderr, /year-plate-or-volume|rests on the year/, 'a record without a ground is refused for this note')
+        // And the rule can fail.
+        await refused([
+            // A reading of the print that holds a year: the print letters one.
+            ['a reading of the print that holds a year', withNote(KIND, (note, plate) => { plate.read.name = [{ on: 'plate', words: 'Botaurus lentiginosus. 1861.' }] }),
+                say('a reading of the print that the record holds has a year \\(\'Botaurus lentiginosus\\. 1861\\.\'\\): the note is for a print that letters no year, and a year read on the plate is quoted under "read\\.date"')],
+            ['a reading in another note of the record that holds a year', plate => { withNote(KIND)(plate); plate.notes.push({ ...structuredClone(MADE_UP_NOTES['sex-not-told']), readings: ['Male 1. Female 2. 1861', 'Male 1. Female 2.'] }) },
+                say('a reading of the print that the record holds has a year \\(\'Male 1\\. Female 2\\. 1861\'\\)')],
+            ['a record that holds no reading of the print', withNote(KIND, (note, plate) => { plate.read.artist = [{ field: 'creator', words: 'Example, Ann, 1815-1890' }]; plate.evidence.names = 'one'; delete plate.read.name }),
+                say('the record holds no reading of the print\'s lettering \\(nothing quoted as read on the plate, no reading in a note\\): that the print letters no year rests on what was read of its lettering')],
+            // A sentence that says that the plate was printed in that year.
+            ['a sentence typed into the note that says that the plate was printed in that year', withNote(KIND, note => { note.sentence = 'The plate was printed in 1862.' }),
+                say('the kind, "volume" and "quotes", and nothing else: no sentence on when the plate was printed is typed into a note')],
+            // The page's words: the date field, and the words that name the volume, which do not give it the year.
+            ['no words of the date field', withNote(KIND, note => { note.quotes.shift() }),
+                say('no words quoted from the date field of the plate\'s own page hold 1862, the date the record gives: the credit shows the year of that field')],
+            ['words of the date field that hold another year', withNote(KIND, note => { note.quotes[0].words = '1859' }),
+                say('no words quoted from the date field of the plate\'s own page hold 1862')],
+            ['no words that name the volume', withNote(KIND, note => { note.quotes.pop() }),
+                say('no words quoted from another field of the plate\'s own page than its date field hold \'v\\. 2\', the page\'s word for the volume: the note quotes the words in which the page names the work and its volume')],
+            ['the volume named in the date field alone', withNote(KIND, note => { note.quotes = [{ field: 'date', words: '1862, v. 2' }] }),
+                say('no words quoted from another field of the plate\'s own page than its date field hold \'v\\. 2\'')],
+            ['words that name the volume with the year', withNote(KIND, note => { note.quotes[1].words = 'A made-up history of shore birds. v. 2 (1862)' }),
+                say('the words that name the volume hold the year the credit shows \\(\'A made-up history of shore birds\\. v\\. 2 \\(1862\\)\'\\): the page says of what the year is the year, and the note for that is "year-of-the-work"')],
+            ['a volume\'s word that holds a year', withNote(KIND, note => { note.volume = 'v. 2, 1862' }),
+                say('"volume" is \'v\\. 2, 1862\', which holds a year: it is the page\'s word for the volume, and a volume that the page names with its year is what the note "year-of-the-work" is for')],
+            ['no word for the volume', withNote(KIND, note => delete note.volume), say('"volume", the page\'s own word for the volume the plate is in')],
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            ['words of another page', withNote(KIND, note => { note.quotes[1] = { in: MADE_UP_BOOK_TEXT, words: 'A made-up history of shore birds. v. 2' } }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\): the note says what that page gives and what it does not say')],
+            // One note says what is known of the year.
+            ['beside the note that no year is known', plate => { withNote('year-not-known')(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) },
+                say('the record also says of its year what the note "year-not-known" says, and this note says that the page gives one year and does not say whether it is the plate\'s or its volume\'s: one or the other')],
+            ['beside the note that the date is the volume\'s', plate => { withNote('year-of-the-work')(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) },
+                say('the record also says of its year what the note "year-of-the-work" says')],
+            ['beside the note that the page gives two years', plate => { withNote('two-years-on-page')(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) },
+                say('the record also says of its year what the note "two-years-on-page" says')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
+        ])
+    })
+    // A ground that rests on the year of the plate: the made-up plate that stands on the year and the place of its book.
+    await onTheMadeUpPlate(async ({ refused }) => {
+        await refused([
+            ['the note on a ground that rests on the year', plate => { plate.notes = [{ kind: KIND, volume: 'v. 2', quotes: [{ field: 'date', words: '1918' }, { field: 'volume', words: 'A made-up book of marsh birds. v. 2' }] }] },
+                /"ground": the ground us-before-1929 rests on the year of the plate, and the note says that the page does not say whether its year is the plate's or its volume's: such a plate stands on a ground that does not rest on the year \(artist, cc0\) or on a licence alone/],
+        ])
+    }, MADE_UP_FACTS_RECORD)
+    // The sentence says three things and does not say that the plate was printed in that year.
+    const sentence = NOTE_SENTENCES[KIND][1]
+    assert.match(sentence, /^The date in the credit is the one its page gives; /)
+    assert.match(sentence, /does not say whether it is the year of the plate itself or of the volume the plate is in/)
+    assert.match(sentence, /and the print letters no year\.$/)
+    assert.doesNotMatch(sentence, /was printed in|was published in|\{/)
 })
 
 // A name that a second book ties (answered on 14 December 2026), for a plate from a book. The print letters a name

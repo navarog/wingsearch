@@ -2793,6 +2793,17 @@ stands neither in the plate's own book nor in the book that ties it: one other b
 by its own work under a heading with the lettered name, beside a name whose species word is the
 card's (`name-tie-other-book`). "How a name is tied", below, has it.
 
+**More kinds** were answered on 15 December 2026, each for something a visitor has to be told that
+no kind could say. Each has its form and one sentence, like the others, and no plate came in with
+a kind itself.
+
+*A year of which the page does not say what it is the year of.* A credit whose date is the one in
+the date field of the plate's own page, where that page names the work and a volume of it and does
+not say whether the year is the plate's own or its volume's, and the print letters no year
+(`year-plate-or-volume`; `year-of-the-work` says which of three the date is the date of, and
+`two-years-on-page` is for a page that gives a second year): only on a ground that does not rest
+on the year, or on a licence alone.
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2829,6 +2840,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
+| `year-plate-or-volume` | the date in its credit is the one in the date field of its own page, which names the work and a volume of it and does not say whether the year is the plate's own or its volume's; the print letters no year | the page's word for the volume (`volume`), and the words of the page's date field and of the field that names the volume, quoted; the readings of the print that the record holds, none of which has a year | "The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3211,6 +3223,40 @@ it. The import refuses the note on any other ground, where the other year is the
 shows, where no quoted words of another field hold it, without the words of the date field, beside
 `year-not-known` and with anything else in it. No plate came in with the kind itself, and the rule
 is shown on the two made-up records.
+
+**`year-plate-or-volume`: the page gives a year and does not say whether it is the plate's or its
+volume's.** Answered on 15 December 2026. The date in the credit is the one in the date field of
+the plate's own page. The page names the work and a volume of it, no word of it says whether that
+year is the year in which this plate was printed or the year of the volume the plate is in, and
+the print letters no year:
+
+```json
+"date": "1897",
+"notes": [{ "kind": "year-plate-or-volume", "volume": "v.2",
+            "quotes": [{ "field": "Date", "words": "1897" },
+                       { "field": "Flickr sets", "words": "<the page's words that name the work and its volume, which end with v.2>" }] }]
+```
+
+`volume` is the page's own word for the volume. `quotes` are words of the plate's own page, each
+with its field: words of its date field, which hold every year of the record's `date`, and words
+of another field, which hold the volume's word. The credit is given the kind alone, and its one
+sentence says that the date is the one its page gives, that the page does not say whether it is
+the year of the plate itself or of its volume, and that the print letters no year. It does not
+say that the plate was printed in that year. **It is not `year-of-the-work`**, which says which
+of three the date is the date of: words that name the volume with the year say of what the year
+is the year, and the import refuses them here and names that kind. **That the print letters no
+year rests on the readings the record holds of its lettering**: what it quotes as read on the
+plate (`"on": "plate"`) and the readings of its other notes. The import refuses the note where
+one of them holds a year (four figures that begin with 1) and where the record holds no reading
+of the print at all. **The note is allowed only on a ground that does not rest on the year**
+(`artist`, `cc0`) or on a licence alone, like `two-years-on-page`: a year of which nothing says
+that it is the plate's carries no ground. The import also refuses the note without the page's
+word for the volume, with a volume's word that holds a year, without the words of the date
+field, with words of another page, beside `year-not-known`, `year-of-the-work` or
+`two-years-on-page`, and with anything else in it, a sentence on when the plate was printed
+among it. That the page says nowhere else what the year is the year of is for whoever writes the
+record: the import reads no page. No plate came in with the kind itself, and the rule is shown
+on the two made-up records.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
 

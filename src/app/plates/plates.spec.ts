@@ -30,6 +30,7 @@ import {
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
   NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
+  NOTE_YEAR_PLATE_OR_VOLUME,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1155,6 +1156,32 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a year of which the page does not say what it is the year of (answered on 15 December 2026).
+      describe('a year of which the page does not say whether it is the plate\'s or its volume\'s', () => {
+        const year: PlateNote = { kind: 'year-plate-or-volume' }
+        const told = 'The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself '
+          + 'or of the volume the plate is in, and the print letters no year.'
+
+        it('says whose date it is, what the page does not say and that the print letters no year', () => {
+          expect(groundFacts(noted(year), english)).toEqual([told])
+          expect(NOTE_YEAR_PLATE_OR_VOLUME.match(/\{\w+\}/g)).toBeNull()
+          // It does not say that the plate was printed in that year, and names no volume.
+          expect(told).not.toMatch(/was printed in|printed in \d|published in|\d{4}/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Das Jahr ist das der Seite; ob es das Jahr der Tafel oder ihres Bandes ist, sagt die Seite nicht.'
+          expect(groundFacts(noted(year), words => words === NOTE_YEAR_PLATE_OR_VOLUME ? german : words)).toEqual([german])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const tied: PlateNote = { kind: 'name-tie-list', name: 'Parus montanus' }
+          const tiedTold = 'The plate letters this bird Parus montanus, a name that Wikispecies, which volunteers write, '
+            + 'lists for this card\'s bird.'
+          expect(groundFacts(noted(tied, year), english)).toEqual([tiedTold, told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1353,7 +1380,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'year-plate-or-volume']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -131,6 +131,7 @@ export type PlateNote =
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
+  | { kind: 'year-plate-or-volume' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -496,6 +497,15 @@ export const NOTE_NAME_WORD_UNSURE = phrase('The plate letters this bird {word} 
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_OTHER_BOOK = phrase('The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.')
+/**
+ * A year of which the page does not say what it is the year of (answered on 15 December 2026):
+ * the date in the credit is the one in the date field of the plate's page, which names the work
+ * and a volume of it and does not say whether the year is the plate's own or its volume's; the
+ * print letters no year. The sentence says those three things and has no place. It does not say
+ * that the plate was printed in that year.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_PLATE_OR_VOLUME = phrase('The date in the credit is the one its page gives; that page does not say whether it is the year of the plate itself or of the volume the plate is in, and the print letters no year.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -563,6 +573,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-word-unsure': return { text: NOTE_NAME_WORD_UNSURE, place: '{word}', fill: note.word }
     // eslint-disable-next-line max-len
     case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
+    case 'year-plate-or-volume': return { text: NOTE_YEAR_PLATE_OR_VOLUME }
     default: return null
   }
 }
