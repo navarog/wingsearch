@@ -1,0 +1,265 @@
+// The head's thin form, in the search row's two side columns (December 2026; head-form.ts): the
+// site's name before the search field, and the logo's bird with the doors after it. Its colours,
+// type and corners are the band's, which are the tokens of the new look (src/_tokens.scss).
+//
+// Nothing of it is drawn in a window narrower than 1024px. From there each part is a cell of the
+// row's grid (filters-frame.scss has the three columns) and no taller than the field's pill, so the
+// row and the field are the boxes they are without it. Both parts are laid out in both forms of
+// the head and shown only while it is thin: what changes with the form is `visibility`, in one
+// step, and `transform` and `opacity`, which move.
+
+:host {
+    display: none;
+}
+
+.home,
+.twin,
+.doors,
+.door,
+.doors ::ng-deep > * > a {
+    box-sizing: border-box;
+}
+
+@media (min-width: 1024px) {
+    :host {
+        display: flex;
+        grid-row: 1;
+        align-items: center;
+        min-width: 0;
+        height: 54px;
+    }
+
+    :host(.of-name) {
+        grid-column: 1;
+    }
+
+    :host(.of-doors) {
+        grid-column: 3;
+        justify-content: flex-end;
+    }
+}
+
+// ---- The name ----
+
+.home {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ws-on-band);
+    text-decoration: none;
+}
+
+.rest {
+    display: block;
+}
+
+// The band's letters, at the band's size.
+.wordmark {
+    display: block;
+    font: 400 2.8rem/.9 var(--ws-f-head);
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.home:focus-visible,
+.door:focus-visible,
+.doors ::ng-deep > * > a:focus-visible {
+    outline: 3px solid var(--ws-focus);
+    outline-offset: 2px;
+}
+
+// ---- The bird and the doors ----
+
+.twin {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    min-width: 0;
+}
+
+// The band's bird, at the band's size: the same rectangle of the logo's file (band.component.scss).
+// It takes no press: on its way it flies over the search field.
+.logobird {
+    flex: none;
+    width: 58px;
+    line-height: 0;
+    pointer-events: none;
+}
+
+.hop-x,
+.hop-y,
+.bird {
+    display: block;
+}
+
+.bird {
+    width: 100%;
+    aspect-ratio: 226 / 154;
+    background-repeat: no-repeat;
+    background-size: calc(100% * 512 / 226) auto;
+    background-position: 69.93% 35.196%;
+    // It stands on its feet: what squashes it at a landing squashes it towards them.
+    transform-origin: 50% 100%;
+}
+
+// The doors in a small form: one pill, each door as wide as the widest and a finger's height.
+.doors {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(max-content, 1fr);
+    min-width: 0;
+    min-height: 52px;
+    padding: 2px;
+    border: 2px solid var(--ws-band-edge);
+    border-radius: var(--ws-r-pill);
+    // What squeezes the doors as they come squeezes them towards the bird.
+    transform-origin: 0 50%;
+}
+
+.doors ::ng-deep > app-daily-link {
+    display: flex;
+    min-width: 0;
+}
+
+.door,
+.doors ::ng-deep > * > a {
+    display: inline-flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: var(--ws-r-pill);
+    color: var(--ws-on-band);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.door[aria-current],
+.doors ::ng-deep > * > a[aria-current] {
+    background: var(--ws-on-band);
+    color: var(--ws-band-fill);
+}
+
+// ---- The two forms, and the way between them ----
+
+// How long the bird is on its way, which is also how long the doors wait for it.
+.twin {
+    --hop: .46s;
+}
+
+// Tall, nothing of the thin head is shown.
+.home[data-head='tall'],
+.twin[data-head='tall'] {
+    visibility: hidden;
+}
+
+// Tall, and on the way back to tall, the letters and the bird are where the band has them
+// (`--from-x`, `--from-y`: measured at the change of form), and the doors are away.
+.home[data-head='tall'] .wordmark,
+.home[data-head='growing'] .wordmark {
+    transform: translate(var(--from-x, 0), var(--from-y, 0));
+}
+
+.twin[data-head='tall'] .hop-x,
+.twin[data-head='growing'] .hop-x {
+    transform: translateX(var(--from-x, 0));
+}
+
+.twin[data-head='tall'] .hop-y,
+.twin[data-head='growing'] .hop-y {
+    transform: translateY(var(--from-y, 0));
+}
+
+.twin[data-head='tall'] .doors,
+.twin[data-head='growing'] .doors {
+    opacity: 0;
+    transform: scaleX(.6);
+}
+
+// Going thin: the name slides down into the row and settles; the bird hops, sideways at an even
+// pace and up before it comes down, which makes its way an arc, and is squashed for a moment as
+// it lands; the doors come once it has landed, squeezed towards it at first.
+.home[data-head='thinning'] .wordmark {
+    transition: transform .32s cubic-bezier(.3, 1.4, .55, 1);
+}
+
+.twin[data-head='thinning'] .hop-x {
+    transition: transform var(--hop) cubic-bezier(.4, .1, .5, 1);
+}
+
+.twin[data-head='thinning'] .hop-y {
+    transition: transform var(--hop) cubic-bezier(.3, -.8, .75, 1);
+}
+
+.twin[data-head='thinning'] .bird {
+    animation: thin-head-hop var(--hop);
+}
+
+.twin[data-head='thinning'] .doors {
+    transition: opacity .14s ease var(--hop), transform .2s cubic-bezier(.3, 1.7, .6, 1) var(--hop);
+}
+
+// Going tall: the doors go first, the name slides back up, and the bird hops home, up past its
+// perch and down onto it.
+.home[data-head='growing'] .wordmark {
+    transition: transform .28s cubic-bezier(.4, 0, .3, 1);
+}
+
+.twin[data-head='growing'] .hop-x {
+    transition: transform var(--hop) cubic-bezier(.4, .1, .5, 1);
+}
+
+.twin[data-head='growing'] .hop-y {
+    transition: transform var(--hop) cubic-bezier(.25, 0, .5, 1.45);
+}
+
+.twin[data-head='growing'] .bird {
+    animation: thin-head-hop-home var(--hop);
+}
+
+.twin[data-head='growing'] .doors {
+    transition: opacity .1s ease, transform .1s ease;
+}
+
+// The bird on its way: it ducks, stretches as it leaves, leans into its way with one flutter, and
+// is squashed as it lands.
+@keyframes thin-head-hop {
+    0% { transform: scale(1.08, .88); }
+    14% { transform: rotate(-14deg) scale(.94, 1.1); }
+    45% { transform: rotate(-4deg) scale(1.04, .94); }
+    60% { transform: rotate(6deg) scale(.97, 1.05); }
+    84% { transform: rotate(10deg) scale(1, 1); }
+    92% { transform: rotate(0deg) scale(1.16, .8); }
+    100% { transform: rotate(0deg) scale(1, 1); }
+}
+
+@keyframes thin-head-hop-home {
+    0% { transform: scale(1.08, .88); }
+    14% { transform: rotate(14deg) scale(.94, 1.1); }
+    50% { transform: rotate(4deg) scale(1.04, .94); }
+    84% { transform: rotate(-8deg) scale(1, 1); }
+    93% { transform: rotate(0deg) scale(1.14, .82); }
+    100% { transform: rotate(0deg) scale(1, 1); }
+}
+
+// A visitor who asked for less motion is shown the change of form plainly: nothing slides, hops or fades.
+@media (prefers-reduced-motion: reduce) {
+    .home[data-head='thinning'] .wordmark,
+    .home[data-head='growing'] .wordmark,
+    .twin[data-head='thinning'] .hop-x,
+    .twin[data-head='growing'] .hop-x,
+    .twin[data-head='thinning'] .hop-y,
+    .twin[data-head='growing'] .hop-y,
+    .twin[data-head='thinning'] .doors,
+    .twin[data-head='growing'] .doors {
+        transition: none;
+    }
+
+    .twin[data-head='thinning'] .bird,
+    .twin[data-head='growing'] .bird {
+        animation: none;
+    }
+}

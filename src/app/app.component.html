@@ -39,6 +39,16 @@ footer begins at the window's foot or under it (app.component.scss). -->
   <!-- The search form draws the search row, the row under it and the filters, and lays out what is
   handed to it here: the list, beside the filters or under the row. -->
   <app-search #form>
+    <!-- The head's thin form, which the search row holds once the page is scrolled, in a window
+    from 1024px wide (src/app/band/head-form.ts): the site's name before the search field and,
+    after it, the logo's bird and the doors in a small form, each a twin of what the band holds.
+    Birdle's door is handed in here as it is handed to the band. With the door of the rules
+    question page the doors would be three, and one such door may be on the page: the thin head
+    then holds the name alone, and the bird and the doors stay the band's. -->
+    <app-thin-head rowStart part="name"></app-thin-head>
+    @if (!hasRulesPage) {
+      <app-thin-head rowEnd part="doors"><app-daily-link [small]="true"></app-daily-link></app-thin-head>
+    }
     <!-- The list says on its own element whether the filters stand beside it: it then has less of
     the window's width, and its own style sets fewer cards across. -->
     <app-display [class.beside-filters]="form.beside()"></app-display>

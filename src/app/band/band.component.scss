@@ -159,3 +159,68 @@
         padding-bottom: var(--ws-s2);
     }
 }
+
+// ---- The head's two forms (December 2026; head-form.ts) ----
+
+// The two lines the head's form goes by: thin once the page is scrolled past the lower one, tall
+// again once it is back above the upper one. They have no height and nothing is drawn of them.
+.band {
+    position: relative;
+}
+
+.head-line {
+    position: absolute;
+    left: 0;
+    width: 1px;
+    height: 0;
+    pointer-events: none;
+}
+
+.goes-thin {
+    top: 16px;
+}
+
+.goes-tall {
+    top: 8px;
+}
+
+// The band is the head's tall form. While the head is thin, or on its way there or back, the name
+// is the thin head's, which slides from where the band has it: the band's own letters are not
+// shown from the moment the head goes thin to the moment it is tall again. The line under the name
+// fades, and so do the doors where the thin head has doors of its own (`flies`); the bird is the
+// thin head's from the moment it hops to the moment it is back on its perch. Thin, nothing of
+// them is shown. Only `opacity` moves here; what is not shown at all changes in one step.
+.band[data-head='thinning'] .wordmark,
+.band[data-head='thin'] .wordmark,
+.band[data-head='growing'] .wordmark,
+.band.flies[data-head='thinning'] .logobird,
+.band.flies[data-head='thin'] .logobird,
+.band.flies[data-head='growing'] .logobird,
+.band[data-head='thin'] .home,
+.band.flies[data-head='thin'] .doors {
+    visibility: hidden;
+}
+
+.band[data-head='thinning'] .tagline,
+.band[data-head='thin'] .tagline,
+.band.flies[data-head='thinning'] .doors,
+.band.flies[data-head='thin'] .doors {
+    opacity: 0;
+}
+
+.band[data-head='thinning'] .tagline,
+.band[data-head='growing'] .tagline,
+.band.flies[data-head='thinning'] .doors,
+.band.flies[data-head='growing'] .doors {
+    transition: opacity .16s ease;
+}
+
+// A visitor who asked for less motion is shown the change of form plainly: nothing fades.
+@media (prefers-reduced-motion: reduce) {
+    .band[data-head='thinning'] .tagline,
+    .band[data-head='growing'] .tagline,
+    .band.flies[data-head='thinning'] .doors,
+    .band.flies[data-head='growing'] .doors {
+        transition: none;
+    }
+}
