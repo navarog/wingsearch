@@ -1,0 +1,32 @@
+{
+ "bird": "Ixobrychus sinensis",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a wide domed shell on top, two round eyes under its edge, and two big raised claws in front; no walking legs are drawn (could also be: a hermit crab or other clawed shellfish peeping out from under a shell (less likely); crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front, with a domed shell, two eyes and two big claws, which is the animal the word names.",
+   "round": "23107"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, a broad body, folded hind legs at the sides, webbed toes on the ground (could also be: a toad (same shape; frog is likelier))",
+   "verdict": "fits",
+   "note": "The picture shows a sitting frog from the front, with bulging eyes, folded hind legs and webbed toes, which is the animal the word names.",
+   "round": "23107"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimps",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: pointed head with one eye and long feelers swept back, a ringed (segmented) body, small legs underneath, a tail fan at the bottom (could also be: a prawn, or a small crayfish or lobster without its claws (less likely); shrimp is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a curled shrimp from the side, with feelers, a ringed body, small legs and a tail fan, which is the animal the word names.",
+   "round": "23107"
+  }
+ ]
+}

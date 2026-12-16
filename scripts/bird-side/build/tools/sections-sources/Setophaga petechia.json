@@ -1,0 +1,40 @@
+{
+ "bird": "Setophaga petechia",
+ "files": {
+  "sections/wikipedia/American_yellow_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/American_yellow_warbler",
+   "fetched": "2026-12-16T02:08:06Z",
+   "bytes": 252828,
+   "sha256": "85df2a2a4a96f8adf9969893ecf08c0ef7df23f739eaeeb5f04f11bea90269d7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q12267348.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12267348.json",
+   "fetched": "2026-12-05T03:13:41Z",
+   "bytes": 63018,
+   "sha256": "0fec983ba71f8978e25fb9409b9bdce042a462091df8d1140684690b40c5fbf7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q12267348.html": {
+   "url": "https://www.wikidata.org/wiki/Q12267348",
+   "fetched": "2026-12-16T02:08:12Z",
+   "bytes": 252637,
+   "sha256": "8309fd29b5f6791ffe51a76e73c7fc5d4017839da9bc6acc4ab873a1824b89f8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21962227.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21962227.json",
+   "fetched": "2026-12-05T00:47:08Z",
+   "bytes": 144098,
+   "sha256": "80424db44218e8dbd3a0f45084d719ab68d3b753d0e4ddce2c046a4d86524f6a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21962227.html": {
+   "url": "https://www.wikidata.org/wiki/Q21962227",
+   "fetched": "2026-12-06T17:05:33Z",
+   "bytes": 531779,
+   "sha256": "72e4c48165dbbd8a4f687e145906023de84b28007a7f3b813e1af739d95c8f5c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

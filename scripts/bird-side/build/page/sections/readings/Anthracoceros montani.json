@@ -1,0 +1,536 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "No hornbill is more endangered than this one, and it counts among the world’s most endangered animals.",
+   "key_sha256": "2fe4c0fcf4fe97dcb709ef13d3756135a2b070f8bfcd9f6e1e9f5e79eae1df0e",
+   "note": "The ground says it is \"undoubtedly the most […]\". The line leaves out the hedge about unknown numbers, which is allowed.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "pop-2019",
+   "kind": "fig",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Adults thought alive in the wild, as reported in 2019: 27 birds",
+   "key_sha256": "69b4f605acc0e1bdf8c49538be6c720b6a1d1a3a9cb10f955a931906ae6ed2ae",
+   "note": "The ground says \"In 2019, it […].\" The line keeps the figure, the year, 'reported' and 'believed'.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "seen-2014",
+   "kind": "fig",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Most adults seen together in a decade, in 2014: 10 birds",
+   "key_sha256": "c3a2b2d1be34b2382107fca57f749f79e9e5cf9f9873d8e7c9e5bf5e0800d042",
+   "note": "The ground says \"Biggest numbers in […].\" The figure, the span and the name all match.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "doubt",
+   "line": "Nobody knows the exact number. The article calls these counts rough estimates and says the figure of 27 is disputed.",
+   "key_sha256": "631a909e52dd03f37210e0d7286da22769eb4e01268add6d297e1a19ee81e1c5",
+   "note": "The ground says \"these figures are […]\" but does not show which figure 'this figure' means. It could be the 27 of 2019 or the 10 of 2014, so pinning it on 27 may go beyond the grounds.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p2/s3",
+    "wp:Habitat_and_conservation_status/p2/s2",
+    "wp:Habitat_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "It lives in moist tropical forest. The article names primary forest of dipterocarp trees.",
+   "key_sha256": "ae1126b660b2d5a1379f853cc585f3647587915f8d3e1b534f57e97013dfe294",
+   "note": "The grounds say \"tropical moist forests\" and \"It inhabits primary […]\". The line says only that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Habitat_and_conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "It is typically found on mountain slopes, though that may simply be something the loss of forest has forced on it.",
+   "key_sha256": "7cc8538567ab3d0fdb7aad6c8c139b7b7b78d5eaae2e67afb8216bc8f6acbb54",
+   "note": "The ground says \"typically on mountain […])\". The line keeps both 'typically' and 'may'.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "food1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Fruit is its main food.",
+   "key_sha256": "ebc8afde2e2d933da4086c7d579eaceec896c5533171bea5b41362ea56c1847a",
+   "note": "The ground says \"Diet is mainly fruit\". The line's 'main food' keeps the hedge.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "doubt",
+   "line": "The opening of the article also names small lizards among the things it eats.",
+   "key_sha256": "6b3c31eac4b974a9aae9ef2cbae6fc683ebc6af40207cc0123c67f743e6238d2",
+   "note": "The ground says \"Its diet includes […]\", which carries the lizards. The grounds do not show that this sentence stands in the article's opening, so the line's place claim is unverified.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Eggs in a clutch, as reported: 2 eggs",
+   "key_sha256": "23e5aef4218b514dd41fd1bfa9572db39115f870c25025c2a6ac4661219fc4f3",
+   "note": "The ground says \"Reported to lay […].\" The line keeps 'as reported'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "The number of eggs comes from a report. The article says that what is known of this species’ own breeding habits is limited.",
+   "key_sha256": "a4119066f5742322129ba5edefa619fc231ee89eb8b780ba8390ab663394fd8a",
+   "note": "The grounds say \"Reported to lay […]\" and \"Species specific information […].\" The line says only that.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Nests of this bird have been recorded in the months June to September. It needs large trees to nest in.",
+   "key_sha256": "209ae779253d8b57441b37e897828252048d8a052715bf7f5fc1f4e109efdad3",
+   "note": "The grounds say \"Nests have been […]\" and \"It requires large […].\" The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Habitat_and_conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Of all hornbills the article says this: they nest in holes, the female seals herself inside the hole in the tree, and the male gathers the food for her and the chicks.",
+   "key_sha256": "a0599fe7dd20283a01d093fb5239248c002a9c2d2dd04a28a95128923ef46138",
+   "note": "\"All hornbills ... They are cavity […]\" carry the line. It speaks of hornbills in general, as the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Now and then it visits fruiting trees that stand alone, more than 1 km away from the closest forest.",
+   "key_sha256": "feca5e49b631c786bb3caf4aade476099764316daf8ae016f4a16521b69d0a32",
+   "note": "\"occasionally visiting isolated […]\": \"now and then\" keeps the hedge of \"occasionally\", and \"more than 1 km\" is \"over 1 km\".",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "All hornbills keep one mate for life, the article says.",
+   "key_sha256": "c0bddf7e4a1d1cbb4ead0fad02f49f9c7569063b985dd74acb56595f349895c0",
+   "note": "\"All hornbills are […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "nomap",
+   "kind": "none",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Not shown: a land that the map can fill. Read for it: Wikipedia, “Sulu hornbill”, the revision of 16 October 2026: the second sentence of the opening names the Philippines, as the land in which the Sulu archipelago lies, and gives the bird to that one group of islands. The map’s set has the Philippines only as a whole land and none of its islands. Filling the whole land for one group of its islands would show far more than the sentence says, so the land is left plain and no map is drawn.",
+   "key_sha256": "63ae861c40461235a48ec84b7ed3d78bb08619addb8a49a6154118a555a7e354",
+   "note": "Lead s2 \"endemic to the […]\" names the Philippines only as the land where the archipelago lies. The map's set has the Philippines but none of its islands (no Sulu, Tawi-Tawi or Jolo), and no other sentence, list, table or box names a land of the set. Leaving a small part that the map cannot draw unfilled, with the source's words under the map, is what T12 and T13 allow."
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "It lives nowhere but the Sulu archipelago, a group of islands in the Philippines.",
+   "key_sha256": "648048b4d0bff7ba9e7b90dacc8f4d1cdfea5113c6860512687b8066b45deeb9",
+   "note": "\"It is endemic […]\" carries \"lives nowhere but\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "The birds that remain are in Tawi-Tawi. On Jolo it has died out: the last record there is from the 1930s, and hunting is believed to be the cause.",
+   "key_sha256": "d3016a1cd8f223b978a00ad202a9d301a3f4b8edb242349b3c7b003c6f8d673a",
+   "note": "\"remaining populations in […]\" and \"gone extinct on […]\" carry the line, and it keeps the hedge \"believed\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat_and_conservation_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "con1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "The birds left in Tawi-Tawi are in danger because the places they live in are being destroyed, by logging and by slash-and-burn farming.",
+   "key_sha256": "45a60601b358dba0f3f699511aecc00eba560b7839ed49d850fd7c1edf228ee9",
+   "note": "\"the remaining populations […]\".",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "It may also be taken for food.",
+   "key_sha256": "ad8153e67c1b78deccb3e3ae58a3d5fc787a185f331efe35cbf8c8dd6aea84c7",
+   "note": "\"potential harvesting for food\": \"may\" keeps the hedge of \"potential\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "con2",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "In 2019 a meeting of 44 people, the military, conservationists and local government among them, drew up a plan for 10 years to help the species survive.",
+   "key_sha256": "2bcbf132d0dd4b06184c29bd104f082178fedffd0002ae3b0b269d982e81171e",
+   "note": "\"In 2019, 44 […]\" and \"created a 10 […]\" carry the line; \"among them\" matches \"included\".",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p5/s1",
+    "wp:Habitat_and_conservation_status/p5/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "It proposes better counts of the birds, a better understanding of how they live, and a conservation programme that involves local people.",
+   "key_sha256": "2f65dfcc649da11fba8a04fe116c0f3058867338a38b063ad9a9a6bd143e9676",
+   "note": "The grounds say the proposed actions were to 'improve […]' and to create 'a species conservation […]'. 'Better counts' is a plainer word for improved estimates.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p5/s3",
+    "wp:Habitat_and_conservation_status/p5/s4"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "con3",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Breeding the birds in captivity was discussed too, but it was agreed to come back to that idea 6 to 10 years later.",
+   "key_sha256": "0a93edcbea5c066fab71189da7ca76d0e74093c95a9cbc509e126a05a3719e04",
+   "note": "The grounds say a captive breeding program […]' and that participants agreed the plans were 'to […]'. The line leaves out the reasons, which is allowed.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p6/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "This bird has rangers of its own, who carry its local name: as of 2019 there were 16 tawsi Rangers.",
+   "key_sha256": "a5861b2efde680a07edc14eee2faae74f6a8fe4f15126dbecd614bdb3664e75b",
+   "note": "The grounds give 'The only species […]\"' and 'locally known as \"tawsi\"'. That carries both the species-specific rangers and their local name.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p4/s1",
+    "wp:Ecology_and_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "The local government employs them to patrol against illegal logging and to protect nests. As of 2019 they were the only conservation action meant for this species alone.",
+   "key_sha256": "e1ff5aec7bc2b2b5cbf41d930c016a7b020fa4cd251b54734e938180d141c881",
+   "note": "The grounds say the rangers were 'employed by the […]' and were 'The only species […]'.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Another name for it is Montano’s hornbill.",
+   "key_sha256": "3d0a089dd604dfa7fdc4642f4e2929a72f55208702bfa45fa8235bb84bdbbd33",
+   "note": "The grounds give 'The Sulu hornbill […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Where it lives, people know it as tawsi.",
+   "key_sha256": "a7193cce71499655efe56805b19cb822666e504ea3949f34a44e64402ad5f7d9",
+   "note": "The grounds say 'It is locally […]\"'. 'Where it lives, people know it as' is a plain rendering of 'locally known'.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "23201",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a small rodent for “small mammals” and a snake for “reptiles”.",
+   "key_sha256": "a8538bf66fe9a911feb17ef71be277889d438e2e703142dfee645eb8f43074f2",
+   "note": "The pictures were read as a scarab beetle under 'insects', a small rodent under 'small mammals' and a snake under 'reptiles', each a stand-in. The note says only that.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c7c212542a87cb2cfe4900aa48416a8ea61aa8672870e705a809d2bcbb142772",
+   "note": "The sentence says the IUCN 'has assessed this […]', the same status as the line, and gives no year.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fa22ff38ea1bd12d2e038eb7b26e7e7b1d31c4932ca97a47773b179ec9510cc2",
+   "note": "The sentence speaks only of a 2019 meeting hosted by […] conservation plan. It states no Red List status; 2019 is the year of the meeting, not of a status.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p5/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9a7733d294bc21c0decc86425757352f6cc51f4faef923f0842182c756a198c5",
+   "note": "The sentence gives a 2019 count of 27 mature individuals and calls the bird 'one of the […]'. That is not a Red List status or a year for one.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4dba5cf25eeb20dab4710464bcdebf1e875c569f525317ed98567118cb7e9332",
+   "note": "The sentence calls it 'undoubtedly the most […]' but names no Red List category and no year, so it states no other Red List status.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cd20270385e8fad9ce5b6b2eddaa8cda2d833c6a866b43feb022a5a80b90f7f0",
+   "note": "'Threatened by habitat […]' names threats only. It gives no Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "23201",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1a8e4d22a89291903073557076ccb1a4625f7c615b4366a76ddc8ca09bb81dea",
+   "note": "The sentence speaks of extinction on Jolo ('last record in […]') and threats on Tawi-Tawi. It gives no Red List status or edition year for the species.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "23201",
+   "verdict": "true",
+   "line": "The most endangered hornbill",
+   "key_sha256": "d26bba304e1d4e2538d12fbc8a2d368f4b77ebc15baf38fb37bd4c5a1f97fa40",
+   "note": "The title matches 'this is still […]'. The parts under it keep the hedges ('exact numbers are unknown', 'rough estimates', 'disputed').",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p3/s1",
+    "wp:Habitat_and_conservation_status/p2/s2",
+    "wp:Habitat_and_conservation_status/p2/s4",
+    "wp:Habitat_and_conservation_status/p2/s3",
+    "wp:Habitat_and_conservation_status/p2/s2",
+    "wp:Habitat_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "23201",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The title only introduces what the card prints, 'nest: cavity', and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "23202",
+   "verdict": "true",
+   "line": "Nobody knows the exact number. The article says these are rough estimates, and that the figure it gives is disputed.",
+   "key_sha256": "930259b9b7be667cfbc416ed16372a68bb0bbc6d2da8b8fbeb9c8362ea1cf2a2",
+   "note": "The grounds say \"the exact numbers […]\" and \"these figures are […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p2/s3",
+    "wp:Habitat_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "23202",
+   "verdict": "true",
+   "line": "Small lizards are named among the things it eats, too.",
+   "key_sha256": "f4acdbc0ab9ca4aec708ef200aec36488d80a1c50a46ec76735cea2286faaf6c",
+   "note": "The grounds say \"Its diet includes […]\", which names small lizards among its food.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "23202",
+   "verdict": "true",
+   "line": "The most endangered hornbill",
+   "key_sha256": "35e0b5e40bfb558f51eeab65ce9f584964d9ccece5066450ac25a54801225aa5",
+   "note": "The grounds say \"this is still […]\". The title claims no more than that, and nothing under it goes against it.",
+   "rests_on": [
+    "wp:Habitat_and_conservation_status/p3/s1",
+    "wp:Habitat_and_conservation_status/p2/s2",
+    "wp:Habitat_and_conservation_status/p2/s4",
+    "wp:Habitat_and_conservation_status/p2/s3",
+    "wp:Habitat_and_conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthracoceros montani",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "23205",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a small rodent for “small mammals” and a snake for “reptiles”.",
+   "key_sha256": "7f7e979b5f5f1f42de0706b023f05e96817ab6139e8440e9ec7583c37fe059fb",
+   "note": "The pictures are a scarab beetle under “insects”, a small rodent (rat/mouse) under “small mammals” and a snake under “reptiles”, each marked as a stand-in. The line says only that they stand for those words, which the grounds carry.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

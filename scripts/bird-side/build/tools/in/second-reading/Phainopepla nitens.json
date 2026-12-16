@@ -1,0 +1,42 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "ni'tens (straight apostrophe after \"ni\")",
+     "picture_has": "ni′tens (a stress mark after \"ni\": a short straight slanting stroke, like a prime, with no round head)",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is neither left out nor added, but the words set it as a straight apostrophe where the print has a prime-shaped stress mark; this is a difference of the form of the mark only. Everything else agrees: letters, the full stops, the brackets, the comma, the hyphen. The English name is printed in capitals and small capitals (large S and F, the rest small capitals, the s of SNAPPER a small capital), which I took as type style and so as agreeing with \"Shining Fly-snapper\". The mark is small in the cut-out; I can see it is a slanting stroke but cannot measure its shape more finely than that.",
+   "words": "P. ni'tens. (Lat. nitens, shining.) Shining Fly-snapper.",
+   "then": "kept: enlarged to 400 %, the mark after “ni” is the book's stress mark, a short slanted stroke set high after the stressed syllable; it is set as ' here as in every heading of this book in the build, and the first reading stands"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All figures, semicolons and range dashes agree; the decimal points stand on the line as full stops in the print, as in the words. \"tail 3.50–\" ends the first line with the range dash and \"4.12\" begins the next.",
+   "words": "Length about 7.50; extent 11.50; wing 3.50–3.70; tail 3.50–4.12; bill 0.40–0.50; tarsus 0.60–0.66; middle toe and claw 0.66–0.75."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Agrees, including \"U. S.,\" with its two full stops and comma. A small speck above the line between \"California\" and \"and\" is dirt on the page, not a mark of print.",
+   "words": "Middle and Western Provinces, U. S., from Utah, Nevada, and Colorado southward in Lower California and Mexico."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "A bird of remarkable characters and appearance, restless and vigilant; feeds on berries and insects; sings beautifully."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Agrees; decimal points stand on the line as full stops; \"plant-fibres\" has a hyphen in the print (with a little space after it), \"eggs 2–5\" has a range dash. The print goes on with \"(rarely\" after the last word given.",
+   "words": "Nest a slight shallow structure, about 4.00 in diameter by 2.50 high, with a cavity about 2.00 deep, saddled on a bough, loosely fabricated of twigs, plant-fibres, and down; eggs 2–5"
+  },
+  "nest1-2": {
+   "same": true,
+   "note": "Agrees; the print has the multiplication sign between 0.93 and 0.65 and a hyphen in \"greenish-white\". The print before the first word given reads \"single),\".",
+   "words": "averaging 0.93 × 0.65, greenish-white, distinctly and profusely speckled with blackish or dark brown."
+  }
+ }
+}

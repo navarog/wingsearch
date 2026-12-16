@@ -1,0 +1,841 @@
+{
+ "bird": "Setophaga petechia",
+ "slug": "yellow-warbler",
+ "name": "Yellow Warbler",
+ "sources": {
+  "wikipedia": "American_yellow_warbler",
+  "wikidata": "Q12267348",
+  "wikidata_status": "Q21962227"
+ },
+ "why": [
+  "The bird is named for its colour, and both sources are at their best on it: the article has the male in summer as the yellowest warbler of any place he lives in, and the 1903 book calls the bird a gem. So the lead is the colour, and one line of it says which yellow warbler the page tells of. The page has no picture: the book’s account holds no figure.",
+  "The article sets this bird beside others that live farther south; the page keeps to what a sentence says of this bird. Its answer to the cowbird stands under Fun facts, its song under Song and behaviour, and the map is drawn from the book’s breeding land alone: where the bird winters is told in a line and not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Brilliant yellow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In summer a male is brilliant yellow underneath and greenish-gold on top. Generally, males in summer are the yellowest warblers of any place they are found in.",
+      "on": [
+       "wp:Description/p3/s4",
+       "wp:Description/p3/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Usually such a male also has a few wide, rusty-red streaks on his breast and sides, a little washed out.",
+      "on": [
+       "wp:Description/p3/s6",
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it a precious gem, and a beautiful, abundant and familiar little bird.",
+      "on": [
+       "food2",
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "food2",
+      "from": "The color of this precious gem",
+      "to": "fruit-orchard"
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "This page tells of the yellow warbler that nests across most of North America and migrates. It used to be counted as one species with the mangrove warbler, which does not migrate.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, by subspecies",
+       "stat": {
+        "id": "len",
+        "fig": "10–18",
+        "unit": "cm",
+        "as": "between 10 and 18 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wingspan",
+       "stat": {
+        "id": "span",
+        "fig": "16–22",
+        "unit": "cm",
+        "as": "from 16 to 22 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight, most breeding adults (United States)",
+       "stat": {
+        "id": "weight",
+        "fig": "9–10",
+        "unit": "g",
+        "as": "only 9–10 g",
+        "on": [
+         "wp:Description/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "of": "span",
+        "label": "Its wingspan",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Females and young birds, and all birds in winter, are greenish-yellow on top and a duller yellow underneath.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it typically picks land along rivers or other moist land, where plenty of small trees grow, willows above all.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Suburbs and more thinly settled places, orchards and parks draw it too, and it may well nest there.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A 1903 book met it everywhere: in woodland, gardens, orchards and parks, and even in city streets.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Birds in their winter lands live chiefly in mangrove swamps and in dense woody growth like them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p4/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p4/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p4/s4",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The picture of a beetle stands for “insects”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Caterpillars in its diet",
+        "stat": {
+         "id": "cat",
+         "fig": "60",
+         "unit": "%",
+         "as": "Roughly 60%",
+         "on": [
+          "wp:Behaviour_and_ecology/p4/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It also eats spiders, moths, wasps, mosquitoes, mayflies, beetles, treehoppers, damselflies and the larvae of insects.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It picks its prey off shrubs and the branches of trees, and catches in flight what tries to fly off.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It eats some berries and other small juicy fruits too; the American yellow warblers do so above all in their winter quarters.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "3–6 (typically 4–5, rarely 1–2) eggs"
+       },
+       "also": {
+        "label": "In a 1903 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "food1",
+         "from": "eggs commonly 4–5",
+         "to": "eggs commonly 4–5"
+        }
+       }
+      },
+      {
+       "kicker": "Sitting on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "11",
+        "unit": "days",
+        "as": "usually takes 11 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ],
+        "q": "usually"
+       },
+       "whose": "Sometimes it takes up to 14 days."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "American yellow warbler nestings that raise a young or more (roughly)",
+        "stat": {
+         "id": "nest-ok",
+         "fig": "55",
+         "unit": "%",
+         "as": "Some 55%",
+         "on": [
+          "wp:Breeding/p4/s3"
+         ]
+        }
+       },
+       {
+        "label": "Nests that cowbirds parasitise, or try to",
+        "other": true,
+        "stat": {
+         "id": "nest-cow",
+         "fig": "40",
+         "unit": "%",
+         "as": "about 40%",
+         "on": [
+          "wp:Behaviour_and_ecology/p7/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The first bar is a share of all nestings, the second of all nests. The cowbird meant is the brown-headed cowbird, which regularly has this warbler as its host."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a small cup, very sturdy, built in a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: a neat, compact and lasting nest of soft plant and animal stuff felted together, in fruit or shade trees, shrubbery and brushwood.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book: the eggs are greyish- or greenish-white, with dots and blotches of reddish-brown and of lilac shades.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young are brooded for 8 to 9 days on average after they hatch, and leave the nest a day or two later.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Song and behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is musical. It varies a good deal from one population to the next.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A 1903 book calls the song sprightly, and one of the most familiar sounds of bird life in the season when the year grows young again.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Its call is soft or harder. Females give it especially often after a male has ended his song.",
+      "on": [
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "When it defends its territory it hisses. One more call seems to be a special kind of alarm for cowbirds.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "While breeding it is fiercely territorial and tries to chase off any intruder of its own kind. At other times of the year it is usually met with in small groups.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Mother and father share the rearing about equally: she does more of the nest-building, the sitting on eggs and the brooding, he more of the guarding and of fetching food.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "N. Am., everywhere",
+       "to": "N. Am., everywhere"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "food1",
+       "from": "Nests throughout its range",
+       "to": "Nests throughout its range"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s “N. Am., everywhere” fills the whole of North America, from Greenland and Alaska to Panama and the Caribbean. It is listed under “Breeds” because the book says that the bird “Nests throughout its range”.",
+    "on": [
+     "habitat1",
+     "food1"
+    ]
+   },
+   "map_note": {
+    "text": "North America is filled whole as a breeding land from a book of 1903. That is more than the first line below tells: it has the bird breed in most of the continent only, and the map cannot take out the coast of the Gulf of Mexico and the far Southwest. No winter land is drawn: the second line below tells the winter range only by its ends. Of these, southern California lies inside the filled continent, the Amazon region is no area of the map, and Peru and Bolivia would stand far apart from the fill.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "From the tundra south, most of North America is its breeding land. Only the coast of the Gulf of Mexico and the far Southwest are left out.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book: found everywhere in North America, and nesting throughout its range.",
+      "on": [
+       "habitat1",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It spends the winter south of its breeding range. The winter range begins in southern California and reaches Peru, Bolivia and the Amazon region.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It arrives to breed in late spring: about April or May, generally. It starts to leave for its winter quarters again as early as July, once the young have fledged.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Most stay a little longer. When August ends, the greater part of the northern birds has gone south, though some may hang on almost into fall.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In some areas its numbers have gone down, mainly because its habitat was destroyed and because of pollution.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The chief causes: clearing of land, too much weed-killer and pest-killer on farms, and sometimes too much grazing.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Where the land along rivers is allowed to recover, its numbers usually bounce back quickly.",
+      "on": [
+       "wp:Status_and_conservation/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In North America it is protected by law, under an act named Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A grown American yellow warbler has, on average, a 50% chance of living through to the following year.",
+      "on": [
+       "wp:Behaviour_and_ecology/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "pred1",
+      "say": "Snakes are significant nest robbers; the blue racer and the common garter snake are two of them. They take nestlings and fledglings, and adults that are sick or distracted.",
+      "on": [
+       "wp:Behaviour_and_ecology/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Few passerine birds are proven to notice a cowbird’s egg in their own nest. This warbler is one of them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p7/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Often it then smothers the egg under a new layer of nest material. Usually it does not try to save its own eggs laid before, and lays a new clutch.",
+      "on": [
+       "wp:Behaviour_and_ecology/p7/s7",
+       "wp:Behaviour_and_ecology/p7/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To win a female, a male sings: 3,200 songs a day, or more.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Costa Rica’s coffee plantations, several insect-eating kinds of bird cut coffee berry borer beetles by 50% in number. This warbler is one of them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book calls it the Summer Warbler. It lists five more names: Summer Yellow-bird, Yellow-poll Warbler, Blue-eyed Yellow Warbler, Golden Warbler and “Wild Canary”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Another name for it is the northern yellow warbler.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It likes shrubland, farmland and the edges of forests less.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "true of the bird, but the page ran long and Habitat has its three tiles"
+  },
+  {
+   "say": "For the nestlings caterpillars are the main food, and some kinds are liked better than others.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s6"
+   ],
+   "why": "Food shows the share of caterpillars already; the page ran long"
+  },
+  {
+   "say": "Its eyes are dark, and so is its short, thin beak; the feet are olive-buff, lighter or darker.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a detail for a birdwatcher; the page ran long"
+  },
+  {
+   "say": "Across all its forms the weight runs from 7 to 25 g, with a mean near 16 g.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a figure across a wider group of birds than this page tells of; the page shows the weight that the same sentence gives for breeding adults in the United States"
+  },
+  {
+   "say": "Wing, tail, bill and leg are measured in one sentence, each as a span across the subspecies.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "given across all the subspecies, and of use to someone with a bird in the hand; the page shows length and wingspan"
+  },
+  {
+   "say": "The 1903 book’s measures: length, spread of wings, wing and tail, each in numbers without a unit; and the size of the eggs in two spans of numbers.",
+   "on": [
+    "size1",
+    "food1"
+   ],
+   "why": "the passages name no unit, so the measures can stand neither as figures nor in a plain line; the count of eggs stands under the figure in the book’s words"
+  },
+  {
+   "say": "On average fewer than one of its nests in three is hit by a predator.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s3"
+   ],
+   "why": "the other half of the sentence tells of the warblers that live farther south; the nest ruler has two shares already"
+  },
+  {
+   "say": "Crows, blue jays and red squirrels raid nests too; skunks, weasels, raccoons, foxes and cats take what they can; small hawks, falcons and owls catch grown birds.",
+   "on": [
+    "wp:Behaviour_and_ecology/p6/s2",
+    "wp:Behaviour_and_ecology/p6/s3",
+    "wp:Behaviour_and_ecology/p6/s4",
+    "wp:Behaviour_and_ecology/p6/s5",
+    "wp:Behaviour_and_ecology/p6/s6"
+   ],
+   "why": "one line on the snakes stands for the list; five sentences of names would make a catalogue"
+  },
+  {
+   "say": "It rarely seems to gang up on a predator; cowbirds are the exception.",
+   "on": [
+    "wp:Behaviour_and_ecology/p7/s1",
+    "wp:Behaviour_and_ecology/p7/s2"
+   ],
+   "why": "the cowbird has a fun fact and a bar of the nest ruler already"
+  },
+  {
+   "say": "Sometimes the pair leaves a nest that a cowbird has laid in and builds a new one. A cowbird chick does not kill the warbler chicks, and both may fledge, but usually fewer warblers do.",
+   "on": [
+    "wp:Behaviour_and_ecology/p7/s9",
+    "wp:Behaviour_and_ecology/p7/s10",
+    "wp:Behaviour_and_ecology/p7/s11"
+   ],
+   "why": "the fun fact keeps to the egg that is noticed and buried; the page ran long"
+  },
+  {
+   "say": "It can bring up a brood within 45 days; 75 is the norm.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the second number stands without its unit in the sentence, so it cannot be a figure; Nesting is full"
+  },
+  {
+   "say": "Hardly any breed more than once in a year; after a failed attempt the mother or the father usually tries again.",
+   "on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "half of the first sentence tells of another warbler; Nesting is full"
+  },
+  {
+   "say": "The young are on their own some three to four weeks from hatching, and breed at one year old.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The oldest wild birds on record were around 10 years old.",
+   "on": [
+    "wp:Behaviour_and_ecology/p8/s2"
+   ],
+   "why": "the sentence speaks of yellow warblers at large, and a record by itself is no fun fact"
+  },
+  {
+   "say": "Two of its subspecies, the Californian and the Sonoran yellow warbler, are on a list of the United States as species of concern.",
+   "on": [
+    "wp:Status_and_conservation/p3/s2"
+   ],
+   "why": "the sentence gives only three letters for the body that lists them; it is named under status_read"
+  },
+  {
+   "say": "The song and three of the calls are written out in letters.",
+   "on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "a sound written out in letters is not shown on a page; the lines tell the sounds in plain words"
+  },
+  {
+   "say": "Other calls pass between the two of a pair and between neighbours, and the young call when they beg; postures carry messages too, and perhaps touch.",
+   "on": [
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s6"
+   ],
+   "why": "Song and behaviour has two lines on the voice already"
+  },
+  {
+   "say": "The second word of the scientific name is said to come from the rusty streaks on the breast.",
+   "on": [
+    "wp:Description/p3/s7"
+   ],
+   "why": "a point of naming that needs more explaining than one line can carry"
+  },
+  {
+   "say": "Gmelin’s account rested mainly on a coloured engraving by François-Nicolas Martinet; in 1957 the place the description is tied to was narrowed to Quebec.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "needs the idea of a type locality explained; Its names keeps to who described the bird and when"
+  },
+  {
+   "say": "The article counts nine subspecies.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a count of subspecies says little to a child of ten"
+  },
+  {
+   "say": "Its young eat many pest insects at breeding time; its looks and its song have been praised.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "the second sentence quotes two words of praise, which are not shown; the first says little beyond the Food part"
+  },
+  {
+   "say": "A wintering bird examined in Colombia carried no blood parasites.",
+   "on": [
+    "wp:Behaviour_and_ecology/p8/s3"
+   ],
+   "why": "one bird in one study, and the next sentence says it is unclear what it means"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Which bird: the article sets this bird beside two other warblers, the mangrove warbler and the golden warbler. No line rests on a sentence, or the half of one, that tells of those birds. Where the article gives a number or a habit to the American yellow warbler by name (the adults that live to the next year, the nestings that succeed, the fruit eaten in winter), the line names the American yellow warbler, as the sentence does.",
+  "Sentences that say only “yellow warblers” or “the yellow warbler” (the nest in trees, the cowbird’s egg, the coffee plantations) or name no bird at all (the songs in a day) are taken as of this bird: the article is this bird’s, and where it means the others it names them.",
+  "The length and the wingspan are given depending on subspecies; the name over the length says so. The 1903 book’s measures are printed without a unit and are not shown.",
+  "The weight: the sentence gives a wide span and a mean across a wider group, and 9 to 10 g for the greater part of the breeding adults in the United States. Only the last is shown, under a name that says whose weight it is.",
+  "The clutch: the article’s words (3 to 6, typically 4 to 5, rarely 1 to 2) stand as Wikipedia’s words, since they are no single span; the 1903 book’s “eggs commonly 4–5” stands under them and agrees.",
+  "The nest: the article has a small, very sturdy cup in a tree; the 1903 book a neat, compact nest in fruit or shade trees, shrubbery and brushwood; the card prints “bowl”. All three are shown, each as its source’s.",
+  "The winter habitat: one sentence gives mangrove swamps to other groups of warblers and to wintering birds alike. The line tells only the half on wintering birds, and takes them to be this bird’s.",
+  "The sounds: the article writes the song and three of the calls out in letters. No line shows them: the song is told as musical and varying, the calls by what they are for. The 1903 book tells the song in plain words.",
+  "The nest ruler: its two bars are not shares of the same thing (all nestings; all nests), and the note under it says so. “Parasitise” follows the sentence’s own word; the first fun fact tells what a cowbird’s egg in the nest means for the bird.",
+  "The map, North America: the book’s “N. Am., everywhere” names the continent, and the continent is filled whole; in the map’s set it runs from Greenland and Alaska to Panama and holds the Caribbean. A fill of Canada and the United States without Alaska and Hawaii would lie nearer to the article’s breeding range, but the book’s words name neither land. The map so shows more than the article’s breeding range, and the line under the map says it.",
+  "The map, breeding: the article leaves out the coast of the Gulf of Mexico and the far Southwest. Neither is an area of the map’s set, so nothing is taken out, and the line under the map says so.",
+  "The map, winter: the sentence tells the winter range only by its ends. Peru and Bolivia, two of those ends, are not filled: as winter lands they would stand far apart from the breeding fill, with nothing drawn between. Southern California is a part of a state inside the filled continent, and a winter fill of the whole state would hide the breeding fill; the Amazon region is no area of the set. So no winter land is drawn, and the line under the map says why.",
+  "Lands named in passing and not filled for a sentence: Costa Rica (coffee plantations, in a sentence on pest beetles), Colombia (one wintering bird examined), Ohio (when the birds leave), Quebec (where the first description is tied to), the United States (whose breeding adults were weighed). All but Colombia lie inside the filled continent.",
+  "The status: Wikidata’s Least Concern, of the Red List’s edition 2021.3. One sentence of the article says the bird is not held to be threatened and names no year; another tells of a listing of two subspecies in the United States. Both are named under status_read, and neither is shown beside the status.",
+  "Wikidata: the one other statement the reader tool knows is a range map image without a source. It is not shown, and nothing is read from a map of someone else’s.",
+  "“Passerine” in the first fun fact is the article’s word; the page has no source that explains it.",
+  "The page is long: 58 statements and about 1,250 words on the face. The map with its legend and its lines takes a good part of them; what was cut for length is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p2/s1",
+   "why": "it says the bird is not held to be threatened, which agrees with Wikidata’s status; the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p3/s2",
+   "why": "a listing of two subspecies under a law of the United States, not the Red List’s status of the bird"
+  }
+ ]
+}
