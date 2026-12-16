@@ -1,0 +1,936 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An Alpine swift can keep flying for more than six months without having to land, a 2013 study showed.",
+   "key_sha256": "17677261cd9ac33f252a568fbe1027c7207ee5a5e832daefe4832e154ff0066a",
+   "note": "Grounds: 'A study published […].' The line keeps the year, the 'over six months' and 'without having to land'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "aloft",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days aloft without a break: over 200 days",
+   "key_sha256": "4c223dd94f6b95c996f5f1a0e77ebe8e0cad95082e0d0d36bb82ed3a981b7124",
+   "note": "Grounds: 'could stay aloft […].' 'Over 200 days' without a break matches 'more than 200 […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Six of these swifts carried electronic tags that logged their movement. Felix Liechti and colleagues of the Swiss Ornithological Institute had fitted them in 2011.",
+   "key_sha256": "6590bff19cf03ac44597ec6d1263bd5f92f27905eca853e1bbefbf1442a0d50a",
+   "note": "Grounds: 'In 2011, Felix […].' The year, the people, the institute, the number six and the movement-logging tags all match. 'These swifts' reads as Alpine swifts.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Everything its body must do to stay alive, sleep included, can be done in the air. It drinks while flying too.",
+   "key_sha256": "ec5aecd2d01380e0e60d5dc2107b9dee91fd3f5970ddf6810d239bff90a22272",
+   "note": "Grounds: 'All vital physiological […]' and 'They drink on […].' The line restates both plainly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: 20–22 cm",
+   "key_sha256": "041268cdd5aac55d477a4cb85078fe92682409d242b504a38f3f78ee0bb120dc",
+   "note": "Grounds: 'measuring 20–22 […].' The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description_and_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wings spread: 54–60 cm",
+   "key_sha256": "a288dac3ab3e76fd9c4ebc6f0ff75531ba07ef78541b1ab1d8cc5c8fe17d47ba",
+   "note": "Grounds: 'with a wingspan […].' The figure is the wingspan, with the same span and unit.",
+   "rests_on": [
+    "wp:Description_and_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy: about 100 g",
+   "key_sha256": "67e8a93a21ef08479ba829f2e4ba0489effcf4ca286e79da805b249d24b66102",
+   "note": "Grounds: 'a weight of […].' The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Description_and_biology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "cswift",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A common swift’s wings, spread: about 42 cm",
+   "key_sha256": "7e9ba53eca88f99ff4d0a76b2f2e2a33f16549d0448fffd588694401b214f3b6",
+   "note": "Grounds: 'the common swift […].' The figure is said of the common swift, and the hedge is kept as 'about'.",
+   "rests_on": [
+    "wp:Description_and_biology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its very long wings sweep back like a boomerang or a crescent, and its short tail is forked.",
+   "key_sha256": "5dc2bb9adbb958bc83640f3482f21ee0545189dd3c66419bd61f713f9db175cc",
+   "note": "Grounds: 'a short forked […].' The line leaves out the 'may be held stretched […]' clause, which is an allowed omission.",
+   "rests_on": [
+    "wp:Description_and_biology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is mostly dark brown. A dark band across the neck parts its white throat from its white belly.",
+   "key_sha256": "cadb8689732a701e827b7c033b69b8021d96695c7ef45a9e10094c3528a26a73",
+   "note": "Grounds: 'largely dark brown […].' 'Mostly' matches the hedge 'largely'.",
+   "rests_on": [
+    "wp:Description_and_biology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the temperate and Mediterranean zones of the western Palearctic it is typically a bird of the mountains, though occasionally of lowlands. In south Asia and in the rest of Africa south of the Sahara it uses more kinds of country, from sub-desert steppe up to mountains.",
+   "key_sha256": "fc721b21f53e841aaa4034c66d2ead7435cb32c6d331325f435c6744b7bfa400",
+   "note": "The line follows 'typically in the […]' and 'in remainder of […]'. It keeps the hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "alt1",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Breeds below: usually 1,500 m",
+   "key_sha256": "3899a67e3f696d90bcf4cdec600f6aa1bedf7877acce029d0dcf1f16f2316901",
+   "note": "'It typically breeds […]'. The word 'usually' keeps the hedge of 'typically', and the name and figure match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "alt2",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "May sometimes go […]",
+   "key_sha256": "c42fca3af27ec72273e89ba09f475aed8c3ff8e629f1fe69a9f82472fc47600a",
+   "note": "'but may sometimes […]'. The hedge, the 'up to' and the figure are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "alt4",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Recorded breeding in Kenya, above: 4,000 m",
+   "key_sha256": "6e21fb30de279164e126fdae73513baaaec3ab3e9ececb1d76dae3057545081a",
+   "note": "'In the tropical […]'. The name and figure match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It has taken well to town life. Round the Mediterranean it frequently nests in the old buildings of towns, and big flocks flying low are a familiar sight there in summer.",
+   "key_sha256": "8a27ffd863493eae48bf332345cd26141f0797ca6eaae56b7b19f58baeacfd4d",
+   "note": "The line matches 'adapted well to […]'.",
+   "rests_on": [
+    "wp:Description_and_biology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It eats mainly arthropods: for the most part insects, but spiders too. It lives on insects caught in its beak, and spends most of its life in the air.",
+   "key_sha256": "8219c82e089a0636984dd667ad094a1dea750f6b71d6ea5dbc0febfed28b3f8e",
+   "note": "The line matches 'diet consists mainly […]' and 'spend most of […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1899 book names one insect among its food, Tabanus bovinus, and calls it pernicious (harmful).",
+   "key_sha256": "6857fbad23f47d6b95b24eb146f66a637fbdaac7c96f3365a4df1620a3c47fe5",
+   "note": "The grounds cite Saunders, An Illustrated Manual of British Birds, 1899: 'among these the pernicious Tabanus bovinus'. The line gives the right kind of source, the right year and the right insect.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "a3fcf9f7b2dcdd66db817791cf6f3c740d894ddcdc358e06b7a260797117b213",
+   "note": "'each clutch having […]'. The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: usually 50–70 days",
+   "key_sha256": "9a4099dc5acb9d83ea3010826a9533054d6233850b9b0239b1a286be5183d937",
+   "note": "'nestlings generally fledged […]'. The word 'usually' keeps the hedge, and leaving out the Swiss study is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest is built in a colony, in a hole of a cliff or in a cave that suits. Colonies stand on cliff sides or on buildings, and the biggest hold hundreds of pairs.",
+   "key_sha256": "92cd8e8b91b05ccbe0ed9d880e2e29dd3424687e03336f7cf015b7b94884cb85",
+   "note": "The line matches 'build their nests […]' and 'colonies of up […]'. 'The biggest hold hundreds' keeps the sense of 'up to'.",
+   "rests_on": [
+    "wp:Description_and_biology/p3/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs dead-white. Since 3 and 4 were sometimes found, its writer guessed that perhaps two birds lay in the same nest.",
+   "key_sha256": "421b59f19e603a31b34f703c4952071b576284a3da7e4b00bb3ab07d963b9598",
+   "note": "The book says \"the colour is dead-white\" and \"as 3 and 4 are sometimes found, perhaps two birds lay in the same nest\". The writer's \"I believe\" and \"perhaps\" are kept as a guess. The year 1899 matches the grounds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "par1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs and feed the young. The birds breed once each year. By habit they come back to the same colony year after year; they are thought to keep one mate, pairing for life.",
+   "key_sha256": "f6f9d260c736171a27f93d1ef0e5a8f8e96ec16dd34960533b7c0ef4d4b136ac",
+   "note": "The grounds say \"incubated and fed […]\", \"breed once a year\", \"habitually return to […]\", \"are considered monogamous\" and \"pairing for life\". The line keeps the hedge \"considered\" as \"thought to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s2",
+    "wp:Description_and_biology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its flight is powerful and fast, on deep, slow beats of the wings.",
+   "key_sha256": "2f376dd343548f567ab72fa3c60b41b2c0294107660972f8b664872b5f850768",
+   "note": "This restates \"a powerful and […]\" in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "With its very short legs it clings to upright surfaces. It never lands on the ground by choice, and it roosts on upright cliffs or walls.",
+   "key_sha256": "04965ad999abede7fb0d7ec1aa03c9e522363b12557681fd893d45be4bb951e8",
+   "note": "The grounds say \"very short legs […]\" and \"roost on vertical […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "At dawn and at dusk Alpine swifts are known to fly more, climb higher and make longer level flights: a “twilight ascent”. It is possibly part of the birds’ dealings with one another.",
+   "key_sha256": "625627ee28c68497db4583a06099163c14f08cd55ea7ef0d40441a2425e89f0e",
+   "note": "The grounds say \"known to engage […]\". The hedge \"possibly\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its call is a twittering, long drawn out. An 1899 book finds the note louder than the Common Swift’s, and the flight more powerful.",
+   "key_sha256": "e96c93425b7c81a8ee0ae1dc78aa42f6c5e02eb197f8c6c9a118cce7b6b49545",
+   "note": "The article says \"a call that […]\". The 1899 book says \"The note is louder than that of the Common Swift, and the flight is more powerful\".",
+   "rests_on": [
+    "wp:Description_and_biology/p3/s6",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Southern Europe, Iran (the book’s Persia) and India are filled whole, though the book speaks only of their mountains. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "886735f071a9afdb21cc05dbe7512d439007412b681383362fe68ef7c625a73a",
+   "note": "The legend draws the book's \"high mountains of ... Southern Europe\" and \"ranges of ... Persia ... and India\" as Southern Europe, Iran and India, so the book indeed speaks only of mountains. These areas are filled as T13, T14 and T5 say, with Spain and Portugal as their main parts per T7. The map's \"Named in the book, not drawn\" list exists; I did not count \"as far east as Assam\" against it, since that is only a limit. The grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It breeds in mountains, all the way from the south of Europe to the Himalayas. The birds of southern Europe migrate: they spend the winter in southern Africa, much further south.",
+   "key_sha256": "531f03dbbc55164eddc0febe32532e52ecaba64499efee7ea99d37e3a9c8a880",
+   "note": "The grounds say \"breed in mountains […]\" and \"the southern European […]\". They also say \"winter much further […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description_and_biology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In Sri Lanka, the west of peninsular India, Madagascar, and the east and south of Africa it is found all year round. An 1899 book says that in the far south of Africa it was supposed, though not yet proved, to breed.",
+   "key_sha256": "d98bf24574e44a454136296e127ea9b984cfa8ee8efa0ae46dca15bf8dbf4cb4",
+   "note": "The grounds say \"found all year […]\". The 1899 book says \"down to the extreme south of Africa, where it is supposed, though not yet proved, to breed\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the Americas, too, some places have records of it: Brazil, Bermuda, Puerto Rico and Barbados among them.",
+   "key_sha256": "33fe623f087c80732c04af4337d368da13a077b6e4adf4f61259a2134c283537",
+   "note": "The grounds say \"recorded in some […]...\". The line names a subset, marked \"among them\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How the nestlings grow depends strongly on the weather: the adults rely on arthropods in the air, and cold or rain leaves fewer to be had. A long Swiss study of colonies found that bad weather lowered the nestlings’ survival and growth.",
+   "key_sha256": "c0415b5c89134fd0cd0eb69a86010eaff91582a15eddc37ad10be96a291b1534",
+   "note": "Both sentences are carried: 'strongly influenced by weather… airborne arthropods… less available during […]' and 'A long-term […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "If bad weather keeps the parents from catching insects close by, a young swift in the nest can lower its own body temperature and turn torpid.",
+   "key_sha256": "9333967e90fe0f74178926c510f222fd8761d64ca2995c9e0488a2ca7da5b5b6",
+   "note": "Matches 'Young swifts in […]', with 'can' kept.",
+   "rests_on": [
+    "wp:Description_and_biology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the last ice age this swift seems to have been spread much more widely. A large colony bred in a cave in Bulgaria about 18,000–40,000 years ago.",
+   "key_sha256": "aa3de201dc83867e3c9cac6363b4715e57d2e60ef273bdaa6890727e1610812b",
+   "note": "The 'seems to have […]' hedge is kept. The cave in Bulgaria at 'around 18,000–40,000 […]' matches, given as 'about'.",
+   "rests_on": [
+    "wp:Description_and_biology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1899 book gives its length as 8 inches from bill-tip to tail-end, and a wing as 8·45 inches: the wing is longer than the whole bird.",
+   "key_sha256": "a37ea731edb23f82509ad0983a6d2bb1b1c27f181885d6303492e65114ccae47",
+   "note": "Saunders 1899, p. 264: 'length (from the tip of the bill to the end of the tail) 8 in.; wing 8·45 in.' The closing comparison follows from these two figures, since 8.45 in exceeds 8 in.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and named it Hirundo melba. He went by the account of a bird shot on Gibraltar’s rock, which George Edwards, an English naturalist, had described and drawn in 1743.",
+   "key_sha256": "ed566666f3e2d34fca0a2c704d10e47852923d1bf6513b391515530d9a557af1",
+   "note": "Carried by 'described in 1758… Carl Linnaeus', 'Hirundo melba', 'described and illustrated […]' and 'shot on the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Today its genus is Tachymarptis, a name that Austin Roberts, a zoologist of South Africa, introduced in 1922. It is made from Ancient Greek words for “fast” and “seizer”.",
+   "key_sha256": "075c1b982d5b01bff4fcf8ff949d911f5732f1cf9d146a65748eaa051943189e",
+   "note": "Matches 'genus Tachymarptis that […]' and the Greek 'fast' and 'seizer'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Where the name “melba” comes from is uncertain. It may be short for a word put together from the Ancient Greek for “black” and the Latin for “white”.",
+   "key_sha256": "ca3a40e1c68aa00db958c95a49fd63cfa54d3140daa5d443323c99c38f546af8",
+   "note": "The hedges 'uncertain' and 'may be a […]' are kept, from Greek 'black' and Latin 'white'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Alpine Swift” and gives the scientific name as Cypselus mélba.",
+   "key_sha256": "720d8ebec54915bdf347cdce1412b31b0c2ac06a2312d86f1ed5c8798032b913",
+   "note": "Saunders 1899, p. 263 reads 'THE ALPINE SWIFT. Cypselus mélba (Linnæus).'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many of the birds there are, or whether their numbers rise or fall. Read for it: Wikipedia, “Alpine swift”, the revision of 18 November 2026: no sentence gives a count of the living birds or says that their numbers rise or fall; two speak of what bad weather does to the nestlings, and the page shows that. Wikidata, item Q321267, as it stood on 14 November 2026: nothing on either beside the status. Saunders, 1899, pp. 263–264: nothing on either.",
+   "key_sha256": "56b8538c1bf31082a2470f5d984d7d66ae26c2b481aba568d4f2776c75cd08f3",
+   "note": "No sentence, list or box row of the article gives a population count or a trend. 'Colonies of up […]' is a colony size only, and the box gives only Least Concern. The bad-weather sentences are Breeding p2. Wikidata has only the status, and Saunders' 'sparsely' and 'more plentifully' give neither a count nor a trend."
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1899 book’s word.",
+   "key_sha256": "70ab029b1fdec8cb272e37083b934f04e7b9631c7c8daafc31451be775c4e3bd",
+   "note": "Saunders 1899: 'The food consists of insects'. The picture is a scarab beetle, judged a stand-in for the word, as the line says.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “one was shot off the coast of Ireland”, and the map does not draw it: the book calls the bird an occasional visitor there: a straggler.",
+   "key_sha256": "069033c170bebf73d7e42a01b72b3161dc050698261ed1c371e69b5d088b031e",
+   "note": "The book has the bird as one of 'our occasional visitors', with one 'shot off the coast of Ireland' and 'three or four more' obtained 'at long intervals'. That is a handful of birds on record, which is a straggler under T2, so leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “the Vosges and the Jura; while in some parts of Savoy”, and the map does not draw it: the Vosges and the Jura are ranges of mountains, and Savoy is a district within a land that the book does not name.",
+   "key_sha256": "c3a82c5a99d844f05376b5e7297c625bd8428a0fa2f968e59228f8f01bc762f5",
+   "note": "The Vosges and the Jura are ranges of mountains, which the rule leaves unfilled. Savoy is called only 'some parts of Savoy', and the book names no land that holds it. Switzerland is drawn separately.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “Central”, and the map does not draw it: the book means Central Europe: a part of a continent, told by its place and not by a land’s name.",
+   "key_sha256": "2c16e2d397d99f94ed391ebfede8ecb47bda6bcb53d5826f33ff296b995910a4",
+   "note": "'Central and Southern Europe': 'Central' is a part of a continent told by its place, not the name of an area of the set, so it is rightly not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “North Africa, Asia Minor, Palestine”, and the map does not draw it: North Africa is a part of a continent, told by a direction; Asia Minor and Palestine are old names of regions whose bounds are those of no one land today.",
+   "key_sha256": "2a3aa86bbc97362841cdff1bc19f1369b074bf968ca8c794e8d3a70b6375f836",
+   "note": "'North Africa' is a direction-told part of a continent. Asia Minor and Palestine are old regional names; T14 rules 'Palestine' not drawn, and Asia Minor's bounds are not Turkey's whole.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “Turkestan”, and the map does not draw it: an old name of a wide region of Asia whose bounds are those of no one land today.",
+   "key_sha256": "52e1108c0c9b7ff82e954442334e6851dc5ebfb7709f086d3d5654ac7232fd65",
+   "note": "'Turkestan' is an old name of a wide region that no single land of today matches, so not drawing it is correct.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “down to the extreme south of Africa”, and the map does not draw it: a limit (“down to”), and a part of a continent told by a direction.",
+   "key_sha256": "42369c6f703d861fa2a82f48dfbcfdffa7ceb8858aef1461bd9c5b4d6563d975",
+   "note": "'down to the extreme south of Africa' gives a limit of the range, and the rule names 'as far as …'-style limits as not drawn. The place is also told only by a direction.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899, but for Turkey, Afghanistan, Madagascar, Morocco and Namibia, which sentences of Wikipedia’s add. Morocco is filled whole, though its sentence names only parts of Morocco. Of what the lines below name, the Himalayas, a range of mountains, are not drawn as such; Africa’s east and south are drawn only as Namibia; and the places in the Americas, where the bird has only been recorded, are not drawn.",
+   "key_sha256": "1f1ae94bee15eac63269516e7c0490f5dfdb3638e95f9663c9ce3652ce01fce3",
+   "note": "The map lists Southern Europe, Iran, India, Sri Lanka and Switzerland from the book; Turkey, Afghanistan, Madagascar, Morocco and Namibia come from the Wikipedia sentences. Morocco is filled whole for 'northern Morocco' and 'central and eastern Morocco', as T11 allows with the line saying which. The Himalayas are not drawn, southern Africa appears only as Namibia, and the American places ('have been recorded') are left out, all as the line says.",
+   "rests_on": [
+    "habitat1",
+    "range5",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description_and_biology/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range5",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Balearic Islands, Spain (main part), Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal (main part), San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "29c1eb7064d4856ebc76c195a0de61a66c2941e04c05c19eab73f96befc33ca5",
+   "note": "'All the high mountains of ... Southern Europe are frequented by it during the summer' names the area 'Southern Europe' as a place of the bird. A summer visitor's land may be filled under 'Lives' (T3), the area is filled whole though the book means its mountains, and its main parts follow T6.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "500d7d9bf9953e457250efc78f306908b759364f745e3031609239c481ded76a",
+   "note": "'the ranges of ... Persia' are frequented by the bird. Persia is an older name of Iran, so filling Iran whole under 'Lives' fits the rule and T3.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a4d82125cca9c7c2703f2bc7756ef47d769bcd349c7c90d648cfdae9115521e5",
+   "note": "'the ranges of ... India as far east as Assam' says the bird is in India. 'as far east as Assam' only limits its extent within India, and the whole area may be filled for a part.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "976c7eb6425361570824e0439be3004ae23afafd82acc1c599a98ff718b4adbb",
+   "note": "\"It is found in Ceylon\": Ceylon is the older name of Sri Lanka, and \"found\" matches \"Lives\". The cold-season wording does not go against \"Lives\", and T7 does not touch the place, since only the book's words are before me and other items show the article names Sri Lanka.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “more plentifully in Switzerland, it annually resorts to high crags and towers”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3598778dc9956405381c7198807a4bb17ebd8cdb195ecb9f0dd92f649e45f09",
+   "note": "\"more plentifully in Switzerland, it annually resorts to high crags and towers\" says the bird is found there as a summer visitor. By T3 a fill under \"Lives\" is no fault, and filling the land whole is no fault under T6.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "31a749efa7917459d435a668cf034ed59a585d96eba1dbf814ff514542f83129",
+   "note": "\"breeding across southern […]\" names Turkey as a breeding land, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "99a6f33b970b4f44d895917c190c9f6e26fdd756b34e382db20154f08db15a29",
+   "note": "Within the breeding clause, \"to the south […]\" names Afghanistan as part of the breeding range itself, not only as a limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Madagascar” is filled and listed under “All year”, for these words of Wikipedia’s: “Madagascar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "50afe75c37d0647d4d176273cdc12f6bc8cb3188071d038bb788bfa4cb5d14b3",
+   "note": "\"found all year […]\" carries \"All year\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Morocco”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4d8efdd19f8e5e297e2fd5917325db4bd977936368db04f1b76f9ee3f268002f",
+   "note": "\"distributed across southern Europe ... and northern Morocco\" (and tuneti's \"central and eastern Morocco\") make Morocco a place where the bird lives. Filling the land whole for a named part follows T10.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Namibia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Namibia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "88a04810317ebc905f5970bd08cbe47896f94b72d4fed10e40d4c5e06f051eb4",
+   "note": "\"A. m. marjoriae ... distributed in Namibia\" names Namibia as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Six months without landing",
+   "key_sha256": "ee2f191b66111d64a54a04c8274325316426360fda42d1389b0e038802743115",
+   "note": "The grounds say \"more than six months flying […]\" and \"more than 200 […]\". The title claims no more than six months without landing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "216009866b3bcf8430bde3dec9870256d887ba11c7c741a6a829abb31e5737f6",
+   "note": "\"measuring 20–22 […]\" matches the row's name and its figure.",
+   "rests_on": [
+    "wp:Description_and_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "7dfdc781a59804aae766653924c7cc303199f5eafcaed9c4adafa5f17f34f5f4",
+   "note": "\"a wingspan of […]\" matches \"Its wings, spread\" and its figure.",
+   "rests_on": [
+    "wp:Description_and_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0a117afbb9d7a623663155397b89825b9365f0f1da8c62b3730772330adfb6e1",
+   "note": "The part holds length, wingspan and weight figures and the shape and colour of wings, tail and plumage, which is 'size and look'. The 42 cm figure is the common swift's, but the title alone claims nothing wrong about it.",
+   "rests_on": [
+    "wp:Description_and_biology/p1/s1",
+    "wp:Description_and_biology/p1/s1",
+    "wp:Description_and_biology/p4/s2",
+    "wp:Description_and_biology/p4/s3",
+    "wp:Description_and_biology/p3/s5",
+    "wp:Description_and_biology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1899 book’s writer believed:",
+   "key_sha256": "70d6e389d68b3bb85695211dcd6b0fbd2596aef9bb56b8d7de028d26b7003995",
+   "note": "Saunders, 1899, writes 'I believe that the eggs are normally 2 in number', so 'An 1899 book's writer believed:' fits the source and the year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From a long Swiss study of colonies.",
+   "key_sha256": "7ecf7474c828d857c4001b273c90d01ca056a85ef1f70eb7d58d9bc8b9c0f22b",
+   "note": "'A long-term […]' carries 'a long Swiss study of colonies'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the page shows 'cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "7c1b0d1608a5c289b5e327204f93f17f8ee2e492ab2afcd0a642eafcdd67f814",
+   "note": "The part covers flight, clinging and roosting, the twilight ascent and the drawn-out twittering call, so 'Behaviour and voice' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description_and_biology/p3/s6",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Conservation and weather",
+   "key_sha256": "6c6f6f5ae09ec93a1216c40e09a01e7c6187841d5d4e6854364cc279619a0e8e",
+   "note": "The part holds Wikidata's IUCN status 'least concern' and the weather's effect on nestlings ('adverse weather reduced […]'), which matches 'Conservation and weather'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "len-wp2",
+   "kind": "fig",
+   "round": "19002",
+   "verdict": "true",
+   "line": "How long: about 20–23 cm",
+   "key_sha256": "80dd079482806bb1c0ea3cb91c59e203f70e1a905d6f0c89f4a365cda4673e7b",
+   "note": "The source says \"about 20 to […]\". The line keeps the hedge \"about\", the span, the unit and the measure (length).",
+   "rests_on": [
+    "wp:Description_and_biology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tachymarptis melba",
+   "fact": "clutch2",
+   "kind": "fig",
+   "round": "19002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "ce69f75eb7a7dcc22d0a533f9289224d957f0e97905433b945e02d1a0bb188a2",
+   "note": "The source says \"laying two or […]\", which matches 2–3 eggs in a clutch.",
+   "rests_on": [
+    "wp:Description_and_biology/p3/s1"
+   ]
+  }
+ ]
+}

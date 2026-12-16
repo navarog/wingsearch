@@ -1,0 +1,26 @@
+{
+ "bird": "Anthus novaeseelandiae",
+ "files": {
+  "sections/wikipedia/New_Zealand_pipit.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Zealand_pipit",
+   "fetched": "2026-12-07T14:19:06Z",
+   "bytes": 197757,
+   "sha256": "8827891d5c542301640d330269f8dbff802c111f56a402f80dc24516c3cf5fda",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q782023.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q782023.json",
+   "fetched": "2026-12-05T02:58:50Z",
+   "bytes": 129473,
+   "sha256": "37c311c1fb1674c8df5f2bbcb5eac9292168e4078c5c49835f1086dcc5cb473c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q782023.html": {
+   "url": "https://www.wikidata.org/wiki/Q782023",
+   "fetched": "2026-12-07T14:19:11Z",
+   "bytes": 471196,
+   "sha256": "2dca9f478b986edb22dba33a685c722fd66190f2cde80e5fce90fed4efab2f1e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

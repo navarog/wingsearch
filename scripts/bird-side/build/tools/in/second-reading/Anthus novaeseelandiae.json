@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals; both ligatures Æ are printed as ligatures, full stop after ZEALANDIÆ and inside the bracket after PIPIT.",
+   "words": "ANTHUS NOVÆ ZEALANDIÆ. (NEW-ZEALAND PIPIT.)"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 8 inches"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is common throughout the country, frequenting the open land, and sometimes resorting to the dry sands along the sea-shore."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "larvæ is printed with the ligature.",
+   "words": "During the autumn months it is gregarious, and may then be observed in flocks varying in number from twenty to fifty or more, alternately collecting and mounting in the air with a loud cheerful note, and scattering themselves again on the open ground to search for their food, which consists of insects and their larvæ, small earthworms, and occasionally minute seeds as well."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "settlers’ is printed with a curly apostrophe after the s.",
+   "words": "They are always plentiful on the settlers’ farms, and may be seen during the summer months perched in large parties on the roofs of the country houses or on the surrounding fences and outbuildings."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "I have frequently seen a number of them pursue and harass the Bush-Hawk, which is doubtless their worst natural enemy."
+  },
+  "habits5-1": {
+   "same": true,
+   "words": "Their ordinary flight is rapid and undulating, being performed, as it were, by a succession of jerks."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "During the breeding-season the male bird frequently soars, mounting to a height in the air, and then descends with tremulous wings and outspread tail, uttering a prolonged trilling note, very pleasant to the ear."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This is one of the few species that appear to thrive and increase in the cultivated districts; and in localities where formerly it was only tolerably plentiful it has kept pace with the progress of colonization, becoming every year more abundant."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "It frequents the mountain-tops, being often met with above the snow-line."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "It is never met with in the woods; and I have observed that in the open country it is rarely seen to alight on a green tree or shrub, although often poising itself on the slender stalks of the Phormium tenax or on a bunch of fern."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "I have occasionally seen it dusting itself after the manner of some gallinaceous birds, rolling in the dust with evident delight, and then shaking its feathers, probably in order to free the body of parasitic insects."
+  },
+  "habits6-1": {
+   "same": true,
+   "words": "On the Hastings-Napier railway line and elsewhere I have observed a peculiar habit which this species has developed of following the train."
+  },
+  "habits7-1": {
+   "same": true,
+   "words": "I have seen, in autumn, a flight of a hundred birds keeping abreast or a little ahead of the train in rapid motion for two or three miles at a stretch, picking up stragglers en route, and to all appearance thoroughly enjoying the excitement."
+  },
+  "nest8-1": {
+   "same": true,
+   "note": "The print divides well-fledged at a line end (well- / fledged), so the print alone cannot show whether the hyphen belongs to the word or only to the line break; the words keep the hyphen.",
+   "words": "The breeding-season of the New-Zealand Pipit extends from October to February or March, and, like the other members of the same group, it appears to rear two broods; for I have seen well-fledged young ones in November, while nests containing eggs are often met with as late in the season as January or the early part of February."
+  },
+  "nest9-1": {
+   "same": true,
+   "note": "horse’s is printed with a curly apostrophe.",
+   "words": "The nest is composed of dry grass and other fibrous substances loosely put together, and is always placed on the ground, generally in a horse’s footprint or in some natural depression, and under shelter of a tussock or clump of rushes."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "Both decimal points are raised points in the print (·9 and ·65), as in the words.",
+   "words": "The eggs are usually four in number, rather ovoido-conical in shape, measuring, as a rule, ·9 of an inch by ·65, and marked over the entire surface with numerous spots or freckles of dark grey on a paler or ashy ground."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks, set with spaces inside them and a space before the semicolon; the width of spaces is not counted.",
+   "words": "Pihoihoi and Whioi; “Ground-Lark” of the colonists."
+  },
+  "habits8-1": {
+   "same": true,
+   "words": "They love to resort to the roads and beaten paths, where they amuse the traveller by their playfulness, running before him as he advances, then rising in the air with a sharp but pleasant chirp, settling down again and running forward as before, and continually flirting the tail upwards."
+  }
+ }
+}

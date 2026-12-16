@@ -1,0 +1,25 @@
+{
+ "bird": "Colluricincla harmonica",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "an inhabitant of New South Wales and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "an inhabitant of New South Wales and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}
