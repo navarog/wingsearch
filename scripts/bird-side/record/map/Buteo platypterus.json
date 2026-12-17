@@ -1,0 +1,52 @@
+{
+ "bird": "Buteo platypterus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "ranging south through the United States",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "southern Canada",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "all-year",
+   "words": "Caribbean islands",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "inhabits eastern North America",
+   "why": "no fill rests on these words. The lands they stand for, Canada and the main part of the United States, are filled already: the United States for the book’s “through the United States”, Canada for a sentence of Wikipedia’s",
+   "fact": "nd5"
+  },
+  {
+   "words": "from New Brunswick and the Saskatchewan River",
+   "why": "limits (“from …”): the two names tell where the range begins in the north, and the second is a river",
+   "fact": "nd1"
+  },
+  {
+   "words": "east of the Great Plains",
+   "why": "a limit (“east of …”), told by a stretch of plains: it says how far west the bird goes in the United States",
+   "fact": "nd2"
+  },
+  {
+   "words": "to Middle America, West Indies, and northern South America",
+   "why": "ends of the range (“ranging south … to …”): the book says how far south the range reaches, not that the bird fills these lands",
+   "fact": "nd3"
+  },
+  {
+   "words": "from the region north of latitude 40° and winters from this point southward",
+   "why": "a line of latitude and a direction; the book names no land here",
+   "fact": "nd4"
+  }
+ ]
+}

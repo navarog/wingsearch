@@ -1,0 +1,816 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A grown bird is light bluish on its head and underside, and a darker blue on its upper side.",
+   "key_sha256": "292fb08d10d45174a410a128472624c108aa9d305c803aad66a21dcce8cba682",
+   "note": "The grounds say 'a light bluish […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its shoulder patch is blue too, but of another shade.",
+   "key_sha256": "ea4accabe38abd876f81169093b04a0270cccb1bbf27de63f9f4fbd5ee4a1264",
+   "note": "The grounds say 'a shoulder patch […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Recognized subspecies: 14 subspecies",
+   "key_sha256": "1eca5d31304f49602b0bfbe1fdc208440576c541241e1d145800ef5b50ffd266",
+   "note": "The grounds say 'There are 14 […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "What sets the subspecies apart is the exact blue that the shoulder patch has, compared with the other feathers.",
+   "key_sha256": "95d4c552a27e43c499b5ccde48d0105718f7403400bcaf8066d1d9b034fede14",
+   "note": "The grounds say the subspecies differ 'according to the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Depending on the subspecies, a bird may be greyish, purplish-blue or greenish, with a shoulder patch that is whitish, dark blue or lavender.",
+   "key_sha256": "89ba12f4896cbcb1128c733faaae1661582463ce8d041b72f951178467e33c6c",
+   "note": "The grounds say 'they may be […]'. The line keeps the hedge 'may' and lists the same colours in another order.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "How long: 16–18 cm",
+   "key_sha256": "573aca59ead2823e777cc7815d1cd43505947f21921246d4cb0e7bc745f6aec5",
+   "note": "The grounds say '16–18 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "How heavy: 30–40 g",
+   "key_sha256": "cef9fbee3b1c2cae7beeab919348c0e870b646b34a465850088924740b46d723",
+   "note": "The grounds say 'weighs 30–40 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "look0",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It is a songbird of medium size and belongs to the family of the tanagers.",
+   "key_sha256": "4613808165ff7ec3068aa059b84fbd1b78aa100216a48aea9c75fb0dbc6d497a",
+   "note": "The grounds say 'a medium-sized […]'. Leaving out 'South American' is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It has a short bill that is quite thick.",
+   "key_sha256": "f63b4ebeaece3d48f51ff98b1361f75b742032b22c1bb6b77396513177f245e7",
+   "note": "The grounds say 'The bill is […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A male and a female look alike. A young bird’s feathers are much duller.",
+   "key_sha256": "02611cc05363bc0f21cc3f83332d78b6ec94de799ec6d4a0b3cbf5e098f09187",
+   "note": "The grounds say 'Sexes are similar […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It breeds in open woodland, in gardens and on cultivated land.",
+   "key_sha256": "30865b9add37713e2f9d3e7b868ef0a26ce21df66d5607983f76c51a10762d4b",
+   "note": "The ground says \"The breeding habitat […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It thrives around the places where people live.",
+   "key_sha256": "ba38e38b42ec81df6af534dcb46abe29274431340ff3285bbe1549f243684141",
+   "note": "The ground says \"It thrives around […].\" The line restates it plainly.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It still lives in forests as well.",
+   "key_sha256": "0e2f2f481e7c2fc02a239767d9a6a6166406fe2853834002f2daa4561d506d66",
+   "note": "The ground says \"They continue to […].\" \"Still lives in forests as well\" carries the same meaning.",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The bird is commoner in forest that grew back after slash-and-burn and abandonment than it is in primary forest.",
+   "key_sha256": "8e8e52744a21c6caebc3e80eda6c443553268475a9f58f3bc1479e97f8455041",
+   "note": "The ground says \"more common in […].\" The line matches it.",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Fruit is its main food.",
+   "key_sha256": "ae84a3e7e019287f77f79f2345618940f4d7bfce7d08cc1c2221e265e05a3271",
+   "note": "The ground says \"lives mainly on fruit.\" \"Main food\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Besides fruit it will take some nectar, and some insects and other arthropods as well.",
+   "key_sha256": "f47a70271abd268fc99d4cd6751c03bfb33d9e4c6ba79fe3126c74d59ee6e721",
+   "note": "The ground says \"will also take […].\" The line keeps \"some\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It will eat some fruit that people grow, such as papayas.",
+   "key_sha256": "55a00ba29eaf8bb942e53635d17cb7bcca5bddad4c407fda063e286bddb60c68",
+   "note": "The ground says \"will take some […].\" The line keeps \"some\" and the example.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "For wild fruits it eagerly moves for a while into pasture that people have abandoned.",
+   "key_sha256": "5d64c664b84c07c746e59cc0be70b21a5904c6370894f2859ecab4e6b52cd3ac",
+   "note": "The ground says \"eagerly move temporarily […].\" \"For a while\" renders \"temporarily\", and that people abandoned the pasture is implied by \"abandoned pasture land\".",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Where a pasture has livestock in it, findings differ: the bird forages there less often, or never.",
+   "key_sha256": "c7dc0461b6eabefca5a628514fc9d822579b70f63889ae8ebe06860dcc3396c2",
+   "note": "The ground says \"have been variously […].\" \"Findings differ\" keeps \"variously found\".",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 14 days",
+   "key_sha256": "a2551b4ea1d847b755d3f866b70dc032ad74f6e55e6d2fee0f358748fb0a86d4",
+   "note": "The ground says \"Incubation by the […].\" The figure, the unit and the female as the one incubating all match.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The eggs are whitish to grey-green, with dark marks.",
+   "key_sha256": "f65ba99a8cf94d0cfda547089ba77c1533ce168d922905efb59f405da954ce4b",
+   "note": "The grounds say \"dark-marked whitish […]\"; the line restates this.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "After the 14 days on the eggs, 17 more pass until the young fledge.",
+   "key_sha256": "0771074a65f7f0c3d1cdb2531338930a4c50c1d9e2092401265f66fd88ce72c9",
+   "note": "The grounds say \"Incubation by the […]\"; the line keeps both figures.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The nest is a deep cup. It sits high in the fork of a tree, or in a crevice of a building.",
+   "key_sha256": "ab35eb48376396abae8cab0063b090a5599dcc057f968363f67f1d8f7c3c1a4c",
+   "note": "The grounds say \"a deep cup […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Sometimes Molothrus cowbirds are parasites of the nest.",
+   "key_sha256": "8105f28db9a748fadbb00a472326deb53a577bbfab9910b6a021e0af8332a0cc",
+   "note": "The grounds say \"sometimes parasitised by […]\"; the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It is a restless, noisy and trusting bird.",
+   "key_sha256": "668eb48dec641235d6acdf7e8dea82da81719ac9258b363db0de09e727bfcdb4",
+   "note": "The grounds say \"restless, noisy, and […]\"; \"trusting\" is a plain word for \"confiding\".",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It is usually seen in pairs, and sometimes in small groups.",
+   "key_sha256": "437bf159dd492acc2d4cd71bbf7e07729eb9b86b6338743785394381c19e7a84",
+   "note": "The grounds say \"usually found in […]\"; both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its song is a squeaky twitter. Mixed into it are call notes written tseee and tsuup.",
+   "key_sha256": "966b211bc05b169575827a5fb0dc2a9cca495d3e6fe35a75418ba1af0012c2f5",
+   "note": "The grounds say \"a squeaky twittering […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "which",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Colombia, Venezuela, Brazil and Bolivia are filled whole, though the sentences name only eastern Colombia, northern Venezuela, northern Brazil and north-eastern Bolivia.",
+   "key_sha256": "673e2710d60c028732b5c039c55f0a50b771300b055641dc0e55eba0eeeeeaa6",
+   "note": "The legend shows Colombia, Venezuela, Brazil and Bolivia filled whole for \"eastern Colombia\", \"northern Venezuela\", \"northern Brazil\" and \"northeast Bolivia\", as the line says. Filling a land whole for a named part is allowed by the rulings T4 and T11, which also ask that the line under the map say so.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its range reaches from Mexico in the north down to north-eastern Bolivia and northern Brazil.",
+   "key_sha256": "0bc873f748709b79f6f8f9a5e037378b313078a5f7dd84c5c64d0b236f173484",
+   "note": "The grounds say \"from Mexico south […]\"; the line restates this.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It takes in the whole Amazon Basin, but not its far south.",
+   "key_sha256": "7be3babc7a678e220054c325ca2ad35e96e38b524dbea5f0ecf6a4e78f7e5a31",
+   "note": "The grounds say \"all of the […]\"; \"not its far south\" matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It has been introduced in two more places: Lima in Peru, and Florida in the United States.",
+   "key_sha256": "1f9c4c9fa9adca751460a757e4496263d0b9bafe46f9d0a9a8f37e00d41747ed",
+   "note": "Grounds: 'introduced to Lima […])'. Two places match; 'more' adds nothing the grounds lack beyond the native range.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "One subspecies lives only on Tobago. Another occurs in northern Venezuela, on Trinidad, in eastern Colombia and in Brazil’s far north.",
+   "key_sha256": "f53806628668c1f401d396c0bccbac57be89c1181db16ec1a2be264333d24281",
+   "note": "Matches 'T. e. berlepschi […])' and 'T. e. neosophilus ... occurs in northern […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It is common, and found widely all through its large range.",
+   "key_sha256": "5e208831168cf7197ac71a279aa82dd901e3c78c3ffc155db6da034ff32571c7",
+   "note": "Restates 'Widespread and common […]'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It prospers in some areas that people have cleared for grazing.",
+   "key_sha256": "8c58d1b6be7fc45c22146f3e4f42a11866902c996024ec0bc2852f4f7aca652b",
+   "note": "Keeps the hedge 'some' of 'prospers in some […]'.",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Buildings, and places busy with people or livestock, attract it less.",
+   "key_sha256": "ae18e19c6984c23cdaab18406b7ff201b9e364db30e0cd04f61f5e3cca364620",
+   "note": "'attract it less' matches 'is not as […]'.",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Blue jean is what people on Trinidad and Tobago call it.",
+   "key_sha256": "3c3a60bf97d56a6ad346e04ba836db2fb61a989c3994b1e07c84b9091a73afdd",
+   "note": "Matches 'On Trinidad and […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its scientific name holds a bishop: that is what the Latin word episcopus means.",
+   "key_sha256": "c07410a2de35c0919a0790a41d5f0d969db488c831c3c478436d26c2d4bd7e2a",
+   "note": "Matches 'The specific name […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a zoologist from France, described the bird in 1760. The specimen he worked from had been collected in Brazil.",
+   "key_sha256": "664f08f5afc3aa8eafd419325a01d2919c78d2904c11311fe56d121421681782",
+   "note": "Matches 'In 1760 the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "He called it L’evesque in French and Episcopus avis in Latin.",
+   "key_sha256": "f3c38f253537245dee518672c27fb49ef549c3be8d7c903d03365688b1476c15",
+   "note": "Matches 'the French name […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, added 240 species that Brisson had described to the twelfth edition of his Systema Naturae in 1766. This bird was one of them.",
+   "key_sha256": "b94b422489ce509e2cd43b288ae88f5d1a9fcac117801edceabfd52d4d53cd89",
+   "note": "Matches 'in 1766 the […] ... previously described by Brisson' and 'One of these […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "He described it tersely, named it Tanagra episcopus and cited what Brisson had written.",
+   "key_sha256": "d59a78e81d5924726b9f36ddb06949b5f27d876ac2e10d577aa70adb539dd6e3",
+   "note": "The line matches \"Linnaeus included a […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Friedrich Boie, a naturalist from Germany, placed it in the genus Thraupis in 1826.",
+   "key_sha256": "6abb95b72db1ecb6e84dda17ad24ece5fe345042fb52a2f5a39e050d3ccc6893",
+   "note": "\"by the German […]\" carries the genus Thraupis, the year and 'a naturalist from Germany'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The year 2016 saw it placed in the genus Tangara once more.",
+   "key_sha256": "e329551ca45fa444655521c0d349f5b8a5e92a56d4129d11cd76004feea3e331",
+   "note": "\"placed back in […]\" carries 'placed in Tangara once more' in 2016.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blue-gray tanager”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q883102, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "c18b7655b7119bc950d5fe69f797610020be4ff8f39c39bf9c00e005d7a83301",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan; the box gives none. The Wikidata statements read include no P2050, only mass and a range map."
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A cherry stands for fruits, and a beetle for insects.",
+   "key_sha256": "081263d03a599d1671ef6a83e19634cb97f1a192827875407aca955319d6ad0a",
+   "note": "The cherry picture was read blind as cherries and the beetle picture as a scarab beetle. Both are stand-ins for \"fruits\" and \"insects\", which the article names as food (\"lives mainly on […]\").",
+   "rests_on": [
+    "wp:Agricultural_ecology/p1/s2",
+    "wp:Breeding_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Mexico is not filled: the first line below names it only as the end from which the range starts. Peru and the United States are not filled either: the bird was introduced to Lima and to Florida. The Amazon Basin has no fill of its own.",
+   "key_sha256": "7022b336de2a44b230922b3e297ab8863367351b167d00dc6924ca20c4e3a643",
+   "note": "The map fills Colombia, Venezuela, Trinidad (main part), Tobago, Brazil and Bolivia, and does not fill Mexico, Peru or the United States. \"from Mexico south to\" names Mexico only as the end of the range, and \"introduced to Lima […])\" is as the line says. The Amazon Basin is not an area of the map. No told ruling is gone against.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "275f7be8e7f473381195ddfc7f246aa82f10d460d4eb7536a3a640563c714cc3",
+   "note": "\"T. e. neosophilus … occurs in … eastern Colombia\" names a part of Colombia as a place of the bird. Under T4, T5 and T11 a named part may fill the land whole.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "72da8a9bb60e9e258cac1aac7df81d6fb04dc239af47c7ae3e7d61ddf09fc2df",
+   "note": "\"occurs in northern Venezuela\" names a part of Venezuela as a place of the bird. Under T4, T5 and T11 a named part fills the land whole.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a3d30ac1fadfa3c35eb0f8849a3efa95eae8e5b8cdce3b48ed87aa3c58ea588a",
+   "note": "\"occurs in … Trinidad\" names Trinidad with no hedge as a place of the bird. Per T12, Trinidad (main part) is filled apart from Tobago.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e08b6bc49e5a90a70542bad8a6512bd3758046d6faf7a6ef920ced9b129af487",
+   "note": "\"T. e. berlepschi […])\" names Tobago as a place of the bird, with no hedge. Per T13, Tobago is its own area of the map.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "doubt",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4e52f651b3066aeed1181bf4463cedf9a69d40f3a7c39af894ea7036f9fa54f1",
+   "note": "The words are \"from Mexico south to … northern Brazil\", which can be read as only the southern limit of the range; limit words (\"south to …\") are not drawn. Under T10 a named part may fill the land whole, but it is unclear the sentence states the bird lives in Brazil rather than ranging up to it, though \"all of the […]\" leans that way.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "doubt",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeast Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "33b312cb10f260c191ce6f30e2de1fdd5d8a8cc9d0ef7761ff3195a4cffb55f7",
+   "note": "\"from Mexico south […]\" gives northeast Bolivia as the end of the range; limit words (\"south to …\") are not drawn. Filling a part whole is allowed by T10, but whether the sentence says the bird lives in Bolivia is unclear.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "82eca440375fed6ff4a3674268ed412f712bd9da54f6432fa5c5f4d26648b5ca",
+   "note": "The sentence says \"evaluated as Least […]\" and gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Shades of blue",
+   "key_sha256": "c9a4a528cdef65787b657ff23c46671ee70bfb92278f13d2b49c9f84d1a28848",
+   "note": "The grounds speak of light and darker blue, a shoulder patch of a different shade […], and subspecies differing by \"the exact hue […]\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The bird’s weight",
+   "key_sha256": "4073ec9802ddba45f448330e51827045009a27238a756044bba1008705d9e52e",
+   "note": "The ground says the bird \"weighs 30–40 g\", which is the figure the row stands beside.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Weight at birth, on Wikidata",
+   "key_sha256": "00abd3bd15289546ab9809434aa95e909bd355274ef22c86b20ffa8a750c4217",
+   "note": "Wikidata gives \"mass: 3.13 gram\" with the role \"birth weight\", so the row name matches.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3d4327ae1e2364ab15fc1ef392402855773e419768c0a6145b2b6842368592f3",
+   "note": "What stands under the title is length, weight, birth weight, size class, bill shape and plumage of the sexes and young, all of it size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "28a5129fa2fca94455826c3fca4586fc32f87e1b8d6fa05a6c8d61d58aab34c9",
+   "note": "The ground says \"One to three […] … eggs are laid\", which is the clutch the label names.",
+   "rests_on": [
+    "wp:Breeding_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "26001",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4e52f651b3066aeed1181bf4463cedf9a69d40f3a7c39af894ea7036f9fa54f1",
+   "note": "The words \"from Mexico south to … northern Brazil, all […]\" give a named part of Brazil as where the range ends. T10 and T5 let a named part fill the land whole, and under T11 ('an end that joins') an end is filled where it joins other fills, which the Amazon Basin range does here.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thraupis episcopus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "26001",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeast Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "33b312cb10f260c191ce6f30e2de1fdd5d8a8cc9d0ef7761ff3195a4cffb55f7",
+   "note": "The words \"south to northeast Bolivia\" name a part of Bolivia as where the range ends. T10 lets a named part fill the land whole, and T11 fills an end of range that joins the other fills; the item does not show those fills, but the range reaches Bolivia unbroken from Mexico.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

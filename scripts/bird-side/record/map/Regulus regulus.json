@@ -1,0 +1,86 @@
+{
+ "bird": "Regulus regulus",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "a common enough bird in Great Britain",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "a common enough bird in Great Britain",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "a common enough bird in Great Britain",
+   "fact": "map1"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "Iceland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BEL",
+   "kind": "lives",
+   "words": "Belgium, Norway, and Finland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Belgium, Norway, and Finland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "Belgium, Norway, and Finland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "the Canary Islands",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "lives",
+   "words": "the Azores",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "southern Siberia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Japan",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Heligoland is an isolated rock",
+   "why": "by the book’s own words an isolated rock; the passage names a sea and the mouth of a river for it, and no land that the map could fill",
+   "fact": "nd1"
+  }
+ ]
+}

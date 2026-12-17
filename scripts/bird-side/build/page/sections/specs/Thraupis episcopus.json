@@ -1,0 +1,660 @@
+{
+ "bird": "Thraupis episcopus",
+ "slug": "blue-grey-tanager",
+ "name": "Blue-Grey Tanager",
+ "sources": {
+  "wikipedia": "Blue-gray_tanager",
+  "wikidata": "Q883102",
+  "wikidata_status": "Q28920876"
+ },
+ "why": [
+  "The article tells this bird first by its colour: two blues on the body, a third on the shoulder, and fourteen subspecies that are told apart by those blues. So the lead is the blues, with the count of the subspecies as its figure.",
+  "The bird has no book and no picture: the page rests on the article, on Wikidata and on the card’s nest. The article is short, so the few words of its own that a page may show are spent on the figures (length, weight, clutch, days on the eggs, subspecies) and on the six names of the map; the song is told in a line and not in a block."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Shades of blue",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown bird is light bluish on its head and underside, and a darker blue on its upper side.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead2",
+      "say": "Its shoulder patch is blue too, but of another shade.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Recognized subspecies",
+       "stat": {
+        "id": "subsp",
+        "fig": "14",
+        "unit": "subspecies",
+        "as": "14 recognized subspecies",
+        "on": [
+         "wp:Taxonomy/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "What sets the subspecies apart is the exact blue that the shoulder patch has, compared with the other feathers.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Depending on the subspecies, a bird may be greyish, purplish-blue or greenish, with a shoulder patch that is whitish, dark blue or lavender.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–18",
+        "unit": "cm",
+        "as": "16–18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "30–40",
+        "unit": "g",
+        "as": "30–40 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s weight",
+        "of": "weight"
+       },
+       {
+        "label": "Weight at birth, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look0",
+      "say": "It is a songbird of medium size and belongs to the family of the tanagers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1",
+      "say": "It has a short bill that is quite thick.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male and a female look alike. A young bird’s feathers are much duller.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open woodland, in gardens and on cultivated land.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It thrives around the places where people live.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It still lives in forests as well.",
+      "on": [
+       "wp:Agricultural_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "The bird is commoner in forest that grew back after slash-and-burn and abandonment than it is in primary forest.",
+      "on": [
+       "wp:Agricultural_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit is its main food.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Besides fruit it will take some nectar, and some insects and other arthropods as well.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Agricultural_ecology/p1/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Breeding_and_habitat/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for fruits, and a beetle for insects."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It will eat some fruit that people grow, such as papayas.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "For wild fruits it eagerly moves for a while into pasture that people have abandoned.",
+      "on": [
+       "wp:Agricultural_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Where a pasture has livestock in it, findings differ: the bird forages there less often, or never.",
+      "on": [
+       "wp:Agricultural_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding_and_habitat/p2/s1",
+        "from": "One to three, usually two"
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "14 days",
+        "on": [
+         "wp:Breeding_and_habitat/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are whitish to grey-green, with dark marks.",
+      "on": [
+       "wp:Breeding_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "After the 14 days on the eggs, 17 more pass until the young fledge.",
+      "on": [
+       "wp:Breeding_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a deep cup. It sits high in the fork of a tree, or in a crevice of a building.",
+      "on": [
+       "wp:Breeding_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Sometimes Molothrus cowbirds are parasites of the nest.",
+      "on": [
+       "wp:Breeding_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a restless, noisy and trusting bird.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It is usually seen in pairs, and sometimes in small groups.",
+      "on": [
+       "wp:Breeding_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is a squeaky twitter. Mixed into it are call notes written tseee and tsuup.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "eastern Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "northern Venezuela"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "Trinidad"
+     }
+    },
+    {
+     "area": "su-TTG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "Tobago"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northeast Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia, Venezuela, Brazil and Bolivia are filled whole, though the sentences name only eastern Colombia, northern Venezuela, northern Brazil and north-eastern Bolivia.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Taxonomy/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Mexico is not filled: the first line below names it only as the end from which the range starts. Peru and the United States are not filled either: the bird was introduced to Lima and to Florida. The Amazon Basin has no fill of its own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range reaches from Mexico in the north down to north-eastern Bolivia and northern Brazil.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It takes in the whole Amazon Basin, but not its far south.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It has been introduced in two more places: Lima in Peru, and Florida in the United States.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "One subspecies lives only on Tobago. Another occurs in northern Venezuela, on Trinidad, in eastern Colombia and in Brazil’s far north.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is common, and found widely all through its large range.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It prospers in some areas that people have cleared for grazing.",
+      "on": [
+       "wp:Agricultural_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Buildings, and places busy with people or livestock, attract it less.",
+      "on": [
+       "wp:Agricultural_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Blue jean is what people on Trinidad and Tobago call it.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its scientific name holds a bishop: that is what the Latin word episcopus means.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Mathurin Jacques Brisson, a zoologist from France, described the bird in 1760. The specimen he worked from had been collected in Brazil.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He called it L’evesque in French and Episcopus avis in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, added 240 species that Brisson had described to the twelfth edition of his Systema Naturae in 1766. This bird was one of them.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He described it tersely, named it Tanagra episcopus and cited what Brisson had written.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Friedrich Boie, a naturalist from Germany, placed it in the genus Thraupis in 1826.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The year 2016 saw it placed in the genus Tangara once more.",
+      "on": [
+       "wp:Taxonomy/p1/s9"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Two birds studied in a national park of Colombia carried parasites in their blood; two more, examined near Turbo, had none.",
+   "on": [
+    "wp:Breeding_and_habitat/p3/s1",
+    "wp:Breeding_and_habitat/p3/s2"
+   ],
+   "why": "a finding on four birds; not worth a child’s while"
+  },
+  {
+   "say": "Blastocystis parasites commonly infect it, of a subtype that only birds had in the area studied.",
+   "on": [
+    "wp:Agricultural_ecology/p2/s1",
+    "wp:Agricultural_ecology/p2/s2"
+   ],
+   "why": "the two sentences do not say which area is meant"
+  },
+  {
+   "say": "The Latin names Brisson made do not follow the two-part system, and the commission that rules on animal names does not recognise them.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "said of all the names Brisson made, not of this bird’s alone"
+  },
+  {
+   "say": "One subspecies of the Amazon basin’s south has a white patch on the wing; one of the Amazon’s north has blue shoulders; the one on Tobago has a rump and a shoulder of a blue that is both darker and brighter.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the lead already tells how the subspecies differ; left out for length"
+  },
+  {
+   "say": "The article calls it a South American songbird.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the next sentence begins the range in Mexico; the page tells the range and leaves the continent’s word out"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blue-gray tanager”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q883102, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card writes Blue-Grey Tanager, the article blue-gray tanager. The page’s head is the card’s.",
+  "The article’s first sentence calls the bird South American; its second begins the range in Mexico. The page tells the range as the second sentence does and does not use the continent’s word.",
+  "The bird and people: one sentence has it thrive where people live, and another has it nest in a crevice of a building; a third says buildings and much activity of people or livestock attract it less. All three are on the page, each with its sentence; the page does not settle it.",
+  "The clutch stands in the article’s own words under its figure’s name: a figure cannot hold the usual number beside the span. The 17 days to fledging stand in a line: their sentence gives the number without a unit word of its own.",
+  "The weight: the article’s span is of the bird, with no word on age or sex. Wikidata’s item of the card gives one mass, 3.13 gram, marked birth weight, with a source of its own (a paper on the body sizes of birds); it stands on the ruler beside the article’s span, under a name that keeps Wikidata’s word. The item’s range map is a file without a source and is not shown. The item has no wingspan and no clutch.",
+  "The wingspan: no sentence gives one. The card prints 25 cm; a page shows only the card’s nest.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status and names no year. The line on how common the bird is rests on that same sentence.",
+  "The map rests on sentences alone: six places, six areas, all under “lives”. Colombia, Venezuela, Trinidad and Tobago rest on the sentence that tells where two subspecies occur; Brazil and Bolivia on the opening’s sentence on the range. Clauses: “part” for eastern Colombia, northern Venezuela, northern Brazil and northeast Bolivia, each filled whole since the set has no such part; “named” for Trinidad and for Tobago, which the set has as the two parts of one country.",
+  "Bolivia and Brazil stand in their sentence after “south to”, so they are also ends of the range; they touch each other and Colombia and Venezuela, so either clause fills them. The page says “part”, the plainer of the two, and the line under the legend names the parts.",
+  "Mexico is not filled. Its sentence names it as the end the range starts from, and no sentence of the article names a land between Mexico and Colombia: on the map it would stand apart from the other fills, and the rule of 6 Dec 2026 leaves such an end unfilled. The map therefore shows less than the first Range line says; the line under the map says that Mexico is not filled.",
+  "Peru and Florida are not filled: the bird was introduced to Lima and to Florida, two populations cut off from the range. The Amazon Basin is no area of the set. Brazil is named once more for the specimen of 1760 and Colombia for two studies of parasites: lands named in passing, not used for a fill. The sentence on the name blue jean names Trinidad and Tobago for a name, not for a place; the two islands are filled for the sentence on the subspecies.",
+  "Tobago is filled for a subspecies that the sentence calls endemic to it: a form of the bird that lives there and nowhere else. I took that for a place of the bird and not for a cut-off population, since Trinidad beside it is named as well.",
+  "The food pictures: the cherry stands under “fruits”, taken from the sentence on wild fruits, because a reader of pictures has held the cherry against that very word; the sentence on the main food writes the word without its last letter. Both pairs were held before as stand-ins. Nectar has no picture in the build and is said in a line.",
+  "Its names tells the genus the bird was placed in, in 1826 and in 2016, from two sentences of the article, in the page’s own words."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

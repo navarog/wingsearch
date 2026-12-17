@@ -5931,7 +5931,8 @@ the line under the passage that leads to the two pages is one run of text that d
 One box of the Emu's page,
 two of the Twite's,
 one of the Green Pheasant's,
-one of the Common Little Bittern's and one of the European Goldfinch's are such,
+one of the Common Little Bittern's,
+one of the European Goldfinch's and two of the Goldcrest's are such,
 and none of them scrolls in a window 1280px wide.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
@@ -7030,7 +7031,18 @@ it is about a two-hundred-and-ninth longer again,
 nearly nine tenths of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
-With 733 birds, on 17 Dec 2026, it is about a hundred-and-seventy-fifth longer again, all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 733 birds,
+on 17 Dec 2026,
+it is about a hundred-and-seventieth longer again,
+nearly all of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 738 birds,
+on the same day,
+it is about a four-hundred-and-twelfth longer again,
+over nine tenths of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,
