@@ -198,7 +198,8 @@ export const initialState: AppState = {
  * needs the player to know which of the two they are doing.
  *
  * `matchedCards` is the result set before the card-type toggles, so switching birds, hummingbirds and
- * bonus cards off to read nothing but rulings still draws on every card. `allowedSets` narrows each
+ * bonus cards off to read nothing but rulings still draws on every card the filters left standing (under
+ * a filter for a bird those are birds, and for a beak hummingbirds: bird-filter.ts). `allowedSets` narrows each
  * ruling's own card list, and only by expansion: a ruling that reaches 63 birds should say so rather than
  * listing the one bird whose name was typed, but an Americas ruling is not one this player can apply if
  * they do not have Americas.

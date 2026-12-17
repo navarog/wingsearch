@@ -424,7 +424,8 @@ for every choice of sets;
 and the rule against the row of chips,
 for each control alone,
 for a power colour and a food that no switched-on set has a tile for,
-and after each of 6,000 presses of a seeded row.
+and after each press of two seeded rows of 3,000 presses,
+one of them with the Fan Art Pack's switch drawn.
 In `app.reducer.spec.ts`,
 "a filter for a bird" holds the list to it:
 for each control alone the birds that fit,
@@ -13114,7 +13115,9 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   The rule takes the colours that have a tile from the card data, where the form names the sets, and the spec holds the two to each other for every choice of sets.
   The Fan Art Pack is no filter while the site does not draw its switch.
   And the state's first query, whose ranges are open to `Infinity` where the form's end at 9 points and 500 cm, is none: no form makes it.
-  `bird-filter.spec.ts` holds the rule and `whatIsSet` against each other, for each control alone and after each of 6,000 presses of a seeded row that makes every press a visitor can.
+  `bird-filter.spec.ts` holds the rule and `whatIsSet` against each other,
+  for each control alone and after each press of two seeded rows of 3,000 presses that make every press a visitor can,
+  one of them with the Fan Art Pack's switch drawn.
   **The rule writes nothing.**
   `narrowResults` in the reducer takes the cards out in one step, before the rulings are drawn from the cards that stand (see "The rulings view").
   The query,
