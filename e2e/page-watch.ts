@@ -45,6 +45,24 @@ export async function holdBack(page: Page, address: string | RegExp) {
 }
 
 /**
+ * Holds the requests for an address as `holdBack` does, and when it is told to lose them ends those
+ * that are waiting without an answer, as a connection that is gone does: the page is then told that
+ * the file could not be fetched. A request that comes while nothing is held is answered.
+ */
+export async function holdToLose(page: Page, address: string | RegExp) {
+  let waiting: ((answered: boolean) => void)[] | null = null
+  const end = (answered: boolean) => {
+    waiting?.forEach(done => done(answered))
+    waiting = null
+  }
+  await page.route(address, async route => {
+    const answered = waiting ? await new Promise<boolean>(done => waiting.push(done)) : true
+    await (answered ? route.continue() : route.abort('connectionfailed'))
+  })
+  return { hold: () => { waiting = [] }, letGo: () => end(true), lose: () => end(false) }
+}
+
+/**
  * Runs in the page before anything of it does (`page.addInitScript(watchThePage)`). It writes down
  * every layout shift the browser reports, as `window.shifts`, and, frame by frame from when a card's
  * page is in the document, whether the page shows what it holds, as `window.frames`.

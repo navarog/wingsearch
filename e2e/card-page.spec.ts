@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tabToBack, tiles, firstPage } from './fixtures'
 import { LISTED } from './languages-today'
-import { type Frame, holdBack, watchThePage } from './page-watch'
+import { type Frame, holdBack, holdToLose, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it, on the page's ground, a sheet with the card's name
@@ -21,8 +21,10 @@ const KINGFISHER = { id: 27, name: 'Belted Kingfisher' }
 const MOORHEN = { id: 88, name: 'Common Moorhen' }
 // A short column of text beside the card: its bonus cards stand right under the card and its links.
 const WOODCOCK = { id: 13, name: 'American Woodcock' }
-// The one bird the site has no species links for: its card does not say which species of a split it is.
-const WREN = { id: 672, name: 'Rufous-Naped Wren' }
+// The card whose species links cannot be fetched in the test of a page that loads. Every card of the site has
+// links, so a page that shows none is one whose file of links did not come. It is the page of the Rufous-Naped
+// Wren, the one card that had no links until 17 December 2026.
+const LINKS_LOST = { id: 672, name: 'Rufous-Naped Wren' }
 // The card the page was looked at on when its power stood on it twice.
 const BOOBY = { id: 263, name: 'Abbott\'s Booby' }
 const BOOBY_POWER = 'Draw 3 bonus cards, then discard 2. You may discard bonus cards you did not draw this turn.'
@@ -564,8 +566,9 @@ test('on a wide screen the related rulings stand open under their heading', asyn
 // a phone's layout) and widest (600px), because the links' line is as wide as the card: on a narrow
 // card it used to break in two, and on a wide one a hummingbird's two links stood beside their
 // title. The cards are a bird with a long text beside the card, one with a short text (its bonus
-// cards are next under the links), a hummingbird card, and at the two usual sizes a bird that has
-// no links.
+// cards are next under the links), a hummingbird card, and at the two usual sizes a bird whose file
+// of links cannot be fetched: its page shows no link and keeps the place all the same. (No card of
+// the site is without links; species-links.spec.ts holds a card that the file has no entry for.)
 const LINKS_PLACE = 74
 type Place = { element: number, what: string, x: number, y: number, width: number, height: number }
 /** How long a page waits for its symbols and its fonts, in milliseconds (`WHOLE_WITHIN` in the component). */
@@ -644,16 +647,19 @@ async function expectPowerTileWhole(page: Page, name: string) {
 
 for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
   test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
-    async ({ page, isMobile }) => {
+    async ({ page, isMobile, guard }) => {
     test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
     await page.setViewportSize({ width, height })
     await page.addInitScript(watchThePage)
     const symbols = await holdBack(page, '**/assets/icons/png/**')
     const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
-    const links = await holdBack(page, '**/assets/data/species/*.json')
+    const links = await holdToLose(page, '**/assets/data/species/*.json')
+    const linksFile = /\/assets\/data\/species\/[^/]+\.json$/
+    const lost: string[] = []
+    page.on('requestfailed', request => { if (linksFile.test(request.url())) lost.push(request.failure()?.errorText) })
     const place = () => sheet(page).locator('.rail app-species-links').evaluate(el => el.getBoundingClientRect().height)
 
-    for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [WREN] : [])]) {
+    for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [LINKS_LOST] : [])]) {
       const held = { symbols: card !== WOODCOCK, fonts: card !== KINGFISHER }
       if (held.symbols) symbols.hold()
       if (held.fonts) fonts.hold()
@@ -703,10 +709,20 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       expect(frames.filter(frame => !frame.control).length, `frames in which the bar of ${card.name} had no "Back"`).toBe(0)
       const before = await places(page)
 
-      links.letGo()
+      // The last card's file of links is lost: its request, which was held like the others', ends without
+      // an answer, and the page is told that the file could not be fetched.
+      if (card === LINKS_LOST) {
+        guard.mayFail.push(linksFile)
+        links.lose()
+      } else links.letGo()
       await shown(page, card)
-      if (card === WREN) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
-      else await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
+      if (card === LINKS_LOST) {
+        await expect.poll(() => lost, `requests for the links' file of ${card.name} that failed`).toEqual(['net::ERR_CONNECTION_FAILED'])
+        await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
+      } else {
+        await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
+        expect(lost, `requests for the links' file that failed, with the page of ${card.name} shown`).toEqual([])
+      }
       await page.waitForLoadState('networkidle')
       await twoFrames(page)
       // The links take exactly the place that was held, and so does their absence.
@@ -717,7 +733,7 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       // The power in words is the last tile of the card in words, which stood open through all of
       // the above. Its symbols are symbols of the sheet and were waited for with the rest, so the
       // tile is whole on the page that is shown and stays where it is.
-      if (card === KINGFISHER || card === WREN) await expectPowerTileWhole(page, card.name)
+      if (card === KINGFISHER || card === LINKS_LOST) await expectPowerTileWhole(page, card.name)
     }
   })
 }
