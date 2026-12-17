@@ -538,6 +538,16 @@ next 1700 puzzles of Birdle, as a number per day and not as a name, which
 (after giving a new bird its date in `ADDED_LATER` of `daily-schedule.ts`). It refuses to move a
 day that players have seen or will see within 30 days; `--check` writes nothing.
 
+`hints.mjs` writes `src/app/daily/daily-hints.json`: for every card that can be a day's bird, the
+sentence Birdle shows as its first hint, which is the card's printed flavour text with the bird's
+own name taken out, and for each such bird the languages whose own flavour text can be the hint.
+The rule is typed in the script, and so is the list of the cards that get no sentence
+(`NO_SENTENCE`), each with why; the script words no sentence itself and stops at a card that is in
+neither. Run it after a change of the card data or of a language's file; `--check` writes nothing,
+and `--tables <folder>` writes the changed texts, the cards without a sentence and a row for each
+language as tables for a reader. `test/daily-hints.test.mjs` holds the file to the script and the
+sentences to a reading of its own. It needs Node and nothing else.
+
 `add-strings.py` puts the page's sentences into the `Other` sheet of `i18n/template.xlsx`, has
 `transform/sync-i18n-sheets.py` copy them into every language's workbook and regenerates the
 language JSON. `list-strings.mjs` is where it gets them: the sentences as the code has them

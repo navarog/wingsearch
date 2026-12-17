@@ -1,5 +1,6 @@
 import { birdCards } from '../store/card-data'
-import { answerOf, gameOf, guessable, withGiveUp, withGuess, withHint, HINT_AFTER } from './daily-game'
+import { answerOf, gameOf, guessable, hintsAfter, withGiveUp, withGuess, withHint as withHintOf, HINT_AFTER } from './daily-game'
+import { hasSentence } from './daily-hints'
 import {
   Progress, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, isNewcomer, openProgressStore, parseProgress, serializeProgress, statsOf,
   withSeen,
@@ -15,6 +16,9 @@ function play(progress: Progress, number: number, wrong: number, win: boolean): 
   for (let i = 0; i < wrong; i++) progress = withGuess(progress, number, others[i], answer)
   return win ? withGuess(progress, number, answer, answer) : progress
 }
+
+/** The progress after the next hint of puzzle `number` is shown, if one may be. */
+const withHint = (progress: Progress, number: number) => withHintOf(progress, number, answerOf(birdCards, number))
 
 describe('daily game', () => {
   // A stored guess is a hash of the bird's scientific name, and a game is read back by it. Two
@@ -65,18 +69,40 @@ describe('daily game', () => {
     expect(withGiveUp(lost, 3)).toBe(lost)
   })
 
-  it('offers the first hint after three guesses and the second after five, and shows none unasked', () => {
-    expect(HINT_AFTER).toEqual([3, 5])
+  // The first hint is a sentence about the bird, where the bird has one; the set and the letter
+  // come after it, where they were while they were the only two: after three guesses and after five.
+  it('offers the sentence and the set after three guesses and the letter after five, and shows none unasked', () => {
+    expect(HINT_AFTER).toEqual([3, 3, 5])
+    expect(hasSentence(answerOf(birdCards, 3))).toBe(true)
+    expect(hintsAfter(answerOf(birdCards, 3))).toEqual([3, 3, 5])
     const offered = (wrong: number) => gameOf(play(emptyProgress(), 3, wrong, false), 3, birdCards).hintsOffered
-    expect([0, 1, 2, 3, 4, 5, 6, 7].map(offered)).toEqual([0, 0, 0, 1, 1, 2, 2, 2])
+    expect([0, 1, 2, 3, 4, 5, 6, 7].map(offered)).toEqual([0, 0, 0, 2, 2, 3, 3, 3])
     let progress = play(emptyProgress(), 3, 2, false)
     expect(withHint(progress, 3)).toBe(progress)
     progress = withHint(play(emptyProgress(), 3, 3, false), 3)
     expect(gameOf(progress, 3, birdCards).hints).toBe(1)
-    expect(withHint(progress, 3)).toBe(progress)
-    progress = withHint(play(progress, 3, 5, false), 3)
+    progress = withHint(progress, 3)
     expect(gameOf(progress, 3, birdCards).hints).toBe(2)
     expect(withHint(progress, 3)).toBe(progress)
+    progress = withHint(play(progress, 3, 5, false), 3)
+    expect(gameOf(progress, 3, birdCards).hints).toBe(3)
+    expect(withHint(progress, 3)).toBe(progress)
+  })
+
+  it('offers a bird without a sentence the first hint after three guesses and the second after five, and shows none unasked', () => {
+    // The first day whose bird has no sentence in the hints' file: its hints are the set and the letter alone.
+    const number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].find(day => !hasSentence(answerOf(birdCards, day)))
+    expect(hintsAfter(answerOf(birdCards, number))).toEqual([3, 5])
+    const offered = (wrong: number) => gameOf(play(emptyProgress(), number, wrong, false), number, birdCards).hintsOffered
+    expect([0, 1, 2, 3, 4, 5, 6, 7].map(offered)).toEqual([0, 0, 0, 1, 1, 2, 2, 2])
+    let progress = play(emptyProgress(), number, 2, false)
+    expect(withHint(progress, number)).toBe(progress)
+    progress = withHint(play(emptyProgress(), number, 3, false), number)
+    expect(gameOf(progress, number, birdCards).hints).toBe(1)
+    expect(withHint(progress, number)).toBe(progress)
+    progress = withHint(play(progress, number, 5, false), number)
+    expect(gameOf(progress, number, birdCards).hints).toBe(2)
+    expect(withHint(progress, number)).toBe(progress)
   })
 
   it('leaves the other days alone', () => {
