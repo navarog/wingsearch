@@ -14,12 +14,18 @@ import { tmpdir } from 'node:os'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { FILE, NO_SENTENCE, make, written } from '../scripts/daily/hints.mjs'
-import { inPool, scheduleKey } from '../src/app/daily/daily-schedule.ts'
+import { inPool } from '../src/app/daily/daily-schedule.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const read = path => readFileSync(join(root, path), 'utf8')
 const cards = [...JSON.parse(read('src/assets/data/master.json')), ...JSON.parse(read('src/assets/data/hummingbirds.json'))]
 const pool = cards.filter(inPool)
+/**
+ * What the file knows a bird by: the scientific name its card has today. The script writes the file by
+ * that name and the page reads it by that name, so a name that is corrected moves with the card data.
+ * The older name that the schedule keeps for such a bird (`KNOWN_AS`) is the schedule's alone.
+ */
+const keyOf = card => card['Scientific name']
 const WAY_OUT = 'Run `node scripts/daily/hints.mjs --tables <a folder>`, read every row of its two tables that is new, and commit the file.'
 const file = (() => {
   try { return JSON.parse(read(FILE)) } catch { return assert.fail(`${FILE} is not there, or is no JSON. ${WAY_OUT}`) }
@@ -86,15 +92,15 @@ test('the reading of words finds a name in a sentence: the word, its plural, a p
 // ---------------------------------------------------------------------------------------------
 
 test('every card that can be a day\'s bird has a sentence or stands in the typed list with why, never both, and no other card has one', () => {
-  assert.equal(new Set(pool.map(scheduleKey)).size, pool.length, 'two cards of the pool share a scientific name')
-  const keys = new Set(pool.map(scheduleKey))
+  assert.equal(new Set(pool.map(keyOf)).size, pool.length, 'two cards of the pool share a scientific name')
+  const keys = new Set(pool.map(keyOf))
   const listed = new Map(pool.map(card => [card['Common name'], card]))
   for (const [name, reason] of Object.entries(NO_SENTENCE)) {
     assert.ok(listed.has(name), `the typed list names "${name}", which is no card that can be a day's bird`)
     assert.ok(typeof reason === 'string' && reason.trim().length >= 8, `the typed list gives no reason for ${name}`)
   }
   for (const card of pool) {
-    const has = scheduleKey(card) in file.hints
+    const has = keyOf(card) in file.hints
     const none = card['Common name'] in NO_SENTENCE
     assert.ok(has || none, `${card['Common name']} has neither a sentence nor a place in the typed list. ${WAY_OUT}`)
     assert.ok(!(has && none), `${card['Common name']} has a sentence and stands in the typed list`)
@@ -111,7 +117,7 @@ test('every card that can be a day\'s bird has a sentence or stands in the typed
 test('no sentence holds a word of its bird\'s name or of its scientific name, but for the plain words; a plural counts as its word', () => {
   const faults = []
   for (const card of pool) {
-    const hint = file.hints[scheduleKey(card)]
+    const hint = file.hints[keyOf(card)]
     if (hint === undefined) continue
     const held = namesIn(hint, [card['Common name'], card['Scientific name']])
     if (held.length) faults.push(`${card['Common name']}: "${hint}" holds ${held.join(', ')}`)
@@ -191,7 +197,7 @@ test('a sentence is its printed text, or differs from it only where the rule\'s 
 
   const faults = []
   for (const card of pool) {
-    const hint = file.hints[scheduleKey(card)]
+    const hint = file.hints[keyOf(card)]
     if (hint === undefined) continue
     const printedText = String(card['Flavor text'] ?? '').trim()
     if (!printedText) faults.push(`${card['Common name']} has a sentence and no flavour text`)
@@ -256,7 +262,7 @@ test('the rule for bent words finds a name in a translated sentence', () => {
 
 test('a language\'s own text is a hint only for a bird it names itself, and only where the text holds no word of the bird\'s names', () => {
   const languages = readdirSync(join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json')).map(name => name.replace(/\.json$/, ''))
-  const byKey = new Map(pool.map(card => [scheduleKey(card), card]))
+  const byKey = new Map(pool.map(card => [keyOf(card), card]))
   const faults = []
   const listed = new Map(languages.map(code => [code, []]))
   for (const [key, codes] of Object.entries(file.own)) {

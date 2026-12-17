@@ -3,7 +3,7 @@ import { birdCards } from '../store/card-data'
 import { hintsAfter } from './daily-game'
 import Hints from './daily-hints.json'
 import { hasSentence, sentenceOf } from './daily-hints'
-import { inPool, scheduleKey } from './daily-schedule'
+import { KNOWN_AS, inPool, scheduleKey } from './daily-schedule'
 
 // The sentence that is a day's first hint, as the page is handed it. The sentences themselves are
 // a file that a script makes (scripts/daily/hints.mjs) and a data test holds to naming no bird
@@ -17,7 +17,7 @@ describe('the sentence that is the first hint', () => {
     : { ...card, translated: ['Common name'] }) as BirdCard
   /** The first bird of the pool whose sentence a language has as its own, by the file, and that language. */
   const [ownKey, ownCodes] = Object.entries(file.own)[0]
-  const own = pool.find(card => scheduleKey(card) === ownKey)
+  const own = pool.find(card => card['Scientific name'] === ownKey)
   const code = ownCodes.split(' ')[0]
 
   it('is the file\'s for a bird that has one, and a bird without one has the two hints every bird had', () => {
@@ -26,7 +26,7 @@ describe('the sentence that is the first hint', () => {
     expect(withOne.length).toBe(Object.keys(file.hints).length)
     expect(without.length).toBeGreaterThan(0)
     for (const card of withOne.slice(0, 40)) {
-      expect(sentenceOf(card, 'en')).toEqual({ text: file.hints[scheduleKey(card)], english: true })
+      expect(sentenceOf(card, 'en')).toEqual({ text: file.hints[card['Scientific name']], english: true })
       expect(hintsAfter(card)).toEqual([3, 3, 5])
     }
     for (const card of without.slice(0, 40)) {
@@ -54,5 +54,24 @@ describe('the sentence that is the first hint', () => {
     // A language that sets no spaces between its words is listed for no bird.
     expect(Object.values(file.own).some(codes => codes.split(' ').includes('ja'))).toBe(false)
     expect(sentenceOf(inLanguage(own, '日本語の文。'), 'ja')).toEqual(english)
+  })
+
+  it('is found by the name the card has today, also for a bird the schedule knows by an older name', () => {
+    // The script writes the file by the card's scientific name. The schedule keeps an older name for a bird whose
+    // name was corrected, so that its days stay its own; asked by that older name, the file would have no sentence
+    // for the bird, and running the script again would not give it one.
+    const name = own['Scientific name']
+    expect(scheduleKey(own)).toBe(name)
+    KNOWN_AS[name] = 'Avis prior'
+    try {
+      expect(scheduleKey(own)).toBe('Avis prior')
+      expect(hasSentence(own)).toBe(true)
+      expect(sentenceOf(own, 'en')).toEqual({ text: file.hints[name], english: true })
+      const text = 'Dieser Vogel lebt in den Bergen.'
+      expect(sentenceOf(inLanguage(own, text), code)).toEqual({ text, english: false })
+      expect(hintsAfter(own)).toEqual([3, 3, 5])
+    } finally {
+      delete KNOWN_AS[name]
+    }
   })
 })

@@ -498,7 +498,9 @@ with the next one press away.
 the card's own flavour text where the hints' file lists the bird for the language,
 and the English sentence,
 which says that it is English,
-everywhere else.
+everywhere else;
+and a bird to being found by the scientific name its card has today,
+also where the schedule knows it by an older one.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -11294,6 +11296,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The rule is typed in the script.
   Where a text names its bird, by the whole name or by the end of it, the name gives way to "this bird", "these birds", "bird" or "birds", and nothing else of the text changes.
   A text that still holds a word of the bird's English name or of its scientific name after that has no sentence.
+  The page finds a bird's sentence by the scientific name its card has today (`daily-hints.ts`), which is the name the script writes the file by.
+  The older name that the schedule keeps for a bird whose name was corrected (`KNOWN_AS`) is the schedule's alone: asked by it, the file would have no sentence for such a bird.
   Neither has a text that reads badly without the name or says something else without it.
   The script's typed list (`NO_SENTENCE`) names each such card with its reason, and the script stops at a card that is in neither.
   A word counts as a name's word as it stands,
