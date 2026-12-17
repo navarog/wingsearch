@@ -434,6 +434,8 @@ and the hummingbirds only for a beak;
 a sentence that takes a bonus card's birds out and one that asks for a power;
 a sentence that names every power colour,
 which narrows no control of the form and is such a filter by what the reducer hands the rule;
+a sentence that names the hummingbirds beside a property their card does not show,
+which lists none;
 the switches of the kinds of card left as they are and every card back once the filter is taken back;
 a word and a filter together;
 a word that finds only bonus cards beside a filter;
@@ -7060,6 +7062,14 @@ The Fan Art Pack's phrase is one it knows only while the site has that filter (s
   and where it asks for a power,
   or for none,
   no hummingbird.
+  **A sentence that names the hummingbirds beside a property their card does not show lists no card**,
+  as that property's own control lists no hummingbird:
+  `forest hummingbirds`,
+  `cheap hummingbirds`,
+  `small hummingbirds`,
+  `hummingbirds with no nest` and `hummingbirds with white power` each listed the hummingbird cards until December 2026,
+  by what their data fills in.
+  `left facing hummingbirds` lists the ones whose beak points left, and `americas hummingbirds` all of them: a set is no property of a bird.
 - **Removing a chip turns its words back into text.**
   `SearchQuery.asText` lists the phrases the player removed; the reader leaves their words to the text search, kept exactly as typed.
   It takes a removed phrase out *after* the sentence is read,

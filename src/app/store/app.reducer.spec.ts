@@ -720,6 +720,17 @@ describe('appReducer', () => {
       expect(counts(state)).toEqual({ birds: 0, hummingbirds: 0, bonus: 0 })
     })
 
+    it('shows no hummingbird for a sentence that names them beside a property their card does not show', () => {
+      const listed = (main: string) => counts(search({ main }))
+      const BESIDE = ['forest hummingbirds', 'cheap hummingbirds', 'small hummingbirds', 'hummingbirds with no nest',
+        'hummingbirds 0 points']
+
+      BESIDE.forEach(main => expect(listed(main)).withContext(main).toEqual({ birds: 0, hummingbirds: 0, bonus: 0 }))
+      // Beside the one property their card shows, and beside a set, which is no property of a bird, they are listed.
+      expect(listed('left facing hummingbirds')).toEqual({ birds: 0, hummingbirds: 34, bonus: 0 })
+      expect(listed('americas hummingbirds')).toEqual({ birds: 0, hummingbirds: TOTAL_HUMMINGBIRDS, bonus: 0 })
+    })
+
     it('leaves the switches of the kinds of card as they are, and has every card again once the filter is taken back', () => {
       const filtered = search({ nest: only(start.nest, 'bowl') })
       const back = search({}, filtered)
