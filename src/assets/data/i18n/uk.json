@@ -16124,6 +16124,39 @@
     },
     "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.": {
       "Translated": null
+    },
+    "A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.": {
+      "Translated": null
+    },
+    "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: \u201c{says}\u201d The book's list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate's own title was not read.": {
+      "Translated": null
+    },
+    "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has {card}, this card's scientific name. The plate bears no number: its number is from its volume's list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.": {
+      "Translated": null
+    },
+    "The plate also letters the imprint of a firm, {firm}, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago.": {
+      "Translated": null
+    },
+    "The page of this scan names no bird: the scan is page {page} of its book. Beside the figure the print letters the number {number} alone; the text of that number on the same page names the bird {race}, the name of a race of this card's species, broken over two lines, and the book's table of its birds gives that name with that page. The credit names the card's bird and does not say the race.": {
+      "Translated": null
+    },
+    "The figure bears no signature. The credit names the one whom the book's title, as the page of this scan gives it, names for the book's drawings; the page's author field names the one who wrote the book before that one.": {
+      "Translated": null
+    },
+    "The page of this scan gives no date. The year in the credit is the one that the page of the book's category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read.": {
+      "Translated": null
+    },
+    "The data inside the scan's file name {library} as the file's provider, its source and its author, and hold two addresses on that library's site, under the words {under}. The plate is shown on the ground its credit names.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. A printed catalogue has that name in the list of names under the heading of one species and cites this plate's work there, with its volume {volume}; the same list has {card}, this card's scientific name. The plate bears no number, and the number of the plate that the catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.": {
+      "Translated": null
+    },
+    "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.": {
+      "Translated": null
     }
   },
   "parameters": {

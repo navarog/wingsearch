@@ -231,6 +231,15 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
+  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string, volume?: string }
+  | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
+  | { kind: 'maker-line-cut-off' }
+  | { kind: 'stone-by-a-firm', firm: string }
+  | { kind: 'name-tie-figure-number', page: string, number: string, race: string }
+  | { kind: 'maker-by-title-words' }
+  | { kind: 'year-by-the-works-category' }
+  | { kind: 'file-data-terms-of-use', library: string, under: string }
+  | { kind: 'maker-initial-unsure' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -979,6 +988,125 @@ export const NOTE_MAKER_NOT_A_PERSON = phrase('The artist\'s name in this credit
 export const NOTE_DATE_OF_THE_ALBUM = phrase('The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.')
 
 /**
+ * A name tied through a printed catalogue that enters the very plate (answered on 17 December 2026),
+ * for a leaf of a book on which no name was read: a printed catalogue cites the plate's own work,
+ * volume and plate under the name its own book gives the plate, under the heading of one species,
+ * and the list of names under that heading has a name that Wikispecies gives as the one the card's
+ * species was first described under. `{name}` is the name the plate is entered under and `{first}`
+ * that first name. The sentence does not say that the catalogue's plate is this plate for certain:
+ * it says what the catalogue enters, that it is quoted as a machine read its scan, on what the last
+ * step rests, and that no present-day authority was asked.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE = phrase('A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card\'s species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.')
+
+/**
+ * A printed name that the scan cuts off (answered on 17 December 2026), for a leaf of a book: the
+ * scan ends above the foot of the plate's title, and what is left of its letters settles no word.
+ * `{heading}` is how the leaf of text beside the plate is headed (its scientific name and, where it
+ * has one, its English name), `{says}` the words by which that leaf speaks of its plate, in the
+ * book's own words, and `{plate}` the number the book's list of plates gives that name. The
+ * sentence gives no letter of the cut title, and says that the title was not read. How the name
+ * reaches the card's bird is said by another note.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_PRINTED_NAME_CUT_OFF = phrase('The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: “{says}” The book\'s list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate\'s own title was not read.')
+
+/**
+ * A maker's line that the scan cuts off (answered on 17 December 2026), for a leaf of a book: the
+ * scan ends in the plate's lower margin and cuts off the small line where the plates of the book
+ * name who drew them and put them on stone. The sentence has no place and names nobody: not the
+ * book's author either, whom no line of this print was read to name as the one who drew it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_LINE_CUT_OFF = phrase('The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.')
+
+/**
+ * The second wording of a name tied through a printed catalogue that enters the very plate (answered
+ * on 17 December 2026): for a leaf that letters the name itself, where the list of names under the
+ * catalogue's one heading holds the card's scientific name. `{name}` is the name the plate letters,
+ * under which the catalogue enters it, and `{card}` the card's scientific name. The sentence does not
+ * say that the catalogue's plate is this plate for certain: it says that the plate bears no number and
+ * where its number is from, that the catalogue is quoted as a machine read its scan, and that no
+ * present-day authority was asked. A name that was first given to another bird is said by the credit's
+ * own sentence for that (`NAME_OF_ANOTHER`).
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED = phrase('The plate letters this bird {name}. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has {card}, this card\'s scientific name. The plate bears no number: its number is from its volume\'s list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.')
+
+/**
+ * The third wording of a name tied through a printed catalogue that enters the very plate (answered
+ * on 17 December 2026): for a leaf that letters the name itself and bears no number, whose volume's
+ * list of plates gives it none either. `{name}` is the name the plate letters, `{card}` the card's
+ * scientific name, which the catalogue's list holds, and `{volume}` the volume of the plate's work
+ * that the catalogue's line cites, as the title page of the plate's own book letters it. The
+ * sentence does not say that the catalogue's plate is this plate: it says that the plate bears no
+ * number and that the number of the plate the catalogue cites was held against none.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME = phrase('The plate letters this bird {name}. A printed catalogue has that name in the list of names under the heading of one species and cites this plate\'s work there, with its volume {volume}; the same list has {card}, this card\'s scientific name. The plate bears no number, and the number of the plate that the catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.')
+
+/**
+ * A firm that the plate letters as having put it on stone and coloured it (answered on 17 December
+ * 2026), for a leaf of a book on the ground of a painter who died by 1955. `{firm}` is the firm's
+ * name as the record of the book gives it. The sentence names nobody of the firm and gives the firm
+ * no year: it says that no year of death was read for the firm, that who of the firm worked on the
+ * stone was read nowhere, and that the plate therefore does not stand on the ground of makers who
+ * died more than 100 years ago.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_STONE_BY_A_FIRM = phrase('The plate also letters the imprint of a firm, {firm}, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago.')
+
+/**
+ * A figure of a page of several that the number printed beside it ties to its bird (answered on 17
+ * December 2026), on a file whose own page names no bird. `{page}` is the page's number, `{number}`
+ * the number the print letters beside the figure, and `{race}` the name by which the text of that
+ * number names the bird: the card's scientific name with the name of a race after it, which the
+ * print breaks over two lines. The sentence does not say that the bird drawn is of that race: the
+ * credit names the card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_FIGURE_NUMBER = phrase('The page of this scan names no bird: the scan is page {page} of its book. Beside the figure the print letters the number {number} alone; the text of that number on the same page names the bird {race}, the name of a race of this card\'s species, broken over two lines, and the book\'s table of its birds gives that name with that page. The credit names the card\'s bird and does not say the race.')
+
+/**
+ * A maker whom the words of the book's title name, where the figure bears no signature (answered on
+ * 17 December 2026), on a file whose page gives the book's title in its Description. The sentence
+ * has no place: the credit's first line names the one it speaks of. It does not say that this
+ * figure is signed, and it does not say that no other figure of the page is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_BY_TITLE_WORDS = phrase('The figure bears no signature. The credit names the one whom the book\'s title, as the page of this scan gives it, names for the book\'s drawings; the page\'s author field names the one who wrote the book before that one.')
+
+/**
+ * A year that the page of the scan does not give (answered on 17 December 2026): it is the year of
+ * the book by the page of its category at Wikimedia Commons and by the record of a scan of a copy
+ * of it at the Internet Archive. The sentence has no place: the year stands in the credit's first
+ * line. It does not say which printing of the book the scan shows.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_BY_THE_WORKS_CATEGORY = phrase('The page of this scan gives no date. The year in the credit is the one that the page of the book\'s category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read.')
+
+/**
+ * What the data inside a scan's file say of a provider and of terms of use (answered on 16 December
+ * 2026). `{library}` is the library that the file's data name as its provider, its source and its
+ * author, which the credit names as where the scan comes from, and `{under}` the names of the two
+ * rows of the data that hold an address, each in quotation marks. The sentence does not say what
+ * stands at the addresses, and neither that the library allows the use nor that it does not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FILE_DATA_TERMS_OF_USE = phrase('The data inside the scan\'s file name {library} as the file\'s provider, its source and its author, and hold two addresses on that library\'s site, under the words {under}. The plate is shown on the ground its credit names.')
+
+/**
+ * A maker's line of which one initial was not read for certain (answered on 17 December 2026): the
+ * print's small line names the maker with two initials before the name, and neither of two readers
+ * read the second for certain. The sentence has no place and gives no initial: the credit's first
+ * line has the maker's name, which is the name of the one whom the record of the book names with
+ * both initials.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_INITIAL_UNSURE = phrase('The print\'s small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1051,6 +1179,11 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined && note.volume !== undefined)
+    // eslint-disable-next-line max-len
+    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card }, third: { place: '{volume}', fill: note.volume } }
+  if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined)
+    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
     const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
     return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }
@@ -1138,6 +1271,19 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
     case 'maker-not-a-person': return { text: NOTE_MAKER_NOT_A_PERSON }
     case 'date-of-the-album': return { text: NOTE_DATE_OF_THE_ALBUM }
+    // eslint-disable-next-line max-len
+    case 'name-tie-catalogue-plate': return { text: NOTE_NAME_TIE_CATALOGUE_PLATE, place: '{name}', fill: note.name, second: { place: '{first}', fill: note.first } }
+    // eslint-disable-next-line max-len
+    case 'printed-name-cut-off': return { text: NOTE_PRINTED_NAME_CUT_OFF, place: '{heading}', fill: note.heading, second: { place: '{says}', fill: note.says }, third: { place: '{plate}', fill: note.plate } }
+    case 'maker-line-cut-off': return { text: NOTE_MAKER_LINE_CUT_OFF }
+    case 'stone-by-a-firm': return { text: NOTE_STONE_BY_A_FIRM, place: '{firm}', fill: note.firm }
+    // eslint-disable-next-line max-len
+    case 'name-tie-figure-number': return { text: NOTE_NAME_TIE_FIGURE_NUMBER, place: '{page}', fill: note.page, second: { place: '{number}', fill: note.number }, third: { place: '{race}', fill: note.race } }
+    case 'maker-by-title-words': return { text: NOTE_MAKER_BY_TITLE_WORDS }
+    case 'year-by-the-works-category': return { text: NOTE_YEAR_BY_THE_WORKS_CATEGORY }
+    // eslint-disable-next-line max-len
+    case 'file-data-terms-of-use': return { text: NOTE_FILE_DATA_TERMS_OF_USE, place: '{library}', fill: note.library, second: { place: '{under}', fill: note.under } }
+    case 'maker-initial-unsure': return { text: NOTE_MAKER_INITIAL_UNSURE }
     default: return null
   }
 }
