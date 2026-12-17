@@ -3590,6 +3590,32 @@ beside the note for a year of the whole work,
 with a year or a sentence on the printing typed into it,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for what the data inside a scan's file say of a provider and of terms of use,
+on a file of the pack whose credit names where its scan comes from,
+changed so that its record quotes rows of its page's table of embedded data:
+which passes with the library's name and the names of the two rows that hold an address in its credit,
+and is refused with a row that the record does not quote or quotes under another name,
+with a row that holds an e-mail address,
+with a row twice,
+with words of another field,
+with nothing quoted,
+without the row of the source,
+with a row of the author that names somebody else,
+with one address,
+with two addresses of two sites,
+with another row beside them,
+with a library that the credit does not name and without a library,
+on a record that stands on the waiver of a file's maker and on one that stands on a licence alone,
+on a record whose page's table has a row that names software without the note for that,
+with a sentence that says what the terms are,
+with what stands at an address typed into it,
+twice in a record,
+and on the made-up leaf of a book;
+with the note for a file whose data name a program beside it,
+a row that names software is no refusal of this note.
+It runs `check-fetched.py` on its made-up file page with such a note:
+which passes where the page's table has every quoted row,
+and is refused with a row that the page's table does not show and with a row of another value.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -21223,6 +21249,43 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_BY_THE_WORKS_CATEGORY` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Common Pauraque's plate (card 621) carries the note since 17 December 2026, which came into the pack with it.
+  **One kind of note that was answered on 16 December 2026 says what the data inside a scan's file say of a provider and of terms of use.**
+  `file-data-terms-of-use`:
+  the page of a file of Wikimedia Commons shows a table of the file's embedded data,
+  no row of which names software;
+  rows name a library as the file's provider,
+  as its source and as its author,
+  and two rows hold addresses on that library's site,
+  under words that speak of a copyright statement and of terms of use;
+  such rows are treated as a library that is named as holder is:
+  the plate stands on its own ground,
+  the library is named in the credit (`scan.by`),
+  and the note says what the file's data say;
+  the note has the library's name (`library`) and quotes the three rows that name it and the two that hold an address,
+  each by its name and its value,
+  each a row that the record quotes under `pageSays.embedded`;
+  the credit is given the library's name and the names of the two rows,
+  and its sentence says whom the data inside the scan's file name as its provider,
+  its source and its author,
+  that they hold two addresses on that library's site and under which words,
+  and that the plate is shown on the ground its credit names.
+  It says no more: not what stands at the addresses, not that the library allows the use, and not that it does not.
+  The addresses are not followed by anything of the repository.
+  The import refuses the note on a leaf of a book,
+  with a library that the credit does not name,
+  on a record that stands on a licence alone or on the waiver of a file's maker,
+  on a record whose page's table has a row that names software,
+  unless the note for a file whose data name a program stands beside it,
+  with a row that the record does not quote,
+  with a row that holds an e-mail address,
+  without one of the three rows that name the library,
+  with one address or with two addresses of two sites,
+  with any other row,
+  with words of another field,
+  and with a sentence typed into it that says what the terms are.
+  `check-fetched.py` holds each quoted row to the table of the fetched page, as it holds every row that a note quotes with the field `embedded data`, and did not change for the kind.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_TERMS_OF_USE` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

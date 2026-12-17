@@ -238,6 +238,7 @@ export type PlateNote =
   | { kind: 'name-tie-figure-number', page: string, number: string, race: string }
   | { kind: 'maker-by-title-words' }
   | { kind: 'year-by-the-works-category' }
+  | { kind: 'file-data-terms-of-use', library: string, under: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1073,6 +1074,16 @@ export const NOTE_MAKER_BY_TITLE_WORDS = phrase('The figure bears no signature. 
 export const NOTE_YEAR_BY_THE_WORKS_CATEGORY = phrase('The page of this scan gives no date. The year in the credit is the one that the page of the book\'s category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read.')
 
 /**
+ * What the data inside a scan's file say of a provider and of terms of use (answered on 16 December
+ * 2026). `{library}` is the library that the file's data name as its provider, its source and its
+ * author, which the credit names as where the scan comes from, and `{under}` the names of the two
+ * rows of the data that hold an address, each in quotation marks. The sentence does not say what
+ * stands at the addresses, and neither that the library allows the use nor that it does not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FILE_DATA_TERMS_OF_USE = phrase('The data inside the scan\'s file name {library} as the file\'s provider, its source and its author, and hold two addresses on that library\'s site, under the words {under}. The plate is shown on the ground its credit names.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1244,6 +1255,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'name-tie-figure-number': return { text: NOTE_NAME_TIE_FIGURE_NUMBER, place: '{page}', fill: note.page, second: { place: '{number}', fill: note.number }, third: { place: '{race}', fill: note.race } }
     case 'maker-by-title-words': return { text: NOTE_MAKER_BY_TITLE_WORDS }
     case 'year-by-the-works-category': return { text: NOTE_YEAR_BY_THE_WORKS_CATEGORY }
+    // eslint-disable-next-line max-len
+    case 'file-data-terms-of-use': return { text: NOTE_FILE_DATA_TERMS_OF_USE, place: '{library}', fill: note.library, second: { place: '{under}', fill: note.under } }
     default: return null
   }
 }

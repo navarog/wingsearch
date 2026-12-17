@@ -2462,7 +2462,14 @@ MAKER_BY_TITLE_WORDS = 'maker-by-title-words'
 # for a year of a work quote the plate's own page for the date, and this page gives none. The ground of such a record
 # does not rest on its year: a year that no page of the plate gives carries no ground.
 YEAR_BY_THE_WORKS_CATEGORY = 'year-by-the-works-category'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY)
+# What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
+# the file shows a table of the file's embedded data. No row of it names software. Rows name a library as the file's
+# provider, as its source and as its author, and two rows hold addresses on that library's site, under words that
+# speak of a copyright statement and of terms of use; neither address was followed. Such rows are treated as a library
+# that is named as holder is: the plate stands on its own ground, the library is named in the credit, and the credit's
+# note says what the file's data say, and no more.
+FILE_DATA_TERMS_OF_USE = 'file-data-terms-of-use'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -7654,6 +7661,99 @@ def works_category_year_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no year and no sentence on the printing is typed into '
                      f'the note')
     return found
+# The rows of a file's embedded data that say who gave the file out, an address as a row's whole value, and an
+# e-mail address anywhere in one.
+PROVIDER_ROW = re.compile(r'provider', re.I)
+SOURCE_ROW, AUTHOR_ROW = 'Source', 'Author'
+AN_ADDRESS = re.compile(r'https?://([\w.-]+)(?:/\S*)?')
+AN_EMAIL_ADDRESS = re.compile(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+')
+
+
+def site_of(host):
+    """The site a host is of, by the last two parts of its name ("www.sil.si.edu" is of "si.edu")."""
+    return '.'.join(host.lower().rstrip('.').split('.')[-2:])
+
+
+def terms_of_use_problems(record, note, kinds):
+    """A note on what the data inside a scan's file say of a provider and of terms of use (FILE_DATA_TERMS_OF_USE,
+    answered on 16 December 2026), on a file of Wikimedia Commons whose page shows a table of the file's embedded data.
+
+    Rows of that table name a library as the file's provider, as its source and as its author, and two rows hold
+    addresses under words that speak of a copyright statement and of terms of use. Such rows are treated as a library
+    that is named as holder is: the plate stands on its own ground, the credit names the library ("scan.by"), and the
+    note says what the file's data say. "library" is the library's name as the credit has it. The words quoted
+    ("quotes") are rows of the table, each by its name ("row") and its value, each a row the record quotes under
+    "pageSays.embedded" with the same value: a row whose name has "provider", the row "Source" and the row "Author",
+    each of which holds the library's name, and two rows whose whole value is an address, both of one site. No other
+    row is quoted, and none that holds an e-mail address.
+
+    The credit is given the library's name and the names of the two rows that hold an address, and its sentence says
+    whom the file's data name as its provider, its source and its author, that they hold two addresses on that
+    library's site and under which words, and that the plate is shown on the ground its credit names. It says no
+    more: not what stands at the addresses, not that the library allows the use, and not that it does not. That the
+    site of the two addresses is the library's is no rule's finding: the two are of one site, and the data that hold
+    them name the library three times. The check of the fetched files holds each quoted row to the table of the fetched page.
+    """
+    kind, found = FILE_DATA_TERMS_OF_USE, []
+    says = record.get('pageSays') or {}
+    embedded = says.get('embedded') if isinstance(says.get('embedded'), dict) else {}
+    library = text(note.get('library'))
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page shows the table of the file\'s embedded data')
+    if not library:
+        found.append(f'"notes" ({kind}): "library", the library that the file\'s data name, as the credit names it')
+    elif library != text((record.get('scan') or {}).get('by')):
+        found.append(f'"notes" ({kind}): the credit does not name {library!r} as where the scan comes from ("scan.by"): the library that '
+                     f'the file\'s data name is named in the credit, as a library that is named as holder is')
+    if record.get('ground') not in PLATES_OWN_GROUNDS:
+        found.append(f'"notes" ({kind}): the record stands on {"the waiver of the file" + chr(39) + "s maker" if record.get("ground") else "a licence alone"}: '
+                     f'rows that speak of terms of use hold no plate back only where the plate stands on a ground of its own '
+                     f'({", ".join(PLATES_OWN_GROUNDS)}), and the note says that the plate is shown on that ground')
+    if SOFTWARE_ROW in embedded and FILE_DATA_SOFTWARE not in kinds:
+        found.append(f'"notes" ({kind}): the record quotes a row of the page\'s table that names software ("pageSays.embedded", '
+                     f'{SOFTWARE_ROW!r}): what the file\'s data say of a program is told by the note "{FILE_DATA_SOFTWARE}", which then '
+                     f'stands beside this one')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        rows = [(text(quote.get('row')), quote['words'].strip()) for quote in quotes]
+        if any(quote.get('field') != EMBEDDED_FIELD or 'in' in quote or not text(quote.get('row')) for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are rows of the table of the file\'s embedded data on the plate\'s own page '
+                         f'("field": "{EMBEDDED_FIELD}", with the row\'s name under "row"), and nothing else')
+        elif len({name for name, _ in rows}) != len(rows):
+            found.append(f'"notes" ({kind}): a row of the file\'s embedded data is quoted twice: each row once')
+        elif any(AN_EMAIL_ADDRESS.search(words) for _, words in rows):
+            name = next(name for name, words in rows if AN_EMAIL_ADDRESS.search(words))
+            found.append(f'"notes" ({kind}): the row {name!r} holds an e-mail address: no record and no note quotes one, and the row is '
+                         f'left out')
+        elif any(embedded.get(name) != words for name, words in rows):
+            name, words = next(row for row in rows if embedded.get(row[0]) != row[1])
+            found.append(f'"notes" ({kind}): the row {name!r} that says {words!r} is no row the record quotes under "pageSays.embedded": '
+                         f'the note quotes rows of the page\'s table that the record quotes, each by its name and its value')
+        elif library:
+            naming = [row for row in rows if PROVIDER_ROW.search(row[0]) or row[0] in (SOURCE_ROW, AUTHOR_ROW)]
+            addresses = [(name, AN_ADDRESS.fullmatch(words)) for name, words in rows if AN_ADDRESS.fullmatch(words)]
+            others = [name for name, words in rows if (name, words) not in naming and not AN_ADDRESS.fullmatch(words)]
+            kinds_named = [any(PROVIDER_ROW.search(name) for name, _ in naming)] + [any(name == wanted for name, _ in naming) for wanted in (SOURCE_ROW, AUTHOR_ROW)]
+            if not all(kinds_named) or any(plain(library) not in plain(words) for _, words in naming):
+                found.append(f'"notes" ({kind}): the rows quoted do not name {library!r} as the file\'s provider (a row whose name has '
+                             f'"provider"), its source ("{SOURCE_ROW}") and its author ("{AUTHOR_ROW}"): each of the three rows is quoted, '
+                             f'and each holds the library\'s name')
+            elif len(addresses) != 2:
+                found.append(f'"notes" ({kind}): {len(addresses)} quoted rows hold an address as their whole value: the note is for a file '
+                             f'whose data hold two addresses, and the credit says under which words')
+            elif len({site_of(address.group(1)) for _, address in addresses}) != 1:
+                found.append(f'"notes" ({kind}): the two addresses are of two sites ({", ".join(sorted(site_of(address.group(1)) for _, address in addresses))}): '
+                             f'the credit says that the two are on one site, the library\'s')
+            elif others:
+                found.append(f'"notes" ({kind}): "row" is {others[0]!r}: the note quotes the three rows that name the library and the two '
+                             f'that hold an address, and no other row')
+    if set(note) - {'kind', 'library', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "library" and "quotes", and nothing else: the note says what the file\'s data name and '
+                     f'under which words they hold two addresses, and never what the terms are, what stands at an address, or that '
+                     f'the library allows the use or does not')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -8023,6 +8123,9 @@ def notes_problems(record):
         elif kind == YEAR_BY_THE_WORKS_CATEGORY:
             # The words of the file's own page that show that it gives no date, the words of the page of the work's category for the year, and the date and the title of the record of a scan of a copy of the book.
             found += works_category_year_problems(record, note, kinds)
+        elif kind == FILE_DATA_TERMS_OF_USE:
+            # The library that the file's data name, and the rows of the page's table that name it and that hold the two addresses, each a row the record quotes.
+            found += terms_of_use_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -8186,7 +8289,8 @@ def notes_credit(record):
              AUTHOR_NOT_CREDITED: 'author',
              WHICH_FIGURE: 'figure', MAKER_OR_DIRECTION: 'maker', OTHER_KIND_LEFT_OUT: 'title',
              NAME_TIE_CATALOGUE_PLATE: 'name',
-             STONE_BY_A_FIRM: 'firm'}
+             STONE_BY_A_FIRM: 'firm',
+             FILE_DATA_TERMS_OF_USE: 'library'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
@@ -8200,6 +8304,9 @@ def notes_credit(record):
               # the page's number, the number the print letters beside the figure, and the name of the race that the text of that number prints
               **({'page': note['foot'][0].strip().rstrip('.'), 'number': note['figure'][0].strip().rstrip('.'), 'race': note['race'].strip()}
                  if note['kind'] == NAME_TIE_FIGURE_NUMBER else {}),
+              # the words under which the file's data hold their two addresses: the names of the two rows, in the note's order
+              **({'under': ' and '.join('“' + text(quote.get('row')) + '”' for quote in note_quotes(note) if AN_ADDRESS.fullmatch(quote['words'].strip()))}
+                 if note['kind'] == FILE_DATA_TERMS_OF_USE else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page

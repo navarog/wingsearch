@@ -17255,6 +17255,9 @@
     },
     "The page of this scan gives no date. The year in the credit is the one that the page of the book's category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read.": {
       "Translated": null
+    },
+    "The data inside the scan's file name {library} as the file's provider, its source and its author, and hold two addresses on that library's site, under the words {under}. The plate is shown on the ground its credit names.": {
+      "Translated": null
     }
   },
   "parameters": {

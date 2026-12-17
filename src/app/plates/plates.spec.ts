@@ -62,6 +62,7 @@ import {
   NOTE_NAME_TIE_FIGURE_NUMBER,
   NOTE_MAKER_BY_TITLE_WORDS,
   NOTE_YEAR_BY_THE_WORKS_CATEGORY,
+  NOTE_FILE_DATA_TERMS_OF_USE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2427,6 +2428,34 @@ describe('historical plates', () => {
           expect(groundFacts(noted(byCategory), said)).toEqual([german])
         })
       })
+      // The kind for what the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026).
+      describe('what a file\'s data say of a provider and of terms of use', () => {
+        const terms: PlateNote = {
+          kind: 'file-data-terms-of-use', library: 'Smithsonian Libraries', under: '“Online copyright statement” and “Usage terms”',
+        }
+        const told = 'The data inside the scan\'s file name Smithsonian Libraries as the file\'s provider, its source and its author, '
+          + 'and hold two addresses on that library\'s site, under the words “Online copyright statement” and “Usage terms”. '
+          + 'The plate is shown on the ground its credit names.'
+
+        it('says whom the file\'s data name, under which words they hold two addresses and on what the plate is shown, and no more', () => {
+          expect(groundFacts(noted(terms), english)).toEqual([told])
+          expect(NOTE_FILE_DATA_TERMS_OF_USE.match(/\{\w+\}/g)).toEqual(['{library}', '{under}'])
+          // It does not say what stands at the addresses, and neither that the library allows the use nor that it does not.
+          expect(NOTE_FILE_DATA_TERMS_OF_USE).not.toMatch(/allow|permit|forbid|free to use|may be used|fees?|http/i)
+          expect(NOTE_FILE_DATA_TERMS_OF_USE).toMatch(/The plate is shown on the ground its credit names\.$/)
+        })
+
+        it('puts its two things where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Unter den Worten {under} stehen zwei Adressen; die Daten der Datei nennen {library}.'
+          const said = (words: string) => words === NOTE_FILE_DATA_TERMS_OF_USE ? german : words
+          expect(groundFacts(noted(terms), said)).toEqual([
+            'Unter den Worten “Online copyright statement” and “Usage terms” stehen zwei Adressen; '
+              + 'die Daten der Datei nennen Smithsonian Libraries.',
+          ])
+          const lost = (words: string) => words === NOTE_FILE_DATA_TERMS_OF_USE ? 'Die Daten der Datei nennen {library}.' : words
+          expect(groundFacts(noted(terms), lost)).toEqual([told])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2672,7 +2701,7 @@ describe('historical plates', () => {
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
-          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category']
+          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

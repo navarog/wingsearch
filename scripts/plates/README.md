@@ -3097,6 +3097,14 @@ the publication date, and the record of a scan of a copy of the book at the Inte
 gives it as its date. Which printing of the book the scan shows was not read, and the credit
 says so (`year-by-the-works-category`). Such a record stands on a ground that does not rest on
 its year: a year that no page of the plate gives carries no ground.
+*What the data inside a scan's file say of a provider and of terms of use* (answered on 16
+December 2026). A file whose page shows a table of the file's embedded data: rows name a library
+as the file's provider, its source and its author, and two rows hold addresses on that library's
+site, one under the words "Online copyright statement" and one under "Usage terms". Such rows
+are treated as a library that is named as holder is: the plate stands on its own ground, the
+library is named in the credit, and the credit's note says what the file's data say and no more
+(`file-data-terms-of-use`). The addresses are not followed, and the credit says neither what
+stands at them nor whether the library allows the use.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3241,6 +3249,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-figure-number` | a file whose own page names no bird, which is one figure of a page of a book with several: beside the figure the print letters a number alone, the text of that number on the same page names the bird with the card's scientific name and the name of a race after it, broken over two lines, and the book's table of its birds gives that name with the page | the number beside the figure, the head of the text of that number, the line after it and the page's number at the foot of the leaf, each as two readers read it, alike; the name the two lines print (`race`); and the words of the file's own page for the page's number, of the text of one scan of the book for the line of its table, of the record of that scan for its title, and of the page Wikispecies has for the card's scientific name for the race | "The page of this scan names no bird: the scan is page … of its book. Beside the figure the print letters the number … alone; the text of that number on the same page names the bird …, the name of a race of this card's species, broken over two lines, and the book's table of its birds gives that name with that page. The credit names the card's bird and does not say the race." |
 | `maker-by-title-words` | a file whose picture is one figure of a page of a book and bears no signature; the book's title, as the Description of the file's page gives it, names the one the credit names for the book's drawings, and the page's author field names the one who wrote the book before that one | what each of two readers found lettered on the figure, in plain words and with no name; the words of the Description on the book's drawings and on its writer, and the author field, each with its field; where another figure of the page is signed, that signature as each of two readers read it, each doubted letter in square brackets (`other`); and, where the note quotes it, the page of the person for the year of death, as the record quotes it | "The figure bears no signature. The credit names the one whom the book's title, as the page of this scan gives it, names for the book's drawings; the page's author field names the one who wrote the book before that one." |
 | `year-by-the-works-category` | a file whose page gives no date and stands in a category for files whose date is missing, on a ground that does not rest on its year; the page of the category of its work at Wikimedia Commons gives the book's publication date, and the record of a scan of a copy of the book at the Internet Archive gives the same year as its date | the words of the file's own page that show that it gives no date, with their field; the words of the page of the work's category, as the record quotes them for its date; and the date and the title of the record of one scan, whose title is the category's name | "The page of this scan gives no date. The year in the credit is the one that the page of the book's category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read." |
+| `file-data-terms-of-use` | a file whose page shows a table of the file's embedded data, of which rows name a library as the file's provider, its source and its author and two rows hold addresses on that library's site, under words that speak of a copyright statement and of terms of use; the plate stands on a ground of its own, and the credit names the library | the library's name as the credit has it, and the three rows that name it and the two that hold an address, each by its name and its value, each a row the record quotes under `pageSays.embedded` | "The data inside the scan's file name … as the file's provider, its source and its author, and hold two addresses on that library's site, under the words …. The plate is shown on the ground its credit names." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4826,6 +4835,52 @@ a copy of the book give for the book, and that which printing of the book the sc
 not read. The page of the category and the record of the scan are rows of the fetch table, of a
 book. No plate came in with the kind itself, and the rule is shown on a file of the pack,
 changed.
+### What the data inside a scan's file say of a provider and of terms of use
+
+**`file-data-terms-of-use`** (answered on 16 December 2026) is for a file of Wikimedia Commons
+whose page shows a table of the file's embedded data in which no row names software, rows name
+a library as the file's provider, its source and its author, and two rows hold addresses on
+that library's site. The import lets a row that speaks of a copyright hold no plate back where
+the record quotes it and stands on a ground of the plate's own (`pageSays.embedded`, above);
+the note says to a visitor what those rows say:
+
+```json
+"notes": [{ "kind": "file-data-terms-of-use", "library": "A Library",
+            "quotes": [{ "field": "embedded data", "row": "Credit/Provider", "words": "Courtesy of A Library, Sometown" },
+                       { "field": "embedded data", "row": "Source", "words": "A Library" },
+                       { "field": "embedded data", "row": "Author", "words": "A Library" },
+                       { "field": "embedded data", "row": "Online copyright statement", "words": "http://www.example.org/Termsofuse" },
+                       { "field": "embedded data", "row": "Usage terms", "words": "http://images.example.org/gallery/UseFees.cfm" }] }]
+```
+
+`library` is the library's name as the credit has it (`scan.by`). Every quote is a row of the
+page's table, by its name (`row`) and its value, and a row the record quotes under
+`pageSays.embedded` with the same value: a row whose name has "provider", the row "Source" and
+the row "Author", each of which holds the library's name, and two rows whose whole value is an
+address, both of one site (the last two parts of the host's name are the same). No other row is
+quoted, and none that holds an e-mail address: such a row is left out of the record and of the
+note. `check-fetched.py` holds every row that a note quotes with the field `embedded data` to
+the table of the fetched page, by its name and its value, as it holds the rows of the note for
+a file whose data name a program; it did not change for this kind.
+
+The import refuses the note on a leaf of a book; with a library that the credit does not name;
+**on a record that stands on a licence alone or on the waiver of a file's maker**, because rows
+that speak of terms of use hold no plate back only where the plate stands on a ground of its
+own; on a record whose page's table has a row that names software, unless the note for that
+(`file-data-software`) stands beside this one; with a row that the record does not quote, a row
+twice, or words of another field; with a row that holds an e-mail address; without one of the
+three rows that name the library, or with one that names somebody else; with one address or
+three, or two of two sites; with any other row; and with a sentence or anything else typed into
+it, what the terms are among that.
+
+The credit is given the library's name and the names of the two rows that hold an address, and
+its sentence says whom the data inside the scan's file name as its provider, its source and its
+author, that they hold two addresses on that library's site and under which words, and that the
+plate is shown on the ground its credit names. **It says no more**: not what stands at the
+addresses, which nobody followed, not that the library allows the use, and not that it does
+not. That the site of the two addresses is the library's is no rule's finding: the two are of
+one site, and the data that hold them name the library three times. No plate came in with the
+kind itself, and the rule is shown on a file of the pack, changed.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name
