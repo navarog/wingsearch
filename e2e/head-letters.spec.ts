@@ -78,6 +78,18 @@ function differ(a: PNG, b: PNG, [left, top, right, bottom]: Box) {
   return pixels
 }
 
+/**
+ * Whether this browser draws letters in colours at all: a line of the test's own, black on white, on
+ * a page of its own, where nothing of the site can have a say.
+ */
+async function drawsInColours(page: Page) {
+  const own = await page.context().newPage()
+  await own.setContent('<body style="margin: 0; background: #fff"><p style="margin: 8px; font: 20px sans-serif; color: #000">Search birds and bonus cards</p>')
+  const drawn = edges(PNG.sync.read(await own.screenshot({ clip: { x: 0, y: 0, width: 400, height: 48 }, scale: 'css' })), [0, 0, 399, 47])
+  await own.close()
+  return { ...drawn, inColours: drawn.coloured > drawn.between / 4 }
+}
+
 /** The parts of the head that hold letters, in the band and in the search row. */
 const PARTS: [name: string, selector: string][] = [
   ['the band\'s name', 'app-site-band .home .wordmark'],
@@ -116,6 +128,8 @@ async function sameLettersWithTheCaret(page: Page, form: string) {
   for (const [name, letters] of parts) {
     const drawn = edges(never, letters)
     expect.soft(drawn.between, `${form}: ${name} has letters to look at, in the box ${letters}`).toBeGreaterThan(20)
+    // At rest every letter of the head is drawn as this browser draws letters: none stands in a layer without a ground of its own.
+    expect.soft(drawn.coloured, `${form}: the coloured ones among the ${drawn.between} edge pixels of ${name}, at rest`).toBeGreaterThan(drawn.between / 4)
     // The first of the pictures is the page as it is drawn at rest; the others are with the caret in the field, without it and with it again.
     expect.soft([differ(never, withCaret, letters), differ(withCaret, without, letters), differ(without, again, letters)],
       `${form}: pixels of ${name} that differ when the caret comes, goes and comes again (at rest ${drawn.coloured} of its ${drawn.between} edge pixels are coloured, `
@@ -127,6 +141,12 @@ async function sameLettersWithTheCaret(page: Page, form: string) {
 test('in a browser that draws letters in colours, every letter of the page\'s head is the same pixels with the caret in the search field and without, '
   + 'with the head thin and with the head tall again', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  // This browser draws its letters in colours. Where a machine's browser does not follow the font
+  // configuration, the pictures say nothing of what this test is for; in the workflow it always does.
+  const own = await drawsInColours(page)
+  if (process.env.CI) expect(own.inColours, `the workflow's browser draws letters in colours (${own.coloured} of ${own.between} edge pixels of a line of the test's own are coloured)`).toBe(true)
+  test.skip(!own.inColours, `this machine's browser draws letters in greys whatever the font configuration says (${own.coloured} of ${own.between} edge pixels of a line of the test's own are coloured)`)
+
   await page.goto('./')
   await expect(tiles(page).first()).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
@@ -136,12 +156,6 @@ test('in a browser that draws letters in colours, every letter of the page\'s he
   await expect(page.locator('app-search .perch .dockbtn'), 'the bar\'s button to the filters, down the list').toBeVisible()
   await headAtRest(page)
 
-  // This browser draws its letters in colours. Where a machine's browser does not follow the font
-  // configuration, the pictures say nothing of what this test is for; in the workflow it always does.
-  const drawn = edges(await picture(page), await lettersOf(searchBox(page)))
-  const inColours = drawn.coloured > drawn.between / 4
-  if (process.env.CI) expect(inColours, `the workflow's browser draws letters in colours (${drawn.coloured} of ${drawn.between} edge pixels of the field's words are coloured)`).toBe(true)
-  test.skip(!inColours, `this machine's browser draws letters in greys whatever the font configuration says (${drawn.coloured} of ${drawn.between} edge pixels are coloured)`)
 
   const thin = await sameLettersWithTheCaret(page, 'thin')
   expect(thin.parts, 'the parts of the thin head and of the bar whose letters were held').toEqual(expect.arrayContaining(['the thin head\'s name', 'the search field\'s words', 'the bar\'s button "Filters"']))

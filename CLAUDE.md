@@ -4972,7 +4972,7 @@ as the workflow's machine draws them (see "The band, the search row and the filt
 it starts its browser with a font configuration of its own,
 `e2e/letters-in-colours.conf`,
 which is the machine's own and asks for a coverage for each of a pixel's three colours,
-and holds every letter of the head that is in the window to the same pixels with the caret in the search field,
+and holds every letter of the head that is in the window to being drawn in colours at rest and to the same pixels with the caret in the search field,
 without it and with it again:
 down the list the thin head's name and doors,
 the field's words and the bar's button "Filters",

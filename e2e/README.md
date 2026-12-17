@@ -4457,7 +4457,8 @@ the thin head's name,
 its doors,
 the field's words and the bar's button "Filters".
 Then the same back at the page's top, with the head tall again: the band's name, its doors and the field's words.
-It first counts the coloured pixels at the edges of the field's words.
+At rest each of those parts has its letters in colours as well: more than a quarter of the pixels at their edges are coloured, so none of them stands in a layer without a ground of its own.
+It first draws a line of its own, black on white, on a page of its own, and counts the coloured pixels at that line's edges.
 In the workflow (`CI`) it fails where a quarter of them or fewer are coloured,
 so it cannot pass there for a browser that draws letters in greys;
 on a machine whose browser does not follow the font configuration it is skipped and says so.
