@@ -489,6 +489,18 @@ It holds the page to having no way to the list of its own: its head is the puzzl
 It holds the sheet that says how to play to opening by itself until it has been closed once in the browser,
 by each of its ways out,
 and to what the browser's one entry holds then (see "The daily puzzle", Storage).
+It holds the hints as well (see "The daily puzzle", the hints):
+the sentence about the bird and its set offered from the third guess and the first letter from the fifth,
+a bird without a sentence offered the two hints it had,
+and a game that was kept with one hint or two shown the first of the three,
+with the next one press away.
+`src/app/daily/daily-hints.spec.ts` holds which bird has a sentence and which text is the hint in a language:
+the card's own flavour text where the hints' file lists the bird for the language,
+and the English sentence,
+which says that it is English,
+everywhere else;
+and a bird to being found by the scientific name its card has today,
+also where the schedule knows it by an older one.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -1458,6 +1470,40 @@ and the band's door "Cards" hands the count its name from the band's code;
 no file under `src` has the large name or names the painted flycatcher,
 and the box around the app has its height and its column from 850px and no other rule;
 and the page that Birdle's address is served with changes its block for the band at steps of the band's stylesheet or of the puzzle's.
+`test/daily-hints.test.mjs` holds the sentences of Birdle's first hint,
+`src/app/daily/daily-hints.json` (see "The daily puzzle", the hints):
+every card that can be a day's bird has a sentence in the file or stands in the typed list of `scripts/daily/hints.mjs` with why it has none,
+never both,
+and no other card has either;
+no sentence holds a word of its bird's English name or of its scientific name,
+by a reading of the test's own,
+which knows a word in the plural,
+a word of four letters or more inside a longer word and a word less its ending,
+and which the test tries on sentences of its own first;
+the file is,
+byte for byte,
+what the script makes of the card data and the language files;
+the script checks the file when it is started as a command,
+by a path that has a link in it too,
+where it once did nothing and ended without a word;
+a sentence is its card's printed flavour text or differs from it only where the name gave way to "this bird",
+"these birds",
+"bird" or "birds",
+which the test tries on planted sentences,
+and has five words or more;
+and a bird is listed for a language only where that language's file has the bird's own name and a flavour text of it,
+the English sentence is the printed text,
+and the text holds no word of the bird's name in that language,
+in English or of its scientific name,
+by a rule for bent words that the test tries first,
+which for the bird's name in that language also takes a run of four letters that the two words share,
+the name word's last three letters at the end or at the beginning of the text's word,
+the three letters before the vowel that a name's word ends in at the same places,
+all of it once more with a doubled letter read once,
+"z" as "s" and "v" as "f",
+and the same three first letters whatever the two words' lengths,
+each tried on words of texts that the rule once let through,
+with no bird listed for a language that sets no spaces between its words.
 `test/look-words.test.mjs` holds the words of the new look,
 `scripts/look/strings.json` (see "The tokens and the words of the new look"):
 the file lists each string once,
@@ -1993,6 +2039,8 @@ every painted scene of the books has its state under `scenes` in `decisions.json
 the guide's own sentence of what became of those scenes counts the rows of that list by their state and its lines count the rows that are not shown by the reason a row begins with,
 a painted scene whose cut waits is not in the pack and a record of its leaf is held back,
 what was kept of the first import is unchanged,
+a plate of the first import that left the pack and left no record has its file named in brackets in the card's line under `drop`,
+no line under `held` or under `again` and no credit,
 no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
 the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
@@ -2065,6 +2113,18 @@ with a second person under `read.died` who died in 1960,
 and with a year of publication that is missing,
 that is 1929,
 "c. 1910" or a span that ends in 1930,
+on a made-up drawing that was made by 1849 and whose page states the public domain,
+which passes with the word for what the sheet is in its credit,
+also with a span of years of making and as a painting,
+and is refused with a year of making after 1849,
+with a date that the page's date field does not hold,
+with a page that states no public domain or only that no known restrictions exist,
+without the page's words for a drawing or a painting,
+as a leaf of a book,
+with a publisher,
+a place of publication or quoted words that speak of a print,
+with a year of death given as what the ground rests on,
+and with a licence beside the ground,
 on a made-up plate that prints another name than its card's,
 whose credit says which,
 on an edited picture under a licence,
@@ -2875,7 +2935,7 @@ with an assistant's name,
 beside the note that no maker's line was found,
 with a sentence typed into it,
 and twice in a record.
-It runs the import on the kind for which figure of a sheet of more than one kind is the card's bird, in its two forms.
+It runs the import on the kind for which figure of a sheet of more than one kind is the card's bird, in its two forms of 15 December 2026.
 By the order of the print's two lines,
 on the made-up leaf of a book,
 whose sheet is made to letter a second bird:
@@ -2913,6 +2973,45 @@ with a line of the print that says where its figure stands,
 with which line is the card's,
 by the order of the lines on a file of Wikimedia Commons,
 and on a sheet of one kind alone.
+It runs the import on that kind's third form,
+by the order of the names and of the figures,
+on the made-up leaf of a book,
+whose sheet is made to letter three kinds on two lines and to show four birds:
+which passes with the figure,
+what the choice rests on and how many birds of how many kinds the sheet shows in its credit,
+also with a mark that one reader was not sure of,
+for the other name of the second line and for three figures of two kinds,
+and is refused on a record that names no other kind of the sheet or one kind too few,
+with a figure number in a name,
+with a number alone before a name,
+with a place of the card's figure that the two readers do not give alike,
+with a figure that the order does not give or that is in words of the note's own,
+with places that are not in the order of the figures,
+that are no places,
+that one reader gives more of or that are more than the names stand for,
+with places of one reader alone,
+with the figures of the second line's two names standing from right to left,
+whichever of the two figures the note then names,
+or one above the other,
+with two readings that differ in a letter,
+with a letter in square brackets,
+with one reading,
+with the lines of the kind's form for two lines,
+with a card's name or another name that the record does not quote as read on the plate,
+with a card's name that letters a male and a female,
+on a sheet of two names and two figures,
+with a quote of one account alone,
+with a quote that does not say what it is of,
+with a quote of another book or of a field of the plate's own page,
+with nothing quoted,
+with a sentence typed into it that says the figure is the card's bird for certain or that tells one figure from another by its plumage,
+with which line is the card's,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+every quote is found in the made-up text of the book's scan,
+and words that the text does not hold are refused,
+and so is a quote of a text that is no row of the fetch table.
 It runs the import on the kind for what the page says of the one its author field names,
 where the credit names nobody,
 on the made-up plate that stands on its year and its place,
@@ -3016,6 +3115,71 @@ with words of a text of the book,
 with nothing quoted,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on the kind for an artist's line that is the page's name for whoever drew an album's unsigned sheets,
+on the made-up drawing of the eighth ground,
+whose artist is made the name its page's author field gives in brackets:
+which passes with the kind alone in its credit,
+also without the page's words on several hands and beside the note for a sheet on which no maker's line was found,
+and is refused on a record whose artist is not the name in the quoted author field,
+with an author field that holds more than the name,
+without the page's words that the sheets are unsigned,
+without the author field or with the name in another field,
+with words of the author field that the record does not quote for its artist,
+with the page's words on to whom the sheets were attributed before,
+with other words of the page,
+with words of another page,
+with nothing quoted,
+on a record that gives a year of death for its artist,
+on a record that has the life dates of a person from its page,
+with a person's name,
+an attribution,
+a sentence or readings typed into it,
+on a sheet whose record quotes a maker's line read on it,
+twice in a record,
+and on a plate of the pack that stands on its artist's year.
+It runs the import on the kind for a date that is the span of years of an album,
+on the made-up drawing of the eighth ground,
+dated by a span and with a note of its own that holds two readings of the sheet:
+which passes with the kind alone in its credit and the span where the year stands,
+also where the album's title writes the later year short,
+and is refused on a record whose date is one year,
+with words of the date field that do not hold the span or that the record does not quote,
+with a title that does not hold the span,
+that has another span or that the record does not quote for its work,
+without the title or without the words of the date field,
+with a third quote,
+with words of another page,
+with nothing quoted,
+with a reading of the sheet that holds a year,
+on a record that holds no reading of the sheet,
+with one year for the sheet,
+a sentence that speaks of printing or the word of the kind for a year of a work typed into it,
+beside the note for a year of the whole work,
+and twice in a record.
+It runs the import on the second form of the kind for a file's data,
+for a file whose own data name a program where its page shows no table of embedded data,
+on a plain file of the pack:
+which passes with the words of the file's data in its credit and no rows,
+also without a quote of the file history,
+and is refused on a record that quotes rows of the table of embedded data on its page,
+with a quote of a file that is not the record's own scan,
+with a row of a table,
+a row's name or another field beside the file's words,
+with words of the page of another file beside them,
+with two quotes of the file itself or of the file history,
+on a record whose page lists two versions of the file or says what was changed,
+with a sentence that says that the picture was changed or that it was not,
+with what a look found typed into it,
+and with both forms in one record.
+It runs `check-fetched.py` on the made-up file page with such a note:
+which passes where the made-up scan holds the quoted words,
+in plain letters and two bytes a letter,
+and the page shows no table of embedded data,
+and is refused with words that the fetched file does not hold,
+also where the page holds them,
+on a page that shows such a table,
+on a page that lists two versions,
+and with a comment that the file history's entry does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -3795,6 +3959,33 @@ that nothing the card adds tells one day from another or the day's bird from any
 and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
+`e2e/daily-hints.spec.ts` holds Birdle's hints on the build (see "The daily puzzle", the hints),
+with the sentences it expects read from the hints' file:
+the first hint as the sentence about the day's bird and not the bird's set;
+the set after the same guess and the first letter after the fifth,
+with no hint before the third guess;
+with every hint shown,
+nothing that names the bird in the page's markup,
+the address,
+the title or what the browser keeps,
+no hint in the page before it is asked for,
+and no press asking a server for anything;
+a bird without a sentence with the two hints every bird had;
+in German the bird's own flavour text where the file lists the bird,
+with no mark,
+the English sentence where it does not,
+which says that it is English,
+and in Japanese the English sentence;
+the keyboard,
+from the field to "Guess",
+the hint's button and "Give up",
+with the field given the keyboard after a press and a screen reader told the newest hint;
+the count told the hint's one name once however many hints are shown;
+the shared text of a game with three hints and the reveal's flavour text as printed;
+and at 1280,
+390 and 320px the row and the list inside the page,
+the file's longest sentence wrapped inside its panel,
+and the guess box beside its list no taller than it was while a game had two hints.
 `e2e/daily-help-once.spec.ts` holds Birdle's sheet "How to play" to opening by itself until a visitor has closed it once in that browser (see "The daily puzzle", Storage),
 each story from a browser that holds nothing:
 a first visit,
@@ -5901,6 +6092,7 @@ With 731 birds it is about a two-hundred-and-ninth longer again (16 Dec 2026),
 nearly nine tenths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
+With 733 birds it is about a hundred-and-seventy-fifth longer again (17 Dec 2026), all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -5981,7 +6173,10 @@ With 713 birds the job took 20 min 12 s on the run of the change after that, pul
 With 714 birds one machine took 32 and a half minutes over the file on 15 Dec 2026, and no run of the workflow has timed the job with 714.
 With 721 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026.
 With 721 birds, on the pull request's run of the change that brought two more plates on 16 Dec 2026, the part `others` took 7 min 55 s and the three shares 1 min 57 s, 1 min 43 s and 1 min 39 s.
-With 731 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026, and no run of the workflow has timed the job with 731.
+With 731 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026.
+With 731 birds, on the run of the change that brought ten more bird pages on 16 Dec 2026, the part `others` took 6 min 13 s and the three shares 1 min 25 s, 1 min 21 s and 1 min 40 s.
+With 731 birds, on the pull request's run of the change that brought two more plates on 16 Dec 2026, the part `others` took 7 min 49 s and the three shares 1 min 30 s, 1 min 20 s and 1 min 29 s.
+With 733 birds one machine took 14 minutes over the file, run whole with no part set, on 17 Dec 2026, and no run of the workflow has timed the job with 733.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -9244,7 +9439,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (560 of the 696; see "The larger picture" under "The historical plates"):
+    where the plate has one (563 of the 700; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -9736,7 +9931,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 711 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 713 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -9931,8 +10126,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 731 birds it is 32.0 kB,
-  and the first load is 0.4 kB more than it was at 721 birds (0.1 kB gzipped),
+  at 733 birds it is 32.1 kB,
+  and the first load is 0.07 kB more than it was at 731 birds (0.02 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -10156,7 +10351,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 731 birds of 16 December 2026,
+  For all 733 birds of 17 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -10166,7 +10361,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 and 15 kB on the two pages that have no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 731 birds as with 721: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 733 birds as with 731: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -10474,13 +10669,13 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-711 of them are birds that have the part "The bird":
-the page of 709 has the frame in the Range section,
+713 of them are birds that have the part "The bird":
+the page of 711 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 16 have no part, and their page ends with the map alone.
+The other 14 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
 All 20 have the part: 18 show their range map alone, as before, and two show no map.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
@@ -10721,7 +10916,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 731 birds is 11.3 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 733 birds is 11.3 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -11193,6 +11388,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Because one chunk is now loaded on demand, the builder splits the first load into two script files (a shared chunk, preloaded from `index.html`, and `main`).
   `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
   The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
+  **The sentences of the first hint are in that chunk and in no script of the first load**: `daily-hints.json` is read by the game's code alone (the hints, below).
+  With them the chunk is 140 kB, 41 kB gzipped, where it was 84 kB and 22 kB (17 Dec 2026).
 - **The day is the visitor's own calendar day** (`daily-schedule.ts`): No. 1 is 5 December 2026, counted in whole calendar dates, never by dividing a time span.
   So a visitor further east has a bird up to about a day before one further west; that is the price of a new bird at everyone's own midnight.
   A clock before the first day shows No. 1, and the countdown on the solved page then runs to the end of the first day (`nextBird`): the midnight that begins the first day brings no new bird.
@@ -11210,10 +11407,113 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
 - **The answer is nowhere before the game is over**: not in the address, the title, the built page, a request (its picture and its card's symbols are asked for by the reveal only) or an event.
   Nor can the page be asked: a history entry that names the day's bird opens no card until the game is over (see "A guessed bird's card" below).
   In `localStorage` a guess is a hash of the scientific name (`guessMark`), so the day's bird is not readable there either.
+  A hint that is not shown is not in the page, and of the hints the browser keeps how many were shown and never a text.
+  The first hint is a sentence about the bird that holds no word of its name (the hints, below).
   The guess box is not the site's search: nothing typed is dispatched to the store or written to the address.
 - **The clues and their numbers** (`daily-clues.ts`): eight guesses, "close" within 10 cm, 1 point, 1 egg, hints offered after the third and the fifth guess (`daily-game.ts`).
   They come from playing every bird of the pool with modelled players; change one only with that simulation run again.
+  **The two hints of those numbers are offered where they were**: the bird's set after the third guess and the first letter after the fifth.
+  The sentence that is offered before them came later, with no game played by a model for it.
   Two birds share all seven clues (Mountain Chickadee, Red-Breasted Nuthatch): a row that matches on everything and is not the bird says so.
+- **The hints** (`daily-game.ts`, `daily-hints.ts`): a game has three, each shown by a press on the one button under the guess field, in one order.
+  The first is a sentence about the day's bird, the second names the bird's set, and the third gives the first letter of its name.
+  The sentence and the set can each be asked for after the third guess, by two presses of the button, and the letter after the fifth (`HINT_AFTER` is `[3, 3, 5]`).
+  **The sentence is the card's printed flavour text with the bird's own name taken out, and no sentence is worded by hand.**
+  `src/app/daily/daily-hints.json` has it for every card that can be a day's bird and has one, by the card's scientific name, because ids are positions.
+  The page finds a bird's sentence by the scientific name its card has today (`daily-hints.ts`), which is the name the script writes the file by.
+  The older name that the schedule keeps for a bird whose name was corrected (`KNOWN_AS`) is the schedule's alone: asked by it, the file would have no sentence for such a bird.
+  `node scripts/daily/hints.mjs` makes the file from the card data and the language files and prints how many cards have a sentence and how many have none.
+  `--check` writes nothing and says whether the file is what the script makes, and `--tables <folder>` writes what was changed and what was left out as tables for a reader.
+  The rule is typed in the script.
+  Where a text names its bird, by the whole name or by the end of it, the name gives way to "this bird", "these birds", "bird" or "birds", and nothing else of the text changes.
+  A text that still holds a word of the bird's English name or of its scientific name after that has no sentence.
+  Neither has a text that reads badly without the name or says something else without it.
+  The script's typed list (`NO_SENTENCE`) names each such card with its reason, and the script stops at a card that is in neither.
+  A word counts as a name's word as it stands,
+  in the plural,
+  inside a longer word where it has four letters or more,
+  and less its last two letters where four are left;
+  a colour or a size in a name is a word of the name.
+  **A bird without a sentence has the two hints every bird had**: its set after the third guess and the first letter after the fifth (`hintsAfter()`).
+  **In another language the hint is the card's own flavour text only where the file lists the bird for that language** (`own`),
+  and the English sentence everywhere else,
+  which then says that it is English (`lang="en" dir="ltr"`).
+  A bird is listed for a language where four things hold.
+  The language's file has the bird's own name and a flavour text of it.
+  The English sentence is the printed text as it is, so the English text names the bird nowhere.
+  The language's text holds no word of the bird's name in that language, of its English name or of its scientific name.
+  And the language sets spaces between its words, which Japanese does not.
+  A word of a text counts as a name's word there where the two are the same,
+  where they begin with the same four letters,
+  or three in two short words,
+  and where one holds the other or the other less its ending.
+  **For the name the language itself gives the bird the net is wider.**
+  Such a name is often one word made of several, and its kind's word comes back in other words made the same way, with an ending of any length.
+  So a word of the text is the name's as well where the two share a run of four letters, wherever it stands in either ("hackspettar" and "Guldspett", "haikaroista" and "Pikkuhaikara").
+  It is the name's where the name word's last three letters stand at its end, one or two letters before its end or at its beginning ("gräsänder" and "Stillahavssvartand").
+  Where the name's word has four letters or more and ends in a vowel,
+  the three letters before that vowel are looked for at the same places,
+  because such a word can lose the vowel when it is bent ("purpurhøns" and "Sultanhøne").
+  All three are asked of the two words as they are,
+  and once more with a doubled letter read once,
+  "z" as "s" and "v" as "f",
+  which is how a kind's word changes when it is bent ("tikat" and "Kultatikka").
+  And it is the name's where the two begin with the same three letters,
+  whatever their lengths,
+  because a word can lose a vowel inside it or take another ending when it is bent ("datlové" and "Datel", "mažiausių" and "Mažasis").
+  Most of what the wider net takes is chance ("pero" and "carpintero"), and such a text shows the English sentence.
+  Against the bird's English name and its scientific name a like run of letters was chance in every listed text that had one, so the wider net is not asked of them.
+  **A telling part of three letters that the rule does not find stays, because the English rule lets a part of three letters stand too**: the Dutch "rode" beside "Roodvoorhoofdkanarie".
+  **A rule by letters does not find a kind's word that changes in another way when it is bent**, as the Finnish "kurki" does in "kurjet".
+  Nets were run over the listed texts on 17 Dec 2026 for words that the rule does not count,
+  and every hit was read:
+  the same three first letters with a doubled letter read once,
+  an end of a name's word one letter apart from the beginning of a text's word or from letters inside it,
+  a stem of three letters,
+  three letters of a name's word inside a text's word,
+  and kind's words that change more,
+  typed by language.
+  They found no word of a bird's own name.
+  They found the plain word for birds beside a name that ends in it, as the Swedish "fåglar" beside "Kungsfågel", which the English rule lets stand as well, and telling parts of three letters.
+  A language's text is shown as the card has it: no word of it is changed.
+  **After a change of the card data or of a language's file, run `node scripts/daily/hints.mjs`**: `test/daily-hints.test.mjs` fails until the file is what the script makes.
+  The page puts the lines together in `hintLines` of `daily-page.component.ts`,
+  so a hint that is not shown is not in the page;
+  a press asks no server for anything,
+  and the browser keeps how many hints were shown (`h`) and never a text.
+  The count is told that a hint was shown by the one name it had, `birdle-hint`, once for a page load, and never which hint.
+  The text a game shares says how many hints were shown, three at the most.
+  **A game that was kept with one hint shown, from before the sentence, shows the sentence in its place, with the set one press away.**
+  One that was kept with two shows the sentence and the set, with the letter one press away.
+  Nothing is written into the kept entry for it, and its `v` stays 1.
+  The sheet that says how to play names the third and the fifth guess, as it did.
+  **The list of hints is the last part of the guess box, which stays at the window's top, so the box is taller now that a game has three hints than it was while a game had two.**
+  **Of the two states of the hints that were measured, the box is the taller on a phone while two hints are shown and the note on the third stands over them.**
+  After the third guess and before the fifth,
+  with two hints shown,
+  the row between the guess field and the hints holds the note on the next hint,
+  and on a phone "Give up" stands on a row of its own under that note.
+  Once every hint is shown, that row is one line.
+  The heights that follow say "with two hints" for the first of these states and "with three hints" for a game after its fifth guess with every hint shown.
+  While the question "Give up and see the bird?" is open,
+  it stands with its two answers between that row and the hints,
+  as it did before a game had three hints,
+  and on a phone the box is taller still in either state,
+  in English,
+  in German and in Hungarian,
+  where it was looked at (17 Dec 2026):
+  no height here is of a box with the question open.
+  With two hints and the file's longest English sentence,
+  which takes three lines on a phone,
+  the box is 285px tall on a phone 320px wide and 287px on one 390px wide,
+  where the site before had 220 and 222px in the same state of a game,
+  with its one hint shown and the note over it,
+  each with a set's line of one line (measured on 16 Dec 2026).
+  The line that names the European or the Americas expansion takes two lines at 320px, and with two hints an English sentence of three lines over it gives a box of 306.5px there (17 Dec 2026).
+  With a language's own text the box can be taller.
+  The tallest that was measured with two hints, with a German text of four lines on its bird's own day, is 371px at 320px wide and 359px at 390px (17 Dec 2026).
+  The tallest that was measured with three hints is 346px at 320px wide, with a Hungarian text of five lines on its bird's own day, and 324px at 390px (17 Dec 2026).
+  **Not built**: a fact from the bird's own page as a hint, for the birds without a sentence.
 - **A tile never says it by colour alone** (`daily-tiles.ts`):
   each state has its own mark (`=`, `≈`, `↑`/`↓`, `↑↑`/`↓↓`, `×`),
   border and band,
@@ -11444,6 +11744,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   One made of two rows of which the language has only one is marked as neither.
   A bird's name is the card's own, marked with `englishOnly()` where the language file lacks it.
   The flavour text in the reveal is the card's own `Flavor text`, in the site's language where the card data has it, and marked the same way.
+  The sentence of the first hint is no row of the sheets: it is a card's text, the English one of the hints' file or the card's own in the language, and its line says which (the hints, above).
   Six things are said in English without the mark,
   for the reason the rest of the site has:
   the guess box's `placeholder` (`lang` on the box would be the language of what is typed into it, which is a bird's name in the site's language),
@@ -16177,17 +16478,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-696 public-domain plates from old bird books (656 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-18.4 MB,
+700 public-domain plates from old bird books (660 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+18.5 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 696 of the 747 bird and hummingbird cards (93.2%).
-560 of the 696 plates have a larger picture for a card's page as well,
+a plate for 700 of the 747 bird and hummingbird cards (93.7%).
+563 of the 700 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-39.5 MB,
+39.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
-551 are files of Wikimedia Commons and 145 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+554 are files of Wikimedia Commons and 146 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 49 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 8 plates have a record and are held back ("A plate can be held back" below).
+Another 5 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -16251,10 +16552,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (263 kB, 27 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (265 kB, 28 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (51 of the 696 show no work,
+  artist · work · year (51 of the 700 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -16290,7 +16591,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 416 of the 696),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 420 of the 700),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -16327,7 +16628,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   - **The ground is said plate by plate.**
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
-    one of seven sentences (`GROUND_TEXT`),
+    one of eight sentences (`GROUND_TEXT`),
+    of which the eighth has a second form for a sheet that is a painting (`GROUND_TEXT_PAINTING`),
     with the one who died last of those who drew the plate,
     and the year,
     after the `artist` ground.
@@ -16608,7 +16910,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons and leaves of books at the Internet Archive,
   and a plate from another source passes with the same record;
   `test/plates.test.mjs` runs the import on two made-up plates from a book.
-  A plate passes on one of the seven public-domain grounds,
+  A plate passes on one of the eight public-domain grounds,
   on a licence the script's `ALLOWED_LICENCES` lists,
   or on both;
   the sixth ground,
@@ -16618,12 +16920,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the seventh,
   `died-by-1955`,
   rests on two years that were read ("The ground of the two years" below);
+  the eighth,
+  `made-by-1849`,
+  is for a drawing or a painting that its page tells no print of ("The ground of a drawing or a painting" below);
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
-  399 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
+  398 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 158 were found later by the bird's name,
+  The other 160 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -16687,6 +16992,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test keeps the line the card had in the first import,
   proves with it that the 403 plates of that import gave the hash the test held before,
   and holds the new record to the rules of a file found later.
+  **A plate of the first import can leave the pack and leave no record** (answered on 16 December 2026).
+  Until then the test said of every plate that left the first import's list that it still has a record, of the print it left for.
+  Where the file of a card's record stays out and no other print of the bird is brought in, the record can be taken out, with its line under `held` and its rows of the fetch table.
+  Then the hand review's line for the card under `drop` names the first import's file in brackets,
+  as the lines of the plates that left for another print name theirs,
+  the card has no line under `held` and none under `again`,
+  and the pack's index has no credit for it.
+  The test keeps the line the first import had for the card, so the first import's hash is proved as before.
+  It tries the rule on a made-up plate:
+  no record and no line under `drop`,
+  a line there that names another file,
+  a line under `again`,
+  a line under `held`,
+  a credit in the index,
+  and a card that is on both lists.
+  The North Island Brown Kiwi's file (card 318) is the first that left this way: its record left the pack on 16 December 2026, the file is under `drop`, and the bird keeps its silhouette.
   **A file of Wikimedia Commons can be uploaded again under its name**, and its page lists every version with the uploader's words for it.
   The hand review read those entries for the first import.
   For the plates found by the bird's name nobody did, and their records were first written without a word of versions.
@@ -16735,9 +17056,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Since that answer it no longer decides whether a plate is in the pack:
   it decides under which words a record quotes a newer version,
   the turn's entry (`turned`) or what the page says was changed (`changed`).
-  `scripts/plates/decisions.json` is the hand review of those plates (57 left out for good,
+  `scripts/plates/decisions.json` is the hand review of those plates (58 left out for good,
   three of them files that were found later and stay out for a reason that the ground of the two years does not lift,
-  and three files of the first import that were the card's record until another print took its place,
+  three files of the first import that were the card's record until another print took its place,
+  and one file of the first import that was the card's record until that record left the pack,
   each with its reason;
   corrected credits;
   who each scan's Artist field names and where each year of death was read),
@@ -16808,7 +17130,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  45 of the birds the review left out have a record after all,
+  47 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32),
@@ -16827,6 +17149,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Rifleman's line under `drop` names its dropped file, under `file`, since that day.
   A fifth came in so on that day, the Greater Racket-Tailed Drongo's (card 460), whose line under `drop` names its dropped file, under `file`, since that day as well.
   One more came in so on that day, the North Island Kōkako's (card 534), whose line under `drop` names its dropped file since then.
+  One more came in so on 16 December 2026, the Willie-Wagtail's (card 356), whose line under `drop` names its dropped file since that day.
 - **A plate from a book at the Internet Archive** has the same record, read from other files.
   The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
   `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
@@ -17049,6 +17372,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The import reads one record and cannot tell which ground would also carry it: that is for whoever writes the record.
   The credit says both years, under the plate and in the list.
   The import takes it only with the two years quoted, and `test/plates.test.mjs` runs it on a made-up plate with each fault.
+  **The ground of a drawing or a painting.**
+  The eighth ground,
+  `made-by-1849`,
+  was answered on 16 December 2026:
+  a drawing or a painting that was never printed may come into the pack where its page states the public domain and says the year of making in words,
+  1849 or earlier.
+  Every older ground rests on a print or a publication, on a year of death or on rights that were given up.
+  The arithmetic is that of the ground for a plate in print by 1849,
+  and the ground types no number of its own:
+  whoever made a sheet by 1849 was by then no younger than 16,
+  so died by 1955 (`PRINTED_BY` and `PAINTER_DEAD_BY` in the import).
+  No year of a death is asked, and none is claimed.
+  The ground holds only where four things stand in the record,
+  each the plate's own page's:
+  its statement of the public domain (`pageSays.licence`; a notice that no known restrictions exist is none),
+  its words that the sheet is a drawing or a painting (`read.made`, with which of the two under `evidence.made`),
+  the year of making,
+  or the span of years,
+  in its date field (the latest year under `evidence.latest`),
+  and that the record is of a file's page,
+  not of a leaf of a book,
+  and names no publisher,
+  no place and no year of a publication and quotes no print.
+  **The ground does not say that the sheet was never printed**, which no page can show: it holds where the record quotes no print and no publication, and its line speaks of the making alone.
+  The credit's line says that the sheet is a drawing,
+  or a painting,
+  that its date is when it was made,
+  as its page gives it,
+  and why that makes it free to show;
+  it names nobody and no year of anybody's death.
+  A licence does not stand beside the ground, and a record that gives a year of death as what the ground rests on is refused.
+  No plate of the pack stood on it when it came, and `test/plates.test.mjs` runs the import on a made-up drawing with each fault.
+  The Willie-Wagtail's plate (card 356) is the first on it,
+  in the pack since 16 December 2026:
+  an unsigned drawing in watercolour of an album of the State Library of New South Wales,
+  whose page states the public domain in two boxes and gives the album's years,
+  1791–1792,
+  in its date field.
 - **The pictures are cut by `scripts/plates/cut-plate.py`**,
   the survey's cutter,
   in the repository so that a picture can be made again from its scan:
@@ -17098,10 +17459,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `scenes` in `decisions.json` has a row for each,
   by its card and its leaf,
   with its state:
-  27 are in the pack with the scene left out (`in`, with the batch),
+  28 are in the pack with the scene left out (`in`, with the batch),
   1 was cut with the scene left out and is not in the pack yet (`waits`, with what is to be looked at on the cut first and the settings it was cut with),
   13 were not cut because the bird has a plate already,
-  22 because of what was known of the plate before any cutting (the name was read on no picture, several species, a bird that is not whole on the plate, no ground or no credit that could be written),
+  21 because of what was known of the plate before any cutting (the name was read on no picture, several species, a bird that is not whole on the plate, no ground or no credit that could be written),
   and 27 were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,
   each with what was seen.
   Two of the 13 were cut all the same:
@@ -17249,16 +17610,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  560 of the 696 plates have a larger picture: 560 from the scan's own pixels and none enlarged by an upscaler.
-  136 keep the card's picture:
+  563 of the 700 plates have a larger picture: 563 from the scan's own pixels and none enlarged by an upscaler.
+  137 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 120 that were edited after the cut and have no larger picture of their edit.
+  and 121 that were edited after the cut and have no larger picture of their edit.
   One had a larger picture that was taken out of the pack again when it was looked at (card 174:
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 39.5 MB, 71 kB a plate and 220 kB at the most.
+  Together they are 39.6 MB, 70 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -17294,9 +17655,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    203 of the 323 plates that were edited after the cut have the larger picture of their edit.
-    16 have a scan that gives none worth its file.
-    **Each of the other 307 was looked at before it came in**,
+    206 of the 327 plates that were edited after the cut have the larger picture of their edit.
+    17 have a scan that gives none worth its file.
+    **Each of the other 310 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -17840,10 +18201,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   of the one plate whose picture was cut on 15 December;
   one file page on 12 December and one rendition on 12 December,
   of the one plate whose picture was cut by 12 December;
+  one file page on 12 December and one rendition on 15 December,
+  of the one plate whose picture was made by 15 December;
+  one file page on 12 December and one rendition on 12 December,
+  of the one plate whose picture was made on 15 December;
   one file page on 9 December,
   of the one plate whose picture was cut by 16 December,
   and on 5 December the Spotted Owl's file itself),
-  each once (the pictures of the first 399 were cut on 3 December from an earlier fetch of the same bytes,
+  each once (the pictures of the first 398 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
   the American Bittern's,
@@ -17893,6 +18258,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the five files that follow by 15 December,
   and those of the one file that follows on 15 December,
   and those of the one file that follows by 12 December,
+  and those of the one file that follows by 15 December,
+  and those of the one file that follows on 15 December,
   and those of the one file that follows by 16 December),
   the leaves and records of the books at the Internet Archive from 4 to 16 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
@@ -17944,14 +18311,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  8 are held back:
-  2 whose file was changed after the scan was made (the page says so, in its file history),
+  5 are held back:
+  1 whose file was changed after the scan was made (the page says so, in its file history),
   1 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
   and that "the specimen was later shown to come from King Island instead"),
-  1 whose cut loses a pale bird with the paper,
-  and 4 held to be looked at again.
+  and 3 held to be looked at again.
   The Emu's record has the note that lets a credit name the other bird (`another-bird`),
   and its plate is held back for a second thing,
   which its line says after the page's words:
@@ -17977,7 +18343,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the import takes a record with such a row only on a ground that rests on the plate itself,
   which is every ground of the pack but `cc0`,
   and refuses it on a licence alone.
-  The plates that are still held back for the first of these two reasons wait for their plate; no plate is held back for the second.
+  The one plate that is still held back for the first of these two reasons, the Major Mitchell's Cockatoo's (card 309), waits for its plate; no plate is held back for the second.
   **A plate that the pack's files hold can be held back to be looked at again.**
   Its line begins "The plate is to be looked at again." and says what is to be looked at, in the reason and under `seen`.
   It is the one reason that the list of all credits has no clause for; the folder's README and this file count it while a plate is held back for it.
@@ -19239,7 +19605,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as its record tells it under `also`,
   and the picture shows one figure alone;
   the note says which figure that is (upper, lower, left or right) and what that rests on,
-  in two forms.
+  in two forms,
+  and since 16 December 2026 in a third,
+  which is told after these two.
   By the order of the lines,
   for a leaf of a book:
   the print letters two names on two lines without figure numbers,
@@ -19275,6 +19643,59 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   No plate came in with the kind itself.
   The Australasian Pipit's plate (card 264) carries the note, by the order of the lines, since 15 December 2026, which came into the pack with it.
   The North Island Kōkako's plate (card 534) carries it by the page since that day, which came into the pack with it.
+  **That kind has a third form,
+  by the order of the names and of the figures** (answered on 16 December 2026),
+  for a leaf of a book whose sheet letters more than two names,
+  or shows more figures than it letters names,
+  without figure numbers.
+  The form for two lines refuses such a sheet only for that, so it is one more form of the kind and no kind of its own (`"by": "names"`).
+  The note holds the names the print letters,
+  line by line and from left to right in a line,
+  as each of two readers read them,
+  alike letter for letter;
+  a mark in square brackets is one that a reader was not sure of and is not compared,
+  and a letter in square brackets is refused.
+  It holds where each figure stands,
+  as each of the two readers gives it,
+  from the top down and from left to right,
+  which figure the picture shows,
+  and words of the plate's own book:
+  of its accounts of the card's bird and of another bird of the sheet,
+  and,
+  where the note has them,
+  of the volume's list of its plates and of the leaf's own text.
+  The names stand for the figures in their order,
+  one figure a name and two for a name that letters a male and a female,
+  so the card's name gives the place of the card's figure,
+  and the import holds the note's figure to that place.
+  The figures that the names of one line stand for go from left to right as the names do (since 17 December 2026):
+  where they do not,
+  the order of the names and the order of the figures give two answers,
+  and the import refuses the note.
+  The credit is given the figure,
+  how many birds the sheet shows and of how many kinds,
+  and its sentence says that the figure is taken for the card's bird by the order of the names and of the figures alone,
+  and that nothing else on the sheet says which figure is which;
+  it never says that the figure is the card's bird,
+  and it tells no figure from another by its plumage.
+  The import refuses the form on a record that names no other kind of the sheet,
+  on a file of Wikimedia Commons,
+  with a figure number in a name,
+  with readings that differ in a letter,
+  with a name that the record does not quote as read on the plate,
+  with places that are not in the order of the figures,
+  with the figures of one line's names standing from right to left or one above the other,
+  with a place of the card's figure that the two readers do not give alike,
+  with a figure that the order does not give,
+  on a sheet of two names and two figures,
+  with a quote of another page than a text of the plate's own book or without one of the two accounts,
+  and with anything else in it,
+  a sentence typed into it among that.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_WHICH_FIGURE_NAMES` in `plates.service.ts`),
+  and the kind's two other forms,
+  their words and their test stand as they were.
+  No plate came in with the form itself.
+  The New Zealand Rock Wren's plate (card 532) carries a note of that form since 16 December 2026, which came into the pack with it.
   **One kind is for a book that says its stones were drawn by the lettered maker or under that maker's direction** (answered on 15 December 2026).
   `maker-or-direction`:
   the print letters one maker,
@@ -19300,6 +19721,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_MAKER_OR_DIRECTION` and its second wording `NOTE_MAKER_OR_DIRECTION_ASSISTANT` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Australasian Pipit's plate (card 264) carries the note since 15 December 2026, which came into the pack with it.
+  The New Zealand Rock Wren's plate (card 532), a plate of the same book, carries it since 16 December 2026, which came into the pack with it.
   **One kind is for a bird of another kind that the sheet shows under a title of its own and that is not in the picture** (answered on 15 December 2026).
   `other-kind-left-out`:
   the sheet shows the card's bird under one title and another bird under a title of its own,
@@ -19456,12 +19878,97 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A note without `listed` is held as it was.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST_SPELLED` in `plates.service.ts`).
   No plate came in with the form itself.
+  **Kinds of note that were answered on 16 December 2026** say what a visitor has to be told of a drawing from an album.
+  `maker-not-a-person`:
+  the artist's line of the credit is the name that the author field of the plate's own page gives,
+  in brackets,
+  for whoever drew the unsigned sheets of an album,
+  and it is not the name of a known person;
+  the note quotes that field,
+  as the record quotes it for its artist,
+  the page's words that the sheets are unsigned and,
+  where the page has them,
+  its words that they are the work of several,
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the name is its page's name for whoever drew the unsigned sheets of an album,
+  that it is not the name of a known person,
+  and that who drew this sheet is not known.
+  It names nobody.
+  To whom the sheets were attributed before is not the page's own attribution, and it goes into no note and no credit.
+  The import refuses the note where the credit's artist is not the name in the quoted author field,
+  the brackets aside,
+  without the page's words that the sheets are unsigned,
+  with a quote that speaks of an attribution,
+  with other words of the page or words of another page,
+  on a record that gives a year of anybody's death,
+  the life dates of a person that its page links to a name among them (`pageSays.people`),
+  on a ground that rests on who made the plate,
+  on a record that quotes a maker's line read on the sheet,
+  beside the notes for a maker whom a signature names,
+  whom the print letters or whom the credit does not name,
+  and with a name,
+  a reading or a sentence typed into it.
+  It stands beside the note for a sheet on which no maker's line was found (`maker-not-lettered`), which says what two readings found on the sheet itself: a record of such a sheet carries both.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_A_PERSON` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  The Willie-Wagtail's plate (card 356) carries the note since 16 December 2026, which came into the pack with it.
+  `date-of-the-album`:
+  the date field of the plate's own page gives a span of two years,
+  which is the span that the title of the album ends with,
+  and no reading of the sheet found a year on it;
+  the note quotes the words of the date field and the title of the album,
+  each as the record quotes it (`read.date`, `read.work`),
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the date is the span of years its page gives for the album,
+  and that the year in which this sheet was drawn was read nowhere.
+  It gives no year for the sheet and says nothing of a print or of a publication:
+  the kinds for a year of a volume,
+  an edition or a whole work say when a plate was printed,
+  which is not said of a drawing.
+  The import refuses the note on a record whose date is one year,
+  where the quoted words of the date field or of the title do not hold the span,
+  where either quote is not a quote of the record,
+  with a third quote or words of another page,
+  where a reading of the sheet that the record holds has a year,
+  on a record that holds no reading of the sheet,
+  beside another note on a year,
+  and with a year or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DATE_OF_THE_ALBUM` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  The Willie-Wagtail's plate (card 356) carries the note since 16 December 2026, which came into the pack with it.
+  **The kind for a file whose embedded data name a program has a second form** (answered on 16 December 2026), for a file whose own data name a program where its page shows no table of embedded data.
+  The first form quotes rows of that table.
+  In the second the quote is of the file itself:
+  it names the file's own row of the fetch table,
+  by the address of the record's scan,
+  and gives the words by which the file's data name the program;
+  the page's file history is quoted as the first form quotes it.
+  `check-fetched.py` finds those words in the fetched file, in plain letters or two bytes a letter, and holds the fetched page to showing no table of the file's embedded data.
+  The credit is given the words of the file's data and no rows,
+  and its sentence,
+  the kind's second wording,
+  says what the file's own data name,
+  that they were read from the file itself since its page shows no table of them,
+  and that the page says nothing of a change to the picture.
+  It says neither that the picture was changed nor that it was not.
+  The import refuses the form with a quote of a file that is not the record's own scan,
+  with a row of a table or another field beside the file's words,
+  with two quotes of the file or of the file history,
+  on a record that quotes rows of such a table,
+  on a record that says that its page lists another version of the file or says what was changed,
+  and with a sentence typed into it.
+  The kind's name, its first form and that form's sentence are as they were.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE_FILE` in `plates.service.ts`).
+  No plate came in with the form itself.
+  The Willie-Wagtail's plate (card 356) carries a note of this form since 16 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  188 plates of that kind have had their scene taken away since (the American White Pelican's,
+  191 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -19688,6 +20195,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one whose picture was cut by 12 December 2026,
   the Great Curassow's,
   which had no painted scene either,
+  and one whose picture was made by 15 December 2026,
+  the Willie-Wagtail's,
+  which had no painted scene either,
+  and one whose picture was made again on 15 December 2026,
+  the Spotted Nothura's,
+  which had no painted scene either,
+  and one whose picture was made on 15 December 2026,
+  the Mandarin Duck's,
+  which had no painted scene either,
   and one whose picture was cut by 16 December 2026,
   the Spotted Owl's,
   which had no painted scene either;
@@ -19705,7 +20221,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and that table names every plate that was edited.
-  So have thirty-two plates from books,
+  So have thirty-three plates from books,
   the Red-Breasted Merganser's,
   the Common Goldeneye's,
   the Tundra Swan's,
@@ -19736,6 +20252,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Australasian Pipit's,
   the Western House Martin's,
   the Little Blue Heron's,
+  the New Zealand Rock Wren's,
   the Prairie Falcon's and the Chihuahuan Raven's,
   and a painted landscape and a block of painted water were taken away from two more,
   the Greater Roadrunner's and the Great Cormorant's.
@@ -19992,6 +20509,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
   no workbook has them.
   Nor has one the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
+  Nor the two lines of the eighth ground, for a drawing and for a painting that was made by 1849.
   Five wordings were retired on 9 December 2026:
   the note's first paragraph and the list's first paragraph ("all in the public domain"),
   the list's third paragraph ("nothing in it was redrawn, recoloured, flipped or retouched"),
@@ -20066,6 +20584,9 @@ on the committed record and on changed copies in a temp folder,
 `art-wanted.test.mjs` runs `art-wanted/art-wanted.mjs`,
 which needs Node and nothing else,
 on the committed list and on changed copies in a temp folder,
+`daily-hints.test.mjs` runs `daily/hints.mjs`,
+which needs Node and nothing else,
+in memory and as a command with `--check`,
 `readme.test.mjs` runs the check of `readme/check.mjs`,
 which needs Node and nothing else,
 on the front README and its two pages and on changed copies in memory,
@@ -20084,7 +20605,7 @@ and on the build `tools/card-pages/share-picture.test.mjs` has that script draw 
 in the browser that draws the cards' link previews,
 and writes no file);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with five additions:
+with six additions:
 the four scripts in `fonts/` make five font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site"),
@@ -20098,6 +20619,10 @@ which is part of the bundle (see "A bird's page").
 The fifth is the list of the birds for which no free painted plate was found,
 `src/app/art-wanted/art-wanted.json`,
 which `art-wanted/art-wanted.mjs` writes and which is part of the bundle too (see "The sign that asks for hand-made art").
+The sixth is the sentences of Birdle's first hint,
+`src/app/daily/daily-hints.json`,
+which `daily/hints.mjs` writes and which is part of the puzzle's own code,
+loaded with the puzzle (see "The daily puzzle", the hints).
 **One script is run where a build begins**: `i18n/pages.mjs` (`npm run i18n:pages`), with which `start`, `build`, `build-local`, `build-pages` and `build-preview` begin.
 It makes a language's texts of the part about the bird from the language's pages memory, into `src/assets/data/bird-texts/`, which is not committed (see "The part's texts in a language").
 It is plain Node with no package and makes no request, and with no pages memory, which is today's state, it writes nothing.

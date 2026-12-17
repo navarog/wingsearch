@@ -16013,9 +16013,6 @@
     "Version {stamp}": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": null
-    },
     "The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.": {
       "Translated": null
     },
@@ -16200,6 +16197,27 @@
       "Translated": null
     },
     "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists {listed} for this card's bird; the book spells the name's second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card's scientific name.": {
+      "Translated": null
+    },
+    "The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card's bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
+      "Translated": null
+    },
+    "Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": null
+    },
+    "Public domain: a painting, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": null
+    },
+    "The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.": {
+      "Translated": null
+    },
+    "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.": {
+      "Translated": null
+    },
+    "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.": {
       "Translated": null
     }
   },

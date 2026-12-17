@@ -10,7 +10,7 @@ import { CONTROL_NAMES, Counted, VIEWS, VISITS, counted, kept, leave as leaveCou
 import { membersOf } from './count-names'
 import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, cardsDoor, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
-  stored, tabTo, taps, wrongGuessThat, wrongGuesses,
+  sentenceOf, stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { BIRDLE, SAYS } from './count-lines'
@@ -227,9 +227,12 @@ test('a reload keeps the game, hints included, and what the browser keeps names 
   const wrong = wrongGuesses(3)
   await expect(page.locator('.hint-later')).toHaveText('You can ask for a hint after 3 guesses.')
   for (const name of wrong) await guess(page, name)
+  // The first hint is the sentence about the bird, as the hints' file has it; the second names its set.
   await page.locator('button.hint').click()
-  await expect(page.locator('.hints li')).toHaveText([/^Today's bird is from: /])
-  const hint = await page.locator('.hints li').first().textContent()
+  await expect(page.locator('.hints li')).toHaveText([sentenceOf()])
+  await page.locator('button.hint').click()
+  await expect(page.locator('.hints li')).toHaveText([sentenceOf(), /^Today's bird is from: /])
+  const hints = await page.locator('.hints li').allTextContents()
   const names = await rows(page).locator('.name').allTextContents()
   expect(names.map(name => name.trim())).toEqual([...wrong].reverse())
   const marks = await rows(page).locator('app-daily-tile').evaluateAll(all => all.map(tile => tile.className))
@@ -244,7 +247,9 @@ test('a reload keeps the game, hints included, and what the browser keeps names 
   await expect(rows(page)).toHaveCount(3)
   expect((await rows(page).locator('.name').allTextContents()).map(name => name.trim())).toEqual([...wrong].reverse())
   expect(await rows(page).locator('app-daily-tile').evaluateAll(all => all.map(tile => tile.className))).toEqual(marks)
-  await expect(page.locator('.hints li')).toHaveText([hint])
+  // The same lines in the same order: the browser kept how many were shown, and the page says them anew.
+  await expect(page.locator('.hints li')).toHaveText(hints)
+  expect(JSON.parse(await stored(page)).days[TODAY].h).toBe(2)
   await expect(page.locator('.moves .count')).toHaveText('Guess 4 of 8')
   await expect(helpSheet(page)).toBeHidden()
 
@@ -1009,11 +1014,18 @@ test.describe('on a first visit', () => {
       await everyTap('three guesses', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.hint', 'button.give-up',
         ...ROW, ...ROW, ...ROW])
 
+      // The first hint, the sentence about the bird: the button stays, for the bird's set, and
+      // the sentence stands under the row as the guess box's last part.
       await page.locator('button.hint').click()
       await expect(page.locator('.hints li')).toHaveCount(1)
+      await everyTap('the first hint, with the button still there for the next', ON_THE_PAGE,
+        [...HEAD, 'input', 'button.go', 'button.hint', 'button.give-up', ...ROW, ...ROW, ...ROW])
+      await page.locator('button.hint').click()
+      await expect(page.locator('.hints li')).toHaveCount(2)
+      await expect(page.locator('button.hint')).toHaveCount(0)
       await page.locator('.give-up').click()
       await expect(page.locator('.give-no')).toBeFocused()
-      await everyTap('a hint and the give-up question', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.give-no', 'button.give-yes',
+      await everyTap('two hints and the give-up question', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.give-no', 'button.give-yes',
         ...ROW, ...ROW, ...ROW])
       await page.locator('.give-no').click()
       await expect(page.locator('.sure')).toHaveCount(0)
@@ -1095,13 +1107,16 @@ test('every word and mark of the page is drawn in a font the site serves', async
   await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
 
   for (const name of wrongGuesses(5)) await guess(page, name)
-  await page.locator('button.hint').click()
-  await page.locator('button.hint').click()
-  await expect(page.locator('.hints li')).toHaveCount(2)
+  // Every hint: the sentence about the bird, its set, and the first letter of its name between its marks.
+  for (const shown of [1, 2, 3]) {
+    await page.locator('button.hint').click()
+    await expect(page.locator('.hints li')).toHaveCount(shown)
+  }
+  await expect(page.locator('.hints li').last()).toHaveText(/^Its name begins with “.”\.$/)
   // The five marks, each on a tile or in the legend.
   const marks = (await page.locator('app-daily-page .mark').allTextContents()).join('').replace(/\s/g, '')
   expect([...new Set(marks)].sort()).toEqual(['=', '×', '≈', '↑', '↓'].sort())
-  expect(await leftToTheDevice(page), 'the board after five guesses and two hints').toEqual([])
+  expect(await leftToTheDevice(page), 'the board after five guesses and three hints').toEqual([])
 
   await page.locator('.open-stats').click()
   await expect(page.locator('app-daily-stats dialog')).toBeVisible()

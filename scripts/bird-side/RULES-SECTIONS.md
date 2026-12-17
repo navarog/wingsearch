@@ -98,6 +98,13 @@ A line that rests on a row of a data set is kept in the same columns, and no col
   the pinned copy has them (none, or one without a reference). The generator refuses the note where the
   item has a status with a reference, and on such a page refuses a line of ours that states a status from
   the article: a status is Wikidata's or it is not shown. (G, T) None of the twenty-three pages is one.
+  On such a page a sentence may be known as one that speaks of a status by a word that stands in it in its
+  plain sense, and speak of none (a population that is said to be extirpated from a land). The row of
+  `status_read` that names it may say so, `"speaks_of_no_status": true`: the sentence is still named and
+  still read, and its second reader is asked whether it speaks of no status and of no listing of the bird.
+  The generator takes the word only on a page that shows no status, only with the value true, and only of
+  a sentence that holds neither the word "IUCN" nor the words "Red List" (answered on 14 Dec 2026) and
+  does hold a word such a sentence is known by. (G, R, T)
 - **When a pinned sentence of the article states another status, or a newer year, both are shown, each with
   its source** (S3): the status tile carries a second line, "Wikipedia's article: …", in our own words, with
   its "i". Nothing is corrected silently. How it is held: the generator finds every sentence of the article
@@ -504,6 +511,18 @@ may add a fill or take one away** (S1):
   “New Zealand” is left unfilled and listed under “Not here” (the bird is missing there), for these words of
   Wikipedia's: “New Zealand”." Only "true" passes. (R, T) Two things the readers are for: that the sentence
   says of this land what the kind says (breeds, winters, is missing), and that the area is the land named.
+- **A place may name a second sentence for its reader** (answered on 14 Dec 2026). A place rests on one
+  sentence and shows its words of it. Where that sentence names its lands and does not say what they are (a
+  list that follows a sentence on where the bird lives: "These lands include …"), the spec names on the
+  place one sentence that stands before it in the same paragraph and says so (`"sentence_before": "wp:…"`).
+  The place's reader is given it as a second ground, after the place's own sentence, and the place's line
+  says so; the reader holds whether the two together say of the land what the map does with it. Nothing of
+  it is shown: the page, its map and its record of facts are what they are without it, and no word of the
+  article is added to a page. The second ground is a part of what the reading is held to, as every ground
+  is: a place that gains it is read once more. A second sentence never adds a land: every land of a place
+  stands in the place's own sentence. The generator refuses it on a book's fill, on a land that is "not
+  here" and on a page of the first twenty, and refuses a sentence that is none of the pinned revision, the
+  place's own, of another paragraph or after the place's own, and more than one. (G, R, T)
 - Where a sentence changes the map, the line under the legend (the first layout's, which may say "and no
   other land") is worded anew and read again; its reader is given the legend and the map in words.
 - The box "About this map" says, after its first sentence, what a place marked "Wikipedia" is.
@@ -519,7 +538,11 @@ may add a fill or take one away** (S1):
   end ("south to", "as far as", "from") or a hedge ("reported in", "isolated", "vagrant"), the generator
   refuses a place that does not say its clause: the writer has to look at the words and choose, or take the
   fill out. (G, T) Whether the clause said is the right one, the second reader holds: each place's reader
-  is given the clause with the sentence. Among the twenty, ten pages have a place that says its clause (nine
+  is given the clause with the sentence. The reader of a place, and of a line that speaks of the map, is
+  also given the rule in the words it was put in, with what its clause on an end means and where that
+  clause stops (`map/ruled-words.json`, the answer `an end that joins`): a land named as where the range
+  ends is filled when it joins the map's other fills, and the end of a range in a season or of a journey
+  is a limit and is not drawn. Among the twenty, ten pages have a place that says its clause (nine
   where such a word stands near, each "named" where the word is meant of another land, and the Swainson's
   Hawk's since Brazil); of the 23 pages, twelve. One map of the twenty
   was changed for the rule: the one fill that the rule asked for there, Brazil on the Swainson's Hawk's map

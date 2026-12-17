@@ -12,9 +12,12 @@ import { PLATES } from '../store/asset-packs'
  * `cc0` is another kind than the five before it: not the age of a plate, but its maker's own word
  * that they gave up their rights in the picture. `died-by-1955` rests on two years that were read:
  * everyone who painted or drew the plate died in 1955 or earlier, and the plate was published
- * before 1929; the credit prints both years.
+ * before 1929; the credit prints both years. `made-by-1849` is for a drawing or a painting whose page
+ * tells of no print and no publication of it: its page states the public domain and gives the year,
+ * or the span of years, in which it was made, 1849 or earlier.
  */
 export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849' | 'cc0' | 'died-by-1955'
+  | 'made-by-1849'
 
 /**
  * What the cutter left out of a plate for this site besides the paper around the picture.
@@ -50,6 +53,14 @@ export interface PlateLicence {
    */
   offered?: { name: string, version: string, url: string }
 }
+
+/**
+ * A `which-figure` note in its form for a sheet that letters more than two names, or shows more
+ * figures than it letters names (answered on 16 December 2026): one more form of that kind, so it
+ * is a type of its own beside `PlateNote`, in whose list the kind stands once. A credit's notes
+ * and the sentence of a note take either type.
+ */
+export type FigureByNames = { kind: 'which-figure', figure: string, by: 'names', birds: string, kinds: string }
 
 /**
  * A note of a plate's credit, as the import writes it from the plate's record. `another-bird`: the
@@ -144,6 +155,10 @@ export interface PlateLicence {
  * kind: `figure` is the figure the picture shows, in the record's word (upper, lower, left or
  * right), and `by` what that rests on, the order of the print's two lines or the words of the
  * file's own page.
+ * In its form for a sheet of more than two names or more figures than names (answered on 16
+ * December 2026; `FigureByNames`, a type of its own) `by` is `names`, the order of the
+ * names and of the figures, `figure` is the place of the figure as two readers give it ("middle
+ * left"), and `birds` and `kinds` are how many birds the sheet shows and of how many kinds.
  * `maker-or-direction` (answered on 15 December 2026) is for a print that letters one maker,
  * `maker`, whom the credit names, where the plate's own book says that its stones were drawn
  * either by that maker or under that maker's direction; `assistant` is there where the book's
@@ -197,7 +212,7 @@ export type PlateNote =
   | { kind: 'initials-not-read', where: string }
   | { kind: 'name-tie-other-file-category', name: string }
   | { kind: 'year-with-file-time' }
-  | { kind: 'file-data-software', rows: string }
+  | { kind: 'file-data-software', rows?: string, file?: string }
   | { kind: 'name-tie-catalogue', name: string, first: string, other: string }
   | { kind: 'year-in-a-span', from: string, to: string, who: string }
   | { kind: 'maker-by-signature', name: string }
@@ -214,6 +229,8 @@ export type PlateNote =
   | { kind: 'part-of-work-not-named', rests?: boolean }
   | { kind: 'ages-not-told' }
   | { kind: 'volume-margins-cropped', says: string }
+  | { kind: 'maker-not-a-person' }
+  | { kind: 'date-of-the-album' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -230,6 +247,8 @@ export interface PlateCredit {
   page: string
   /** Why the plate is in the public domain. A plate that rests on its licence alone has none. */
   ground?: PlateGround
+  /** On the ground `made-by-1849`: which of the two the sheet is, as its page says it. The line about the ground says it. */
+  made?: 'drawing' | 'painting'
   /**
    * For the `artist` ground and for `died-by-1955`: who died last of those who drew the plate, and
    * when, which the line about the ground names. Beside a ground that rests on a
@@ -264,7 +283,7 @@ export interface PlateCredit {
    * the one thing of the record that its sentence gives. The credit says each in a sentence of its
    * own, after everything else. None for most plates.
    */
-  notes?: PlateNote[]
+  notes?: (PlateNote | FigureByNames)[]
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -349,7 +368,23 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   // string with its three places (`groundFill()`), which a translation puts where its grammar wants them.
   // eslint-disable-next-line max-len
   'died-by-1955': phrase('Public domain: {artist} died in {died}, more than 70 years ago, and the plate was published in {year}, before 1929'),
+  // A drawing whose page tells of no print of it: the date in the credit is when it was made, as its page gives it, and
+  // the arithmetic is that of a plate in print by 1849 (whoever made a sheet by 1849 was 16 or older then: 1849 - 16 + 122).
+  // A sheet that is a painting has a line of its own, `GROUND_TEXT_PAINTING`.
+  // eslint-disable-next-line max-len
+  'made-by-1849': phrase('Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago'),
 }
+
+/** The line of the ground `made-by-1849` for a sheet that is a painting: a key of the `Other` translation sheet like the lines above. */
+// eslint-disable-next-line max-len
+export const GROUND_TEXT_PAINTING = phrase('Public domain: a painting, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago')
+
+/**
+ * The words of a credit's ground, as a key of the translation sheet: the ground's line, and for a painting on
+ * the ground `made-by-1849` the painting's; nothing for a plate that rests on its licence alone.
+ */
+export const groundKey = (credit: PlateCredit): string | undefined =>
+  credit.ground === 'made-by-1849' && credit.made === 'painting' ? GROUND_TEXT_PAINTING : GROUND_TEXT[credit.ground]
 
 /**
  * What the credit of a plate whose painted scene was left out says, under the artist's name and in
@@ -705,6 +740,14 @@ export const NOTE_YEAR_WITH_FILE_TIME = phrase('The page of this plate gives its
  */
 export const NOTE_FILE_DATA_SOFTWARE =
   phrase('The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.')
+/**
+ * The same kind's second wording (answered on 16 December 2026), for a file whose page shows no
+ * table of the data stored in it: the words by which the file's own data name a program, which
+ * go where the braces are, were read from the file itself. It says nothing more than the first
+ * wording does: not that the picture was changed, and not that it was not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FILE_DATA_SOFTWARE_FILE = phrase('The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.')
 
 /**
  * A name that a printed catalogue's list of names ties, against the page of the scan (answered on
@@ -825,6 +868,16 @@ export const NOTE_WHICH_FIGURE = phrase('The sheet shows two birds of two kinds 
 // eslint-disable-next-line max-len
 export const NOTE_WHICH_FIGURE_PAGE = phrase('The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the {figure} bird, which the page of this plate names as this card\'s bird. The other bird is not in the picture.')
 /**
+ * The third wording of which figure of a sheet is the card's bird (answered on 16 December 2026),
+ * for a sheet that letters more than two names, or shows more figures than it letters names,
+ * without figure numbers. It has three places: for how many birds the sheet shows, for how many
+ * kinds they are of, and for where the figure of the picture stands on the sheet. It says that
+ * the figure is taken for the card's bird by the order of the names and of the figures alone,
+ * and never that it is the card's bird; and it ends as the two other wordings end.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_WHICH_FIGURE_NAMES = phrase('The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card\'s bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.')
+/**
  * A book that says its stones were drawn by the lettered maker or under that maker's direction
  * (answered on 15 December 2026). The maker's name, as the print letters it, goes where the braces
  * are. Both sentences say that whose hand drew the stone of this plate is not said; the second is
@@ -906,6 +959,26 @@ export const NOTE_AGES_NOT_TOLD = phrase('The sheet shows two birds, by its own 
 export const NOTE_VOLUME_MARGINS_CROPPED = phrase('The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.')
 
 /**
+ * An artist's line that is no person's name (answered on 16 December 2026): the name in the credit
+ * is the name the author field of the plate's page gives for whoever drew the unsigned sheets of an
+ * album. The sentence has no place and names nobody: it says whose name the credit gives, that it
+ * is not the name of a known person, and that who drew this sheet is not known. To whom the sheets
+ * were attributed before is not the page's own attribution, and no credit says it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_NOT_A_PERSON = phrase('The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.')
+
+/**
+ * A date that is the span of years of an album (answered on 16 December 2026): the page's date
+ * field gives a span of two years, which the title of the album ends with, and no reading of the
+ * sheet found a year on it. The sentence has no place and gives no year. It says nothing of a
+ * print or of a publication: the sentences for a year of a volume, an edition or a whole work say
+ * when a plate was printed, and are not said of a drawing.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_DATE_OF_THE_ALBUM = phrase('The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -936,7 +1009,9 @@ export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bi
    * What the page says of the one its author field
  * names has a second place as well: for the page's words for what that one is. Which figure of
  * a sheet is the card's bird has a second wording: for a choice that rests on the file's own
- * page, where the first rests on the order of the print's two lines. A book that says its stones
+ * page, where the first rests on the order of the print's two lines, and a third with three
+ * places: for a sheet of more than two names, where the choice rests on the order of the names
+ * and of the figures. A book that says its stones
  * were drawn by the lettered maker or under that maker's direction has a second wording too: for
  * a book whose quoted words thank an assistant. And a name that the plate's own book ties has a
  * second wording with a second place: for a name of the book's list under another genus. And a
@@ -946,7 +1021,9 @@ export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bi
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
-const noteSentence = (note: PlateNote): NoteSentence | null => {
+const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
+  if (note.kind === 'file-data-software' && note.file !== undefined)
+    return { text: NOTE_FILE_DATA_SOFTWARE_FILE, place: '{file}', fill: note.file }
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-line-unread' && note.craft !== undefined)
@@ -992,6 +1069,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')
     return { text: NOTE_WHICH_FIGURE_PAGE, place: '{figure}', fill: note.figure }
+  if (note.kind === 'which-figure' && note.by === 'names')
+    // eslint-disable-next-line max-len
+    return { text: NOTE_WHICH_FIGURE_NAMES, place: '{figure}', fill: note.figure, second: { place: '{birds}', fill: note.birds }, third: { place: '{kinds}', fill: note.kinds } }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
@@ -1056,6 +1136,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'part-of-work-not-named': return { text: NOTE_PART_OF_WORK_NOT_NAMED }
     case 'ages-not-told': return { text: NOTE_AGES_NOT_TOLD }
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
+    case 'maker-not-a-person': return { text: NOTE_MAKER_NOT_A_PERSON }
+    case 'date-of-the-album': return { text: NOTE_DATE_OF_THE_ALBUM }
     default: return null
   }
 }
@@ -1224,7 +1306,7 @@ const groundWhole = (credit: PlateCredit, translated: string): boolean =>
  * the ground rests on.
  */
 export const groundLine = (credit: PlateCredit, words: (text: string) => string): string => {
-  const key = GROUND_TEXT[credit.ground]
+  const key = groundKey(credit)
   if (!key)
     return ''
   const fill = groundFill(credit) ?? {}
@@ -1240,7 +1322,7 @@ export const groundLine = (credit: PlateCredit, words: (text: string) => string)
  * not used.
  */
 export const groundInEnglish = (credit: PlateCredit, words: (text: string) => string, inEnglish: (text: string) => boolean): boolean => {
-  const key = GROUND_TEXT[credit.ground]
+  const key = groundKey(credit)
   return !!key && (inEnglish(key) || !groundWhole(credit, words(key)))
 }
 
