@@ -430,6 +430,8 @@ export function sameAnyWord(textWord, nameWord, own = false) {
     .map(left => left.join(''))
   if (own) {
     const wider = (word, of) => {
+      // A name's word that is shorter than three letters once it is folded ("soo") has no last three letters.
+      if (of.length < 3) return false
       const end = of.slice(-3).join('')
       return shareRun(word, of.join('')) || word.join('').startsWith(end) || cut(word, 3).some(part => part.endsWith(end))
     }

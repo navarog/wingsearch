@@ -13,7 +13,7 @@ import { mkdtempSync, readFileSync, readdirSync, rmdirSync, symlinkSync, unlinkS
 import { tmpdir } from 'node:os'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { FILE, NO_SENTENCE, make, written } from '../scripts/daily/hints.mjs'
+import { FILE, NO_SENTENCE, make, sameAnyWord, written } from '../scripts/daily/hints.mjs'
 import { inPool } from '../src/app/daily/daily-schedule.ts'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -249,6 +249,7 @@ function bent(word, name, own = false) {
   if (begin === 3 && a.length - 3 <= 3 && b.length - 3 <= 3) return true
   if (own) {
     const more = (one, other) => {
+      if (other.length <= 2) return false
       const mine = fours(one)
       if ([...fours(other)].some(run => mine.has(run))) return true
       const last = other.slice(-3).join('')
@@ -304,6 +305,16 @@ test('the rule finds the kind\'s word of a name written as one word, inside anot
   assert.deepEqual(bentIn('nämä tikat etsivät muurahaisia', 'Kultatikka'), ['tikat'])
   assert.deepEqual(bentIn('de ganzen en de duiven', 'Sneeuwgans Holenduif'), ['ganzen', 'duiven'])
   assert.deepEqual(bentIn('andere mezen', 'Koolmees'), ['mezen'])
+  // A name's word that is two letters with its doubled letter once is asked as it is alone: "so" is no last three letters.
+  assert.deepEqual(bentIn('see sobib talle', 'Soo-loorkull'), [])
+  assert.deepEqual(bentIn('sood ja rabad', 'Soo-loorkull'), ['sood'])
+  // The script's rule and this file's reading are written apart, and say the same of these words.
+  for (const [word, name, counts] of [['storkars', 'jabirustork', true], ['hackspettar', 'guldspett', true],
+    ['grasander', 'stillahavssvartand', true], ['sasoknak', 'retisas', true], ['tikat', 'kultatikka', true], ['ganzen', 'sneeuwgans', true],
+    ['sobib', 'soo', false], ['nationalfugl', 'glansfasan', false]]) {
+    assert.equal(sameAnyWord(word, name, true), counts, `the script, of "${word}" and "${name}"`)
+    assert.equal(bent(word, name, true), counts, `this file, of "${word}" and "${name}"`)
+  }
   // That net is the name\'s in the language alone: against the English and the scientific name a like run of letters is chance.
   assert.deepEqual(bentIn('nationalfugl i Nepal', 'Glansfasan', ['Himalayan Monal', 'Lophophorus impejanus']), [])
   // Chance is taken with it: such a text shows the English sentence.
