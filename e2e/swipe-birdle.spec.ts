@@ -160,6 +160,8 @@ interface Finger {
   takenAway(): Promise<void>
   /** A whole drag: down, moved and let go slowly. */
   drags(from: [number, number], by: [number, number]): Promise<void>
+  /** Two fingers down at once, `from` px apart around (x, y) on its line, that go to `to` px apart and are let go: the browser's own pinch. */
+  pinches(around: [number, number], from: number, to: number): Promise<void>
 }
 
 /** How far behind the real time a finger's first touch lies, in seconds, beyond the time its moves take: the room for what follows them (the finger held, moved on, let go). */
@@ -223,6 +225,19 @@ async function fingerOn(context: BrowserContext, page: Page): Promise<Finger> {
       await finger.holds(from, by)
       await finger.letGo()
     },
+    async pinches([x, y], from, to) {
+      const age = await page.evaluate(() => new Event('now').timeStamp) / 1000
+      const real = Date.now() / 1000
+      now = Math.max(now + 0.05, real - age + 0.05, real - 0.5 - BEHIND)
+      const two = (apart: number) => [{ x: x - apart / 2, y, id: 0 }, { x: x + apart / 2, y, id: 1 }]
+      await send('touchStart', two(from))
+      for (let step = 1; step <= 12; step++) {
+        now += 0.025
+        await send('touchMove', two(from + (to - from) * step / 12))
+      }
+      now += 0.1
+      await send('touchEnd', [])
+    },
   }
   return finger
 }
@@ -277,20 +292,35 @@ test.beforeEach(async ({ page }) => {
 
 /**
  * No page has moved, no layer stands beside it, and no drag has begun on this page since it was
- * loaded: read after a pass of the page, because nothing can be waited for.
+ * loaded, or no more than the `drags` that a story has carried across itself: read after a pass
+ * of the page, because nothing can be waited for.
  */
-async function nothingMoved(page: Page, where: string) {
+async function nothingMoved(page: Page, where: string, drags = 0) {
   await pass(page)
   const now = await stands(page)
   const begun = await page.evaluate(() => (window as unknown as { dragsBegun(): number }).dragsBegun())
   expect({ moved: now.moved, beside: now.beside, page: now.page[0], x: now.x, begun }, `${where}: the page under the finger, the layer beside it and the drags begun`)
-    .toEqual({ moved: false, beside: null, page: 0, x: 0, begun: 0 })
+    .toEqual({ moved: false, beside: null, page: 0, x: 0, begun: drags })
 }
 
 /** The middle of the window, where a finger begins that is not said to begin elsewhere. */
 const middle = (page: Page): [number, number] => [Math.round(page.viewportSize().width / 2), 500]
 /** A way that is further than a third of the window's width, in the way `to`. */
 const across = (page: Page, to: number): [number, number] => [to * Math.round(page.viewportSize().width * (CARRIED_FROM + 0.12)), 0]
+
+/** Everything a drag that springs back must leave as it was: what the list shows and where, the address, the history, what the browser keeps, the title, what is in the document and what styles the page carries. */
+const everything = async (page: Page, context: BrowserContext) => ({
+  list: await read(page),
+  ...await page.evaluate(() => ({
+    address: location.href, entries: history.length, state: JSON.stringify(history.state), title: document.title,
+    local: JSON.stringify(Object.entries(localStorage)), session: JSON.stringify(Object.entries(sessionStorage)),
+    puzzle: document.querySelectorAll('app-root app-daily-page').length, sheets: document.querySelectorAll('dialog[open]').length,
+    elements: document.querySelectorAll('*').length,
+    styles: [document.querySelector('app-root').getAttribute('style'), document.querySelector('app-root').parentElement.getAttribute('style'),
+      document.documentElement.getAttribute('style')],
+  })),
+  cookies: await context.cookies(),
+})
 
 /** What the history's entry keeps of the list, as a door writes it for a list that was left as `left`. */
 const keptOf = (left: Read) => ({ search: left.query, place: { y: left.y, cards: left.drawn + left.rulings, filters: left.shown } })
@@ -414,19 +444,7 @@ test.describe('a finger that drags the page sideways', () => {
     await dock.evaluate((button: HTMLElement) => button.focus({ preventScroll: true }))
     await expect(dock).toBeFocused()
     const finger = await fingerOn(context, page)
-    const everything = async () => ({
-      list: await read(page),
-      ...await page.evaluate(() => ({
-        address: location.href, entries: history.length, state: JSON.stringify(history.state), title: document.title,
-        local: JSON.stringify(Object.entries(localStorage)), session: JSON.stringify(Object.entries(sessionStorage)),
-        puzzle: document.querySelectorAll('app-root app-daily-page').length, sheets: document.querySelectorAll('dialog[open]').length,
-        elements: document.querySelectorAll('*').length,
-        styles: [document.querySelector('app-root').getAttribute('style'), document.querySelector('app-root').parentElement.getAttribute('style'),
-          document.documentElement.getAttribute('style')],
-      })),
-      cookies: await context.cookies(),
-    })
-    const before = await everything()
+    const before = await everything(page, context)
     expect(before.list).toEqual(left)
     const asked = guard.requests.length
 
@@ -438,7 +456,7 @@ test.describe('a finger that drags the page sideways', () => {
     await finger.letGo()
     await expect(page.locator(BESIDE), 'the layer is gone once the page has sprung back').toHaveCount(0)
     await pass(page)
-    expect(await everything(), 'after a drag that sprang back').toEqual(before)
+    expect(await everything(page, context), 'after a drag that sprang back').toEqual(before)
     await expect(dock, 'the keyboard is where it was').toBeFocused()
     expect((await stands(page)).moved, 'nothing moves the page').toBe(false)
     // The puzzle's code may have been fetched, with what the puzzle's page is drawn with: files of the site, and nothing else.
@@ -450,7 +468,7 @@ test.describe('a finger that drags the page sideways', () => {
     await finger.takenAway()
     await expect(page.locator(BESIDE), 'the layer is gone after a touch that the browser took away').toHaveCount(0)
     await pass(page)
-    expect(await everything(), 'after a touch that was taken away').toEqual(before)
+    expect(await everything(page, context), 'after a touch that was taken away').toEqual(before)
   })
 
   test('5. a flick that is short and fast is carried across', async ({ page, context }) => {
@@ -868,6 +886,132 @@ test.describe('a finger that drags the page sideways', () => {
     await onThePuzzle(page)
     await expect(rows(page).locator('.name'), 'the guess').toHaveText([bird])
     expect(await page.evaluate(() => localStorage.getItem('wingsearch.daily')), 'the game as the browser keeps it').toBe(stored)
+  })
+
+  // A visitor who makes the page larger with two fingers sees a part of it, and moves that part with
+  // one finger, sideways as well: that is the browser's, as it was before there was a drag. A
+  // browser does not move a zoomed page sideways under an element that says `pan-y`, so while the
+  // page is zoomed the app's own element says nothing of touches, and no drag begins.
+  test('22. a page that is zoomed in is the browser\'s to move: two fingers make it larger as ever, one finger then moves the part of it ' +
+    'that the window shows, sideways as well, and no drag begins, on both pages; at its own size again a drag leads across', async ({ page, context }) => {
+    let left = await listFarDown(page)
+    const finger = await fingerOn(context, page)
+    /**
+     * How large the page is shown, and how far the window stands from the page's left edge, in px of
+     * the page: read after a pass of the page, in which the page is told where the browser has moved
+     * its window to (without a frame of its own the page knows the place of the last frame it drew).
+     */
+    const lens = async () => {
+      await pass(page)
+      return page.evaluate(() => ({ scale: Math.round(visualViewport.scale * 100) / 100, left: Math.round(visualViewport.offsetLeft) }))
+    }
+    const touches = () => page.locator(PAGE).evaluate(root => getComputedStyle(root).touchAction)
+    const [x, y] = middle(page)
+
+    // The drag that this story carries across itself, from the list to Birdle, is the one drag that begins in its page.
+    for (const [where, path, toOther, drags] of [['the list', '', TO_BIRDLE, 0], ['Birdle', 'birdle', TO_LIST, 1]] as const) {
+      expect(await touches(), `${where}, at its own size: what the page says of touches`).toBe('pan-y pinch-zoom')
+      // Two fingers that go apart: the browser's own pinch, which the page leaves to it.
+      await finger.pinches([x, y], 100, 220)
+      await expect.poll(async () => (await lens()).scale, `${where}: how large the page is after two fingers went apart`).toBeGreaterThan(1.5)
+      // A finger that goes 120px takes the window with it. How far is the browser's: by as much, or as far as
+      // the page's side, and on a busy machine it was seen to stop after 9px and after 35px. That the
+      // window goes at all is what is held: under an element that says `pan-y` it does not move.
+      const least = 6
+      await expect.poll(touches, `${where}, zoomed in: the page says nothing of touches`).toBe('auto')
+      await nothingMoved(page, `${where}, after the pinch`, drags)
+
+      // The window stands at the page's left edge or further in. A finger that goes left shows what is to the right ...
+      const before = (await lens()).left
+      await finger.holds([x, y], [-120, 0])
+      await expect.poll(async () => (await lens()).left, `${where}, zoomed in: the window after a finger went left 120px`).toBeGreaterThan(before + least)
+      await nothingMoved(page, `${where}, zoomed in: a finger that goes left, held`, drags)
+      await finger.letGo()
+      await nothingMoved(page, `${where}, zoomed in: a finger that goes left, let go`, drags)
+      // ... and one that goes right brings the window back. One of the two is the way that brings the other page.
+      const moved = (await lens()).left
+      await finger.holds([x, y], [120, 0])
+      await expect.poll(async () => (await lens()).left, `${where}, zoomed in: the window after a finger went right 120px`).toBeLessThan(moved - least)
+      await nothingMoved(page, `${where}, zoomed in: a finger that goes right, held`, drags)
+      await finger.letGo()
+      // As far as carries a drag across at the page's own size, the way that brings the other page.
+      const from: [number, number] = toOther < 0 ? [x + 120, y] : [x - 120, y]
+      await finger.drags(from, across(page, toOther))
+      await nothingMoved(page, `${where}, zoomed in: a finger that goes as far as carries a drag across`, drags)
+      await expectPath(page, path)
+      expect((await lens()).scale, `${where}: still zoomed in`).toBeGreaterThan(1.5)
+
+      // Two fingers that come together: the page at its own size again, and a drag leads across as ever.
+      await finger.pinches([x, y], 320, 20)
+      await expect.poll(async () => (await lens()).scale, `${where}: the page after two fingers came together`).toBe(1)
+      await expect.poll(touches, `${where}, at its own size again`).toBe('pan-y pinch-zoom')
+      await nothingMoved(page, `${where}, at its own size again`, drags)
+      // Where the list stands after it was made larger and smaller again, by a few px, is the browser's too.
+      if (path === '') {
+        await rests(page)
+        left = await read(page)
+      }
+      await finger.drags(middle(page), across(page, toOther))
+      if (path === '') await onThePuzzle(page)
+      else await asLeft(page, left, 'after the drag back from a puzzle that was zoomed in meanwhile')
+    }
+  })
+
+  // A browser takes a touch that goes no further than its own tap region for a tap, and that region
+  // can be wider than the 10px after which a touch is a drag of ours: the tests' browser still clicks
+  // after 14px of way. Such a touch began a drag and then pressed what lay under the finger.
+  test('23. a touch that was a drag is no press: a finger that goes 12px the way Birdle lies on a card of the list moves the page, springs back ' +
+    'and opens no card, and nothing has changed; the same touch the other way is a tap as ever', async ({ page, context }) => {
+    const left = await listFarDown(page)
+    const finger = await fingerOn(context, page)
+    // A card that lies whole in the window, under the search row: the finger comes down at its middle.
+    const card = await page.evaluate(() => {
+      const tile = [...document.querySelectorAll('app-root .card-grid .card-tile')].find(one => {
+        const box = one.getBoundingClientRect()
+        return box.top > 160 && box.bottom < innerHeight - 40 && box.left < innerWidth / 2
+      })
+      const box = tile.getBoundingClientRect()
+      return { name: tile.querySelector('[aria-label]').getAttribute('aria-label'), at: [Math.round(box.left + box.width / 2), Math.round(box.top + box.height / 2)] as [number, number] }
+    })
+
+    // Away from Birdle: no drag of ours, and the browser's tap opens the card, as it did before there was a drag.
+    await finger.holds(card.at, [TO_LIST * 12, 0], { steps: 3, over: 60 })
+    await nothingMoved(page, 'a finger that goes 12px away from Birdle, held')
+    await finger.letGo(100)
+    await expect(page.locator('.card-page h1'), 'the card under the finger').toHaveText(card.name, { ignoreCase: true })
+    await expect(page, 'the card\'s own address').toHaveURL(url => /^\/wingsearch\/card\/\d+$/.test(url.pathname))
+    await page.goBack()
+    await asLeft(page, left, 'back from the card')
+
+    // The keyboard on the button "Filters" that the search row holds far down the list.
+    const dock = page.locator('app-search .fieldrow .dockbtn')
+    await dock.evaluate((button: HTMLElement) => button.focus({ preventScroll: true }))
+    await expect(dock).toBeFocused()
+    await page.evaluate(() => {
+      const heard: string[] = []
+      Object.assign(window, { pressesHeard: () => heard })
+      for (const type of ['mousedown', 'mouseup', 'click'])
+        document.addEventListener(type, event => heard.push(event.type))
+    })
+    const before = await everything(page, context)
+
+    // The way Birdle lies: a drag of ours, which the browser takes for a tap as well.
+    await finger.holds(card.at, [TO_BIRDLE * 12, 0], { steps: 3, over: 60 })
+    await expect.poll(async () => (await stands(page)).page[0], 'the page follows the finger').toBe(TO_BIRDLE * 12)
+    await expect(page.locator(BESIDE)).toHaveCount(1)
+    await finger.letGo(100)
+    await expect(page.locator(BESIDE), 'the layer is gone once the page has sprung back').toHaveCount(0)
+    await pass(page)
+    await expect(page.locator('.card-page'), 'no card\'s page').toHaveCount(0)
+    expect(await page.evaluate(() => (window as unknown as { pressesHeard(): string[] }).pressesHeard()), 'what the page heard of a press').toEqual([])
+    expect(await everything(page, context), 'after a drag of 12px that sprang back').toEqual(before)
+    await expect(dock, 'the keyboard is where it was').toBeFocused()
+    expect((await stands(page)).moved, 'nothing moves the page').toBe(false)
+
+    // And the next tap is a tap: the card opens.
+    await finger.holds(card.at, [0, 0], { steps: 1, over: 20 })
+    await finger.letGo(60)
+    await expect(page.locator('.card-page h1'), 'the card under the finger, at a tap').toHaveText(card.name, { ignoreCase: true })
   })
 })
 
