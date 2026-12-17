@@ -4903,6 +4903,22 @@ Its tests of the paper are red on a build whose rail is a rail on paper too.
 Its tests of the narrower sheets are red on a build whose chip keeps its words on one line on paper.
 Its test of the fade is red on a build whose end stops fading some pixels before the rail's end.
 
+[filter-for-a-bird.spec.ts](filter-for-a-bird.spec.ts) is about a filter for a bird (`src/app/store/bird-filter.ts`), on both screens: one story, as a visitor meets it.
+A control that reads what only a bird card prints lists birds while it is set: no bonus card, and a hummingbird only for the way its beak points, which is the one such thing its card shows.
+The story opens the list and reads its three counts, on the tiles of the kinds of card, and the heading's count of cards.
+It presses "no nest",
+the value the hummingbird cards' data holds,
+and holds the list to the birds without a nest and to no other card,
+the three switches of the kinds to being on still,
+the tiles of the hummingbirds and of the bonus cards to 0,
+the address to `?nest=none` and the chips to that filter's alone.
+It takes the filter back by its chip and holds the counts to those of the start.
+It types a word that finds one bonus card, which is listed, presses the filter beside it, after which the list is empty, and takes both back.
+Last it presses the beak that points left, and holds the hummingbirds to the ones whose beak points left and the bonus cards to none.
+Every number is reckoned from the card data of the build under test, and every step waits for the counts that it changes: nothing waits by the clock.
+Where the filters stand in the list's place they are opened for a press and closed for a look at the list.
+It is red on a build whose filters let a bonus card through.
+
 [filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
 A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".
 The head of "Food cost" had a picture of its own words before those words,
