@@ -1,6 +1,6 @@
 import { appReducer, initialState } from './app.reducer'
 import { search } from './app.actions'
-import { AppState, SearchQuery, isBonusCard } from './app.interfaces'
+import { AppState, SearchQuery, isBonusCard, isHummingbirdCard } from './app.interfaces'
 import BonusCards from '../../assets/data/bonus.json'
 import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import { birdCards as Birds } from './card-data'
@@ -15,7 +15,10 @@ import { defaultQuery, fromParams, serialize, toParams } from './view-address'
 // here from the card data by another rule, written out below, and not by the reducer's.
 
 const FIELD = { points: 'Victory points', wingspan: 'Wingspan' } as const
-// The birds and the hummingbird cards, which a filter of birds takes alike: a hummingbird card holds 0 points and 0 cm.
+// The ends no card is past: a range from one to the other filters nothing.
+const ENDS = { points: { lo: 0, hi: 9 }, wingspan: { lo: 0, hi: 500 } } as const
+// The birds and the hummingbird cards. A hummingbird card's data holds 0 points and 0 cm, and its card shows neither:
+// it is in the list only while nothing is typed that filters (bird-filter.ts).
 const birdCards = [...Birds, ...HummingbirdCards] as { id: number, 'Victory points': number, Wingspan: number | string }[]
 const HOME = { expansion: defaultQuery().expansion, promoPack: defaultQuery().promoPack, language: 'en' }
 
@@ -39,7 +42,10 @@ const number = (text: string) => {
 
 /**
  * The ids of the cards that fit what is typed, reckoned from the card data:
- *   - a bonus card stays in the list whatever is typed;
+ *   - a bonus card and a hummingbird card are in the list only while what is typed filters nothing:
+ *     both ends open, or at the end no card is past (0 and 9 points, 0 and 500 cm), with `*` as it
+ *     is when it is left alone. Any other range is a filter for a bird: a bonus card prints no such
+ *     number, and a hummingbird card shows none;
  *   - an empty field leaves its end open, and a field that holds no number counts as empty;
  *   - the first number above the second: no bird fits;
  *   - a bird printed `*` fits a wingspan when `*` is on. Untouched (`null`), `*` is on as soon as
@@ -49,10 +55,12 @@ const reckon = (key: RangeKey, { from, to, star }: TypedFields): number[] => {
     const [lo, hi] = [number(from), number(to)]
     const open = lo === null && hi === null
     const withStar = key === 'wingspan' && (star === null ? !open : star)
+    const whole = (lo ?? ENDS[key].lo) === ENDS[key].lo && (hi ?? ENDS[key].hi) === ENDS[key].hi
+    const filters = open ? withStar : !(whole && (key !== 'wingspan' || withStar))
     const cards = [...birdCards, ...BonusCards] as { id: number }[]
     return cards.filter(card => {
-        if (isBonusCard(card as never))
-            return true
+        if (isBonusCard(card as never) || isHummingbirdCard(card as never))
+            return !filters
         if (open && !withStar)
             return true
         if (lo !== null && hi !== null && lo > hi)
@@ -153,21 +161,21 @@ describe('a typed range', () => {
     it('lists what these cases say of the site\'s cards', () => {
         const count = (key: RangeKey, from: string, to: string, star: boolean | null = null) =>
             listed(typed(key, fields(from, to, star))).length
-        const bonus = BonusCards.length
 
-        // No bird has 12 to 15 points: the bonus cards alone.
-        expect(count('points', '12', '15')).toBe(bonus)
+        // No bird has 12 to 15 points, and a bonus card has no points to fit a range: no card.
+        expect(count('points', '12', '15')).toBe(0)
         // The first number above the second fits no bird, a flightless one neither.
-        expect(count('points', '6', '2')).toBe(bonus)
-        expect(count('wingspan', '80', '20')).toBe(bonus)
+        expect(count('points', '6', '2')).toBe(0)
+        expect(count('wingspan', '80', '20')).toBe(0)
         // No bird has a wingspan of 400 to 500 cm: with `*` untouched the flightless birds are left.
-        expect(count('wingspan', '400', '500')).toBe(bonus + FLIGHTLESS)
-        expect(count('wingspan', '400', '500', false)).toBe(bonus)
-        expect(count('wingspan', '', '', true)).toBe(bonus + FLIGHTLESS)
+        expect(count('wingspan', '400', '500')).toBe(FLIGHTLESS)
+        expect(count('wingspan', '400', '500', false)).toBe(0)
+        expect(count('wingspan', '', '', true)).toBe(FLIGHTLESS)
         // What is no number leaves its end open: letters in both fields are no filter.
         expect(count('wingspan', 'x', 'y')).toBe(ALL)
-        // The hummingbird cards hold 0.
-        expect(count('wingspan', '0', '0', false)).toBe(bonus + 40)
+        // The hummingbird cards' data holds 0, and their card shows no wingspan: a range lists none of them.
+        expect(HummingbirdCards.length).toBe(40)
+        expect(count('wingspan', '0', '0', false)).toBe(0)
     })
 
     // Nothing that is typed breaks the list.
@@ -194,7 +202,8 @@ describe('a typed range', () => {
                 const pressed = fields(String(pill.min), String(pill.max))
 
                 expect(listed(typed(key, pressed))).withContext(pill.label).toEqual(reckon(key, pressed))
-                expect(listed(typed(key, pressed)).length).withContext(pill.label).toBeGreaterThan(BonusCards.length)
+                expect(listed(typed(key, pressed)).length).withContext(pill.label).toBeGreaterThan(0)
+                expect(listed(typed(key, pressed)).some(id => BonusCards.some(card => card.id === id))).withContext(pill.label).toBeFalse()
             }
         }
         // Every bird with a number is in exactly one pill of each range.
@@ -397,7 +406,7 @@ describe('a typed range', () => {
             })
         })
 
-        it('says "no card" exactly where the list holds no card with a number of its own, for every case', () => {
+        it('says "no card" where no card holds such a number in its data, and "no bird" where only the hummingbird cards do', () => {
             for (const [key, from, to, star] of CASES) {
                 const said = rangeLine(key, fields(from, to, star), held[key])?.said
                 const text = said && 'text' in said ? said.text : ''
@@ -405,12 +414,19 @@ describe('a typed range', () => {
                 const numbered = birdCards.filter(card => ids.has(card.id) && card[FIELD[key]] !== '*').length
                 const crossed = number(from) !== null && number(to) !== null && number(from) > number(to)
 
+                // The cards whose data holds a number of the range, the hummingbird cards' 0 among them: the
+                // line goes by the data. The list no longer holds a hummingbird card under a typed range
+                // (bird-filter.ts), so where the line says what those cards hold, the list has none of them.
+                const [lo, hi] = [number(from), number(to)]
+                const holding = crossed || (lo === null && hi === null) ? 0 : birdCards.filter(card => card[FIELD[key]] !== '*'
+                    && (lo === null || lo <= Number(card[FIELD[key]])) && (hi === null || Number(card[FIELD[key]]) <= hi)).length
+
                 if (/^No card holds/.test(text))
-                    expect(numbered).withContext(`${key} ${from}–${to}`).toBe(0)
+                    expect([numbered, holding]).withContext(`${key} ${from}–${to}`).toEqual([0, 0])
                 if (/^No bird holds/.test(text))
-                    expect(numbered).withContext(`${key} ${from}–${to}`).toBe(40)
+                    expect([numbered, holding]).withContext(`${key} ${from}–${to}`).toEqual([0, 40])
                 if (!numbered && !crossed)
-                    expect(/^No card holds/.test(text) || (key === 'wingspan' && star === true)).withContext(`${key} ${from}–${to}`).toBe(true)
+                    expect(/^No (card|bird) holds/.test(text) || (key === 'wingspan' && star === true)).withContext(`${key} ${from}–${to}`).toBe(true)
             }
         })
     })

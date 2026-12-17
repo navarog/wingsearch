@@ -50,12 +50,20 @@ const shown = async (page: Page) => ({
   birds: Number((await countTile(page, 'birds').locator('.tile-n').textContent()).trim()),
   hummingbirds: Number((await countTile(page, 'hummingbirds').locator('.tile-n').textContent()).trim()),
 })
-/** How many birds and hummingbirds the card data has that fit. */
-const fitting = (rule: (card: Card) => boolean) => ({ birds: BIRDS.filter(rule).length, hummingbirds: HUMMINGBIRDS.filter(rule).length })
-/** The list holds the cards of the data that fit: waited for, because a press is drawn in the page's next pass. */
-const lists = (page: Page, rule: (card: Card) => boolean, what: string) =>
-  expect.poll(() => shown(page), `the list holds ${what}`).toEqual(fitting(rule))
+/**
+ * How many birds and hummingbirds the card data has that fit. A hummingbird card shows the way its
+ * beak points and nothing else that a filter for a bird reads, so such a filter lists none of
+ * them (src/app/store/bird-filter.ts). They are in the list only where the rule is none of those
+ * filters (`hummingbirds`): every card, the cards of some sets, or the birds whose beak points one way.
+ */
+const fitting = (rule: (card: Card) => boolean, hummingbirds: boolean) =>
+  ({ birds: BIRDS.filter(rule).length, hummingbirds: hummingbirds ? HUMMINGBIRDS.filter(rule).length : 0 })
 const everything = () => true
+/** The list holds the cards of the data that fit: waited for, because a press is drawn in the page's next pass. */
+const lists = (page: Page, rule: (card: Card) => boolean, what: string, hummingbirds = rule === everything) =>
+  expect.poll(() => shown(page), `the list holds ${what}`).toEqual(fitting(rule, hummingbirds))
+/** What `lists` is told of a rule that reads the sets or a beak: the hummingbirds that fit are in the list. */
+const WITH_HUMMINGBIRDS = true
 
 const search = (page: Page) => decodeURIComponent(new URL(page.url()).search)
 const addressIs = (page: Page, expected: string) => expect.poll(() => search(page), 'the address').toBe(expected)
@@ -63,10 +71,11 @@ const addressIs = (page: Page, expected: string) => expect.poll(() => search(pag
 /** Whether the filters stand beside the list in this window, or in its place. */
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 
-/** The list with the filters open, on a first visit. */
-async function start(page: Page, address = './') {
+/** The list with the filters open, on a first visit. `holds` says a list that an address opens without a card. */
+async function start(page: Page, address = './', holds: 'cards' | 'no card' = 'cards') {
   await page.goto(address)
-  await expect(tiles(page).first()).toBeVisible()
+  if (holds === 'cards') await expect(tiles(page).first()).toBeVisible()
+  else await expect(page.locator('app-search h1')).toHaveText('0 cards')
   await openFilters(page)
 }
 
@@ -225,7 +234,7 @@ test.describe('a tile of the filters', () => {
   test('of an expansion is a switch: the list loses its cards, and a chip stands for each set that is still on', async ({ page }) => {
     await start(page)
     await tile(page, 'Oceania expansion').click()
-    await lists(page, card => card.Set !== 'oceania', 'every card but Oceania\'s')
+    await lists(page, card => card.Set !== 'oceania', 'every card but Oceania\'s', WITH_HUMMINGBIRDS)
     // The sets a visitor switches are the visitor's own: the plain address is theirs, and says nothing of them.
     await addressIs(page, '')
     await expect(groupSays(page, 'expansions')).toHaveText('Base game, European expansion, Asia, Americas expansion')
@@ -251,19 +260,19 @@ test.describe('the way a beak points', () => {
 
     await tile(page, 'beak pointing left').click()
     await addressIs(page, '?beak=left')
-    await lists(page, beakLeft, 'the birds whose beak points left')
+    await lists(page, beakLeft, 'the birds whose beak points left', WITH_HUMMINGBIRDS)
     await expect.poll(() => on(page)).toEqual(['beak pointing left'])
 
     // Another side takes the first one's place: left and right are never pressed together.
     await tile(page, 'beak pointing right').click()
     await addressIs(page, '?beak=right')
-    await lists(page, beakRight, 'the birds whose beak points right')
+    await lists(page, beakRight, 'the birds whose beak points right', WITH_HUMMINGBIRDS)
     await expect.poll(() => on(page)).toEqual(['beak pointing right'])
 
     // Neither way: both switches of the address off, which is what two presses on one beak used to reach.
     await tile(page, 'Beak direction: Neither').click()
     await addressIs(page, '?beak=')
-    await lists(page, beakNeither, 'the birds whose beak points neither way')
+    await lists(page, beakNeither, 'the birds whose beak points neither way', WITH_HUMMINGBIRDS)
     await expect.poll(() => on(page)).toEqual(['Beak direction: Neither'])
     await expect(tile(page, 'Beak direction: Neither')).toHaveAttribute('aria-label', 'Beak direction: Neither, on')
 
@@ -298,7 +307,7 @@ test.describe('the way a beak points', () => {
     for (const [address, name, rule] of [['./?beak=left', 'beak pointing left', beakLeft], ['./?beak=right', 'beak pointing right', beakRight],
       ['./?beak=', 'Beak direction: Neither', beakNeither]] as [string, string, (card: Card) => boolean][]) {
       await start(page, address)
-      await lists(page, rule, `the birds of ${address}`)
+      await lists(page, rule, `the birds of ${address}`, WITH_HUMMINGBIRDS)
       expect(await on(page), address).toEqual([name])
     }
   })
@@ -534,7 +543,7 @@ test.describe('Reset', () => {
     await page.locator('app-search aside.filters .dock').getByRole('button', { name: 'Reset all filters', exact: true }).click()
     // Nothing of the view is left in the address: the sets are the visitor's own, which the plain address is.
     await addressIs(page, '')
-    await lists(page, sets, 'every card of the sets that are still on')
+    await lists(page, sets, 'every card of the sets that are still on', WITH_HUMMINGBIRDS)
     await expect(tile(page, 'Oceania expansion')).toHaveAttribute('aria-pressed', 'false')
     await expect(tile(page, 'British Birds promo pack')).toHaveAttribute('aria-pressed', 'false')
     for (const name of ['fish', 'bowl nest', 'beak pointing left']) await expect(tile(page, name)).toHaveAttribute('aria-pressed', 'false')
@@ -617,7 +626,8 @@ test.describe('what is set', () => {
   })
 
   test('says of a group with nothing kept that it holds none: an address without a power colour opens with one chip, and a press on it shows everything again', async ({ page }) => {
-    await start(page, './?power=')
+    // The list has no card: no bird has a colour that is kept, and a filter for a bird lists no other card.
+    await start(page, './?power=', 'no card')
     await expect.poll(() => setNumber(page)).toBe(1)
     await expect(groupSays(page, 'power')).toHaveText('not any')
     // No tile of the group is on: none is kept, and the list has no bird.
@@ -725,13 +735,15 @@ test.describe('what is set', () => {
   })
 })
 
-// An address the site wrote before the filters were tiles opens to the list it opened to. What
-// that list was is reckoned here from the card data: the birds and the hummingbirds that fit.
+// An address the site wrote before the filters were tiles opens to the birds it opened to. Which
+// those are is reckoned here from the card data. The hummingbird cards that fit are with them where
+// the address reads the sets or a beak; for any other filter of a bird they were listed by what
+// their data fills in, and are not now (src/app/store/bird-filter.ts).
 // Each address is written as the site wrote it, in the site's own order of parameters and with a
 // range of one number as that number, so the site leaves it as it is.
 test.describe('an address of before', () => {
   const promo = (card: Card) => card.Set.startsWith('promo')
-  const ADDRESSES: [string, (card: Card) => boolean][] = [
+  const ADDRESSES: [string, (card: Card) => boolean, boolean?][] = [
     ['eggs=2-4', eggsOf(2, 3, 4)],
     ['eggs=3', eggsOf(3)],
     ['eggs=0-1', eggsOf(0, 1)],
@@ -742,26 +754,26 @@ test.describe('an address of before', () => {
     ['wingspan=100-500', either(wingspanIn(100, 500), starred)],
     ['cost=1-2', costOf(1, 2)],
     ['cost=3', costOf(3)],
-    ['beak=left', beakLeft],
-    ['beak=right', beakRight],
-    ['beak=', beakNeither],
+    ['beak=left', beakLeft, WITH_HUMMINGBIRDS],
+    ['beak=right', beakRight, WITH_HUMMINGBIRDS],
+    ['beak=', beakNeither, WITH_HUMMINGBIRDS],
     ['nest=bowl,cavity', card => ['bowl', 'cavity'].includes(card['Nest type'])],
     ['power=brown,pink,white,teal', card => colorOf(card) !== 'yellow'],
     ['power=yellow', card => colorOf(card) === 'yellow'],
     ['habitat=-forest,wetland', card => !!card.Wetland && !card.Forest],
     ['food=-seed,fish', card => !!card.Fish && !card.Seed],
-    ['expansion=base,european', card => ['core', 'european'].includes(card.Set) || promo(card)],
-    ['promo=', card => !promo(card)],
+    ['expansion=base,european', card => ['core', 'european'].includes(card.Set) || promo(card), WITH_HUMMINGBIRDS],
+    ['promo=', card => !promo(card), WITH_HUMMINGBIRDS],
     ['habitat=wetland&nest=platform&eggs=2-4&wingspan=30-75', all(eggsOf(2, 3, 4), either(wingspanIn(30, 75), starred),
       card => !!card.Wetland, card => card['Nest type'] === 'platform')],
   ]
   // Four addresses a test, so that no test takes long.
   for (let first = 0; first < ADDRESSES.length; first += 4)
-    test(`opens to the list it opened to: ${ADDRESSES.slice(first, first + 4).map(([address]) => address).join('  ')}`, async ({ page }) => {
-      for (const [address, rule] of ADDRESSES.slice(first, first + 4)) {
+    test(`opens to the birds it opened to: ${ADDRESSES.slice(first, first + 4).map(([address]) => address).join('  ')}`, async ({ page }) => {
+      for (const [address, rule, hummingbirds = false] of ADDRESSES.slice(first, first + 4)) {
         await page.goto(`./?${address}`)
         await expect(page.locator('app-search .filters-form')).toBeAttached()
-        await lists(page, rule, `the cards of ?${address}`)
+        await lists(page, rule, `the cards of ?${address}`, hummingbirds)
         // The address is left as it was written: nothing of it is said another way.
         expect(search(page), `the address after ?${address} was opened`).toBe(`?${address}`)
       }
