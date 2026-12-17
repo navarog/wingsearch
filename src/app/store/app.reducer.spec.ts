@@ -1,11 +1,13 @@
 import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import {
-  AppState, BirdCard, BonusCard, CardType, RulingCard,
-  englishOnly, notPrinted, writerOf, isBonusCard, isBirdOrHummingbirdCard, isRulingCard
+  AppState, BirdCard, BonusCard, CardType, LeftBeakDirections, RightBeakDirections, RulingCard,
+  englishOnly, notPrinted, writerOf, isBirdCard, isBonusCard, isBirdOrHummingbirdCard, isHummingbirdCard, isRulingCard
 } from './app.interfaces'
 import { bonusSearchMap } from './bonus-search-map'
+import { generalRulings } from './card-data'
 import { tryFanArtFilter } from './fan-art-filter'
+import { defaultQuery } from './view-address'
 
 /**
  * Characterization tests for the search/filter/pagination reducer.
@@ -59,9 +61,11 @@ const allStats = () => ({
 
 /**
  * A search action that excludes nothing, so each spec can vary exactly one
- * dimension. Ranges are the true min/max present in the card data. `stats` is
- * merged rather than replaced, so a spec that varies one toggle need not
- * restate the others.
+ * dimension. Ranges are the form's own, as a first visit shows them: any other
+ * end is a number a visitor typed, which is a filter for a bird (bird-filter.ts)
+ * also where no bird is past it, as 303 cm, the longest wingspan in the card
+ * data, would be. `stats` is merged rather than replaced, so a spec that varies
+ * one toggle need not restate the others.
  */
 const searchAction = (overrides: SearchOverrides = {}): SearchAction => appActions.search({
   main: '',
@@ -70,7 +74,7 @@ const searchAction = (overrides: SearchOverrides = {}): SearchAction => appActio
   promoPack: allPromoPacks(),
   eggs: { min: 0, max: 6 },
   points: { min: 0, max: 9 },
-  wingspan: { min: 0, max: 303 },
+  wingspan: { min: 0, max: 500 },
   foodCost: { min: 0, max: 3 },
   colors: { brown: true, pink: true, white: true, teal: true, yellow: true },
   food: {
@@ -226,8 +230,10 @@ describe('appReducer', () => {
       })
       const birds = allResults(whiteOnly).filter(isBirdOrHummingbirdCard)
 
-      // 178 birds are explicitly white and 6 have no colour at all.
-      expect(birds.length).toBe(178 + 6)
+      // 138 birds are explicitly white and 6 have no colour at all. The 40 hummingbird cards, whose
+      // data says white, are not among them: their card shows no power (bird-filter.ts).
+      expect(birds.length).toBe(138 + 6)
+      expect(whiteOnly.displayedStats.hummingbirdCards).toBe(0)
     })
 
     it('filters by nest type', () => {
@@ -268,12 +274,14 @@ describe('appReducer', () => {
       expect(birds.map(card => card['Common name'])).toContain('Emu')
     })
 
-    it('keeps bonus cards untouched by bird-only attribute filters', () => {
+    // A bonus card prints no nest: it used to pass every such filter, and leaves the list for one now
+    // (bird-filter.ts; "a filter for a bird" below has every control).
+    it('shows no bonus card under a bird-only attribute filter', () => {
       const state = search({
         nest: { bowl: false, cavity: true, ground: false, none: false, platform: false, wild: false },
       })
 
-      expect(allResults(state).filter(isBonusCard).length).toBe(TOTAL_BONUS)
+      expect(allResults(state).filter(isBonusCard).length).toBe(0)
     })
   })
 
@@ -468,12 +476,12 @@ describe('appReducer', () => {
       birds.forEach(card => expect(card['Fan Art Pack?']).toBe('X'))
     })
 
-    it('drops the hummingbirds, which the pack has none of, and keeps the bonus cards', () => {
+    it('drops the hummingbirds, which the pack has none of, and the bonus cards, which are no birds', () => {
       const state = search({ fanArt: true })
 
       expect(state.displayedStats.hummingbirdCards).toBe(0)
       expect(state.displayedStats.birdCards).toBe(TOTAL_FAN_ART)
-      expect(state.displayedStats.bonusCards).toBe(TOTAL_BONUS)
+      expect(state.displayedStats.bonusCards).toBe(0)
     })
 
     it('combines with the expansion filter', () => {
@@ -596,6 +604,199 @@ describe('appReducer', () => {
 
     it('still counts the birds on display that have a Fan Art card, which nothing shows', () => {
       expect(search({ fanArt: true }).displayedStats.fanArtCards).toBe(TOTAL_FAN_ART)
+    })
+  })
+
+  // A control that reads what only a bird card prints, away from its starting position, is a filter
+  // for a bird (bird-filter.ts): the list then holds no bonus card, and a hummingbird only for the one
+  // property its own card shows, the way its beak points.
+  describe('a filter for a bird', () => {
+    const counts = ({ displayedStats }: AppState) =>
+      ({ birds: displayedStats.birdCards, hummingbirds: displayedStats.hummingbirdCards, bonus: displayedStats.bonusCards })
+    const EVERY_CARD = { birds: TOTAL_BIRDS, hummingbirds: TOTAL_HUMMINGBIRDS, bonus: TOTAL_BONUS }
+    const only = <Row extends object>(row: Row, ...kept: string[]): Row =>
+      Object.fromEntries(Object.keys(row).map(key => [key, kept.includes(key)])) as Row
+    const start = searchAction()
+    const birds = initialState.birdCards.filter(isBirdCard)
+    const flightless = (card: BirdCard) => String(card.Wingspan) === '*'
+    const habitat = (forest: number) => ({ stats: { habitat: { forest, grassland: 0, wetland: 0 } } })
+
+    // Each control alone away from its start, with the birds that fit it, reckoned here from the card data, and
+    // the hummingbirds the list holds: none, but for the beak, where they are the ones whose beak points that way.
+    // Where a control has a value that the hummingbird cards' data holds (a white power, no nest, no eggs, 0
+    // points, 0 cm, no cost, every habitat), it is set to that value: such a filter used to list all 40 of them.
+    const CONTROLS: { said: string, set: SearchOverrides, fits: (card: BirdCard) => boolean, hummingbirds: number }[] = [
+      {
+        said: 'a power colour', set: { colors: only(start.colors, 'white') },
+        fits: card => !card.Color || card.Color === 'white', hummingbirds: 0,
+      },
+      { said: 'a food that has to be in the cost', set: { food: { ...start.food, fish: 1 } }, fits: card => !!card.Fish, hummingbirds: 0 },
+      { said: 'a food that must not be in the cost', set: { food: { ...start.food, fish: 2 } }, fits: card => !card.Fish, hummingbirds: 0 },
+      { said: 'a nest', set: { nest: only(start.nest, 'none') }, fits: card => card['Nest type'] === 'none', hummingbirds: 0 },
+      { said: 'the eggs', set: { eggs: { min: 0, max: 0 } }, fits: card => card['Egg limit'] === 0, hummingbirds: 0 },
+      { said: 'the points', set: { points: { min: 0, max: 2 } }, fits: card => card['Victory points'] <= 2, hummingbirds: 0 },
+      {
+        said: 'the wingspan', set: { wingspan: { min: 0, max: 30 } },
+        fits: card => flightless(card) || Number(card.Wingspan) <= 30, hummingbirds: 0,
+      },
+      { said: 'the flightless birds', set: { wingspan: { min: 0, max: 500, flightless: 'only' } }, fits: flightless, hummingbirds: 0 },
+      {
+        said: 'a wingspan without the flightless birds', set: { wingspan: { min: 0, max: 30, flightless: 'out' } },
+        fits: card => !flightless(card) && Number(card.Wingspan) <= 30, hummingbirds: 0,
+      },
+      { said: 'the food cost', set: { foodCost: { min: 0, max: 0 } }, fits: card => card['Total food cost'] === 0, hummingbirds: 0 },
+      {
+        said: 'a beak that points left', set: { beak: { left: true, right: false } },
+        fits: card => LeftBeakDirections.includes(card['Beak direction']), hummingbirds: 34,
+      },
+      {
+        said: 'a beak that points right', set: { beak: { left: false, right: true } },
+        fits: card => RightBeakDirections.includes(card['Beak direction']), hummingbirds: 6,
+      },
+      {
+        said: 'a beak that points neither way', set: { beak: { left: false, right: false } },
+        fits: card => card['Beak direction'] === 'N', hummingbirds: 0,
+      },
+      { said: 'a habitat that has to be there', set: habitat(1), fits: card => !!card.Forest, hummingbirds: 0 },
+      { said: 'a habitat that must not be there', set: habitat(2), fits: card => !card.Forest, hummingbirds: 0 },
+    ]
+
+    CONTROLS.forEach(({ said, set, fits, hummingbirds }) => {
+      it(`shows the birds that fit, no bonus card and ${hummingbirds || 'no'} hummingbirds for ${said}`, () => {
+        const fitting = birds.filter(fits).length
+
+        expect(fitting).toBeGreaterThan(0)
+        expect(counts(search(set))).toEqual({ birds: fitting, hummingbirds, bonus: 0 })
+      })
+    })
+
+    it('reads a hummingbird by the way its beak points, as its card shows it', () => {
+      const pointing = (state: AppState) => allResults(state).filter(isHummingbirdCard).map(card => card['Beak direction'])
+
+      expect(new Set(pointing(search({ beak: { left: true, right: false } })))).toEqual(new Set(['L']))
+      expect(new Set(pointing(search({ beak: { left: false, right: true } })))).toEqual(new Set(['R']))
+    })
+
+    it('shows the birds with a Fan Art card, no bonus card and no hummingbird for the Fan Art Pack, while the site has it', () => {
+      tryFanArtFilter(true)
+      const drawn = counts(search({ fanArt: true }))
+      tryFanArtFilter(false)
+      const hidden = counts(search({ fanArt: true }))
+      tryFanArtFilter()
+
+      expect(drawn).toEqual({ birds: TOTAL_FAN_ART, hummingbirds: 0, bonus: 0 })
+      expect(hidden).toEqual(EVERY_CARD)
+    })
+
+    // What a sentence asks beyond the form's controls. The sentence switches the bonus cards off by itself
+    // for a sentence about birds, and the hummingbirds unless it names them: these name them.
+    it('reads a hummingbird as the bonus-card filter does for a sentence that takes a bonus card\'s birds out', () => {
+      const state = search({ main: 'hummingbirds that are not predators' })
+
+      expect(state.understood.chips.map(chip => chip.words)).toEqual(['hummingbirds', 'not predators'])
+      expect(counts(state)).toEqual({ birds: 0, hummingbirds: TOTAL_HUMMINGBIRDS, bonus: 0 })
+      expect(counts(search({ main: 'birds that are not predators' })).bonus).toBe(0)
+    })
+
+    it('shows no hummingbird for a sentence that asks for a power, which its card does not show', () => {
+      const state = search({ main: 'hummingbirds with white power' })
+
+      expect(state.understood.chips.map(chip => chip.words)).toEqual(['hummingbirds', 'white power'])
+      expect(counts(state)).toEqual({ birds: 0, hummingbirds: 0, bonus: 0 })
+      expect(counts(search({ main: 'birds with no power' }))).toEqual({ birds: 6, hummingbirds: 0, bonus: 0 })
+    })
+
+    it('leaves the switches of the kinds of card as they are, and has every card again once the filter is taken back', () => {
+      const filtered = search({ nest: only(start.nest, 'bowl') })
+      const back = search({}, filtered)
+
+      expect(counts(filtered)).toEqual({ birds: 153, hummingbirds: 0, bonus: 0 })
+      expect(filtered.query.stats).toEqual(allStats())
+      expect(counts(back)).toEqual(EVERY_CARD)
+      expect(allResults(back).map(card => card.id)).toEqual(allResults(search()).map(card => card.id))
+    })
+
+    it('shows the birds a word finds and the filter keeps, and no bonus card, also not one that the word finds', () => {
+      const word = search({ main: 'forest' })
+      const both = search({ main: 'forest', nest: only(start.nest, 'bowl') })
+      const found = allResults(word).filter(isBirdCard)
+
+      expect(counts(word)).toEqual({ birds: 34, hummingbirds: 0, bonus: 4 })
+      expect(allResults(both).map(card => card.id)).toEqual(found.filter(card => card['Nest type'] === 'bowl').map(card => card.id))
+      expect(counts(both)).toEqual({ birds: 12, hummingbirds: 0, bonus: 0 })
+    })
+
+    // The word found a card, so no name is guessed: as for any query whose hits were all filtered away.
+    it('shows nothing, and guesses no name, for a word that finds only bonus cards beside a filter for a bird', () => {
+      const state = search({ main: 'anatomist', nest: only(start.nest, 'bowl') })
+
+      expect(allResults(search({ main: 'anatomist' })).map(card => card['Bonus card'])).toEqual(['Anatomist'])
+      expect(allResults(state)).toEqual([])
+      expect(state.suggestionsFor).toBeNull()
+      expect(state.understood).toBeNull()
+    })
+
+    describe('is none of these, which show what they showed', () => {
+      it('a typed word alone, which shows the bonus cards it finds', () => {
+        expect(counts(search({ main: 'specialist' }))).toEqual({ birds: 0, hummingbirds: 0, bonus: 10 })
+        expect(counts(search({ main: 'forest' }))).toEqual({ birds: 34, hummingbirds: 0, bonus: 4 })
+      })
+
+      it('a box that is switched off', () => {
+        const others = (card: BirdCard | BonusCard) => card.Set !== 'oceania'
+
+        expect(counts(search({ expansion: { ...allExpansions(), oceania: false } }))).toEqual({
+          birds: birds.filter(others).length, hummingbirds: TOTAL_HUMMINGBIRDS, bonus: initialState.bonusCards.filter(others).length,
+        })
+        expect(initialState.bonusCards.filter(others).length).toBeLessThan(TOTAL_BONUS)
+      })
+
+      it('a promo pack that is switched off', () => {
+        const others = (card: BirdCard | BonusCard) => String(card.Set) !== 'promoUK'
+
+        expect(counts(search({ promoPack: { ...allPromoPacks(), promoUK: false } })))
+          .toEqual({ birds: birds.filter(others).length, hummingbirds: TOTAL_HUMMINGBIRDS, bonus: TOTAL_BONUS })
+        expect(birds.filter(others).length).toBeLessThan(TOTAL_BIRDS)
+      })
+
+      it('each switch of a kind of card, and the rulings\' switch', () => {
+        expect(counts(search({ stats: { birds: false } }))).toEqual({ ...EVERY_CARD, birds: 0 })
+        expect(counts(search({ stats: { hummingbirds: false } }))).toEqual({ ...EVERY_CARD, hummingbirds: 0 })
+        expect(counts(search({ stats: { bonuses: false } }))).toEqual({ ...EVERY_CARD, bonus: 0 })
+        expect(counts(search({ stats: { rulings: true } }))).toEqual(EVERY_CARD)
+      })
+
+      it('the bonus cards a bird has to fit, which read a hummingbird by its own flag', () => {
+        const fitting = (card: BirdCard) => bonusSearchMap[1000].callbackfn(card)
+        const hummingbirds = initialState.birdCards.filter(isHummingbirdCard).filter(fitting).length
+
+        expect(hummingbirds).toBeGreaterThan(0)
+        expect(counts(search({ bonus: [1000] }))).toEqual({ birds: birds.filter(fitting).length, hummingbirds, bonus: 0 })
+      })
+
+      it('another language, which shows a filter\'s list again as the filter has it', () => {
+        const payload = { birds: { 182: { 'Common name': 'Fischadler' } }, bonuses: {}, other: {}, parameters: {} }
+        const translated = (from: AppState) =>
+          appReducer(from, appActions.setLanguage({ payload, language: 'de', expansion: allExpansions() } as any))
+
+        expect(counts(translated(search()))).toEqual(EVERY_CARD)
+        expect(counts(translated(search({ nest: only(start.nest, 'bowl') })))).toEqual({ birds: 153, hummingbirds: 0, bonus: 0 })
+      })
+    })
+
+    describe('is no query that excludes nothing, which shows every card', () => {
+      it('as this spec starts from it', () => {
+        expect(counts(search())).toEqual(EVERY_CARD)
+      })
+
+      it('as the form first shows it', () => {
+        expect(counts(appReducer(initialState, appActions.search(defaultQuery())))).toEqual(EVERY_CARD)
+      })
+
+      it('as the state first holds it, with its ranges open', () => {
+        expect(initialState.query.wingspan.max).toBe(Infinity)
+        expect(counts(appReducer(initialState, appActions.search(initialState.query)))).toEqual(EVERY_CARD)
+      })
     })
   })
 
@@ -1224,6 +1425,54 @@ describe('appReducer', () => {
 
       expect(rulings(state).length).toBe(6)
       expect(rulings(state).every(ruling => !ruling.cards.length)).toBe(true)
+    })
+
+    // The rulings are drawn from the cards that stand before the switches of the kinds of card. Under a
+    // filter for a bird the bonus cards and the hummingbirds are not among them (bird-filter.ts), so a
+    // ruling that hangs only on such a card goes with it. In the card data no ruling of this view hangs on
+    // one: the general rulings reach birds alone. So here a bonus card is given one of the six rulings that
+    // reach no card, the one that is about it.
+    describe('under a filter for a bird', () => {
+      const CARTOGRAPHER = 1007
+      const prairie = generalRulings.find(ruling => ruling.name === 'Prairie')
+      const made: AppState = {
+        ...initialState,
+        // A new array: the rulings are gathered anew for it.
+        birdCards: [...initialState.birdCards],
+        bonusCards: initialState.bonusCards
+          .map(card => card.id === CARTOGRAPHER ? { ...card, additionalRulings: [prairie] } as BonusCard : card),
+      }
+      const bowl = { bowl: true, cavity: false, ground: false, none: false, platform: false, wild: false }
+      const onCartographer = (state: AppState) => rulings(state).filter(ruling => ruling.text === prairie.text)
+
+      it('has no ruling of this view on a bonus card or a hummingbird in the card data, so lists the rulings it listed', () => {
+        const hangsOn = rulings(withRulings()).flatMap(ruling => ruling.cards)
+
+        expect(hangsOn.length).toBeGreaterThan(0)
+        expect(hangsOn.every(isBirdCard)).toBeTrue()
+        expect(rulings(withRulings({ nest: bowl })).length).toBe(47)
+      })
+
+      it('draws in a ruling that hangs on a bonus card while no such filter is set', () => {
+        expect(prairie.text).toContain('Cartographer')
+        expect(onCartographer(withRulings({}, made)).map(ruling => ruling.cards.map(card => card.id))).toEqual([[CARTOGRAPHER]])
+      })
+
+      it('no longer draws it in once a filter for a bird is set, with the bonus card it hangs on', () => {
+        const state = withRulings({ nest: bowl }, made)
+
+        expect(onCartographer(state)).toEqual([])
+        expect(state.displayedStats.bonusCards).toBe(0)
+        // Every other ruling that a bowl nest lists is there.
+        expect(rulings(state).length).toBe(47 - 1)
+      })
+
+      it('keeps a ruling whose own text matches what was typed', () => {
+        const state = withRulings({ nest: bowl, main: 'prairie' }, made)
+
+        expect(onCartographer(state).length).toBe(1)
+        expect(state.displayedStats.bonusCards).toBe(0)
+      })
     })
   })
 
