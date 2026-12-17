@@ -5948,9 +5948,11 @@ The credit is given the name and the first name, and its sentence says under whi
 catalogue enters the plate and that its own book gives it that name, that the same list has the
 first name, which Wikispecies gives as the name the card's species was first described under,
 that the catalogue is quoted as a machine read its scan, that the last step rests on Wikispecies,
-which volunteers write, and that no present-day authority was asked. **That the catalogue's
-plate is this plate stays a judgement of the words quoted**, written down in the note, and the
-sentence does not say it. The kind is not one of those whose `name` the rule for one numbered
+which volunteers write, and that no present-day authority was asked. **The sentence says that
+the catalogue enters this plate. That rests on the line the catalogue cites the plate with**,
+which the import holds to the record's work and year and to the plate's number in the volume's
+own list of plates (the volume that the line cites is not held in this form), **and it stays a
+judgement of the words quoted**, written down in the note. The kind is not one of those whose `name` the rule for one numbered
 figure of a sheet of several reads. No plate came in with the kind itself, and the rule is shown
 on the made-up leaf of a book.
 

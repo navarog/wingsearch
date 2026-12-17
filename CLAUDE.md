@@ -21026,7 +21026,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   that the last step rests on Wikispecies,
   which volunteers write,
   and that no present-day authority was asked.
-  It does not say that the catalogue's plate is this plate: that stays a judgement of the words quoted.
+  The sentence says that the catalogue enters this plate.
+  That rests on the line the catalogue cites the plate with,
+  which the import holds to the record's work and year and to the plate's number in the volume's own list of plates,
+  and it stays a judgement of the words quoted.
   The import refuses the note on a file of Wikimedia Commons,
   with a quoted line of the catalogue that is a heading itself,
   without a quote of the heading,
