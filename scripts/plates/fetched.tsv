@@ -1419,3 +1419,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 629	page	https://commons.wikimedia.org/wiki/File:Cuvier-58-Hocco_et_Hocco_%C3%A0_pierre.jpg	2026-12-12T01:57:50Z	100547	3c8240bee95345847ada59972a15297ae7f082ce98ed3c7128a0a2aeef1ba6f3
 629	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Cuvier-58-Hocco_et_Hocco_%C3%A0_pierre.jpg/960px-Cuvier-58-Hocco_et_Hocco_%C3%A0_pierre.jpg	2026-12-12T11:30:01Z	180922	aae9420fa2277220966c9a30e15c42047bb35e155f3b83b6806d54a29dbd3bb6
 -	book	https://archive.org/stream/birdsofworldpopu00knowrich/birdsofworldpopu00knowrich_djvu.txt	2026-12-09T16:40:50Z	3116476	c4be841b5f4bbee610c058c6a29c525e4cab44a615db89ff73b2cc2413a77012
+226	page	https://commons.wikimedia.org/wiki/File:EB1911_Owl_-_Strix_occidentalis.jpg	2026-12-09T21:19:36Z	81715	5fb586b486095f3c22466c4465741739d1cb7809d84ee7a30e3993edce920b8d
+226	rendition	https://upload.wikimedia.org/wikipedia/commons/4/49/EB1911_Owl_-_Strix_occidentalis.jpg	2026-12-05T02:34:32Z	417538	a227138be9e2af40a4b592b338fe497bde63af6d259c92d7905d29ed038bc0e4
