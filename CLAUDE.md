@@ -1483,6 +1483,9 @@ byte for byte,
 what the script makes of the card data and the language files;
 a sentence is its card's printed flavour text or differs from it only where the name gave way to "this bird",
 "these birds",
+the script checks the file when it is started as a command,
+by a path that has a link in it too,
+where it once did nothing and ended without a word;
 "bird" or "birds",
 which the test tries on planted sentences,
 and has five words or more;
@@ -20159,7 +20162,7 @@ which needs Node and nothing else,
 on the committed list and on changed copies in a temp folder,
 `daily-hints.test.mjs` runs `daily/hints.mjs`,
 which needs Node and nothing else,
-in memory,
+in memory and as a command with `--check`,
 `readme.test.mjs` runs the check of `readme/check.mjs`,
 which needs Node and nothing else,
 on the front README and its two pages and on changed copies in memory,

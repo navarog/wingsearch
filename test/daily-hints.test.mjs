@@ -8,7 +8,9 @@
 // hummingbird card is not in the game, so neither is ever given a hint.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync, readdirSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { mkdtempSync, readFileSync, readdirSync, rmdirSync, symlinkSync, unlinkSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { FILE, NO_SENTENCE, make, written } from '../scripts/daily/hints.mjs'
@@ -128,6 +130,25 @@ const RULE_WORDS = new Set(['this', 'these', 'bird', 'birds'])
 const pieces = text => (text.toLowerCase().match(/['’]s(?![\p{L}])|[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu) ?? []).map(piece => piece.replace('’', '\''))
 
 /**
+test('the script checks the file when it is started as a command, by a path that has a link in it too', () => {
+  const said = /^hints: .+ is what the card data makes \(\d+ sentences, \d+ birds without one\)\.\n$/
+  const direct = spawnSync(process.execPath, [join(root, 'scripts', 'daily', 'hints.mjs'), '--check'], { encoding: 'utf8' })
+  assert.equal(direct.status, 0, direct.stderr)
+  assert.match(direct.stdout, said)
+  // Started by a path that has a link in it, the script once compared its two paths as they are written: it did nothing,
+  // said nothing and ended without a fault, so a check passed a file it had not read and a run wrote none.
+  const linked = mkdtempSync(join(tmpdir(), 'daily-hints-linked-'))
+  symlinkSync(root, join(linked, 'tree'), 'dir')
+  try {
+    const byLink = spawnSync(process.execPath, [join(linked, 'tree', 'scripts', 'daily', 'hints.mjs'), '--check'], { encoding: 'utf8' })
+    assert.equal(byLink.status, 0, byLink.stderr)
+    assert.equal(byLink.stdout, direct.stdout, 'the same line, whichever way the script was started')
+  } finally {
+    unlinkSync(join(linked, 'tree'))
+    rmdirSync(linked)
+  }
+})
+
  * Whether `hint` is `printed` with nothing changed but the bird's name: read side by side, every
  * piece of the hint is the printed text's next piece or one of the rule's words (a possessive's
  * ending after "bird" among them), and every piece of the printed text that the hint lacks is a

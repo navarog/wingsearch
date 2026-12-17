@@ -33,7 +33,7 @@
 //
 // test/daily-hints.test.mjs holds the file to this script and, with a reading of words of its own,
 // every sentence to holding no word of its bird's name.
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { readFileSync, readdirSync, realpathSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -497,7 +497,8 @@ export function tables(folder, root = ROOT) {
 /** The file's text for what `make()` gives: a bird a line. */
 export const written = made => JSON.stringify(made, null, 1) + '\n'
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+// Started as a command, by whatever path: a path with a link in it is the same file, and is told so by where both lead.
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   const made = make()
   const text = written(made)
   const path = join(ROOT, FILE)
