@@ -314,6 +314,7 @@ and the tiles,
 the steps and what is set,
 with the words of the tiles in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a press on a tile or a step does (see "The filters: tiles, steps, typed ranges and what is set").
+It holds the form to handing a typed range the lowest and the highest number of the site's birds and nothing of the hummingbird cards.
 It holds the rulings switch to being a button with a name and to saying whether it is on,
 a food to the line that describes each of its three states,
 and the form to telling a press on a food or on a habitat's count,
@@ -409,6 +410,9 @@ and the names a press tells the count.
 `src/app/band/head-form.fake.ts` is what those three share: the window's width as the form asks for it, and the observer of the two lines in a spec's hands.
 `src/app/search/filter-range/filter-range.component.spec.ts` holds a typed range of the filters (see "The filters: tiles, steps, typed ranges and what is set").
 `src/app/store/typed-range.spec.ts` holds the rules of a typed range to the cards the site ships.
+It holds the line under the fields to saying that no card holds such a number wherever no bird holds a number of the range,
+also where the hummingbird cards' data does,
+and to naming the hummingbird cards for no typed range of either field.
 `src/app/search/what-is-set.spec.ts` holds the list of what is set, which the chips, the lines at the heads of the groups and the number on the buttons are drawn from.
 `src/app/store/bird-filter.spec.ts` holds which filters are for a bird (see "The filters: tiles, steps, typed ranges and what is set"):
 every key of the form's first query and of the state's sorted into one of the two groups,
@@ -437,8 +441,21 @@ a sentence that names every power colour,
 which narrows no control of the form and is such a filter by what the reducer hands the rule;
 a sentence that names the hummingbirds beside a property their card does not show,
 which lists none;
-a habitat's tile to counting the hummingbird cards the list holds,
-which a press on that tile does not list;
+a habitat's tile to counting the bird cards of the list that have the habitat and no hummingbird card,
+on the whole list,
+under a beak,
+under a nest,
+with the birds switched off and for a sentence that lists hummingbird cards alone,
+with the list's other numbers as they were;
+a tile that is not set to reading the number of cards that one press on it lists,
+on the whole list,
+under a beak,
+with the birds switched off,
+with the rulings shown,
+and after each press of two seeded rows of 400 presses of the form,
+with nothing typed or a word that the text search finds a card for;
+and that number to being another than a press lists where the search has guessed names or read a sentence,
+which a press runs anew;
 the switches of the kinds of card left as they are and every card back once the filter is taken back;
 a word and a filter together;
 a word that finds only bonus cards beside a filter;
@@ -5552,6 +5569,17 @@ the same word beside the filter,
 which lists nothing;
 and a beak that points left,
 for which the hummingbirds are read as any bird.
+A second test of the file holds the number on a habitat's tile to the number of cards a press on the tile lists:
+for each of the three habitats,
+from the list as it opens,
+the tile reads the birds of the habitat,
+a press lists that many cards,
+bird cards alone,
+the tile still reads the number,
+and the chip takes the filter back;
+then once under a beak that points left,
+where the list holds hummingbird cards and no habitat's tile counts one.
+A third holds the line under a wingspan typed below every bird's to saying that no card holds such a number, with the two numbers the site's birds hold, and the hummingbirds' tile to 0.
 `e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
 the head of "Food cost" with no picture,
 its name once,
@@ -13018,7 +13046,19 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   The third tile is that last state, which two presses on one beak used to reach, and it writes nothing new into the store or into the address.
   A press on the tile that is on takes the filter off.
 - **The six tiles of the kinds and of the habitats carry the count of such cards in the list**, as a small second line under the word: they took the place of the six counts and do what the six did.
-  Their name begins with the number ("707 birds, on", "403 forest birds"), and a habitat that is left out is named without it ("forest birds excluded"), because the list has no such bird then.
+  Their name begins with the number ("707 birds, on", "363 forest birds"), and a habitat that is left out is named without it ("forest birds excluded"), because the list has no such bird then.
+  **A habitat's tile counts the bird cards of the list that have the habitat, and no hummingbird card** (`calculateDisplayedStats` in the reducer).
+  A hummingbird card's data fills in all three habitats and its card shows none,
+  and until December 2026 the tile counted the hummingbird cards the list holds among its birds:
+  403 on the forest's tile of the whole list,
+  where a press on the tile lists 363 cards.
+  **So the number on a tile that is not set is the number of cards a press on the tile lists**,
+  wherever the list is what the filters and the typed text themselves find:
+  with nothing typed,
+  and with a text that the text search finds a card for.
+  A press lists bird cards alone, because the bonus cards and the hummingbird cards leave for a habitat (below).
+  It is so with the rulings shown, where a ruling is no card, and with the birds switched off, where the tile reads 0 and a press lists no card.
+  A tile that is set to "only" reads the bird cards the list holds, and one that is set to "without" reads 0.
   The three lines that describe the states of a food and of a habitat, and the line that tells a press, are the form's (see "Every control of the panel takes the keyboard").
 - **Eggs and food cost are steps: one button a number, each pressed by itself** (`button.step`, `chooseStep`).
   The rule is the nest's: no step is on at first, the first press keeps that number, a later press adds one or takes one away, and none or all is everything.
@@ -13036,6 +13076,13 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   are read as the plain ones (`typedText`, NFKC, as the search field reads a text);
   the field keeps what was typed.
   That line (`role="status"`) also says that the first number is above the second, with a button that swaps them, and that no card holds such a number, with the numbers the site's birds do hold.
+  **It says "No card holds such a number" wherever no bird holds a number of the range, and never names the hummingbird cards**, for the points or for the wingspan (`rangeLine` in `typed-range.ts`).
+  Their data holds 0 points and 0 cm, their card shows neither, and no typed range lists one (below).
+  Until December 2026 the line said "No bird holds such a number: … The hummingbird cards hold 0." for a range that holds that 0 and no bird's number,
+  which a wingspan typed under every bird's is;
+  no range of points is,
+  because the birds' points begin at 0.
+  The two rows of that wording are still rows of the translators' sheet, and no page says them: their notes in `scripts/look/strings.json` say so.
   Under the fields stand the ranges the cards hold as pills: a press fills both fields, and a pill is on while the fields hold its range.
   **The birds whose wingspan is printed as a star have a button of their own, "* flightless", and it has three states.**
   Left alone, they are in every typed range, as they always were under the slider, and nothing is said of them without a range.
@@ -13180,16 +13227,19 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   and every card is listed again as soon as the filter is taken back.
   The count without cookies is told nothing more for it.
   **Left as it is**:
-  the line under the wingspan's fields still says "The hummingbird cards hold 0." for a range that lies under every bird's wingspan and holds 0,
-  where the list no longer shows a hummingbird card.
-  **A habitat's tile still counts the hummingbird cards the list holds among its birds**,
-  by the three habitats their data fills in (`calculateDisplayedStats` in the reducer),
-  so the number on the tile is not what a press on the tile lists:
-  on the whole list each habitat's tile counts every hummingbird card with its birds,
-  under a beak filter the ones whose beak points that way,
-  and a press on the tile lists the birds alone,
-  after which the tile counts those.
-  The reducer's spec pins both numbers.
+  where a typed text finds no card,
+  the search guesses the closest names,
+  six at the most,
+  or reads the text as a sentence,
+  and a press on a habitat's tile runs that guess anew for the birds of the habitat.
+  That can list names that were not among the six,
+  or read the sentence another way,
+  so there the number on a tile that is not set can be another than a press on the tile lists:
+  for `owls` the wetland's tile reads 1 and a press on it lists 6 cards,
+  and for `wetland ospray` the forest's tile reads 0 and a press on it lists the birds of both habitats,
+  with the misspelt name set aside.
+  The tile counts the list that stands.
+  The reducer's spec pins both.
   The reducer's spec holds each control ("a filter for a bird"), and `e2e/filter-for-a-bird.spec.ts` walks it on both screens.
 - **Reset takes everything off but the expansions and the promo packs**, as it always did, and the line under "Expansions" says so.
 - **The address says a set of steps and the flightless birds the least new way** (see "View in the address").
@@ -13274,7 +13324,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   a pill and the switch alike.
   The Fan Art Pack's switch is the element it was, with a role, a `tabindex` and handlers for Enter and Space of its own.
 - **Names.**
-  A tile that carries a count is named by its number and what it counts: "707 birds, on", "403 forest birds".
+  A tile that carries a count is named by its number and what it counts: "707 birds, on", "363 forest birds".
   The rulings switch is its count and "Official rulings", in that order.
   The cross of a chosen bonus card's chip is "Remove"; it was "cancel", the name of its icon.
   Every one of those words is a row the sheets had.

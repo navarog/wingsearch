@@ -2657,6 +2657,11 @@ a bird's page,
 and the page of a bird whose Fan Art Pack card faces another way (the line about that beak must be in the page's ink and its note in the page's soft brown),
 and fail on any text on a plain ground that is under its line.
 The counts stand among the filters at every width, on the ground the switches stand on.
+With the birds switched off each habitat's tile reads 0,
+because a habitat's tile counts birds,
+and the hummingbirds' tile reads its own number:
+the test of that state holds the three habitats' numbers to being painted,
+each tile to full strength and no number to being faint.
 While they stood in the header of a filter panel that header was darker under the keyboard and under the pointer, and the counts were read on it then too.
 With the switches on, the rulings in the list are read with the whole page, once the filters are hidden where they stand in the list's place.
 They also hold "off" to looking off:
@@ -4750,6 +4755,7 @@ whose letters are held to their line against their ground,
 while the picture stays the same picture.
 Only a food and a habitat can be left out.
 A tile of a kind of card and of a habitat carries the number of such cards in the list, and its name begins with it.
+A habitat's is the number of the birds that live there, reckoned from the build's card data, and no hummingbird card is in it.
 An expansion's tile is a switch: the list loses its cards, and a chip stands for each set that is still on.
 The beak is left,
 right or neither,
@@ -4920,6 +4926,32 @@ Last it presses the beak that points left, and holds the hummingbirds to the one
 Every number is reckoned from the card data of the build under test, and every step waits for the counts that it changes: nothing waits by the clock.
 Where the filters stand in the list's place they are opened for a press and closed for a look at the list.
 It is red on a build whose filters let a bonus card through.
+A second test is about the number on a habitat's tile, which is the number of cards a press on the tile lists.
+A habitat's tile counts the bird cards of the list that have the habitat and no hummingbird card, whose data says every habitat.
+For each of the three habitats,
+from the list as it opens,
+the test reads the tile,
+which is not set,
+against the birds of the habitat in the card data;
+presses it,
+and holds the heading and the three tiles of the kinds to that many birds and to no hummingbird and no bonus card,
+the list as it is drawn to bird cards alone,
+the tile to the same number and the address to the habitat's alone;
+and takes the filter back by its chip.
+Then it presses the beak that points left,
+under which the list holds hummingbird cards,
+holds each habitat's tile to the birds of the habitat whose beak points left,
+and presses the forest's tile once more.
+A third test is about the line under the fields of a typed range, which names no hummingbird card.
+It types a wingspan a centimetre under the smallest bird's,
+a range that holds the 0 of the hummingbird cards' data and no bird's number,
+and holds the line to "No card holds such a number",
+with the smallest and the largest wingspan of a bird,
+the list to the birds printed "*" and the hummingbirds' tile to 0;
+then it types from 0 to 0,
+waits for the address and for the page's pass,
+and holds the same.
+Both are red on a build whose habitat tiles count hummingbird cards, or whose line names them.
 
 [filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
 A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".
