@@ -136,6 +136,11 @@ export class HeadForm {
   /**
    * Where the name and the bird stand in the band, seen from where each comes to rest in the thin
    * head (`.rest`): what the thin head's stylesheet moves them by. Read once, at a change.
+   *
+   * A thing that the band has above the window starts from just above the window's top edge. A
+   * page can be brought far down at once (a script, a find in the page, the scroll bar), and the
+   * band is then that far above the window at the change: from there the name would slide the
+   * whole distance and swing past its place by a share of it, out of the search row.
    */
   private measure() {
     for (const [part, from] of [['name', '.wordmark'], ['doors', '.bird']] as const) {
@@ -145,7 +150,7 @@ export class HeadForm {
       const there = start.getBoundingClientRect()
       const here = rest.getBoundingClientRect()
       rest.style.setProperty('--from-x', `${there.left - here.left}px`)
-      rest.style.setProperty('--from-y', `${there.top - here.top}px`)
+      rest.style.setProperty('--from-y', `${Math.max(there.top, -there.height) - here.top}px`)
       // The page takes the two in before the phase changes: what moves then starts from there.
       void rest.offsetWidth
     }

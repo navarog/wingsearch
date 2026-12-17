@@ -220,16 +220,45 @@ describe('HeadForm', () => {
     const at = (name: string, left: number, top: number) =>
       `<span class="${name}" style="position: fixed; left: ${left}px; top: ${top}px; width: 30px; height: 20px"></span>`
 
+    /** What a part of the thin head is told to start from: how far to the side and how far up or down. */
+    const from = (twin: HeadPart) =>
+      ['--from-x', '--from-y'].map(side => twin.root.querySelector<HTMLElement>('.rest').style.getPropertyValue(side))
+
     it('is told, at a change, where the band has its name and its bird, seen from where each comes to rest', () => {
       head.stage(part(at('wordmark', 20, 14) + at('bird', 282, 42)))
       const name = part(at('rest', 20, 91))
       const doors = part(at('rest', 1070, 97))
       head.join('name', name)
       head.join('doors', doors)
-      const from = (twin: HeadPart) =>
-        ['--from-x', '--from-y'].map(side => twin.root.querySelector<HTMLElement>('.rest').style.getPropertyValue(side))
       watched()
       expect([from(name), from(doors)]).toEqual([['', ''], ['', '']])
+      stand.watcher().sees([lower, true], [upper, true])
+      expect(from(name)).toEqual(['0px', '-77px'])
+      expect(from(doors)).toEqual(['-788px', '-55px'])
+    })
+
+    it('starts from just above the window\'s top edge where the band has its name and its bird above the window', () => {
+      // The page was brought far down in one step: the band is that far up at the change, and the search row is at the window's top.
+      head.stage(part(at('wordmark', 20, -2986) + at('bird', 282, -2958)))
+      const name = part(at('rest', 20, 11))
+      const doors = part(at('rest', 1070, 17))
+      head.join('name', name)
+      head.join('doors', doors)
+      watched()
+      stand.watcher().sees([lower, true], [upper, true])
+      // Each is 20px tall: its foot starts on the window's top edge, 20px above it, and not 2997px and 2975px up.
+      expect(from(name)).toEqual(['0px', '-31px'])
+      expect(from(doors)).toEqual(['-788px', '-37px'])
+    })
+
+    it('starts where the band has them while a part of each is still in the window', () => {
+      // Scrolled a little further than the lower line before the change is told: the band's name is half out of the window.
+      head.stage(part(at('wordmark', 20, -10) + at('bird', 282, 18)))
+      const name = part(at('rest', 20, 67))
+      const doors = part(at('rest', 1070, 73))
+      head.join('name', name)
+      head.join('doors', doors)
+      watched()
       stand.watcher().sees([lower, true], [upper, true])
       expect(from(name)).toEqual(['0px', '-77px'])
       expect(from(doors)).toEqual(['-788px', '-55px'])
