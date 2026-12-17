@@ -163,7 +163,8 @@ test('the Rufous-Naped Wren links the Rufous-backed Wren, one species of its spl
   assert.notEqual(m.ebirdSci, sci)
   // The article is the same bird's: the item is the Rufous-backed Wren's own, found by the eBird code, and the
   // decision does not send the article after the card's name.
-  assert.deepEqual([overrides[sci]?.wikipedia, m.wikipediaFrom, m.wikidata, m.wikidataBy], [undefined, undefined, 'Q12255626', 'eBird code'])
+  assert.deepEqual([overrides[sci]?.wikipedia, m.wikipediaFrom, m.wikidata, m.wikidataBy],
+    [undefined, undefined, 'Q12255626', 'eBird code'])
   for (const [language, file] of Object.entries(files))
     assert.ok(file[sci]?.w ?? file[sci]?.en, `${language}: ${sci} has no Wikipedia title`)
 })
@@ -234,7 +235,8 @@ test('a hand decision\'s eBird link and its Wikipedia link are of one bird', () 
       continue
     }
     assert.ok(['eBird code', 'eBird name'].includes(m.wikidataBy),
-      `${m.card}: the article was found by "${m.wikidataBy}", so wikidata.json has no item with an article for ${m.code} (${m.ebirdSci}): lay that item in with the code`)
+      `${m.card}: the article was found by "${m.wikidataBy}", so wikidata.json has no item with an article for ${m.code} ` +
+      `(${m.ebirdSci}): the item of that bird comes with the code`)
     const item = wikidata[m.wikidata]
     assert.ok(item.codes.includes(m.code) || item.taxa.includes(m.ebirdSci),
       `${m.card}: ${m.wikidata} carries neither the code ${m.code} nor the name ${m.ebirdSci}`)
