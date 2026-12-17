@@ -370,6 +370,43 @@ the same band with the same doors,
 "Cards" handing the count the name of the way from the puzzle to the list there and its own name on the list,
 the names of the other two as on the list,
 and Birdle's door bringing the page to its top on Birdle alone.
+It also holds the band's part in the head's two forms (see "The band, the search row and the filters' frame"),
+with the window's width and the watcher of the two lines stood in for:
+the two lines drawn and watched above the list in a window from 1024px and neither in a narrower one or above Birdle,
+the band tall above Birdle whatever the head was above the list,
+its name not shown,
+said or given a key while the head is thin,
+its bird and its doors kept where the thin head has none and not shown,
+said or given a key where it has them,
+and the form drawn in the call that changes it.
+`src/app/band/head-form.spec.ts` holds the head's form by its two lines,
+on stand-ins for the band and for the thin head's two parts:
+the two widths the form goes by,
+thin once the lower line has left the window,
+kept between the two,
+tall once the upper one is back,
+one change each way,
+the form that the lines say first taken plainly,
+tall and no observer once the lines are no longer watched,
+no listener for a scroll,
+the phase on its way until every animation of the parts has ended,
+a change that is turned back in the middle,
+what is measured for the name and for the bird at a change and not for a form taken plainly,
+a name and a bird that the band has above the window started from just above the window's top edge,
+and the keyboard going with a link to its twin and back,
+without a scroll,
+and staying where it is on anything else.
+`src/app/band/thin-head.component.spec.ts` holds the head's thin form in a stand-in for the search row:
+nothing drawn in a window narrower than 1024px,
+the name alone from there and the bird and the doors with it from 1240px,
+the name alone where the shell hands the row no doors,
+the name as the band's link without the line under it,
+the bird as the band's picture by its one address,
+kept from a screen reader and taking no press,
+the doors as a navigation with "Cards" as the page a visitor is on and what the shell hands in after it,
+both parts laid out and not shown while the head is tall and shown while it is thin,
+and the names a press tells the count.
+`src/app/band/head-form.fake.ts` is what those three share: the window's width as the form asks for it, and the observer of the two lines in a spec's hands.
 `src/app/search/filter-range/filter-range.component.spec.ts` holds a typed range of the filters (see "The filters: tiles, steps, typed ranges and what is set").
 `src/app/store/typed-range.spec.ts` holds the rules of a typed range to the cards the site ships.
 `src/app/search/what-is-set.spec.ts` holds the list of what is set, which the chips, the lines at the heads of the groups and the number on the buttons are drawn from.
@@ -489,6 +526,11 @@ It holds the page to having no way to the list of its own: its head is the puzzl
 It holds the sheet that says how to play to opening by itself until it has been closed once in the browser,
 by each of its ways out,
 and to what the browser's one entry holds then (see "The daily puzzle", Storage).
+It holds the puzzle that is drawn beside the list while a finger drags the list away to doing nothing before it is the page (see "A finger's drag between the list and Birdle"):
+no sheet for a newcomer,
+no keyboard in its guess field,
+no entry of the history followed,
+and nothing told to the count or written to the browser.
 It holds the hints as well (see "The daily puzzle", the hints):
 the sentence about the bird and its set offered from the third guess and the first letter from the fifth,
 a bird without a sentence offered the two hints it had,
@@ -676,8 +718,15 @@ a browser that refuses to keep it,
 and the place:
 noted at a door,
 handed to the list once,
-and never at an entry that Back or Forward reaches.
+handed at Back to the list that was left and at Forward to the list a door made,
+which show the view the puzzle's entry keeps,
+after a reload on the puzzle and after a card that lay over the puzzle too,
+by what a step of the history hands over with it,
+and never at an entry with another view,
+at an entry whose view was changed since,
+or after a puzzle that an address opened.
 `src/app/list-place.spec.ts` holds what the service and the list hand each other of the place,
+and whoever waits to being told once when the list says that it stands,
 and `src/app/display/display.component.spec.ts` the list to saying where it stands and to standing there again:
 exactly what was drawn,
 its rulings among it where the list shows them,
@@ -690,6 +739,98 @@ the filters as they were left,
 the view's language asked for where the page shows another,
 a list that begins anew brought there once more until the visitor touches the page,
 and nothing where no place was handed over.
+It holds a ruling's panel and a card's tile to being no element the browser holds the page by,
+the page to being brought to its place once,
+also when the list's faces and pictures arrive after it,
+and the list to saying when it stands:
+at once where no place was handed over,
+with its faces and pictures here where one was,
+at a touch,
+and once nothing is on its way where the page is too short for its place.
+`src/app/page-swipe/swipe-rules.spec.ts` holds the rules of the drag between the list and Birdle,
+each by itself (see "A finger's drag between the list and Birdle"):
+which way a finger goes on either page and the one word that turns it,
+who may begin a drag,
+which is one finger and no mouse,
+pen or second finger,
+the strip at either side of the window,
+where inside the page none begins (a text field, a box that scrolls by itself, a box that says something of touches itself, a layer beside the page),
+what lies over the page (a pane or a backdrop of the overlay, a page that a dialog holds still, a sheet that is shown, a box shown as a popover),
+from which scale on a page is zoomed in,
+when a touch is a drag of ours,
+the browser's or still open,
+which events after a drag's finger was let go are the browser's own press for that touch (the mouse events and the click, for seven tenths of a second, and no click of a key or of another pointer),
+how a drag ends by how far it went and how fast the finger was,
+and how long the slide takes.
+`src/app/page-swipe/page-swipe.service.spec.ts` holds the drag itself,
+with the shell,
+the router and the count stood in for and touches that carry the times the spec gives them:
+the other page drawn into a layer outside the page that takes no press and is kept from a screen reader,
+the page and the layer moved by a transform alone,
+edge to edge,
+and no further than the page's width,
+what reaches out of the box around the page cut sideways for the time of the drag,
+no drag under a mouse or a pen,
+within the strip,
+on a page that is zoomed in,
+which the page then says for its stylesheet,
+whether the page was told of the zoom or the touch asks,
+in a text field or a box that scrolls,
+under a sheet or a pane,
+on a page that is neither,
+with reduced motion,
+the other way,
+more along than across,
+after a rested finger,
+with a second finger down and after a touch that was taken away,
+a drag let go past a third of the width or with a flick carried across,
+by slides of the transform that take under 300 ms,
+and only then the router sent to the other address,
+with no control's name told to the count,
+a drag let go short,
+flicked back or taken away by the browser sprung back,
+with no navigation,
+nothing counted,
+no layer and no style left on the page,
+the mouse events and the click that a browser makes of a touch that was a drag cancelled before the page hears them,
+after a drag that sprang back and after one that was carried across,
+and a tap,
+a touch that began no drag,
+a key's click,
+another pointer's press,
+a press that begins with a touch of its own and a press that comes later left as they are,
+the page a stacking context of its own under the layer until the layer is taken away,
+with its transform and without,
+the layer taken away in the pass that draws the puzzle after the router has arrived,
+and for the list when the list says that it stands,
+after nine seconds at the most,
+or when the router refuses,
+one drag at a time,
+a drag ended when somebody else leaves the page,
+nothing heard any more once the app is taken down,
+and whether a finger has touched the page.
+`src/app/page-swipe/kept-list.spec.ts` holds the list as it is kept beside the puzzle,
+on a page of the spec's own:
+kept only for a list that is on the page and says where it stands,
+and not behind a dialog,
+the rows near the window held and the room of the others made the list's padding,
+used only for the list the puzzle's entry keeps,
+in the page's language and once the app has taken the list off the page,
+shown as the list's own element between a copy of the band and of the footer,
+at the place it was left at,
+with a copy of the page's style sheets,
+and taken out again whole and shown again for the next drag.
+`src/app/page-swipe/band-beside.spec.ts` holds the copy of the band that stands above the puzzle beside the list to the band the shell draws above the puzzle,
+mark for mark,
+with the real band and Birdle's real door,
+to leaving the page's own band as it is,
+to telling the count nothing at a press,
+and,
+with the window's width and the watcher of the head's two lines stood in for,
+to being that band from a band that stands thin above the list,
+at 1024px with its name put away and at 1240px with its bird and its doors put away as well,
+from a band whose head is on its way to either form,
+and from a tall band that draws its two lines.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -956,6 +1097,17 @@ told that the puzzle is on the page,
 with Birdle's door told that it is the page's,
 in one box with the puzzle or the wait for its code,
 and with the search form and the list not drawn.
+It also holds the shell's part in a finger's drag between the list and Birdle (see that section):
+its own element handed over as the page that follows the finger,
+which page that is at the list's address,
+at Birdle's and at a card's,
+the puzzle's room drawn into the drag's layer under a copy of the band,
+with the puzzle told that it is not the page yet,
+the wait for the puzzle's code there,
+nothing of the title or the address changed for it,
+the layer emptied when the drag is over,
+and beside Birdle the list as it was left for the puzzle,
+kept only where a finger has touched the page and shown only for the list the puzzle's entry keeps.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -4945,6 +5097,87 @@ which is nothing while they are drawn;
 the order of Tab and the ring;
 every text of the band standing out from its ground;
 and the band in German and in Japanese at three sizes.
+`e2e/header-hop.spec.ts` holds the head's two forms on the build,
+in a window from 1024px wide (the same section):
+the thin head down the list,
+with the site's name,
+the search field,
+the bird and the doors "Cards" and "Birdle" inside the search row,
+none over another and none cut;
+the tall form back at the page's top,
+each of its parts in the box it had before any scroll;
+the row,
+the field,
+the hint,
+the filters and the first card in the same places for either form,
+the page as long,
+and a scroll to a place arriving there;
+the two lines the form goes by,
+with nothing started between them and one change each way;
+only `transform` and `opacity` moving at a change,
+the doors not shown before the bird has landed,
+and nothing running at the end;
+each form at once and no animation in the page's list for a visitor who asked for less motion;
+a scroll back while the bird is on its way,
+which ends with the bird on its perch and no jump;
+Tab through the thin head in the order of the screen,
+each stop with its ring;
+the caret,
+the text and the selection of the search field kept through a change,
+and a link's keyboard handed to its twin without a scroll,
+with the doors that take it shown from the change's first moment;
+a press on the thin head's name and on "Cards",
+which bring the page to its top and keep the search and the filters,
+and on "Birdle";
+what the count is told,
+which is nothing for a scroll through both forms and the band's names for those presses;
+one link with the site's name and one navigation in a screen reader's tree in each form;
+a window narrower than 1024px,
+on both screens,
+where the search row holds the field alone;
+the small doors in German and in Japanese;
+the thin head at 1024,
+1239 and 1240px;
+Birdle's page,
+whose band is tall at every depth;
+the row's button "Filters" in its place in the field's pill;
+a window that changes its width under a thin head;
+a page brought far down the list in one step,
+where the name and the bird come in from the window's top edge and are never drawn under the search row;
+the wait that a test of another file takes before a picture of the head (`headAtRest()` of `e2e/fixtures.ts`),
+which ends when the head stands at rest and not while it is on its way,
+and at once in a window narrower than 1024px;
+what holds the search field's bar with the head thin and at rest and with the head tall again:
+nothing among the page's own styles,
+on the bar,
+on what it holds or on anything above it,
+its box,
+which is the box it has in a row without the thin head and before any scroll,
+the bar as the last of the row's parts to be painted,
+and with the caret in the field no layer of the browser's over the row's own that is wider than the bar;
+on a wide touch screen,
+at 1280 and at 1100px,
+a finger that drags the list towards Birdle from down the list,
+where the band above the puzzle beside the list says the tall form and shows its name,
+its line,
+its bird and its doors,
+each where the band has it once Birdle stands;
+and,
+only while the site has the rules question page,
+the thin head with the name alone.
+The tests of the bird and the doors in the row run only while the site has no rules question page.
+`e2e/head-letters.spec.ts` holds the letters of the page's head in a browser that draws letters in colours,
+as the workflow's machine draws them (see "The band, the search row and the filters' frame"):
+it starts its browser with a font configuration of its own,
+`e2e/letters-in-colours.conf`,
+which is the machine's own and asks for a coverage for each of a pixel's three colours,
+and holds every letter of the head that is in the window to being drawn in colours at rest and to the same pixels with the caret in the search field,
+without it and with it again:
+down the list the thin head's name and doors,
+the field's words and the bar's button "Filters",
+and back at the page's top the band's name and doors and the field's words;
+in the workflow it fails where its browser draws no letter in colours,
+and on a machine whose browser does not follow the configuration it is skipped and says so.
 `e2e/look-birdle.spec.ts` holds Birdle in the site's look on the build (see "The daily puzzle"):
 the band above the puzzle against the band above the list at 1280,
 850,
@@ -5026,6 +5259,76 @@ left among the rulings and among the cards after them,
 the filters shown or hidden as they were left,
 and the top wherever nothing was left.
 `e2e/new-version.spec.ts` holds the same list after the page's own load for a new version on the puzzle.
+`e2e/swipe-birdle.spec.ts` holds the finger's drag between the list and Birdle on the build (see "A finger's drag between the list and Birdle"),
+with a finger that is the browser's own touch and carries the time the test gives it:
+a list with a search and three filters left from three screens down by a drag and brought back by a drag,
+as it was left and one entry more each way,
+with on the puzzle's entry what a door writes;
+the page's edge where the finger has taken it at five places of its way and the other page's edge meeting it,
+with the page not scrolled and nothing moved or animated but by a transform,
+and the band beside the list box for box the band of Birdle's page;
+a drag let go short or taken away by the browser,
+after which the address,
+the history,
+the storages and cookies,
+the title,
+the keyboard,
+the place and what was drawn are what they were,
+with nothing asked for but files of the site;
+a flick;
+no drag from the strip at either side,
+on both pages;
+the chips' rail moving under a finger and the page not,
+and no drag in the search field,
+in the fields of the open filters,
+in Birdle's guess field or on its list of birds;
+a finger that goes up or more along than across scrolling the page,
+a rested finger and a second finger dragging nothing,
+and a drag that is ours not scrolling the page;
+no drag under a card's page,
+the language picker's sheet,
+the list of bonus cards,
+a ruling's note,
+the list of plate credits or either of Birdle's sheets;
+no drag the other way;
+the sheet that says how to play closed while the finger is down and after a drag that sprang back,
+and open after one that was carried across;
+no drag with reduced motion,
+and the doors leading across;
+a mouse's press dragged across the list moving no page,
+and Tab meeting the band's doors and the search field,
+at 1280 by 800;
+a finger at 1280 by 800 with touch,
+and none in the filters' own box beside the list;
+a puzzle that an address opened,
+from which a drag leads to the plain list at its top over the page's plain ground;
+the count,
+under the published name with its stand-in,
+told no control's name by a drag,
+Birdle's own line once as by any way in,
+nothing by a drag that sprang back,
+and each door's name at that door's first press afterwards;
+five times there and back from five places,
+with a second drag during a slide doing nothing,
+ten entries more and the document at rest holding what it held;
+a phone that is turned on Birdle,
+where nothing of the list as it was drawn is shown and the list stands as the door brings it;
+a guess kept across a drag there and back;
+the browser's Back and Forward between the puzzle and the list it was left for,
+by the door and by a drag,
+with an entry of another view at its top and nothing brought back after a puzzle that an address opened;
+a list left among its rulings standing where it was left after a reload on Birdle;
+a page that two fingers have zoomed in,
+on both pages,
+where one finger moves the part of the page that the window shows,
+sideways as well,
+no drag begins and the page says nothing of touches,
+and where a drag leads across again once two fingers have brought the page back to its own size;
+and a finger that goes 12px the way Birdle lies on a card of the list,
+which moves the page,
+springs back and opens no card,
+with nothing of a press heard in the page and the keyboard where it was,
+while the same touch the other way and the next tap open the card.
 `e2e/search-field-outline.spec.ts` holds the search field to one outline,
 its pill's (the same section):
 with the caret in the field,
@@ -5043,7 +5346,8 @@ every box of the page's head and the first card where it stood;
 the same with something typed,
 beside the button that clears the field,
 and down the list,
-beside the pill's button to the filters;
+beside the pill's button to the filters,
+with the page's head at rest before the two pictures (see "The band, the search row and the filters' frame");
 and each of those two buttons with the look's ring of its own,
 and the pill at its plain edge,
 while the keyboard is on the button.
@@ -9905,9 +10209,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   never under the 9px at which the fit stops:
   `e2e/card-page.spec.ts` names each such language with the size (`SMALLER`) and holds every language's longest line at 320 and at 761px.
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
-  one bird has none,
-  the Rufous-Naped Wren,
-  and so has every card when the file cannot be fetched,
+  no bird is without links today,
+  but every card is without them when the file cannot be fetched,
   and giving the place up then moved everything under the card by 74px.
   A card reached once the file is here knows at once and has no place if it has no links.
   A line added under the card that arrives late needs the same.
@@ -9915,6 +10218,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   at the widths where the card is narrowest and widest as well as the two usual ones,
   and requires every element of the page to be where it was once they have arrived,
   and no layout shift inside the page.
+  At the two usual sizes it loses the links' file of one more card, whose request ends without an answer once the page is shown: that page shows no link, keeps the place, and nothing in it moves.
+  `src/app/species-links/species-links.spec.ts` holds a card that the file has no entry for,
+  by answering with the file less one card's entry:
+  such a card shows no row,
+  and keeps the place only where its page was drawn before the file came.
 
 ### The bird side of a bird's page
 
@@ -11187,6 +11495,7 @@ Nothing is added for it on screen.
   The picture pack is not in the address.
 - **The count without cookies is not told the view**: it is never handed an address (see "The count without cookies").
 - **The daily puzzle's address is plain, and a door of the band leads back from it to the list as it was left** (asked on 15 December 2026).
+  A finger's drag across the page is a door as well (see "A finger's drag between the list and Birdle").
   The puzzle's address is the one people share, and it carries nothing of the list.
   Until December 2026 the service forgot the view there, so the door "Cards" and the link with the site's name led to the plain list, and only the browser's Back showed the list as it was left.
   Now the service keeps what was left on the puzzle's own entry of the history, when the router arrives there from the list by a door: the list's query as the address had it, and where the list stood.
@@ -11201,9 +11510,39 @@ Nothing is added for it on screen.
   **The page is brought to its place once each time the list has become as whole as it was left, and at no other pass.**
   What scrolls the page afterwards is the visitor's, also where no wheel, touch, pointer or key began it: a screen reader that moves on down the list, a find in the page.
   A list that begins anew when a language's file arrives is made whole and brought there once more, until the visitor touches the page or presses a key, eight seconds at the most (`PLACE_HELD_FOR`).
+  **A ruling's panel is not what the browser holds the page by, as a card's tile is none** (since December 2026; `.ruling-tile` in `display.component.scss`).
+  A list that is drawn again after a reload asks for its faces only then, and its rulings are shorter until those are here.
+  The browser held the page by the ruling in the window while the rulings above it grew,
+  and the page ended that much further down than it was left:
+  32px on a phone and 42px in a wide window,
+  after a reload on the puzzle.
+  Held by the list's own box, whose top does not move, the page stays where the list brought it.
+  **The list says when it stands** (`ListPlaceService.stands`): whole, at its place, with its faces and its pictures here.
+  A list that is whole and too short for its place, as in a window of another width, stands where it is once nothing more is on its way, and a list that was handed no place stands as it is drawn.
   **A press on a door brings the page to the door first, and the doors are in the band at the page's top.**
   So a visitor leaves the list from there, with every card that was drawn, and the place far down the page is kept for whatever leaves the list from down there.
-  **Back and Forward are as they were**: every entry shows its own view, and the list they reach is drawn anew, at its top, with its first cards.
+  **Back and Forward show every entry's own view,
+  and between the puzzle and the list it was left for they bring the list back where it was left** (since December 2026;
+  until then the list they reached was drawn anew,
+  at its top,
+  with its first cards).
+  An entry of the list that Back or Forward reaches from the puzzle's entry,
+  and that shows the view that entry keeps,
+  stands at the place that entry keeps,
+  with what was drawn and the filters as they were:
+  the list that was left,
+  and the list a door made of it.
+  The service remembers,
+  while the router is at the puzzle,
+  what that entry keeps (`atPuzzle`):
+  it wrote it,
+  a step of the history handed it over with the entry's state,
+  or it read the entry once where the page was loaded there.
+  An entry with another view stands as a list that is drawn anew, at its top, and so does an entry whose view was changed since a door led back to it.
+  **That place is where the list was left for the puzzle by a door**:
+  a list that was scrolled on before Forward led to the puzzle comes back there too,
+  because the puzzle's entry keeps what it was reached with.
+  Nothing new is kept for it: the place is the one on the puzzle's entry.
   **An address wins**: a page that an address opens shows that address's view, and a puzzle that an address opened keeps nothing, so its doors lead to the plain list at its top.
   A card that lies over the puzzle is an entry of its own and keeps nothing: a ruling's link in it leads to a card over the plain list, as before.
   Where two views could be meant (the list, the puzzle, the list changed, two steps back to the puzzle),
@@ -11258,7 +11597,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and at three sizes every control of the puzzle's page does.
   It also holds the doors: one row of the band at 1280, 850 and 390px, with the cards where a later visit finds them.
   It names the controls of each state of the puzzle's page, the band's link and doors among them, so **a control added to the puzzle's page fails there until it is named.**
-- **The band stands above the puzzle as above the list, and is the one way between the two.**
+- **The band stands above the puzzle as above the list, and its doors are the way between the two.**
+  On a touch screen a finger that drags the page sideways is a second way, which is a door (see "A finger's drag between the list and Birdle").
   The shell draws one band (`<app-site-band>` in `app.component.html`), under no condition, and tells it whether the puzzle is on the page (`puzzle`).
   It is the same element on both pages, so the keyboard stays on a door that led from one to the other.
   Above the puzzle Birdle's door says that it is the page a visitor is on (`aria-current="page"`, filled, as "Cards" is above the list), and "Cards" does not.
@@ -11790,6 +12130,147 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: the band is drawn with the puzzle's page, and nothing that was drawn moves.
   `HOME_TITLE`'s counterpart is `DAILY_TITLE` in `daily-route.ts`, and `test:pages` holds the two to each other.
 
+### A finger's drag between the list and Birdle
+
+On a touch screen a finger that drags the list's page sideways leads to Birdle,
+and a finger that drags Birdle's page the other way leads back to the list as it was left (since December 2026; [src/app/page-swipe/](src/app/page-swipe/)).
+It is a second way between the two beside the band's doors, which stay the way for a mouse, a pen and the keyboard, and for a finger as before.
+Nothing on the page tells of it: no hint, no sign and no word.
+
+- **A drag is a door.**
+  Carried across, it is the router's own navigation to the other address.
+  So it adds the one entry a door adds,
+  the puzzle's entry keeps what a door keeps,
+  the list comes back as a door brings it back (see "View in the address"),
+  and the tab's title and the count of the page are the door's.
+  `ViewAddressService` knows nothing of it.
+- **Which way: Birdle lies to the right of the list**, as its door stands to the right of "Cards" (`BIRDLE_LIES` in `swipe-rules.ts`, the one word that turns it).
+  On the list a finger that goes left takes the list with it and Birdle comes in from the right, and on Birdle a finger that goes right brings the list back in from the left.
+  It is the way the frame of a bird's two maps turns.
+  A finger that goes the other way moves nothing.
+- **Who: one finger**, a pointer of the kind `touch` that is the first one down, at every width.
+- **Where a drag never begins** (`swipe-rules.ts`, plain functions).
+  Within a strip of 24px at either side of the window (`EDGE_STRIP`), which is the browser's for its own Back and Forward: twice the 12px a phone's page keeps at its sides.
+  What a given phone takes for its own gesture there was not measured.
+  In a text field.
+  In or over a box that scrolls by itself, sideways like the chips' rail or up and down like Birdle's list of birds to guess from and the filters' own box beside the list.
+  In a box that says something of touches itself (`touch-action`), as the frame of a bird's two maps does.
+  While anything lies over the page: a card's page or any other pane of Material's overlay, a page that a dialog holds still, a sheet that is shown as a dialog, a box that is shown as a popover.
+  On any page but the two: a card's address, the rules question page.
+  With a second finger down, after a finger that has rested for more than half a second, and once the browser has taken the touch for a scroll (`pointercancel`).
+  **On a page that is zoomed in** (`zoomedIn()`: the visual viewport's scale is a hundredth above 1 or more).
+  A visitor who has made the page larger with two fingers sees a part of it, and moves that part with one finger, sideways as well: that is the browser's, as it was before there was a drag.
+  **A box that is added to either page and that moves sideways or scrolls by itself is kept off by its computed style, with no line here.**
+  **A layer that is added over the page is kept off only if it is one of those four kinds** (`somethingOver`).
+- **When a touch is a drag of ours**: after 10px of way, where it has gone the page's way and half as far again across as along, which is the measure of the maps' frame.
+  Otherwise it is the browser's scroll.
+  The app's own element says `touch-action: pan-y pinch-zoom` (`app.component.scss`), so the browser scrolls the page up and down and zooms it as ever and leaves a finger that goes sideways to the page.
+  Without it the browser took every touch away after its first move.
+  A mouse feels nothing of it, and once a drag is ours the page does not scroll under it.
+  **While the page is zoomed in, the app's own element says nothing of touches** (`touch-action: auto`, by the class `zoomed-in`).
+  A browser does not move a zoomed page sideways under an element that says `pan-y`:
+  until the class was there,
+  the zoomed window stood still under every finger in the tests' browser,
+  and a finger that reached for the rest of the page slid the page away to Birdle.
+  `PageSwipe` sets the class from the visual viewport's scale, when the viewport says that it was resized, which a pinch does, and at every touch that could begin a drag.
+  What a browser is told of touches is read when a touch begins, so the class is there before the first touch after the pinch.
+  **A touch that was a drag is no press.**
+  A browser takes a touch that went no further than its own tap region for a tap, and sends the mouse events and the click of one once the finger is let go.
+  That region can be wider than the 10px:
+  the tests' browser still clicks after 14px of way and not after 16px,
+  so a finger that went 11 to 14px the page's way began a drag and then opened the card under it.
+  `PageSwipe` cancels the `mousedown`,
+  the `mouseup` and the `click` that follow a drag's finger being let go,
+  at the window,
+  before anything in the page hears them (`sameTouch()`):
+  for seven tenths of a second,
+  until the next `pointerdown`,
+  and never a click that a key or a script made or that names another pointer.
+  So nothing under the finger is pressed, counted or given the keyboard.
+  A touch that began no drag is a tap as ever: a finger that went nowhere, the other way, or more along than across.
+  Which devices have a tap region wider than 10px was not checked.
+- **While the finger moves, the page follows it and the other page stands beside it, edge to edge.**
+  The page is the app's own element, moved by `transform`.
+  The other page is drawn into a layer outside it, `div.page-beside`, the last thing in `body`: fixed over the window, as large as the window, `inert` and `aria-hidden`.
+  Only `transform` moves anything.
+  **The layer lies over everything of the page for as long as it stands.**
+  The page is a stacking context of its own for that time (`isolation: isolate` on the app's own element, taken off with the layer),
+  so nothing of the page that has a `z-index`,
+  the search row or Birdle's guess box,
+  is painted over the layer once the page's transform is gone and the page that left still stands under the layer.
+  The box around the page cuts what reaches out of it sideways for the time of the drag (`overflow-x: clip` on the app's parent):
+  a page that was moved to the right made the window wider,
+  and a phone laid the page out anew for it.
+- **Beside the list stands the puzzle itself under a copy of the band.**
+  The shell draws its template `#puzzleBeside` into the layer: the puzzle's room in the box it has on Birdle's page, with the puzzle's page made by an injector that says `DRAWN_BESIDE`.
+  The puzzle's code is asked for at the first drag that is ours, and until it has arrived the layer shows the room the page shows while it waits.
+  The band above it is a copy of the page's own band with the three marks the band has above the puzzle (`bandAbovePuzzle()` in `band-beside.ts`):
+  the shell draws the band once,
+  and no part of the app is made a second time for a drag.
+  **The copy is the tall band, whatever form the head has above the list.**
+  In a window from 1024px wide the band above the list also says the head's form (see "The band, the search row and the filters' frame"):
+  by the two lines the form goes by,
+  by `data-head` and `flies`,
+  and,
+  while the head is thin,
+  by what it keeps from a key and from a screen reader.
+  Above the puzzle the band is tall, so the function takes those out of the copy as well.
+  The copy of a band that stood thin was a band in the band's colour without its name, and from 1240px without its bird and its doors, until the finger was let go.
+  `e2e/header-hop.spec.ts` drags the list from down it on a wide touch screen and holds the band beside it.
+  **A band that comes to say which page it is in another place of its markup needs that function changed**; `band-beside.spec.ts` fails until it is.
+  That spec draws the band in its own window, which is narrower than 1024px.
+  What the band says only in a wider window is held there by stories that stand in for the window's width, and a new mark of that kind needs its story there.
+- **The page that comes does nothing before it is the page.**
+  The puzzle that is told `DRAWN_BESIDE` opens no sheet, takes no keyboard, follows no entry of the history and counts and keeps nothing (`DailyPageComponent`).
+  When the drag is carried across the router arrives at Birdle's address, the shell draws the puzzle in the page as its door does, and that puzzle does what it does when its door opens it.
+- **Beside Birdle stands the list as it was left**, where it was kept (`KeptList` in `kept-list.ts`).
+  When the list is left for the puzzle after a finger has touched the page,
+  the shell keeps the search form's own element as the app takes it off the page:
+  the list's own nodes,
+  moved and not copied,
+  with a copy of the band,
+  of the footer and of the page's style sheets.
+  Of the list's rows only those near the window are kept, and the room of the others is the list's padding.
+  A list of 216 cards that was kept whole took 568 ms to show with the processor slowed four times, and 115 ms with the rows near the window alone.
+  It is shown at the place the list was left at, for the list the puzzle's entry keeps and no other, in a window as wide as it was and in the language the page had.
+  It is a picture for the time of a drag:
+  the app draws the list anew when the router arrives,
+  and the layer is taken away when that list says that it stands (`ListPlaceService.stands`),
+  nine seconds later at the most.
+  **Where nothing was kept**,
+  Birdle follows the finger over the page's plain ground,
+  and the list is seen when it stands:
+  after a reload on Birdle,
+  on a puzzle that an address opened,
+  for a visitor who came by the door with a mouse,
+  and in a window that was turned.
+- **How it ends.**
+  Let go past a third of the window's width, or sooner with a flick, the drag is carried across: both slide the rest of the way in 120 to 280 ms, and then the router goes.
+  A flick is half a pixel a millisecond or more over the last tenth of a second, after 24px of way.
+  Let go short, flicked back, or taken away by the browser, it springs back.
+  **A drag that springs back has changed nothing**: no address, no entry of the history, no cookie or storage, no count, no title, not the keyboard's place and not the page's.
+  That holds for the shortest drag too, which a browser can take for a tap as well: its click is cancelled (above).
+  The puzzle's code may have been fetched for it, with the faces the puzzle's page is set in.
+- **With `prefers-reduced-motion: reduce` there is no drag at all**: no page moves under a finger, and the doors are the way.
+- **The count is told no name by a drag.**
+  The page a drag leads to is counted as by any way in: Birdle's own line, a page view, the screen that is drawn (see "The count without cookies").
+  A door's name, `birdle-link` or `birdle-to-list`, is said by that door's press alone, as before.
+  The count's sentence in the README says that only a click, a tap or a key press on a control is counted as its use, and a drag across the page is none of them.
+  A drag that springs back tells the count nothing, and no name is the drag's own.
+- **Nothing new is kept on a visitor's device**, and no word, picture, font or library came with it.
+- **Not checked**: a real phone, any browser but the tests' Chromium, and a screen reader.
+  Nor whether a browser's own Back gesture from the window's side needs a sideways pan that `touch-action` on the app's own element now tells it not to make:
+  the strip is the app's rule,
+  and what the element says of touches holds inside the strip as well.
+- **The service stops when the app is taken down** (`ngOnDestroy`): it hears nothing more and a drag that was under way is over.
+  On the site the app is never taken down; a spec's app is, after each of its tests, so one spec's drag, or the press it is waiting to cancel, never reaches the next.
+- **For a test.**
+  A finger is the browser's own touch, sent through its debugging interface with the time it is to carry (`fingerOn()` in `e2e/swipe-birdle.spec.ts`).
+  A mouse and a locator's `click()` never begin a drag, so no other browser test meets one.
+  `touchscreen.tap()` is a touch that goes nowhere, begins no drag, and is a tap as ever.
+  A page is zoomed in by two fingers of that helper (`pinches()`), and where its window stands is read after a pass of the page (`visualViewport.offsetLeft`).
+  While a drag runs the document holds a second list or puzzle inside `.page-beside`, so a test that reads the page then asks inside `app-root`.
+
 ### Species links in the card dialog
 
 Under the card, a bird's and a hummingbird's page links to the real species: eBird, All About Birds where the guide has a page, and Wikipedia in the site's language (else English, labelled so).
@@ -11824,13 +12305,28 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
   the scientific name printed on the card picks the species that kept it** (answered on 13 December 2026):
   the Australasian Pipit links the New Zealand Pipit and the Olive-Backed Sunbird the Garden Sunbird.
   Each is one species of the split and not the whole of the card's bird, which the entry's reason says.
-  One bird gets **no links at all** rather than a guess, the Rufous-Naped Wren, whose card does not say which species of its split it is.
-  The rule of the name is not applied to it:
-  its scientific name went with the Veracruz Wren,
-  the card marks Central America,
-  and which species of the split the card means waits until the two others have been looked at;
-  its entry is as it was.
-  Wikipedia has mostly followed the splits, which is why it gets no Wikipedia link either.
+  **Every bird has links.**
+  The Rufous-Naped Wren was the one card without them until 17 December 2026:
+  eBird counts its bird as three species today,
+  the Veracruz Wren,
+  the Russet-naped Wren,
+  which the entry's reason calls Sclater's Wren,
+  and the Rufous-backed Wren,
+  and the card does not say which of them it is.
+  Its links go to the Rufous-backed Wren (chosen on 17 December 2026).
+  The rule of the name is not applied to it: its scientific name went with the Veracruz Wren, and the links do not follow it.
+  The card's mark, Central America, picks none of the three, because on this game's cards that mark stands on most birds of Mexico too.
+  Of the three species' English Wikipedia articles only the Rufous-backed Wren's names lands beyond Mexico, and that is what picks it.
+  The entry's reason says it in those terms: what the articles name, and of the mark no more than that.
+  It is one species of the three and not the whole of the card's bird, and the map of recorded sightings goes on counting all three, as far as they are filed under the card's name.
+  **A hand decision's code never comes without the Wikidata item of the same bird.**
+  Where `wikidata.json` has no item with an article for a code, the script goes on to the item of the card's own scientific name.
+  With the code alone it gave the wren's card an eBird link to the Rufous-backed Wren and the Wikipedia article "Veracruz wren".
+  So the item came into `wikidata.json` in the same commit as the code (see "Species mapping"),
+  and `test/species-links.test.mjs` holds every hand decision's two links to one bird:
+  the article's item was found by the eBird code or by eBird's scientific name and carries one of the two,
+  or the entry says `"wikipedia": "card name"`.
+  A card that came without a species would get no Wikipedia link either, for the same reason it has no eBird one, and `test/species-links.test.mjs` fails until its name is listed there with why.
   **An entry may stand for its Wikipedia link alone.**
   The Western Rockhopper Penguin's eBird code is the one its scientific name finds by itself,
   but the Wikidata item that carries that code is a subspecies' and has no English article,
@@ -11877,7 +12373,9 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   its target,
   its name for the count and what it says.
   Birdle's door says the puzzle's name and after it "Guess today's bird",
-  which is not drawn in a window narrower than 420px and is cut with an ellipsis where the door has no room for all of it;
+  which is not drawn in a window narrower than 420px,
+  nor in the small door of the head's thin form (below),
+  and is cut with an ellipsis where the door has no room for all of it;
   a screen reader is told the whole line at every width.
   The picture of a die that the link had is gone.
   Every door is as wide as the next, and 44px high or more.
@@ -11893,8 +12391,138 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   Above the puzzle the two lead from Birdle to the list, which is then the list as it was left for the puzzle, and Back brings the game back.
   Where no list was left for the puzzle it is the list of the plain address, at its top (see "View in the address").
   From a card's page or the rules question page the band is behind a dialog and cannot be pressed.
+- **In a window from 1024px wide the head of the list's page has two forms** (December 2026; `HeadForm` in [src/app/band/head-form.ts](src/app/band/head-form.ts)).
+  At the page's top it is tall: the band and, under it, the search row.
+  Scrolled, it is thin: the search row alone, which then holds twins of the band's three things (`app-thin-head`, `src/app/band/thin-head.component.ts`).
+  Until then the band scrolled away whole and the row held the search field alone.
+  The site's name stands before the search field, in the row's first column, without the line "Unofficial fan site".
+  From 1240px (`DOORS_FROM` in `src/app/band/head-widths.ts`) the logo's bird and the doors stand after the field,
+  at the end of the row's third column,
+  in a small form:
+  "Cards" and Birdle's door,
+  which is the puzzle's name alone there.
+  That column is the window's width less 1036px, and the bird with its two small doors takes 192px.
+  In a window of 1024 to 1239px the thin head holds the name and the field, and the bird and the doors stay the band's and leave with it.
+  **The search row is the same row in both forms, and nothing of the page's layout goes by the form.**
+  The twins are cells of the row's grid,
+  no taller than the field's pill,
+  laid out in both forms and shown only while the head is thin:
+  the row,
+  the field,
+  the filters and the list lie where they lie without them.
+  **Two lines of the band say which form it is.**
+  The head goes thin when the page is scrolled past a line 16px under the band's top,
+  and tall again only when it is back above a line 8px under it;
+  between the two nothing changes,
+  so the form cannot flicker.
+  An `IntersectionObserver` tells of both lines, as `docked` is told: nothing listens to the page's scroll, and nothing is measured while it scrolls.
+  The form a page opens in, and the form that a window's width brings or takes away, is taken plainly, with nothing moving.
+  **One set is shown at a time.**
+  From the moment the head goes thin the band's name is not said to a screen reader and takes no key (`inert`, and `aria-hidden` with it), and once the head is thin it is not shown.
+  So it is with the band's bird and doors where the thin head has them, and with the thin head's own while the head is tall.
+  At every moment the page has one link with the site's name and one navigation "Parts of the site".
+  `aria-hidden` says nothing more to a screen reader than `inert` does.
+  It is there for a reader that goes by roles and does not know `inert`, as the browser tests' own is: while the form changes both sets are drawn, and such a reader finds one.
+  A link that has the keyboard when the form changes hands it to its twin in the other form, and the page does not scroll for it; the search field is one element in both forms and keeps its caret.
+  The link lets go of the keyboard before it is kept from a screen reader, and its twin takes it in the same call.
+  **A browser test finds a link of the head by its role and name, or has the page at its top.**
+  A locator that names the band (`app-site-band …`, and `cardsDoor` and `birdleDoor` of `e2e/daily.ts`) is the band's own link.
+  Down the list that link is not shown and takes no press, in a window from 1024px for the name and from 1240px for the doors, so a press on it waits in vain there.
+  A link that is found by its role and name is the one of the form that stands.
+  And `app-daily-link` is two elements of the list's page from 1240px: a locator that means Birdle's door names the band or the search row.
+  **A browser test that brings the list to another depth in a window from 1024px and then holds pixels of the search row or of the band waits for the head at rest first** (`headAtRest()` of `e2e/fixtures.ts`).
+  At rest the band says the form that the place of its two lines asks for, no animation of the band or of the search row is on its way, and the page has drawn that.
+  While the name, the bird and the doors are on their way a browser draws parts of the search row in layers of their own, and a picture of the row differs from one of the row at rest.
+  Measured on 17 Dec 2026 at 1280x800,
+  on pictures of the field's pill with no caret in the field:
+  2 pixels at the edge of the row's button "Filters",
+  by 5 of 255,
+  while the name slides,
+  70 pixels of the pill's two curves from there until the bird has landed,
+  and none once it has landed.
+  `e2e/search-field-outline.spec.ts` asks that no pixel differs at all deeper inside the pill, and took its first picture down the list with the head on its way.
+  As it was it is green on the machine of the measure,
+  in 220 runs,
+  plain,
+  on late pages and on two and four cores:
+  the runner's own step that ends a page's animations before a picture left the first picture as the bar at rest there.
+  With that step left out of its pictures,
+  its first picture taken with the head on its way and its second with the head at rest,
+  it is red there at that statement alone,
+  with 2 such pixels,
+  in 40 runs of 40.
+  A test that asks only for enough pixels that differ by 3 to 1, as `e2e/filters-keyboard.spec.ts` asks of a ring, needs no such wait.
+  **The head on its way is not what that test was red for in the workflow**:
+  it was red there twice on 17 Dec 2026,
+  with 313 such pixels,
+  the second time with the wait in place,
+  and those were the letters of the bar's button (the next point).
+  **The thin head's two parts are painted before the search field's bar** (`order: -1` on both, in `thin-head.component.scss`), though the bar stands between them in the page and on the screen.
+  A machine draws the edge of a letter in one of two ways: in greys, with one coverage for a pixel, or with a coverage of its own for each of the pixel's three colours.
+  A browser draws letters the second way only on a machine that is set so, and there only in a layer that has a ground of its own under its letters.
+  And it draws the caret of a text field in a layer of its own, and what is painted after the caret, where it cannot be drawn under it, in a layer above the caret's.
+  Painted after the bar, the doors were in that upper layer with the bar's button "Filters" whenever the caret was in the field, on the row's ground, which that layer does not have.
+  So on a machine of the second kind the letters of the button and of the doors were drawn in greys with the caret in the field and in colours without it.
+  Measured on 17 Dec 2026 at 1280x800,
+  down the list,
+  with the tests' browser told to draw letters in colours:
+  313 pixels of "Filters",
+  285 of the door "Cards" and 311 of Birdle's door differed each time the caret came or went,
+  and none of the site's name or of the field's words.
+  The workflow's machine draws letters in colours,
+  so `e2e/search-field-outline.spec.ts`,
+  whose two pictures are with the caret in the field and without,
+  was red there with exactly those 313 pixels,
+  and green in every run on a machine that draws letters in greys.
+  With the thin head painted first, the browser's layers with the caret in the field are those of a row without a thin head, by its own account: the row's, the caret's, and one as large as the bar.
+  `order` changes nothing else: each part's place is its column of the row's grid, and Tab and a screen reader go by the page's order.
+  Nothing of the two parts lies over the bar on its way either: the nearest the bird comes to it is a third of a pixel.
+  By what the page computes nothing differs between the bar beside a thin head and the bar without one:
+  no style and no box,
+  to a hundredth of a pixel,
+  of the bar,
+  of what it holds or of anything above it.
+  **Whatever is added to the search row is painted before the bar, or has a ground of its own under its letters.**
+  Two stories of `e2e/header-hop.spec.ts` hold the row's paint order and the browser's layers, and `e2e/head-letters.spec.ts` holds the letters.
+  **A machine that draws letters in greys cannot see such a fault**:
+  on Linux,
+  `FONTCONFIG_FILE=$PWD/e2e/letters-in-colours.conf npx playwright test e2e/<file>.spec.ts` runs a browser test as the workflow's machine draws it.
+  **What moves at a change moves by `transform` and `opacity` alone**, by the stylesheets of the two components.
+  The name slides down into the row.
+  The bird hops: along the top of the search field, where it perched, and down into the row beside the field, where it is squashed for a moment as it lands; the doors come once it has landed.
+  On the way home it turns to face its way, and the band's doors wait for it.
+  **Doors that show the keyboard do not wait for the bird** (`:has(:focus-visible)` in the two stylesheets):
+  the keyboard goes with a link to its twin at the change,
+  so the doors that take it are drawn from that moment,
+  with its ring,
+  and on the way home the bird comes in front of the band's doors.
+  A browser without `:has()` drops the two rules, and the doors wait there as they do without the keyboard (not tried in such a browser).
+  Its way is sideways first and down after, because its picture is the logo's, on the logo's own ground: that way lies over the band's colour and never over the field.
+  The bird is the band's own picture, the same file by its one address (`BAND_LOGO`) and the same rectangle of it, and it takes no press.
+  Where the name and the bird start is measured once, at the change, in the observer's own call.
+  **A thing that the band has above the window starts from just above the window's top edge.**
+  A page can be brought far down in one step: by a script, as the page's own load for a new version puts it back at its place, by a find in the page and by the scroll bar.
+  The band is then that far above the window at the change.
+  From where the band is, the name would slide the whole distance and swing past its place by a twentieth of it, out of the search row and across the filters and the cards.
+  A quick scroll does the same in small: where the band has left the window before the head turns, the name and the bird come in from the window's top edge.
+  The bird is on its way for 0.46s (`--ws-hop`), and the whole change takes 0.66s going thin and 0.62s going tall.
+  A change that is turned back in the middle goes back from where it is.
+  While something still moves the head's phase is `thinning` or `growing`,
+  and it is `thin` or `tall` once the page's own list of animations for the head is empty (`data-head` on the band's header and on the twins).
+  **With `prefers-reduced-motion` nothing moves**: the stylesheets have no transition and no animation of the head then, and the form changes in one step.
+  **With a third door the thin head holds the name alone.**
+  The shell hands the thin head its doors only while the site has no rules question page: that page's door opens the page, and a second such door on the page would open it twice.
+  The bird and the doors then stay the band's at every width.
+  **While the head is thin the page still says that the site is an unofficial fan site** in the name of the thin head's link for a screen reader and in the foot of every page;
+  the band's own line stands again at the page's top.
+  Birdle's page has no search row and so no thin head: its band is tall at every depth.
+  So is the copy of the band that stands above the puzzle beside the list while a finger drags the list away on a touch screen,
+  whatever form the head has above the list (see "A finger's drag between the list and Birdle").
+  The count is told nothing for a change of form, and a press on a twin says what a press on the band's own says.
+  Nothing is kept of the form.
 - **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.
   It holds the field, in a pill, inside an element with `role="search"`.
+  In a window from 1024px it also holds the head's thin form, in its two side columns, which the page's shell hands it (the point above).
   The field is the control it was: a text field bound to `query.main`, so the search, the address (`find`) and the count's `search-typed` are what they were.
   Its name is "Search birds and bonus cards", which is also its placeholder, and it is described by the hint under the row, "Name, scientific name or power text."
   (`aria-describedby`).
@@ -12076,6 +12704,7 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   the filters' controls while they are open,
   what stands above the list,
   and the list.
+  While the head is thin, the first stops are the search row's, from left to right: the thin head's name, the search field, the row's button "Filters" where it is drawn, and the thin head's doors.
 - **What is counted.**
   The old names stay with their controls: `search-typed`, `filter-reset` for either Reset, `birdle-link` and `rules-link` for the doors.
   `filters-opened` is sent for a visitor's press that opens the filters,
@@ -12086,7 +12715,8 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   A press that hides them is `filters-hidden`,
   "Show {n} cards" is `filters-show-cards`,
   the button that clears the search field `search-cleared`,
-  the band's link `home-link` and the door "Cards" `cards-link`.
+  the band's link `home-link` and the door "Cards" `cards-link`,
+  and so are their twins in the head's thin form.
   Pressed above the puzzle, "Cards" says `birdle-to-list`, the name the puzzle's own link to the list had.
   The door is one element on both pages and hands no name over in its template: the band's code says which (`toCards()`; see "The count without cookies").
 - **Every colour, face, type size and corner of the band, the two rows and the frame is a token of the new look** (`src/_tokens.scss`); the widths and the steps of the window are their own.
@@ -13021,6 +13651,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
   A name that could not be sent, because the page was never in sight or sixteen requests were waiting, is not kept, and the control's next use is counted.
   **Only a visitor's own click, tap or key press on a control is a use.**
+  A finger's drag between the list and Birdle is none: it says no name, a door's neither, and the page it leads to is counted as by any way in (see "A finger's drag between the list and Birdle").
   What the page does by itself is none:
   a search,
   filters or a language that an address or a cookie brings,
@@ -13811,10 +14442,10 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
 | `art-wanted-sign` | The sign "Draw this bird?" under the card, which opens the place that says what is asked | A bird's page, where no free painted plate was found for the bird and the display is the historical plates | `src/app/art-wanted/art-wanted.component.html` |
 | `art-wanted-form` | The link "Continue on GitHub", which leads to the form a picture is sent with | The place that the sign opens over a bird's page | `src/app/art-wanted/draw-ask.component.html` |
-| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, above the list and above Birdle, in a window from 1024px wide | `src/app/band/band.component.html` |
-| `cards-link` | The door "Cards" pressed on the list, where it is the door of the page a visitor is on | The band at the page's head, above the list | `src/app/band/band.component.ts` |
+| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, above the list and above Birdle, and the head's thin form above the list, in a window from 1024px wide | `src/app/band/band.component.html`, `src/app/band/thin-head.component.html` |
+| `cards-link` | The door "Cards" pressed on the list, where it is the door of the page a visitor is on | The band at the page's head, above the list, and the head's thin form there | `src/app/band/band.component.ts`, `src/app/band/thin-head.component.ts` |
 | `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
-| `birdle-link` | The door to Birdle, wherever it is pressed | The band at the page's head, above the list and above Birdle | `src/app/daily/daily-link.component.html` |
+| `birdle-link` | The door to Birdle, wherever it is pressed | The band at the page's head, above the list and above Birdle, and the head's thin form above the list | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
 | `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-page.component.ts`, `src/app/daily/daily-reveal.component.html` |
@@ -14295,6 +14926,7 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   the installed app's icon in which the drawing has the size it was drawn in,
   of which the band shows the rectangle that holds the bird (see "The band, the search row and the filters' frame").
   So the band's bird is the script's, like every file of the logo, and follows the drawing with that icon.
+  The head's thin form draws the band's bird a second time, the same rectangle of the same file by the same address, and moves it by `transform` alone.
   **An icon that is renamed is renamed for the band as well** (`BAND_LOGO` in `src/app/band/band.component.ts`), and the build test fails until the service worker's list names the file the band draws.
   The head of every page names the first two, because every page of the build is a copy of the shell.
   The third is named by the head of the home page and of the two pages that have no picture of their own,
@@ -14968,7 +15600,15 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 
 The site's new look is built part by part, and its parts take what they share from one list, [src/_tokens.scss](src/_tokens.scss).
 The list is one `:root` rule of custom properties.
-They are the colours of the band, of the page and of the cards' print, two lists of faces, the sizes of text, the steps of space, the corners, the shadows and two measures.
+They are the colours of the band,
+of the page and of the cards' print,
+two lists of faces,
+the sizes of text,
+the steps of space,
+the corners,
+the shadows,
+two measures and one length of time,
+how long the logo's bird is on its way between the band and the search row.
 `src/styles.scss` loads it second, directly under the fonts (`@use 'tokens';`), so the fonts' rules still open the built stylesheet and the list follows them, each token once.
 The build also writes the list's rule into the styles it puts into each page's own file.
 With the 54 tokens the list began with, the stylesheet was 1,320 bytes larger for it and every page of the build 1,266 bytes (about 0.5 kB gzipped).
@@ -20805,6 +21445,12 @@ because the script carries no User-Agent of its own and Wikimedia asks scripts t
 from the Internet Archive's CDX index,
 because the guide itself sits behind a bot challenge).
 `ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why.
+One item of `wikidata.json` did not come by the query:
+the Rufous-backed Wren's `Q12255626` was laid in on 17 December 2026 from the item's own data file (`Special:EntityData/Q12255626.json`, revision 2534032133),
+in the form the query gives,
+because the query of 3 December 2026 had not asked for it,
+and a refresh asks for it by itself,
+since the card has the code.
 Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy, with `--old-taxonomy` to list every card whose species concept changed.
 `EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
 

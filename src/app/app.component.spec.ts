@@ -1,6 +1,6 @@
-import { Location } from '@angular/common'
+import { Location, NgComponentOutlet } from '@angular/common'
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { Component, NO_ERRORS_SCHEMA, signal } from '@angular/core'
+import { ApplicationRef, Component, NO_ERRORS_SCHEMA, inject, signal } from '@angular/core'
 import { FormsModule, ReactiveFormsModule } from '@angular/forms'
 import { MatAutocompleteModule } from '@angular/material/autocomplete'
 import { MatButtonModule } from '@angular/material/button'
@@ -22,7 +22,9 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
+import { ListPlaceService } from './list-place'
 import { NewVersion } from './new-version/new-version.service'
+import { DRAWN_BESIDE, PageSwipe, SwipeStage } from './page-swipe/page-swipe.service'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { FILTERS_BESIDE } from './search/filters-beside'
 import { SearchComponent } from './search/search.component'
@@ -104,8 +106,13 @@ describe('AppComponent', () => {
 
       expect(compiled.querySelector('app-consent')).toBeNull()
       expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
-      // The form holds what the shell hands it, which is the list and nothing else.
-      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase())).toEqual(['app-display'])
+      // The form holds what the shell hands it: the two parts of the head's thin form, for its
+      // search row, and the list. Nothing else.
+      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase()))
+        .toEqual(['app-thin-head', 'app-thin-head', 'app-display'])
+      const parts = Array.from(compiled.querySelectorAll('app-search > app-thin-head'))
+      expect(parts.map(part => [part.getAttribute('part'), part.hasAttribute('rowStart'), part.hasAttribute('rowEnd')]))
+        .toEqual([['name', true, false], ['doors', false, true]])
     })
 
     it('can be asked for from the footer: its one button is the way to the plate credits', () => {
@@ -227,7 +234,11 @@ describe('AppComponent', () => {
       expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
       // The way to the puzzle is a door of the band, which is told that the page is not the puzzle's.
       expect(fixture.nativeElement.querySelector('app-site-band > app-daily-link')).toBeTruthy()
-      expect(fixture.nativeElement.querySelectorAll('app-daily-link').length).toBe(1)
+      // And its small twin, which the shell hands to the head's thin form in the search row: one door in each form of the head.
+      expect(fixture.nativeElement.querySelectorAll('app-site-band app-daily-link').length).toBe(1)
+      expect(fixture.nativeElement.querySelectorAll('app-search app-thin-head[part="doors"] > app-daily-link').length).toBe(1)
+      expect(fixture.nativeElement.querySelector('app-search app-daily-link').small).toBe(true)
+      expect(fixture.nativeElement.querySelectorAll('app-daily-link').length).toBe(2)
       expect(fixture.nativeElement.querySelector('app-site-band').puzzle).toBe(false)
       expect(fixture.nativeElement.querySelector('app-daily-link').current).toBe(false)
       expect(fixture.nativeElement.querySelector('.daily-wait, .puzzle-room')).toBeNull()
@@ -290,6 +301,219 @@ describe('AppComponent', () => {
       expect(isDailyUrl('/daily')).toBe(false)
       expect(isDailyUrl('/card/5')).toBe(false)
       expect(isDailyUrl('/')).toBe(false)
+    })
+  })
+})
+
+// On a touch screen a finger that drags the list's page sideways leads to Birdle, and back
+// (PageSwipe, since December 2026). The shell hands the drag its own element as the page that
+// follows the finger, says which page that is, and draws the other page beside it: the puzzle under
+// a copy of the band, told that it is not the page yet, and the list as it was left for the puzzle,
+// where a finger has touched the page. The drag itself is stood in for here: what it is handed.
+describe('AppComponent and a finger\'s drag between the list and Birdle', () => {
+  const PLACE = { y: 0, cards: 36, filters: false }
+  let fixture: ComponentFixture<AppComponent>
+  let component: AppComponent
+  let router: Router
+  let bar: FakeAddressBar
+  let stage: SwipeStage
+  let touched: boolean
+  let layer: HTMLElement
+
+  /** The puzzle's page, stood in for: it says whether it was told that it is drawn beside the list. */
+  @Component({ template: 'the puzzle, {{ beside ? "beside the list" : "as the page" }}' })
+  class PuzzleStandInComponent {
+    readonly beside = inject(DRAWN_BESIDE, { optional: true }) ?? false
+  }
+
+  beforeEach(() => {
+    bar = new FakeAddressBar()
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule, NgComponentOutlet],
+      declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
+      providers: [
+        { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
+        leftBehind(),
+        provideMockStore({ initialState: { app: { translatedContent: {} } } }),
+        TranslatePipe,
+        { provide: ADDRESS_BAR, useValue: bar },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    const swipe = TestBed.inject(PageSwipe)
+    touched = true
+    spyOnProperty(swipe, 'touched').and.callFake(() => touched)
+    const follow = spyOn(swipe, 'follow')
+    router = TestBed.inject(Router)
+    router.resetConfig([{ path: 'birdle', component: AppComponent }, { path: 'card/:id', component: AppComponent }])
+    fixture = TestBed.createComponent(AppComponent)
+    component = fixture.componentInstance
+    spyOn(component, 'loadDaily')
+    fixture.detectChanges()
+    expect(follow).toHaveBeenCalledTimes(1)
+    stage = follow.calls.mostRecent().args[0]
+    layer = document.createElement('div')
+    document.body.append(layer)
+  })
+
+  afterEach(() => {
+    layer.remove()
+    TestBed.inject(Title).setTitle(HOME_TITLE)
+  })
+
+  /** The router arrives at `url`, and the page is drawn. */
+  const at = async (url: string) => {
+    await router.navigateByUrl(url)
+    fixture.detectChanges()
+    TestBed.inject(ApplicationRef).tick()
+  }
+
+  it('hands the drag its own element as the page that follows a finger, once', () => {
+    expect(stage.root).toBe(fixture.nativeElement)
+  })
+
+  it('says which page a finger can drag away: the list\'s at the list\'s address, Birdle\'s at its own, none at a card\'s', async () => {
+    await at('/')
+    expect(stage.page()).toBe('list')
+
+    await at('/birdle')
+    expect(stage.page()).toBe('puzzle')
+
+    await at('/card/182')
+    expect(stage.page()).withContext('a card\'s page lies over the list').toBeNull()
+  })
+
+  describe('beside the list', () => {
+    beforeEach(() => at('/'))
+
+    it('draws the puzzle\'s room under a copy of the band as it stands above the puzzle, in the box the puzzle has on its own page', () => {
+      stage.beside('puzzle', layer)
+
+      const screen = layer.querySelector(':scope > .first-screen.of-puzzle')
+      expect(layer.children.length).toBe(1)
+      expect(Array.from(screen.children, part => part.className || part.tagName.toLowerCase())).toEqual(['app-site-band', 'puzzle-room'])
+      const own: HTMLElement = fixture.nativeElement
+      expect(own.querySelectorAll('app-site-band').length).withContext('the page keeps its one band').toBe(1)
+      expect(screen.querySelector('app-site-band')).not.toBe(own.querySelector('app-site-band'))
+      expect(own.querySelector('app-search')).withContext('the list stays the page').toBeTruthy()
+      expect(component.onDaily()).toBe(false)
+    })
+
+    it('asks for the puzzle\'s code then, and shows the room the page shows while it waits until the code is here', () => {
+      stage.beside('puzzle', layer)
+
+      expect(component.loadDaily).toHaveBeenCalledTimes(1)
+      expect(layer.querySelector('.puzzle-room > .daily-wait')).toBeTruthy()
+      expect(layer.querySelector('.daily-wait').textContent).withContext('it says nothing: no status and no button').toBe('')
+
+      component.dailyPage.set(PuzzleStandInComponent)
+      fixture.detectChanges()
+      TestBed.inject(ApplicationRef).tick()
+      expect(layer.querySelector('.daily-wait')).toBeNull()
+      expect(layer.querySelector('.puzzle-room').textContent).toBe('the puzzle, beside the list')
+    })
+
+    it('tells the puzzle that it is drawn beside the list, and not the puzzle that is the page', async () => {
+      component.dailyPage.set(PuzzleStandInComponent)
+      stage.beside('puzzle', layer)
+      expect(layer.querySelector('.puzzle-room').textContent).toBe('the puzzle, beside the list')
+      stage.gone()
+
+      await at('/birdle')
+      expect(fixture.nativeElement.querySelector('.puzzle-room').textContent).toBe('the puzzle, as the page')
+    })
+
+    it('changes nothing of the page for it: no title, and no address', () => {
+      const title = TestBed.inject(Title).getTitle()
+      stage.beside('puzzle', layer)
+
+      expect(TestBed.inject(Title).getTitle()).toBe(title)
+      expect(router.url).toBe('/')
+      expect(bar.writes).toEqual([])
+    })
+
+    it('takes it out again whole when the drag is over', () => {
+      component.dailyPage.set(PuzzleStandInComponent)
+      stage.beside('puzzle', layer)
+
+      stage.gone()
+
+      expect(layer.childNodes.length).toBe(0)
+      expect(document.querySelectorAll('.puzzle-room').length).toBe(0)
+      expect(document.querySelectorAll('app-site-band').length).toBe(1)
+    })
+  })
+
+  describe('beside Birdle', () => {
+    /** The list is on the page and says where it stands, and is left for the puzzle by a door, whose entry is given what was left. */
+    const leftForThePuzzle = async () => {
+      await at('/')
+      const list: HTMLElement = fixture.nativeElement.querySelector('app-search')
+      const gone = TestBed.inject(ListPlaceService).says(() => PLACE)
+      await router.navigateByUrl('/birdle')
+      gone()
+      bar.keep({ search: '?habitat=wetland', place: PLACE })
+      fixture.detectChanges()
+      TestBed.inject(ApplicationRef).tick()
+      return list
+    }
+
+    it('shows the list as it was left for the puzzle: the form\'s own element, between a copy of the band and of the footer', async () => {
+      const list = await leftForThePuzzle()
+      expect(list.isConnected).withContext('the app has taken the list off the page').toBe(false)
+
+      stage.beside('list', layer)
+
+      expect(layer.querySelector('app-search')).toBe(list)
+      expect(layer.querySelector('app-site-band')).toBeTruthy()
+      expect(layer.querySelector('footer')).toBeTruthy()
+      const own: HTMLElement = fixture.nativeElement
+      expect(own.querySelectorAll('app-site-band').length).withContext('the page keeps its one band').toBe(1)
+      expect(own.querySelectorAll(':scope > footer').length).toBe(1)
+      expect(component.onDaily()).withContext('Birdle stays the page').toBe(true)
+    })
+
+    it('takes it out again when the drag is over, and shows it again at the next drag from the same entry', async () => {
+      const list = await leftForThePuzzle()
+      stage.beside('list', layer)
+
+      stage.gone()
+      expect(layer.childNodes.length).toBe(0)
+
+      stage.beside('list', layer)
+      expect(layer.querySelector('app-search')).toBe(list)
+    })
+
+    it('shows nothing where the entry of the puzzle keeps another list than the one that was on the page, or none', async () => {
+      await leftForThePuzzle()
+      bar.keep({ search: '?habitat=forest', place: PLACE })
+      stage.beside('list', layer)
+      expect(layer.childNodes.length).withContext('another search').toBe(0)
+
+      bar.kept[bar.index] = null
+      stage.beside('list', layer)
+      expect(layer.childNodes.length).withContext('an entry that keeps nothing').toBe(0)
+    })
+
+    it('keeps nothing where no finger has touched the page: a visitor with a mouse is left as before', async () => {
+      touched = false
+      await leftForThePuzzle()
+
+      stage.beside('list', layer)
+
+      expect(layer.childNodes.length).toBe(0)
+    })
+
+    it('keeps nothing of a puzzle that an address opened, and nothing once the list is the page again', async () => {
+      await at('/birdle')
+      stage.beside('list', layer)
+      expect(layer.childNodes.length).withContext('no list was left for it').toBe(0)
+
+      await leftForThePuzzle()
+      await at('/')
+      await router.navigateByUrl('/card/182')
+      stage.beside('list', layer)
+      expect(layer.childNodes.length).withContext('the list is the page').toBe(0)
     })
   })
 })

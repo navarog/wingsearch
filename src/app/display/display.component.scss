@@ -117,6 +117,14 @@ $above-first-row: var(--above-first-row, 20px);
     background-color: var(--ws-surface);
     color: var(--ws-ink);
     overflow: hidden;
+    // Not the element the browser holds the page by, as a card's tile is none (below). A ruling is as
+    // tall as its text, and its text is set anew when its face arrives. A list that was drawn again
+    // after a reload stood at its place while the rulings above the window were still shorter; the
+    // browser then held the page by the ruling in the window while those grew, and the page ended
+    // that much further down than it was left: 32px on a phone and 42px in a wide window, after a
+    // reload on the daily puzzle. Held by the list's own box, whose top does not move, the page
+    // stays where it was brought, and the ruling comes to stand where it stood.
+    overflow-anchor: none;
 }
 
 // Spans the grid like a ruling, so it lines up with the cards under it. A panel of the page, like a

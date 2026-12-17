@@ -15,6 +15,7 @@ import { ShareWay } from '../count-families'
 import { CountService } from '../count.service'
 import { AppState, BirdCard, englishOnly } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
+import { DRAWN_BESIDE } from '../page-swipe/page-swipe.service'
 import { TranslatePipe } from '../translate.pipe'
 import { NOWHERE_AFTER, ownWish } from '../way-back.service'
 import { CountDirective } from '../count.directive'
@@ -93,6 +94,11 @@ interface OpenCard {
  * card's bar, Escape and a click beside the sheet are that same step Back (`leaveCard`) and close
  * nothing themselves, so they cannot end anywhere but where Back ends: at the puzzle as it was.
  * Nothing is sent for it, and nothing of it is in the address for another script to read.
+ *
+ * **Drawn beside the list** while a finger drags the list's page away (PageSwipe, `DRAWN_BESIDE`),
+ * the page is not the page yet, and does nothing of what it does when its door opens it: it follows
+ * no entry of the history, opens no sheet and no card, and puts the keyboard nowhere. It shows the
+ * game as the browser keeps it. Carried across, the drag is the door, and the page is made anew.
  */
 @Component({
   selector: 'app-daily-page',
@@ -109,6 +115,8 @@ export class DailyPageComponent {
   private readonly injector = inject(Injector)
   private readonly location = inject(Location)
   private readonly dialog = inject(MatDialog)
+  /** Whether the page is drawn beside the list's page while a finger drags that page away: it is not the page yet. */
+  private readonly beside = inject(DRAWN_BESIDE, { optional: true }) ?? false
   private readonly lookup = inject(TranslatePipe)
   readonly w = useWords()
   readonly words = WORDS
@@ -269,12 +277,13 @@ export class DailyPageComponent {
     window.addEventListener('storage', onStored)
     // Back and Forward: the entry the browser is on now says whether a card is open over the puzzle.
     // Through Angular's Location, which hears of both before the site ends the event (browser-history.ts).
-    const moves = this.location.subscribe(() => this.followEntry())
+    // A page that is drawn beside the list follows no entry: the entry is the list's.
+    const moves = this.beside ? null : this.location.subscribe(() => this.followEntry())
     inject(DestroyRef).onDestroy(() => {
       window.clearInterval(timer)
       this.document.removeEventListener('visibilitychange', onShown)
       window.removeEventListener('storage', onStored)
-      moves.unsubscribe()
+      moves?.unsubscribe()
       this.leave()
     })
 
@@ -289,6 +298,9 @@ export class DailyPageComponent {
       })
     })
 
+    // Beside the list the page opens nothing and takes no keyboard: it does that when it is the page.
+    if (this.beside)
+      return
     // A visitor is shown how to play until they have closed that sheet once in this browser.
     const newcomer = isNewcomer(this.progress())
     afterNextRender(() => {

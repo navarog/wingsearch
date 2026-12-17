@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, tiles, searchBox, closeFilters, filtersOpen } from './fixtures'
+import { test, expect, tiles, searchBox, closeFilters, filtersOpen, headAtRest } from './fixtures'
 import { contrast } from './contrast'
 
 // The search field has one outline: its bar's. The field is a text field inside a bar, a pill with
@@ -240,6 +240,10 @@ test('the bar\'s button to the filters keeps a ring of its own, and with the car
     await expect(toFilters, 'the bar\'s button to the filters, down the list').toBeVisible()
     const down = await page.evaluate(() => scrollY)
     expect(down, 'the page stands down the list').toBeGreaterThan(300)
+    // In a window from 1024px that scroll changes the head's form, and the bar is drawn a little
+    // otherwise while the head's parts are on their way beside it: the two pictures are of the bar
+    // with the head at rest, so that what they differ in is the caret's alone.
+    await headAtRest(page)
 
     await searchBox(page).evaluate((field: HTMLElement) => field.focus({ preventScroll: true }))
     await expect(searchBox(page)).toBeFocused()

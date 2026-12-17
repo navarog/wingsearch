@@ -19,22 +19,30 @@ import { test, expect, expectPath, filtersButton, filtersOpen, firstPage, openFi
 // the tab, and is nothing new on the visitor's device. The list's address says the view again once
 // the list is shown. Back and Forward show every entry's own view, as before; an address shows what
 // it asks for; and a puzzle that no list was left for leads to the plain list at its top.
+// (An entry that Back or Forward reaches from the puzzle, and that shows the view the puzzle's entry
+// keeps, stands at the place that entry keeps as well, and a finger's drag is a door:
+// swipe-birdle.spec.ts.)
 //
 // What "as it was left" is read by: the address's query, the search field, the tiles and steps
 // that are pressed, the chips of what is set, the line that counts the cards and the names of the
 // first cards. And "at its place": how many cards are drawn, which card stands first in the window
 // and how far from the window's top, and whether the filters are shown. Both are read in the page
-// at the press that leaves the list, before anything hears the press: a pointer's press on a door
-// brings the page to the door first, which is in the band at the page's top, so that is where a
-// visitor leaves the list from. One story leaves it from far down, by a click that a script hands
-// the door and that moves nothing: no control of the site does that today, and the place far down
-// is held for whatever leaves the list from there.
+// at the press that leaves the list, before anything hears the press: a door of the band is at the
+// page's top, so that is where a visitor leaves the list from by it. In a window from 1024px wide
+// the head is thin down the list and the band's doors are not shown there, so a story that leaves
+// by the band's door has the page at its top for the press; from 1240px the thin head has Birdle's
+// door in the search row, which leaves the list from where it stands, and the first story of the
+// place presses that one. One story leaves the list from far down, by a click that a script hands
+// the band's door and that moves nothing: the place far down is held for whatever leaves the list
+// from there.
 
 test.use(ZONE)
 
 /** From this width of window the band holds the site's name, a link to the list. */
 const NAME_FROM = 1024
 const home = (page: Page) => page.locator('app-site-band a.home')
+/** Birdle's door as a visitor finds it on the list: the band's, or its twin in the search row while the head is thin. */
+const doorShown = (page: Page) => page.locator('app-site-band, app-thin-head').locator('nav.doors > app-daily-link > a:visible')
 
 interface Read {
   query: string, field: string | null, pressed: string[], chips: string[], count: string, cards: string[],
@@ -170,6 +178,15 @@ async function onThePuzzle(page: Page) {
 async function leaveBy(page: Page, noted: { left: Read | null }, door: Locator, how: 'a pointer' | 'a script' = 'a pointer'): Promise<Read> {
   // What is read at the press is the list as it is drawn, so the list has drawn what was done to it.
   await rests(page)
+  // A door of the band is come to at the page's top. In a window from 1024px wide the head is thin
+  // down the list and the band's doors are not shown there, so the page is brought to its top and the
+  // head has come to its tall form before the press. A press used to bring the page there by itself,
+  // and does in a narrower window.
+  if (how === 'a pointer' && page.viewportSize().width >= NAME_FROM) {
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await expect(page.locator('app-site-band header.band'), 'at the page\'s top the head is tall').toHaveAttribute('data-head', 'tall')
+    await rests(page)
+  }
   noted.left = null
   await page.evaluate(() => window.addEventListener('click', () => {
     const reader = window as unknown as Reader
@@ -314,7 +331,7 @@ test('by the site\'s name, where the band holds it, the list is as it was left',
   const left = await leaveBy(page, noted, birdleDoor(page))
 
   if (page.viewportSize().width < NAME_FROM) {
-    // A window narrower than 1024px has no such link: "Cards" is the one way.
+    // A window narrower than 1024px has no such link: "Cards" is the one door.
     await expect(home(page)).toBeHidden()
     return
   }
@@ -628,10 +645,12 @@ test('the place: a list that was scrolled far and left from the band comes back 
   await page.goto('./?habitat=wetland')
   await expect(tiles(page)).toHaveCount(firstPage(page))
   await scrollDownTo(page, 3 * firstPage(page))
-  // Back up to the band, as a visitor comes to its doors, and not quite to the page's top.
+  // Back up to the band, as a visitor comes to its doors, and not quite to the page's top. Where the
+  // head has a thin form with doors it is thin there, and Birdle's door is the one in the search row.
   await page.evaluate(() => scrollTo(0, 24))
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(24)
-  const door = await birdleDoor(page).boundingBox()
+  await expect(doorShown(page), 'one door to Birdle is shown').toHaveCount(1)
+  const door = await doorShown(page).boundingBox()
   expect(door.y + door.height / 2, 'the middle of Birdle\'s door is in the window').toBeGreaterThan(0)
 
   // By "Cards", and by the site's name where the band holds it.
@@ -644,7 +663,11 @@ test('the place: a list that was scrolled far and left from the band comes back 
       const reader = window as unknown as Reader
       reader.listWasLeft(reader.readTheList())
     }, { capture: true, once: true }))
-    const box = await birdleDoor(page).boundingBox()
+    // The list that came back is brought to its place once it is drawn, and the head follows it there.
+    if (page.viewportSize().width >= NAME_FROM)
+      await expect(page.locator('app-site-band header.band'), 'the head\'s form down the list').toHaveAttribute('data-head', 'thin')
+    await expect(doorShown(page), 'one door to Birdle is shown').toHaveCount(1)
+    const box = await doorShown(page).boundingBox()
     if (isMobile) await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
     else await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
     await onThePuzzle(page)
@@ -697,12 +720,13 @@ test('the place, far down: a list that is left from far down the page, by a clic
   await rests(page)
   expect((await read(page)).y, 'and stays where the wheel left it').toBeLessThan(stood - 100)
 
-  // Back and Forward are as before: the list's first entry is drawn anew, with its first cards.
+  // The browser's Back from the puzzle shows the list's first entry where it was left for the puzzle, as a
+  // door does (since December 2026; until then that entry was drawn anew, at its top with its first cards).
   await page.goBack()
   await onThePuzzle(page)
   await page.goBack()
   await expectPath(page, '')
-  await expect(tiles(page), 'Back to the list\'s first entry: its first page, as before').toHaveCount(firstPage(page))
+  await asLeft(page, left, 'after the browser\'s Back to the list\'s first entry')
   await page.goForward()
   await onThePuzzle(page)
 
