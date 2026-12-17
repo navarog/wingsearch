@@ -4929,7 +4929,10 @@ and no bird's name;
 until the game is over the address,
 the title,
 the page's text and every request must be free of the day's bird (its picture and its card's symbols are asked for only by the solved page).
-A game is lost after eight guesses and one is given up; a reload in the middle brings back the same rows and hint, and what `localStorage` holds must not contain a word of five letters, so no name.
+A game is lost after eight guesses and one is given up;
+a reload in the middle brings back the same rows and the same two hints in their order,
+and what `localStorage` holds must not contain a word of five letters,
+so no name.
 The next day arrives while the page is open (the clock is moved past midnight): a new number, an empty board, and a second win makes a streak of two.
 Midnight is also passed at the end of the day the clocks go forward in the tests' zone,
 a day of 23 hours:
@@ -5023,7 +5026,9 @@ is hit at its middle in each state of a game (the how-to-play sheet,
 the empty board,
 the list of birds,
 three guesses,
-a hint and the give-up question,
+the first hint,
+after which the hint's button is still there for the second,
+two hints and the give-up question,
 the solved page,
 the results sheet and its question),
 and each state's controls must be exactly the ones the test names,
@@ -5166,6 +5171,55 @@ While the reveal arrives every frame is read:
 nothing that is laid out may change its place after the first frame that shows the reveal,
 and for a visitor who asked for reduced motion nothing may animate.
 A finished game that is loaded again shows the same reveal, there at once.
+
+[daily-hints.spec.ts](daily-hints.spec.ts) is Birdle's three hints.
+The sentences it expects are read from the file the page reads them from, `src/app/daily/daily-hints.json` (`sentenceOf()` and `ownSentenceIn()` of [daily.ts](daily.ts)), so no test types a sentence.
+After the third guess the first press of "Show a hint" must show the sentence about the day's bird and not its set, and until that press the sentence must not be in the page.
+The button must still be there after it:
+a second press shows the set,
+and the line about the fifth guess then stands in the button's place;
+the first letter comes with a press after the fifth guess,
+and before the third guess the page has no button.
+With all three shown,
+no word of the bird's name or of its scientific name may be in the page's markup,
+with every attribute,
+in the address,
+in the title or in what the browser keeps;
+no press may ask a server for anything;
+the list holds no picture and no control,
+and a line has no attribute of its own.
+A bird without a sentence must have the two hints every bird had: its set after the third guess, its first letter after the fifth, and no third.
+The stories that need another bird than the day's play a past day, the first that fits (`dayThat()`), and fail where no day up to the tests' own has such a bird.
+In German the hint of a bird that the file lists for German must be the card's German flavour text,
+with no mark,
+and name the bird in neither language;
+the hint of a bird that it does not list must be the English sentence with `lang="en" dir="ltr"`,
+on its line and on the line a screen reader is told;
+and in Japanese,
+which sets no spaces between its words,
+the hint is the English sentence.
+Those three read the build's own language files, as the page does.
+By the keyboard,
+Tab must go from the field to "Guess",
+the hint's button and "Give up";
+Enter on the button must show the hint,
+hand the keyboard back to the field and tell a screen reader the newest hint,
+and the list must be named "Hints".
+After each Tab that story waits until the list of birds under the field is put away: it is a box that scrolls, which a browser lets Tab stop on, and the page puts it away in its next pass.
+Under the published name the count must be told `birdle-hint` once however many hints are shown, at the visits address alone, and nothing that says which hint.
+A game won at the sixth guess with every hint shown must share `💡 3 hints`,
+and its reveal must show the card's flavour text as it is printed,
+with the bird's name in it,
+on a day whose sentence is not the printed text.
+At 1280,
+390 and 320px,
+with one hint,
+two and three,
+nothing of the row or of the list may reach out of the window,
+the page must be no wider than its window,
+and the guess box beside its list of hints must be no taller than it was with that count of guesses while a game had two hints (the numbers were measured on the build before and are typed in the spec).
+The file's longest sentence is then put into the first hint's place by the test: it must wrap inside its panel, in more than one line on a phone.
+**The guess box as a whole is taller than it was**, by the lines the sentence takes: the spec holds what stands beside the list, not the list.
 
 [daily-help-once.spec.ts](daily-help-once.spec.ts) is Birdle's sheet "How to play", which opens by itself until a visitor has closed it once in that browser and from then on only from its button.
 Until December 2026 the page asked only whether the browser kept a game, and closing the sheet wrote nothing, so a visitor who closed the sheet and guessed no bird was shown it again at every visit.

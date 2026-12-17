@@ -15313,9 +15313,6 @@
     "Version {stamp}": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": null
-    },
     "The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.": {
       "Translated": null
     },
@@ -15500,6 +15497,12 @@
       "Translated": null
     },
     "The plate letters this bird {name}. Its own book gives {earlier} as the bird's earlier name, and Wikispecies, which volunteers write, lists {listed} for this card's bird; the book spells the name's second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card's scientific name.": {
+      "Translated": null
+    },
+    "The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card's bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
       "Translated": null
     }
   },

@@ -21,6 +21,7 @@ import { DRAWN_BESIDE } from '../page-swipe/page-swipe.service'
 import { NOWHERE_AFTER } from '../way-back.service'
 import { GUESS_LIMIT } from './daily-clues'
 import { answerOf, guessable, withGiveUp, withGuess } from './daily-game'
+import Hints from './daily-hints.json'
 import { CARD_DIALOG, CARD_MARK, DailyPageComponent, FROM_REVEAL } from './daily-page.component'
 import { Progress, STORAGE_KEY, emptyProgress, parseProgress, serializeProgress } from './daily-progress'
 import { dateOf, inPool, keyOfDay, poolOf, scheduleKey } from './daily-schedule'
@@ -162,6 +163,9 @@ describe('DailyPageComponent', () => {
       fixture.detectChanges()
     }
   }
+
+  /** The hints the page shows, in their order. */
+  const lines = () => [...element.querySelectorAll('.hints li')].map(line => line.textContent)
 
   beforeEach(() => {
     localStorage.removeItem(STORAGE_KEY)
@@ -580,7 +584,7 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Not this time')
   })
 
-  it('offers a hint from the third guess and a second from the fifth, and only shows one when asked', () => {
+  it('offers the sentence about the bird and its set from the third guess and the letter from the fifth, and shows none unasked', () => {
     open()
     const bird = answer()
     guess(...wrong(2))
@@ -588,19 +592,81 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.hint-later').textContent).toBe('You can ask for a hint after 3 guesses.')
     guess(wrong(3)[2])
     expect(element.querySelector('.hints')).toBeNull()
+    // The sentence is not in the page until it is asked for.
+    expect(element.innerHTML).not.toContain(Hints.hints[bird['Scientific name']])
+    element.querySelector<HTMLElement>('.hint').click()
+    fixture.detectChanges()
+    // First the sentence, as the hints' file has it for the bird, and the button is still there for the set.
+    expect(Hints.hints[bird['Scientific name']].length).toBeGreaterThan(20)
+    expect(lines()).toEqual([Hints.hints[bird['Scientific name']]])
+    expect(element.querySelector('.hint')).not.toBeNull()
+    expect(element.querySelector('.hint-later')).toBeNull()
+    element.querySelector<HTMLElement>('.hint').click()
+    fixture.detectChanges()
+    expect(lines()[1]).toMatch(/^Today's bird is from: (Base game|European expansion|Oceania expansion|Asia|Americas expansion)$/)
+    expect(element.querySelector('.hint')).toBeNull()
+    expect(element.querySelector('.hint-later').textContent).toBe('You can ask for a hint after 5 guesses.')
+    guess(...wrong(5).slice(3))
+    element.querySelector<HTMLElement>('.hint').click()
+    fixture.detectChanges()
+    expect(lines().length).toBe(3)
+    expect(lines()[2]).toBe(`Its name begins with “${bird['Common name'][0]}”.`)
+    expect(element.querySelector('.hint')).toBeNull()
+    expect(element.querySelector('.hint-later')).toBeNull()
+    expect(page.game().hints).toBe(3)
+    // What the browser keeps of them is how many, never which or what they say.
+    expect(JSON.parse(localStorage.getItem(STORAGE_KEY)).days[TODAY].h).toBe(3)
+    expect(localStorage.getItem(STORAGE_KEY)).not.toMatch(/[a-z]{5,}/i)
+    // The button hands the count its name at each press (once for a page load is the service's to keep); a guess hands it none.
+    expect(controls).toEqual(['birdle-hint', 'birdle-hint', 'birdle-hint'])
+  })
+
+  it('offers a bird without a sentence a hint from the third guess and a second from the fifth, and no third', () => {
+    // The first day whose bird has no sentence in the hints' file.
+    const number = [1, 2, 3, 4, 5, 6, 7].find(day => !(answer(day)['Scientific name'] in Hints.hints))
+    const bird = answer(number)
+    open({ number })
+    guess(...wrong(3, number))
     element.querySelector<HTMLElement>('.hint').click()
     fixture.detectChanges()
     expect(element.querySelector('.hints').textContent).toMatch(/^Today's bird is from: (Base game|European expansion|Oceania expansion|Asia|Americas expansion)$/)
+    expect(element.querySelector('.hint')).toBeNull()
     expect(element.querySelector('.hint-later').textContent).toBe('You can ask for a hint after 5 guesses.')
-    guess(...wrong(5).slice(3))
+    guess(...wrong(5, number).slice(3))
     element.querySelector<HTMLElement>('.hint').click()
     fixture.detectChanges()
     expect(element.querySelectorAll('.hints li')[1].textContent).toBe(`Its name begins with “${bird['Common name'][0]}”.`)
     expect(element.querySelector('.hint')).toBeNull()
     expect(element.querySelector('.hint-later')).toBeNull()
     expect(page.game().hints).toBe(2)
-    // The button hands the count its name at each press (once for a page load is the service's to keep); a guess hands it none.
     expect(controls).toEqual(['birdle-hint', 'birdle-hint'])
+  })
+
+  // A game that was under way when the sentence became the first hint: the browser kept how many
+  // hints were shown, not which, so one hint shown before is the sentence now and the set is one
+  // press away, and two shown before are the sentence and the set, with the letter one press away.
+  it('shows a game that was kept with one hint or two the first of the three, and offers the next', () => {
+    const kept = (h: number, guesses: number) => {
+      let progress = emptyProgress()
+      for (const bird of wrong(guesses)) progress = withGuess(progress, TODAY, bird, answer())
+      const stored = JSON.parse(serializeProgress(progress, TODAY))
+      stored.days[TODAY].h = h
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
+    }
+    kept(1, 3)
+    open()
+    expect(lines()).toEqual([Hints.hints[answer()['Scientific name']]])
+    expect(element.querySelector('.hint')).not.toBeNull()
+    fixture.destroy()
+    kept(2, 5)
+    open()
+    expect(lines().length).toBe(2)
+    expect(lines()[1]).toMatch(/^Today's bird is from: /)
+    expect(element.querySelector('.hint')).not.toBeNull()
+    element.querySelector<HTMLElement>('.hint').click()
+    fixture.detectChanges()
+    expect(lines()[2]).toBe(`Its name begins with “${answer()['Common name'][0]}”.`)
+    expect(JSON.parse(localStorage.getItem(STORAGE_KEY)).v).toBe(1)
   })
 
   // Two birds of the pool share all seven clues. On the day of one of them the other gets a row

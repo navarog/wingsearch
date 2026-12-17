@@ -30,6 +30,36 @@ export function answerOf(number = TODAY) {
   return answers.get(number)
 }
 
+/**
+ * Birdle's hint sentences, as the repository's file has them (src/app/daily/daily-hints.json):
+ * a test reads the sentence it expects there and types none.
+ */
+let hintFile: { hints: Record<string, string>, own: Record<string, string> }
+const hints = () => hintFile ??= JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'daily', 'daily-hints.json'), 'utf8'))
+
+/** The sentence that is the first hint of puzzle No. `number`, or undefined where its bird has none. */
+export const sentenceOf = (number = TODAY): string | undefined => hints().hints[answerOf(number)['Scientific name']]
+
+/** Whether the flavour text of a language (`de`) is itself that hint: the file lists the bird for the language. */
+export const ownSentenceIn = (code: string, number = TODAY): boolean =>
+  (hints().own[answerOf(number)['Scientific name']] ?? '').split(' ').includes(code)
+
+/** The longest sentence of the file, and the bird it is of. */
+export function longestSentence(): { sentence: string, bird: string } {
+  const [key, sentence] = Object.entries<string>(hints().hints).reduce((longest, entry) => entry[1].length > longest[1].length ? entry : longest)
+  return { sentence, bird: birds.find(bird => bird['Scientific name'] === key)['Common name'] }
+}
+
+/**
+ * The first puzzle whose bird `fits`, among the days up to the one the tests play: a day that is
+ * past, so no test names the bird of a day to come. Fails where no such day has one.
+ */
+export function dayThat(fits: (number: number) => boolean, what: string): number {
+  for (let number = 1; number <= TODAY; number++)
+    if (fits(number)) return number
+  throw new Error(`No puzzle up to No. ${TODAY} has a bird ${what}.`)
+}
+
 /** Birds of the pool that are not the day's, to guess wrong with. */
 export function wrongGuesses(count: number, number = TODAY): string[] {
   const answer = answerOf(number)

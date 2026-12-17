@@ -16,12 +16,14 @@ import { CountService } from '../count.service'
 import { AppState, BirdCard, englishOnly } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
 import { DRAWN_BESIDE } from '../page-swipe/page-swipe.service'
+import { TranslatePipe } from '../translate.pipe'
 import { NOWHERE_AFTER, ownWish } from '../way-back.service'
 import { CountDirective } from '../count.directive'
 import { WordsModule } from '../words.directive'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
-import { Game, HINT_AFTER, answerOf, gameOf, guessable, withGiveUp, withGuess, withHint } from './daily-game'
+import { Game, answerOf, gameOf, guessable, hintsAfter, withGiveUp, withGuess, withHint } from './daily-game'
 import { DailyHelpComponent } from './daily-help.component'
+import { sentenceOf } from './daily-hints'
 import { DailyLegendComponent } from './daily-legend.component'
 import { birdFinder } from './daily-names'
 import { PackIndex, guessPicture } from './daily-picture'
@@ -115,6 +117,7 @@ export class DailyPageComponent {
   private readonly dialog = inject(MatDialog)
   /** Whether the page is drawn beside the list's page while a finger drags that page away: it is not the page yet. */
   private readonly beside = inject(DRAWN_BESIDE, { optional: true }) ?? false
+  private readonly lookup = inject(TranslatePipe)
   readonly w = useWords()
   readonly words = WORDS
   readonly name = DAILY_NAME
@@ -181,25 +184,28 @@ export class DailyPageComponent {
   /** What the day's bird's card is called as a button, in the reveal: the name a row's button has. */
   readonly answerOpens = computed(() => this.w(WORDS.openCard, { bird: this.game().answer['Common name'] }))
 
-  /** The hints shown so far, as sentences. */
-  readonly hints = computed(() => {
+  /**
+   * The hints shown so far, in the order they are asked for, each with whether it is English shown
+   * in another language: the sentence about the bird, where the bird has one (daily-hints.ts), then
+   * its set, then the first letter of its name. A hint that is not shown is not among them.
+   */
+  private readonly hintLines = computed(() => {
     const { hints, answer } = this.game()
     const letter = [...answer['Common name']].find(character => /\p{L}/u.test(character)) ?? ''
+    const set = WORDS.set[answer.Set] ?? String(answer.Set)
+    const sentence = sentenceOf(answer, this.lookup.language())
     return [
-      this.w(WORDS.hintSet, { set: this.w(WORDS.set[answer.Set] ?? String(answer.Set)) }),
-      this.w(WORDS.hintLetter, { letter: letter.toLocaleUpperCase() }),
+      ...(sentence ? [sentence] : []),
+      { text: this.w(WORDS.hintSet, { set: this.w(set) }), english: this.w.english(WORDS.hintSet, set) },
+      { text: this.w(WORDS.hintLetter, { letter: letter.toLocaleUpperCase() }), english: this.w.english(WORDS.hintLetter) },
     ].slice(0, hints)
   })
+  /** Those hints as sentences. */
+  readonly hints = computed(() => this.hintLines().map(line => line.text))
   /** Of each of those sentences, whether it is English shown in another language. */
-  readonly hintsEnglish = computed(() => {
-    const { hints, answer } = this.game()
-    return [
-      this.w.english(WORDS.hintSet, WORDS.set[answer.Set] ?? String(answer.Set)),
-      this.w.english(WORDS.hintLetter),
-    ].slice(0, hints)
-  })
+  readonly hintsEnglish = computed(() => this.hintLines().map(line => line.english))
   /** How many guesses the next hint needs, or 0 when there is none left to wait for. */
-  readonly hintAfter = computed(() => this.game().hints < HINT_AFTER.length ? HINT_AFTER[this.game().hints] : 0)
+  readonly hintAfter = computed(() => hintsAfter(this.game().answer)[this.game().hints] ?? 0)
 
   // The guess box.
   readonly typed = signal('')
@@ -669,7 +675,8 @@ export class DailyPageComponent {
 
   showHint() {
     const number = this.number()
-    this.update(progress => withHint(progress, number))
+    const { answer } = this.game()
+    this.update(progress => withHint(progress, number, answer))
     this.say(this.hints().at(-1) ?? '', this.hintsEnglish().at(-1) ?? false)
     this.focusGuess()
   }
