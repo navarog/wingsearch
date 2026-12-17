@@ -1,0 +1,78 @@
+{
+ "bird": "Streptopelia chinensis",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "exceedingly numerous bird in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "generally distributed throughout India",
+   "fact": "map2"
+  },
+  {
+   "area": "su-CHI",
+   "kind": "lives",
+   "words": "China (Canton)",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-CHH",
+   "kind": "lives",
+   "words": "Hainan Island",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "eastern Australia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MUS",
+   "kind": "lives",
+   "words": "Mauritius",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "southern California",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USH",
+   "kind": "breeds",
+   "words": "Hawaii",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Kandyan province",
+   "why": "a province of Ceylon; no area of the map’s set has that name, and it lies inside Sri Lanka, which is filled",
+   "fact": "nd1"
+  },
+  {
+   "words": "from the extreme south to the Himalayas",
+   "why": "two limits (“from … to …”) that say how far the bird goes in India, and the northern one is a range of mountains",
+   "fact": "nd2"
+  }
+ ]
+}

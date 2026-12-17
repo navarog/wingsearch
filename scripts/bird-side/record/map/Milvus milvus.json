@@ -1,0 +1,93 @@
+{
+ "bird": "Milvus milvus",
+ "fills": [
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "in North Africa and many other countries it still holds its own",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ITY",
+   "kind": "all-year",
+   "words": "it is very common and a constant resident in Sicily",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "Spain, France and Germany",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "Spain, France and Germany",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "Spain, France and Germany",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "lives",
+   "words": "Denmark, Poland, Sweden and the United Kingdom",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "Denmark, Poland, Sweden and the United Kingdom",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Denmark, Poland, Sweden and the United Kingdom",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "Denmark, Poland, Sweden and the United Kingdom",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in every English county the bird was equally numerous, and not less so in most parts of Scotland, Wales, and Ireland",
+   "why": "the book tells of the past here, and says in the same sentence that the bird is almost wiped out in these lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the continent of Europe",
+   "why": "the book says only that the bird was persecuted less there, and means the mainland as against Britain; no area of the map’s set is the mainland alone",
+   "fact": "nd2"
+  },
+  {
+   "words": "rather abundant in Acarnania",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "and Calabria",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "It is not found so far to the eastward as India",
+   "why": "the book says the bird is missing there",
+   "fact": "nd5"
+  }
+ ]
+}

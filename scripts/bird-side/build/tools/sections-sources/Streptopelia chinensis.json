@@ -1,0 +1,40 @@
+{
+ "bird": "Streptopelia chinensis",
+ "files": {
+  "sections/wikipedia/Spotted_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Spotted_dove",
+   "fetched": "2026-12-07T20:28:18Z",
+   "bytes": 269054,
+   "sha256": "8189ca5070fc95f956210c65d3ae0ddaa288b4f9a606c5116c03c8ec0ddab986",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q116686.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q116686.json",
+   "fetched": "2026-12-07T20:28:49Z",
+   "bytes": 160864,
+   "sha256": "b63e2b72d4e0a326e47eb6a851038d2eed234df0ed5e9eac651248557a3ce4da",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q116686.html": {
+   "url": "https://www.wikidata.org/wiki/Q116686",
+   "fetched": "2026-12-07T20:28:39Z",
+   "bytes": 555135,
+   "sha256": "9c1730577e545a6c9428fabe4f105c1f1227ba91d7920b33125a1ab29e53f64f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q10821950.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q10821950.json",
+   "fetched": "2026-12-05T05:28:10Z",
+   "bytes": 38089,
+   "sha256": "63788054a6ddb5378e145eb4c0d7a94877b4f1da16eb46d5fe06a7fa065ca11b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q10821950.html": {
+   "url": "https://www.wikidata.org/wiki/Q10821950",
+   "fetched": "2026-12-07T20:28:28Z",
+   "bytes": 200233,
+   "sha256": "5f3e800dbc295ca11c3f05b08addbef7666e1bdb16c94a8ce393ed51d5301dbf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

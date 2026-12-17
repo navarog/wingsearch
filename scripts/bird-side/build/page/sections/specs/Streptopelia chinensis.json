@@ -1,0 +1,843 @@
+{
+ "bird": "Streptopelia chinensis",
+ "slug": "spotted-dove",
+ "name": "Spotted Dove",
+ "sources": {
+  "wikipedia": "Spotted_dove",
+  "wikidata": "Q116686"
+ },
+ "why": [
+  "The article begins its description with the collar of black feathers tipped with white spots, and the bird’s English name speaks of spots: so the lead is the collar, how it is made and who does not wear it yet. The packet names no figure of the book, so the page has no picture and opens with its lead.",
+  "The 1880 book is on the birds of Ceylon and tells of the doves of Ceylon and India alone: its lines are told as the book’s, with its year and its land, and its measures stand in its own words and units. The article gives few numbers in its sentences, so the page has three figures and no ruler. The map fills India and Sri Lanka for the book, and China, Hainan and five lands where the bird has taken hold (Australia, New Zealand, Mauritius, California, Hawaii) for sentences of the article; the lines under it say what is left out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The spotted collar",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A black patch dotted with white spots wraps round the back and both sides of this dove’s neck, like half a collar.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The collar’s black feathers fork at the end, and each of the two tips has a white spot.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird is duller than an adult, and it gets the spots on its neck only when it is mature. Male and female are similar.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–32",
+        "unit": "cm",
+        "as": "28 to 32 centimetres",
+        "on": [
+         "wp:Description/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The dove’s length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "len-say",
+      "say": "An 1880 book on the birds of Ceylon gives the length in inches, and the wing and the tail after it:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "len-book",
+      "quote": "size1",
+      "from": "Length 11·2",
+      "to": "tail 5·25"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Below it is rosy buff, a colour that shades into grey on the belly and the head. The feathers of its wings are dark brown and have grey edges.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The white tips of the outer feathers of its tail come into view as it takes off.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In Asia, where it is native, it lives in many kinds of places, such as woodland, scrub, farmland and where people live. It is also found in light forest, gardens and towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Within India the spotted dove tends towards the moister regions, while the laughing dove, a close relative, shows up more often where it is drier.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1880 book on the birds of Ceylon says this “familiar little Dove” is sure to be found wherever trees stand round open places, or open places round trees.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground: grass seeds and the seeds of other plants, grains, and fruit that has fallen.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Now and then it may take insects, and there are records of it eating winged termites.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two whitish eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s9"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size9",
+         "from": "The eggs are two in number",
+         "to": "pure white"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "13",
+        "unit": "days",
+        "as": "about 13 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s12"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a flimsy cup made of twigs. Mostly it is built in low vegetation, but sometimes it sits right on the ground, or else on a building or other structure.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s9",
+       "wp:Behaviour_and_ecology/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of an 1880 book on the birds of Ceylon found nests in bushy, shady trees, about 10 or 15 feet from the ground, and on low date-palms, a favourite place.",
+      "on": [
+       "size8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Building the nest, sitting on the eggs, feeding the young: mother and father both do their part.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "After a fortnight the chicks fledge, and there may be more than one brood.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s12",
+       "wp:Behaviour_and_ecology/p1/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "On the ground, where it finds its food, it goes about in a pair or a small group. It flies fast with regular beats, and now and then flicks its wings sharply.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males court by cooing, bowing and displaying in the air. For a display flight a bird rises steeply with loud wing-claps, then comes gliding slowly down with its tail spread out.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1880 book on the birds of Ceylon tells of it in the breeding season rising in the air and then circling down to its perch on outspread wings.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour_and_ecology/p2/s1",
+      "from": "cooing softly",
+      "to": "kroo kroo kroo"
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "In India the number of “kroos” at the end varies. The birds farther east leave them out.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "An 1880 book on the birds of Ceylon calls its coo a plaintive note.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "size6",
+       "from": "exceedingly numerous bird in Ceylon",
+       "to": "exceedingly numerous bird in Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size7",
+       "from": "generally distributed throughout India",
+       "to": "generally distributed throughout India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "size6",
+       "from": "the Kandyan province",
+       "to": "the Kandyan province"
+      },
+      "why": "a province of Ceylon; no area of the map’s set has that name, and it lies inside Sri Lanka, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size7",
+       "from": "from the extreme south to the Himalayas",
+       "to": "from the extreme south to the Himalayas"
+      },
+      "why": "two limits (“from … to …”) that say how far the bird goes in India, and the northern one is a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka, the book’s Ceylon, is filled whole, though the book has the bird in the low country and, in the Kandyan province, up to 3000 feet or more. India is filled whole; the Himalayas, up which the book follows the bird, are not drawn. China is filled whole for a sentence that names Canton, and Australia whole for one that names its east and the towns of its south.",
+    "on": [
+     "size6",
+     "size7",
+     "wp:Subspecies/p1/s2",
+     "wp:Distribution_and_habitat/p3/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-CHI",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Subspecies/p1/s2",
+      "from": "China (Canton)"
+     }
+    },
+    {
+     "area": "su-CHH",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Subspecies/p1/s8",
+      "from": "Hainan Island"
+     }
+    },
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "eastern Australia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "New Zealand"
+     },
+     "sentence_before": "wp:Distribution_and_habitat/p2/s1"
+    },
+    {
+     "area": "MUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Mauritius"
+     },
+     "sentence_before": "wp:Distribution_and_habitat/p2/s1"
+    },
+    {
+     "area": "US-CA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "southern California"
+     },
+     "sentence_before": "wp:Distribution_and_habitat/p2/s1"
+    },
+    {
+     "area": "su-USH",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Behaviour_and_ecology/p1/s6",
+      "from": "Hawaii"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India and Sri Lanka are filled from a book of 1880. China, Hainan, Australia, New Zealand, Mauritius, California and Hawaii are filled for sentences of Wikipedia’s. Three of these areas reach further than the words they are filled for: the map fills China for Canton, Australia for eastern Australia, and California for southern California. The first line below names the Indian subcontinent and East and Southeast Asia: of these the map draws only India, Sri Lanka, China and Hainan.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw4",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw5",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native home is the Indian subcontinent, with East and Southeast Asia. There it is a common bird that stays all year and breeds.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Outside that range it has taken hold in many areas, among them Australia, New Zealand, Hawaii, Mauritius and southern California.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The doves of Australia go back to the 1860s, when the bird was introduced into Melbourne. They have spread out since.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Today it is common wildlife of streets, parks and gardens in many places throughout the east of Australia, and round the cities and bigger towns of the south.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book calls it an exceedingly numerous bird in Ceylon, and generally distributed in India from the far south to the Himalayas, which it climbs to 7000 feet.",
+      "on": [
+       "size6",
+       "size7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Around the world, in many places, this dove has been pushing its range outwards.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its numbers may sometimes climb and then drop quickly, all within about five years.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Australia there is not enough evidence that it competes with the native doves.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When disturbed, these doves burst up into the air. On airfields that makes them a hazard: they often collide with aircraft, and sometimes that causes damage.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book on the birds of Ceylon gives their mealtimes: they feed in the morning until about 9, and then again in the afternoon, starting at about 3 o’clock.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Spotted doves in Hawaii breed the whole year through, and so do the three other dove species brought to the islands.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another English name for it is the eastern spotted dove.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The spotted doves of India and of Sri Lanka differ significantly from the rest in plumage and in voice. So some ornithologists count the Indian form as a separate species and call it the western spotted dove.",
+      "on": [
+       "wp:Subspecies/p1/s4",
+       "wp:Subspecies/p1/s10",
+       "wp:Subspecies/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book on the birds of Ceylon heads its account “The Spotted Dove”, with the scientific name Turtur suratensis. It tells of the bird in Ceylon and in India.",
+      "on": [
+       "H:s",
+       "size6",
+       "size7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Giovanni Antonio Scopoli, a naturalist from Austria, described the bird formally in 1786 and named it Columba chinensis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata lists two habitats for the bird, forest and wetland, each from the Red List’s edition 2023.1.",
+   "on": [
+    "wd:P2974:1",
+    "wd:P2974:2"
+   ],
+   "why": "the article’s own list of places is fuller and names no wetland; two bare words of Wikidata’s beside it would explain nothing to a child. The packet marks them “may be shown”; they are not shown"
+  },
+  {
+   "say": "In the Philippines it may be pushing out another species, which the article names only by its scientific name.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "said under “may”, of a bird a child cannot place; and the map would have to leave the Philippines plain for a line of the page"
+  },
+  {
+   "say": "Now and then a wild bird has abnormal plumage; the article names leucism.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the word needs explaining, and the article does not explain it"
+  },
+  {
+   "say": "Doves from the south of India are smaller, and those of Sri Lanka may simply be part of that trend.",
+   "on": [
+    "wp:Subspecies/p1/s5",
+    "wp:Subspecies/p1/s4"
+   ],
+   "why": "the page passed 60 statements; the trend is told in the doubts, beside the book’s short lengths"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon: it delights in the bushy trees left standing here and there in the cinnamon-gardens.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page passed 60 statements; Habitat keeps the book’s line on trees and open places"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon: after a fill of grass-seeds the dove flies about from tree to tree, or perches on a spreading branch and coos to its mate.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page passed 60 statements; the book’s mealtimes stand among the fun facts"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon: at feeding time they may generally be seen on the ground at the edges of woods, copses and groves, or on native compounds, often not far from the cottages.",
+   "on": [
+    "food4"
+   ],
+   "why": "the page passed 60 statements; the article’s line says that it feeds on the ground"
+  },
+  {
+   "say": "In warm regions the season for breeding is drawn out; in temperate ones it tends to come in summer. In the south of Australia most breeding is from September to January; farther north it is in autumn.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ],
+   "why": "the page passed 60 statements; the fun fact on Hawaii and the book’s months for Ceylon tell of the season"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon calls its flight swift and graceful.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line on the flight stands; the book’s display stands under it"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon: its coo is not nearly so deep as that of the species before it in the book.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the passage does not name that other species"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon: the nests were generally near the end of a branch; on a date-palm, near the trunk where the frond begins.",
+   "on": [
+    "size8"
+   ],
+   "why": "a detail; the line on the book’s nests keeps the trees, the height and the palms"
+  },
+  {
+   "say": "The book’s other measures: the outer tail feathers 1·5 shorter than the middle ones, and the leg, the middle toe and the bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures for a museum drawer; the quotation stops at the tail"
+  },
+  {
+   "say": "Scopoli worked from a bird that Pierre Sonnerat, a French naturalist, had described and pictured in 1782.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page passed 60 statements; Its names keeps the first description"
+  },
+  {
+   "say": "On the back, the doves of India and Sri Lanka have fine spots, reddish or buff; those farther north and east lack them.",
+   "on": [
+    "wp:Subspecies/p1/s4",
+    "wp:Subspecies/p1/s7"
+   ],
+   "why": "a detail of subspecies; Its names says that the birds of India and Sri Lanka differ in plumage and voice"
+  },
+  {
+   "say": "Five subspecies are recognised; Hainan has one of its own, and one proposed for Taiwan is held to be doubtful.",
+   "on": [
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p1/s8",
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "a list for a specialist; the sentence on Hainan is used for the map"
+  },
+  {
+   "say": "The article’s sentences on the bird’s genus: a study of 2001, a move to another genus, and who set that genus up in 1873.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "hard for a child of ten. Only the kinship with the laughing dove is taken from them, for the line on India’s moister regions"
+  },
+  {
+   "say": "The birds first brought to Australia seem to have been of two forms, in varying shares.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the sentence names the forms only by their scientific names"
+  },
+  {
+   "say": "Light buff spots on the coverts of the wing; white in the middle of the belly and at the vent; plumage that varies a good deal from one population to the next.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p2/s3"
+   ],
+   "why": "the page passed 60 statements; Size and look keeps the colours a child can see from afar"
+  },
+  {
+   "say": "The card prints a wingspan of 45 cm, the habitats forest, grassland and wetland, and seeds as food.",
+   "on": [
+    "card:wingspan_cm",
+    "card:habitats",
+    "card:food"
+   ],
+   "why": "a page shows only the card’s nest"
+  },
+  {
+   "say": "An 1880 book on the birds of Ceylon has it breeding in the Western Province from March until June, and no doubt laying again after that: its eggs could be taken at almost any time of the year.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the page passed 60 statements when three lands were added to the map; the fun fact on Hawaii tells of breeding all year"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia gives it only in a box of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Spotted dove”, the revision of 5 December 2026: a box of measurements under the heading “Description” has rows for the weight of males and of females of the Chinese population; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Legge, 1880, vol. 2, pp. 705–707: none. Wikidata, item Q116686, as it stood on 6 December 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spotted dove”, the revision of 5 December 2026: no sentence gives one, and neither does a list, a table, a caption or the box; the box of measurements has the length of one wing only. Legge, 1880, vol. 2, pp. 705–707: the wing only (“wing 5·1 to 5·4”). Wikidata, item Q116686, as it stood on 6 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The book: Legge’s History of the Birds of Ceylon (1880) has the bird under an older scientific name and the English name “The Spotted Dove”, and tells of the doves of Ceylon and of India only. The article counts those doves as two of the bird’s subspecies and says that some ornithologists count the Indian ones as a species apart. Every line from the book is told as the book’s, with its year, and with its land wherever it tells of habits, nests or food; none is stretched to the birds of other lands.",
+  "The length: the article’s sentence gives 28 to 32 centimetres, and puts 11.2 to 12.8 inches beside it. The book’s 11·2 to 11·5 inches lie at the short end of that span; the article also says that the birds of southern India are smaller. The article’s span stands as the figure, the book’s measure in a line, in its own words and inches (the packet shows the book’s measures inside a quotation, so none is a number or a row of a ruler).",
+  "The length, inside the article: a box of measurements under Description gives 300–340 mm for males and 295–330 mm for females of the Chinese population, and 275–305 and 272–315 mm for Hainan’s birds. That is longer than the sentence’s 28 to 32 centimetres at the upper end. The page cites sentences alone and shows the sentence’s span.",
+  "The weight: the same box gives a weight for males and females of the Chinese population (rows of a box, not a sentence). The note in the sources says “Not shown” and where it stands. The item has no mass, the book none.",
+  "The wingspan: no source in hand gives one. The box of measurements and the book give the length of one wing. The card prints 45 cm; a page shows only the card’s nest.",
+  "The clutch: the article and the 1880 book agree on two eggs; the article calls them whitish, the book pure white. Both are shown, the book’s under the figure in its own words.",
+  "The nest: the card prints “platform”; the article speaks of a flimsy cup made of twigs. Both are shown, the card’s named as the card’s.",
+  "Habitat: Wikidata lists forest and wetland (from the Red List’s edition 2023.1); the article names woodland, scrub, farmland, places where people live, light forest, gardens and towns, and no wetland. The page shows the article’s list; Wikidata’s two words are among the candidates. No statement of Wikidata’s but the status is on the page.",
+  "The map, the book: Sri Lanka is filled as “Lives” for the book’s Ceylon, India for the book’s India, each whole. India is taken whole (the area IND, with its islands) and not as its main part: the book names none of India’s far parts by themselves. The Kandyan province (no area of the set) and the Himalayas (a limit, and mountains) are not drawn.",
+  "The map and the ruling of 7 Dec 2026 on birds that are counted apart: the book’s doves are those of Ceylon and India, which the article says some ornithologists count apart. The ruling leaves a land unfilled for the book only where the article does not name that land for the bird. The article does name both: it gives India and Sri Lanka as the homes of two of the bird’s subspecies, and speaks of the bird in India’s moister regions. So both are filled for the book. Map question 2 (a far land that only an old book names) does not apply either: both lands lie in the native range the article gives.",
+  "The map, the sentences: seven places, seven areas, one more than the “about six” the guide names; the five lands of introduction stand in one list of the article, and fewer would be a choice among them. China is filled as its main part for the sentence that gives the first-described form as coming from China, with Canton in brackets: clause “part”, the land whole though a town of its south is named. The ruling of 7 Dec 2026 lets a land stay plain where the part named is small beside it, and names China’s south as its example; here the sentence names the land itself and adds the town, so the land is filled. The main part is taken, not the whole land, because Hainan is named by itself in another sentence and filled as an area of its own (clause “named”). This lies between the rulings: a reading that fills China only in the parts the set has (Hainan) would leave the mainland plain.",
+  "Taiwan is not filled. A first build filled it (clause “named”) for the sentence on a subspecies proposed for the birds of Taiwan; the second reader of round 3171 doubted it: the sentence names Taiwan while it judges that subspecies, and does not plainly say that the bird lives there. No other sentence names Taiwan (the article’s table of subspecies and a caption do; neither is a sentence). The fill was taken out; no line of the page names Taiwan.",
+  "The map, the lands of introduction: people brought the bird to Australia and Hawaii, and the article lists both with New Zealand, Mauritius and southern California as areas outside the native range where the bird has become established. The generator counts “introduced” among the words that may tell of a cut-off population. The page takes none of the five for one: the article calls the bird established in them, has it common in many places through the east of Australia and round the towns of the south, and breeding in Hawaii all year. Australia is filled whole (clause “part”: its sentence names the east and the towns of the south, parts the set does not have, and names no state); Hawaii is filled as “Breeds”, the word of its sentence (clause “named”). If an introduced population counts as cut off, all five fills go.",
+  "New Zealand, Mauritius and California: each is named once, in a list whose sentence says only that “these areas” take them in; what the areas are stands in the sentence before it. A first build left the three plain, on the writer’s guess that a second reader, who is given that one sentence, would not take it for a place of the bird. That was a guess, and the rule of 6 Dec 2026 fills a land that a sentence names; so the three were put to the reader (round 3174), who passed all three: New Zealand and Mauritius by the clause “named”, California by “part” for southern California, filled whole. Mauritius is the set’s whole land (the area MUS), which in the set holds the Chagos Archipelago too; the guide takes the whole land where no far part is named by itself.",
+  "The map also leaves out: the lands of Southeast Asia and the rest of East Asia (the opening names the two regions, and no sentence names a land of theirs as a place of the bird but China and Hainan; the set’s areas “Eastern Asia” and “South-Eastern Asia” are not filled for the regions’ names, since the first would paint Mongolia, Korea and Japan, which no sentence names: a region of a continent named as a whole, drawn as the guide says, by its named lands); the Indian subcontinent (no area of the set; India and Sri Lanka are filled for the book); the Philippines (named under “may”, in a sentence on another species; no line of the page names them); Melbourne (a town). The article’s table of subspecies names more lands (Pakistan, Nepal, Bhutan, Bangladesh, Myanmar and others): a table is not a sentence, and the page cites sentences alone. The line under the map says that of the regions in the first Range line only India, Sri Lanka, China and Hainan are drawn.",
+  "“Resident”: the opening calls the bird a resident breeder in its native range. The first Range line says that it stays all year and breeds. The map’s kind for the book’s lands is “Lives”, the book’s own claim.",
+  "The voice: the call is shown as nine of Wikipedia’s own words in a marked block, since a call written out cannot be said otherwise. The line under it says what the same sentence tells of India and of the birds farther east.",
+  "The 1880 book’s clock times (about 9 in the morning, about 3 in the afternoon) are told as the book’s, among the fun facts.",
+  "S3: the generator found no sentence of the article that speaks of a status, and the writer found none. The article’s box names the same status as Wikidata (a box is not a sentence). Wikidata’s Least Concern is of the Red List’s edition 2021.3.",
+  "The tie: the spec writes nothing of it. The page’s fixed words at the status and in the Sources are the build’s. Its names tells Scopoli’s first name for the bird (Columba chinensis), the book’s heading (Turtur suratensis) and two English names; it does not say how the bird’s scientific names hang together.",
+  "Food pictures: the three pairs (wheat and “seeds”, grain and “grains”, cherry and “fruits”) were read before; the cherry is a stand-in and the line under the pictures says so. The article says “fallen fruits”; the line of Food keeps “fallen”. Insects, taken now and then, have no picture: a picture would say more than “may … occasionally”.",
+  "Length: 60 statements and about 1,180 words on the face, above the 800 aimed at. The map’s legend with nine places, its two lines, the status with the tie’s fixed line and the Sources take some 480 of them. The cuts made for length are among the candidates."
+ ]
+}

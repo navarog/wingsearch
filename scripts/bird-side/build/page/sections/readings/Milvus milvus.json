@@ -1,0 +1,862 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Milvus milvus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "In the 1400s the red kite was a common bird in the United Kingdom. By the 1900s only a handful of pairs still bred, and those in the south of Wales. More recently people have brought kites back to England and Scotland.",
+   "key_sha256": "b63d2a38f1d84042f8affb2ea791109bdc1fdcd8a4f16bda7d3be4793286446a",
+   "note": "The grounds carry each part: 'common in the […]', and 're-introductions in […]'.",
+   "rests_on": [
+    "wp:United_Kingdom/p1/s1",
+    "wp:United_Kingdom/p3/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The writer of an 1873 book reckoned that in 1868 there were probably not five pairs of kites left in the British Islands.",
+   "key_sha256": "1f2d5f96c6aad3817cd118081819d8f40d4d9d92e092875a3b0210a08649854c",
+   "note": "Gould's 1873 book says 'now, in 1868, there are not five pairs of Kites in the British Islands, I should scarcely exceed the chances of probability'. 'Probably not five pairs' keeps that hedge, and the year 1873 matches the citation.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "In the Chilterns the return has been a success: 90 birds were set free there between 1989 and 1993, and by 2002 there were 139 breeding pairs.",
+   "key_sha256": "3fef0a14db688a206b3d5231efd11968928437c2200b45e2be4160ca1cc85df0",
+   "note": "Grounds: 'The reintroductions in […] ... have been a success' and 'Between 1989 and […].'",
+   "rests_on": [
+    "wp:United_Kingdom/p3/s8",
+    "wp:United_Kingdom/p3/s9"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "As of July 2011, kites that are not breeding are seen regularly in every part of Britain, and the breeding pairs are too many for the RSPB to go on surveying each year.",
+   "key_sha256": "4d984c45587789dcad510f46c92d598126d35a46b0e407c03dcbdcaf5ef3cd69",
+   "note": "Matches 'As of July […].'",
+   "rests_on": [
+    "wp:United_Kingdom/p8/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The kites of the UK were judged stable enough in the 2020s to spare some: since 2022 a few chicks have been moved to Spain, to help the kites there recover.",
+   "key_sha256": "7c56e79c17e3c9a9ce8fafff3786caeb185f2d37ab34c31d3b1ceec5f096483e",
+   "note": "Matches 'In the 2020s ... deemed stable enough […]'. 'A few' keeps 'a small number'.",
+   "rests_on": [
+    "wp:United_Kingdom/p9/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Its length: 60–70 cm",
+   "key_sha256": "1cab5520ed5dff9d384fb1f52acca5f970629d426f3a4940f9bea2eaf036e424",
+   "note": "Grounds: 'Red kites are […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Its wings, spread: 175–195 cm",
+   "key_sha256": "daee01c0ebec9f884af8c495d5b3de6ec13ff0fbf223f3ed5877df853ad8e27e",
+   "note": "Grounds: 'a 175–195 […]'. The line gives it as the spread wings, not a single wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Weight of a male: 800–1,200 g",
+   "key_sha256": "6a5632f2508df00413429fdeed5de236507649f0c7fb4547473df2dd28b7dcf5",
+   "note": "Grounds: 'males weigh 800 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Weight of a female: 1,000–1,300 g",
+   "key_sha256": "97d4dcc50c9404a0cf849ec49833cf9b1c085205c455f92ee02187c43bfd359b",
+   "note": "Grounds: 'females 1,000–1,300 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "It is rufous, a reddish brown, on the body, on the upper side of the tail and on the wing coverts. The wing tips are black and the secondaries dark; the primary flight feathers are white and stand out against them.",
+   "key_sha256": "6c993d5023061688f3d364d8d58d0b5ffd221636924e36a4a1de0630f0f4face",
+   "note": "Grounds: 'The body, upper […]' and 'The white primary […]'. The gloss 'a reddish brown' only explains the word 'rufous'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "flight",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Its long forked tail twists whenever the bird changes direction. It soars with its long wings raised in a V: an elegant bird in the air.",
+   "key_sha256": "09d7f32f28b4289f954a51ced316adb9e969252643816a53f6e1e896ee9ba9ce",
+   "note": "The source has 'soaring on long […]' and 'an elegant bird'. 'Raised in a V' is a plain rendering of 'dihedral'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Valleys, pastures and mixed farmland are home to red kites, and so are broadleaf woods and the edges of wetlands. They live as high as 1,600 metres above the sea, at least.",
+   "key_sha256": "385c6e72db108fde54bcea4147b8ed4233ade5ab219d4e92fae7439a1452a63b",
+   "note": "It matches 'broadleaf woodlands, pastures […]' and keeps the 'at least'.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "An 1873 book says the bird was once numerous in the great forests and big clumps of trees of every English county.",
+   "key_sha256": "c891c72d231d6b87f6f9cae5f189814513dcf23210839542eb7868430faa2ffb",
+   "note": "Gould 1873 says 'in the great forests and large clumps of trees in every English county the bird was equally numerous'. That is said in the past, before its numbers were thinned, so 'once' is carried.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Red kites both scavenge and hunt, and take many kinds of food. Mostly they eat carrion: roadkill, stranded fish, and big farm animals that have died, such as pigs and sheep.",
+   "key_sha256": "6d8bf1eb3cc8af7b8381d64258384db77f42323548f5bcbf50a341ec22257cc1",
+   "note": "It rests on 'generalist scavengers and predators' and 'mainly of carrion […]'. The hedge 'mainly' is kept as 'Mostly'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Small mammals are on the list too, such as voles, mice and shrews, young hares and rabbits, and stoats. Live birds are caught as well, above all young or wounded ones.",
+   "key_sha256": "5d722deac153bc98c4197a618f602f5ba8c6be34c387aee5393c02c1fc74d92f",
+   "note": "It rests on 'small mammals such […]' and 'Live birds are […]'. 'Above all' keeps 'especially'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Earthworms and other animals without a backbone are an important part of what it eats, in spring above all.",
+   "key_sha256": "491f97b01a4b07b55f2ef134becd3f6c08010c64f268480bfa1a3ac6c9dd4ce3",
+   "note": "It rests on 'invertebrates such as […]'. Leaving out the occasional reptiles and amphibians is no fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "An 1873 book says that kites drop suddenly on their prey but never chase it, and have neither the courage nor the wish to face even a farmyard hen.",
+   "key_sha256": "c8caa3f66d3fc18f1a658f89ef12973b6a919478b9df4682b5c44a0920639b72",
+   "note": "Gould 1873 says kites 'suddenly descend upon, but never pursue, their prey' and 'have neither the courage nor the disposition to encounter even ... the domestic Hen'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1–3 eggs",
+   "key_sha256": "4f16d9c487aac8ce62ff96aab49334e3505b5f66f2b13ba2389cf9b0c12d9eac",
+   "note": "The sentence says 'The clutch is […]', so both the number and the hedge 'usually' are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Days until an egg hatches: 31–32 days",
+   "key_sha256": "7bd337b394cf6b94eb7469241aa894e83502235552ec93fb4e54dafcd7fea2b3",
+   "note": "The sentence says 'Each egg hatches […]', so the figure is said of each egg, as the line's name says.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The nest normally sits in a fork of a big hardwood tree, 12 to 15 m above the ground. Male and female build it together, of dead twigs, with a lining of grass and sometimes sheep’s wool as well.",
+   "key_sha256": "71989c9e711e374014a8b1fe1d08920c154a2e990f71761d85a306df14a0b491",
+   "note": "It matches 'normally placed in […]', 'built by both sexes' and 'dead twigs'. The lining matches 'lined with grass […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The eggs are white with red-brown spots and have no gloss. One is laid every three days.",
+   "key_sha256": "bb2b60316b3f1d093e8f044adbd93eb7e4ecc651e957729ea771360bf5644805",
+   "note": "Matches \"non-glossy with […]\" and \"laid at three […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "From 45 days old the nestlings climb out onto branches round the nest. A first flight at less than 48–50 days old is rare, and now and then it comes only at 60–70 days.",
+   "key_sha256": "c6d970730396548a8887aa101860940e655d00eb95a43e760c65ea73ad7911f6",
+   "note": "Matches \"climbing onto branches […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s13"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "doubt",
+   "line": "In the 1400s kites did well in towns, scavenging the animal waste that people threw into the streets. For clearing it away they and the ravens got special protection by royal law in England and Wales: the first species protected for a reason other than hunting.",
+   "key_sha256": "e0aecb65e4386f8b3daf294335e9ca140ef7f6134f914d64a6264ed58deab900",
+   "note": "The grounds limit both claims to the UK and to England and Wales: kites were common […]\", and they were \"the first species […]\". The line's \"In the 1400s kites did well in towns\" has no place, and \"the first species protected for a reason other than hunting\" drops that scope, so it can be read as first anywhere.",
+   "rests_on": [
+    "wp:United_Kingdom/p1/s1",
+    "wp:United_Kingdom/p1/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "An 1873 book cites a visitor of 1571: kites had once been abundant in London’s streets, and killing one was forbidden, because they worked as scavengers.",
+   "key_sha256": "bbe2c888385f9878c052a85b0f6e424d82ad61ea3cf5617667dc0ac584e63720",
+   "note": "Gould's 1873 book cites Clusius, who \"visited England in 1571\" and says the Kite \"was formerly abundant in the streets of London\" and \"it was forbidden to kill it on account of its acting the part of a scavenger\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Not everyone agreed. In the middle of the 1400s Scotland’s King James II ordered kites to be killed wherever that could be done, while England and Wales went on protecting them for another 100 years.",
+   "key_sha256": "67b2b94ecc49d6e3ee74939c0c7fbb5c2749f8b7d767795f76fcf165235bf9e6",
+   "note": "Matches \"views varied\", James II's decree that they be \"killed wherever possible\", and \"remained protected in […]\".",
+   "rests_on": [
+    "wp:United_Kingdom/p2/s1",
+    "wp:United_Kingdom/p2/s3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "call",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "It calls with a thin, piping sound: something like the call of a common buzzard, though less mewling.",
+   "key_sha256": "1d613084212ff493d11d046cb870c7f1b72b823a08287d178ca0e1956147e2da",
+   "note": "Matches \"a thin piping […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "which",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for the book’s “North Africa”. Sicily is drawn as “All year”: the book calls the bird a constant resident there. The mainland of Europe and the British Islands are not filled for the book; “About this map” lists what it names there and does not draw.",
+   "key_sha256": "8889c470147abb5b669d959ae61ebb6725b31ee17c1c6c8259b2020ada8d6d96",
+   "note": "The legend fills Northern Africa for \"in North Africa ... it still holds its own\", whole by T4/T5. Sicily is drawn \"All year\" for \"a constant resident in Sicily\". The European lands and the United Kingdom are filled only for Wikipedia's words, and the not-drawn list holds the book's English counties, Scotland, Wales, Ireland and \"continent of Europe\", so the line says nothing untrue of the map.",
+   "rests_on": [
+    "range3",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Today the red kite breeds only in Europe. West Asia and north-west Africa once had breeding kites too; the last pair known outside Europe was in Morocco, in 2004.",
+   "key_sha256": "06088070821cf1a93fc5700628161daac1da1135a0a748d7269bb729ef10615c",
+   "note": "Matches \"currently breeds only […]\". It also matches \"the only non […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Today it breeds from Spain and Portugal across the middle of the continent to European Russia in the east. Northward it reaches the United Kingdom, Latvia and the south of Scandinavia; southward, the south of Italy. In the Balkans few kites still breed, if any.",
+   "key_sha256": "9f90d62c1662ae262f262e6269a5ed94bcb80f1b5547b3f4d10babdff54a5477",
+   "note": "Restates \"from Portugal and Spain ... east to European […]\".",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Most kites of northern mainland Europe used to fly south or west for the winter, typically to Spain and other mild parts of western Europe. In recent decades more and more of them have stayed in the north all year.",
+   "key_sha256": "0481b0e902b145c7743b8e8b08c3db571b183974b4e3ceaaad227fc6c9d0cac8",
+   "note": "Keeps \"Most\", \"used to\" and \"typically wintering in […]\", and leaving out Africa and Turkey is allowed. It also matches \"an increasing number ... have stayed in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s5",
+    "wp:Distribution_and_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "status",
+   "kind": "none",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q156250, as it stood on 13 November 2026: it has no statement “IUCN conservation status” but of the rank “deprecated”.",
+   "key_sha256": "9304ac547a9fbb237fe7d204e2940404acc8b084b07495204399167513dc917c",
+   "note": "The ground shows Q156250's only P141 statement, 'least concern' (IUCN Red List 2021.3), with the rank 'deprecated'. So there is no status statement except a deprecated one, as the line says."
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "All of the 32,200–37,700 breeding pairs known today are in Europe, and almost half of them in Germany alone.",
+   "key_sha256": "389039a04998e387c755c3e521c113d582836547a8951b09757f6720c26a4dae",
+   "note": "The sources say 'all of the […]' and that Germany 'alone is home […]'. The line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s2",
+    "wp:Distribution_and_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "From 1990 to 2000 the species fell by almost 20%. Since then other countries have gained kites, and the number as a whole is now going up.",
+   "key_sha256": "cb642d3ec994024fc485868de403a4ff424e4c241a6e3f82ad7490544c1eadde",
+   "note": "The sources say 'declined by almost […]' (1990–2000) and 'because of […]'. 'Since then' follows the 'subsequently' of the same sentence.",
+   "rests_on": [
+    "wp:Distribution_and_status/p2/s1",
+    "wp:Distribution_and_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "swe70",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Pairs in Sweden, 1970s: 30–50 pairs",
+   "key_sha256": "4c345b6e3e162155cee7c458ecac86bf282e2170bcf62bad4f7618fef1ed45f3",
+   "note": "The source says 'increased from 30 […]'. The number, the unit and the decade all match.",
+   "rests_on": [
+    "wp:Continental_Europe/p1/s8"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "swe03",
+   "kind": "fig",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Pairs in Sweden, 2003: 1,200 pairs",
+   "key_sha256": "51e8b696dc5a922bd7696448c4bc9d1f2b943a2d6e5c038562c66af57bb830ed",
+   "note": "The source says '1,200 breeding pairs […]'. The figure matches.",
+   "rests_on": [
+    "wp:Continental_Europe/p1/s8"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Poison is one of the two main threats: some is laid against the law, some comes from pesticides. The other is a change in farming that leaves the kites less food.",
+   "key_sha256": "87caa4ff8cc5a3ff52f29d7ad9aa1f0625609d67fd5d36461f48806af105193f",
+   "note": "The source gives two main threats: poisoning ('illegal direct poisoning […]'. Leaving out 'particularly in the […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Now and then a red kite may steal food straight from people. In a park in the town of Marlow, kites swooped down and took people’s sandwiches.",
+   "key_sha256": "c3463058180c4c3c9de2b0240f2de89ce84619709b356c98cd52545bafda993f",
+   "note": "The sources say 'On occasion, red […]' and, of Marlow, 'swooped down to […]'. The hedge is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s1",
+    "wp:Food_and_feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "An 1873 book tells of kites that sometimes grew bold enough to snatch a joint of meat as it was carried from the kitchen to the house or tent.",
+   "key_sha256": "f5e30cac873446c5fa209d42af9d1ddf2e310faab9ac49fa9272aedbc96b79c1",
+   "note": "Gould's 1873 book says kites 'sometimes … become so bold as to suddenly descend and clutch the passing joint while being carried from the kitchen to the house or tent'. The kind of source, the year and the hedge are all right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "At nesting time kites would make off with washing that people had hung up to dry. Shakespeare wrote a line about it.",
+   "key_sha256": "a00ef37dbe1716943ad648846a49ef27915947ab43cdd5c656c00235a74c7822",
+   "note": "The source says Shakespeare wrote 'when the […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:United_Kingdom/p2/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Now and then a kite hatches white. In Wales this rare form makes up about 1% of the hatchlings, and such birds have a harder time surviving.",
+   "key_sha256": "280da641f45c9a18095fc7739b662ec38c9526635378c30a2a7ec2c19cd30fc9",
+   "note": "The source says 'a rare white […]' that 'confers a disadvantage […]'. 'Rare', 'about 1%' and the survival disadvantage are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "“Kite” goes back to the Anglo-Saxon “cyta”, by way of the medieval “kyte”. The old word may imitate the bird’s call.",
+   "key_sha256": "dbbac255ea456885b9b5a1c8cd7d9badbb5f320c201030adc28d77aada1aa1e9",
+   "note": "The grounds say 'kite' comes from 'cyta' through the medieval 'kyte', and that 'cyta' 'may be an […]'. The line keeps the 'may' and leaves out the 'skut' alternative, which is allowed.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "For the kite that people fly, the word is first recorded in the 17th century.",
+   "key_sha256": "c9ead94010064f95f177d8f21ae35258b58492ac254c0bacea942dad5fb4c8eb",
+   "note": "This matches 'The first recorded […].'",
+   "rests_on": [
+    "wp:Etymology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described the bird in 1758 and called it Falco milvus. Milvus was what the bird was called in Latin.",
+   "key_sha256": "697650ac359a7b46f05b11d965d7d11eda71ce45e99d62a097a236ffa8eda5dc",
+   "note": "This matches 'described by the […] … Falco milvus' and 'milvus was the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "16300",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Kite or Glead”, with the scientific name Milvus regalis.",
+   "key_sha256": "1f37a2c603263c8ed381b053550cf1e5cd161741e5f24082aee4498dcb7267b4",
+   "note": "The grounds show the heading 'MILVUS REGALIS. Kite or Glead.' in Gould's The Birds of Great Britain, vol. 1, 1873. That is a book, and the year is right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “insects”. “Insects” is an 1873 book’s word; the other two are Wikipedia’s.",
+   "key_sha256": "1d63f88909ff71356ad6c3a8e3f60c57bc9ff793f2bbf835ebcef5bf47ec1be2",
+   "note": "Both the rat and the beetle are marked as stand-ins for 'small mammals' and 'insects'. 'Insects' comes from Gould's 1873 text; 'small mammals' and 'waterfowl' come from the Wikipedia sentences.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The book names “in every English county the bird was equally numerous, and not less so in most parts of Scotland, Wales, and Ireland”, and the map does not draw it: the book tells of the past here, and says in the same sentence that the bird is almost wiped out in these lands.",
+   "key_sha256": "0ac9c73ac2503a6b0333a2cfc12a38fa065f82d684bd37c9eb5ebcd141590487",
+   "note": "The book uses the past tense ('the bird was equally numerous') and in the same sentence says it 'is almost extirpated'. The book does not name the lands for 'extirpated', but in context it means these lands. The United Kingdom is filled (T17), but the line speaks only of these words not being drawn, which T1 allows.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The book names “on the continent of Europe”, and the map does not draw it: the book says only that the bird was persecuted less there, and means the mainland as against Britain; no area of the map’s set is the mainland alone.",
+   "key_sha256": "c100925bcc646179ca014ae2f061de56314e992d8a6969b916ed01d2180abc84",
+   "note": "The book says only that 'the persecution … has been less relentlessly carried out on the continent of Europe', set against Britain. This names no single land, so T6, which is about a named European land, does not apply.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The book names “rather abundant in Acarnania”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "a4d54bd91de91492539e441396d2cf238b13cbc6e70d0c9c7acc5c109405bbfd",
+   "note": "'Rather abundant in Acarnania' names a part of a land that the map cannot draw. Under T10 such a part stays unfilled with the source's words under the map, which is what the line does. The full area list is not given to me, so I could not check the name against it myself.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The book names “and Calabria”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "1a67aef16be35cf9bd4a751dadb0c9e0c969036f5b90d4985e2d42c5981b55b3",
+   "note": "The book says the bird is 'very common and a constant resident in Sicily and Calabria'. Per T13 the set has Sicily, Italy (main part), Pantelleria and Sardinia, but no Calabria. T10 and T11 allow a part the map cannot draw to stay unfilled with the words under the map.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The book names “It is not found so far to the eastward as India”, and the map does not draw it: the book says the bird is missing there.",
+   "key_sha256": "b74296f4a5db8cbed8cf2c84c279faf7793bfaea6d195bf6d68899b830fc9ba7",
+   "note": "The book says 'It is not found so far to the eastward as India', so the bird is missing there and leaving India out is right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Northern Africa and Sicily are filled from a book of 1873; Germany, the United Kingdom, Sweden, Poland and the main parts of France, Spain and Denmark for two sentences of Wikipedia’s. In Africa the bird no longer breeds, as the first line below says. Portugal, Italy’s mainland, Latvia and Russia, named in the second line, are not drawn.",
+   "key_sha256": "e81415ac8667017b56e712da429e12caa32f510026e7d7e00025e04306568f37",
+   "note": "The map lists Northern Africa (Lives) and Sicily (All year) from Gould 1873, and the seven lands from the two Wikipedia sentences, with Spain, France and Denmark as main parts. The first line says the bird breeds only in Europe, and the second line's Portugal, south of Italy, Latvia and Russia are not on the map, which is also right because those are limits ('north to', 'south to').",
+   "rests_on": [
+    "range3",
+    "range3",
+    "wp:Continental_Europe/p1/s10",
+    "wp:Continental_Europe/p1/s11",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_status/p1/s3",
+    "wp:Distribution_and_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "16300",
+   "verdict": "true",
+   "line": "After 2003 the number went on growing.",
+   "key_sha256": "d30f99e963da8b218c04a7a4cf31e102d96c2c5b15d248d2937419526448f847",
+   "note": "'1,200 breeding pairs […]' carries 'After 2003 the number went on growing.'",
+   "rests_on": [
+    "wp:Continental_Europe/p1/s8",
+    "wp:Continental_Europe/p1/s8"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "16300",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “in North Africa and many other countries it still holds its own”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "befb390449f6bab7f087cee573b48e4c3ac994481d4694814645464cdd4d81a6",
+   "note": "Gould: 'in North Africa and many other countries it still holds its own' says the bird is found in North Africa, a shorter name for the area Northern Africa, so 'Lives' fits. By the page's rule (T5) the whole area is filled even if the book means only part of it, such as Sudan or Egypt; T8 does not apply, since North Africa is not a far land for this map.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "16300",
+   "verdict": "true",
+   "line": "On the map the area “Sicily” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “it is very common and a constant resident in Sicily”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "88357a05b49fa509d5625b4b6508a5e95adbf302babef259c3aeafe8313068df",
+   "note": "'very common and a constant resident in Sicily' says the bird stays there the whole year, which carries the 'All year' fill of the area Sicily (T14).",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "16300",
+   "verdict": "true",
+   "line": "On the map the areas “Spain (main part)”, “France (main part)” and “Germany” are filled and listed under “Lives”, for these words of Wikipedia’s: “Spain, France and Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cd67e146f01844c064623c6a2e444463031080937f918007c78dbdc648683f9b",
+   "note": "'declined in their […]' names these lands as places of the bird, with no hedge. Under T7 Spain and France are drawn as their main parts.",
+   "rests_on": [
+    "wp:Continental_Europe/p1/s10"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "16300",
+   "verdict": "true",
+   "line": "On the map the areas “Denmark (main part)”, “Poland”, “Sweden” and “United Kingdom” are filled and listed under “Lives”, for these words of Wikipedia’s: “Denmark, Poland, Sweden and the United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cdfc48b261157264be479684f72d68ded4c0acfcbd2fb43c2721800661ed2d1c",
+   "note": "'red kite populations […]' names each land as a place of the bird. Under T7 Denmark is drawn as its main part (T17).",
+   "rests_on": [
+    "wp:Continental_Europe/p1/s11"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "16300",
+   "verdict": "false",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "004635bf188db23db7930023cf0a210629d0a1f9b3c48b9bcafc6c9a03d77042",
+   "note": "The sentence speaks of former breeding populations being 'extirpated' and of the last pair in Morocco in 2004. It names no Red List status and no listing at all, so the line's claim that it speaks of one is wrong.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "16300",
+   "verdict": "true",
+   "line": "The comeback",
+   "key_sha256": "e833d7ab092481b41517e91379e7ae073651273df9b9f42a3241474eba1bc179",
+   "note": "The lines under the title tell of the decline to 'a handful […]' and then the reintroductions: the Chilterns 'success', birds seen 'in all […] chicks sent to Spain. 'The comeback' claims nothing beyond these.",
+   "rests_on": [
+    "wp:United_Kingdom/p1/s1",
+    "wp:United_Kingdom/p3/s1",
+    "size2",
+    "wp:United_Kingdom/p3/s8",
+    "wp:United_Kingdom/p3/s9",
+    "wp:United_Kingdom/p8/s1",
+    "wp:United_Kingdom/p9/s1"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "16300",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "66a19f5f51fc582e5e6500342c3326e38833190bc970b924bd86fed64c140630",
+   "note": "The lines under it give length, wingspan, the weights of males and females, plumage colours and flight shape, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "16300",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "b2e9e3c5c3e22c9a1ee4fe7a3140860b2b4f4fa0377a18bf4312094649e830b8",
+   "note": "The quotation 'two, and sometimes three eggs' is from John Gould, The Birds of Great Britain, vol. 1, 1873, so 'An 1873 book' names the right kind of source and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "16300",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\" and the page shows \"platform\" under the label, so \"On the game card, the nest is:\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "25001",
+   "verdict": "true",
+   "line": "In the 1400s the United Kingdom had many kites, most of all in its towns, where they scavenged the animal waste that people threw into the streets. For clearing it away they and the ravens got special protection by royal law in England and Wales: the first species protected there for a reason other than hunting.",
+   "key_sha256": "89fe9fe997314aef8cd7fe4afd588298cf1221c92494098bdf9fc9e1e8738ed7",
+   "note": "The line matches the grounds: 'common in the […]', and 'both Red Kites […]'.",
+   "rests_on": [
+    "wp:United_Kingdom/p1/s1",
+    "wp:United_Kingdom/p1/s2"
+   ]
+  },
+  {
+   "bird": "Milvus milvus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "25001",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of no status and of no listing of the bird: a word by which a sentence that speaks of one is known stands in it in its plain sense; the page states no status from it.",
+   "key_sha256": "5e04774ac918622be4c06b5ea8082dd504a089f248295d73f167f548d99fd465",
+   "note": "The sentence speaks only of former breeding populations, 'extirpated in the […]', and 'the last known […]' in Morocco. It names no Red List status and no listing of the bird; 'extirpated' is used in its plain sense.",
+   "rests_on": [
+    "wp:Distribution_and_status/p1/s3"
+   ]
+  }
+ ]
+}
