@@ -237,6 +237,7 @@ export type PlateNote =
   | { kind: 'stone-by-a-firm', firm: string }
   | { kind: 'name-tie-figure-number', page: string, number: string, race: string }
   | { kind: 'maker-by-title-words' }
+  | { kind: 'year-by-the-works-category' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1063,6 +1064,15 @@ export const NOTE_NAME_TIE_FIGURE_NUMBER = phrase('The page of this scan names n
 export const NOTE_MAKER_BY_TITLE_WORDS = phrase('The figure bears no signature. The credit names the one whom the book\'s title, as the page of this scan gives it, names for the book\'s drawings; the page\'s author field names the one who wrote the book before that one.')
 
 /**
+ * A year that the page of the scan does not give (answered on 17 December 2026): it is the year of
+ * the book by the page of its category at Wikimedia Commons and by the record of a scan of a copy
+ * of it at the Internet Archive. The sentence has no place: the year stands in the credit's first
+ * line. It does not say which printing of the book the scan shows.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_BY_THE_WORKS_CATEGORY = phrase('The page of this scan gives no date. The year in the credit is the one that the page of the book\'s category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1233,6 +1243,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'name-tie-figure-number': return { text: NOTE_NAME_TIE_FIGURE_NUMBER, place: '{page}', fill: note.page, second: { place: '{number}', fill: note.number }, third: { place: '{race}', fill: note.race } }
     case 'maker-by-title-words': return { text: NOTE_MAKER_BY_TITLE_WORDS }
+    case 'year-by-the-works-category': return { text: NOTE_YEAR_BY_THE_WORKS_CATEGORY }
     default: return null
   }
 }

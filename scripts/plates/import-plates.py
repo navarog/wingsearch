@@ -2455,7 +2455,14 @@ NAME_TIE_FIGURE_NUMBER = 'name-tie-figure-number'
 # Where another figure of the same page is signed, the note has that signature as two readings: a fact of the page,
 # and no proof for this figure.
 MAKER_BY_TITLE_WORDS = 'maker-by-title-words'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS)
+# A year that the page of the scan does not give (answered on 17 December 2026). The page of the file has no date and
+# stands in a category for files whose date is missing. The year in the credit is the one that the page of the
+# book's category at Wikimedia Commons gives as its publication date and that the record of a scan of a copy of the
+# book at the Internet Archive gives as its date; which printing of the book the scan shows was not read. The kinds
+# for a year of a work quote the plate's own page for the date, and this page gives none. The ground of such a record
+# does not rest on its year: a year that no page of the plate gives carries no ground.
+YEAR_BY_THE_WORKS_CATEGORY = 'year-by-the-works-category'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -7553,6 +7560,100 @@ def by_title_words_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "readings", "quotes" and, where the page has another figure that is signed, "other", '
                      f'and nothing else: no sentence says that the figure is signed, and no name is typed into the note')
     return found
+# The words in which a page says that it gives no date: the name of a category for files whose date is missing.
+DATE_MISSING = re.compile(r'\b(?:missing date|date missing|without (?:a )?date|no date|undated)\b', re.I)
+
+
+def works_category_year_problems(record, note, kinds):
+    """A note on a year that the page of the scan does not give, which is the year of the book by the page of its
+    category and by the record of another scan of it (YEAR_BY_THE_WORKS_CATEGORY, answered on 17 December 2026), on a
+    file of Wikimedia Commons.
+
+    The record says that its own page gives no date ("pageSays.date" is empty, and "read.date" quotes no words of
+    that page), and its date is one year. The words quoted ("quotes") are of three places and of no other. Of the
+    file's own page, with their field: words that show that it gives no date, the name of a category for files whose
+    date is missing. Of the page of ONE category of Wikimedia Commons ("in"): the category of the work, under which
+    the record says its page is filed ("read.work", "field": "category"), in the words the record quotes for its date
+    ("read.date", the same page and the same words). And of the record of ONE scan of a copy of the book at the
+    Internet Archive ("in", with its field): its "date", and its "title", which is the name of that category, so that
+    the scan is one of that book. The two give one year, the same, and it is the year the credit shows.
+
+    The ground of such a record does not rest on its year: a year that no page of the plate gives carries no ground.
+    The credit is given the kind alone, and its sentence says that the page of the scan gives no date, where the year
+    is from, and that which printing of the book the scan shows was not read.
+    """
+    kind, found = YEAR_BY_THE_WORKS_CATEGORY, []
+    read, says = record.get('read') or {}, record.get('pageSays') or {}
+    date = text(record.get('date'))
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS} whose page gives no date and is filed under the category of '
+                     f'its work; the record of a book gives the book\'s date itself')
+    own_dates = [entry for entry in read.get('date') or [] if isinstance(entry, dict) and entry.get('on') is None and entry.get('in') is None]
+    if text(says.get('date')) or own_dates:
+        given = text(says.get('date')) or text(own_dates[0].get('words'))
+        found.append(f'"notes" ({kind}): the record says that its own page gives a date ({given!r}, "pageSays.date" or a quote of that page '
+                     f'under "read.date"): the note is for a page that gives none; a date of the page has the note for what it is the '
+                     f'date of ("{YEAR_OF_THE_WORK}", "{YEAR_PLATE_OR_VOLUME}", "{PART_OF_WORK_NOT_NAMED}")')
+    if rests_on_the_year(record):
+        found.append(f'"notes" ({kind}): the ground "{record["ground"]}" rests on the year of the plate: a year that no page of the plate '
+                     f'gives carries no ground, and the note is for a record on a ground that does not rest on its year '
+                     f'({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or under a licence alone')
+    if not re.fullmatch(r'\d{4}', date):
+        found.append(f'"notes" ({kind}): "date" is {date!r}: the note is for a credit that shows one year, the year the quoted pages give '
+                     f'for the book')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        own = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote]
+        of_a_category = [quote for quote in quotes if text(quote.get('in')).startswith(COMMONS_CATEGORY)]
+        of_a_scan = [quote for quote in quotes if text(quote.get('in')).startswith(RECORD_OF_A_SCAN) and text(quote.get('field'))]
+        filed = [text(entry.get('words')) for entry in read.get('work') or []
+                 if isinstance(entry, dict) and entry.get('field') == CATEGORY_FIELD and 'in' not in entry]
+        dated = [(text(entry.get('in')), text(entry.get('words'))) for entry in read.get('date') or [] if isinstance(entry, dict)]
+        category = category_named(of_a_category[0]['in']) if of_a_category else ''
+        years = lambda some: sorted({year for quote in some for year in YEAR_IN_FIGURES.findall(quote['words'])})
+        if len(own) + len(of_a_category) + len(of_a_scan) != len(quotes):
+            stray = next(quote for quote in quotes if quote not in own and quote not in of_a_category and quote not in of_a_scan)
+            found.append(f'"notes" ({kind}): the words quoted are of the file\'s own page, with their field ("field"), of the page of the '
+                         f'category of its work at {COMMONS} ("in") and of the record of a scan of a copy of the book at the {ARCHIVE} '
+                         f'("in", with its field), and of no other page: {text(stray.get("in")) or repr(stray)} is none of the three')
+        elif not any(DATE_MISSING.search(quote['words']) for quote in own):
+            found.append(f'"notes" ({kind}): no words quoted from the file\'s own page show that it gives no date (the name of a category '
+                         f'for files whose date is missing): the credit says that the page of the scan gives no date')
+        elif len({quote['in'] for quote in of_a_category}) != 1:
+            found.append(f'"notes" ({kind}): the words quoted are of the pages of {len({quote["in"] for quote in of_a_category})} '
+                         f'categories: the year is quoted from the page of ONE category, that of the work')
+        elif category not in filed:
+            found.append(f'"notes" ({kind}): the record does not say that its page is filed under {category!r} ("read.work", "field": '
+                         f'"category"): the year is quoted from the page of the category of the work, under which the file\'s page is filed')
+        elif any((quote['in'], quote['words']) not in dated for quote in of_a_category):
+            found.append(f'"notes" ({kind}): the words quoted from the page of the category are those the record quotes for its date '
+                         f'("read.date", the same page and the same words)')
+        elif len({quote['in'] for quote in of_a_scan}) != 1 or not any(quote['field'] == 'date' for quote in of_a_scan):
+            found.append(f'"notes" ({kind}): the note quotes the record of ONE scan of a copy of the book at the {ARCHIVE} ("in": '
+                         f'{RECORD_OF_A_SCAN}<item>), its "date" and its "title", each with its field')
+        elif not any(quote['field'] == 'title' and plain(quote['words']) == plain(category) for quote in of_a_scan):
+            found.append(f'"notes" ({kind}): no "title" quoted from the record of the scan is {category!r}, the name of the category of the '
+                         f'work: the scan is then one of that book, and its date is a date of the book')
+        else:
+            of_the_category, of_the_scan = years(of_a_category), years([quote for quote in of_a_scan if quote['field'] == 'date'])
+            if len(of_the_category) != 1 or len(of_the_scan) != 1:
+                found.append(f'"notes" ({kind}): the words quoted from the page of the category and the "date" of the record of the scan '
+                             f'each give one year ({", ".join(of_the_category) or "none"}; {", ".join(of_the_scan) or "none"})')
+            elif of_the_category != of_the_scan:
+                found.append(f'"notes" ({kind}): the two quoted years differ ({of_the_category[0]} on the page of the category, '
+                             f'{of_the_scan[0]} in the record of the scan): the credit says that both give the year for the book')
+            elif date != of_the_category[0]:
+                found.append(f'"notes" ({kind}): the year in the credit ("date": {date!r}) is not {of_the_category[0]}, the year the two '
+                             f'quoted pages give for the book')
+    beside = [said for said in NOTES_ON_A_YEAR + (PART_OF_WORK_NOT_NAMED, DATE_OF_THE_ALBUM) if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note says what is not known of the year')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no year and no sentence on the printing is typed into '
+                     f'the note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -7919,6 +8020,9 @@ def notes_problems(record):
         elif kind == MAKER_BY_TITLE_WORDS:
             # What each of two readers found on the figure, the title's words on the book's drawings and on its writer, the page's author field, and where the page has one the signature of another figure.
             found += by_title_words_problems(record, note, kinds)
+        elif kind == YEAR_BY_THE_WORKS_CATEGORY:
+            # The words of the file's own page that show that it gives no date, the words of the page of the work's category for the year, and the date and the title of the record of a scan of a copy of the book.
+            found += works_category_year_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)

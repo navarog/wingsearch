@@ -3526,6 +3526,27 @@ on a record that quotes a maker's line read on the plate,
 beside the note for a picture on which no maker's line was found,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a year that the page of the scan does not give,
+on a file of the pack that was found by the bird's name,
+changed so that its own page gives no date and is filed under the category of its work:
+which passes with the kind alone in its credit,
+and is refused on a record whose own page gives a date or that quotes its own page for the date,
+on a record whose ground rests on its year,
+without words that show that the page gives no date,
+with two quoted years that differ,
+with a year in the credit that is not the quoted year,
+with words of the category's page that give two years,
+with a category that the record does not say its page is filed under,
+with words of the category's page that the record does not quote for its date,
+with the pages of two categories,
+without the record of a scan or without its date,
+with a title of the scan's record that is not the category's name,
+with words of the page of another file,
+with nothing quoted,
+beside the note for a year of the whole work,
+with a year or a sentence on the printing typed into it,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -20880,6 +20901,41 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside another note on how the credit comes by its maker,
   and with a sentence or a name typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_TITLE_WORDS` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `year-by-the-works-category`:
+  a year that the page of the scan does not give;
+  the page of a file of Wikimedia Commons has no date and stands in a category for files whose date is missing,
+  the page of the category of its work gives the book's publication date,
+  and the record of a scan of a copy of the book at the Internet Archive gives the same year as its date;
+  the note quotes the words of the file's own page that show that it gives no date,
+  with their field,
+  the words of the page of the work's category,
+  under which the record says its page is filed (`read.work`),
+  as the record quotes them for its date (`read.date`),
+  and the date and the title of the record of one scan,
+  each with its field,
+  whose title is the category's name,
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the page of the scan gives no date,
+  that the year in the credit is the one that the page of the book's category and the record of a scan of a copy of the book give for the book,
+  and that which printing of the book the scan shows was not read.
+  **The import takes the note only on a ground that does not rest on the year, or on a licence alone**: a year that no page of the plate gives carries no ground.
+  It refuses the note on a leaf of a book,
+  on a record whose own page gives a date,
+  on a record whose date is not one year,
+  without words of the file's own page that show that it gives no date,
+  with the pages of two categories,
+  with a category that the record does not say its page is filed under,
+  with words of the category's page that the record does not quote for its date,
+  without the record of one scan with its date,
+  with a title of that record that is not the category's name,
+  with two quoted years that differ,
+  with a year in the credit that is not the quoted year,
+  with words of any other page,
+  beside another note on a year,
+  and with a year or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_BY_THE_WORKS_CATEGORY` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

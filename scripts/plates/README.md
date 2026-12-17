@@ -3084,6 +3084,13 @@ the one who wrote the book first and that one after. The credit names the one wh
 names for the drawings, and says so (`maker-by-title-words`). The note for a picture on which no
 maker's line was found is not bent to such a page: it says that the credit names what its page
 gives that one as, and this page's author field gives two names.
+*A year that the page of the scan does not give* (answered on 17 December 2026). A file whose
+page has an empty date field and stands in a category for files whose date is missing. The year
+in the credit is the book's: the page of the book's category at Wikimedia Commons gives it as
+the publication date, and the record of a scan of a copy of the book at the Internet Archive
+gives it as its date. Which printing of the book the scan shows was not read, and the credit
+says so (`year-by-the-works-category`). Such a record stands on a ground that does not rest on
+its year: a year that no page of the plate gives carries no ground.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3227,6 +3234,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `stone-by-a-firm` | a leaf of a book on the ground of a painter who died by 1955 that letters, beside the line of the one who drew it, the imprint of a firm that put it on stone and coloured it; the record of the book names the firm, and two readers read the imprint with letters in doubt | the firm's name as the record of the book gives it, the imprint as each of two readers read it, each doubted letter in square brackets, and the record's words for the firm (its creator's field, with no year) and for what its imprint says it did, each with its field | "The plate also letters the imprint of a firm, …, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago." |
 | `name-tie-figure-number` | a file whose own page names no bird, which is one figure of a page of a book with several: beside the figure the print letters a number alone, the text of that number on the same page names the bird with the card's scientific name and the name of a race after it, broken over two lines, and the book's table of its birds gives that name with the page | the number beside the figure, the head of the text of that number, the line after it and the page's number at the foot of the leaf, each as two readers read it, alike; the name the two lines print (`race`); and the words of the file's own page for the page's number, of the text of one scan of the book for the line of its table, of the record of that scan for its title, and of the page Wikispecies has for the card's scientific name for the race | "The page of this scan names no bird: the scan is page … of its book. Beside the figure the print letters the number … alone; the text of that number on the same page names the bird …, the name of a race of this card's species, broken over two lines, and the book's table of its birds gives that name with that page. The credit names the card's bird and does not say the race." |
 | `maker-by-title-words` | a file whose picture is one figure of a page of a book and bears no signature; the book's title, as the Description of the file's page gives it, names the one the credit names for the book's drawings, and the page's author field names the one who wrote the book before that one | what each of two readers found lettered on the figure, in plain words and with no name; the words of the Description on the book's drawings and on its writer, and the author field, each with its field; where another figure of the page is signed, that signature as each of two readers read it, each doubted letter in square brackets (`other`); and, where the note quotes it, the page of the person for the year of death, as the record quotes it | "The figure bears no signature. The credit names the one whom the book's title, as the page of this scan gives it, names for the book's drawings; the page's author field names the one who wrote the book before that one." |
+| `year-by-the-works-category` | a file whose page gives no date and stands in a category for files whose date is missing, on a ground that does not rest on its year; the page of the category of its work at Wikimedia Commons gives the book's publication date, and the record of a scan of a copy of the book at the Internet Archive gives the same year as its date | the words of the file's own page that show that it gives no date, with their field; the words of the page of the work's category, as the record quotes them for its date; and the date and the title of the record of one scan, whose title is the category's name | "The page of this scan gives no date. The year in the credit is the one that the page of the book's category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4770,6 +4778,48 @@ figure is that one's own drawing**: the title says it of the book's drawings, an
 it of this figure alone. **The year of death that such a record's ground counts is read as for
 any plate**, on the page of the person, which the record quotes under `read.died`. No plate
 came in with the kind itself, and the rule is shown on a file of the pack, changed.
+### A year that the page of the scan does not give
+
+**`year-by-the-works-category`** (answered on 17 December 2026) is for a file of Wikimedia
+Commons whose own page gives no date. The kinds for a year that is a volume's, an edition's or
+a whole work's quote the plate's own page for the date, and such a page has none to quote. The
+year is then the book's, by two other pages, and the note quotes each:
+
+```json
+"notes": [{ "kind": "year-by-the-works-category",
+            "quotes": [{ "field": "category", "words": "A Made-Up Library maintenance missing date" },
+                       { "in": "https://commons.wikimedia.org/wiki/Category:A_made-up_key_to_birds", "words": "Publication date 1903" },
+                       { "in": "https://archive.org/metadata/madeupkey…", "field": "date", "words": "1903" },
+                       { "in": "https://archive.org/metadata/madeupkey…", "field": "title", "words": "A made-up key to birds" }] }]
+```
+
+The record says that its own page gives no date: `pageSays.date` is empty and `read.date`
+quotes no words of that page. The words of the file's own page, with their field, show it: the
+name of a category for files whose date is missing. The page of ONE category of Wikimedia
+Commons is quoted, the category of the work, under which the record says its page is filed
+(`read.work`, `"field": "category"`), in the words the record quotes for its date (`read.date`,
+the same page and the same words). And the record of ONE scan of a copy of the book at the
+Internet Archive is quoted, each quote with its field: its `date`, and its `title`, which is the
+name of that category, so that the scan is one of that book. The two give one year, the same,
+and it is the year the credit shows.
+
+The import refuses the note on a leaf of a book; on a record whose own page gives a date
+(`pageSays.date`, or a quote of that page under `read.date`); **on a record whose ground rests
+on its year**, because a year that no page of the plate gives carries no ground; on a record
+whose date is not one year; without words of the file's own page that show that it gives no
+date; with the pages of two categories, a category that the record does not say its page is
+filed under, or words of it that the record does not quote for its date; without the record of
+one scan with its date, or with a title that is not the category's name; with two quoted years
+that differ, or a quote that gives two years; with a year in the credit that is not the quoted
+year; with words of any other page; beside another note on a year; and with a year, a sentence
+on the printing or anything else typed into it.
+
+The credit is given the kind alone, and its sentence says that the page of the scan gives no
+date, that the year is the one that the page of the book's category and the record of a scan of
+a copy of the book give for the book, and that which printing of the book the scan shows was
+not read. The page of the category and the record of the scan are rows of the fetch table, of a
+book. No plate came in with the kind itself, and the rule is shown on a file of the pack,
+changed.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

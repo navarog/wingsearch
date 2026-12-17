@@ -61,6 +61,7 @@ import {
   NOTE_STONE_BY_A_FIRM,
   NOTE_NAME_TIE_FIGURE_NUMBER,
   NOTE_MAKER_BY_TITLE_WORDS,
+  NOTE_YEAR_BY_THE_WORKS_CATEGORY,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2405,6 +2406,27 @@ describe('historical plates', () => {
           expect(groundFacts(noted(titled), (words: string) => words === NOTE_MAKER_BY_TITLE_WORDS ? german : words)).toEqual([german])
         })
       })
+      // The kind for a year that the page of the scan does not give (answered on 17 December 2026).
+      describe('a year that the page of the scan does not give', () => {
+        const byCategory: PlateNote = { kind: 'year-by-the-works-category' }
+        const told = 'The page of this scan gives no date. The year in the credit is the one that the page of the book\'s category at '
+          + 'Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; '
+          + 'which printing of the book the scan shows was not read.'
+
+        it('says that the page gives no date, where the year is from, and that the printing was not read, and has no place', () => {
+          expect(groundFacts(noted(byCategory), english)).toEqual([told])
+          expect(NOTE_YEAR_BY_THE_WORKS_CATEGORY.match(/\{\w+\}/g)).toBeNull()
+          // It gives no year of the plate and does not say when the plate was printed.
+          expect(NOTE_YEAR_BY_THE_WORKS_CATEGORY).not.toMatch(/\d{4}|was printed in|first printing/i)
+          expect(NOTE_YEAR_BY_THE_WORKS_CATEGORY).toMatch(/^The page of this scan gives no date\..*was not read\.$/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Die Seite dieses Scans nennt kein Datum.'
+          const said = (words: string) => words === NOTE_YEAR_BY_THE_WORKS_CATEGORY ? german : words
+          expect(groundFacts(noted(byCategory), said)).toEqual([german])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2650,7 +2672,7 @@ describe('historical plates', () => {
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
-          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words']
+          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
