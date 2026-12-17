@@ -45,7 +45,7 @@ export interface BirdFilter {
 }
 
 /** What a key that reads nothing of a bird's own is sorted as: every kind of card has it, or it is no property of a card. */
-export const ANY_CARD = 'any card'
+export const ANY_CARD = null
 
 type Sorted<Keys> = { [key in keyof Required<Keys>]: BirdFilter | typeof ANY_CARD }
 
