@@ -432,6 +432,8 @@ reckoned from the card data,
 no bonus card,
 and the hummingbirds only for a beak;
 a sentence that takes a bonus card's birds out and one that asks for a power;
+a sentence that names every power colour,
+which narrows no control of the form and is such a filter by what the reducer hands the rule;
 the switches of the kinds of card left as they are and every card back once the filter is taken back;
 a word and a filter together;
 a word that finds only bonus cards beside a filter;
@@ -439,6 +441,7 @@ each control outside the group,
 which lists what it listed;
 and the three queries that exclude nothing.
 Its "rulings view" holds a ruling that hangs only on a bonus card to leaving with that card under such a filter,
+under a sentence that takes a bonus card's birds out as well,
 and to staying where its own text matches,
 on a bonus card that the spec gives such a ruling,
 because no ruling of the card data hangs on one.

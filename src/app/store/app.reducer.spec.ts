@@ -709,6 +709,17 @@ describe('appReducer', () => {
       expect(counts(search({ main: 'birds with no power' }))).toEqual({ birds: 6, hummingbirds: 0, bonus: 0 })
     })
 
+    // This sentence names every power colour, so it narrows no control of the form: the hummingbird cards'
+    // data says white and passes. Only what the sentence asks beyond the form's controls, a power, says that
+    // it is a filter for a bird, and the reducer has to hand that to the rule.
+    it('shows no hummingbird for a sentence that names every power colour, which narrows no control of the form', () => {
+      const state = search({ main: 'hummingbirds with brown, pink, white, teal or yellow powers' })
+      const chips = state.understood.chips.map(chip => chip.words)
+
+      expect(chips).toEqual(['hummingbirds', 'brown', 'pink', 'white', 'teal', 'yellow powers'])
+      expect(counts(state)).toEqual({ birds: 0, hummingbirds: 0, bonus: 0 })
+    })
+
     it('leaves the switches of the kinds of card as they are, and has every card again once the filter is taken back', () => {
       const filtered = search({ nest: only(start.nest, 'bowl') })
       const back = search({}, filtered)
@@ -1468,6 +1479,19 @@ describe('appReducer', () => {
         expect(state.displayedStats.bonusCards).toBe(0)
         // Every other ruling that a bowl nest lists is there.
         expect(rulings(state).length).toBe(47 - 1)
+      })
+
+      // What a sentence asks beyond the form's controls is no key of the query: the reducer hands it to the
+      // rule. Here it shows only in the cards the rulings are drawn from, because the sentence switches the
+      // bonus cards off by itself.
+      it('no longer draws it in for a sentence that takes a bonus card\'s birds out, which sets no control of the form', () => {
+        const sentence = { main: 'birds that are not predators' }
+        const state = withRulings(sentence, made)
+
+        expect(state.understood.chips.map(chip => chip.words)).toEqual(['not predators'])
+        expect(onCartographer(state)).toEqual([])
+        // Every other ruling that the sentence lists is there.
+        expect(rulings(state).length).toBe(rulings(withRulings(sentence)).length - 1)
       })
 
       it('keeps a ruling whose own text matches what was typed', () => {
