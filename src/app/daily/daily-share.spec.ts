@@ -25,6 +25,9 @@ describe('daily share text', () => {
     expect(shareText({ number: 7, rows, result: 'gave', hints: 1 }).split('\n').slice(-2)).toEqual(['💡 1 hint', DAILY_URL])
     expect(shareText({ number: 7, rows: [], result: 'gave', hints: 2 }).split('\n')).toEqual(
       ['Birdle #7 X/8', '💡 2 hints', DAILY_URL])
+    // Three hints since the first is a sentence about the bird: the text says how many, never which.
+    expect(shareText({ number: 7, rows: [], result: 'gave', hints: 3 }).split('\n')).toEqual(
+      ['Birdle #7 X/8', '💡 3 hints', DAILY_URL])
   })
 
   // The whole pool: for every bird that can be the day's, a game of three guesses that ends on it.
@@ -36,12 +39,12 @@ describe('daily share text', () => {
     pool.forEach((answer, index) => {
       const guesses = [pool[(index + 191) % pool.length], pool[(index + 367) % pool.length], answer]
       const rows = guesses.map(guess => compare(valuesOf(guess), valuesOf(answer)))
-      const text = shareText({ number: index + 1, rows, result: 'won', hints: index % 3 })
+      const text = shareText({ number: index + 1, rows, result: 'won', hints: index % 4 })
       const lines = text.split('\n')
       expect(lines[0]).toBe(`Birdle #${index + 1} 3/8`)
       expect(lines[lines.length - 1]).toBe(DAILY_URL)
       for (const line of lines.slice(1, -1))
-        expect(line).toMatch(/^(?:[🟩🟨⬛]{7}|💡 [12] hints?)$/u)
+        expect(line).toMatch(/^(?:[🟩🟨⬛]{7}|💡 [123] hints?)$/u)
       const found = names.find(name => text.includes(name))
       expect(found).withContext(`the text names ${found}`).toBeUndefined()
     })

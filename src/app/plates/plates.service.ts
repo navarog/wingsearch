@@ -55,6 +55,14 @@ export interface PlateLicence {
 }
 
 /**
+ * A `which-figure` note in its form for a sheet that letters more than two names, or shows more
+ * figures than it letters names (answered on 16 December 2026): one more form of that kind, so it
+ * is a type of its own beside `PlateNote`, in whose list the kind stands once. A credit's notes
+ * and the sentence of a note take either type.
+ */
+export type FigureByNames = { kind: 'which-figure', figure: string, by: 'names', birds: string, kinds: string }
+
+/**
  * A note of a plate's credit, as the import writes it from the plate's record. `another-bird`: the
  * plate's own page says that it shows another bird than the card's, and `bird` is that bird in
  * the page's words. `scan-cuts-figure`: the scan ends before the bird does, and `part` is what
@@ -147,6 +155,10 @@ export interface PlateLicence {
  * kind: `figure` is the figure the picture shows, in the record's word (upper, lower, left or
  * right), and `by` what that rests on, the order of the print's two lines or the words of the
  * file's own page.
+ * In its form for a sheet of more than two names or more figures than names (answered on 16
+ * December 2026; `FigureByNames`, a type of its own) `by` is `names`, the order of the
+ * names and of the figures, `figure` is the place of the figure as two readers give it ("middle
+ * left"), and `birds` and `kinds` are how many birds the sheet shows and of how many kinds.
  * `maker-or-direction` (answered on 15 December 2026) is for a print that letters one maker,
  * `maker`, whom the credit names, where the plate's own book says that its stones were drawn
  * either by that maker or under that maker's direction; `assistant` is there where the book's
@@ -271,7 +283,7 @@ export interface PlateCredit {
    * the one thing of the record that its sentence gives. The credit says each in a sentence of its
    * own, after everything else. None for most plates.
    */
-  notes?: PlateNote[]
+  notes?: (PlateNote | FigureByNames)[]
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -856,6 +868,16 @@ export const NOTE_WHICH_FIGURE = phrase('The sheet shows two birds of two kinds 
 // eslint-disable-next-line max-len
 export const NOTE_WHICH_FIGURE_PAGE = phrase('The sheet shows birds of two kinds, and its lettering does not say which figure is which. The picture shows the {figure} bird, which the page of this plate names as this card\'s bird. The other bird is not in the picture.')
 /**
+ * The third wording of which figure of a sheet is the card's bird (answered on 16 December 2026),
+ * for a sheet that letters more than two names, or shows more figures than it letters names,
+ * without figure numbers. It has three places: for how many birds the sheet shows, for how many
+ * kinds they are of, and for where the figure of the picture stands on the sheet. It says that
+ * the figure is taken for the card's bird by the order of the names and of the figures alone,
+ * and never that it is the card's bird; and it ends as the two other wordings end.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_WHICH_FIGURE_NAMES = phrase('The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card\'s bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.')
+/**
  * A book that says its stones were drawn by the lettered maker or under that maker's direction
  * (answered on 15 December 2026). The maker's name, as the print letters it, goes where the braces
  * are. Both sentences say that whose hand drew the stone of this plate is not said; the second is
@@ -987,7 +1009,9 @@ export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bi
    * What the page says of the one its author field
  * names has a second place as well: for the page's words for what that one is. Which figure of
  * a sheet is the card's bird has a second wording: for a choice that rests on the file's own
- * page, where the first rests on the order of the print's two lines. A book that says its stones
+ * page, where the first rests on the order of the print's two lines, and a third with three
+ * places: for a sheet of more than two names, where the choice rests on the order of the names
+ * and of the figures. A book that says its stones
  * were drawn by the lettered maker or under that maker's direction has a second wording too: for
  * a book whose quoted words thank an assistant. And a name that the plate's own book ties has a
  * second wording with a second place: for a name of the book's list under another genus. And a
@@ -997,7 +1021,7 @@ export const NOTE_NAME_TIE_BOOK_LIST_SPELLED = phrase('The plate letters this bi
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
-const noteSentence = (note: PlateNote): NoteSentence | null => {
+const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'file-data-software' && note.file !== undefined)
     return { text: NOTE_FILE_DATA_SOFTWARE_FILE, place: '{file}', fill: note.file }
   if (note.kind === 'name-tie-older' && note.another !== undefined)
@@ -1045,6 +1069,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')
     return { text: NOTE_WHICH_FIGURE_PAGE, place: '{figure}', fill: note.figure }
+  if (note.kind === 'which-figure' && note.by === 'names')
+    // eslint-disable-next-line max-len
+    return { text: NOTE_WHICH_FIGURE_NAMES, place: '{figure}', fill: note.figure, second: { place: '{birds}', fill: note.birds }, third: { place: '{kinds}', fill: note.kinds } }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
