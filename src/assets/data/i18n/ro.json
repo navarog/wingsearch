@@ -15485,6 +15485,9 @@
     },
     "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has {card}, this card's scientific name. The plate bears no number: its number is from its volume's list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.": {
+      "Translated": null
     }
   },
   "parameters": {

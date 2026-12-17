@@ -3196,7 +3196,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `volume-margins-cropped` | a leaf of a book whose record at the Internet Archive, the library's record of the scanned copy, says that some of its plates have cropped margins, and does not say which | the record's words, with their field | "The library's record of the scanned book says: "…". It does not say which plates, so whether this plate is one of them is not known.", with the record's own words on the margins |
 | `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." |
 | `date-of-the-album` | the date of its credit is a span of two years that the date field of its own page gives, which is the span the title of the album ends with, and no reading of the sheet found a year on it | the words of the page's date field and the title of the album, each as the record quotes it; no year of the sheet and nothing else | "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." |
-| `name-tie-catalogue-plate` | a leaf of a book on which no name was read, whose own book gives it a name; under the heading of one species a printed catalogue cites the plate's work, volume and plate under that name, and the list of names under the same heading has a name that Wikispecies gives as the one the card's species was first described under | the name the plate is entered under and what gives the plate that name (`by`: `book`), the first name, the plate's number with the line of the volume's list of plates as each of two readers read it on the picture of its leaf, the catalogue's heading and the heading that follows, and the words of the catalogue (the heading, the line that cites the plate's work, the line with the first name), of the plate's own book and of the page Wikispecies has for the card's scientific name | "A printed catalogue enters this plate under …, the name its own book gives it, in the list of names under the heading of one species. The same list has …, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
+| `name-tie-catalogue-plate` | a leaf of a book on which no name was read, whose own book gives it a name; under the heading of one species a printed catalogue cites the plate's work, volume and plate under that name, and the list of names under the same heading has a name that Wikispecies gives as the one the card's species was first described under | the name the plate is entered under and what gives the plate that name (`by`: `book`), the first name, the plate's number with the line of the volume's list of plates as each of two readers read it on the picture of its leaf, the catalogue's heading and the heading that follows, and the words of the catalogue (the heading, the line that cites the plate's work, the line with the first name), of the plate's own book and of the page Wikispecies has for the card's scientific name | "A printed catalogue enters this plate under …, the name its own book gives it, in the list of names under the heading of one species. The same list has …, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.", or, for a leaf that letters the name itself, where the list of names under the catalogue's heading holds the card's scientific name (`by`: `plate`: the plate's lettering as each of two readers read it in the place of a first name and of the words of Wikispecies, and a pair for each place of the catalogue's line that a machine read with one letter another), "The plate letters this bird …. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has …, this card's scientific name. The plate bears no number: its number is from its volume's list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked." |
 | `printed-name-cut-off` | a leaf of a book whose scan ends above the foot of the plate's title, so that what is left of its letters settles no word; the leaf of text beside the plate is headed with a scientific name, and the volume's list of plates has that name with the plate's number | what is left of the title as each of two readers read it, every letter in doubt in square brackets; the scientific name of the leaf of text's heading and, where it has one, its English name; the heading and the line of the list of plates, each as two readers read it on the picture of its leaf; the plate's number; and the words of the text of the book's scan (the heading, what the leaf says of its plate, the list's line) | "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed … and says of its plate: “…” The book's list of plates has that name as plate …. The book is quoted as a machine read its scan, and the plate's own title was not read." |
 | `maker-line-cut-off` | a leaf of a book whose scan ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone; the credit names no artist, and the plate stands on a ground that asks for none | the margin in which the scan ends (`lower`), where the line stands, in plain words, what each of two readers made of it, with no letter, and the record's words for the book's creator and for the volume, each with its field | "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist." |
 
@@ -5640,6 +5640,43 @@ plate is this plate stays a judgement of the words quoted**, written down in the
 sentence does not say it. The kind is not one of those whose `name` the rule for one numbered
 figure of a sheet of several reads. No plate came in with the kind itself, and the rule is shown
 on the made-up leaf of a book.
+
+**One more form of the kind: the leaf letters the name itself** (answered on 17 December 2026).
+Where a name was read on the plate and that name is no name of the card, the Catalogue can enter
+the plate under the lettered name in the list of names of a species whose list also holds the
+card's scientific name. The list then reaches the card's bird by the card's own name, and there
+is no first name and no step through Wikispecies. The note says that the plate gives the name
+(`by`: `plate`) and holds the plate's lettering as each of two readers read it (`readings`):
+alike, with the name in it and with no figure, for the form is for a plate that bears no number,
+and as the record quotes it from the plate (`read.name`, `"on": "plate"`). `plate` and `list`
+are the plate's number and the line of the volume's list of plates as in the first form; the
+line holds the second word of the lettered name, since such a list can give the genus by a dash
+for the line above. The words quoted are of the catalogue, from under its one heading (the
+heading, the line that cites the plate's work under the lettered name, and a line that holds the
+card's scientific name as a whole name), and, where the note has them, of the text of the scan
+of the plate's own book; a page of Wikispecies is not quoted.
+
+**A place that a machine read with one letter another** is named in the note (`machine`), as a
+pair: the words as the text of the catalogue's scan has them, which stand in the quoted words
+once, and the words as they are printed, which are the same but for ONE letter, in whose place
+the machine gave one or two signs ("B. K. Am." for "B. N. Am."). The import holds the cited
+work, the name and the card's scientific name against the quoted words with such a place read as
+printed, and refuses a pair that differs by more than that letter: nothing else is read into a
+machine's text. `check-fetched.py` finds the words as the text has them. That such a place is a
+machine's misreading stays a judgement, written down in the note; the credit says that the
+catalogue is quoted as a machine read its scan.
+
+The credit is given the lettered name and the card's scientific name, and its sentence, the
+kind's second wording, says which name the plate letters, that a printed catalogue enters this
+plate under that name in the list of names under the heading of one species, that the same list
+has the card's scientific name, that the plate bears no number and its number is from its
+volume's list of plates, that the catalogue is quoted as a machine read its scan, and that no
+present-day authority was asked. A name that was first given to another bird is said by the
+record's own field (`nameOfAnother`, "The ground is said plate by plate"), which may stand
+beside this form where it is the lettered name; a record that names another name there is
+refused. The form for a leaf on which no name was read stands as it was: a note that says
+`by`: `book` is held as before. No plate came in with the form itself, and it is shown on the
+made-up leaf of a book.
 **`printed-name-cut-off`: the scan cuts off the name printed under the plate** (answered on 17
 December 2026). The import asks of every leaf of a book that its record quotes the name the plate
 prints, marked as read on the plate, or says in a note that the leaf letters none

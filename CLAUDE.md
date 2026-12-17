@@ -3334,6 +3334,38 @@ and is refused with the citing line under the next heading,
 with a heading that the text does not have,
 with a catalogue's text that is no row of the fetch table,
 and with a picture of the list of plates that is no row.
+It runs the import on that kind's second form,
+for a plate that letters the name itself,
+on the made-up leaf of a book:
+which passes with the lettered name and the card's scientific name in its credit,
+also without a pair where the machine read the line as it is printed and with a pair for a letter that the machine gave as two signs,
+and is refused with a list that does not hold the card's scientific name or has it only as the beginning of a longer word,
+with a first name,
+with a quote of Wikispecies,
+with a quoted line that is the next heading,
+without a quote of the heading,
+with two readings of the plate's lettering that differ,
+with one reading,
+with a lettering without the name,
+with a lettering that has a number,
+with a lettering that the record does not quote as read on the plate,
+with the card's own name as the lettered name,
+with a line that does not cite the record's work as the text has it and no pair,
+with a pair that differs by two letters,
+with a pair that puts a whole word in,
+with a pair whose words the catalogue's quotes do not have or have twice,
+with a pair that is no pair,
+with a line that cites another author or another plate,
+with a list of plates that gives the name another number,
+with a line of the list for another name,
+with two readings of the list that differ,
+with a list of plates of another volume,
+without a plate number,
+with a name of another bird in the record that is not the lettered name,
+beside the note for a printed name that the scan cuts off,
+with a sentence typed into it,
+and on a file of Wikimedia Commons;
+and it holds the first form to refusing a reading of a plate's lettering.
 It runs the import on the kind for a printed name that the scan cuts off,
 on the made-up leaf of a book,
 whose record is made to quote no name as read on the plate:
@@ -20468,6 +20500,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and nothing quotes it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **That kind has a second form** (answered on 17 December 2026), for a leaf that letters the name itself, where the list of names under the catalogue's one heading holds the card's scientific name.
+  The note then says that the plate gives the name (`by`: `plate`) and has the plate's lettering as each of two readers read it (`readings`),
+  alike,
+  with the name in it and with no figure,
+  as the record quotes it from the plate;
+  it has no first name and quotes no page of Wikispecies,
+  and a line quoted from under the catalogue's one heading holds the card's scientific name as a whole name.
+  The line of the volume's list of plates holds the second word of the lettered name, since such a list can give the genus by a dash for the line above.
+  A place of the catalogue's quoted words that a machine read with one letter another is named as a pair (`machine`):
+  the words as the text of the scan has them,
+  which stand in the quoted words once,
+  and the words as they are printed,
+  which differ by one letter alone,
+  in whose place the machine gave one or two signs.
+  The cited work, the name and the card's scientific name are held with such a place read as printed, and `check-fetched.py` finds the words as the text has them.
+  The record's own name of another bird (`nameOfAnother`) may stand beside this form where it is the lettered name.
+  The credit is given the lettered name and the card's scientific name,
+  and its sentence,
+  in a second wording,
+  says which name the plate letters,
+  that a printed catalogue enters this plate under that name in the list of names under the heading of one species,
+  that the same list has the card's scientific name,
+  that the plate bears no number and its number is from its volume's list of plates,
+  that the catalogue is quoted as a machine read its scan,
+  and that no present-day authority was asked.
+  The import refuses the form with a first name,
+  with a quote of Wikispecies,
+  where no quoted line of the catalogue holds the card's scientific name,
+  where the two readings of the plate's lettering differ,
+  do not hold the name,
+  have a figure or are not quoted by the record as read on the plate,
+  with a pair that differs by more than one letter or whose words do not stand in the catalogue's quoted words once,
+  where the line read as printed does not cite the record's work or the plate's number,
+  where the record names another name as read on the plate,
+  and with a sentence typed into it.
+  The form for a leaf on which no name was read stands as it was.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED` in `plates.service.ts`).
+  No plate came in with the form itself.
   `printed-name-cut-off`:
   a printed name that the scan cuts off;
   the scan of a leaf of a book ends above the foot of the plate's title,

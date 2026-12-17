@@ -231,7 +231,7 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
-  | { kind: 'name-tie-catalogue-plate', name: string, first?: string }
+  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string }
   | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
   | { kind: 'maker-line-cut-off' }
 
@@ -1016,6 +1016,19 @@ export const NOTE_PRINTED_NAME_CUT_OFF = phrase('The scan cuts off the name prin
 export const NOTE_MAKER_LINE_CUT_OFF = phrase('The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.')
 
 /**
+ * The second wording of a name tied through a printed catalogue that enters the very plate (answered
+ * on 17 December 2026): for a leaf that letters the name itself, where the list of names under the
+ * catalogue's one heading holds the card's scientific name. `{name}` is the name the plate letters,
+ * under which the catalogue enters it, and `{card}` the card's scientific name. The sentence does not
+ * say that the catalogue's plate is this plate for certain: it says that the plate bears no number and
+ * where its number is from, that the catalogue is quoted as a machine read its scan, and that no
+ * present-day authority was asked. A name that was first given to another bird is said by the credit's
+ * own sentence for that (`NAME_OF_ANOTHER`).
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED = phrase('The plate letters this bird {name}. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has {card}, this card\'s scientific name. The plate bears no number: its number is from its volume\'s list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1088,6 +1101,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined)
+    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
     const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
     return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }
