@@ -67,7 +67,11 @@ merely its words somewhere on the page. The row "Keywords" holds a list, and a n
 keyword of it: this script finds that keyword as one whole item of the row's list. A record with the note for a file whose embedded data name
 a program while its page says nothing of a change ("file-data-software") is held to that page: its
 file history lists one version, it has no field "Other versions", and the comment of the version
-that the note quotes (the field "file history") stands in the file history's one entry.
+that the note quotes (the field "file history") stands in the file history's one entry. Where such
+a note quotes the file itself, with the address of the record's scan (answered on 16 December
+2026: a page that shows no table of the file's embedded data), this script finds the quoted words
+in the fetched file, in plain letters or two bytes a letter, and holds the fetched page to showing
+no such table.
 
 A page can state a licence in the words of the one who holds the copyright: "I, the copyright holder
 of this work, hereby publish it under the following license". Whom such a licence asks to be named is
@@ -460,6 +464,10 @@ def quotes(records, decisions):
         for note in record.get('notes') or []:
             for entry in note.get('quotes') or [] if isinstance(note, dict) else []:
                 if not isinstance(entry, dict) or 'on' in entry:
+                    continue
+                # Words of the file itself, which a note on a file's data quotes with the address of the record's scan
+                # (answered on 16 December 2026), are no words of a page: they are looked for in the fetched file below.
+                if note.get('kind') == FILE_DATA_SOFTWARE and 'in' in entry and entry['in'] == record['fetched']['rendition']['address']:
                     continue
                 of_record = page.startswith(ARCHIVE_RECORD) and 'in' not in entry
                 yield f'{key} notes ({note.get("kind")})', entry.get('in', page), entry.get('words', ''), entry.get('field', '') if of_record else None
@@ -965,6 +973,22 @@ def main():
                     if not (entries and squash(str(entry.get('words', ''))) and squash(str(entry.get('words', ''))) in squash(entries[0])):
                         problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page does not say {entry.get("words")!r} in the file '
                                         f'history\'s entry for the file\'s one version ({address})')
+            # (answered on 16 December 2026) The kind's second form quotes the file itself, with the address of the
+            # record's scan: the words stand in the fetched file, in plain letters or two bytes a letter, which is how
+            # a picture file's own block of data writes the name of a program; and the fetched page shows no table of
+            # the file's embedded data, or the note would quote that table's rows.
+            scan = record['fetched']['rendition']
+            for entry in software.get('quotes') or []:
+                if not (isinstance(entry, dict) and 'in' in entry and entry['in'] == scan['address']):
+                    continue
+                said, path = str(entry.get('words', '')), found.get(scan['sha256'])
+                if table_rows:
+                    problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page shows a table of the file\'s embedded data '
+                                    f'({len(table_rows)} row(s)): the note quotes the file itself only where its page shows no such '
+                                    f'table, and the rows of the table where it shows one ({address})')
+                if path is not None and not (said and any(said.encode(coding) in path.read_bytes() for coding in ('utf-8', 'utf-16-be', 'utf-16-le'))):
+                    problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched file does not hold {said!r}, in plain letters or two '
+                                    f'bytes a letter ({scan["address"]})')
         # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
         # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
         # reads no page, so a row that the record leaves out would never be held to that.

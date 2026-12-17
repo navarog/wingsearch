@@ -27,17 +27,18 @@ export const HOME_WORDS = phrase('Wingsearch, unofficial fan site: all cards')
  * page while the site has that page. They are made by the shell, in the shell's order, because the
  * rules link opens and closes its page and has to hear of an address before the list does.
  *
- * The link to the list and the door "Cards" lead to the list's own address. On the list the router
- * is at that address already, whatever is searched for and filtered (the view is no part of what
- * the router routes on), so a press moves nothing in the address and takes nothing away: it brings
- * the page to its top. On Birdle they are the way to the list, and the band is the one way between
- * the two pages.
- *
  * Above the list, in a window from 1024px wide, the band is the head's tall form, and its name,
  * bird and doors have twins in the search row for the thin form (ThinHeadComponent). The band
  * draws the two lines that say which form the head has, and shows what the form leaves it: while
  * the head is thin its name is not shown, said or given the keyboard, and neither are its bird and
  * its doors where the thin head has them (HeadForm says all of it).
+ *
+ * The link to the list and the door "Cards" lead to the list's own address. On the list the router
+ * is at that address already, whatever is searched for and filtered (the view is no part of what
+ * the router routes on), so a press moves nothing in the address and takes nothing away: it brings
+ * the page to its top. On Birdle they are the way to the list, and the band's doors are the way
+ * between the two pages. (On a touch screen a finger that drags the page sideways is a second way,
+ * which leads where the door leads and tells the count no name, a door's neither: page-swipe.)
  */
 @Component({
   standalone: false,

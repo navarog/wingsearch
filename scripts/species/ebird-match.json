@@ -1371,8 +1371,12 @@
    "card": "Rufous-Naped Wren",
    "set": "americas",
    "method": "override",
-   "reason": "eBird split Rufous-naped Wren into Veracruz Wren (Campylorhynchus rufinucha), Sclater's Wren and Rufous-backed Wren. The card lists Central America and names the pre-split species; nothing on it picks one. No eBird link rather than a guess.",
-   "code": null
+   "reason": "eBird split Rufous-naped Wren into Veracruz Wren (Campylorhynchus rufinucha), Sclater's Wren and Rufous-backed Wren. The card lists Central America and names the pre-split species; nothing on it picks one by its English name. Its scientific name would pick the Veracruz Wren, because Campylorhynchus rufinucha is now that species alone, and the card's mark fits all three: on this game's cards the Central America mark stands on most birds of Mexico too, and the English Wikipedia article of each of the three names Mexico. But the articles of the Veracruz Wren and of Sclater's Wren (Campylorhynchus humilis, eBird's Russet-naped Wren) name no country but Mexico, and only the Rufous-backed Wren's (Campylorhynchus capistratus) names lands beyond Mexico, as far as Costa Rica. So the links go to the Rufous-backed Wren, the one of the three whose article names Central American lands beyond Mexico, and not to the species that kept the printed name (chosen on 17 December 2026 from those three articles). It is one of the three species the card's bird was split into, not the whole of it: the map of recorded sightings goes on counting all three, as far as they are filed under the card's name.",
+   "code": "runwre4",
+   "ebirdName": "Rufous-backed Wren",
+   "ebirdSci": "Campylorhynchus capistratus",
+   "wikidata": "Q12255626",
+   "wikidataBy": "eBird code"
   },
   "Cardellina canadensis": {
    "card": "Canada Warbler",

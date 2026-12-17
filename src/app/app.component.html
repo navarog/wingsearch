@@ -35,6 +35,24 @@ footer begins at the window's foot or under it (app.component.scss). -->
   }
 </div>
 
+<!-- The puzzle as it stands beside the list's page while a finger drags that page away (PageSwipe):
+drawn into the drag's own layer, which lies over the window, takes no press and is kept from a
+screen reader, and taken out again when the drag is over. It is the puzzle's room in the box it
+has on Birdle's page, and the shell puts a copy of the band above it, as the band stands above the
+puzzle (page-swipe/band-beside.ts): the band itself is drawn once, above. The puzzle's page is told
+that it is not the page yet, and does nothing of what it does when its door opens it. -->
+<ng-template #puzzleBeside>
+  <div class="first-screen of-puzzle">
+    <div class="puzzle-room">
+      @if (dailyPage(); as page) {
+        <ng-container *ngComponentOutlet="page; injector: beside" />
+      } @else {
+        <div class="daily-wait"></div>
+      }
+    </div>
+  </div>
+</ng-template>
+
 @if (!onDaily()) {
   <!-- The search form draws the search row, the row under it and the filters, and lays out what is
   handed to it here: the list, beside the filters or under the row. -->

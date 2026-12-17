@@ -19,6 +19,9 @@ import { test, expect, expectPath, filtersButton, filtersOpen, firstPage, openFi
 // the tab, and is nothing new on the visitor's device. The list's address says the view again once
 // the list is shown. Back and Forward show every entry's own view, as before; an address shows what
 // it asks for; and a puzzle that no list was left for leads to the plain list at its top.
+// (An entry that Back or Forward reaches from the puzzle, and that shows the view the puzzle's entry
+// keeps, stands at the place that entry keeps as well, and a finger's drag is a door:
+// swipe-birdle.spec.ts.)
 //
 // What "as it was left" is read by: the address's query, the search field, the tiles and steps
 // that are pressed, the chips of what is set, the line that counts the cards and the names of the
@@ -328,7 +331,7 @@ test('by the site\'s name, where the band holds it, the list is as it was left',
   const left = await leaveBy(page, noted, birdleDoor(page))
 
   if (page.viewportSize().width < NAME_FROM) {
-    // A window narrower than 1024px has no such link: "Cards" is the one way.
+    // A window narrower than 1024px has no such link: "Cards" is the one door.
     await expect(home(page)).toBeHidden()
     return
   }
@@ -717,12 +720,13 @@ test('the place, far down: a list that is left from far down the page, by a clic
   await rests(page)
   expect((await read(page)).y, 'and stays where the wheel left it').toBeLessThan(stood - 100)
 
-  // Back and Forward are as before: the list's first entry is drawn anew, with its first cards.
+  // The browser's Back from the puzzle shows the list's first entry where it was left for the puzzle, as a
+  // door does (since December 2026; until then that entry was drawn anew, at its top with its first cards).
   await page.goBack()
   await onThePuzzle(page)
   await page.goBack()
   await expectPath(page, '')
-  await expect(tiles(page), 'Back to the list\'s first entry: its first page, as before').toHaveCount(firstPage(page))
+  await asLeft(page, left, 'after the browser\'s Back to the list\'s first entry')
   await page.goForward()
   await onThePuzzle(page)
 

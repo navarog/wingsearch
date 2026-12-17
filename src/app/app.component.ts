@@ -1,5 +1,8 @@
-import { Location } from '@angular/common'
-import { Component, OnInit, Type, effect, inject, signal } from '@angular/core'
+import { DOCUMENT, Location } from '@angular/common'
+import {
+  Component, ElementRef, EmbeddedViewRef, Injector, OnInit, TemplateRef, Type, ViewContainerRef, afterNextRender, effect, inject, signal,
+  viewChild,
+} from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { MatDialog } from '@angular/material/dialog'
 import { MatIconRegistry } from '@angular/material/icon'
@@ -12,11 +15,17 @@ import { COUNT_WORDS, CountService, knownAddress, pageKind } from './count.servi
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
+import { ListPlaceService } from './list-place'
 import { NewVersion } from './new-version/new-version.service'
+import { bandAbovePuzzle } from './page-swipe/band-beside'
+import { KeptList } from './page-swipe/kept-list'
+import { DRAWN_BESIDE, PageSwipe } from './page-swipe/page-swipe.service'
+import { SwipePage } from './page-swipe/swipe-rules'
 import { openPlateCredits } from './plates/plate-credits-dialog.component'
 import { SITE_BUILD } from './site-stamp'
 import { rulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
+import { ADDRESS_BAR } from './view-address.service'
 
 /** The kind a file of the puzzle's code is counted as when it does not arrive. */
 const PUZZLE_CODE: FileKind = 'birdle'
@@ -34,6 +43,13 @@ export class AppComponent implements OnInit {
   private dialog = inject(MatDialog)
   private tabTitle = inject(Title)
   private lookup = inject(TranslatePipe)
+  private document = inject(DOCUMENT)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
+  private views = inject(ViewContainerRef)
+  private injector = inject(Injector)
+  private places = inject(ListPlaceService)
+  private bar = inject(ADDRESS_BAR)
+  private swipe = inject(PageSwipe)
 
   title = 'wingsearch'
 
@@ -49,6 +65,17 @@ export class AppComponent implements OnInit {
   readonly dailyPage = signal<Type<unknown> | null>(null)
   readonly dailyFailed = signal(false)
   readonly dailyWords = SHELL_WORDS
+
+  /**
+   * The puzzle under its band, as it is drawn beside the list while a finger drags the list away
+   * (PageSwipe): a part of this template that is drawn into the drag's own layer, outside the page.
+   */
+  private readonly puzzleBeside = viewChild.required<TemplateRef<unknown>>('puzzleBeside')
+  private besideView: EmbeddedViewRef<unknown> | null = null
+  /** What a puzzle's page that is drawn beside the list is made with: it is told that it is not the page yet. */
+  readonly beside = Injector.create({ providers: [{ provide: DRAWN_BESIDE, useValue: true }], parent: this.injector })
+  /** The list's page as it was left for the puzzle, to be shown beside the puzzle while a finger drags the puzzle away. */
+  private kept: KeptList | null = null
 
   constructor() {
     const registry = inject(MatIconRegistry)
@@ -98,6 +125,50 @@ export class AppComponent implements OnInit {
       })
     // And whether the list shows no card, once it has rested.
     inject(CountList).follow()
+    // On a touch screen a finger that drags the list's page sideways leads to Birdle, and back:
+    // the page follows the finger, and the other page is drawn beside it.
+    this.swipe.follow({
+      root: this.host,
+      page: () => this.shown(),
+      beside: (to, layer) => this.drawBeside(to, layer),
+      gone: () => this.takeBeside(),
+    })
+  }
+
+  /** The page a finger can drag away: the list's at the list's own address, Birdle's at its own, and no other. */
+  private shown(): SwipePage | null {
+    const kind = pageKind(this.router.url)
+    return this.onDaily() ? kind === 'birdle' ? 'puzzle' : null : kind === 'list' ? 'list' : null
+  }
+
+  /**
+   * Draws the page a drag leads to into the drag's layer. The puzzle is the puzzle itself under
+   * its band, told that it is not the page yet; its code is asked for now, and until it has
+   * arrived the layer shows the room the page shows while it waits. The list is the list as it was
+   * left for this entry of the puzzle, where that was kept; where it was not (the page was loaded
+   * anew on the puzzle, or an address opened it), the layer stays the page's plain ground, and the
+   * list is seen when it is drawn.
+   */
+  private drawBeside(to: SwipePage, layer: HTMLElement) {
+    if (to === 'puzzle') {
+      this.loadDaily()
+      const view = this.besideView = this.views.createEmbeddedView(this.puzzleBeside())
+      view.detectChanges()
+      // Above the puzzle's room, the band as it stands above the puzzle: a copy of the page's own.
+      const band = this.host.querySelector('app-site-band')
+      const screen = view.rootNodes.find(node => node instanceof HTMLElement) as HTMLElement | undefined
+      if (band)
+        screen?.prepend(bandAbovePuzzle(band))
+      layer.append(...view.rootNodes)
+    } else if (this.kept?.fits(this.bar.left()))
+      this.kept.show(layer)
+  }
+
+  /** Takes out of the drag's layer what was drawn into it. */
+  private takeBeside() {
+    this.besideView?.destroy()
+    this.besideView = null
+    this.kept?.hide()
   }
 
   /**
@@ -117,7 +188,20 @@ export class AppComponent implements OnInit {
   private showDaily(daily: boolean) {
     if (daily === this.onDaily())
       return
+    // The list's page as it stands, read before the list is taken off the page: kept for a finger
+    // that drags the puzzle away again (KeptList). Only where a finger has touched the page.
+    const kept = daily && this.swipe.touched ? KeptList.of(this.document, this.host, this.places.now()) : null
+    // A list that was kept is the list of the puzzle's entry that is left now: it is shown no more
+    // once the drag that showed it is over, and no later drag shows it.
+    this.kept = null
     this.onDaily.set(daily)
+    if (kept)
+      // The list is off the page, and the puzzle's entry has been given what was left for it.
+      afterNextRender(() => {
+        kept.settle(this.bar.left())
+        if (this.onDaily())
+          this.kept = kept
+      }, { injector: this.injector })
     if (daily) {
       // A card's dialog that Back or Forward left behind belongs to the list.
       this.dialog.closeAll()

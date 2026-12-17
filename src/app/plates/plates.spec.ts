@@ -20,6 +20,7 @@ import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
+  GROUND_TEXT_PAINTING,
   SHOWS_FEMALE,
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
   NOTE_MAKER_LINE_UNREAD, NOTE_MAKER_LINE_UNREAD_BESIDE, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
@@ -53,9 +54,11 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_FILE_DATA_SOFTWARE_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
-  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
+  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
+  groundKey, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
   scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
@@ -218,6 +221,39 @@ describe('historical plates', () => {
       expect(GROUND_TEXT['died-by-1955'].match(/\{\w+\}/g)).toEqual(['{artist}', '{died}', '{year}'])
       for (const [ground, words] of Object.entries(GROUND_TEXT))
         if (ground !== 'died-by-1955') expect(words).withContext(ground).not.toContain('{')
+    })
+
+    // The ground of a drawing or a painting that was made by 1849 (answered on 16 December 2026): its line says
+    // which of the two the sheet is, that its date is when it was made, as its page gives it, and why that makes
+    // it free to show. It says nothing of a print, of a publication, of a person or of a year of anybody's death,
+    // and it has no place: the year stands in the credit's first line.
+    it('says of a sheet that was made by 1849 that it is a drawing, or a painting, dated by when it was made', () => {
+      const english = (words: string) => words
+      const drawn: PlateCredit = { ...plate, ground: 'made-by-1849', made: 'drawing', last: undefined, died: undefined, year: '1791–1792' }
+      const line = 'Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, '
+        + 'so whoever made it cannot have died after 1955, which is more than 70 years ago'
+      expect(GROUND_TEXT['made-by-1849']).toBe(line)
+      expect(GROUND_TEXT_PAINTING).toBe(line.replace('a drawing', 'a painting'))
+      expect(groundKey(drawn)).toBe(GROUND_TEXT['made-by-1849'])
+      expect(groundLine(drawn, english)).toBe(line)
+      expect(groundLine({ ...drawn, made: 'painting' }, english)).toBe(line.replace('a drawing', 'a painting'))
+      expect(groundKey({ ...drawn, made: 'painting' })).toBe(GROUND_TEXT_PAINTING)
+      // Only that ground has a second line: a painting on another ground is told by its ground's own.
+      expect(groundKey({ ...plate, made: 'painting' })).toBe(GROUND_TEXT.artist)
+      expect(groundDetail(drawn)).toBe('')
+      expect(groundFill(drawn)).toBeUndefined()
+      expect(groundFacts(drawn, english)).toEqual([])
+      for (const words of [GROUND_TEXT['made-by-1849'], GROUND_TEXT_PAINTING]) {
+        expect(words).toMatch(/^Public domain: /)
+        expect(words).not.toContain('{')
+        expect(words).not.toMatch(/print|publish|died in|Commons|Wikimedia|Archive/i)
+      }
+      // In another language: the translation of the sheet's own line, and English that says so where there is none.
+      const german = (words: string) => words === GROUND_TEXT_PAINTING ? 'Gemeinfrei: ein Gemälde' : words
+      expect(groundLine({ ...drawn, made: 'painting' }, german)).toBe('Gemeinfrei: ein Gemälde')
+      expect(groundLine(drawn, german)).toBe(line)
+      expect(groundInEnglish({ ...drawn, made: 'painting' }, german, words => words !== GROUND_TEXT_PAINTING)).toBeFalse()
+      expect(groundInEnglish(drawn, german, words => words !== GROUND_TEXT_PAINTING)).toBeTrue()
     })
 
     // The whole line, as the page's plate and the list of credits show it. The line with places is filled like
@@ -2130,6 +2166,95 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for an artist's line that is no person's name (answered on 16 December 2026).
+      describe('an artist\'s line that is the page\'s name for whoever drew an album\'s unsigned sheets', () => {
+        const note: PlateNote = { kind: 'maker-not-a-person' }
+        const told = 'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; '
+          + 'it is not the name of a known person, and who drew this sheet is not known.'
+
+        it('says whose name the credit gives, that it is no known person\'s, and that who drew this sheet is not known', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          // It has no place, so it can name nobody: not a person, and not to whom the sheets were attributed before.
+          expect(NOTE_MAKER_NOT_A_PERSON.match(/\{\w+\}/g)).toBeNull()
+          expect(told).not.toMatch(/attribut/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Der Name ist der, den die Seite für die Zeichner der unsignierten Blätter eines Albums angibt; '
+            + 'wer dieses Blatt zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(note), (words: string) => words === NOTE_MAKER_NOT_A_PERSON ? german : words)).toEqual([german])
+        })
+
+        it('stands after the note for a sheet on which no maker\'s line was found, each said once', () => {
+          const unlettered: PlateNote = { kind: 'maker-not-lettered', role: 'author' }
+          const both = groundFacts(noted(unlettered, note), english)
+          expect(both.length).toBe(2)
+          expect(both[0]).toBe('No signature and no maker\'s line was found on the picture, so the credit names the author its page gives.')
+          expect(both[1]).toBe(told)
+        })
+      })
+
+      // The kind for a date that is the span of years of an album (answered on 16 December 2026).
+      describe('a date that is the span of years of an album', () => {
+        const note: PlateNote = { kind: 'date-of-the-album' }
+        const told = 'The date in the credit is the span of years its page gives for the album the sheet is from; '
+          + 'the year in which this sheet was drawn was read nowhere.'
+
+        it('says that the date is the album\'s span and that the sheet\'s own year was read nowhere', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          // It has no place and no figure, so it gives no year for the sheet.
+          expect(NOTE_DATE_OF_THE_ALBUM.match(/\{\w+\}/g)).toBeNull()
+          expect(told).not.toMatch(/\d/)
+          // It says nothing of a print or of a publication: a drawing was made, and this one is not known to have been printed.
+          expect(told).not.toMatch(/print|publish|publication|came out|edition|volume/i)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Das Datum ist die Spanne der Jahre, die die Seite für das Album angibt; '
+            + 'das Jahr dieses Blattes wurde nirgends gelesen.'
+          expect(groundFacts(noted(note), (words: string) => words === NOTE_DATE_OF_THE_ALBUM ? german : words)).toEqual([german])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const unlettered: PlateNote = { kind: 'maker-not-lettered', role: 'author' }
+          expect(groundFacts(noted(unlettered, note), english).slice(-1)).toEqual([told])
+          expect(groundFacts(noted(unlettered, note), english).length).toBe(2)
+        })
+      })
+
+      // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
+      // from the file itself where its page shows no table of them.
+      describe('a file whose own data name a program, where its page shows no table of them', () => {
+        const note: PlateNote = { kind: 'file-data-software', file: 'A Photo Editor 10.0' }
+        const told = 'The data stored in the picture file name A Photo Editor 10.0; they were read from the file itself, '
+          + 'since the page of this plate shows no table of them, and that page says nothing of a change to the picture.'
+
+        it('says what the file\'s data name, that they were read from the file itself, and that its page tells of no change', () => {
+          expect(groundFacts(noted(note), english)).toEqual([told])
+          expect(NOTE_FILE_DATA_SOFTWARE_FILE.match(/\{\w+\}/g)).toEqual(['{file}'])
+          // It says neither that the picture was changed nor that it was not.
+          expect(NOTE_FILE_DATA_SOFTWARE_FILE).not.toMatch(/was changed|not changed|unchanged|edited|retouch|looked at/)
+        })
+
+        it('leaves the kind\'s first wording to a credit that has the rows of the page\'s table', () => {
+          const rows: PlateNote = { kind: 'file-data-software', rows: 'Software used: A Photo Editor 10.0' }
+          expect(groundFacts(noted(rows), english)).toEqual([
+            'The page of this plate shows data stored in the picture file (Software used: A Photo Editor 10.0) '
+              + 'and says nothing of a change to the picture.',
+          ])
+        })
+
+        it('is said in a language\'s own words where the language has them, with the file\'s words where it puts them', () => {
+          const german = 'Aus der Bilddatei selbst gelesen: {file}. Die Seite sagt nichts von einer Änderung des Bildes.'
+          const words = (text: string) => text === NOTE_FILE_DATA_SOFTWARE_FILE ? german : text
+          expect(groundFacts(noted(note), words)).toEqual([german.replace('{file}', 'A Photo Editor 10.0')])
+          // A translation that has lost the place is not used.
+          const short = 'Die Seite sagt nichts von einer Änderung des Bildes.'
+          const lost = (text: string) => text === NOTE_FILE_DATA_SOFTWARE_FILE ? short : text
+          expect(groundFacts(noted(note), lost)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -2340,7 +2465,8 @@ describe('historical plates', () => {
           'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-          'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped']
+          'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
+          'maker-not-a-person', 'date-of-the-album']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
