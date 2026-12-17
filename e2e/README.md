@@ -1940,11 +1940,12 @@ what the clicks write,
 a reload,
 Back and Forward,
 and addresses as the site wrote them before the filters were tiles,
-which must open the lists they opened then:
+which must open the birds they opened then:
 one colour switched off,
 several filters,
 no colour at all,
-which is one chip for the group,
+which is one chip for the group and a list without a card,
+because a filter for a bird lists no bonus card,
 and neither beak.
 It taps twice at the places two tiles had when the first tap was made (on the phone with a touch) and expects both filters: the tiles must not move when the first tap makes the list short.
 At widths from 320px to 599px it holds every tile and step to its place under the full list, a short one and one without a bird.
@@ -4793,7 +4794,8 @@ on a phone 320px wide the number stands on the button's corner,
 inside the window,
 and the row is as tall as without it;
 and a group's head is as tall with five foods named as with none.
-Twenty-one addresses that the site wrote before the filters were tiles open to the lists they opened to, four a test, and each is left as it was written.
+Twenty-one addresses that the site wrote before the filters were tiles open to the birds they opened to, four a test, and each is left as it was written.
+The hummingbird cards that fit are listed with them where the address reads the sets or a beak, and not for any other filter of a bird, by which they were once listed for what their data fills in.
 The count is told a step, a field, a pill, the flightless birds and a chip by their names, under the published name with the count's stand-in, and no request holds a number that was typed.
 Every text of the open filters and of the chips is held to its line against its ground,
 with tiles on and left out,
