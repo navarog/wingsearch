@@ -59,6 +59,7 @@ import {
   NOTE_MAKER_LINE_CUT_OFF,
   NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED,
   NOTE_STONE_BY_A_FIRM,
+  NOTE_NAME_TIE_FIGURE_NUMBER,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2358,6 +2359,32 @@ describe('historical plates', () => {
           expect(groundFacts(noted(firm), words => words === NOTE_STONE_BY_A_FIRM ? lost : words)).toEqual([told])
         })
       })
+      // The kind for a figure of a page of several that the number printed beside it ties to its bird (answered on
+      // 17 December 2026).
+      describe('a figure tied to its bird by the number printed beside it', () => {
+        const numbered: PlateNote = { kind: 'name-tie-figure-number', page: '157', number: '419', race: 'Nyctidromus albicollis merrilli' }
+        const told = 'The page of this scan names no bird: the scan is page 157 of its book. '
+          + 'Beside the figure the print letters the number 419 alone; the text of that number on the same page names the bird '
+          + 'Nyctidromus albicollis merrilli, the name of a race of this card\'s species, broken over two lines, '
+          + 'and the book\'s table of its birds gives that name with that page. '
+          + 'The credit names the card\'s bird and does not say the race.'
+
+        it('says that the page names no bird, what ties the figure to its text, and that the credit does not say the race', () => {
+          expect(groundFacts(noted(numbered), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_FIGURE_NUMBER.match(/\{\w+\}/g)).toEqual(['{page}', '{number}', '{race}'])
+          // It does not call the race the card's bird, and does not say that the figure shows that race.
+          expect(NOTE_NAME_TIE_FIGURE_NUMBER).not.toMatch(/shows|is the card's bird|this card's bird is/i)
+          expect(NOTE_NAME_TIE_FIGURE_NUMBER).toMatch(/the name of a race of this card's species.*does not say the race\.$/)
+        })
+
+        it('puts its three things where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Neben der Figur steht nur die Zahl {number}; ihr Text nennt den Vogel {race}. Seite {page}.'
+          expect(groundFacts(noted(numbered), words => words === NOTE_NAME_TIE_FIGURE_NUMBER ? german : words))
+            .toEqual(['Neben der Figur steht nur die Zahl 419; ihr Text nennt den Vogel Nyctidromus albicollis merrilli. Seite 157.'])
+          const lost = 'Neben der Figur steht nur die Zahl {number}; ihr Text nennt den Vogel {race}.'
+          expect(groundFacts(noted(numbered), words => words === NOTE_NAME_TIE_FIGURE_NUMBER ? lost : words)).toEqual([told])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2603,7 +2630,7 @@ describe('historical plates', () => {
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
-          'stone-by-a-firm']
+          'stone-by-a-firm', 'name-tie-figure-number']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -16139,6 +16139,9 @@
     },
     "The plate also letters the imprint of a firm, {firm}, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago.": {
       "Translated": null
+    },
+    "The page of this scan names no bird: the scan is page {page} of its book. Beside the figure the print letters the number {number} alone; the text of that number on the same page names the bird {race}, the name of a race of this card's species, broken over two lines, and the book's table of its birds gives that name with that page. The credit names the card's bird and does not say the race.": {
+      "Translated": null
     }
   },
   "parameters": {

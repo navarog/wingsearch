@@ -3071,6 +3071,12 @@ the plate on stone and coloured it; the record of the book names the firm and sa
 plates bear its imprint. A firm has no year of death, and who of its hands worked on the stone
 was read nowhere. The plate stands on the ground of a painter who died by 1955, which counts who
 drew it, and the credit names the firm and says so (`stone-by-a-firm`).
+*A figure tied to its bird by the number printed beside it* (answered on 17 December 2026). A
+file whose own page names no bird: a page of a book with several figures, each with a number
+beside it and the text of that number on the same page. The text names the bird with the card's
+scientific name and the name of a race after it, broken over two lines, and the book's table of
+its birds gives that name with the page. The credit says so, names the card's bird and does not
+say the race (`name-tie-figure-number`). "How a name is tied", below, has it.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3212,6 +3218,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `printed-name-cut-off` | a leaf of a book whose scan ends above the foot of the plate's title, so that what is left of its letters settles no word; the leaf of text beside the plate is headed with a scientific name, and the volume's list of plates has that name with the plate's number | what is left of the title as each of two readers read it, every letter in doubt in square brackets; the scientific name of the leaf of text's heading and, where it has one, its English name; the heading and the line of the list of plates, each as two readers read it on the picture of its leaf; the plate's number; and the words of the text of the book's scan (the heading, what the leaf says of its plate, the list's line) | "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed … and says of its plate: “…” The book's list of plates has that name as plate …. The book is quoted as a machine read its scan, and the plate's own title was not read." |
 | `maker-line-cut-off` | a leaf of a book whose scan ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone; the credit names no artist, and the plate stands on a ground that asks for none | the margin in which the scan ends (`lower`), where the line stands, in plain words, what each of two readers made of it, with no letter, and the record's words for the book's creator and for the volume, each with its field | "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist." |
 | `stone-by-a-firm` | a leaf of a book on the ground of a painter who died by 1955 that letters, beside the line of the one who drew it, the imprint of a firm that put it on stone and coloured it; the record of the book names the firm, and two readers read the imprint with letters in doubt | the firm's name as the record of the book gives it, the imprint as each of two readers read it, each doubted letter in square brackets, and the record's words for the firm (its creator's field, with no year) and for what its imprint says it did, each with its field | "The plate also letters the imprint of a firm, …, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago." |
+| `name-tie-figure-number` | a file whose own page names no bird, which is one figure of a page of a book with several: beside the figure the print letters a number alone, the text of that number on the same page names the bird with the card's scientific name and the name of a race after it, broken over two lines, and the book's table of its birds gives that name with the page | the number beside the figure, the head of the text of that number, the line after it and the page's number at the foot of the leaf, each as two readers read it, alike; the name the two lines print (`race`); and the words of the file's own page for the page's number, of the text of one scan of the book for the line of its table, of the record of that scan for its title, and of the page Wikispecies has for the card's scientific name for the race | "The page of this scan names no bird: the scan is page … of its book. Beside the figure the print letters the number … alone; the text of that number on the same page names the bird …, the name of a race of this card's species, broken over two lines, and the book's table of its birds gives that name with that page. The credit names the card's bird and does not say the race." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5788,6 +5795,79 @@ that the plate's own title was not read. **It gives no letter of the cut title.*
 reaches the card's bird is another note's (`name-tie-catalogue-plate`, whose `by` is `book` for
 such a leaf), and the two stand in one record. No plate came in with the kind itself, and the
 rule is shown on the made-up leaf of a book.
+**`name-tie-figure-number`: the number printed beside a figure ties it to its text** (answered on
+17 December 2026). A page of a key to birds holds several small figures, each with a number
+beside it and nothing else, and beside them the texts of those numbers. The page of such a scan
+at Wikimedia Commons names the book and the page and no bird. The text of the figure's number
+names the bird, with the card's scientific name and the name of a race after it, and can break
+that name over two lines. One note says both things of that one line of the print: what ties
+the figure to its name, and that the name is a race's:
+
+```json
+"notes": [{ "kind": "name-tie-figure-number",
+            "figure": ["87.", "87."],
+            "head": ["87. Example Bird (Ardea minor exem-", "87. Example Bird (Ardea minor exem-"],
+            "next": ["plaris). L. 9; T. 4. Tail without bars", "plaris). L. 9; T. 4. Tail without bars"],
+            "foot": ["211", "211"],
+            "race": "Ardea minor exemplaris",
+            "quotes": [{ "field": "Page numbers", "words": "Page 211" },
+                       { "field": "Description", "words": "A made-up key to birds, by A. Writer" },
+                       { "in": "https://…/madeupkey…_hocr_searchtext.txt.gz", "words": "Ardea minor exemplaris..211" },
+                       { "in": "https://archive.org/metadata/madeupkey…", "field": "title", "words": "A made-up key to birds" },
+                       { "in": "https://species.wikimedia.org/wiki/Ardea_minor", "words": "A. m. exemplaris" }] }]
+```
+
+`figure` is the number the print letters beside the figure, `head` the head of the text of that
+number, `next` the line that follows it and `foot` the page's number at the foot of the leaf:
+each as two readers read it, alike and with no mark of a doubt, because a number or a name that
+was not read alike by both is given nowhere. The figure's number is figures alone, and the head
+begins with it. The head ends in the middle of a word, with a hyphen, and the next line goes on
+with the word: `race` is the name the two lines print, three words, of which the first two are
+the card's scientific name and the third is the two halves joined, letter for letter. The record
+quotes the head as read on the plate (`read.name`, `"on": "plate"`).
+
+The quotes are of four places and of no other. Of the file's own page, each with its field:
+words that give the page's number, which is the foot's; none of them names the card's bird. Of
+the text of ONE scan of the book at the Internet Archive: a line of the book's table of its
+birds that holds the race's name with that page's number. Of the record of that scan, its field
+`title`: the title, which words quoted from the file's own page hold, so that the scan whose
+text is quoted is one of the book of the file's page. And of the page Wikispecies has for the
+card's scientific name: words that list the race's last word as a whole word.
+
+The import refuses the note on a leaf of a book; on a record whose own page names the bird
+(`read.name` quotes words of that page, or a quote of the note from that page holds the card's
+scientific or English name); with a number, a head, a next line or a foot that the two readings
+do not give alike, that marks a doubt or that has one reading; with a figure's lettering that is
+no number alone; with a head whose number is not the figure's; with a head that the record does
+not quote as read on the plate, that breaks no word or that lacks the card's scientific name;
+with a name whose first two words are not the card's scientific name or that has another number
+of words than three; with two halves that, joined, are not the name's last word; with words of
+the file's own page that do not give the foot's number; with a line of the table that lacks the
+card's scientific name, the race or the page; with the texts of two scans, the record of another
+scan, no title or a title that the file's own page does not give; with no words of Wikispecies,
+words that do not list the race or the page of another species; with a quote of any other page;
+beside another note on how a name is tied, beside `printedName` or `nameOfAnother`; and with a
+sentence or anything else typed into it, the race under a field `name` among that.
+
+**A plate found by the bird's name is tied by this note as by a note that one other page ties.**
+`test/plates.test.mjs` asks of such a plate that its own page gives the card's scientific name,
+or that a note of a kind that ties the name through other pages quotes them, each a row of the
+fetch table. This kind is such a kind: the text of the book's scan and the record of that scan
+are rows of a book, and the page of Wikispecies is a row of a species. The kind stands in that
+test's list and in its list of the kinds that quote Wikispecies; the import has no such list.
+
+The credit is given the page's number, the figure's number and the race's name. Its sentence
+says that the page of the scan names no bird, that the print letters a number alone beside the
+figure, by which name the text of that number names the bird, that the name is the name of a
+race of the card's species and is broken over two lines, that the book's table gives it with the
+page, and that the credit names the card's bird and does not say the race. **That the figure
+beside a number is the bird of the text of that number is how such a page is laid out, and is
+said nowhere in words; that the bird drawn is of that race is said nowhere either**, and the
+sentence says neither. The scan whose text is quoted can be of another copy of the book than
+the file is of: the page's number and the figure's number are the print's own, and the title
+ties the two. The kind has no field `name`, so the rule for one numbered figure of a sheet of
+several does not read it. No plate came in with the kind itself, and the rule is shown on a file
+of the pack, changed.
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the
 plate); quoted words that the fetched page does not hold (`check-fetched.py`); a tie to another

@@ -2440,7 +2440,14 @@ MAKER_LINE_CUT_OFF = 'maker-line-cut-off'
 # plate stands on the ground of a painter who died by 1955, which counts who drew it, also where that one died more
 # than 100 years ago: the ground of makers who died more than 100 years ago counts everyone the plate prints.
 STONE_BY_A_FIRM = 'stone-by-a-firm'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM)
+# A figure of a page of several, tied to its bird by the number printed beside it (answered on 17 December 2026). The
+# page of the file names no bird: its fields give the book and the page's number. Beside the figure the print letters
+# a number alone; the text of that number, on the same page, names the bird, with the card's scientific name and the
+# name of a race after it, and breaks that name over two lines; the book's own table of its birds gives the name with
+# the page; and the page Wikispecies has for the card's species lists the race. One kind says both things of that one
+# line of the print: how the figure is tied, and that the name is a race's, which the credit does not say of the bird.
+NAME_TIE_FIGURE_NUMBER = 'name-tie-figure-number'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -7237,6 +7244,169 @@ def stone_by_a_firm_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "firm", "readings" and "quotes", and nothing else: no name of anybody of the '
                      f'firm, no year, and no sentence that says who of the firm worked on the stone')
     return found
+# The record of a book's scan at the Internet Archive, by the item's name.
+RECORD_OF_A_SCAN = 'https://archive.org/metadata/'
+# A number as a print letters it beside a figure or at the foot of a page: figures, with a full stop after them or none.
+A_PRINTED_NUMBER = re.compile(r'(\d{1,4})\.?')
+# The end of a line that breaks a word, and the beginning of the line that goes on with it.
+BROKEN_WORD = re.compile(r'([^\W\d_]+)-$')
+WORD_GOES_ON = re.compile(r'[^\W\d_]+')
+
+
+def figure_number_problems(record, note, kinds):
+    """A note on a figure of a page of several that the number printed beside it ties to its bird, where the text of
+    that number prints the bird under the name of a race of the card's species and breaks the name over two lines
+    (NAME_TIE_FIGURE_NUMBER, answered on 17 December 2026), on a file of Wikimedia Commons whose own page names no bird.
+
+    "figure" is the number the print letters beside the figure, "head" the head of the text of that number on the
+    same page, "next" the line that follows the head, and "foot" the page's number at the foot of the leaf: each as
+    two readers read it, alike, with no mark of a doubt. The figure's number is figures alone, and the head begins
+    with it. The head ends in the middle of a word, with a hyphen, and the next line goes on with the word: "race" is
+    the name the two lines print, three words, of which the first two are the card's scientific name and the third is
+    the two halves joined. The record quotes the head as read on the plate ("read.name").
+
+    The words quoted ("quotes") are of four places and of no other. Of the file's own page, each with its field:
+    words that give the page's number, which is the foot's; none of them names the card's bird. Of the text of ONE
+    scan of the book at the Internet Archive: a line of the book's table of its birds that holds the race's name
+    with that page's number. Of the record of that scan, the field "title": the title by which the file's own page
+    gives the book, so that the scan is one of the book of the file's page. And of the page Wikispecies has for the
+    card's scientific name: words that list the race.
+
+    The credit is given the figure's number, the race's name and the page's number. Its sentence says what the
+    print and the pages say and no more: that the figure beside the number is the bird of the text of that number is
+    how the page is laid out, and that the bird drawn is of that race is said nowhere; the credit names the card's
+    bird and does not say the race.
+    """
+    kind, found = NAME_TIE_FIGURE_NUMBER, []
+    scientific = text(record.get('scientific'))
+    named = [entry for entry in (record.get('read') or {}).get('name') or [] if isinstance(entry, dict)]
+    on_the_plate = [text(entry.get('words')) for entry in named if entry.get('on') == 'plate']
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS} whose own page names no bird; a plate from a book is '
+                     f'tied by its book ("{NAME_TIE_BOOK}", "{NAME_TIE_UNLETTERED}") or by a list of names ("{NAME_TIE_LIST}")')
+    of_the_page = [entry for entry in named if entry.get('on') is None and entry.get('in') is None]
+    if of_the_page:
+        found.append(f'"notes" ({kind}): "read.name" quotes words of the file\'s own page ({text(of_the_page[0].get("words"))!r}): the note '
+                     f'is for a file whose page names no bird; a page that names its bird ties the plate itself or has a note on the '
+                     f'name it gives')
+
+    def alike(name, what):
+        """What both readers read, or None with what is wrong said."""
+        readings = note.get(name)
+        if not (isinstance(readings, list) and len(readings) == 2 and all(isinstance(each, str) and each.strip() for each in readings)):
+            found.append(f'"notes" ({kind}): "{name}", {what} as each of two readers read it: two readings')
+        elif readings[0].strip() != readings[1].strip():
+            found.append(f'"notes" ({kind}): "{name}": the two readings differ ({readings[0]!r}, {readings[1]!r}): {what} is given as '
+                         f'both readers read it, alike; a number or a name that was not read alike by both is given nowhere')
+        elif DOUBT_MARK.search(readings[0]):
+            found.append(f'"notes" ({kind}): "{name}": the reading {readings[0]!r} marks a doubt: {what} is given as both readers '
+                         f'read it for certain, or the note is not formed')
+        else:
+            return readings[0].strip()
+        return None
+
+    figure = alike('figure', 'the number the print letters beside the figure')
+    head = alike('head', 'the head of the text of that number on the same page')
+    following = alike('next', 'the line that follows the head')
+    foot = alike('foot', 'the page\'s number at the foot of the leaf')
+    number = A_PRINTED_NUMBER.fullmatch(figure) if figure is not None else None
+    page = A_PRINTED_NUMBER.fullmatch(foot) if foot is not None else None
+    if figure is not None and not number:
+        found.append(f'"notes" ({kind}): "figure": {figure!r} is no number alone: the note is for a figure beside which the print '
+                     f'letters a number and nothing else')
+    elif number and head is not None and not re.match(re.escape(number.group(1)) + r'(?!\d)', head):
+        found.append(f'"notes" ({kind}): the head of the text ({head!r}) does not begin with {number.group(1)}, the number the print '
+                     f'letters beside the figure: the text of another number says nothing of this figure')
+    if foot is not None and not page:
+        found.append(f'"notes" ({kind}): "foot": {foot!r} is no number alone: the page\'s number as the foot of the leaf prints it')
+    race = text(note.get('race'))
+    parts = race.split()
+    whole = False
+    if len(parts) != 3 or not SCIENTIFIC_NAME.fullmatch(race):
+        found.append(f'"notes" ({kind}): "race", the name the two lines print for the bird: three words, the card\'s scientific name '
+                     f'and the name of a race after it')
+    elif scientific and ' '.join(parts[:2]) != scientific:
+        found.append(f'"notes" ({kind}): the first two words of {race!r} are not {scientific}, the card\'s scientific name: the note is '
+                     f'for a text that prints the bird under the name of a race of the card\'s species')
+    elif head is not None and following is not None:
+        broken, goes_on = BROKEN_WORD.search(head), WORD_GOES_ON.match(following)
+        if not broken or not goes_on:
+            found.append(f'"notes" ({kind}): the head ({head!r}) does not end in the middle of a word, with a hyphen, or the next line '
+                         f'({following!r}) does not go on with letters: the note is for a name that the print breaks over two lines')
+        elif (broken.group(1) + goes_on.group(0)).lower() != parts[2].lower():
+            found.append(f'"notes" ({kind}): the two halves of the broken word, joined, give {broken.group(1) + goes_on.group(0)!r}, and '
+                         f'the last word of "race" is {parts[2]!r}: the name is the one the two lines print, letter for letter')
+        elif not holds_name(head[:broken.start()], scientific):
+            found.append(f'"notes" ({kind}): the head of the text ({head!r}) does not hold {scientific}, the card\'s scientific name, '
+                         f'before the word it breaks')
+        elif head not in on_the_plate:
+            found.append(f'"notes" ({kind}): "read.name" does not quote the head of the text as read on the plate ("on": "plate", '
+                         f'{head!r}): the record quotes the line that names the bird as the note gives it')
+        else:
+            whole = True
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and scientific and whole and page:
+        quotes = note_quotes(note)
+        species_page = WIKISPECIES + scientific.replace(' ', '_')
+        own = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote]
+        printed = [quote for quote in quotes if SCAN_TEXT.fullmatch(text(quote.get('in')))]
+        items = sorted({SCAN_TEXT.fullmatch(text(quote['in'])).group(1) for quote in printed})
+        of_the_record = [quote for quote in quotes if text(quote.get('in')).startswith(RECORD_OF_A_SCAN) and text(quote.get('field'))]
+        listed = [quote for quote in quotes if text(quote.get('in')) == species_page]
+        gives = lambda words, figures: re.search(rf'(?<!\d){re.escape(figures)}(?!\d)', words) is not None
+        bird = text(record.get('bird'))
+        if len(own) + len(printed) + len(of_the_record) + len(listed) != len(quotes):
+            stray = next(quote for quote in quotes if quote not in own and quote not in printed and quote not in of_the_record and quote not in listed)
+            found.append(f'"notes" ({kind}): the words quoted are of the file\'s own page, each with its field ("field"), of the text of '
+                         f'ONE scan of the book at the {ARCHIVE} ("in"), of the record of that scan, with its field, and of the page '
+                         f'Wikispecies has for the card\'s scientific name ("in": {species_page}), and of no other page: '
+                         f'{text(stray.get("in")) or repr(stray)} is none of the four')
+        elif any(holds_name(quote['words'], scientific) or (bird and holds_name(quote['words'], bird)) for quote in own):
+            found.append(f'"notes" ({kind}): the words quoted from the file\'s own page name the card\'s bird: the note is for a file '
+                         f'whose page names no bird; a page that names its bird ties the plate itself or has a note on the name it gives')
+        elif len({quote['in'] for quote in printed}) != 1:
+            found.append(f'"notes" ({kind}): the words quoted are of {len({quote["in"] for quote in printed})} texts of a scan: the '
+                         f'line of the book\'s table is quoted from the text of ONE scan of the book')
+        elif any(text(quote['in']) != RECORD_OF_A_SCAN + items[0] for quote in of_the_record):
+            other = next(text(quote['in']) for quote in of_the_record if text(quote['in']) != RECORD_OF_A_SCAN + items[0])
+            found.append(f'"notes" ({kind}): the record quoted ({other}) is not the record of the scan whose text is quoted '
+                         f'({RECORD_OF_A_SCAN}{items[0]}): the title is that scan\'s')
+        elif not any(gives(quote['words'], page.group(1)) for quote in own):
+            found.append(f'"notes" ({kind}): no words quoted from the file\'s own page give {page.group(1)}, the page\'s number at the '
+                         f'foot of the leaf: the file\'s page says which page of the book the scan is, and the note quotes it')
+        elif not any(holds_name(quote['words'], scientific) for quote in printed):
+            found.append(f'"notes" ({kind}): the words quoted from the text of the book\'s scan do not hold {scientific}, the card\'s '
+                         f'scientific name: the line of the book\'s table of its birds is quoted')
+        elif not any(holds_name(quote['words'], race) and gives(quote['words'], page.group(1)) for quote in printed):
+            found.append(f'"notes" ({kind}): no line quoted from the text of the book\'s scan holds {race!r} with {page.group(1)}, the '
+                         f'page\'s number: the book\'s table of its birds gives the name with the page the figure stands on')
+        elif not any(quote['field'] == 'title' and any(plain(quote['words']) in plain(mine['words']) for mine in own) for quote in of_the_record):
+            found.append(f'"notes" ({kind}): the note quotes the title of the record of that scan ("in": {RECORD_OF_A_SCAN}{items[0]}, '
+                         f'"field": "title"), and words quoted from the file\'s own page hold that title: the scan whose text is '
+                         f'quoted is then one of the book of the file\'s page')
+        elif not listed:
+            found.append(f'"notes" ({kind}): no words are quoted from the page Wikispecies has for {scientific} ("in": {species_page}): '
+                         f'that the name is the name of a race of the card\'s species is that page\'s word, and it is quoted')
+        elif not any(re.search(rf'(?<![^\W\d_]){re.escape(parts[2])}(?![^\W\d_])', quote['words']) for quote in listed):
+            found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} do not list {parts[2]!r}, '
+                         f'the last word of {race!r}: a name that the list of the species\' races does not hold is not shown to be '
+                         f'the name of a race of the card\'s species')
+    if 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the credit says one thing of the plate\'s name: this note, which says what ties the figure to '
+                     f'its name, or "{"printedName" if "printedName" in record else "nameOfAnother"}", and not both')
+    beside = [said for said in NAMES_TIED_TO_THE_BIRD + (RACE_NOT_TOLD, NAME_WORD_UNSURE, NAME_TIE_PIECES, PRINTED_NAME_CUT_OFF,
+                                                         NAME_TIE_CATALOGUE_PLATE) if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note on how the plate\'s name is tied; the '
+                     f'kind says what the tie rests on')
+    if ANOTHER_BIRD in kinds:
+        found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") '
+                     f'is tied to the card by no name')
+    if set(note) - {'kind', 'figure', 'head', 'next', 'foot', 'race', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "figure", "head", "next", "foot", "race" and "quotes", and nothing else: no sentence '
+                     f'on the bird is typed into the note, and the race is not called the card\'s bird')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -7597,6 +7767,9 @@ def notes_problems(record):
         elif kind == STONE_BY_A_FIRM:
             # The firm's name as the record of the book gives it, the imprint as two readers read it, and the record's words for the firm and for what its imprint says it did.
             found += stone_by_a_firm_problems(record, note, kinds)
+        elif kind == NAME_TIE_FIGURE_NUMBER:
+            # The number beside the figure, the head of the text of that number and the line after it, the page's number at the foot, the race's name, and the words of the four pages.
+            found += figure_number_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -7771,6 +7944,9 @@ def notes_credit(record):
               # how the leaf of text beside the plate is headed, what it says of its plate, and the number the list of plates gives the name
               **({'heading': ', '.join(part for part in (note['name'].strip(), text(note.get('called'))) if part), 'says': note['says'].strip(), 'plate': note['plate'].strip()}
                  if note['kind'] == PRINTED_NAME_CUT_OFF else {}),
+              # the page's number, the number the print letters beside the figure, and the name of the race that the text of that number prints
+              **({'page': note['foot'][0].strip().rstrip('.'), 'number': note['figure'][0].strip().rstrip('.'), 'race': note['race'].strip()}
+                 if note['kind'] == NAME_TIE_FIGURE_NUMBER else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page

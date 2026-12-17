@@ -3453,6 +3453,50 @@ and is refused without both,
 with a note of another kind and on another ground;
 a record of the pack on the ground of makers who died more than 100 years ago that is moved to the other ground without the form is refused,
 and every credit of the pack that the case takes names the firm or the other in its record.
+It runs the import on the kind for a figure of a page of several that the number printed beside it ties to its bird,
+on a file of the pack that was found by the bird's name,
+changed so that its own page names no bird:
+which passes with the page's number,
+the figure's number and the race's name in its credit,
+also with a number without its full stop and with more words of the file's own page quoted,
+and is refused with a number that the two readings do not give alike,
+with one reading of it,
+with a figure in doubt and with a name beside the figure,
+with a head of the text whose number is not the figure's or only begins as it does,
+with two readings of the head that differ,
+with a head that the record does not quote as read on the plate,
+with a page's number on the file's page that is not the leaf's,
+with two readings of the foot that differ and with a foot that is no number,
+with quoted words that do not hold the card's scientific name,
+with a line of the table with another page or with the species alone,
+with the texts of two scans,
+without the title of the scan's record,
+with a title that the file's own page does not give,
+with the record of another scan,
+with words of the page of another file,
+with nothing quoted,
+on a record whose own page names the bird,
+with words of the file's own page that give the card's scientific or English name,
+with a name whose first two words are not the card's scientific name,
+with a name of two words,
+with a race that the quoted words do not list or have only as the beginning of a longer word,
+without words of Wikispecies,
+with the page Wikispecies has for another species,
+with the two halves of the broken word joined to another word than the name's,
+and to a word that the quoted list does not hold,
+with a head that breaks no word or lacks the card's scientific name,
+with two readings of the next line that differ,
+with a sentence that calls the race the card's bird,
+with the race under a field `name`,
+beside the name the plate prints and beside a tie through the plate's own page,
+twice in a record,
+and on the made-up leaf of a book.
+It holds its test of a plate found by the bird's name to the kind:
+with the note,
+whose other pages are rows of a book and of a species,
+such a plate passes,
+and is refused without the note,
+with the scan's text no row of the table and with a row that says the text is something else.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -20706,6 +20750,67 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_STONE_BY_A_FIRM` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Bat Falcon's plate (card 608) carries the note since 17 December 2026, which came into the pack with it.
+  `name-tie-figure-number`:
+  a figure of a page of several that the number printed beside it ties to its bird,
+  on a file of Wikimedia Commons whose own page names no bird;
+  beside the figure the print letters a number alone,
+  the text of that number on the same page names the bird with the card's scientific name and the name of a race after it,
+  which it breaks over two lines,
+  the book's own table of its birds gives that name with the page,
+  and the page Wikispecies has for the card's scientific name lists the race;
+  one kind says both things of that one line of the print,
+  what ties the figure to its name and that the name is a race's;
+  the note has the number beside the figure (`figure`),
+  the head of the text of that number (`head`),
+  the line that follows it (`next`) and the page's number at the foot of the leaf (`foot`),
+  each as two readers read it,
+  alike,
+  the name the two lines print (`race`),
+  and the words of four places:
+  of the file's own page,
+  each with its field,
+  for the page's number;
+  of the text of one scan of the book,
+  for the line of the book's table;
+  of the record of that scan,
+  for the title by which the file's own page gives the book;
+  and of that page of Wikispecies,
+  for the race;
+  the credit is given the page's number,
+  the figure's number and the race's name,
+  and its sentence says that the page of the scan names no bird,
+  that the print letters a number alone beside the figure,
+  by which name the text of that number names the bird,
+  that this is the name of a race of the card's species,
+  broken over two lines,
+  that the book's table of its birds gives it with the page,
+  and that the credit names the card's bird and does not say the race.
+  It does not say that the bird drawn is of that race, and it does not call the race the card's bird.
+  The import refuses the note on a leaf of a book,
+  on a record whose own page names the bird,
+  with a number that the two readings do not give alike or that marks a doubt,
+  with a figure's lettering that is no number alone,
+  with a head of the text whose number is not the figure's,
+  with a head that the record does not quote as read on the plate,
+  with a name whose first two words are not the card's scientific name,
+  with two halves of the broken word that,
+  joined,
+  are not the name's last word,
+  with words of the file's own page that do not give the page's number at the foot of the leaf,
+  with a line of the table that does not hold the card's scientific name,
+  the race or the page,
+  with the texts of two scans,
+  with the record of another scan or a title that the file's own page does not give,
+  with words of Wikispecies that do not list the race,
+  with a quote of any other page,
+  beside another note on how a name is tied,
+  beside `printedName` or `nameOfAnother`,
+  and with a sentence typed into it.
+  **A plate found by the bird's name is tied by this note as by a note that one other page ties**:
+  `test/plates.test.mjs` takes it where every other page the note quotes is a row of a book or of a species in the fetch table,
+  and takes the note's quote of Wikispecies as it takes one by a note on a name that a list ties.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_FIGURE_NUMBER` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
