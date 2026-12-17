@@ -4216,6 +4216,11 @@ the list holds as many cards and begins with the same,
 the history has no entry more,
 and the page is at its top;
 a search text is kept the same way.
+In a window from 1024px the test waits,
+after its scroll,
+until the head says that it is thin (`data-head`) before it looks for the link:
+a link that is found while the head is still tall takes no key once the head has turned,
+and the test was red about one run in five while it looked at once.
 The count is told nothing while the band is drawn, and the name of the link and of each door at a press, once each.
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
 The search field is the stop after the band: it draws no ring of its own, and its pill shows the keyboard by an edge in the ring's colour with 2px more of it inside.
@@ -4264,6 +4269,7 @@ The test writes down in the page every animation of the head that starts and eve
 For the hop the page's clock for animations is held by the browser's own switch (`Animation.setPlaybackRate`, by a session of the browser's debugging interface),
 the page is scrolled past the line,
 and every animation the page then lists moves `transform` or `opacity` and nothing else;
+the row's bird and the row's name start where the band has its own;
 each is set to the middle of the bird's way,
 where the bird is past its perch,
 short of its place and clear of the search field,
@@ -4289,6 +4295,7 @@ The search field keeps its text,
 its caret and its selection through a change of form,
 and each of the band's three links that has the keyboard hands it to its twin in the row and back,
 with the page not scrolled for it.
+With the clock held at the first moment of either way, the doors that take the keyboard are shown, where the doors wait for the bird while the keyboard is on the link with the site's name.
 A press on the thin head's name and on "Cards" brings the page to its top with the address, the list and the history as they were, and "Birdle" opens the puzzle.
 Under the published name,
 with the counter's stand-in ([count-stand-in.ts](count-stand-in.ts)),
@@ -4318,6 +4325,14 @@ A window made 1000px wide under a thin head shows the row with the field alone a
 and made 1280px wide again the thin form at once,
 with no animation started and no form between.
 At the middle of the bird's way, each way, a reader of roles finds one link with the site's name and one navigation "Parts of the site": the set that is leaving says `aria-hidden` as well as `inert`.
+Brought 3000px down the list in one step, once the list has the cards of that depth, the head goes thin with its band that far above the window.
+With the clock held,
+every animation of the page is set to one moment after the other,
+10 ms apart,
+to past the end of the last:
+at none of them is the foot of the name or of what carries the bird under the search row's foot,
+and at the first each has its foot on the window's top edge.
+At the end both stand at their places.
 **A test of another file that presses a link of the band from down the list has the page at its top for it,
 or finds the link by its role and name**:
 from 1024px of window the band's own name is not shown down the list,

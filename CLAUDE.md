@@ -392,6 +392,7 @@ no listener for a scroll,
 the phase on its way until every animation of the parts has ended,
 a change that is turned back in the middle,
 what is measured for the name and for the bird at a change and not for a form taken plainly,
+a name and a bird that the band has above the window started from just above the window's top edge,
 and the keyboard going with a link to its twin and back,
 without a scroll,
 and staying where it is on anything else.
@@ -4817,7 +4818,8 @@ Tab through the thin head in the order of the screen,
 each stop with its ring;
 the caret,
 the text and the selection of the search field kept through a change,
-and a link's keyboard handed to its twin without a scroll;
+and a link's keyboard handed to its twin without a scroll,
+with the doors that take it shown from the change's first moment;
 a press on the thin head's name and on "Cards",
 which bring the page to its top and keep the search and the filters,
 and on "Birdle";
@@ -4834,6 +4836,8 @@ Birdle's page,
 whose band is tall at every depth;
 the row's button "Filters" in its place in the field's pill;
 a window that changes its width under a thin head;
+a page brought far down the list in one step,
+where the name and the bird come in from the window's top edge and are never drawn under the search row;
 and,
 only while the site has the rules question page,
 the thin head with the name alone.
@@ -11721,9 +11725,19 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   The name slides down into the row.
   The bird hops: along the top of the search field, where it perched, and down into the row beside the field, where it is squashed for a moment as it lands; the doors come once it has landed.
   On the way home it turns to face its way, and the band's doors wait for it.
+  **Doors that show the keyboard do not wait for the bird** (`:has(:focus-visible)` in the two stylesheets):
+  the keyboard goes with a link to its twin at the change,
+  so the doors that take it are drawn from that moment,
+  with its ring,
+  and on the way home the bird comes in front of the band's doors.
+  A browser without `:has()` drops the two rules, and the doors wait there as they do without the keyboard (not tried in such a browser).
   Its way is sideways first and down after, because its picture is the logo's, on the logo's own ground: that way lies over the band's colour and never over the field.
   The bird is the band's own picture, the same file by its one address (`BAND_LOGO`) and the same rectangle of it, and it takes no press.
   Where the name and the bird start is measured once, at the change, in the observer's own call.
+  **A thing that the band has above the window starts from just above the window's top edge.**
+  A page can be brought far down in one step: by a script, as the page's own load for a new version puts it back at its place, by a find in the page and by the scroll bar.
+  The band is then that far above the window at the change.
+  From there the name slid the whole distance and swung past its place by a twentieth of it, out of the search row and across the filters and the cards, until December 2026.
   The bird is on its way for 0.46s (`--ws-hop`), and the whole change takes 0.66s going thin and 0.62s going tall.
   A change that is turned back in the middle goes back from where it is.
   While something still moves the head's phase is `thinning` or `growing`,
