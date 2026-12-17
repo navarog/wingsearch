@@ -1,0 +1,871 @@
+{
+ "bird": "Regulus regulus",
+ "slug": "goldcrest",
+ "name": "Goldcrest",
+ "sources": {
+  "wikipedia": "Goldcrest",
+  "wikidata": "Q26657"
+ },
+ "why": [
+  "The article gives the bird one plain distinction: no bird of Europe is smaller. So the lead is its size, with its length set against its spread wings on one ruler and its weight as a big figure. The page has no picture, because the packet names no figure of the book.",
+  "The article is long (207 sentences), so the page is a choice. The 1921 book is no handbook: its seven passages are one writer’s own story (a bird brought to him in a cage in 1897, migrants on Heligoland and on England’s east coast), and each stands on the page as what he saw or thought. The map is filled from the book’s one land and from the lands that four sentences of the article name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest bird in Europe",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird in Europe is smaller. It is a very small bird of the kinglet family, crowned with colourful golden feathers.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "8.5–9.5",
+         "unit": "cm",
+         "as": "8.5–9.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "13.5–15.5",
+         "unit": "cm",
+         "as": "13.5–15.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its weight",
+       "stat": {
+        "id": "weight",
+        "fig": "4.5–7.0",
+        "unit": "g",
+        "as": "4.5–7.0 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "The writer of a 1921 book, who had often seen it wild, never realised how beautiful it was, he says, until he could examine one in captivity.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is greenish above and whitish below. The face is plain, and the wing has two white bars.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "crest1",
+      "say": "The crown is black at the sides. Its bright crest is yellow in the female, yellow with an orange middle in the male, and is raised in display.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "crest-book",
+      "say": "A caged one that the writer of a 1921 book watched did not show off its brilliant orange crest, he says: raised feathers at the sides of the head overshadowed it.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in mature woods of conifers, in the lowlands and in the mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Where it mainly breeds",
+        "stat": {
+         "id": "alt1",
+         "fig": "3,000",
+         "unit": "m",
+         "as": "mainly up to 3,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Now and then, as high as",
+        "other": true,
+        "stat": {
+         "id": "alt2",
+         "fig": "4,800",
+         "unit": "m",
+         "as": "occasionally to 4,800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p3/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It takes many kinds of prey, above all spiders, flies, springtails, bugs and caterpillars.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "10–12",
+        "unit": "eggs",
+        "as": "Ten to twelve eggs",
+        "on": [
+         "wp:lead/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16–19",
+        "unit": "days",
+        "as": "16 to 19 days",
+        "on": [
+         "wp:Breeding/p4/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The cup of the nest is well insulated and has three layers: lichen, cobwebs, small twigs and moss outside, then moss, then a lining of feathers and hair.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In the nest the eggs lie in a heap. To warm them the female has her brood patch, and she pushes her warm legs down among them too.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In Europe a clutch typically holds nine to 11, though it may have six or as many as 13.",
+      "on": [
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "move",
+      "say": "It is always on the move, and regularly creeps along branches and up or down a trunk.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Voice/p1/s4",
+      "from": "a very high, thin double note",
+      "to": "cedarcedar-cedar-cedar-cedar-stichi-see-pee"
+     },
+     "lead_in": "The male’s song, in Wikipedia’s words"
+    },
+    {
+     "figs": [
+      {
+       "kicker": "In one day it can fly",
+       "stat": {
+        "id": "day-km",
+        "fig": "250–800",
+        "unit": "km",
+        "as": "250–800 km",
+        "on": [
+         "wp:Distribution_and_habitat/p7/s7"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-SCT",
+       "su-WLS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a common enough bird in Great Britain",
+       "to": "a common enough bird in Great Britain"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice2",
+       "from": "Heligoland is an isolated rock",
+       "to": "Heligoland is an isolated rock"
+      },
+      "why": "by the book’s own words an isolated rock; the passage names a sea and the mouth of a river for it, and no land that the map could fill"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ISL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p5/s1",
+      "from": "Iceland"
+     }
+    },
+    {
+     "area": [
+      "BEL",
+      "su-NOR",
+      "FIN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status/p1/s2",
+      "from": "Belgium",
+      "to": "Finland"
+     }
+    },
+    {
+     "area": "su-ESC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:The_Atlantic_islands/p1/s2",
+      "from": "the Canary Islands"
+     }
+    },
+    {
+     "area": "su-PAZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:The_Atlantic_islands/p1/s2",
+      "from": "the Azores"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p4/s3",
+      "from": "southern Siberia"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p4/s3",
+      "from": "Japan"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The map fills England, Scotland and Wales for the book’s “Great Britain”, each whole. Heligoland, where the book also has the bird on migration, is not drawn.",
+    "on": [
+     "range1",
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "England, Scotland and Wales are filled from a book of 1921. For sentences of Wikipedia’s the map adds Iceland, Belgium, Norway (its main part), Finland, the Canary Islands and the Azores (both of Macaronesia), Russia in Asia (whole, though only southern Siberia is named) and Japan. No other land of Europe is filled, though the first line below has the bird common in the middle and north of Europe. Heligoland is not drawn.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range is huge: it breeds from the islands of Macaronesia, in the Atlantic, to Japan. In Europe it is common in the middle and northern latitudes.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2",
+       "wp:The_Atlantic_islands/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Farther east the range is in pieces: it reaches Japan and Sakhalin by way of southern Siberia.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The birds that breed in the north and the east of the range move south to spend the winter.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1921 book has Goldcrests crossing the North Sea in autumn, to reach England’s east coast in vast numbers.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its whole population is estimated at 80 to 200 million birds, and its range is large.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hard winters can kill very many. In one Finnish study, only a tenth of the wintering goldcrests lived until spring.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1921 book tells of a Goldcrest that flew one night, about 10 p.m., into the topmost car of the Gigantic Wheel at the Earl’s Court Exhibition.",
+      "on": [
+       "habits4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The next day, in October 1897, a gentleman brought it to the book’s writer in a cage. The writer took it that the bird, flying south by night, was lured by the glare of electric light high up.",
+      "on": [
+       "habits4",
+       "range2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One goldcrest is on record as attacking a big dragonfly on the wing. The insect pulled the bird along until the bird let go and left it unharmed.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A goldcrest’s life expectancy is around eight months. Among birds, only a few species of Coturnix have a shorter one.",
+      "on": [
+       "wp:Breeding/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Regulus is Latin, the diminutive of rex, “king”. As a scientific name, R. regulus stands for a prince, or “petty king”.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Aristotle and Pliny both wrote of a legend: the bird that flew highest was to be king. A small bird hid beneath the tail feathers of the eagle, then flew higher still and claimed the title.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "After this legend, much European folklore calls the wren “king of the birds”. The firecrest and the goldcrest, with their fiery crowns, more likely bore the title first.",
+      "on": [
+       "wp:In_culture/p1/s3",
+       "wp:In_culture/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s, and no year; the line on its numbers rests on this sentence and states no status"
+  },
+  {
+   "on": "wp:lead/p3/s4",
+   "why": "names no status and no year; it says only that the bird gives no cause for concern, which agrees with Wikidata’s status"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Trees are where it feeds, often on the underside of a leaf or a branch.",
+   "on": [
+    "wp:Feeding/p3/s1"
+   ],
+   "why": "left out for length; Food keeps the pictures and the line on its prey"
+  },
+  {
+   "say": "Insects on the wing are caught while it hovers and are not normally chased.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "left out for length; the same sentence gives the dragonfly, which is a fun fact"
+  },
+  {
+   "say": "Wintering birds in some areas have learnt to come to bird tables for fat.",
+   "on": [
+    "wp:Feeding/p5/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Food that is not animal is rare; it has been seen at the sap of broken birch twigs.",
+   "on": [
+    "wp:Feeding/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The conifers it uses include mountain pine, silver fir, Scots pine, larch and spruce, and planted ones such as Douglas fir.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "left out for length; Habitat keeps the woods and the ruler of heights"
+  },
+  {
+   "say": "A leafy wood serves only where some spruce or fir stands in it, and a park or a cemetery only where it has conifers that are lacking nearby.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "When breeding is done it moves readily into leafy trees, shrubs and heath.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "As many as 591 pairs on one square kilometre were counted in spruce in Ireland.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a third figure of Habitat, and Ireland would be one more land for the map’s legend; the map keeps to eight areas from sentences"
+  },
+  {
+   "say": "Whitish eggs, faintly marked at the broad end; one measures 14 mm by 10 mm and weighs 0.8 g.",
+   "on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "Nesting has its four tiles; the heap of eggs and the female’s legs are the livelier line"
+  },
+  {
+   "say": "The young fly 17 to 22 days after they hatch, and both parents feed them.",
+   "on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s4"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The nest often hangs from a drooping branch, usually not high up; cobwebs fasten it to its thin branches.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Wikidata has 17 days on the eggs, from the British Trust for Ornithology.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "it lies inside the article’s 16 to 19 days, which stand as the figure"
+  },
+  {
+   "say": "Wikidata has a wingspan of 14 cm.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span, which stands on the ruler; the game card prints 15 cm"
+  },
+  {
+   "say": "Wikidata has a weight of 0.77 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article gives no weight at hatching to set beside it, only the egg’s 0.8 g"
+  },
+  {
+   "say": "Its flight is a whirr of wing-beats with a sudden change of direction now and then.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In the cold months it often goes about with flocks of tits.",
+   "on": [
+    "wp:lead/p3/s3"
+   ],
+   "why": "left out for length (it stood on the first build)"
+  },
+  {
+   "say": "Two birds that roost together cut the heat they lose by a quarter, three by a third.",
+   "on": [
+    "wp:Winter_survival/p1/s4"
+   ],
+   "why": "a fourth fun fact; left out for length"
+  },
+  {
+   "say": "Small groups hold a winter feeding ground of their own and defend it against their neighbours.",
+   "on": [
+    "wp:Feeding/p5/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "More than 80 in every 100 adults die in a year; one bird is on record at 4 years and 10 months.",
+   "on": [
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "the fun fact gives the life expectancy, which follows from the first figure"
+  },
+  {
+   "say": "Farther east it is found as well in the Tian Shan, in the north of Iran, and eastward from the Himalayas as far as the middle of China.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ],
+   "why": "the map fills none of these (mountains; a small part of Iran; China as the far end of a stretch that begins at mountains), and the line under the map would have to say so of each; the page names the stretch that the map does fill"
+  },
+  {
+   "say": "Madeira has no goldcrests.",
+   "on": [
+    "wp:The_Atlantic_islands/p1/s3"
+   ],
+   "why": "the map leaves Madeira plain already; a “not here” takes a land out of a fill, and no fill holds Madeira"
+  },
+  {
+   "say": "On the Faroes it breeds only now and then; Jordan and Morocco have had it as a vagrant.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s3"
+   ],
+   "why": "lands named with a hedge are not filled, and the page does not name them"
+  },
+  {
+   "say": "In the twentieth century its range grew somewhat to the north in Finland, Norway, Belgium and Scotland, helped by conifer plantations.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "left out for length (it stood on the first build); the map’s place for Belgium, Norway and Finland rests on this sentence"
+  },
+  {
+   "say": "After the winter of 1970/71 numbers in lowland Britain rose by 48%.",
+   "on": [
+    "wp:Status/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Finland has 1.5 million breeding pairs.",
+   "on": [
+    "wp:Feeding/p4/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One October (1982) the Isle of May held some 15,000 of them; in autumn 1983 close to 21,000 passed one site in Latvia.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s5"
+   ],
+   "why": "left out for length; birds on passage, and the Isle of May is no area of the map"
+  },
+  {
+   "say": "Its chief hunter is the Eurasian sparrowhawk; merlins, tawny owls and long-eared owls take it too.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An old English name is “woodcock pilot”, and Suffolk fishermen called it “herring spink”; unfounded legends had it riding on a woodcock or an owl.",
+   "on": [
+    "wp:In_culture/p2/s2",
+    "wp:In_culture/p2/s3",
+    "wp:In_culture/p2/s4"
+   ],
+   "why": "left out for length; Its names keeps the Latin name and the legend of the king"
+  },
+  {
+   "say": "Linnaeus gave it its first description, as Motacilla regulus (1758).",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The birds of the Canary Islands are two subspecies, told apart by voice; a single male of the Azores may sing as many as three kinds of song.",
+   "on": [
+    "wp:The_Atlantic_islands/p3/s2",
+    "wp:Voice/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The usual call is a thin, high “zee”.",
+   "on": [
+    "wp:Voice/p1/s1"
+   ],
+   "why": "the page’s one block of Wikipedia’s words is spent on the song"
+  },
+  {
+   "say": "The writer of a 1921 book tells that Heligoland had in 1876 a single tree of any size, where many weary little birds settled by day after their journey across the sea, and that boys of the island shot Gold-crests with catapults and laid them out for sale.",
+   "on": [
+    "voice2",
+    "range3"
+   ],
+   "why": "left out for length (a line of it stood on the first build). The passage that names the tree also puts the island in the Baltic Sea, a slip of the book’s; no line of the page repeats it"
+  },
+  {
+   "say": "The book letters the figure at the head of its chapter “The Gold-crest (Regulus regulus)”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "only the hyphen differs from the name of today; left out for length"
+  },
+  {
+   "say": "Second clutches are common. The male builds the nest for one, then feeds the first young while the female sits again.",
+   "on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "left out for length after round 601: the two rewordings of that round had taken the page from 930 to 948 words on the face (the line was read true)"
+  },
+  {
+   "say": "In Iceland it has bred since about 1999.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "left out for length after round 601: the two rewordings of that round had taken the page from 930 to 948 words on the face (the line was read true)"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book (R. Bowdler Sharpe, Wonders of the Bird World, 1921 by its credit) is no handbook. Its passages are the writer’s own story, and each line that rests on one says so (“the writer of a 1921 book”, “he says”, “took it that”). The years of what he tells, 1897 and 1876, are the passages’ own.",
+  "A slip of the book’s: the passage voice2 puts Heligoland in the Baltic Sea; the island lies in the North Sea. No line of the page repeats it. The passage is used for one thing only, the island’s name under “named in the book, not drawn”, and the reason given there speaks of “a sea” without naming it.",
+  "The wheel: the passages name the Earl’s Court Exhibition and the Natural History Museum and speak of “a big city”; they do not name the city, so the page does not either. The night of the capture is “the preceding night” of a day in October 1897: the page gives the month for the day the bird was brought, not for the night.",
+  "The map, the book’s part: “a common enough bird in Great Britain” fills England, Scotland and Wales, the three areas of the set that the island’s name holds, each whole, as “Lives”. The set also has the United Kingdom, which holds Northern Ireland as well; the book’s words do not cover that. The set has no area “United Kingdom (main part)”, so the ruling of 7 Dec 2026 on a European land’s main part does not name an area here; the three parts are the nearest to it. I was not sure of this and say so in the hand-back.",
+  "The map, Heligoland and the east coast of England: the set has no area for Heligoland, and the book names no land that holds it, so it stands under “named in the book, not drawn”. The east coast of England is a part of England, which is filled already for “Great Britain”; no second fill is made for it, and the book’s “arrive during the autumn” is no legend word (it does not say that they winter there).",
+  "The map, the article’s part: six places for four sentences, eight areas. Iceland (“Breeds”, named: bred there since about 1999); Belgium, Norway and Finland (“Lives”, named: its range grew northward there in the twentieth century; Norway is drawn as its main part by the ruling of 7 Dec 2026 on a European land, and Scotland, named in the same row, is filled by the book already); the Canary Islands and the Azores (“Lives”, named: each is a far part named by itself and an area of its own); Russia in Asia (“Lives”, part: the sentence names southern Siberia, and the ruling’s table draws “Siberia” as Russia in Asia; it is filled whole and the line under the map says which part is named); Japan (“Lives”, end: the range reaches Sakhalin and Japan by way of southern Siberia, and Japan joins the fill of Russia in Asia, in which Sakhalin lies).",
+  "The map, Europe as a whole: one sentence has the bird common in the middle and northern latitudes of Europe, between two isotherms of July. That is a continent named with bounds that the map cannot draw, of the kind of the ruled row “Asia down to the Himalayas”, so Europe is not filled whole and the line under the map says so. By the guide’s clause “part” the continent could have been filled whole instead (another page of this half fills South America so for a sentence); then the generator’s rule that a sentence does not paint over a book’s fill would stand against the book’s Great Britain. I was not sure which holds and say so in the hand-back. The word “Eurasia” in another sentence (the range in Eurasia is called huge, with Macaronesia and Japan as its two ends) is not taken as a fill of Europe and Asia either: the same sentence gives the two ends, and the next ones say that the range in Asia is in pieces.",
+  "The map, lands the article names that are not filled and not named on the page: Iran (only its north, a small part of the land) and China (the far end of a stretch that begins at the Himalayas), with the Tian Shan and the Himalayas, which are mountains; the Faroes (breeding only now and then), Jordan and Morocco (vagrants); Madeira (no goldcrests; no “not here” is possible, since no fill holds it); Ireland (a count of breeding pairs), Latvia and Hungary (birds on passage), Spain and Japan’s subspecies in a sentence about a mite, the United Kingdom in a sentence about one ringed bird. The guide asks for about six areas from sentences; the page has eight and stops there.",
+  "The clutch: the opening has ten to twelve eggs; the fuller sentence has nine to 11 as typical in Europe, with a range of six to 13; Wikidata has 9.9, which is no whole number and is not shown. The first build showed the fuller sentence’s figure; round 601 doubted it, because the name over the figure cannot say “in Europe”. The opening’s figure now stands, and the European one in a small line under the line on the eggs, with its range.",
+  "Wingspan: the article has 13.5 to 15.5 cm, Wikidata 14 cm (from the British Trust for Ornithology), the game card 15 cm. The article’s span stands on the ruler; the others agree with it.",
+  "The range in figures: the sentence that gives the estimate of 80 to 200 million birds also gives the size of the range with a unit of length where an area is meant; that figure is not used, and the page says only that the range is large.",
+  "The legend of the king: the article tells it of a “small bird” and says that folklore gave the title to the wren, while the two crests more likely bore it first (“more likely”, “probably”). The page keeps the hedge and does not say that the small bird of the legend was a goldcrest. The game card’s own line tells of legends of a ride in the tail feathers of eagles or owls; the page shows only the card’s nest.",
+  "Wikidata’s seven statements “endemic to” (reserves in India) cite a site that this build links and never copies, and are not shown; nor is its “diurnality”, which the page has no line for.",
+  "S3: one sentence of the article names the Red List status, the same as Wikidata’s and with no year; the opening says only that the bird gives no cause for concern. Both are named in status_read; the status tile has no second line.",
+  "Food pictures: the three pairs (caterpillars, flies, a beetle for “insects”) were all read before this page; no new pair. Spiders, its chief prey, have no picture in the build and are said in the line.",
+  "The part in the place of “Its size” is titled “How it looks”: the figures of size stand in the lead, and round 601 read the first title, “Size and look”, false, since nothing under it gave a size.",
+  "Round 601 read 53 items: 50 true, one doubt, two false. The doubt was the clutch (above). False were the first title of the second part (above) and the line under the map, which listed some of the lands filled for sentences and then said that the rest of Europe is not filled, though Iceland, Belgium and Finland are; the line now names every land the map fills. Round 602 read the four changed items true; no line was dropped for a reader.",
+  "Length: 47 statements and 919 words on the face, a little over the 900 aimed at; the map’s legend has seven places. Before the first round the page was cut from 59 statements and 1,375 words to 48 and 930; after round 601 two more lines that had been read true went under candidates (the second clutch, Iceland since about 1999)."
+ ]
+}

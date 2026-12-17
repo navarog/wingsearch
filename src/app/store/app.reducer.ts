@@ -28,6 +28,7 @@ import { narrowQuery, sentenceReader, setsBeak, stem, SYNONYMS, tokenize } from 
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
+import { Beyond, leavesForABird } from './bird-filter'
 import { fanArtFilter } from './fan-art-filter'
 import { displayFor } from './asset-packs'
 import { CookiesService } from '../cookies.service'
@@ -197,7 +198,8 @@ export const initialState: AppState = {
  * needs the player to know which of the two they are doing.
  *
  * `matchedCards` is the result set before the card-type toggles, so switching birds, hummingbirds and
- * bonus cards off to read nothing but rulings still draws on every card. `allowedSets` narrows each
+ * bonus cards off to read nothing but rulings still draws on every card the filters left standing (under
+ * a filter for a bird those are birds, and for a beak hummingbirds: bird-filter.ts). `allowedSets` narrows each
  * ruling's own card list, and only by expansion: a ruling that reaches 63 birds should say so rather than
  * listing the one bird whose name was typed, but an Americas ruling is not one this player can apply if
  * they do not have Americas.
@@ -304,7 +306,7 @@ const birdTextMatches = (state: AppState, text: string): BirdCard[] => Array.fro
  * a word out of a sentence: nobody is half way through typing it, and `hunt` is not the start of Bunting.
  */
 const closestNames = (
-    state: AppState, query: SearchQuery, text: string, keep?: (card: BirdCard) => boolean, wholeWords = false
+    state: AppState, query: SearchQuery, text: string, keep?: Keep, wholeWords = false
 ): { cards: (BirdCard | BonusCard | RulingCard)[], suggestionsFor: string } => {
     const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
     // A wider pool than is shown, filtered first and cut to the limit after, so that the closest
@@ -341,8 +343,10 @@ const searchSentence = (
         return null
 
     const { query: narrowed, withoutBonus, power, impossible } = narrowQuery(query, phrases, '')
-    const keep = withoutBonus.length || power !== null
-        ? (card: BirdCard) => !withoutBonus.some(id => bonusSearchMap[id].callbackfn(card)) && (power === null || !!card.Color === power)
+    const keep: Keep = withoutBonus.length || power !== null
+        ? Object.assign(
+            (card: BirdCard) => !withoutBonus.some(id => bonusSearchMap[id].callbackfn(card)) && (power === null || !!card.Color === power),
+            { power: power !== null })
         : undefined
     const chips = phrases.map(({ words, label }) => ({ words, label }))
     // Words under a negation the search cannot honour are named with the unused ones, negation and all,
@@ -412,6 +416,12 @@ const searchSentence = (
 }
 
 /**
+ * What a sentence asks of a bird beyond the form's controls: the test a bird has to pass, and with it
+ * whether a power is asked for, or none, which a hummingbird's card does not show (bird-filter.ts).
+ */
+type Keep = ((card: BirdCard) => boolean) & Beyond
+
+/**
  * Everything `applySearch` does after the bird text search: the bonus card branch, the attribute filters
  * and the rulings, in that order. `textHits` counts what the text query matched before any filter, which
  * is how a query that found nothing is told apart from one whose matches were all filtered away.
@@ -420,7 +430,7 @@ const searchSentence = (
  */
 const narrowResults = (
     state: AppState, query: SearchQuery, textMatches: (BirdCard | BonusCard)[], guessing: boolean,
-    keep?: (card: BirdCard) => boolean
+    keep?: Keep
 ): { cards: (BirdCard | BonusCard | RulingCard)[], textHits: number } => {
     // `any`, as it was when this was the body of applySearch: the filters below read fields that only
     // some of the card types have.
@@ -561,6 +571,16 @@ const narrowResults = (
                 || (query.stats.habitat.wetland === 2 && !card.Wetland)
             )
         )
+    )
+
+    // A filter for a bird (bird-filter.ts): each filter above lets a bonus card through, which prints
+    // nothing of what such a filter reads, and reads a hummingbird by what the data fills in, most of
+    // which its card does not show. So while such a filter is set they leave the list here: before the
+    // rulings are drawn from the cards that stand, and with the switches below left as they are, so
+    // that the cards are there again as soon as the filter is taken back.
+    const leaves = leavesForABird(query, keep)
+    displayedCards = displayedCards.filter(card =>
+        !(leaves.bonusCards && isBonusCard(card)) && !(leaves.hummingbirds && isHummingbirdCard(card))
     )
 
     const matchedCards = displayedCards

@@ -410,6 +410,46 @@ and the names a press tells the count.
 `src/app/search/filter-range/filter-range.component.spec.ts` holds a typed range of the filters (see "The filters: tiles, steps, typed ranges and what is set").
 `src/app/store/typed-range.spec.ts` holds the rules of a typed range to the cards the site ships.
 `src/app/search/what-is-set.spec.ts` holds the list of what is set, which the chips, the lines at the heads of the groups and the number on the buttons are drawn from.
+`src/app/store/bird-filter.spec.ts` holds which filters are for a bird (see "The filters: tiles, steps, typed ranges and what is set"):
+every key of the form's first query and of the state's sorted into one of the two groups,
+and the groups by name;
+a query that excludes nothing as no such filter,
+as the form first shows it,
+as the state first holds it and with the Fan Art Pack's switch not drawn;
+each control of the first group alone,
+with whether the hummingbirds leave for it,
+and each control outside it;
+the power colours that have a tile against the form's own,
+for every choice of sets;
+and the rule against the row of chips,
+for each control alone,
+for a power colour and a food that no switched-on set has a tile for,
+and after each press of two seeded rows of 3,000 presses,
+one of them with the Fan Art Pack's switch drawn.
+In `app.reducer.spec.ts`,
+"a filter for a bird" holds the list to it:
+for each control alone the birds that fit,
+reckoned from the card data,
+no bonus card,
+and the hummingbirds only for a beak;
+a sentence that takes a bonus card's birds out and one that asks for a power;
+a sentence that names every power colour,
+which narrows no control of the form and is such a filter by what the reducer hands the rule;
+a sentence that names the hummingbirds beside a property their card does not show,
+which lists none;
+a habitat's tile to counting the hummingbird cards the list holds,
+which a press on that tile does not list;
+the switches of the kinds of card left as they are and every card back once the filter is taken back;
+a word and a filter together;
+a word that finds only bonus cards beside a filter;
+each control outside the group,
+which lists what it listed;
+and the three queries that exclude nothing.
+Its "rulings view" holds a ruling that hangs only on a bonus card to leaving with that card under such a filter,
+under a sentence that takes a bonus card's birds out as well,
+and to staying where its own text matches,
+on a bonus card that the spec gives such a ruling,
+because no ruling of the card data hangs on one.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
 the request,
 when it is sent and when not,
@@ -1941,6 +1981,7 @@ on a copy put back to what it was and on copies it has to stop at.
 the file that holds it reads nothing,
 only a Karma spec calls `tryFanArtFilter`,
 each of the filter's four doors asks the flag,
+and so does the rule that says whether a filter for a bird is set,
 the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
@@ -5494,6 +5535,23 @@ after a rail that was moved to its end,
 no room taken with nothing set,
 and on a sheet 483px wide and on one 420px wide the longest chip there is with its words whole inside it,
 in English and in Ukrainian.
+`e2e/filter-for-a-bird.spec.ts` holds a filter for a bird as a visitor meets it (the same section),
+in one story on both screens,
+with its numbers reckoned from the build's card data:
+the list with its three counts;
+the birds without a nest,
+with no bonus card and no hummingbird in the list,
+the three switches of the kinds still on,
+the tiles of the hummingbirds and of the bonus cards at 0,
+the address the filter's alone and its chip the only one;
+the filter taken back by its chip,
+and every card again;
+a typed word that finds a bonus card,
+which is listed;
+the same word beside the filter,
+which lists nothing;
+and a beak that points left,
+for which the hummingbirds are read as any bird.
 `e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
 the head of "Food cost" with no picture,
 its name once,
@@ -6406,7 +6464,14 @@ With 731 birds it is about a two-hundred-and-ninth longer again (16 Dec 2026),
 nearly nine tenths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
-With 733 birds it is about a hundred-and-seventy-fifth longer again (17 Dec 2026), all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 733 birds it is about a hundred-and-seventieth longer again (17 Dec 2026),
+nearly all of that tests of `e2e/bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 738 birds it is about a four-hundred-and-twelfth longer again (17 Dec 2026),
+over nine tenths of that tests of `e2e/bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -6494,7 +6559,9 @@ With 721 birds, on the pull request's run of the change that brought two more pl
 With 731 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026.
 With 731 birds, on the run of the change that brought ten more bird pages on 16 Dec 2026, the part `others` took 6 min 13 s and the three shares 1 min 25 s, 1 min 21 s and 1 min 40 s.
 With 731 birds, on the pull request's run of the change that brought two more plates on 16 Dec 2026, the part `others` took 7 min 49 s and the three shares 1 min 30 s, 1 min 20 s and 1 min 29 s.
-With 733 birds one machine took 14 minutes over the file, run whole with no part set, on 17 Dec 2026, and no run of the workflow has timed the job with 733.
+With 733 birds one machine took 14 minutes over the file, run whole with no part set, on 17 Dec 2026.
+With 733 birds, on a pull request's run on 17 Dec 2026, the job's four parts were all green, and the longest of them took 5 min 13 s.
+With 738 birds one machine took 14 minutes over the file, run whole with no part set, on 17 Dec 2026, and no run of the workflow has timed the job with 738.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -6767,6 +6834,7 @@ The steps are:
 2. Falls back to the full card list when the query is empty.
 3. If bonus cards are selected as filters, drops all bonus cards from the result and keeps only birds satisfying every selected bonus predicate; otherwise appends matching bonus cards.
 4. Applies the remaining attribute filters in sequence — habitat first, then the card-type toggles, which are deliberately two passes because the rulings view needs the set between them (see below).
+   Between the two passes, while a filter for a bird is set, the bonus cards leave the list, and the hummingbirds that cannot fit it (see "The filters: tiles, steps, typed ranges and what is set").
 5. Prepends matching rulings when `query.stats.rulings` is on.
 6. If the result is empty and the text query matched nothing at all (no bird or ruling text,
    and no bonus card text — which is only searched when no bonus card is selected,
@@ -7011,10 +7079,23 @@ The Fan Art Pack's phrase is one it knows only while the site has that filter (s
   A sentence does not move a control and does not touch `state.query`, which stays the query as the form dispatched it.
   `narrowQuery` applies the phrases *on top of* the panel's state for that one search,
   so the result is the intersection:
-  a panel set to forest and bowl nests keeps both through `cheap birds that tuck` (three birds) and shows its own 171 cards again once the sentence is deleted.
+  a panel set to forest and bowl nests keeps both through `cheap birds that tuck` (three birds) and shows its own 110 birds again once the sentence is deleted.
   A phrase cannot switch on an expansion or a card type the panel has switched off,
   and a phrase the panel contradicts (the panel excludes wetland, the sentence asks for it) gives an empty page with the chips still showing why.
   Three things a sentence can ask for have no control in the panel — not a predator, not flocking, has or lacks a power — and go to `narrowResults` as its `keep` argument.
+  Such a `keep` is a filter for a bird like the panel's own (see "The filters: tiles, steps, typed ranges and what is set"):
+  with it no bonus card is among the cards the rulings are drawn from,
+  and where it asks for a power,
+  or for none,
+  no hummingbird.
+  **A sentence that names the hummingbirds beside a property their card does not show lists no card**,
+  as that property's own control lists no hummingbird:
+  `forest hummingbirds`,
+  `cheap hummingbirds`,
+  `small hummingbirds`,
+  `hummingbirds with no nest` and `hummingbirds with white power` each listed the hummingbird cards until December 2026,
+  by what their data fills in.
+  `left facing hummingbirds` lists the ones whose beak points left, and `americas hummingbirds` all of them: a set is no property of a bird.
 - **Removing a chip turns its words back into text.**
   `SearchQuery.asText` lists the phrases the player removed; the reader leaves their words to the text search, kept exactly as typed.
   It takes a removed phrase out *after* the sentence is read,
@@ -7296,6 +7377,13 @@ Details that bite:
   So typing a bird name surfaces its rulings and typing rule words surfaces the rulings, without the player having to know which they did.
 - **Two different card sets.**
   Membership is judged against the result *before* the card-type toggles, so switching birds/bonuses/hummingbirds all off gives a rulings-only view rather than nothing.
+  Under a filter for a bird that result holds no bonus card and,
+  but for the beak,
+  no hummingbird (see "The filters: tiles, steps, typed ranges and what is set"),
+  so a ruling that hung only on such a card would leave with it;
+  in the card data none does,
+  because the general rulings reach birds alone,
+  and the rulings listed are the ones that were.
   Each ruling's own "applies to" list is narrowed only by expansion/promo,
   so a ruling covering 63 birds still says so instead of listing the one bird you typed — but an Americas ruling disappears with Americas unchecked.
 - Rulings are **prepended**.
@@ -10253,7 +10341,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 713 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 718 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -10472,8 +10560,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 733 birds it is 32.1 kB,
-  and the first load is 0.07 kB more than it was at 731 birds (0.02 kB gzipped),
+  at 738 birds it is 32.3 kB,
+  and the first load is 0.2 kB more than it was at 733 birds (0.06 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -10567,7 +10655,12 @@ The pages come in batches, and nothing here is written for a number of them: a t
   The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind (49 and 51px).
   A third kind is the box of a passage of a book that runs over two pages of its scan:
   the line under the passage that leads to the two pages does not break,
-  and the box scrolls sideways by 85px at 390px (one box of the Emu's page, two of the Twite's, one of the Green Pheasant's, one of the Common Little Bittern's, one of the European Goldfinch's).
+  and the box scrolls sideways by 85px at 390px (one box of the Emu's page,
+  two of the Twite's,
+  one of the Green Pheasant's,
+  one of the Common Little Bittern's,
+  one of the European Goldfinch's,
+  two of the Goldcrest's).
   That is the pages' own style,
   so it is not mended on the site:
   `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
@@ -10697,7 +10790,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 733 birds of 17 December 2026,
+  For all 738 birds of 17 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -10707,7 +10800,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 and 15 kB on the two pages that have no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 733 birds as with 731: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 738 birds as with 733: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -11015,13 +11108,13 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-713 of them are birds that have the part "The bird":
-the page of 711 has the frame in the Range section,
+718 of them are birds that have the part "The bird":
+the page of 716 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 14 have no part, and their page ends with the map alone.
+The other 9 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
 All 20 have the part: 18 show their range map alone, as before, and two show no map.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
@@ -11262,7 +11355,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 733 birds is 11.3 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 738 birds is 11.3 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -12888,6 +12981,7 @@ The file is still the picture of the food cost's chip (`GROUP_PICTURES` in `filt
 After the groups stand the three controls that are no group, each the kind of control it was: the rulings switch, the Fan Art Pack's switch while the site has that filter, and the "Bird display" list.
 Until December 2026 the form was rows of picture buttons, four sliders, a list of expansions and six counts of the list at its head.
 The filters are the ones they were, and the store's rules for them are the ones they were: the same choices give the same list, and an address the site wrote before opens to the list it opened to.
+One rule of the store came after that: a filter for a bird lists no bonus card, and a hummingbird only by its beak (below).
 Two things are new: a number of the eggs or of the food cost is pressed by itself, and the birds whose wingspan is printed as a star are a choice of their own.
 
 - **A tile is a button with a picture and a word under it** (`button[appFilterTile]`, [src/app/search/filter-tile/](src/app/search/filter-tile/)).
@@ -13037,6 +13131,66 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   and 306px lower on a phone 390px wide,
   under six.
   While the number stood in the button's own line, the first filter did the same on a phone 320px wide; and a head that named three power colours was a line taller than one that named two.
+- **A filter for a bird lists birds.**
+  Ten of the form's filters read a property that only a bird card prints:
+  the power colour,
+  the food,
+  the nest,
+  the eggs,
+  the points,
+  the wingspan with its flightless birds,
+  the food cost,
+  the way the beak points,
+  the habitat and the Fan Art Pack.
+  While one of them stands away from its starting position, or a search that was read as a sentence asks something of a bird beyond them, the list holds no bonus card: a bonus card prints none of it.
+  Until December 2026 each such filter let every bonus card through, so a visitor who pressed the bowl nest got the birds with a bowl nest and all 61 bonus cards with them.
+  **A hummingbird card leaves for a filter whose property its own card does not show, and is read as any bird for the one it shows.**
+  The card data fills a hummingbird card in as a bird: no nest, no eggs, 0 points, a wingspan of 0, no cost, a white power, every habitat and no food.
+  Its card draws none of that, in the list or on its page, so it came and went by those fillers: it was listed for "no nest", for 0 eggs and for a white power.
+  It leaves for each of those filters now, and for a sentence that asks for a power or for none.
+  What its card does show is the way its beak points, by the mark the list draws while a beak filter is on, so for the beak it is read as before: 34 hummingbirds point left and 6 right.
+  For a sentence that takes a bonus card's birds out (`not predators`) it is read by that card's flag, as the bonus-card filter reads it.
+  **The other keys of the query are no such filter**:
+  the typed words (a bonus card that a word finds does qualify),
+  the bonus cards a bird has to fit,
+  the expansions and the promo packs,
+  the three switches of the kinds of card and the rulings' switch.
+  **[src/app/store/bird-filter.ts](src/app/store/bird-filter.ts) is the one place that sorts the keys**, in two records over the keys of `SearchQuery` and of its `stats`.
+  A key that is added to the query and sorted into neither group does not compile,
+  and `src/app/store/bird-filter.spec.ts` holds the keys of the form's first query and of the state's to the records as well.
+  **"Away from its starting position" is told as the chips tell it**,
+  with the store's helpers that `whatIsSet` stands on (`showsEverything`, `stepsOf`, `wholeRange`, `beakSide`) and no start typed a second time:
+  where the row of chips names a filter of one of those ten groups the bonus cards are gone,
+  and where it names none they are listed.
+  So a typed range is such a filter also where it takes no bird out ("up to 303 cm"), because its chip is there.
+  The power row is read against the tiles it has, as the chips read it: with teal and yellow off and every other colour on it is no filter while no set with such a power is switched on.
+  The rule takes the colours that have a tile from the card data, where the form names the sets, and the spec holds the two to each other for every choice of sets.
+  The Fan Art Pack is no filter while the site does not draw its switch.
+  And the state's first query, whose ranges are open to `Infinity` where the form's end at 9 points and 500 cm, is none: no form makes it.
+  `bird-filter.spec.ts` holds the rule and `whatIsSet` against each other,
+  for each control alone and after each press of two seeded rows of 3,000 presses that make every press a visitor can,
+  one of them with the Fan Art Pack's switch drawn.
+  **The rule writes nothing.**
+  `narrowResults` in the reducer takes the cards out in one step, before the rulings are drawn from the cards that stand (see "The rulings view").
+  The query,
+  the address,
+  the chips and the switches of the kinds of card are as they were:
+  the tiles of the kinds count what the list holds,
+  which is 0 bonus cards under such a filter,
+  and every card is listed again as soon as the filter is taken back.
+  The count without cookies is told nothing more for it.
+  **Left as it is**:
+  the line under the wingspan's fields still says "The hummingbird cards hold 0." for a range that lies under every bird's wingspan and holds 0,
+  where the list no longer shows a hummingbird card.
+  **A habitat's tile still counts the hummingbird cards the list holds among its birds**,
+  by the three habitats their data fills in (`calculateDisplayedStats` in the reducer),
+  so the number on the tile is not what a press on the tile lists:
+  on the whole list each habitat's tile counts every hummingbird card with its birds,
+  under a beak filter the ones whose beak points that way,
+  and a press on the tile lists the birds alone,
+  after which the tile counts those.
+  The reducer's spec pins both numbers.
+  The reducer's spec holds each control ("a filter for a bird"), and `e2e/filter-for-a-bird.spec.ts` walks it on both screens.
 - **Reset takes everything off but the expansions and the promo packs**, as it always did, and the line under "Expansions" says so.
 - **The address says a set of steps and the flightless birds the least new way** (see "View in the address").
   A whole run of steps is written as the range it always was (`eggs=2-4`), and any other set as its numbers (`eggs=0,2,5`).
@@ -16253,6 +16407,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   the address,
   the sentence search (the phrase is not in the vocabulary, in English or as a translator wrote the label),
   and the reducer (a query with `fanArt: true` is not narrowed).
+  The rule that says whether a filter for a bird is set (`src/app/store/bird-filter.ts`) is no door, and reads the filter's field through the flag as the doors do: hidden, the filter is none.
   **Set it to `true` and the filter is back as it was; nothing else has to change.**
   The switch is then the one filter of the panel that the count without cookies has no name for:
   a build that shows it counts nothing for it,
@@ -16303,7 +16458,12 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     which nothing shows meanwhile,
     and the line of a bird's page about the beak of the pack's card (below),
     which says something about the card and filters nothing.
-- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
+- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest:
+  it is a filter for a bird,
+  so the bonus cards leave the list for it,
+  and the hummingbirds,
+  which the pack has none of,
+  do not pass.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
 - A bird's page shows both beak directions where they score differently: 39 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.

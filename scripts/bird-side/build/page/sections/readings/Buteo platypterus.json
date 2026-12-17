@@ -1,0 +1,788 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteo platypterus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A medium-sized hawk. Those that migrate travel in flocks: over 40 birds together, and up to several thousand.",
+   "key_sha256": "299e3fa7f9a585de76e926c5dee3ac1587c87dc33dcc7a5c79116cb00d880aef",
+   "note": "The source has 'medium-sized hawk' and 'Those subspecies that […]'. The line keeps both the figures and the limit to migrants.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "kettle",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A huge soaring flock of these hawks is called a kettle. Thermals carry the birds along their journey.",
+   "key_sha256": "22198f0e3c22255d21aa42f943b829ad305fa0785df412342cd96497a71fb343",
+   "note": "The source has 'The enormous flocks […]'. The line adds nothing.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s7",
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "trip",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Length of the journey: 3,000–6,000 km",
+   "key_sha256": "3c6b150ce45d294fc893de75fce0acd10cd7352715e1bbda861a8808b50ee1c1",
+   "note": "The source has 'their journey of […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "high",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How high flocks fly: 550–1,300 m",
+   "key_sha256": "35038ad8ea37c27be1320071236fb6d745f3de2300765145805e125938211d2f",
+   "note": "The source has 'fly in flocks ... at heights from […]', said of migrating flocks. The figure and its name match.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length: 32–44 cm",
+   "key_sha256": "00b617c45ad92abcdea26502a2c5ed70d2a52cfe4cb98c3fb8124e333b6bdb96",
+   "note": "The source has 'a body size […]'. This matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread: 74–100 cm",
+   "key_sha256": "9a4e5565741d51649677e931670415dce954296fc7a5f733f4b4d4472c69b384",
+   "note": "The source has 'The wingspan can […]'. 'Wings, spread' names the wingspan, not the wing bone.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "size2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It weighs 265 to 560 g. A female is a little bigger than a male.",
+   "key_sha256": "d04b823036599be572502117858937f6181949469eae2f164fbd7efbd85c60a0",
+   "note": "The source has 'weighing 265 to […]' and 'females are slightly […]'. 'A little bigger' keeps 'slightly'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "sizebook",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book gives its length as 13.25 to 18 inches and its “extent” as 33 to 36 inches.",
+   "key_sha256": "b303fc842c2ecf06d042fcbe95642e7b88906ccff9815cc0e4b3835fd29efc9a",
+   "note": "The source is Fisher, 1893, a book: 'Length: 13.25 to 18 inches ... extent, 33 to 36 inches'. The source kind, year and figures match.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A grown bird has a dark brown body; its chest and belly are white, with bars that run across. The wings are fairly short and broad, and somewhat pointed at the tip.",
+   "key_sha256": "10b302e3afd78acfccfdda1db1bf5dfdc6050135502b1a4aa4bda27843b8f265",
+   "note": "The source has 'An adult's body […]' and 'relatively short and […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It breeds in deciduous forest that is good for nesting, and looks for its food mainly in wetlands and meadows.",
+   "key_sha256": "10c2fdf90c12ca198306e380b781f5f210c063b43b04b8a5008bc73d0220cacf",
+   "note": "The source has 'They breed in […]'. The line keeps the hedge 'primarily' as 'mainly'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says that in early summer it may often be seen sitting for hours on the dead top of a high tree.",
+   "key_sha256": "1196471acf2281bbac169c20dbfc317e22ddae433cf6a5ace8fbe9dd5b6a4bc7",
+   "note": "Source: 'During the early summer the Broad-winged Hawk often may be seen sitting for hours on the dead top of some high tree' (Fisher, 1893). The line keeps the hedge 'may often'.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its food changes with the seasons: insects, reptiles, amphibians, mammals no bigger than small rabbits, and birds no bigger than grouse.",
+   "key_sha256": "157cfb4964bd12614e28a4ccb2139701abcfc6ad99baf188ee1cc30787dbce01",
+   "note": "Source: food 'depends on the […]', with mammals 'ranging from […]'. Leaving out the quails and the 'available' wording is an omission, not a fault.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says the mammals it takes most often are the smaller squirrels and wood mice.",
+   "key_sha256": "446f7843efe10ca767abdf0c90da49b9b8556fd91f942f1c77c37e421e558471",
+   "note": "Source: 'Among mammals the smaller squirrels and wood mice are most frequently taken' (Fisher, 1893, p. 80).",
+   "rests_on": [
+    "food10"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "9419b449bd7388c4355d34ad72d1ac6ea5f0c25c983c2fda06ada2af99f89573",
+   "note": "Source: 'only one brood […]', which matches 1–4 eggs.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days brooding, at least: 28 days",
+   "key_sha256": "ef749b7e12a0bcad5b1cccbdfbe54a010086757f5e1edd801d3daff0a5f0d577",
+   "note": "Source: 'incubates the eggs […]', which matches 'at least 28 days'. 'Brooding' here plainly means sitting on the eggs.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Weeks before leaving nest: 5–6 weeks",
+   "key_sha256": "f585f2e7b5e6705f23e613414d58a85ec6f3a9b14bcd4163f18c71dfdbd1d1f6",
+   "note": "Source: 'The hatchlings need […].'",
+   "rests_on": [
+    "wp:Reproduction/p6/s4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest is in a deciduous tree. Both parents make it, of twigs and sticks.",
+   "key_sha256": "8fcfd791512c8a916ddcba14dffbce29885ec4137a35f279e1b73dd7d9608de9",
+   "note": "Source: 'Both the male […].'",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book puts it in a fork of an evergreen or a deciduous tree, usually not over 25 feet from the ground.",
+   "key_sha256": "2e9ba2302fa527e01be453b826ebedb8b3af392f6af398af5651c81c98e8abb3",
+   "note": "Source: 'placed in a fork of either an evergreen or deciduous tree, usually is not over 25 feet from the ground' (Fisher, 1893). The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are spotted with brown. Typically one measures 49 mm by 39 mm and weighs about 42 g.",
+   "key_sha256": "952198804233f12550c89543d30ae6f2838044bcbbd9a80d66d545f368fd1262",
+   "note": "Source: 'brown-spotted eggs […]'. The line keeps both 'typically' and 'about'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "care",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The female sits on the eggs and gives most of the care in the nest.",
+   "key_sha256": "a9952627fed3ce3b8f3ad5a625789879e3b4fa20ed7ada8e8087ab587bddc326",
+   "note": "Sources: 'The female ... incubates the eggs' and 'While in the […]'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3",
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "hunt",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It watches from a low branch, hidden among leaves, then takes its prey in a short, fast glide.",
+   "key_sha256": "8efdb5949f355c4982ec7a99006358714fd62e0e5f51a1d75de3783eba1a43f5",
+   "note": "Matches 'watch from low […]' and 'a short, fast […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "call",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its call is a kee-ee pitched very high, almost a whistle.",
+   "key_sha256": "a76517536f0f8c9bb23624344f7640d260831ee70cf5bb390a719d29807dd34d",
+   "note": "Matches 'a very high […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "court",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Courting males fly a display with cartwheels and dives. Birds come together in flight, lock their feet and spiral down as one.",
+   "key_sha256": "1a47a925686f48c8d52e1c94dfcf4b79acbde21b7f854c1e73c217ab83e7f489",
+   "note": "Matches 'the males perform […]'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "tame",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says that of all “our Hawks” this one seems the most unsuspicious: it often lets a person come within a few yards.",
+   "key_sha256": "7e85ebbe0a224e294b73a55c9a8cedb95cf5e02ba63bff97a79c03e34e46342d",
+   "note": "Fisher's 1893 book says 'Of all our Hawks this species seems to be the most unsuspicious, often allowing a person to approach within a few yards'. The source kind and year are right, and the hedges 'seems' and 'often' are kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book takes the bird through it only east of the Great Plains. Nothing else is drawn for the book.",
+   "key_sha256": "7a78edc80a7567b152e3c60015710ad2a185d85d857da87bc9e000124f7505e5",
+   "note": "The legend shows only one book entry, 'ranging south through the United States', and it fills United States (main part) whole, as T5 and T13 say. The book's words include 'east of the Great Plains', and its other words stand as 'not drawn'. So 'nothing else is drawn for the book' is so.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Some subspecies summer across eastern North America, west as far as Texas and British Columbia, and winter from Mexico down to the south of Brazil.",
+   "key_sha256": "933dc992b32e938ef9ee3b2315e5fb284740b263a9327ff26b169f4c005fe824",
+   "note": "Matches 'some subspecies are […]' and 'winter in the […]'. The hedge 'some' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Five subspecies do not migrate: they live only in the Caribbean, all year round.",
+   "key_sha256": "66d87e5b60f4ef4dc349a30488bbef51aa861ee32c6b6960a8a7fddbc9383303",
+   "note": "'Five subspecies are […]' carries the claim that they live only in the Caribbean and […]. Endemic and non-migrating together carry 'all year round'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The autumn flight lasts 70 days, at about 100 km a day, from North America by way of Central America into South America, over no salt water.",
+   "key_sha256": "60b5eecf98019089cd54ec10e6c78f6b0cb3d735d6adb40a1712317586feb703",
+   "note": "Matches 'lasts for 70 days ... about 100 km […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book has it leave the region north of latitude 40° in September and October, and pass north again in March and early April.",
+   "key_sha256": "c22ab3e1dcc713d191f4ecccf85b3cd9080bc382a063b1bf8672e89f386b21f5",
+   "note": "Fisher's 1893 book says 'migrates in September and October from the region north of latitude 40°' and 'In March and early April it again passes north'.",
+   "rests_on": [
+    "range1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "As a whole its numbers are growing, but they are falling in some places where it breeds, because forest is being broken up.",
+   "key_sha256": "f937903caabf90f2ed9e4ba87320b13fdd265ed14dfb84d3832743512a545985",
+   "note": "Matches 'overall population is […]'.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It rarely drinks. The water inside its prey is enough for it to live on.",
+   "key_sha256": "ab4c64a9c580d20b74e92d388b36f5b2c68ae3155bb47d1a61d6b19c8c0f1c4d",
+   "note": "The line matches \"They rarely drink […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s9"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It skins frogs and snakes before it eats them, and plucks the feathers from birds. Small mammals mostly go down whole.",
+   "key_sha256": "da9f553910870047c37866c9927d12684a20a8d18c704b5aeac6f5fd652a4954",
+   "note": "The line matches \"skinning frogs and […]\". \"Mostly go down whole\" keeps the hedge of \"Most small mammals ... are eaten whole.\"",
+   "rests_on": [
+    "wp:Diet/p1/s7",
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The writer of an 1893 book got one in May, just after a shower. It was gorged with large earthworms.",
+   "key_sha256": "2555960f6c7b7f7eaf83dec2192ee6cdcd253ff53ede73667865e8a841a0b142",
+   "note": "Fisher's 1893 book, p. 79, says: \"A specimen secured by the writer in May, just after a shower, was gorged with large earth worms.\" The year and kind of source are right.",
+   "rests_on": [
+    "food8"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book heads its account “Broad-winged Hawk” and gives the scientific name Buteo latissimus. Wikipedia’s article gives Buteo platypterus.",
+   "key_sha256": "4fff4972f636d28e53bc61d2f7be6ef94973713c6aa2470edfe37e11df218036",
+   "note": "The 1893 heading is \"BROAD-WINGED HAWK. Buteo latissimus.\" The article gives \"(Buteo platypterus)\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Six subspecies are told apart at present. Each is named for where it is found.",
+   "key_sha256": "128b8daf0f07ea6f50c9e3e93e01e9d92228a004ea570d587414e606facb5218",
+   "note": "The line matches \"Currently, the species […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a rat for “small mammals”, a snake for “reptiles” and a frog for “amphibians”.",
+   "key_sha256": "3eec01436ec1198f32c7d025d0f7fc9d03dee49f4a507c1343d7b571e57f60d7",
+   "note": "The pictures are a beetle (insect), a rodent filed as rat (the reader says it could be mouse or rat), a snake and a frog. They stand for the book's \"insects, small mammals, reptiles\" and the article's \"amphibians\".",
+   "rests_on": [
+    "food7",
+    "food7",
+    "food7",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "false",
+   "line": "The book names “inhabits eastern North America”, and the map does not draw it: the east of a continent, named by the continent: these words name no single land.",
+   "key_sha256": "9198963ff5273d3e9d18de0821d8dcbd47781c261d60865781cf1fd8b7fbd751",
+   "note": "The book gives \"inhabits eastern North America\" as a place of the bird. By T2, the owner's ruling of 7 Dec 2026, these words are drawn as Canada and the United States (main part), so the line's \"the map does not draw it ... these words name no single land\" goes against that ruling.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “from New Brunswick and the Saskatchewan River”, and the map does not draw it: limits (“from …”): the two names tell where the range begins in the north, and the second is a river.",
+   "key_sha256": "403f291d1805f16be837b207a7fc967a15d4f59e13bf4d9cb04bf14ad235202e",
+   "note": "\"from New Brunswick and the Saskatchewan River\" is a limit of the range, and the second name is a river. Limits are not drawn (T2, T1).",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “east of the Great Plains”, and the map does not draw it: a limit (“east of …”), told by a stretch of plains: it says how far west the bird goes in the United States.",
+   "key_sha256": "f316fb5d13382dbe4becf9e77158532b760278987cb84f79c03d9162dbac11b7",
+   "note": "\"east of the Great Plains\" is a limit telling how far west the bird ranges in the United States, and limits are not drawn.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “to Middle America, West Indies, and northern South America”, and the map does not draw it: ends of the range (“ranging south … to …”): the book says how far south the range reaches, not that the bird fills these lands.",
+   "key_sha256": "81501444debe1dfe24d5af4920b03ad4166ba69721cd2f1f58614cc1adec891b",
+   "note": "\"ranging south ... to Middle America, West Indies, and northern South America\" gives the southern end of the range. Such \"south to\" words are limits and are not drawn (T2).",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “from the region north of latitude 40° and winters from this point southward”, and the map does not draw it: a line of latitude and a direction; the book names no land here.",
+   "key_sha256": "33093839d87c0e030ac30d3bd6246c6c3a07e7d279b0229903927a6a8eb1cf4e",
+   "note": "“from the region north of latitude 40° and winters from this point southward” is a latitude line and a direction. It names no land, so leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "The main part of the United States is filled whole for an 1893 book’s words “through the United States”; the book names only the part east of the Great Plains. Canada, Florida, Mexico, South America and the Caribbean are filled for sentences of Wikipedia’s: Canada, Mexico and South America whole, though the sentences name only the south of Canada, the south of Mexico and the north of South America. The book’s “eastern North America” is not drawn by itself: the words name no single land. Middle America, the West Indies and northern South America, where the book’s range ends in the south, are not drawn for the book. Central America is not filled: the line on the autumn flight, below, has the birds migrate through it.",
+   "key_sha256": "7032ab4290851aaa51ef6c2daddd0bdb2d304eefaf0b674a53d9ee3908b63580",
+   "note": "Most of the line matches the map and the sources. But the book's “inhabits eastern North America” is given as a place, and entry T15 (owner's ruling) draws “Eastern N. Am.” as Canada and the United States. The line's reason, “the words name no single land”, goes against that entry, even though the same lands are filled anyway.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range4",
+    "range4",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Habitat_and_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ranging south through the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "23ad1a5fe0b6e564d8ceac081f2f9067efdd00016795268de4652b542ceac933",
+   "note": "“ranging south through the United States, east of the Great Plains” has the bird living in a part of the United States. By the rule a part fills the whole, and per T12 that is the main part only.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e88fafbd1f1ff489c04a35fea2f4479461090984418da58fe105116180531968",
+   "note": "“from southern Canada […]” gives Canada as an end of the range, which may be read only as a limit, and limits are not drawn. It is unclear whether the sentence carries a fill under “Lives”.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “Florida” is filled and listed under “Winters”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "385d0fa249dbc623ed1f65cb3307f271ec343a7e9a158e9abca5213e89033eb1",
+   "note": "“some migrate in […]” is hedged (“some”) and is close to the rules' example of a journey's limit (“migrating in winter to …”). The line's claim that no hedge is meant is doubtful.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "83bbc501cf3073a9c58fd48dfb6de910caceb140eae5e4e03a187d00e669c4cf",
+   "note": "“some migrate in […] … southern Mexico” is hedged (“some”) and may be read as a journey's limit (“migrating in winter to …”). Filling Mexico whole for a part is allowed by T4/T5/T11, but whether this counts as a place is unclear.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "40cb410c44d6c4c43e46e993b0b900439b52dbfa99a3ddc53b2828ea9da7c5c9",
+   "note": "“some migrate in […] … northern South America” carries the same hedge and the same possible reading as a journey's limit. Filling the whole area for a part is allowed by T11.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “All year”, for these words of Wikipedia’s: “Caribbean islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a6d519d61aa6b80c3c6b9eb10ce3231647ce2b7d3ac9e4b9ced27f024eb53d97",
+   "note": "“Other subspecies are […]” names the land as an all-year place of the bird. T4 fills the named land whole.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e1bdc1abf4b55afbdc250b24b598fd5dead32c9f270dd7a7e205b413ab480927",
+   "note": "The sentence states only “least concern on […]” and gives no year or other status.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Flocks called kettles",
+   "key_sha256": "9b4987cb2ccdb507823a293cc802617324d3cca91fbf808cb11140ec5239392f",
+   "note": "“The enormous flocks […]” carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:Habitat_and_distribution/p1/s7",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:Habitat_and_distribution/p1/s5",
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "516690baaa0204b01acd571afbe38ad3c32acb3d5c0f1fdd03792abf88a9694d",
+   "note": "The title \"Size and look\" stands over the length, wingspan and weight figures, the 1893 book's measurements, and the plumage and wing shape. All of these are size or look, so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "size5",
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book:",
+   "key_sha256": "80224485548ceb36a82564d2711a1eb983450905e89774fc6a869b69e6c56ec7",
+   "note": "The quotation comes from A. K. Fisher's book of 1893, so \"An 1893 book\" names the right kind of source and the right year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "which",
+   "kind": "say",
+   "round": "26004",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book takes the bird through it only east of the Great Plains. Nothing else is drawn for the book.",
+   "key_sha256": "dc8d43d4a946cc56a28a7265ca04130c5f3854901d3805710409ab17fef541a5",
+   "note": "The map fills \"United States (main part)\" under Lives for the book's \"ranging south through the United States\", and the book does say \"east of the Great Plains\". Every other phrase of the book is listed under \"Named in the book, not drawn\", so nothing else rests on the book.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "26004",
+   "verdict": "true",
+   "line": "The book names “inhabits eastern North America”, and the map does not draw it: no fill rests on these words. The lands they stand for, Canada and the main part of the United States, are filled already: the United States for the book’s “through the United States”, Canada for a sentence of Wikipedia’s.",
+   "key_sha256": "c0421dc2a6cc15801b3dc175f81f2fe2f789981232395ea5175406377d39606b",
+   "note": "The map lists \"inhabits eastern North America\" as not drawn. By T2 these words stand for Canada and the United States (main part), and both are already filled: the United States for the book's \"through the United States\" and Canada for Wikipedia's \"southern Canada\". Under T1, leaving the words undrawn is no fault.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "26004",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for an 1893 book’s words “through the United States”; the book names only the part east of the Great Plains. Canada and the Caribbean are filled for sentences of Wikipedia’s: Canada whole, though its sentence names only the south of Canada. No fill rests on the book’s “eastern North America”: the lands these words stand for, Canada and the main part of the United States, are filled already. Middle America, the West Indies and northern South America, where the book’s range ends in the south, are not drawn for the book. Central America is not filled: the line on the autumn flight, below, has the birds migrate through it. South America is left plain too, though that flight ends there and the sentence that fills Canada has the range reach the south of Brazil. The map marks no winter land.",
+   "key_sha256": "fe2a02349ae99be6d7ffe78eb7763364d7e4568fe9b4e132db386cce2978a2a3",
+   "note": "Each claim matches the map: the United States is filled whole for the 1893 book, and Canada whole for \"southern Canada\" (T6, T12). The book's southern end and the autumn flight \"through Central America\" are not drawn, which is right for a journey (T13). Southern Brazil is left plain because it would not join the other fills (T13). The legend has no \"Winters\" fill, only Lives and All year.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "range4",
+    "range4",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Habitat_and_distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo platypterus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "26004",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e88fafbd1f1ff489c04a35fea2f4479461090984418da58fe105116180531968",
+   "note": "\"From southern Canada […]\" names Canada, by a part, as an end of the bird's range. Under T13 such an end is filled when it joins other fills, and Canada joins the United States (main part). By T6 and T12 the land is filled whole under Lives.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  }
+ ]
+}

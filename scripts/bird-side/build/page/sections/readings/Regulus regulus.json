@@ -1,0 +1,717 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Regulus regulus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "No bird in Europe is smaller. It is a very small bird of the kinglet family, crowned with colourful golden feathers.",
+   "key_sha256": "1bcf04f0df1458539e00dfee2be9bdb5482f54fdd88dd3ce5966dcf50de5a466",
+   "note": "\"the smallest European bird\", \"a very small […]\" and \"Its colourful golden […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length: 8.5–9.5 cm",
+   "key_sha256": "a64d68662dae76de0b189516f971df790ad24b01a0159537b4373cb410c9727a",
+   "note": "\"8.5–9.5 cm […]\": same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread: 13.5–15.5 cm",
+   "key_sha256": "ce2bd73b9abee81b587726a90598469300226e6cd4518d68afabe68734a26a27",
+   "note": "\"a 13.5–15.5 […]\": the line gives the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its weight: 4.5–7.0 g",
+   "key_sha256": "29c7d79dd606952bfeb69f3adb30302241b03b451b8bb58d757a1c421446e694",
+   "note": "\"a weight of […])\": same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The writer of a 1921 book, who had often seen it wild, never realised how beautiful it was, he says, until he could examine one in captivity.",
+   "key_sha256": "c2fec7956f9017fe3dec01356a2809bdf690dc09fec29cb1ae7c8b90b008d07f",
+   "note": "\"I have often seen it in a wild state, but certainly I never realized what a beautiful little creature it really was, until I had the opportunity of examining it in captivity\". The ground names a 1921 book (Sharpe, Wonders of the Bird World).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is greenish above and whitish below. The face is plain, and the wing has two white bars.",
+   "key_sha256": "70158ffe6819593e729b2f6d3bd1ea92c3215d934d220d6c14f05ea72c7eb7de",
+   "note": "\"greenish upper-parts […]\" and \"a plain face\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "crest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The crown is black at the sides. Its bright crest is yellow in the female, yellow with an orange middle in the male, and is raised in display.",
+   "key_sha256": "b926cb65269c93f650de45765773e901980e42491eab56b2c47f0a5377f9ec35",
+   "note": "\"The crown of […]\". The line leaves out the black front, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "crest-book",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A caged one that the writer of a 1921 book watched did not show off its brilliant orange crest, he says: raised feathers at the sides of the head overshadowed it.",
+   "key_sha256": "7ec10cfc208c3d3ab94e4965f4ce10d1ecd7b3212b67be83ca4b2e96238e2024",
+   "note": "\"the brilliant crown was overshadowed by the raised feathers on the sides of the head, and was by no means in evidence\" was said of the bird \"in its cage\" in the 1921 book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It breeds in mature woods of conifers, in the lowlands and in the mountains.",
+   "key_sha256": "c10504dcc21249e59944f2659cf1d515f47638c5b57cb5b0f7c592cb651f6840",
+   "note": "\"breeds in mature […]\". The line leaves out the altitude, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "alt1",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Where it mainly breeds: up to 3,000 m",
+   "key_sha256": "25237c16b6468cd181a13692d5907219f2da3247c4b69b41afd50e331d06bff9",
+   "note": "\"mainly up to […])\" is said of where it breeds, and the line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "alt2",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Now and then, as high as: 4,800 m",
+   "key_sha256": "cf43cd0cb0db9f103b7ecb95faa23f2c57890cb978565dc9e103656afc687cb5",
+   "note": "The ground says \"occasionally to 4,800 m\". The figure keeps both the number and the hedge (\"now and then\"), and \"as high as\" matches \"to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It takes many kinds of prey, above all spiders, flies, springtails, bugs and caterpillars.",
+   "key_sha256": "09503e419404ea2bb4b7cf6dc85fee69a942fb01a9a54bc7411d9d71ba23a32f",
+   "note": "The ground says \"a wide variety […]\". The line names the same five groups in another order and keeps \"especially\" as \"above all\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 10–12 eggs",
+   "key_sha256": "ed0f478cff940f366d0db95f3e2225e18139e83c4e2863bc313a35f974c081e9",
+   "note": "The ground says \"Ten to twelve […]\". The eggs she sits on are the clutch, and the span and unit match with no hedge lost.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–19 days",
+   "key_sha256": "87e847cdf1c9c9c4e913d8a0931df33ea6424aaee0c29b710d9c453d14f2a718",
+   "note": "The ground says \"incubates the eggs […]\". The span, the unit and what is counted all match.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The cup of the nest is well insulated and has three layers: lichen, cobwebs, small twigs and moss outside, then moss, then a lining of feathers and hair.",
+   "key_sha256": "72cfd4af693d3949c42b122ec0b85d4d75c7835b8c9ef763d6befe2ff6cec131",
+   "note": "The grounds say \"well-insulated cup […]\": an outer layer of moss, small twigs […], a middle layer of moss, and an inner lining of feathers and hair. The line says all of this and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the nest the eggs lie in a heap. To warm them the female has her brood patch, and she pushes her warm legs down among them too.",
+   "key_sha256": "4cdc29948eff914a2dc0b7725ce467de0301aa7b1e2ac23ee7f448f3f00dec09",
+   "note": "The ground says \"eggs are piled […] warms them \"with her brood […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In Europe a clutch typically holds nine to 11, though it may have six or as many as 13.",
+   "key_sha256": "62b1358b156f5d3ffd7d96a832f2e02fa3cbc115a6de3befff26458984b159c8",
+   "note": "The ground says \"clutch size in […]\". The line keeps \"typically\", the place and both spans.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "move",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is always on the move, and regularly creeps along branches and up or down a trunk.",
+   "key_sha256": "ea242bde8743cfadf922eb5bc8d0d62cd59954d35bd823af11509db92580c866",
+   "note": "The grounds say \"constantly on the move\" and \"regularly creeping on […]\". The line keeps \"regularly\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "day-km",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In one day it can fly: 250 […]",
+   "key_sha256": "ffcdc832894d07c77b2effbb0d66370fc30a0f82cf539fa74b36b46ebff46fd8",
+   "note": "The ground says \"can fly 250 […]\". The figure keeps \"can\", the span and the unit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p7/s7"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The map fills England, Scotland and Wales for the book’s “Great Britain”, each whole. Heligoland, where the book also has the bird on migration, is not drawn.",
+   "key_sha256": "06344dd9d1c55933ca4322c2565eb43ea5a50cfadb9afc2081ace02e9743135c",
+   "note": "The legend fills England, Scotland and Wales for \"a common enough bird in Great Britain\", and T13–T15 show each filled as its own area. The map's words list \"Named in the book, not drawn: Heligoland\", and the book speaks of \"their migration to Heligoland\". The line says only what the map and the book show, and per T1 leaving a named land undrawn goes against no ruling.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its range is huge: it breeds from the islands of Macaronesia, in the Atlantic, to Japan. In Europe it is common in the middle and northern latitudes.",
+   "key_sha256": "61a120dac5d3535bdac60d2e6977bfdc6d37e47e975495f395536aded95ca86e",
+   "note": "The grounds say it has 'a huge […]', call Macaronesia 'the Atlantic islands', and say it is 'common […]'. The line drops only detail.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:The_Atlantic_islands/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Farther east the range is in pieces: it reaches Japan and Sakhalin by way of southern Siberia.",
+   "key_sha256": "688820144346a170fe90a8350a88d55def04cca7948590eba81027146a263179",
+   "note": "The grounds say 'Further east it […]'. The line leaves out the other areas the sentence names, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The birds that breed in the north and the east of the range move south to spend the winter.",
+   "key_sha256": "9a5050b631996c3da7f1ed0c3f0e2485bda8c9ad873870b65109f0a6e8d16a8d",
+   "note": "The grounds say 'Birds from the […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1921 book has Goldcrests crossing the North Sea in autumn, to reach England’s east coast in vast numbers.",
+   "key_sha256": "9162e15ef964f0d99bf6698c3eb9c21fb984d9437b8c0b1d1c07c06c1f3a15aa",
+   "note": "The 1921 Sharpe book says that on 'the east coast of England' Gold-crests 'arrive during the autumn in vast numbers, travelling across the North Sea'. The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its whole population is estimated at 80 to 200 million birds, and its range is large.",
+   "key_sha256": "399ba7cfb60f761bc8253e6af3ba77ad147df2630f588493989c9b09215ed324",
+   "note": "The grounds give 'a large range' and 'a total […]'. The line keeps the hedge 'estimated'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Hard winters can kill very many. In one Finnish study, only a tenth of the wintering goldcrests lived until spring.",
+   "key_sha256": "ce0db10a5e922481251bd5f2799feac829ece95cd9560ad0d7935200f3b13b20",
+   "note": "The grounds say 'losses in hard […]', and that in a Finnish […] ... survived to spring'. The line keeps the hedge 'can'.",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1921 book tells of a Goldcrest that flew one night, about 10 p.m., into the topmost car of the Gigantic Wheel at the Earl’s Court Exhibition.",
+   "key_sha256": "65f227d892a91bedea60a6dca24aa22c24472aed79dcbfb8bb6c11faf6ff9897",
+   "note": "The 1921 Sharpe book says the bird 'had flown into the topmost car of the Gigantic Wheel at the Earl’s Court Exhibition on the preceding night, about 10 p.m.' The page is unnumbered, but the year matches.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The next day, in October 1897, a gentleman brought it to the book’s writer in a cage. The writer took it that the bird, flying south by night, was lured by the glare of electric light high up.",
+   "key_sha256": "728bccd1ee6a7dac7dcab7ba64d303fb2bb1e96c78bb0455a87a24d41267ebe1",
+   "note": "The book has a gentleman calling 'in October 1897' with the bird 'in a cage', the bird having flown in 'on the preceding night', so 'the next day' holds. It also says the bird 'was proceeding south by night, when the fatal glare of the electric light at a great elevation lured it'.",
+   "rests_on": [
+    "habits4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "One goldcrest is on record as attacking a big dragonfly on the wing. The insect pulled the bird along until the bird let go and left it unharmed.",
+   "key_sha256": "d2ad824c7c1172340ff71815f3ad7940225c18993e707ec9c395b10444faf3b5",
+   "note": "The grounds say 'there is a […]'. The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A goldcrest’s life expectancy is around eight months. Among birds, only a few species of Coturnix have a shorter one.",
+   "key_sha256": "fca5a9d63322d02e136838197563de661d32557dae6e3a6662dc1a35505e67e9",
+   "note": "The grounds give 'a life expectancy […]'. The line keeps 'around' and 'a few'.",
+   "rests_on": [
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Regulus is Latin, the diminutive of rex, “king”. As a scientific name, R. regulus stands for a prince, or “petty king”.",
+   "key_sha256": "fdf409f6c634a8d6bd3142b876d793047c8ec2a43b73f9e734fabc3ba120f0aa",
+   "note": "The grounds give 'regulus, a diminutive […]' and 'R. regulus, means […]'. The line keeps both, and 'the diminutive' for 'a diminutive' adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Aristotle and Pliny both wrote of a legend: the bird that flew highest was to be king. A small bird hid beneath the tail feathers of the eagle, then flew higher still and claimed the title.",
+   "key_sha256": "76c47f9ece3ac6db769ceb0a3c0e5816cc28a975dbf590b979961c2f5be3e91b",
+   "note": "The grounds say Aristotle and Pliny wrote of the contest won by the one that […]'. They also say a small bird 'hidden under the […]'. The line says no more.",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "After this legend, much European folklore calls the wren “king of the birds”. The firecrest and the goldcrest, with their fiery crowns, more likely bore the title first.",
+   "key_sha256": "fae332f0ec93ae41351f3c26580a9380a21fa23dfdb8d13f45cdd878ab4c8c35",
+   "note": "The grounds give 'in much European […]'. They also say the 'fiery crowns […]'. The hedge 'more likely' is kept.",
+   "rests_on": [
+    "wp:In_culture/p1/s3",
+    "wp:In_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "81bbabc29fbebaa03514bb5ab4ca7d171230e25652861250280361cb302d16e1",
+   "note": "The picture under 'insects' is delapouite/flying-beetle, a scarab beetle, judged a stand-in. So a beetle does stand for 'insects'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “Heligoland is an isolated rock”, and the map does not draw it: by the book’s own words an isolated rock; the passage names a sea and the mouth of a river for it, and no land that the map could fill.",
+   "key_sha256": "39b7dc0ff2c2d904661237c3a7106d9a0635099b3c11bcb153967cf6275e32f3",
+   "note": "The book's words are 'an isolated rock standing out in the Baltic Sea, off the mouth of the Elbe'. They name a sea and a river mouth, and the passage does not say the bird is there. Not drawing it goes against no ruling.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "England, Scotland and Wales are filled from a book of 1921. For sentences of Wikipedia’s the map adds Iceland, Belgium, Norway (its main part), Finland, the Canary Islands and the Azores (both of Macaronesia), Russia in Asia (whole, though only southern Siberia is named) and Japan. No other land of Europe is filled, though the first line below has the bird common in the middle and north of Europe. Heligoland is not drawn.",
+   "key_sha256": "6a9f8e1d4fa0928d41be83d1abc15e3636308a6b8d25d45dea6345899eb09d97",
+   "note": "The map's own words list England, Scotland and Wales (from the 1921 book), Iceland (Breeds), and Belgium, Norway (main part), Finland, the Canary Islands, the Azores, Russia (in Asia) and Japan. Heligoland is under 'not drawn'. The Siberia entry (T21) fills Russia in Asia whole and T6 gives the main-part rule, so the line states the map, its sources and the rulings correctly.",
+   "rests_on": [
+    "range1",
+    "voice2",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Status/p1/s2",
+    "wp:The_Atlantic_islands/p1/s2",
+    "wp:The_Atlantic_islands/p1/s2",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:The_Atlantic_islands/p1/s1",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a common enough bird in Great Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d14cb0637d96185fae8ebfb344cbd8032b2f572f4501ed7097fe77900e62dcd4",
+   "note": "The book says 'a common enough bird in Great Britain', so the bird is found there (Lives). Great Britain is the land made of England, Scotland and Wales. By T5 ('where it names only the land, fill the whole land') England is filled as one of its areas.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a common enough bird in Great Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b64f2042cdacf77ec60887a7b99abb920109f4be69a78fadf2a627a431a4576a",
+   "note": "The book says 'a common enough bird in Great Britain', so the bird is found there (Lives). By T5 the land Great Britain is filled whole, which takes in Scotland.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a common enough bird in Great Britain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0474badaf528aee917f9e4037e3bb2f4750797b64107184aea28d8803e5dd9c6",
+   "note": "The book says 'a common enough bird in Great Britain', so the bird is found there (Lives). By T5 the land Great Britain is filled whole, which takes in Wales.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b2efc59c09a9b4acffdbd7e30b9007a44742f8912603e7d7a60e3d1b620e9252",
+   "note": "The sentence says 'has bred in […]'. That names Iceland as a breeding place without a hedge on the land, so the fill under Breeds holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the areas “Belgium”, “Norway (main part)” and “Finland” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belgium, Norway, and Finland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "73ee6d75f5793830936cd1223fb6359e0ad47194ba6030c307066379063feadc",
+   "note": "\"Some northward range […]\" places the bird's range in those lands. Drawing Norway as its main part follows T6.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Canary Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d5438e8c991677ed5e6719d3b62e9a0ec145bd4eebf88196a7e7babbad30146",
+   "note": "\"Birds on the […]\" names the islands as a place where the bird lives. Only that part of Spain is filled (T12).",
+   "rests_on": [
+    "wp:The_Atlantic_islands/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Azores” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Azores”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a7c01960514430849126fa25ad719f459127c54ef107b9f619cd5646c48542f0",
+   "note": "\"Those on the […]\" names the Azores as a place where the bird lives. Only that part of Portugal is filled (T13).",
+   "rests_on": [
+    "wp:The_Atlantic_islands/p1/s2"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Siberia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7b057e38af0d5b7954bf9947efc0b90dcef8f2b7201da2571d1cae403baeca08",
+   "note": "\"It occurs discontinuously […]\" names it as a place of the bird. Entry T14 draws Siberia as Russia (in Asia), and T10 lets a named part fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e000ab5a8a70920825cebdca6457c30a35b7049700015b93d3b33696684a0960",
+   "note": "\"Through southern Siberia […]\" may include Japan in the range, but \"to …\" can also be read as only a limit of the range. The line itself calls Japan an end of the range, and such limits are not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8d092de290eb8b6b8e4cf322af0352dc9528ae75564b87734713ac05ac093148",
+   "note": "The sentence says \"classed as least […]\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ce3a90eccf49cdd499a0e18d5ef11389b335dac9bfab5a23d2b619c318414d5f",
+   "note": "\"Not considered to […]\" states no Red List status at all, so it states no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The smallest bird in Europe",
+   "key_sha256": "d7b20ac4ac9121dde2381d17867b33880df46680f3a572384de6e6c3dec3afe0",
+   "note": "\"The goldcrest is […]\" carries the title.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "8636cbc87f3c7879eb340e39bddd6cb9cea0737e73841cb322aed168862c48e4",
+   "note": "What stands under the title describes the bird's plumage and crest, so \"How it looks\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The words stand over the card's print \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The male’s song, in Wikipedia’s words",
+   "key_sha256": "9086da24c8c326c9a5cecfc2c58a04e23f09c2e4ceab0ad802b25494e2268d97",
+   "note": "The sentence reads \"The song of […]…\", and the block under the label quotes those words. So \"The male's song, in Wikipedia's words\" claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Regulus regulus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "26003",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e000ab5a8a70920825cebdca6457c30a35b7049700015b93d3b33696684a0960",
+   "note": "The sentence says the bird \"occurs discontinuously through […]\", so Japan is where its range ends, not the limit of a journey or a season, and \"Lives\" fits \"occurs\". Under T11 such an end is filled when it joins other fills; the grounds do not show the map, so whether Japan joins the fill of Russia (Sakhalin) across the sea is taken from the line as it stands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  }
+ ]
+}

@@ -249,6 +249,10 @@ def faults(d, areas):
     return bad
 
 
+# The answers of the list that narrow no row: a place does not name one as its "narrower". No field of the list says what an answer narrows, so the one is named here.
+NARROWS_NO_ROW = ('an end that joins',)
+
+
 def place(d, areas, key, words, filled, ground=None, narrower=None, sentence=None, not_drawn=False):
     """A place of a map whose spec says that it rests on the ruled word `key`. words: the place's own words (what the
     legend quotes); filled: the areas the spec fills for them; ground: the fill's ground ("why") or None; narrower:
@@ -263,6 +267,10 @@ def place(d, areas, key, words, filled, ground=None, narrower=None, sentence=Non
                 'that word, in one of the entry’s spellings: %s' % (key, words, ', '.join('“%s”' % f for f in forms(key, entry))))
     if narrower is not None and narrower not in d['rulings']:
         return '"narrower" names “%s”, which is no ruling of the list (they are: %s)' % (narrower, ', '.join(sorted(d['rulings'])))
+    if narrower in NARROWS_NO_ROW:
+        return ('"narrower" names “%s”, an answer that narrows no row: it says by which clause the land of a sentence is filled, and is for the readers. A place '
+                'that fills fewer areas than its ruled word’s names the ruling that narrows the row, with a ground ("why"; "narrower": one of %s); take "narrower" '
+                'out, or name that ruling' % (narrower, ', '.join('"%s"' % r for r in sorted(d['rulings']) if r not in NARROWS_NO_ROW)))
     if not_drawn:
         if narrower is not None:
             return '"narrower" names the ruling by which a place fills fewer areas than its row, and these words are not drawn at all'
@@ -288,7 +296,7 @@ def place(d, areas, key, words, filled, ground=None, narrower=None, sentence=Non
                 'with a ground ("why") and the name of the ruling that narrows the row ("narrower": one of %s)'
                 % (', '.join('%s (%s)' % (areas[a]['name'], a) for a in left), key,
                    ', and the sentence does not except them by name' if entry.get('less_what_the_sentence_names') else '',
-                   ', '.join('"%s"' % r for r in sorted(d['rulings']))))
+                   ', '.join('"%s"' % r for r in sorted(d['rulings']) if r not in NARROWS_NO_ROW)))
     return None
 
 

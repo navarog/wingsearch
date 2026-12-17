@@ -1,0 +1,37 @@
+{
+ "bird": "Thryomanes bewickii",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "from Baja California to British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to the Middle States and Minnesota, W. to the edge of the Great Plains",
+   "why": "directions and limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Atlantic States",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

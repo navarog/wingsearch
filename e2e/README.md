@@ -1940,11 +1940,12 @@ what the clicks write,
 a reload,
 Back and Forward,
 and addresses as the site wrote them before the filters were tiles,
-which must open the lists they opened then:
+which must open the birds they opened then:
 one colour switched off,
 several filters,
 no colour at all,
-which is one chip for the group,
+which is one chip for the group and a list without a card,
+because a filter for a bird lists no bonus card,
 and neither beak.
 It taps twice at the places two tiles had when the first tap was made (on the phone with a touch) and expects both filters: the tiles must not move when the first tap makes the list short.
 At widths from 320px to 599px it holds every tile and step to its place under the full list, a short one and one without a bird.
@@ -4793,7 +4794,8 @@ on a phone 320px wide the number stands on the button's corner,
 inside the window,
 and the row is as tall as without it;
 and a group's head is as tall with five foods named as with none.
-Twenty-one addresses that the site wrote before the filters were tiles open to the lists they opened to, four a test, and each is left as it was written.
+Twenty-one addresses that the site wrote before the filters were tiles open to the birds they opened to, four a test, and each is left as it was written.
+The hummingbird cards that fit are listed with them where the address reads the sets or a beak, and not for any other filter of a bird, by which they were once listed for what their data fills in.
 The count is told a step, a field, a pill, the flightless birds and a chip by their names, under the published name with the count's stand-in, and no request holds a number that was typed.
 Every text of the open filters and of the chips is held to its line against its ground,
 with tiles on and left out,
@@ -4902,6 +4904,22 @@ The file is red on a build from before the chips stood in the row, and on a buil
 Its tests of the paper are red on a build whose rail is a rail on paper too.
 Its tests of the narrower sheets are red on a build whose chip keeps its words on one line on paper.
 Its test of the fade is red on a build whose end stops fading some pixels before the rail's end.
+
+[filter-for-a-bird.spec.ts](filter-for-a-bird.spec.ts) is about a filter for a bird (`src/app/store/bird-filter.ts`), on both screens: one story, as a visitor meets it.
+A control that reads what only a bird card prints lists birds while it is set: no bonus card, and a hummingbird only for the way its beak points, which is the one such thing its card shows.
+The story opens the list and reads its three counts, on the tiles of the kinds of card, and the heading's count of cards.
+It presses "no nest",
+the value the hummingbird cards' data holds,
+and holds the list to the birds without a nest and to no other card,
+the three switches of the kinds to being on still,
+the tiles of the hummingbirds and of the bonus cards to 0,
+the address to `?nest=none` and the chips to that filter's alone.
+It takes the filter back by its chip and holds the counts to those of the start.
+It types a word that finds one bonus card, which is listed, presses the filter beside it, after which the list is empty, and takes both back.
+Last it presses the beak that points left, and holds the hummingbirds to the ones whose beak points left and the bonus cards to none.
+Every number is reckoned from the card data of the build under test, and every step waits for the counts that it changes: nothing waits by the clock.
+Where the filters stand in the list's place they are opened for a press and closed for a look at the list.
+It is red on a build whose filters let a bonus card through.
 
 [filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
 A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".
@@ -5913,7 +5931,8 @@ the line under the passage that leads to the two pages is one run of text that d
 One box of the Emu's page,
 two of the Twite's,
 one of the Green Pheasant's,
-one of the Common Little Bittern's and one of the European Goldfinch's are such,
+one of the Common Little Bittern's,
+one of the European Goldfinch's and two of the Goldcrest's are such,
 and none of them scrolls in a window 1280px wide.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
@@ -7012,7 +7031,18 @@ it is about a two-hundred-and-ninth longer again,
 nearly nine tenths of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
-With 733 birds, on 17 Dec 2026, it is about a hundred-and-seventy-fifth longer again, all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 733 birds,
+on 17 Dec 2026,
+it is about a hundred-and-seventieth longer again,
+nearly all of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 738 birds,
+on the same day,
+it is about a four-hundred-and-twelfth longer again,
+over nine tenths of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

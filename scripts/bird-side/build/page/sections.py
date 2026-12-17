@@ -434,6 +434,17 @@ STATUS_PLAIN_SENSE = ('Wikidata gives this bird no Red List status with a refere
                       'the page states no status from it.')
 SPEAKS_OF_NO_STATUS = 'speaks_of_no_status'
 THE_LIST = re.compile(r'\bRed List\b', re.I)
+# A key of a place of "map_wikipedia" or of a row of "status_read" that the generator does not read does nothing: the page is made as if it were not
+# there. One that is a key the generator reads but for a hyphen, an underscore, a blank or a capital is a slip of the hand, and is refused with the
+# key it is taken for (answered on 16 Dec 2026).
+PLACE_KEYS = ('word', 'kind', 'area', 'rule', 'ruled', 'narrower', 'why', SECOND_SENTENCE)
+ROW_KEYS = ('on', 'why', 'names_the_body', SPEAKS_OF_NO_STATUS)
+
+
+def taken_for(holder, known):
+    """(a key of a place or of a row that is one of the known keys but for a hyphen, an underscore, a blank or a capital, that known key); None where it has none."""
+    bare = lambda k: re.sub(r'[-_ ]', '', k).lower()
+    return next(((k, r) for k in holder for r in known if k not in known and bare(k) == bare(r)), None)
 # The least a page must have (9 Dec 2026; before it a page had 26 statements or more and a thinner one was not shown):
 # the lead, and one more part that holds a statement resting on a pinned source of its own: a sentence of the pinned
 # article, a statement of the pinned item (a status read from Wikidata counts) or a passage of a book. What the game
@@ -1596,6 +1607,10 @@ class SBird(make.Bird):
         shows no status a row may say one word of its sentence, and the reader is then asked that: "names_the_body" (it names
         the IUCN and speaks of no status), "speaks_of_no_status" (it speaks of none: a word stands in it in its plain sense)."""
         shown = {r for f in self.facts if f.get('status_also') for r in f['refs']}
+        for x in self.spec.get('status_read', []):
+            if taken_for(x, ROW_KEYS):
+                raise SystemExit('%s: status_read: the row of %s says "%s", a key that is not read, so that nothing comes of it: it is taken for "%s". Write the key '
+                                 'so, or take it out' % ((self.name, x.get('on', 'a sentence')) + taken_for(x, ROW_KEYS)))
         given = {x['on']: x.get('why', '') for x in self.spec.get('status_read', [])}
         body = {x['on']: x['names_the_body'] for x in self.spec.get('status_read', []) if 'names_the_body' in x}
         plain = {x['on']: x[SPEAKS_OF_NO_STATUS] for x in self.spec.get('status_read', []) if SPEAKS_OF_NO_STATUS in x}
@@ -1937,6 +1952,9 @@ class SBird(make.Bird):
             raise SystemExit('A page in sections is built only on the map base that draws no border: the map rule in use strokes more than the coast (tools/map_rule.py, or the folder BIRD_MAP_TOOLS names).')
         self.map_wiki = list(p.get('map_wikipedia', []))
         for w in self.map_wiki:
+            if taken_for(w, PLACE_KEYS):
+                raise SystemExit('%s: %s: a place of map_wikipedia says "%s", a key that is not read, so that nothing comes of it: it is taken for "%s". Write the key '
+                                 'so, or take it out' % ((self.name, (w.get('word') or {}).get('id', 'a place')) + taken_for(w, PLACE_KEYS)))
             if set(w['word']) - {'id', 'wpw', 'from', 'to'} or 'wpw' not in w['word']:
                 raise SystemExit('%s: a place of the map that rests on Wikipedia names the sentence and the land’s name in it (word: id, wpw, from)' % self.name)
             if w.get('rule') is not None and (w['rule'] not in MAP_RULES or w['kind'] == MAP_KIND_NOT_HERE):
