@@ -2372,16 +2372,7 @@ ATTRIBUTED = re.compile(r'\battribut(?:ed|ion|ions)\b', re.I)
 # that the year in which this sheet was drawn was read nowhere. It says nothing of a print or of a publication: the
 # kinds for a year of a volume, an edition or a whole work tell when a plate was printed, and are for prints.
 DATE_OF_THE_ALBUM = 'date-of-the-album'
-# A note written by hand on the print that seems to name a book (answered on 16 December 2026). Two readings of the
-# note, made apart, give it with doubt. The note of the record holds what both readers give alike of it, piece by
-# piece, and nothing that one alone gives, and the words of the plate's own page for the work the credit names: the
-# collection its page names. The credit's sentence says that a note by hand on the print seems to name a book, that it
-# was not read for certain, and that the credit names the collection its page names. It gives no word of the note by
-# hand and never says that the plate is from that book: which book the print was made for was read on no page.
-HAND_NOTE_OF_A_BOOK = 'hand-note-of-a-book'
-# A mark by which a reader says that a letter was read with a doubt, or was not read: no piece of a reading has one.
-MARK_OF_DOUBT = re.compile(r'[\[\](){}?…*]')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, HAND_NOTE_OF_A_BOOK)
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -6307,62 +6298,6 @@ def album_date_problems(record, note, kinds):
     return found
 
 
-def hand_note_problems(record, note, kinds):
-    """A note on a note written by hand on the print, read with doubt, that seems to name a book (HAND_NOTE_OF_A_BOOK,
-    answered on 16 December 2026).
-
-    "readings" is what each of two readers read for certain of the note by hand: two lists of its pieces, in the
-    order they stand, and the two lists are alike. A piece is words or letters of the note by hand that both readers
-    give; what one reader alone gives, or gives with a doubt, is in neither list, and no piece has a mark of doubt
-    (MARK_OF_DOUBT). "quotes" are words of the plate's own page, each with its field, as the record quotes them for
-    its work ("read.work"), and they hold the work the credit names: the collection its page names. The note holds
-    nothing else. No name of a book and no sentence is typed into it: it never says that the plate is from the book
-    that the note by hand seems to name."""
-    kind, found = note['kind'], []
-    work, read = text(record.get('work')), record.get('read') or {}
-    readings = note.get('readings')
-    a_piece = lambda value: isinstance(value, str) and bool(value.strip()) and value == value.strip()
-    if not (isinstance(readings, list) and len(readings) == 2
-            and all(isinstance(reading, list) and reading and all(a_piece(piece) for piece in reading) for reading in readings)):
-        found.append(f'"notes" ({kind}): "readings", what each of two readers read for certain of the note by hand: two lists of its '
-                     f'pieces, in the order they stand; a note by hand that one reader read is not given')
-    else:
-        doubted = [piece for reading in readings for piece in reading if MARK_OF_DOUBT.search(piece)]
-        alone = [piece for piece in readings[0] if piece not in readings[1]] + [piece for piece in readings[1] if piece not in readings[0]]
-        if doubted:
-            found.append(f'"notes" ({kind}): a piece of a reading has a mark of doubt ({doubted[0]!r}): a piece is what a reader read for '
-                         f'certain, and a letter that was read with a doubt is given nowhere, in a note either')
-        elif alone:
-            found.append(f'"notes" ({kind}): one reader alone gives {alone[0]!r}: the note holds what both readers give alike of the note '
-                         f'by hand, piece for piece, and nothing that one alone gives')
-        elif readings[0] != readings[1]:
-            found.append(f'"notes" ({kind}): the two readings give the same pieces in another order or another number: the note holds '
-                         f'what both readers give alike of the note by hand, piece for piece, in the order the pieces stand')
-    unquoted = quotes_problems(kind, note)
-    found += unquoted
-    if not unquoted:
-        quotes = note_quotes(note)
-        own = {(text(entry.get('field')), text(entry.get('words'))) for entry in (read.get('work') if isinstance(read.get('work'), list) else [])
-               if isinstance(entry, dict) and text(entry.get('field')) and 'in' not in entry and 'on' not in entry}
-        if not work:
-            found.append(f'"notes" ({kind}): the record names no work: the note says that the credit names the collection its page names, '
-                         f'and is for a credit that names one')
-        elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
-            found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"), and of no other '
-                         f'page: the note says what the page of this plate names')
-        elif not all((text(quote.get('field')), text(quote.get('words'))) in own for quote in quotes):
-            found.append(f'"notes" ({kind}): the words quoted are words the record quotes for its work ("read.work"), field for field and '
-                         f'word for word: the credit names the collection that the page of this plate names')
-        elif not any(plain(work) in plain(quote['words']) for quote in quotes):
-            found.append(f'"notes" ({kind}): no words quoted hold the work the credit names ({work}): the credit names the collection that '
-                         f'the page of this plate names')
-    typed = sorted(set(note) - {'kind', 'readings', 'quotes'})
-    if typed:
-        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else ("{typed[0]}"): no name of a book and no '
-                     f'sentence is typed into the note, and it never says that the plate is from the book that the note by hand seems to name')
-    return found
-
-
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -6711,9 +6646,6 @@ def notes_problems(record):
         elif kind == DATE_OF_THE_ALBUM:
             # The page's date field, which gives a span of two years, and the title of the album, which ends with that span.
             found += album_date_problems(record, note, kinds)
-        elif kind == HAND_NOTE_OF_A_BOOK:
-            # What both readers give alike of a note by hand on the print, and the page's words for the collection.
-            found += hand_note_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -6863,8 +6795,7 @@ def notes_credit(record):
     An artist's line that is the page's name for whoever drew an album's unsigned sheets has nothing to give: its
     sentence has no place, and names nobody. Neither has a date that is the span of years of an album: its sentence
     gives no year. A file's data that are quoted from the file itself, where its page shows no table of them, give the
-    words by which they name the program, and no rows. A note by hand on the print that seems to name a book has
-    nothing to give: its sentence gives no word of that note."""
+    words by which they name the program, and no rows."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',

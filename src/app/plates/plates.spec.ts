@@ -53,7 +53,7 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
-  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_FILE_DATA_SOFTWARE_FILE, NOTE_HAND_NOTE_OF_A_BOOK,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_FILE_DATA_SOFTWARE_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2214,33 +2214,6 @@ describe('historical plates', () => {
         })
       })
 
-      // The kind for a note by hand on the print that seems to name a book (answered on 16 December 2026).
-      describe('a note by hand on the print that seems to name a book', () => {
-        const note: PlateNote = { kind: 'hand-note-of-a-book' }
-        const told = 'A note written by hand on the print seems to name a book; it was not read for certain, '
-          + 'and the credit names the collection that the page of this plate names.'
-
-        it('says that the note seems to name a book, that it was not read for certain, and what the credit names', () => {
-          expect(groundFacts(noted(note), english)).toEqual([told])
-          // It has no place, so it gives no word of the note by hand and no name of a book.
-          expect(NOTE_HAND_NOTE_OF_A_BOOK.match(/\{\w+\}/g)).toBeNull()
-          // It does not say that the plate is from that book.
-          expect(told).not.toMatch(/is from|belongs to|was made for|its work/)
-        })
-
-        it('is said in a language\'s own words where the language has them', () => {
-          const german = 'Eine handschriftliche Notiz auf dem Druck scheint ein Buch zu nennen; sie wurde nicht sicher gelesen, '
-            + 'und die Angabe nennt die Sammlung, die die Seite dieser Tafel nennt.'
-          expect(groundFacts(noted(note), (words: string) => words === NOTE_HAND_NOTE_OF_A_BOOK ? german : words)).toEqual([german])
-        })
-
-        it('stands with the other notes of the credit, in the credit\'s order', () => {
-          const tied: PlateNote = { kind: 'name-tie-page', name: 'La Sarcelle de la Chine' }
-          expect(groundFacts(noted(tied, note), english).slice(-1)).toEqual([told])
-          expect(groundFacts(noted(tied, note), english).length).toBe(2)
-        })
-      })
-
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -2452,7 +2425,7 @@ describe('historical plates', () => {
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
-          'maker-not-a-person', 'date-of-the-album', 'hand-note-of-a-book']
+          'maker-not-a-person', 'date-of-the-album']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

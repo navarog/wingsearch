@@ -219,7 +219,6 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
-  | { kind: 'hand-note-of-a-book' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -958,15 +957,6 @@ export const NOTE_MAKER_NOT_A_PERSON = phrase('The artist\'s name in this credit
 export const NOTE_DATE_OF_THE_ALBUM = phrase('The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.')
 
 /**
- * A note written by hand on the print that seems to name a book (answered on 16 December 2026):
- * two readings give the note with doubt, and which book the print was made for was read on no
- * page. The sentence has no place: it gives no word of the note by hand, and it never says that
- * the plate is from that book. The credit names the collection that the page of the plate names.
- */
-// eslint-disable-next-line max-len
-export const NOTE_HAND_NOTE_OF_A_BOOK = phrase('A note written by hand on the print seems to name a book; it was not read for certain, and the credit names the collection that the page of this plate names.')
-
-/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1121,7 +1111,6 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
     case 'maker-not-a-person': return { text: NOTE_MAKER_NOT_A_PERSON }
     case 'date-of-the-album': return { text: NOTE_DATE_OF_THE_ALBUM }
-    case 'hand-note-of-a-book': return { text: NOTE_HAND_NOTE_OF_A_BOOK }
     default: return null
   }
 }

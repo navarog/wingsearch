@@ -3092,26 +3092,6 @@ also where the page holds them,
 on a page that shows such a table,
 on a page that lists two versions,
 and with a comment that the file history's entry does not hold.
-It runs the import on the kind for a note by hand on the print that seems to name a book,
-on a plain file of the pack whose record quotes its page for its work:
-which passes with the kind alone in its credit,
-also with one piece that both readers give,
-and is refused with a piece that one reader alone gives,
-with a piece that the two readers spell differently,
-with a reading that is longer than the other by a piece,
-with the same pieces in another order,
-with a piece that has a letter in doubt or a question mark,
-with the two readings as two lines,
-with one reading,
-with a reading without a piece,
-with a sentence that names the book as the plate's work,
-the book's name or a work typed into it,
-with words that the record does not quote for its work,
-with words of another page,
-with nothing quoted,
-on a record whose work is the book of the note by hand,
-on a record that names no work,
-and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19665,34 +19645,6 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its second wording is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE_FILE` in `plates.service.ts`).
   No plate came in with the form itself.
   The Willie-Wagtail's plate (card 356) carries a note of this form since 16 December 2026, which came into the pack with it.
-  **One more kind was answered on 16 December 2026, for a note by hand on a print.**
-  `hand-note-of-a-book`:
-  somebody wrote a note on the print by hand that seems to name a book the print belongs to,
-  two readings of the scan,
-  made apart,
-  give it with doubt,
-  and which book the print was made for was read on no page;
-  the note has what each of the two readers read for certain of the note by hand,
-  as two lists of its pieces that are alike,
-  and the words of the plate's own page for the work the credit names,
-  as the record quotes them (`read.work`),
-  and holds nothing else;
-  the credit is given the kind alone,
-  and its sentence says that a note written by hand on the print seems to name a book,
-  that it was not read for certain,
-  and that the credit names the collection that the page of the plate names.
-  It gives no word of the note by hand, and it never says that the plate is from that book.
-  The import refuses the note with a piece that one reader alone gives,
-  with the same pieces in another order,
-  with a piece that has a mark of doubt,
-  with the two readings as two lines and with one reading,
-  with words that the record does not quote for its work or words of another page,
-  where the quoted words do not hold the work the credit names,
-  on a record that names no work,
-  and with a name of a book,
-  a work or a sentence typed into it.
-  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_HAND_NOTE_OF_A_BOOK` in `plates.service.ts`).
-  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

@@ -247,16 +247,12 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // two years, which the title of the album ends with, and no reading of the sheet found a year on it; the note quotes
 // the date field and the album's title, each as the record quotes it, and holds nothing else; the credit is given
 // the kind alone, and its sentence gives no year and says nothing of a print or of a publication).
-// And a note written by hand on the print that seems to name a book (answered on 16 December 2026: two readings give
-// the note with doubt; the record's note holds what both readers give alike of it, piece by piece, and the words of
-// the plate's own page for the work the credit names; the credit is given the kind alone, and its sentence gives no
-// word of the note by hand and never says that the plate is from that book).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'hand-note-of-a-book']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4659,7 +4655,6 @@ const NOTE_SENTENCES = {
     'volume-margins-cropped': ['NOTE_VOLUME_MARGINS_CROPPED', 'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.'],
     'maker-not-a-person': ['NOTE_MAKER_NOT_A_PERSON', 'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.'],
     'date-of-the-album': ['NOTE_DATE_OF_THE_ALBUM', 'The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.'],
-    'hand-note-of-a-book': ['NOTE_HAND_NOTE_OF_A_BOOK', 'A note written by hand on the print seems to name a book; it was not read for certain, and the credit names the collection that the page of this plate names.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4999,7 +4994,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'hand-note-of-a-book'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5010,8 +5005,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + 'which is for a sheet of more than one kind, a book that says its stones were drawn by the lettered maker or under that maker\'s direction, which quotes the '
             + 'plate\'s own book, and a bird of another kind that was left out of the picture, which is for a record with an edit: each of these four has a test of its own'
             + ', and an artist\'s line that is no person\'s name, which is for a credit whose artist the author field of a file\'s page gives: it has a test of its own'
-            + ', and a date that is the span of years of an album, which is for a record whose date is a span of two years: it has a test of its own'
-            + ', and a note by hand on the print that seems to name a book, which is for a record that quotes its page for its work: it has a test of its own')
+            + ', and a date that is the span of years of an album, which is for a record whose date is a span of two years: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -10195,84 +10189,6 @@ test('a note says that the date is the span of years of an album, and that the s
         // One note on a year.
         ['beside the note for a year of the whole work', plate => { plate.notes.push({ kind: 'year-of-the-work', of: 'whole work', quotes: structuredClone(note(plate).quotes) }) },
             /"notes" \(date-of-the-album\): the record also says of its year what the note "year-of-the-work" says, and this note says that the date is the span of years its page gives for an album: one or the other/],
-        ['twice in a record', plate => { plate.notes.push(structuredClone(note(plate))) }, /"notes": one note of a kind/],
-    ]
-    const runs = await Promise.all(refused.map(([, change]) => tried(change)))
-    refused.forEach(([what, , message], at) => {
-        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
-        assert.match(runs[at].stderr, message, what)
-    })
-})
-
-// A note written by hand on the print that seems to name a book (answered on 16 December 2026). Somebody wrote a
-// note on a print, in pencil, that two readings give with doubt and that seems to name a book the print belongs
-// to; the credit names the collection that the file's page names, and which book the print was made for was read
-// on no page. The kinds for a word of a name that was not read for certain, for a name that a book ties and for a
-// year whose part of the work is not named each refuse such an entry. This kind's note holds what both readers
-// give alike of the note by hand, piece by piece, and the page's words for the work the credit names; its sentence
-// says that a note by hand seems to name a book, that it was not read for certain, and that the credit names the
-// collection its page names. It gives no word of the note by hand. Shown on a plain file of the pack whose record
-// quotes its page for its work.
-const byHand = plate => {
-    plate.notes = [{ kind: 'hand-note-of-a-book', readings: [['Ex. Gal', 'de', 'Ois'], ['Ex. Gal', 'de', 'Ois']],
-        quotes: plate.read.work.filter(entry => entry.field !== undefined).map(entry => ({ field: entry.field, words: entry.words })) }]
-}
-test('a note says that a note by hand on the print seems to name a book and was not read for certain, and gives no word of it', needsPython, async () => {
-    const noted = changed(PLAIN_COMMONS_BY_1849, byHand)
-    const madeUp = noted[PLAIN_COMMONS_BY_1849]
-    assert.ok(madeUp.work && madeUp.notes[0].quotes.length > 0, 'the plate the rule is shown on quotes its page for its work')
-    const tried = change => { const plate = structuredClone(madeUp); change(plate); return runImport({ [PLAIN_COMMONS_BY_1849]: plate }, { mode: [] }) }
-    const run = await tried(() => {})
-    assert.equal(run.code, 0, run.stderr)
-    // The credit is given the kind alone: the sentence has no place, so it gives no word of the note by hand and no name of a book.
-    assert.deepEqual(run.written.credits[PLAIN_COMMONS_BY_1849].notes, [{ kind: 'hand-note-of-a-book' }])
-    assert.equal(run.written.credits[PLAIN_COMMONS_BY_1849].work, madeUp.work)
-    const sentence = NOTE_SENTENCES['hand-note-of-a-book'][1]
-    assert.doesNotMatch(sentence, /\{/)
-    assert.match(sentence, /seems to name a book/)
-    assert.match(sentence, /not read for certain/)
-    assert.match(sentence, /the credit names the collection/)
-    // It does not say that the plate is from that book, or that the book is the plate's work.
-    assert.doesNotMatch(sentence, /is from|belongs to|was made for|its work|the plate's work/)
-    // One piece that both readers give is enough.
-    const short = await tried(plate => { plate.notes[0].readings = [['Ex.'], ['Ex.']] })
-    assert.equal(short.code, 0, short.stderr)
-
-    // And the rule can fail.
-    const note = plate => plate.notes.find(each => each.kind === 'hand-note-of-a-book')
-    const refused = [
-        // What one reader alone gives is given nowhere.
-        ['a piece that one reader alone gives', plate => { note(plate).readings[0].splice(1, 0, 'erie') },
-            /"notes" \(hand-note-of-a-book\): one reader alone gives 'erie': the note holds what both readers give alike of the note by hand, piece for piece, and nothing that one alone gives/],
-        ['a piece that the two readers spell differently', plate => { note(plate).readings[1][2] = 'Oif' },
-            /"notes" \(hand-note-of-a-book\): one reader alone gives 'Ois'/],
-        ['a reading that is longer than the other by a piece at its end', plate => { note(plate).readings[1].push('aux') },
-            /"notes" \(hand-note-of-a-book\): one reader alone gives 'aux'/],
-        ['the same pieces in another order', plate => { note(plate).readings[1].reverse() },
-            /"notes" \(hand-note-of-a-book\): the two readings give the same pieces in another order or another number/],
-        ['a piece with a letter in doubt, in both readings', plate => { note(plate).readings = [['Ex. Gal[erie]', 'de'], ['Ex. Gal[erie]', 'de']] },
-            /"notes" \(hand-note-of-a-book\): a piece of a reading has a mark of doubt \('Ex\. Gal\[erie\]'\): a piece is what a reader read for certain/],
-        ['a piece with a question mark', plate => { note(plate).readings = [['Ex. Gal?'], ['Ex. Gal?']] },
-            /"notes" \(hand-note-of-a-book\): a piece of a reading has a mark of doubt/],
-        ['the two readings as two lines, not as pieces', plate => { note(plate).readings = ['Ex. Galerie des Ois[eaux]', 'Ex. Gal[erie] de[s] Ois[eaux]'] },
-            /"notes" \(hand-note-of-a-book\): "readings", what each of two readers read for certain of the note by hand: two lists of its pieces/],
-        ['one reading', plate => { note(plate).readings.pop() }, /"notes" \(hand-note-of-a-book\): "readings", what each of two readers read for certain of the note by hand: two lists of its pieces/],
-        ['a reading without a piece', plate => { note(plate).readings[1] = [] }, /"notes" \(hand-note-of-a-book\): "readings", what each of two readers read for certain/],
-        // The note never says which book: nothing is typed into it.
-        ['a sentence that names the book as the plate\'s work', plate => { note(plate).sentence = 'The plate is from the Galerie des Oiseaux.' },
-            /"notes" \(hand-note-of-a-book\): the kind, "readings" and "quotes", and nothing else \("sentence"\): no name of a book and no sentence is typed into the note, and it never says that the plate is from the book that the note by hand seems to name/],
-        ['the book\'s name typed into it', plate => { note(plate).book = 'Galerie des Oiseaux' }, /"notes" \(hand-note-of-a-book\): the kind, "readings" and "quotes", and nothing else \("book"\)/],
-        ['a work typed into it', plate => { note(plate).work = 'Galerie des Oiseaux' }, /"notes" \(hand-note-of-a-book\): the kind, "readings" and "quotes", and nothing else \("work"\)/],
-        // The credit names the collection its page names.
-        ['words that the record does not quote for its work', plate => { note(plate).quotes = [{ field: 'Description', words: madeUp.work }] },
-            /"notes" \(hand-note-of-a-book\): the words quoted are words the record quotes for its work \("read\.work"\), field for field and word for word/],
-        ['words of another page', plate => { note(plate).quotes = [{ in: 'https://commons.wikimedia.org/wiki/Category:Prints', words: madeUp.work }] },
-            /"notes" \(hand-note-of-a-book\): the words quoted are of the plate's own page, each with its field/],
-        ['with nothing quoted', plate => { delete note(plate).quotes }, /"notes" \(hand-note-of-a-book\): "quotes", the words of a fetched page the note rests on/],
-        ['on a record whose work is the book of the note by hand, which its page does not name', plate => { plate.work = 'Galerie des Oiseaux' },
-            /"notes" \(hand-note-of-a-book\): no words quoted hold the work the credit names \(Galerie des Oiseaux\): the credit names the collection that the page of this plate names/],
-        ['on a record that names no work', plate => { delete plate.work; delete plate.read.work },
-            /"notes" \(hand-note-of-a-book\): the record names no work: the note says that the credit names the collection its page names/],
         ['twice in a record', plate => { plate.notes.push(structuredClone(note(plate))) }, /"notes": one note of a kind/],
     ]
     const runs = await Promise.all(refused.map(([, change]) => tried(change)))
