@@ -794,8 +794,12 @@ describe('appReducer', () => {
         expect(differing(withQuery(query => query.beak = { left: false, right: true }), 'a beak that points right')).toEqual([])
         expect(differing(withQuery(query => query.stats.birds = false), 'the birds switched off')).toEqual([])
         expect(differing(withQuery(query => query.stats.rulings = true), 'the rulings shown')).toEqual([])
-        // What a press lists is birds: on the whole list, the birds of the forest.
+        // What a press lists is birds: on the whole list, the birds of the forest. The tile, which is set then,
+        // still reads them; set to the birds without the habitat, it reads 0.
         expect(listedBy(press(defaultQuery(), 'forest'))).toEqual({ birds: living().forest, cards: living().forest })
+        expect(tiles(search(habitat(1))).forest).toBe(living().forest)
+        expect(tiles(search(habitat(2))).forest).toBe(0)
+        expect(counts(search(habitat(2))).birds).toBe(birds.length - living().forest)
       })
 
       // Every press a visitor can make on the form, in two long rows with a fixed seed (the rows of
