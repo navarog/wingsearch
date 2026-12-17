@@ -111,7 +111,9 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   the list. The view that was left for it, and where the list stood, are kept on the puzzle's own
  *   entry of the history (browser-history.ts), and a door of the band that leads from the puzzle
  *   back to the list shows the list as it was left (since December 2026; before, the plain list).
- *   Back and Forward show every entry's own view, and a page that an address opens shows that address.
+ *   So does a finger's drag, which is a door (PageSwipe). Back and Forward show every entry's own
+ *   view, and where that is the view the puzzle's entry keeps, the list stands where it was left
+ *   (since December 2026; before, at its top). A page that an address opens shows that address.
  * - **The rules question** (`/rulings?ask=…`) is written here too, though it is not part of the view:
  *   in place, on that page's entry only. The router does not know it any more than it knows the view.
  *   It goes the view's way: written in place, and read again at Back and Forward.
@@ -199,6 +201,14 @@ export class ViewAddressService {
   private stood: ListPlace | null = null
   /** What the puzzle's entry kept of the list that was left for it, read as the router set out from that entry. */
   private kept: ListLeft | null = null
+  /**
+   * What the entry of the puzzle that the router is at keeps of the list that was left for it,
+   * remembered for as long as the router is there: a step of the history has left the entry by the
+   * time the router sets out, and the entry can no longer be asked.
+   */
+  private atPuzzle: ListLeft | null = null
+  /** What the entry keeps that a step of the history leads to, where that entry is the puzzle's. */
+  private reached: ListLeft | null = null
   private questionMovedTo = new Subject<string>()
 
   /**
@@ -226,17 +236,23 @@ export class ViewAddressService {
     // The visitor went to another site and came Back, and the browser had kept the page: what they
     // type from here on is a new step, as it is on a page that was loaded again.
     this.bar.onShownAgain(() => this.lastControl = null)
-    // The router sets out: the page still stands as the visitor left it, and the history is still
-    // at the entry they leave. From the list, where the list stands is noted; from the daily
-    // puzzle, what its entry keeps of the list that was left for it.
+    // The router sets out: the page still stands as the visitor left it. From the list, where the
+    // list stands is noted; from the daily puzzle, what its entry keeps of the list that was left
+    // for it. By a navigation of the app's own the history is still at the entry they leave, and
+    // the entry is asked. By Back or Forward it has left that entry already: what the entry keeps
+    // is what was remembered of it while the router was there (`atPuzzle`).
     this.router.events.pipe(filter(event => event instanceof NavigationStart)).subscribe((event: NavigationStart) => {
       // Asked of the navigation itself, and not noted when the history moves: the router follows a
       // step of the history a task later, and an older navigation can end between the two.
       this.byHistory = event.navigationTrigger !== 'imperative'
       if (isDailyUrl(this.routerUrl))
-        this.kept = this.byHistory ? null : this.bar.left()
+        this.kept = this.byHistory ? this.atPuzzle : this.bar.left()
       else
         this.stood = this.places.now()
+      // A step of the history that leads to the puzzle: what that entry keeps is handed over with
+      // the step, as the entry's own state. Where the browser hands none, the entry is asked.
+      this.reached = !this.byHistory || !isDailyUrl(event.url) ? null
+        : event.restoredState ? ownHistory.listLeft(event.restoredState) : this.bar.left()
     })
     // However a navigation ended, the router may have written its own address over the entry.
     this.router.events
@@ -257,6 +273,11 @@ export class ViewAddressService {
           this.acrossThePuzzle(from)
           this.seeList()
         }
+        // The router had nothing to do at the puzzle's address: its own door pressed there, or a
+        // step of the history between the puzzle's entry and the entry of a card that lies over it.
+        // What the entry the history is at keeps is what is remembered from here on.
+        if (event instanceof NavigationSkipped && isDailyUrl(this.routerUrl))
+          this.atPuzzle = this.bar.left()
         this.write('replace')
         if (this.otherQuestion && this.onRulesPage())
           this.questionMovedTo.next(this.asked)
@@ -338,9 +359,12 @@ export class ViewAddressService {
    * list at that query would show this visitor. The place is handed to the list that is drawn at
    * the list's own address, once (ListPlaceService).
    *
-   * Not by Back or Forward: the entry they reach has its own view, which `read` has taken. And a
-   * puzzle's entry that no list was left for keeps nothing: a page that opened on the puzzle, a
-   * card that lies over it.
+   * By Back or Forward the entry they reach has its own view, which `read` has taken, and that
+   * view is shown. Where it is the view that the puzzle's entry keeps, the list stands where it was
+   * left for the puzzle, as after a door (since December 2026; before, such a list stood at its
+   * top): the place is the one the puzzle's entry keeps, and nothing else is kept for it. An entry
+   * with another view stands as a list that is drawn anew. And a puzzle's entry that no list was
+   * left for keeps nothing: a page that opened on the puzzle, a card that lies over it.
    */
   private acrossThePuzzle(from: string | null) {
     const kept = this.kept
@@ -351,12 +375,22 @@ export class ViewAddressService {
       // By a door, from the list or from a card over it: the entry is new, and is given what was left.
       if (from !== null && !isDailyUrl(from) && !this.byHistory)
         this.keep({ search: searchWithView('', toParams(this.view, this.home)), place: stood })
+      // What this entry keeps, for the step of the history that leaves it: as the step that led
+      // here handed it over, or as the entry says it, which the history is at.
+      this.atPuzzle = this.byHistory ? this.reached : this.bar.left()
       this.view = fromParams('', this.home)
-    } else if (isDailyUrl(from) && !this.byHistory && kept) {
-      this.view = fromParams(kept.search, this.home)
-      if (kept.place && hasLine(pageKind(this.routerUrl)))
-        this.places.comesBack({ ...kept.place, language: this.view.language })
+      return
     }
+    this.atPuzzle = null
+    if (!isDailyUrl(from) || !kept)
+      return
+    const left = fromParams(kept.search, this.home)
+    if (!this.byHistory)
+      this.view = left
+    else if (changedFields(this.view, left).length)
+      return
+    if (kept.place && hasLine(pageKind(this.routerUrl)))
+      this.places.comesBack({ ...kept.place, language: this.view.language })
   }
 
   /**

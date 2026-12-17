@@ -271,8 +271,8 @@ def pick_item(sci, entry, items):
     in the editions we link, and prefers the one with the most.
     """
     if not entry['code']:
-        # No confident species, so no article either: these are all birds eBird has split, and
-        # Wikipedia mostly has too -- Campylorhynchus rufinucha's article is now "Veracruz wren".
+        # No species, so no article either: after a split the card's own scientific name is one of the new
+        # species' (Campylorhynchus rufinucha's article is "Veracruz wren"). No card is without a species today.
         return None, None
     rules = [('eBird code', lambda v: entry['code'] in v['codes']),
              ('eBird name', lambda v: entry['ebirdSci'] in v['taxa']),
