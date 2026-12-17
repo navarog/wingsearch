@@ -14,7 +14,9 @@
   {
    "part": "lead",
    "title": "A wagtail of running water",
-   "with": ["habitat"],
+   "with": [
+    "habitat"
+   ],
    "tiles": [
     {
      "line": {
@@ -277,7 +279,7 @@
     {
      "line": {
       "id": "season2",
-      "say": "Breeding goes on from April to July. More than one brood may be raised, and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
+      "say": "Breeding goes on from April to July. It may raise more than one brood, and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
       "on": [
        "wp:Behaviour_and_ecology/p1/s1",
        "wp:Behaviour_and_ecology/p1/s4",
@@ -869,7 +871,7 @@
   "The wingspan and the weight: the article gives neither. Wikidata’s 26 cm (its source is an address of the British Trust for Ornithology’s BirdFacts) and its adult weight of 17.4 gram (from a paper on avian body sizes) are shown and named as Wikidata’s. The card prints a wingspan of 26 too. Wikidata’s other mass, 1.91 gram, is marked “birth weight” and is not shown.",
   "The clutch: Wikipedia’s 3–6 stands as the figure, the book’s “usually 5 in number” under it; they do not disagree. Wikidata’s “litter size” is 4.6, a number with a fraction and by its look a mean; it is not shown.",
   "Time on the eggs: the article says about two weeks, Wikidata 13 days (its source: the British Trust for Ornithology). They agree; the article’s stands and Wikidata’s is among the candidates.",
-  "Broods: the article says more than one brood may be raised, the book that two are occasionally reared. Both are shown, each as its source’s. The article’s season runs from April into July; the book has the first eggs in April.",
+  "Broods: the article says there may be more than one brood, the book that two are occasionally reared. Both are shown, each as its source’s. The article’s season runs from April into July; the book has the first eggs in April.",
   "Breeding success: the article gives about 80% in the same sentence as Ireland’s usual clutch, and does not say whether the share is Ireland’s alone. The page shows the figure without a place, as the sentence’s own clause does.",
   "The name: the 1899 book has the bird as Motacilla melanope (its heading sets a stress mark on the o, which the page’s line leaves out); the article has Motacilla cinerea, with melanope as one race of it. The page says whose statement each is, under Its names. The article’s box lists Motacilla melanope as a synonym, but the box is no sentence and is not cited.",
   "The call: the article writes it “chi-cheep”, the book “zis zi”. Both stand under Behaviour and voice, each as its source’s.",

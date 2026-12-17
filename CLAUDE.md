@@ -489,6 +489,11 @@ It holds the page to having no way to the list of its own: its head is the puzzl
 It holds the sheet that says how to play to opening by itself until it has been closed once in the browser,
 by each of its ways out,
 and to what the browser's one entry holds then (see "The daily puzzle", Storage).
+It holds the puzzle that is drawn beside the list while a finger drags the list away to doing nothing before it is the page (see "A finger's drag between the list and Birdle"):
+no sheet for a newcomer,
+no keyboard in its guess field,
+no entry of the history followed,
+and nothing told to the count or written to the browser.
 It holds the hints as well (see "The daily puzzle", the hints):
 the sentence about the bird and its set offered from the third guess and the first letter from the fifth,
 a bird without a sentence offered the two hints it had,
@@ -676,8 +681,15 @@ a browser that refuses to keep it,
 and the place:
 noted at a door,
 handed to the list once,
-and never at an entry that Back or Forward reaches.
+handed at Back to the list that was left and at Forward to the list a door made,
+which show the view the puzzle's entry keeps,
+after a reload on the puzzle and after a card that lay over the puzzle too,
+by what a step of the history hands over with it,
+and never at an entry with another view,
+at an entry whose view was changed since,
+or after a puzzle that an address opened.
 `src/app/list-place.spec.ts` holds what the service and the list hand each other of the place,
+and whoever waits to being told once when the list says that it stands,
 and `src/app/display/display.component.spec.ts` the list to saying where it stands and to standing there again:
 exactly what was drawn,
 its rulings among it where the list shows them,
@@ -690,6 +702,92 @@ the filters as they were left,
 the view's language asked for where the page shows another,
 a list that begins anew brought there once more until the visitor touches the page,
 and nothing where no place was handed over.
+It holds a ruling's panel and a card's tile to being no element the browser holds the page by,
+the page to being brought to its place once,
+also when the list's faces and pictures arrive after it,
+and the list to saying when it stands:
+at once where no place was handed over,
+with its faces and pictures here where one was,
+at a touch,
+and once nothing is on its way where the page is too short for its place.
+`src/app/page-swipe/swipe-rules.spec.ts` holds the rules of the drag between the list and Birdle,
+each by itself (see "A finger's drag between the list and Birdle"):
+which way a finger goes on either page and the one word that turns it,
+who may begin a drag,
+which is one finger and no mouse,
+pen or second finger,
+the strip at either side of the window,
+where inside the page none begins (a text field, a box that scrolls by itself, a box that says something of touches itself, a layer beside the page),
+what lies over the page (a pane or a backdrop of the overlay, a page that a dialog holds still, a sheet that is shown, a box shown as a popover),
+from which scale on a page is zoomed in,
+when a touch is a drag of ours,
+the browser's or still open,
+which events after a drag's finger was let go are the browser's own press for that touch (the mouse events and the click, for seven tenths of a second, and no click of a key or of another pointer),
+how a drag ends by how far it went and how fast the finger was,
+and how long the slide takes.
+`src/app/page-swipe/page-swipe.service.spec.ts` holds the drag itself,
+with the shell,
+the router and the count stood in for and touches that carry the times the spec gives them:
+the other page drawn into a layer outside the page that takes no press and is kept from a screen reader,
+the page and the layer moved by a transform alone,
+edge to edge,
+and no further than the page's width,
+what reaches out of the box around the page cut sideways for the time of the drag,
+no drag under a mouse or a pen,
+within the strip,
+on a page that is zoomed in,
+which the page then says for its stylesheet,
+whether the page was told of the zoom or the touch asks,
+in a text field or a box that scrolls,
+under a sheet or a pane,
+on a page that is neither,
+with reduced motion,
+the other way,
+more along than across,
+after a rested finger,
+with a second finger down and after a touch that was taken away,
+a drag let go past a third of the width or with a flick carried across,
+by slides of the transform that take under 300 ms,
+and only then the router sent to the other address,
+with no control's name told to the count,
+a drag let go short,
+flicked back or taken away by the browser sprung back,
+with no navigation,
+nothing counted,
+no layer and no style left on the page,
+the mouse events and the click that a browser makes of a touch that was a drag cancelled before the page hears them,
+after a drag that sprang back and after one that was carried across,
+and a tap,
+a touch that began no drag,
+a key's click,
+another pointer's press,
+a press that begins with a touch of its own and a press that comes later left as they are,
+the page a stacking context of its own under the layer until the layer is taken away,
+with its transform and without,
+the layer taken away in the pass that draws the puzzle after the router has arrived,
+and for the list when the list says that it stands,
+after nine seconds at the most,
+or when the router refuses,
+one drag at a time,
+a drag ended when somebody else leaves the page,
+nothing heard any more once the app is taken down,
+and whether a finger has touched the page.
+`src/app/page-swipe/kept-list.spec.ts` holds the list as it is kept beside the puzzle,
+on a page of the spec's own:
+kept only for a list that is on the page and says where it stands,
+and not behind a dialog,
+the rows near the window held and the room of the others made the list's padding,
+used only for the list the puzzle's entry keeps,
+in the page's language and once the app has taken the list off the page,
+shown as the list's own element between a copy of the band and of the footer,
+at the place it was left at,
+with a copy of the page's style sheets,
+and taken out again whole and shown again for the next drag.
+`src/app/page-swipe/band-beside.spec.ts` holds the copy of the band that stands above the puzzle beside the list to the band the shell draws above the puzzle,
+mark for mark,
+with the real band and Birdle's real door,
+to leaving the page's own band as it is,
+and to telling the count nothing at a press.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -956,6 +1054,17 @@ told that the puzzle is on the page,
 with Birdle's door told that it is the page's,
 in one box with the puzzle or the wait for its code,
 and with the search form and the list not drawn.
+It also holds the shell's part in a finger's drag between the list and Birdle (see that section):
+its own element handed over as the page that follows the finger,
+which page that is at the list's address,
+at Birdle's and at a card's,
+the puzzle's room drawn into the drag's layer under a copy of the band,
+with the puzzle told that it is not the page yet,
+the wait for the puzzle's code there,
+nothing of the title or the address changed for it,
+the layer emptied when the drag is over,
+and beside Birdle the list as it was left for the puzzle,
+kept only where a finger has touched the page and shown only for the list the puzzle's entry keeps.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -2113,6 +2222,18 @@ with a second person under `read.died` who died in 1960,
 and with a year of publication that is missing,
 that is 1929,
 "c. 1910" or a span that ends in 1930,
+on a made-up drawing that was made by 1849 and whose page states the public domain,
+which passes with the word for what the sheet is in its credit,
+also with a span of years of making and as a painting,
+and is refused with a year of making after 1849,
+with a date that the page's date field does not hold,
+with a page that states no public domain or only that no known restrictions exist,
+without the page's words for a drawing or a painting,
+as a leaf of a book,
+with a publisher,
+a place of publication or quoted words that speak of a print,
+with a year of death given as what the ground rests on,
+and with a licence beside the ground,
 on a made-up plate that prints another name than its card's,
 whose credit says which,
 on an edited picture under a licence,
@@ -3103,6 +3224,71 @@ with words of a text of the book,
 with nothing quoted,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on the kind for an artist's line that is the page's name for whoever drew an album's unsigned sheets,
+on the made-up drawing of the eighth ground,
+whose artist is made the name its page's author field gives in brackets:
+which passes with the kind alone in its credit,
+also without the page's words on several hands and beside the note for a sheet on which no maker's line was found,
+and is refused on a record whose artist is not the name in the quoted author field,
+with an author field that holds more than the name,
+without the page's words that the sheets are unsigned,
+without the author field or with the name in another field,
+with words of the author field that the record does not quote for its artist,
+with the page's words on to whom the sheets were attributed before,
+with other words of the page,
+with words of another page,
+with nothing quoted,
+on a record that gives a year of death for its artist,
+on a record that has the life dates of a person from its page,
+with a person's name,
+an attribution,
+a sentence or readings typed into it,
+on a sheet whose record quotes a maker's line read on it,
+twice in a record,
+and on a plate of the pack that stands on its artist's year.
+It runs the import on the kind for a date that is the span of years of an album,
+on the made-up drawing of the eighth ground,
+dated by a span and with a note of its own that holds two readings of the sheet:
+which passes with the kind alone in its credit and the span where the year stands,
+also where the album's title writes the later year short,
+and is refused on a record whose date is one year,
+with words of the date field that do not hold the span or that the record does not quote,
+with a title that does not hold the span,
+that has another span or that the record does not quote for its work,
+without the title or without the words of the date field,
+with a third quote,
+with words of another page,
+with nothing quoted,
+with a reading of the sheet that holds a year,
+on a record that holds no reading of the sheet,
+with one year for the sheet,
+a sentence that speaks of printing or the word of the kind for a year of a work typed into it,
+beside the note for a year of the whole work,
+and twice in a record.
+It runs the import on the second form of the kind for a file's data,
+for a file whose own data name a program where its page shows no table of embedded data,
+on a plain file of the pack:
+which passes with the words of the file's data in its credit and no rows,
+also without a quote of the file history,
+and is refused on a record that quotes rows of the table of embedded data on its page,
+with a quote of a file that is not the record's own scan,
+with a row of a table,
+a row's name or another field beside the file's words,
+with words of the page of another file beside them,
+with two quotes of the file itself or of the file history,
+on a record whose page lists two versions of the file or says what was changed,
+with a sentence that says that the picture was changed or that it was not,
+with what a look found typed into it,
+and with both forms in one record.
+It runs `check-fetched.py` on the made-up file page with such a note:
+which passes where the made-up scan holds the quoted words,
+in plain letters and two bytes a letter,
+and the page shows no table of embedded data,
+and is refused with words that the fetched file does not hold,
+also where the page holds them,
+on a page that shows such a table,
+on a page that lists two versions,
+and with a comment that the file history's entry does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -4949,6 +5135,76 @@ left among the rulings and among the cards after them,
 the filters shown or hidden as they were left,
 and the top wherever nothing was left.
 `e2e/new-version.spec.ts` holds the same list after the page's own load for a new version on the puzzle.
+`e2e/swipe-birdle.spec.ts` holds the finger's drag between the list and Birdle on the build (see "A finger's drag between the list and Birdle"),
+with a finger that is the browser's own touch and carries the time the test gives it:
+a list with a search and three filters left from three screens down by a drag and brought back by a drag,
+as it was left and one entry more each way,
+with on the puzzle's entry what a door writes;
+the page's edge where the finger has taken it at five places of its way and the other page's edge meeting it,
+with the page not scrolled and nothing moved or animated but by a transform,
+and the band beside the list box for box the band of Birdle's page;
+a drag let go short or taken away by the browser,
+after which the address,
+the history,
+the storages and cookies,
+the title,
+the keyboard,
+the place and what was drawn are what they were,
+with nothing asked for but files of the site;
+a flick;
+no drag from the strip at either side,
+on both pages;
+the chips' rail moving under a finger and the page not,
+and no drag in the search field,
+in the fields of the open filters,
+in Birdle's guess field or on its list of birds;
+a finger that goes up or more along than across scrolling the page,
+a rested finger and a second finger dragging nothing,
+and a drag that is ours not scrolling the page;
+no drag under a card's page,
+the language picker's sheet,
+the list of bonus cards,
+a ruling's note,
+the list of plate credits or either of Birdle's sheets;
+no drag the other way;
+the sheet that says how to play closed while the finger is down and after a drag that sprang back,
+and open after one that was carried across;
+no drag with reduced motion,
+and the doors leading across;
+a mouse's press dragged across the list moving no page,
+and Tab meeting the band's doors and the search field,
+at 1280 by 800;
+a finger at 1280 by 800 with touch,
+and none in the filters' own box beside the list;
+a puzzle that an address opened,
+from which a drag leads to the plain list at its top over the page's plain ground;
+the count,
+under the published name with its stand-in,
+told no control's name by a drag,
+Birdle's own line once as by any way in,
+nothing by a drag that sprang back,
+and each door's name at that door's first press afterwards;
+five times there and back from five places,
+with a second drag during a slide doing nothing,
+ten entries more and the document at rest holding what it held;
+a phone that is turned on Birdle,
+where nothing of the list as it was drawn is shown and the list stands as the door brings it;
+a guess kept across a drag there and back;
+the browser's Back and Forward between the puzzle and the list it was left for,
+by the door and by a drag,
+with an entry of another view at its top and nothing brought back after a puzzle that an address opened;
+a list left among its rulings standing where it was left after a reload on Birdle;
+a page that two fingers have zoomed in,
+on both pages,
+where one finger moves the part of the page that the window shows,
+sideways as well,
+no drag begins and the page says nothing of touches,
+and where a drag leads across again once two fingers have brought the page back to its own size;
+and a finger that goes 12px the way Birdle lies on a card of the list,
+which moves the page,
+springs back and opens no card,
+with nothing of a press heard in the page and the keyboard where it was,
+while the same touch the other way and the next tap open the card.
 `e2e/search-field-outline.spec.ts` holds the search field to one outline,
 its pill's (the same section):
 with the caret in the field,
@@ -6015,6 +6271,7 @@ With 731 birds it is about a two-hundred-and-ninth longer again (16 Dec 2026),
 nearly nine tenths of that tests of `e2e/bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
+With 733 birds it is about a hundred-and-seventy-fifth longer again (17 Dec 2026), all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -6095,7 +6352,10 @@ With 713 birds the job took 20 min 12 s on the run of the change after that, pul
 With 714 birds one machine took 32 and a half minutes over the file on 15 Dec 2026, and no run of the workflow has timed the job with 714.
 With 721 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026.
 With 721 birds, on the pull request's run of the change that brought two more plates on 16 Dec 2026, the part `others` took 7 min 55 s and the three shares 1 min 57 s, 1 min 43 s and 1 min 39 s.
-With 731 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026, and no run of the workflow has timed the job with 731.
+With 731 birds one machine took 14 minutes over the file, run whole with no part set, on 16 Dec 2026.
+With 731 birds, on the run of the change that brought ten more bird pages on 16 Dec 2026, the part `others` took 6 min 13 s and the three shares 1 min 25 s, 1 min 21 s and 1 min 40 s.
+With 731 birds, on the pull request's run of the change that brought two more plates on 16 Dec 2026, the part `others` took 7 min 49 s and the three shares 1 min 30 s, 1 min 20 s and 1 min 29 s.
+With 733 birds one machine took 14 minutes over the file, run whole with no part set, on 17 Dec 2026, and no run of the workflow has timed the job with 733.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -9358,7 +9618,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (558 of the 694; see "The larger picture" under "The historical plates"):
+    where the plate has one (560 of the 697; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -9854,7 +10114,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 711 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 713 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -10049,8 +10309,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 731 birds it is 32.0 kB,
-  and the first load is 0.4 kB more than it was at 721 birds (0.1 kB gzipped),
+  at 733 birds it is 32.1 kB,
+  and the first load is 0.07 kB more than it was at 731 birds (0.02 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -10274,7 +10534,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 731 birds of 16 December 2026,
+  For all 733 birds of 17 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -10284,7 +10544,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 and 15 kB on the two pages that have no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 731 birds as with 721: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 733 birds as with 731: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -10592,13 +10852,13 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-711 of them are birds that have the part "The bird":
-the page of 709 has the frame in the Range section,
+713 of them are birds that have the part "The bird":
+the page of 711 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 16 have no part, and their page ends with the map alone.
+The other 14 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
 All 20 have the part: 18 show their range map alone, as before, and two show no map.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
@@ -10839,7 +11099,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 731 birds is 11.3 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 733 birds is 11.3 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -11110,6 +11370,7 @@ Nothing is added for it on screen.
   The picture pack is not in the address.
 - **The count without cookies is not told the view**: it is never handed an address (see "The count without cookies").
 - **The daily puzzle's address is plain, and a door of the band leads back from it to the list as it was left** (asked on 15 December 2026).
+  A finger's drag across the page is a door as well (see "A finger's drag between the list and Birdle").
   The puzzle's address is the one people share, and it carries nothing of the list.
   Until December 2026 the service forgot the view there, so the door "Cards" and the link with the site's name led to the plain list, and only the browser's Back showed the list as it was left.
   Now the service keeps what was left on the puzzle's own entry of the history, when the router arrives there from the list by a door: the list's query as the address had it, and where the list stood.
@@ -11124,9 +11385,39 @@ Nothing is added for it on screen.
   **The page is brought to its place once each time the list has become as whole as it was left, and at no other pass.**
   What scrolls the page afterwards is the visitor's, also where no wheel, touch, pointer or key began it: a screen reader that moves on down the list, a find in the page.
   A list that begins anew when a language's file arrives is made whole and brought there once more, until the visitor touches the page or presses a key, eight seconds at the most (`PLACE_HELD_FOR`).
+  **A ruling's panel is not what the browser holds the page by, as a card's tile is none** (since December 2026; `.ruling-tile` in `display.component.scss`).
+  A list that is drawn again after a reload asks for its faces only then, and its rulings are shorter until those are here.
+  The browser held the page by the ruling in the window while the rulings above it grew,
+  and the page ended that much further down than it was left:
+  32px on a phone and 42px in a wide window,
+  after a reload on the puzzle.
+  Held by the list's own box, whose top does not move, the page stays where the list brought it.
+  **The list says when it stands** (`ListPlaceService.stands`): whole, at its place, with its faces and its pictures here.
+  A list that is whole and too short for its place, as in a window of another width, stands where it is once nothing more is on its way, and a list that was handed no place stands as it is drawn.
   **A press on a door brings the page to the door first, and the doors are in the band at the page's top.**
   So a visitor leaves the list from there, with every card that was drawn, and the place far down the page is kept for whatever leaves the list from down there.
-  **Back and Forward are as they were**: every entry shows its own view, and the list they reach is drawn anew, at its top, with its first cards.
+  **Back and Forward show every entry's own view,
+  and between the puzzle and the list it was left for they bring the list back where it was left** (since December 2026;
+  until then the list they reached was drawn anew,
+  at its top,
+  with its first cards).
+  An entry of the list that Back or Forward reaches from the puzzle's entry,
+  and that shows the view that entry keeps,
+  stands at the place that entry keeps,
+  with what was drawn and the filters as they were:
+  the list that was left,
+  and the list a door made of it.
+  The service remembers,
+  while the router is at the puzzle,
+  what that entry keeps (`atPuzzle`):
+  it wrote it,
+  a step of the history handed it over with the entry's state,
+  or it read the entry once where the page was loaded there.
+  An entry with another view stands as a list that is drawn anew, at its top, and so does an entry whose view was changed since a door led back to it.
+  **That place is where the list was left for the puzzle by a door**:
+  a list that was scrolled on before Forward led to the puzzle comes back there too,
+  because the puzzle's entry keeps what it was reached with.
+  Nothing new is kept for it: the place is the one on the puzzle's entry.
   **An address wins**: a page that an address opens shows that address's view, and a puzzle that an address opened keeps nothing, so its doors lead to the plain list at its top.
   A card that lies over the puzzle is an entry of its own and keeps nothing: a ruling's link in it leads to a card over the plain list, as before.
   Where two views could be meant (the list, the puzzle, the list changed, two steps back to the puzzle),
@@ -11181,7 +11472,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and at three sizes every control of the puzzle's page does.
   It also holds the doors: one row of the band at 1280, 850 and 390px, with the cards where a later visit finds them.
   It names the controls of each state of the puzzle's page, the band's link and doors among them, so **a control added to the puzzle's page fails there until it is named.**
-- **The band stands above the puzzle as above the list, and is the one way between the two.**
+- **The band stands above the puzzle as above the list, and its doors are the way between the two.**
+  On a touch screen a finger that drags the page sideways is a second way, which is a door (see "A finger's drag between the list and Birdle").
   The shell draws one band (`<app-site-band>` in `app.component.html`), under no condition, and tells it whether the puzzle is on the page (`puzzle`).
   It is the same element on both pages, so the keyboard stays on a door that led from one to the other.
   Above the puzzle Birdle's door says that it is the page a visitor is on (`aria-current="page"`, filled, as "Cards" is above the list), and "Cards" does not.
@@ -11712,6 +12004,135 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   at the widths on either side of both steps.
   A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: the band is drawn with the puzzle's page, and nothing that was drawn moves.
   `HOME_TITLE`'s counterpart is `DAILY_TITLE` in `daily-route.ts`, and `test:pages` holds the two to each other.
+
+### A finger's drag between the list and Birdle
+
+On a touch screen a finger that drags the list's page sideways leads to Birdle,
+and a finger that drags Birdle's page the other way leads back to the list as it was left (since December 2026; [src/app/page-swipe/](src/app/page-swipe/)).
+It is a second way between the two beside the band's doors, which stay the way for a mouse, a pen and the keyboard, and for a finger as before.
+Nothing on the page tells of it: no hint, no sign and no word.
+
+- **A drag is a door.**
+  Carried across, it is the router's own navigation to the other address.
+  So it adds the one entry a door adds,
+  the puzzle's entry keeps what a door keeps,
+  the list comes back as a door brings it back (see "View in the address"),
+  and the tab's title and the count of the page are the door's.
+  `ViewAddressService` knows nothing of it.
+- **Which way: Birdle lies to the right of the list**, as its door stands to the right of "Cards" (`BIRDLE_LIES` in `swipe-rules.ts`, the one word that turns it).
+  On the list a finger that goes left takes the list with it and Birdle comes in from the right, and on Birdle a finger that goes right brings the list back in from the left.
+  It is the way the frame of a bird's two maps turns.
+  A finger that goes the other way moves nothing.
+- **Who: one finger**, a pointer of the kind `touch` that is the first one down, at every width.
+- **Where a drag never begins** (`swipe-rules.ts`, plain functions).
+  Within a strip of 24px at either side of the window (`EDGE_STRIP`), which is the browser's for its own Back and Forward: twice the 12px a phone's page keeps at its sides.
+  What a given phone takes for its own gesture there was not measured.
+  In a text field.
+  In or over a box that scrolls by itself, sideways like the chips' rail or up and down like Birdle's list of birds to guess from and the filters' own box beside the list.
+  In a box that says something of touches itself (`touch-action`), as the frame of a bird's two maps does.
+  While anything lies over the page: a card's page or any other pane of Material's overlay, a page that a dialog holds still, a sheet that is shown as a dialog, a box that is shown as a popover.
+  On any page but the two: a card's address, the rules question page.
+  With a second finger down, after a finger that has rested for more than half a second, and once the browser has taken the touch for a scroll (`pointercancel`).
+  **On a page that is zoomed in** (`zoomedIn()`: the visual viewport's scale is a hundredth above 1 or more).
+  A visitor who has made the page larger with two fingers sees a part of it, and moves that part with one finger, sideways as well: that is the browser's, as it was before there was a drag.
+  **A box that is added to either page and that moves sideways or scrolls by itself is kept off by its computed style, with no line here.**
+  **A layer that is added over the page is kept off only if it is one of those four kinds** (`somethingOver`).
+- **When a touch is a drag of ours**: after 10px of way, where it has gone the page's way and half as far again across as along, which is the measure of the maps' frame.
+  Otherwise it is the browser's scroll.
+  The app's own element says `touch-action: pan-y pinch-zoom` (`app.component.scss`), so the browser scrolls the page up and down and zooms it as ever and leaves a finger that goes sideways to the page.
+  Without it the browser took every touch away after its first move.
+  A mouse feels nothing of it, and once a drag is ours the page does not scroll under it.
+  **While the page is zoomed in, the app's own element says nothing of touches** (`touch-action: auto`, by the class `zoomed-in`).
+  A browser does not move a zoomed page sideways under an element that says `pan-y`:
+  until the class was there,
+  the zoomed window stood still under every finger in the tests' browser,
+  and a finger that reached for the rest of the page slid the page away to Birdle.
+  `PageSwipe` sets the class from the visual viewport's scale, when the viewport says that it was resized, which a pinch does, and at every touch that could begin a drag.
+  What a browser is told of touches is read when a touch begins, so the class is there before the first touch after the pinch.
+  **A touch that was a drag is no press.**
+  A browser takes a touch that went no further than its own tap region for a tap, and sends the mouse events and the click of one once the finger is let go.
+  That region can be wider than the 10px:
+  the tests' browser still clicks after 14px of way and not after 16px,
+  so a finger that went 11 to 14px the page's way began a drag and then opened the card under it.
+  `PageSwipe` cancels the `mousedown`,
+  the `mouseup` and the `click` that follow a drag's finger being let go,
+  at the window,
+  before anything in the page hears them (`sameTouch()`):
+  for seven tenths of a second,
+  until the next `pointerdown`,
+  and never a click that a key or a script made or that names another pointer.
+  So nothing under the finger is pressed, counted or given the keyboard.
+  A touch that began no drag is a tap as ever: a finger that went nowhere, the other way, or more along than across.
+  Which devices have a tap region wider than 10px was not checked.
+- **While the finger moves, the page follows it and the other page stands beside it, edge to edge.**
+  The page is the app's own element, moved by `transform`.
+  The other page is drawn into a layer outside it, `div.page-beside`, the last thing in `body`: fixed over the window, as large as the window, `inert` and `aria-hidden`.
+  Only `transform` moves anything.
+  **The layer lies over everything of the page for as long as it stands.**
+  The page is a stacking context of its own for that time (`isolation: isolate` on the app's own element, taken off with the layer),
+  so nothing of the page that has a `z-index`,
+  the search row or Birdle's guess box,
+  is painted over the layer once the page's transform is gone and the page that left still stands under the layer.
+  The box around the page cuts what reaches out of it sideways for the time of the drag (`overflow-x: clip` on the app's parent):
+  a page that was moved to the right made the window wider,
+  and a phone laid the page out anew for it.
+- **Beside the list stands the puzzle itself under a copy of the band.**
+  The shell draws its template `#puzzleBeside` into the layer: the puzzle's room in the box it has on Birdle's page, with the puzzle's page made by an injector that says `DRAWN_BESIDE`.
+  The puzzle's code is asked for at the first drag that is ours, and until it has arrived the layer shows the room the page shows while it waits.
+  The band above it is a copy of the page's own band with the three marks the band has above the puzzle (`bandAbovePuzzle()` in `band-beside.ts`):
+  the shell draws the band once,
+  and no part of the app is made a second time for a drag.
+  **A band that comes to say which page it is in another place of its markup needs that function changed**; `band-beside.spec.ts` fails until it is.
+- **The page that comes does nothing before it is the page.**
+  The puzzle that is told `DRAWN_BESIDE` opens no sheet, takes no keyboard, follows no entry of the history and counts and keeps nothing (`DailyPageComponent`).
+  When the drag is carried across the router arrives at Birdle's address, the shell draws the puzzle in the page as its door does, and that puzzle does what it does when its door opens it.
+- **Beside Birdle stands the list as it was left**, where it was kept (`KeptList` in `kept-list.ts`).
+  When the list is left for the puzzle after a finger has touched the page,
+  the shell keeps the search form's own element as the app takes it off the page:
+  the list's own nodes,
+  moved and not copied,
+  with a copy of the band,
+  of the footer and of the page's style sheets.
+  Of the list's rows only those near the window are kept, and the room of the others is the list's padding.
+  A list of 216 cards that was kept whole took 568 ms to show with the processor slowed four times, and 115 ms with the rows near the window alone.
+  It is shown at the place the list was left at, for the list the puzzle's entry keeps and no other, in a window as wide as it was and in the language the page had.
+  It is a picture for the time of a drag:
+  the app draws the list anew when the router arrives,
+  and the layer is taken away when that list says that it stands (`ListPlaceService.stands`),
+  nine seconds later at the most.
+  **Where nothing was kept**,
+  Birdle follows the finger over the page's plain ground,
+  and the list is seen when it stands:
+  after a reload on Birdle,
+  on a puzzle that an address opened,
+  for a visitor who came by the door with a mouse,
+  and in a window that was turned.
+- **How it ends.**
+  Let go past a third of the window's width, or sooner with a flick, the drag is carried across: both slide the rest of the way in 120 to 280 ms, and then the router goes.
+  A flick is half a pixel a millisecond or more over the last tenth of a second, after 24px of way.
+  Let go short, flicked back, or taken away by the browser, it springs back.
+  **A drag that springs back has changed nothing**: no address, no entry of the history, no cookie or storage, no count, no title, not the keyboard's place and not the page's.
+  That holds for the shortest drag too, which a browser can take for a tap as well: its click is cancelled (above).
+  The puzzle's code may have been fetched for it, with the faces the puzzle's page is set in.
+- **With `prefers-reduced-motion: reduce` there is no drag at all**: no page moves under a finger, and the doors are the way.
+- **The count is told no name by a drag.**
+  The page a drag leads to is counted as by any way in: Birdle's own line, a page view, the screen that is drawn (see "The count without cookies").
+  A door's name, `birdle-link` or `birdle-to-list`, is said by that door's press alone, as before.
+  The count's sentence in the README says that only a click, a tap or a key press on a control is counted as its use, and a drag across the page is none of them.
+  A drag that springs back tells the count nothing, and no name is the drag's own.
+- **Nothing new is kept on a visitor's device**, and no word, picture, font or library came with it.
+- **Not checked**: a real phone, any browser but the tests' Chromium, and a screen reader.
+  Nor whether a browser's own Back gesture from the window's side needs a sideways pan that `touch-action` on the app's own element now tells it not to make:
+  the strip is the app's rule,
+  and what the element says of touches holds inside the strip as well.
+- **The service stops when the app is taken down** (`ngOnDestroy`): it hears nothing more and a drag that was under way is over.
+  On the site the app is never taken down; a spec's app is, after each of its tests, so one spec's drag, or the press it is waiting to cancel, never reaches the next.
+- **For a test.**
+  A finger is the browser's own touch, sent through its debugging interface with the time it is to carry (`fingerOn()` in `e2e/swipe-birdle.spec.ts`).
+  A mouse and a locator's `click()` never begin a drag, so no other browser test meets one.
+  `touchscreen.tap()` is a touch that goes nowhere, begins no drag, and is a tap as ever.
+  A page is zoomed in by two fingers of that helper (`pinches()`), and where its window stands is read after a pass of the page (`visualViewport.offsetLeft`).
+  While a drag runs the document holds a second list or puzzle inside `.page-beside`, so a test that reads the page then asks inside `app-root`.
 
 ### Species links in the card dialog
 
@@ -12959,6 +13380,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
   A name that could not be sent, because the page was never in sight or sixteen requests were waiting, is not kept, and the control's next use is counted.
   **Only a visitor's own click, tap or key press on a control is a use.**
+  A finger's drag between the list and Birdle is none: it says no name, a door's neither, and the page it leads to is counted as by any way in (see "A finger's drag between the list and Birdle").
   What the page does by itself is none:
   a search,
   filters or a language that an address or a cookie brings,
@@ -16416,17 +16838,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-694 public-domain plates from old bird books (654 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-18.3 MB,
+697 public-domain plates from old bird books (657 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+18.4 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 694 of the 747 bird and hummingbird cards (92.9%).
-558 of the 694 plates have a larger picture for a card's page as well,
+a plate for 697 of the 747 bird and hummingbird cards (93.3%).
+560 of the 697 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-39.3 MB,
+39.4 MB,
 which no list names and only that page asks for ("The larger picture" below).
-550 are files of Wikimedia Commons and 144 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+553 are files of Wikimedia Commons and 144 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 49 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 6 plates have a record and are held back ("A plate can be held back" below).
+Another 5 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -16490,10 +16912,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (262 kB, 27 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (264 kB, 27 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (51 of the 694 show no work,
+  artist · work · year (51 of the 697 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -16529,7 +16951,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 415 of the 694),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 418 of the 697),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -16566,7 +16988,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   - **The ground is said plate by plate.**
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
-    one of seven sentences (`GROUND_TEXT`),
+    one of eight sentences (`GROUND_TEXT`),
+    of which the eighth has a second form for a sheet that is a painting (`GROUND_TEXT_PAINTING`),
     with the one who died last of those who drew the plate,
     and the year,
     after the `artist` ground.
@@ -16842,7 +17265,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons and leaves of books at the Internet Archive,
   and a plate from another source passes with the same record;
   `test/plates.test.mjs` runs the import on two made-up plates from a book.
-  A plate passes on one of the seven public-domain grounds,
+  A plate passes on one of the eight public-domain grounds,
   on a licence the script's `ALLOWED_LICENCES` lists,
   or on both;
   the sixth ground,
@@ -16852,12 +17275,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the seventh,
   `died-by-1955`,
   rests on two years that were read ("The ground of the two years" below);
+  the eighth,
+  `made-by-1849`,
+  is for a drawing or a painting that its page tells no print of ("The ground of a drawing or a painting" below);
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
   398 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 157 were found later by the bird's name,
+  The other 159 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -17059,7 +17485,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  46 of the birds the review left out have a record after all,
+  47 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32),
@@ -17078,6 +17504,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Rifleman's line under `drop` names its dropped file, under `file`, since that day.
   A fifth came in so on that day, the Greater Racket-Tailed Drongo's (card 460), whose line under `drop` names its dropped file, under `file`, since that day as well.
   One more came in so on that day, the North Island Kōkako's (card 534), whose line under `drop` names its dropped file since then.
+  One more came in so on 16 December 2026, the Willie-Wagtail's (card 356), whose line under `drop` names its dropped file since that day.
 - **A plate from a book at the Internet Archive** has the same record, read from other files.
   The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
   `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
@@ -17292,6 +17719,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The import reads one record and cannot tell which ground would also carry it: that is for whoever writes the record.
   The credit says both years, under the plate and in the list.
   The import takes it only with the two years quoted, and `test/plates.test.mjs` runs it on a made-up plate with each fault.
+  **The ground of a drawing or a painting.**
+  The eighth ground,
+  `made-by-1849`,
+  was answered on 16 December 2026:
+  a drawing or a painting that was never printed may come into the pack where its page states the public domain and says the year of making in words,
+  1849 or earlier.
+  Every older ground rests on a print or a publication, on a year of death or on rights that were given up.
+  The arithmetic is that of the ground for a plate in print by 1849,
+  and the ground types no number of its own:
+  whoever made a sheet by 1849 was by then no younger than 16,
+  so died by 1955 (`PRINTED_BY` and `PAINTER_DEAD_BY` in the import).
+  No year of a death is asked, and none is claimed.
+  The ground holds only where four things stand in the record,
+  each the plate's own page's:
+  its statement of the public domain (`pageSays.licence`; a notice that no known restrictions exist is none),
+  its words that the sheet is a drawing or a painting (`read.made`, with which of the two under `evidence.made`),
+  the year of making,
+  or the span of years,
+  in its date field (the latest year under `evidence.latest`),
+  and that the record is of a file's page,
+  not of a leaf of a book,
+  and names no publisher,
+  no place and no year of a publication and quotes no print.
+  **The ground does not say that the sheet was never printed**, which no page can show: it holds where the record quotes no print and no publication, and its line speaks of the making alone.
+  The credit's line says that the sheet is a drawing,
+  or a painting,
+  that its date is when it was made,
+  as its page gives it,
+  and why that makes it free to show;
+  it names nobody and no year of anybody's death.
+  A licence does not stand beside the ground, and a record that gives a year of death as what the ground rests on is refused.
+  No plate of the pack stood on it when it came, and `test/plates.test.mjs` runs the import on a made-up drawing with each fault.
+  The Willie-Wagtail's plate (card 356) is the first on it,
+  in the pack since 16 December 2026:
+  an unsigned drawing in watercolour of an album of the State Library of New South Wales,
+  whose page states the public domain in two boxes and gives the album's years,
+  1791–1792,
+  in its date field.
 - **The pictures are cut by `scripts/plates/cut-plate.py`**,
   the survey's cutter,
   in the repository so that a picture can be made again from its scan:
@@ -17492,16 +17957,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  558 of the 694 plates have a larger picture: 558 from the scan's own pixels and none enlarged by an upscaler.
-  136 keep the card's picture:
+  560 of the 697 plates have a larger picture: 560 from the scan's own pixels and none enlarged by an upscaler.
+  137 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and 120 that were edited after the cut and have no larger picture of their edit.
+  and 121 that were edited after the cut and have no larger picture of their edit.
   One had a larger picture that was taken out of the pack again when it was looked at (card 174:
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 39.3 MB, 70 kB a plate and 220 kB at the most.
+  Together they are 39.4 MB, 70 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -17537,9 +18002,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    201 of the 321 plates that were edited after the cut have the larger picture of their edit.
-    16 have a scan that gives none worth its file.
-    **Each of the other 305 was looked at before it came in**,
+    203 of the 324 plates that were edited after the cut have the larger picture of their edit.
+    17 have a scan that gives none worth its file.
+    **Each of the other 307 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -18082,7 +18547,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one file page on 9 December and one rendition on 15 December,
   of the one plate whose picture was cut on 15 December;
   one file page on 12 December and one rendition on 12 December,
-  of the one plate whose picture was cut by 12 December),
+  of the one plate whose picture was cut by 12 December;
+  one file page on 12 December and one rendition on 15 December,
+  of the one plate whose picture was made by 15 December;
+  one file page on 12 December and one rendition on 12 December,
+  of the one plate whose picture was made on 15 December),
   each once (the pictures of the first 398 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -18132,7 +18601,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the one file that follows on 15 December,
   and those of the five files that follow by 15 December,
   and those of the one file that follows on 15 December,
-  and those of the one file that follows by 12 December),
+  and those of the one file that follows by 12 December,
+  and those of the one file that follows by 15 December,
+  and those of the one file that follows on 15 December),
   the leaves and records of the books at the Internet Archive from 4 to 15 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   two on the 9th (the record of the book that the Grey Warbler's plate is from and the record of the book that the Western House Martin's plate is from),
@@ -18181,13 +18652,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  6 are held back:
+  5 are held back:
   1 whose file was changed after the scan was made (the page says so, in its file history),
   1 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
   and that "the specimen was later shown to come from King Island instead"),
-  and 4 held to be looked at again.
+  and 3 held to be looked at again.
   The Emu's record has the note that lets a credit name the other bird (`another-bird`),
   and its plate is held back for a second thing,
   which its line says after the page's words:
@@ -19747,12 +20218,97 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A note without `listed` is held as it was.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_LIST_SPELLED` in `plates.service.ts`).
   No plate came in with the form itself.
+  **Kinds of note that were answered on 16 December 2026** say what a visitor has to be told of a drawing from an album.
+  `maker-not-a-person`:
+  the artist's line of the credit is the name that the author field of the plate's own page gives,
+  in brackets,
+  for whoever drew the unsigned sheets of an album,
+  and it is not the name of a known person;
+  the note quotes that field,
+  as the record quotes it for its artist,
+  the page's words that the sheets are unsigned and,
+  where the page has them,
+  its words that they are the work of several,
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the name is its page's name for whoever drew the unsigned sheets of an album,
+  that it is not the name of a known person,
+  and that who drew this sheet is not known.
+  It names nobody.
+  To whom the sheets were attributed before is not the page's own attribution, and it goes into no note and no credit.
+  The import refuses the note where the credit's artist is not the name in the quoted author field,
+  the brackets aside,
+  without the page's words that the sheets are unsigned,
+  with a quote that speaks of an attribution,
+  with other words of the page or words of another page,
+  on a record that gives a year of anybody's death,
+  the life dates of a person that its page links to a name among them (`pageSays.people`),
+  on a ground that rests on who made the plate,
+  on a record that quotes a maker's line read on the sheet,
+  beside the notes for a maker whom a signature names,
+  whom the print letters or whom the credit does not name,
+  and with a name,
+  a reading or a sentence typed into it.
+  It stands beside the note for a sheet on which no maker's line was found (`maker-not-lettered`), which says what two readings found on the sheet itself: a record of such a sheet carries both.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_A_PERSON` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  The Willie-Wagtail's plate (card 356) carries the note since 16 December 2026, which came into the pack with it.
+  `date-of-the-album`:
+  the date field of the plate's own page gives a span of two years,
+  which is the span that the title of the album ends with,
+  and no reading of the sheet found a year on it;
+  the note quotes the words of the date field and the title of the album,
+  each as the record quotes it (`read.date`, `read.work`),
+  and holds nothing else;
+  the credit is given the kind alone,
+  and its sentence says that the date is the span of years its page gives for the album,
+  and that the year in which this sheet was drawn was read nowhere.
+  It gives no year for the sheet and says nothing of a print or of a publication:
+  the kinds for a year of a volume,
+  an edition or a whole work say when a plate was printed,
+  which is not said of a drawing.
+  The import refuses the note on a record whose date is one year,
+  where the quoted words of the date field or of the title do not hold the span,
+  where either quote is not a quote of the record,
+  with a third quote or words of another page,
+  where a reading of the sheet that the record holds has a year,
+  on a record that holds no reading of the sheet,
+  beside another note on a year,
+  and with a year or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_DATE_OF_THE_ALBUM` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  The Willie-Wagtail's plate (card 356) carries the note since 16 December 2026, which came into the pack with it.
+  **The kind for a file whose embedded data name a program has a second form** (answered on 16 December 2026), for a file whose own data name a program where its page shows no table of embedded data.
+  The first form quotes rows of that table.
+  In the second the quote is of the file itself:
+  it names the file's own row of the fetch table,
+  by the address of the record's scan,
+  and gives the words by which the file's data name the program;
+  the page's file history is quoted as the first form quotes it.
+  `check-fetched.py` finds those words in the fetched file, in plain letters or two bytes a letter, and holds the fetched page to showing no table of the file's embedded data.
+  The credit is given the words of the file's data and no rows,
+  and its sentence,
+  the kind's second wording,
+  says what the file's own data name,
+  that they were read from the file itself since its page shows no table of them,
+  and that the page says nothing of a change to the picture.
+  It says neither that the picture was changed nor that it was not.
+  The import refuses the form with a quote of a file that is not the record's own scan,
+  with a row of a table or another field beside the file's words,
+  with two quotes of the file or of the file history,
+  on a record that quotes rows of such a table,
+  on a record that says that its page lists another version of the file or says what was changed,
+  and with a sentence typed into it.
+  The kind's name, its first form and that form's sentence are as they were.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE_FILE` in `plates.service.ts`).
+  No plate came in with the form itself.
+  The Willie-Wagtail's plate (card 356) carries a note of this form since 16 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  187 plates of that kind have had their scene taken away since (the American White Pelican's,
+  190 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -19978,6 +20534,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which had a painted scene,
   and one whose picture was cut by 12 December 2026,
   the Great Curassow's,
+  which had no painted scene either,
+  and one whose picture was made by 15 December 2026,
+  the Willie-Wagtail's,
+  which had no painted scene either,
+  and one whose picture was made again on 15 December 2026,
+  the Spotted Nothura's,
+  which had no painted scene either,
+  and one whose picture was made on 15 December 2026,
+  the Mandarin Duck's,
   which had no painted scene either;
   six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,
@@ -20279,6 +20844,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
   no workbook has them.
   Nor has one the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
+  Nor the two lines of the eighth ground, for a drawing and for a painting that was made by 1849.
   Five wordings were retired on 9 December 2026:
   the note's first paragraph and the list's first paragraph ("all in the public domain"),
   the list's third paragraph ("nothing in it was redrawn, recoloured, flipped or retouched"),

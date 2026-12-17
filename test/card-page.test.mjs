@@ -81,7 +81,7 @@ test('the page takes its words from the translation, and the test finds them', (
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
     assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
-  assert.equal(grounds.length, 7, `the seven grounds: ${grounds.join(' | ')}`);
+  assert.equal(grounds.length, 8, `the eight grounds: ${grounds.join(' | ')}`);
   assert.deepEqual(facts, ['The source states no rights in its record of the book.',
     'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.',
     'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.',
@@ -135,6 +135,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters this bird {name} and no scientific name. What ties it to this card\'s bird is one category: the page that Wikimedia Commons, which volunteers write, has for a picture of this same leaf of the book is filed under this card\'s scientific name. Nothing in print that was read gives the bird this card\'s name.',
     'The page of this plate gives its year with a day and an hour that are those of the data stored in the picture file; the plate\'s own year was read nowhere else.',
     'The page of this plate shows data stored in the picture file ({rows}) and says nothing of a change to the picture.',
+    'The data stored in the picture file name {file}; they were read from the file itself, since the page of this plate shows no table of them, and that page says nothing of a change to the picture.',
     'The plate letters this bird {name}. A printed catalogue of bird names has a name of this print in one list of names with {first}, which Wikispecies gives as the name this card\'s species was first described under. The page of the scan names another species for the print, {other}. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.',
     'The page of this plate dates the print only between {from} and {to}, and the one year is not known. The year in this credit is no year of the print: it is the year the page gives for the death of {who}, whom it names as an artist.',
     'The page of this plate names no one who drew it. The drawing is signed {name}, and the credit names the one of that name whose own page at Wikimedia Commons was read for who that was and for the year of death.',
@@ -158,6 +159,8 @@ test('the page takes its words from the translation, and the test finds them', (
     'The year in the credit is the one its page gives, and the plate\'s public-domain ground rests on it; that page names, in words, no volume, part or plate number of the work, and none is lettered on the scan, so which part of the work the plate came out in was not read.',
     'The sheet shows two birds, by its own legend an adult and a young one. This card names no age and no sex, and which bird is which was not read for certain.',
     'The library\'s record of the scanned book says: "{says}". It does not say which plates, so whether this plate is one of them is not known.',
+    'The artist\'s name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known.',
+    'The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.',
     'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone

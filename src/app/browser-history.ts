@@ -67,9 +67,11 @@ export const ownHistory = {
   /**
    * The list that was left for the entry the visitor is at, as the entry keeps it; null on an entry
    * that keeps none. What a browser hands back is read as data: a place that is not whole is none.
+   * With `state`, what an entry with that state keeps: the state the browser hands over with a step
+   * of the history is the state of the entry the step leads to.
    */
-  listLeft(): ListLeft | null {
-    const kept = (history.state as Record<string, unknown> | null)?.[LIST_LEFT] as Partial<ListLeft> | null | undefined
+  listLeft(state: unknown = history.state): ListLeft | null {
+    const kept = (state as Record<string, unknown> | null)?.[LIST_LEFT] as Partial<ListLeft> | null | undefined
     if (!kept || typeof kept.search !== 'string')
       return null
     const place = kept.place

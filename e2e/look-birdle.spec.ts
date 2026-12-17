@@ -12,7 +12,8 @@ import { holdBack } from './page-watch'
 // Birdle in the site's look (src/app/daily, and the shell in src/app/app.component.html).
 //
 // The band that begins the list's page begins the puzzle's page too. The shell draws it once, above
-// either, and it is the one way between the two: on the puzzle its door "Birdle" says that it is the
+// either, and its doors are the way between the two (on a touch screen a finger's drag across the
+// page is a second way, which is a door: swipe-birdle.spec.ts): on the puzzle its door "Birdle" says that it is the
 // page a visitor is on, and its door "Cards" leads to the list. The puzzle's page has no link to the
 // list of its own, and no page of the site has the large name, the room over it or the painted
 // flycatcher that stood above the puzzle before.
