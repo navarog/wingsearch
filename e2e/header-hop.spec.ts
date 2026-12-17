@@ -3,7 +3,7 @@ import { Locator, Page } from '@playwright/test'
 import { DOORS_FROM, THIN_FROM } from '../src/app/band/head-widths'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { CONTROL_NAMES, counted, leave } from './count-stand-in'
-import { test, expect, expectPath, searchBox, tiles, filtersButton } from './fixtures'
+import { test, expect, expectPath, searchBox, tiles, filtersButton, headAtRest } from './fixtures'
 
 // The head of the list's page in a window from 1024px wide (src/app/band/head-form.ts). At the
 // page's top it is tall: the band with the site's name, the logo's bird and the doors, and the
@@ -963,8 +963,6 @@ test('a window made narrower than 1024px while the head is thin shows the row wi
   expect(seen.forms.map(form => form.split(',')[0]), 'the forms the band said: tall in the narrow window, and thin again with no way between').toEqual(['tall', 'thin'])
 })
 
-// ---- With the rules question page ----
-
 // ---- 19. Brought far down at once ----
 
 test('brought far down the list in one step, the name and the bird come in from the window\'s top edge, and neither is ever drawn under the search row', async ({ page, isMobile }) => {
@@ -1015,6 +1013,53 @@ test('brought far down the list in one step, the name and the bird come in from 
   expect(rounded(await box(birdIn(row(page)))), 'where the bird stands at the end').toEqual(rounded(await box(row(page).locator('.logobird'))))
   expect(await moving(page), 'what still runs at the end').toEqual([])
 })
+
+// ---- 20. The wait of another file's picture ----
+
+test('the wait that another file takes before a picture of the head ends when the head stands at rest, and not while it is on its way', async ({ page, isMobile }) => {
+  await open(page)
+  const says = () => band(page).locator('header.band').getAttribute('data-head')
+  const running = async () => (await moving(page)).filter(animation => animation.state !== 'finished' && animation.state !== 'idle')
+  // The list takes the cards of that depth first, so that the page can be brought there in one step.
+  await scrollTo(page, 700)
+  await rests(page)
+  await scrollTo(page, 0)
+  await rests(page)
+
+  if (isMobile) {
+    // A window narrower than 1024px: the head has one form, and the wait is over at once, wherever the page stands.
+    await page.evaluate(() => window.scrollTo({ top: 700, behavior: 'instant' }))
+    await headAtRest(page, 2000)
+    expect(await says(), 'the band down the list in a narrow window').toBe('tall')
+    return
+  }
+
+  // Brought down the list in one step. The band is told of it in the page's next frame: at this
+  // moment it still says tall, with nothing on its way, and the wait is not over for that.
+  const atOnce = await page.evaluate(() => {
+    window.scrollTo({ top: 700, behavior: 'instant' })
+    return document.querySelector('app-site-band header.band').getAttribute('data-head')
+  })
+  expect(atOnce, 'what the band says in the moment of the scroll').toBe('tall')
+  await headAtRest(page)
+  expect(await says(), 'the band after the wait, down the list').toBe('thin')
+  expect(await running(), 'animations of the head that run after the wait').toEqual([])
+
+  // With the page's clock for animations held, the head stays on its way back: the wait does not end.
+  const pace = await paceOf(page)
+  await pace(0)
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }))
+  await expect(band(page).locator('header.band'), 'the band on its way back to its tall form').toHaveAttribute('data-head', 'growing')
+  await expect(headAtRest(page, 1500), 'the wait while the head is held on its way').rejects.toThrow(/the head is growing where the page asks for tall/)
+  expect((await running()).length, 'animations of the head that are held on their way').toBeGreaterThan(0)
+  // And ends once the clock runs again and the head has come to rest.
+  await pace(1)
+  await headAtRest(page)
+  expect(await says(), 'the band after the wait, at the page\'s top').toBe('tall')
+  expect(await running(), 'animations of the head that run after the wait').toEqual([])
+})
+
+// ---- With the rules question page ----
 
 test('with the rules question page the doors are three: the thin head holds the name alone, and the bird and the doors stay the band\'s', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
