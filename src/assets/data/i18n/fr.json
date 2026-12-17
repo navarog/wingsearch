@@ -15136,6 +15136,9 @@
     },
     "The plate letters this bird {name}. A printed catalogue has that name in the list of names under the heading of one species and cites this plate's work there, with its volume {volume}; the same list has {card}, this card's scientific name. The plate bears no number, and the number of the plate that the catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.": {
       "Translated": null
+    },
+    "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.": {
+      "Translated": null
     }
   },
   "parameters": {

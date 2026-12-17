@@ -3121,6 +3121,14 @@ are treated as a library that is named as holder is: the plate stands on its own
 library is named in the credit, and the credit's note says what the file's data say and no more
 (`file-data-terms-of-use`). The addresses are not followed, and the credit says neither what
 stands at them nor whether the library allows the use.
+*A maker's line of which one initial was not read for certain* (answered on 17 December 2026). A
+leaf of a book whose small line names its maker with two initials before the name and says that
+this one drew the plate and put it on stone. Two readers read the name, the line's words and the
+first initial alike; neither read the second initial for certain. The record quotes the name and
+the line's words as read on the plate, without the initials, and the record of the book names
+its creator with both initials. The credit names that maker and says that the second initial was
+not read for certain (`maker-initial-unsure`); the doubted initial is given nowhere outside the
+square brackets of the note's two readings.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3266,6 +3274,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-by-title-words` | a file whose picture is one figure of a page of a book and bears no signature; the book's title, as the Description of the file's page gives it, names the one the credit names for the book's drawings, and the page's author field names the one who wrote the book before that one | what each of two readers found lettered on the figure, in plain words and with no name; the words of the Description on the book's drawings and on its writer, and the author field, each with its field; where another figure of the page is signed, that signature as each of two readers read it, each doubted letter in square brackets (`other`); and, where the note quotes it, the page of the person for the year of death, as the record quotes it | "The figure bears no signature. The credit names the one whom the book's title, as the page of this scan gives it, names for the book's drawings; the page's author field names the one who wrote the book before that one." |
 | `year-by-the-works-category` | a file whose page gives no date and stands in a category for files whose date is missing, on a ground that does not rest on its year; the page of the category of its work at Wikimedia Commons gives the book's publication date, and the record of a scan of a copy of the book at the Internet Archive gives the same year as its date | the words of the file's own page that show that it gives no date, with their field; the words of the page of the work's category, as the record quotes them for its date; and the date and the title of the record of one scan, whose title is the category's name | "The page of this scan gives no date. The year in the credit is the one that the page of the book's category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read." |
 | `file-data-terms-of-use` | a file whose page shows a table of the file's embedded data, of which rows name a library as the file's provider, its source and its author and two rows hold addresses on that library's site, under words that speak of a copyright statement and of terms of use; the plate stands on a ground of its own, and the credit names the library | the library's name as the credit has it, and the three rows that name it and the two that hold an address, each by its name and its value, each a row the record quotes under `pageSays.embedded` | "The data inside the scan's file name … as the file's provider, its source and its author, and hold two addresses on that library's site, under the words …. The plate is shown on the ground its credit names." |
+| `maker-initial-unsure` | a leaf of a book whose small line names its maker with two initials before the name and says that this one drew the plate and put it on stone; two readers read the name, the line's words and the first initial alike, and neither read the second initial for certain; the record of the book names its creator with both initials | the line as each of the two readers read it, the doubted initial in square brackets in both, and the words of the record of the book for its creator and of the person's page for the name and the years, as the record quotes them for the year of death; the doubted initial is given nowhere outside square brackets | "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4897,6 +4906,57 @@ addresses, which nobody followed, not that the library allows the use, and not t
 not. That the site of the two addresses is the library's is no rule's finding: the two are of
 one site, and the data that hold them name the library three times. No plate came in with the
 kind itself, and the rule is shown on a file of the pack, changed.
+### A maker's line of which one initial was not read for certain
+
+**`maker-initial-unsure`** (answered on 17 December 2026) is for a leaf of a book whose small
+line names its maker with two initials before the name, where two readers read the name, the
+words of the line and the first initial alike and neither read the second initial for certain.
+The import takes such a record without a note: the record quotes the name and the line's words
+as read on the plate, and the credit names the maker. The note says to a visitor what was not
+read:
+
+```json
+"notes": [{ "kind": "maker-initial-unsure",
+            "readings": ["A.[B].EXAMPLE DEL^[T] & LITH", "A.[B].EXAMPLE DEL^[T] & LITH."],
+            "quotes": [{ "field": "creator", "words": "Example, A.B. (Ann Beatrice), 1815-1890" },
+                       { "in": "https://commons.wikimedia.org/wiki/Creator:Ann_Example", "words": "Ann Example (1815–1890)" }] }]
+```
+
+`readings` is the line as each of the two readers read it. Each begins with the two initials and
+the name: the first initial as it was read, the second in square brackets. **A letter in square
+brackets is a letter that was not read for certain**; a pair of brackets holds one letter, the
+two readers may give two different letters in them, and outside their brackets the two readings
+are the same, letter for letter. The name in them is the last word of the credit's name, the
+line has the print's words for drawing and for putting on stone (del., lith.), and the record
+quotes the name and the line's words as read on the plate (`read.artist`, `"on": "plate"`).
+The words quoted are two: the words of the record of the book for its creator (`creator`), which
+begin with the credit's last name and give two initials after it, the first of them the initial
+that both readers read; and the words of the page of the person at Wikimedia Commons, as the
+record quotes them for the year of death (`read.died`), which hold the credit's name.
+
+**The doubted initial is given nowhere outside square brackets.** The note has no field for it,
+the import refuses a sentence or a letter typed into the note, and the credit is given the kind
+alone: its sentence says that the print's small line names the maker as the one who drew the
+plate and put it on stone, that of the two initials before the name the second could not be read
+for certain, and that the credit names the maker whom the record of the book names with both
+initials. It gives no initial, and not a letter that the doubted one may be.
+
+The import refuses the note on a file of Wikimedia Commons; with a reading that does not begin
+with two initials before the name, the second in square brackets; with a bracket that holds more
+than one letter; with two readings that differ in a letter outside square brackets; with one
+reading; with a line of another name than the credit's; with a line that does not say both that
+its maker drew the plate and put it on stone; on a record that does not quote the name and the
+line's words as read on the plate; with words of the record of the book that do not begin with
+the credit's last name, that give one initial or whose first initial is another than the one
+both readers read; with words of the person's page that the record does not quote for the year
+of death; with a third quote or with nothing quoted; beside a note for a maker's line that was
+not read; and with anything else in it. **The other way was not built**: no note at all, which
+the import takes, since the record of the book gives both initials; a note is written because a
+visitor is told what was not read for certain. The kinds for a maker's line that was not read
+for certain stand as they were: they refuse a record that quotes the line's words as read on
+the plate, and the kind for small initials that two readings do not give alike is for initials
+away from the maker's line. No plate came in with the kind itself, and the rule is shown on the
+made-up leaf of a book.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

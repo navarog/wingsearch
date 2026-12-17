@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4828,6 +4828,7 @@ const NOTE_SENTENCES = {
     'maker-by-title-words': ['NOTE_MAKER_BY_TITLE_WORDS', 'The figure bears no signature. The credit names the one whom the book\'s title, as the page of this scan gives it, names for the book\'s drawings; the page\'s author field names the one who wrote the book before that one.'],
     'year-by-the-works-category': ['NOTE_YEAR_BY_THE_WORKS_CATEGORY', 'The page of this scan gives no date. The year in the credit is the one that the page of the book\'s category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read.'],
     'file-data-terms-of-use': ['NOTE_FILE_DATA_TERMS_OF_USE', 'The data inside the scan\'s file name {library} as the file\'s provider, its source and its author, and hold two addresses on that library\'s site, under the words {under}. The plate is shown on the ground its credit names.'],
+    'maker-initial-unsure': ['NOTE_MAKER_INITIAL_UNSURE', 'The print\'s small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5184,7 +5185,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5203,7 +5204,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a figure of a page of several that the number printed beside it ties to its bird, which is for a file whose own page names no bird: it has a test of its own'
             + ', and a maker whom the words of the book\'s title name where the figure bears no signature, which is for a file whose page gives the book\'s title in its Description: it has a test of its own'
             + ', and a year that the page of the scan does not give, which is the year of the book by the page of its category, for a file on a ground that does not rest on its year: it has a test of its own'
-            + ', and what the data inside a scan\'s file say of a provider and of terms of use, which is for a file whose record quotes the rows of its page\'s table: it has a test of its own')
+            + ', and what the data inside a scan\'s file say of a provider and of terms of use, which is for a file whose record quotes the rows of its page\'s table: it has a test of its own'
+            + ', and a maker\'s line of which one initial was not read for certain, for a leaf of a book whose record names its creator with both initials: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -11798,6 +11800,103 @@ test('a note says whom the data inside a scan\'s file name as its provider, and 
         assert.notEqual(onALeaf.code, 0)
         assert.match(onALeaf.stderr, say('the note is for a file of Wikimedia Commons, whose page shows the table of the file\'s embedded data'))
     })
+})
+// A maker's line of which one initial was not read for certain (answered on 17 December 2026). The print's small line
+// names its maker with two initials before the name and says that this one drew the plate and put it on stone. Two
+// readers read the name, the line's words and the first initial alike, and neither read the second initial for
+// certain. The note has the line as each of the two read it, the doubted initial in square brackets in both; the words
+// of the record of the book for its creator, which give both initials; and the words of the person's page, as the
+// record quotes them for the year of death. The doubted initial is given nowhere outside square brackets: the credit
+// is given the kind alone, and its sentence gives no initial. Shown on the made-up leaf of a book, whose line is made
+// such a line.
+const INITIAL_UNSURE_PERSON = 'https://commons.wikimedia.org/wiki/Creator:Ann_Example'
+const INITIAL_UNSURE_NOTE = {
+    kind: 'maker-initial-unsure', readings: ['A.[B].EXAMPLE DEL^[T] & LITH', 'A.[B].EXAMPLE DEL^[T] & LITH.'],
+    quotes: [{ field: 'creator', words: 'Example, A.B. (Ann Beatrice), 1815-1890' }, { in: INITIAL_UNSURE_PERSON, words: 'Ann Example (1815–1890)' }] }
+// The made-up leaf with such a line: the record quotes the name and the line's words as read on the plate, without the
+// initials, the record of its book names its creator with both initials, and the year of death is quoted from the
+// person's page.
+const initialUnsure = (change = () => {}) => plate => {
+    plate.read.artist = [{ on: 'plate', words: 'EXAMPLE DEL' }, { on: 'plate', words: '& LITH' }]
+    plate.pageSays.artist = 'EXAMPLE DEL'
+    plate.pageSays.creator = 'Example, A.B. (Ann Beatrice), 1815-1890'
+    plate.read.died = [{ who: 'Ann Example', died: 1890, in: INITIAL_UNSURE_PERSON, words: 'Ann Example (1815–1890)' }]
+    plate.notes = [structuredClone(INITIAL_UNSURE_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says that of the two initials before the maker\'s name in the print\'s line the second was not read for certain, and gives no initial', needsPython, async () => {
+    const KIND = 'maker-initial-unsure'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the kind alone: no initial, and no name.
+        const taken = await tried(initialUnsure())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(noteCredit(INITIAL_UNSURE_NOTE), taken.written.credits[MADE_UP_ID].notes[0])
+        // The two readers may doubt the initial as two different letters, and other letters of the line too.
+        assert.equal((await tried(initialUnsure(note => { note.readings = ['A.[B].EXAMPLE DEL^[T] & LITH', 'A. [R]. EXAMPLE DEL & LITH.'] }))).code, 0)
+        // The record alone, with no note, is taken as before: the note is asked of no record.
+        assert.equal((await tried(plate => { initialUnsure()(plate); delete plate.notes })).code, 0)
+        // And the rule can fail.
+        await refused([
+            // The doubted initial stands in square brackets in both readings.
+            ['a reading without the doubted initial in square brackets', initialUnsure(note => { note.readings[1] = 'A.B.EXAMPLE DEL^[T] & LITH.' }),
+                say('\'A\\.B\\.EXAMPLE DEL\\^\\[T\\] & LITH\\.\' does not begin with two initials before the name, the first as it was read and the second in square brackets')],
+            ['both readings without the brackets', initialUnsure(note => { note.readings = ['A.B.EXAMPLE DEL & LITH', 'A.B.EXAMPLE DEL & LITH'] }),
+                /does not begin with two initials before the name, the first as it was read and the second in square brackets/],
+            ['the first initial in doubt too', initialUnsure(note => { note.readings = ['[A].[B].EXAMPLE DEL & LITH', '[A].[B].EXAMPLE DEL & LITH'] }),
+                /does not begin with two initials before the name/],
+            ['a bracket that holds two letters', initialUnsure(note => { note.readings = ['A.[B].EXAMPLE DEL^[TS] & LITH', 'A.[B].EXAMPLE DEL^[TS] & LITH'] }),
+                say('a pair of square brackets holds one letter, a letter that was not read for certain')],
+            // Outside the brackets the two readings are the same, letter for letter.
+            ['two readings that differ in a letter outside square brackets', initialUnsure(note => { note.readings[1] = 'A.[B].EXEMPLE DEL^[T] & LITH.' }),
+                say('the two readings differ in a letter outside square brackets')],
+            ['two readings that differ in the first initial', initialUnsure(note => { note.readings[1] = 'H.[B].EXAMPLE DEL^[T] & LITH.' }),
+                say('the two readings differ in a letter outside square brackets')],
+            ['one reading', initialUnsure(note => { note.readings.pop() }), say('"readings", the print\'s line on its maker as each of two readers read it: two readings')],
+            // The line is the line of the one the credit names, and says what the sentence says of it.
+            ['a line of another name', initialUnsure(note => { note.readings = ['A.[B].SAMPLE DEL & LITH', 'A.[B].SAMPLE DEL & LITH'] }),
+                say('the name after the two initials is \'SAMPLE\', and the credit names Ann Example')],
+            ['a line that says only who drew the plate', initialUnsure((note, plate) => {
+                note.readings = ['A.[B].EXAMPLE DEL', 'A.[B].EXAMPLE DEL']; plate.read.artist = [{ on: 'plate', words: 'EXAMPLE DEL' }] }),
+            say('the line does not have the print\'s words for drawing and for putting on stone \\(del\\., lith\\.\\) in both readings')],
+            ['a line that the record does not quote as read on the plate', initialUnsure((note, plate) => { plate.read.artist = [{ field: 'creator', words: 'Example, A.B. (Ann Beatrice), 1815-1890' }] }),
+                say('the record quotes no line of the print with the maker\'s name and its word for what that one did as read on the plate')],
+            // The credit's name is the name of the maker whom the record of the book names with both initials.
+            ['a credit\'s name that the quoted record does not give', initialUnsure(note => { note.quotes[0].words = 'Sample, A.B. (Arthur Bernard), 1815-1890' }),
+                say('the words quoted from the record of the book for its creator \\(\'Sample, A\\.B\\. \\(Arthur Bernard\\), 1815-1890\'\\) do not begin with the last name of Ann Example')],
+            ['a record of the book that gives one initial', initialUnsure(note => { note.quotes[0].words = 'Example, A. (Ann), 1815-1890' }),
+                /do not give two initials after the name: the note says that the record of the book names the maker with both initials/],
+            ['a record of the book whose first initial is another', initialUnsure(note => { note.quotes[0].words = 'Example, H.B. (Henry Bernard), 1815-1890' }),
+                say('the record of the book gives \'H\' as its creator\'s first initial, and both readings of the print\'s line give \'A\'')],
+            ['no quote of the record of the book', initialUnsure(note => { note.quotes.shift() }), say('the words quoted are two: the words of the record of the book for its creator')],
+            ['words of the person\'s page that the record does not quote for the year of death', initialUnsure(note => { note.quotes[1].words = 'Ann Example, illustrator' }),
+                say('the words quoted from the person\'s page are not words the record quotes from that page for the year of death')],
+            ['the page of another person', initialUnsure(note => { note.quotes[1].in = 'https://commons.wikimedia.org/wiki/Creator:Arthur_Sample' }),
+                say('the words quoted from the person\'s page are not words the record quotes from that page for the year of death')],
+            ['a third quote', initialUnsure(note => { note.quotes.push({ field: 'title', words: 'A made-up history of shore birds' }) }), say('the words quoted are two')],
+            ['nothing quoted', initialUnsure(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The doubted initial is given nowhere outside square brackets.
+            ['a sentence that gives the second initial', initialUnsure(note => { note.sentence = 'The second initial is a B or an R.' }),
+                say('the kind, "readings" and "quotes", and nothing else: the initial that was not read for certain is given nowhere outside square brackets')],
+            ['the doubted initial in a field of its own', initialUnsure(note => { note.initial = 'B' }),
+                say('the kind, "readings" and "quotes", and nothing else: the initial that was not read for certain is given nowhere outside square brackets')],
+            ['the letters that it may be', initialUnsure(note => { note.maybe = ['B', 'R'] }), /not as a letter that it may be/],
+            // Beside the notes for a line that was not read, and twice.
+            ['beside the note for a maker\'s line that was not read for certain', plate => { initialUnsure()(plate); plate.notes.push({ kind: 'maker-unsure', readings: [['del'], ['del']], role: 'creator',
+                quotes: [{ field: 'creator', words: 'Example, A.B. (Ann Beatrice), 1815-1890' }] }) }, say('the record also has the note "maker-unsure"')],
+            ['twice in a record', plate => { initialUnsure()(plate); plate.notes.push(structuredClone(INITIAL_UNSURE_NOTE)) }, /"notes": one note of a kind/],
+        ])
+    })
+    // On a file of Wikimedia Commons the note is refused: it quotes the record of a book for its creator.
+    const onAFile = changed(PLAIN_COMMONS_BY_1849, plate => { plate.notes = [structuredClone(INITIAL_UNSURE_NOTE)] })
+    const file = await runImport(onAFile, { mode: [] })
+    assert.notEqual(file.code, 0, 'the note on a file of Wikimedia Commons: the import took it')
+    assert.match(file.stderr, say('the note is for a leaf of a book at the Internet Archive: it quotes the record of the book for its creator'))
+    // The sentence gives no initial: no single letter before a point, and no letter in brackets.
+    const sentence = NOTE_SENTENCES[KIND][1]
+    assert.doesNotMatch(sentence, /\b[A-Z]\.|\[[A-Za-z]\]|\{\w+\}| a [A-Z]\b| an [A-Z]\b/, 'the sentence gives an initial, or has a place for one')
+    assert.match(sentence, /^The print's small line names the maker as the one who drew the plate and put it on stone\. Of the two initials before the name in that line, the second could not be read for certain\./)
 })
 test('a name the plate prints that is not the card\'s is in the credit, and the record quotes it and what ties it to the card\'s name', needsPython, async () => {
     const flat = flatPicture()

@@ -239,6 +239,7 @@ export type PlateNote =
   | { kind: 'maker-by-title-words' }
   | { kind: 'year-by-the-works-category' }
   | { kind: 'file-data-terms-of-use', library: string, under: string }
+  | { kind: 'maker-initial-unsure' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1096,6 +1097,16 @@ export const NOTE_YEAR_BY_THE_WORKS_CATEGORY = phrase('The page of this scan giv
 export const NOTE_FILE_DATA_TERMS_OF_USE = phrase('The data inside the scan\'s file name {library} as the file\'s provider, its source and its author, and hold two addresses on that library\'s site, under the words {under}. The plate is shown on the ground its credit names.')
 
 /**
+ * A maker's line of which one initial was not read for certain (answered on 17 December 2026): the
+ * print's small line names the maker with two initials before the name, and neither of two readers
+ * read the second for certain. The sentence has no place and gives no initial: the credit's first
+ * line has the maker's name, which is the name of the one whom the record of the book names with
+ * both initials.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_INITIAL_UNSURE = phrase('The print\'s small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1272,6 +1283,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'year-by-the-works-category': return { text: NOTE_YEAR_BY_THE_WORKS_CATEGORY }
     // eslint-disable-next-line max-len
     case 'file-data-terms-of-use': return { text: NOTE_FILE_DATA_TERMS_OF_USE, place: '{library}', fill: note.library, second: { place: '{under}', fill: note.under } }
+    case 'maker-initial-unsure': return { text: NOTE_MAKER_INITIAL_UNSURE }
     default: return null
   }
 }

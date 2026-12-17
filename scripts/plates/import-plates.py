@@ -2469,7 +2469,15 @@ YEAR_BY_THE_WORKS_CATEGORY = 'year-by-the-works-category'
 # that is named as holder is: the plate stands on its own ground, the library is named in the credit, and the credit's
 # note says what the file's data say, and no more.
 FILE_DATA_TERMS_OF_USE = 'file-data-terms-of-use'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE)
+# A maker's line of which one initial was not read for certain (answered on 17 December 2026). The print's small line
+# names its maker with two initials before the name and says that this one drew the plate and put it on stone. Two
+# readers read the name, the line's words and the first initial alike; neither read the second initial for certain.
+# The record of the book names its creator with both initials, and the credit's name and year are those of that
+# person's page. The doubted initial is given nowhere outside square brackets. The kind for small initials that two
+# readings do not give alike is for initials away from the maker's line, and the kinds for a maker's line that was
+# not read for certain refuse a record that quotes the line's words as read on the plate.
+MAKER_INITIAL_UNSURE = 'maker-initial-unsure'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -7948,6 +7956,121 @@ def terms_of_use_problems(record, note, kinds):
                      f'under which words they hold two addresses, and never what the terms are, what stands at an address, or that '
                      f'the library allows the use or does not')
     return found
+# Two initials before a maker's name in a print's line, the second in square brackets ("J.[G].KEULEMANS"), and a letter
+# in square brackets, which is a letter that was not read for certain.
+TWO_INITIALS_SECOND_IN_DOUBT = re.compile(r'\s*([^\W\d_])\s*\.\s*\[[^\W\d_]\]\s*\.\s*([^\W\d_]+)')
+A_DOUBTED_LETTER = re.compile(r'\[[^\[\]]*\]')
+INITIALS_OF_A_CREATOR = re.compile(r',\s*([^\W\d_])\.\s*([^\W\d_])\.')
+
+
+def initial_unsure_problems(record, note, kinds):
+    """A note on a maker's line of which one initial was not read for certain (MAKER_INITIAL_UNSURE, answered on 17
+    December 2026), for a leaf of a book.
+
+    The print's small line names its maker with two initials before the name and says that this one drew the plate
+    and put it on stone. Two readers read the name, the line's words and the first initial alike, and neither read
+    the second initial for certain. The record quotes the name and the line's words as read on the plate
+    ("read.artist", "on": "plate"), without the initials; the record of the book names its creator with both
+    initials; and the credit's name and its year of death are those of that person's page.
+
+    "readings" is the line as each of the two readers read it. Each begins with the two initials and the name: the
+    first initial as it was read, the second in square brackets. A letter in square brackets is a letter that was
+    not read for certain; a bracket holds one letter, and the two readings are the same, letter for letter, outside
+    their brackets. The name in them is the last word of the credit's name, and the line has the print's words for
+    drawing and for putting on stone, which is what the sentence says of it. THE DOUBTED INITIAL IS GIVEN NOWHERE
+    OUTSIDE SQUARE BRACKETS: the note has no field for it, and the credit's sentence does not give it, nor a letter
+    that it may be.
+
+    The words quoted ("quotes") are two: the words of the record of the book for its creator ("field": "creator"),
+    which begin with the credit's last name and give two initials after it, the first of them the initial that both
+    readers read; and the words of the page of the person at Wikimedia Commons ("in": its address), as the record
+    quotes them for the year of death ("read.died"), which hold the credit's name.
+
+    The credit is given the kind alone. Its sentence says that the print's small line names the maker as the one who
+    drew the plate and put it on stone, that of the two initials before the name the second could not be read for
+    certain, and that the credit names the maker whom the record of the book names with both initials.
+    """
+    kind, found = note['kind'], []
+    readings, names = note.get('readings'), drew(record)
+    letters = lambda words: ''.join(letter for letter in words.lower() if letter.isalnum())
+    outside = lambda reading: letters(A_DOUBTED_LETTER.sub('', reading))
+    surname = unmarked(plain(names[-1].strip().split(' ')[-1])) if names else ''
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}: it quotes the record of the book for its '
+                     f'creator, whom that record names with both initials')
+    if not names or len(names) != 1:
+        found.append(f'"notes" ({kind}): the credit names {text(record.get("artist")) or "nobody"}: the note is for a credit that names '
+                     f'the one maker whom the print\'s line letters')
+    first = None
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the print\'s line on its maker as each of two readers read it: two readings')
+    else:
+        heads = [TWO_INITIALS_SECOND_IN_DOUBT.match(text(reading)) for reading in readings]
+        crafts = [set(LETTERED_MAKER.findall(plain(A_DOUBTED_LETTER.sub('', text(reading))))) for reading in readings]
+        if not all(heads):
+            lacking = next(text(reading) for reading, head in zip(readings, heads) if not head)
+            found.append(f'"notes" ({kind}): {lacking!r} does not begin with two initials before the name, the first as it was read '
+                         f'and the second in square brackets: the initial that was not read for certain stands in square '
+                         f'brackets in both readings, and nowhere outside them')
+        elif any(len(letters(bracket)) != 1 for reading in readings for bracket in A_DOUBTED_LETTER.findall(text(reading))):
+            found.append(f'"notes" ({kind}): a pair of square brackets holds one letter, a letter that was not read for certain: '
+                         f'{text(readings[0])!r} and {text(readings[1])!r}')
+        elif outside(text(readings[0])) != outside(text(readings[1])):
+            found.append(f'"notes" ({kind}): the two readings differ in a letter outside square brackets ({text(readings[0])!r} and '
+                         f'{text(readings[1])!r}): the note is for a line that two readers read alike but for the one initial; a '
+                         f'line that was not read for certain has the note "{MAKER_UNSURE}"')
+        elif surname and unmarked(heads[0].group(2).lower()) != surname:
+            found.append(f'"notes" ({kind}): the name after the two initials is {heads[0].group(2)!r}, and the credit names '
+                         f'{text(record.get("artist"))}: the line is the line of the one the credit names')
+        elif not all({CRAFT_DID[word] for word in said} >= {'illustrator', 'lithographer'} for said in crafts):
+            found.append(f'"notes" ({kind}): the line does not have the print\'s words for drawing and for putting on stone (del., lith.) in '
+                         f'both readings: the note\'s sentence says that the line names the maker as the one who drew the plate and '
+                         f'put it on stone')
+        elif not any(letters(line) and letters(line) in outside(text(readings[0])) and surname in unmarked(line) for line in lettered_makers(record)):
+            found.append(f'"notes" ({kind}): the record quotes no line of the print with the maker\'s name and its word for what that '
+                         f'one did as read on the plate ("read.artist", "on": "plate") that stands in the readings: the name and the '
+                         f'line\'s words were read, and the record quotes them, without the initials')
+        else:
+            first = heads[0].group(1).lower()
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    creators = [quote for quote in quotes if 'in' not in quote and text(quote.get('field')) == 'creator']
+    persons = [quote for quote in quotes if PERSON_PAGE.fullmatch(text(quote.get('in')))]
+    died = [entry for entry in (record.get('read') or {}).get('died') or [] if isinstance(entry, dict)]
+    if unquoted:
+        pass
+    elif len(creators) != 1 or len(persons) != 1 or len(quotes) != 2:
+        found.append(f'"notes" ({kind}): the words quoted are two: the words of the record of the book for its creator ("field": '
+                     f'"creator") and the words of the page of the person at {COMMONS} ("in": its address), and no others')
+    else:
+        creator, person = text(creators[0].get('words')), persons[0]
+        given = INITIALS_OF_A_CREATOR.search(creator)
+        if not surname or not unmarked(plain(creator)).startswith(surname + ','):
+            found.append(f'"notes" ({kind}): the words quoted from the record of the book for its creator ({creator!r}) do not begin with '
+                         f'the last name of {text(record.get("artist")) or "the one the credit names"}: the credit\'s name is the '
+                         f'name of the maker whom the record of the book names')
+        elif not given:
+            found.append(f'"notes" ({kind}): the words quoted from the record of the book for its creator ({creator!r}) do not give two '
+                         f'initials after the name: the note says that the record of the book names the maker with both initials')
+        elif first is not None and given.group(1).lower() != first:
+            found.append(f'"notes" ({kind}): the record of the book gives {given.group(1)!r} as its creator\'s first initial, and both '
+                         f'readings of the print\'s line give {first.upper()!r}: the creator the note quotes is not the one the line letters')
+        elif not any(text(entry.get('in')) == text(person.get('in')) and plain(text(entry.get('words'))) == plain(text(person.get('words'))) for entry in died):
+            found.append(f'"notes" ({kind}): the words quoted from the person\'s page are not words the record quotes from that page for '
+                         f'the year of death ("read.died", with its "in"): the credit\'s name and its year are those of that page')
+        elif names and not all(unmarked(plain(word)) in unmarked(plain(text(person.get('words')))) for word in names[-1].split()):
+            found.append(f'"notes" ({kind}): the words quoted from the person\'s page do not hold {names[-1]}, the name the credit gives')
+    beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_YEARS_BY_NAME, MAKER_LINES_IN_DOUBT, MAKER_LINE_CUT_OFF)
+              if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": this note is for a line whose name and words two '
+                     f'readers read alike, and the two do not stand together')
+    if set(note) - {'kind', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else: the initial that was not read for certain '
+                     f'is given nowhere outside square brackets, not in a field of its own, not in a sentence and not as a letter '
+                     f'that it may be')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -8323,6 +8446,9 @@ def notes_problems(record):
         elif kind == FILE_DATA_TERMS_OF_USE:
             # The library that the file's data name, and the rows of the page's table that name it and that hold the two addresses, each a row the record quotes.
             found += terms_of_use_problems(record, note, kinds)
+        elif kind == MAKER_INITIAL_UNSURE:
+            # The line as each of two readers read it, the doubted initial in square brackets in both, the words of the record of the book for its creator and the words of the person's page for the name and the years.
+            found += initial_unsure_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)

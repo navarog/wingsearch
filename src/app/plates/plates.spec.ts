@@ -64,6 +64,7 @@ import {
   NOTE_MAKER_BY_TITLE_WORDS,
   NOTE_YEAR_BY_THE_WORKS_CATEGORY,
   NOTE_FILE_DATA_TERMS_OF_USE,
+  NOTE_MAKER_INITIAL_UNSURE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2493,6 +2494,25 @@ describe('historical plates', () => {
           expect(groundFacts(noted(terms), lost)).toEqual([told])
         })
       })
+      // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
+      describe('a maker\'s line of which one initial was not read for certain', () => {
+        const initial: PlateNote = { kind: 'maker-initial-unsure' }
+        const told = 'The print\'s small line names the maker as the one who drew the plate and put it on stone. '
+          + 'Of the two initials before the name in that line, the second could not be read for certain. '
+          + 'The credit names the maker whom the record of the book names with both initials.'
+
+        it('says what the line names the maker as, that the second initial was not read for certain, and whom the credit names', () => {
+          expect(groundFacts(noted(initial), english)).toEqual([told])
+          // It has no place, and it gives no initial: no single capital before a point, and no letter in brackets.
+          expect(NOTE_MAKER_INITIAL_UNSURE).not.toMatch(/\{\w+\}|\b[A-Z]\.|\[[A-Za-z]\]/)
+        })
+
+        it('is said in a language\'s own sentence, which has no place to lose', () => {
+          const german = 'Die kleine Zeile nennt den Zeichner; der zweite Anfangsbuchstabe wurde nicht sicher gelesen.'
+          const said = (words: string) => words === NOTE_MAKER_INITIAL_UNSURE ? german : words
+          expect(groundFacts(noted(initial), said)).toEqual([german])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2738,7 +2758,8 @@ describe('historical plates', () => {
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
-          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use']
+          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
+          'maker-initial-unsure']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

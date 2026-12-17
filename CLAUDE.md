@@ -3653,6 +3653,33 @@ a row that names software is no refusal of this note.
 It runs `check-fetched.py` on its made-up file page with such a note:
 which passes where the page's table has every quoted row,
 and is refused with a row that the page's table does not show and with a row of another value.
+It runs the import on the kind for a maker's line of which one initial was not read for certain,
+on the made-up leaf of a book,
+whose line is made to name its maker with two initials before the name:
+which passes with the kind alone in its credit,
+also where the two readers give two different letters in the brackets,
+and is refused with a reading without the doubted initial in square brackets,
+with both readings without the brackets,
+with the first initial in doubt too,
+with a bracket that holds two letters,
+with two readings that differ in a letter outside square brackets or in the first initial,
+with one reading,
+with a line of another name,
+with a line that says only who drew the plate,
+with a line that the record does not quote as read on the plate,
+with a credit's name that the quoted record does not give,
+with a record of the book that gives one initial or whose first initial is another,
+without a quote of the record of the book,
+with words of the person's page that the record does not quote for the year of death,
+with the page of another person,
+with a third quote,
+with nothing quoted,
+with a sentence that gives the second initial,
+with the doubted initial in a field of its own or as the letters that it may be,
+beside the note for a maker's line that was not read for certain,
+twice in a record,
+and on a file of Wikimedia Commons;
+and it holds the kind's sentence to giving no initial.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -21389,6 +21416,39 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_TERMS_OF_USE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Cassin's Sparrow's plate (card 66) carries the note since 17 December 2026, which came into the pack with it.
+  **One more kind of 17 December 2026 is for a maker's line of which one initial was not read for certain.**
+  `maker-initial-unsure`:
+  the small line of a leaf of a book names its maker with two initials before the name and says that this one drew the plate and put it on stone;
+  two readers read the name,
+  the line's words and the first initial alike,
+  and neither read the second initial for certain;
+  the record quotes the name and the line's words as read on the plate,
+  without the initials,
+  and the record of the book names its creator with both initials;
+  the note has the line as each of the two readers read it,
+  the doubted initial in square brackets in both,
+  and quotes the words of the record of the book for its creator and the words of the person's page,
+  as the record quotes them for the year of death (`read.died`);
+  the credit is given the kind alone,
+  and its sentence says that the print's small line names the maker as the one who drew the plate and put it on stone,
+  that of the two initials before the name the second could not be read for certain,
+  and that the credit names the maker whom the record of the book names with both initials.
+  **The doubted initial is given nowhere outside square brackets**: not in a field of the note, not in the sentence, and not as a letter that it may be.
+  The import refuses the note on a file of Wikimedia Commons,
+  with a reading without the doubted initial in square brackets,
+  with a bracket that holds more than one letter,
+  with two readings that differ in a letter outside square brackets,
+  with a line of another name than the credit's,
+  with a line that does not say both that its maker drew the plate and put it on stone,
+  on a record that does not quote the name and the line's words as read on the plate,
+  with words of the record of the book that do not give the credit's last name with two initials,
+  or whose first initial is another than the one both readers read,
+  with words of the person's page that the record does not quote for the year of death,
+  beside a note for a maker's line that was not read,
+  and with a sentence or a letter typed into it.
+  The import takes such a record without the note as well: the note is written because a visitor is told what was not read for certain.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_INITIAL_UNSURE` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
