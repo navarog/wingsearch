@@ -3582,6 +3582,16 @@ with the rule kept in its skeleton and no served file changed,
 and is refused with the rule twice,
 in another shape,
 before the style sheets or with its number in another form.
+It runs `scripts/bird-side/test_with_sources.py`,
+which tries the last step of the check that is run by hand beside the pinned sources (`with-sources.py --scrub`) on a made-up world of two made-up birds,
+in a folder of temporary files and with no pinned source:
+a sentence of an article among the new lines of a file of the site's own is named,
+the same sentence in a line that the commit already has is not read,
+Wikipedia's own words in a marked block are let through there,
+and a folder of sources in the repository's build stops the step.
+The script tries what the build's record of plain sentences lets through only where the repository's copy of the build holds the tool that reads the record,
+and where it holds none it tries one case in their place and says that the cases of the record were not run.
+The test looks itself whether the tool is there and holds the script to the cases of that form, so the cases of the record cannot be left out unseen on the day a hand-over brings the tool.
 It runs `scripts/bird-side/test_site_maps.py`,
 which holds the answer `scripts/bird-side/site-maps.py` gives the build's measure of a map's pixels to its one costly question,
 which paths hold a point,
@@ -3589,7 +3599,7 @@ to the build's own answer:
 on rings made up for the test,
 on the base's own rings,
 and on the edges the build's function finds with either.
-The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+The five scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 In the workflow they run in a job of their own, `bird-pages`, and the build job's data step leaves them to it (see "Deployment").
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
@@ -6470,7 +6480,11 @@ after a pull request that adds such a test,
 and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
-The checks of `test/bird-side.test.mjs` that run Python (the pages against their record, the faults planted for that check, the way in and the measure of a map's pixels) run in the job `bird-pages`,
+The checks of `test/bird-side.test.mjs` that run Python (the pages against their record,
+the faults planted for that check,
+the way in,
+the last step of the check that needs the pinned sources on a made-up world,
+and the measure of a map's pixels) run in the job `bird-pages`,
 which starts with the build job and needs nothing of it.
 They read every page of the part,
 so they take longer with every bird that has one:
@@ -10375,6 +10389,19 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the repository's own pages,
   given out again,
   are a hand-over without it.
+  **The build's record of plain sentences and the tool that reads it are taken the same way**:
+  `build/page/sections/plain/`,
+  a file a page,
+  and `build/tools/sections_plain.py`,
+  which the build's checker and its check of a hand-over load.
+  A file of the record holds the place and the key of a line of the page's own wording that was read a second time for a short sentence which also stands in ANOTHER bird's article,
+  with that article's name and the sentence's place and count of words,
+  and never a sentence.
+  Each of the two names is asked of a hand-over once the repository holds a file of its own (`ONCE_KEPT`),
+  and a name asks one file of its kind:
+  a hand-over that lacks one page's file of the record is taken,
+  and that file is taken out with everything else the hand-over does not give (answered on 17 December 2026).
+  A hand-over of a build that keeps no such record has neither, and is taken as before until a hand-over has brought them.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   A translation of a text of a part is no sentence of the site's own:
   it is shown only in the place of a text that the take-in wrote,
@@ -10491,7 +10518,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   with the build's own tests of the map's rule,
   of every page's map and of the base's borders,
   `test_check.py`,
-  `test_take_in.py` and `test_site_maps.py`.
+  `test_take_in.py`,
+  `test_with_sources.py` and `test_site_maps.py`.
   They are plain Python with no package and make no request, so the workflow's runner needs `python3` and nothing else for them.
   `check.py` names every test of the build's that skips itself, with the reason: the three that draw a page in a browser are not run there, and the browser tests run their measure.
   In the workflow's browser tests: the part as a browser draws it, and the build's measure of every map's pixels (`scripts/bird-side/site-maps.py`).
@@ -10500,8 +10528,18 @@ The pages come in batches, and nothing here is written for a number of them: a t
   that the build makes the same files from the sources today,
   the build's own checker,
   which reads every line against the sentence it rests on and every second reading by the key of its grounds,
-  with `--scrub <git ref>` that no sentence of an article stands whole outside a marked block in what is about to be committed,
+  with `--scrub <git ref>` that no sentence of an article stands whole outside a marked block in what the repository's build is and makes and in what is about to be committed,
   and with `--red` the build's planted faults.
+  The step of `--scrub` reads twice:
+  what the repository's build is and makes of the sources,
+  whole,
+  and then every other file that is about to be committed,
+  of a file that the commit already has the lines that are new.
+  It lets one thing through,
+  in the build's own files and nowhere else:
+  a short sentence of five to seven words of ANOTHER bird's article,
+  in a line of the page's own wording that was read a second time and that the build's record of plain sentences names.
+  What the workflow tries of that step is `test_with_sources.py`, on a made-up world.
   One test of the base's borders reads Natural Earth's layers (49 MB, not in the repository) and runs only with `NATURAL_EARTH_DIR` set; `check.py` says that it left it out.
   So the workflow cannot see whether a line is true to Wikipedia's sentence: it holds every page to the hash of the page that was passed where the sentences are.
   **Those hashes are a file of the repository, `scripts/bird-side/taken-in.json`, so they hold a page only against a change that leaves that file alone.**
