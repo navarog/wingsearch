@@ -1,0 +1,70 @@
+{
+ "bird": "Leucophaeus atricilla",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "breeds",
+   "words": "the shores and keys of the Floridas, where I found it breeding, as well as on some islands in the Bay of Galveston in Texas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "the shores and keys of the Floridas, where I found it breeding, as well as on some islands in the Bay of Galveston in Texas",
+   "fact": "map1"
+  },
+  {
+   "area": "US-NJ",
+   "kind": "breeds",
+   "words": "they breed in considerable numbers, particularly on those of New Jersey",
+   "fact": "map2"
+  },
+  {
+   "area": "US-MA",
+   "kind": "lives",
+   "words": "Massachusetts",
+   "fact": "map3",
+   "why": "“in which State indeed they are exceedingly rare”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "breeds",
+   "words": "Caribbean",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the southern coast of the United States, from South Carolina to the Sabine river",
+   "why": "a stretch of one coast, along which the book says the bird may be called a constant resident: a part of a land that the map cannot draw. The map’s set has no area for a coast, and the stretch is told by a direction and by its two ends, a State where it begins and a river where it stops; the States between are not named",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Middle and Eastern Districts",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Long Island, as well as on several islands in the Sound",
+   "why": "an island and a sound; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "on the Mississippi above New Orleans, although they are plentiful in that neighbourhood during winter",
+   "why": "a river and a town: the book’s writer never met the bird on the river above the town, and no area of the map’s set has the town’s name",
+   "fact": "nd4"
+  },
+  {
+   "words": "the Tortuga Keys",
+   "why": "a group of keys; no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "from Texas to Massachusetts",
+   "why": "a stretch of coast between two States, where the book calls the bird most abundant: a part of a land that the map cannot draw, since the map’s set has no area for a coast and the States between the two are not named. The two States at its ends are filled for other words of the book: Texas for its islands in a bay, Massachusetts for the words that call the bird exceedingly rare there",
+   "fact": "nd7"
+  }
+ ]
+}

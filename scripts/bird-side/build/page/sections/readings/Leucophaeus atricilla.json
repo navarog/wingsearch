@@ -1,0 +1,861 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "This gull owes its name to its call: it sounds like laughter.",
+   "key_sha256": "4dbff6439d3b831d96fb893f07a889a07abc35e84fcfda2daff8b48490893183",
+   "note": "Grounds: 'Named from its […]' and the name 'is derived […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The call is harsh, like a laugh that is high in pitch.",
+   "key_sha256": "4f048ee4c3bde27111a399c402259cbf48a9aa74b3a96abe3e0df41e2b5423eb",
+   "note": "'Raucous' is fairly rendered as 'harsh', and 'sounds like a […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s tells how: they stretch their heads forward, then, with open bill and vibrating tongue, give their loud laughing notes.",
+   "key_sha256": "ad776c679c68aa12d2f5be0a64b10bad1c5cf2de5b26c186c60da20a91bd3d23",
+   "note": "Audubon, The Birds of America vol. 7, 1840–44: 'stretching their heads forwards; then, with open bill, vibrating tongue … they emit their loud laughing notes'. The date fits 'the 1840s'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: 36–41 cm",
+   "key_sha256": "7d253a3ef0d1f7c1dbbb0834a9066866928cfed392e43a753788a7ceb86c093d",
+   "note": "'36–41 cm […]': same number, unit and span, said of length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wings spread: 98–110 cm",
+   "key_sha256": "3d01a5a01949ed350bf93ac304bfb1e0f98ceebbd6eaf30cf29034655afba866",
+   "note": "'a 98–110 […]': the line gives the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy: 203–371 g",
+   "key_sha256": "4c889c43422c52da7585834569393e36b23e72f937fe7c3bf2e096f011913f23",
+   "note": "'a weight range […]': same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In summer a grown bird has a black head; its back and wings are dark grey and the rest of its body is white. Its long beak is red.",
+   "key_sha256": "23ef01d1ef8e7345a466dc49ad3de1fd05f5f0a86ed55948ce6ee14f259dbf70",
+   "note": "'The summer adult's […]' and 'The beak is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In winter most of the black hood is lost.",
+   "key_sha256": "1636bc31214cd68b3f6e087cb6cf150fb1f35dd1f3ce7d9a9bf1c42601f5c8c6",
+   "note": "'The black hood […]': the hedge 'mostly' is kept as 'most of'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s describes a grown male in spring: bill, feet, eyelid edges and the inside of the mouth a rich deep carmine red; claws brownish-black.",
+   "key_sha256": "7b8116db5ed03d06113986d5f3c8826cd16637435c4a2b3e9902b3c651b0f4c8",
+   "note": "Audubon 1840–44, 'Adult Male in spring … Bill and feet, as well as the margin of eyelids, and the inside of the mouth, of a rich deep carmine; claws brownish-black'. Carmine is a red, so 'carmine red' adds nothing.",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It usually nests on low islands along the coast.",
+   "key_sha256": "4ad2def372b6bd0644b071c60a37ea1a548ca062e617ffc9e19d3422050f82e6",
+   "note": "'The nest site […]': the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s says these gulls dislike rocky shores, and so are seldom seen beyond Massachusetts, where it calls them exceedingly rare.",
+   "key_sha256": "2df6861535a62987da5d455bd7dcb408d17f8f42c438e85efe628dfeea2a2c90",
+   "note": "Grounds: 'evince a dislike to rocky shores, and therefore are seldom seen beyond Massachusetts, in which State indeed they are exceedingly rare'. The book is dated 1840–44, so 'of the 1840s' fits.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is an omnivore and a scavenger, and it takes its food wherever the chance comes.",
+   "key_sha256": "10ce8850eb52a731b23a0e7be641604b2f7c714721abe607f49435c1f11b86af",
+   "note": "Grounds: 'an opportunistic omnivore […]'. 'Takes its food wherever the chance comes' is a plain rendering of 'opportunistic'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In May 1832, on the Tortugas, the writer of an 1840s book often saw this gull sucking the eggs of two birds he names Sterna fuliginosa and Sterna stolida.",
+   "key_sha256": "b64df419b61311d25cfd8e84424d747be1de6f107bce5867da50cfd89ce11ea9",
+   "note": "Grounds: 'Tortugas, May 1832.—Whilst here, I often saw the Black-headed Gull of Wilson, sucking the eggs of Sterna fuliginosa, and Sterna stolida'. The chapter heading 'BLACK-HEADED, OR LAUGHING GULL' ties it to this bird, and the book is dated 1840–44.",
+   "rests_on": [
+    "nest19",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3 eggs",
+   "key_sha256": "109ec15de8c1e922c801b8d440e5262ee76cacc8bd7a50816ddad2a939b423b0",
+   "note": "Grounds: 'The clutch is […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days on the eggs: 22–27 days",
+   "key_sha256": "c1c9e43fd1227fb071c1a6ab374e0c968599574c125ef71bc87a52fc70787da6",
+   "note": "Grounds: 'incubated by both […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Can fly at the age of: about 40 days",
+   "key_sha256": "3e8e29927f784a96c38ba054be735f0281b9b884769f38589c14db1f1805f6e9",
+   "note": "Grounds: 'can fly when […]'. 'About' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The male and the female both build the nest, from the plants at hand.",
+   "key_sha256": "8c7ccbc3d5d3f54fe08390a019c6ee6531a39fe37a5fff73cdbcfbd99513cb1c",
+   "note": "Grounds: 'built by both […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s gives the eggs as usually a light earthy olive, blotched and spotted with dull reddish-brown and some black.",
+   "key_sha256": "ae6010207a1bdfb372a7b9ab3699bbaafc18431ea1e6a7f8c9bff9ea8d693882",
+   "note": "Grounds: 'usually of a light earthy olive, blotched and spotted with dull reddish-brown and some black'. The hedge 'usually' is kept, and the book is dated 1840–44.",
+   "rests_on": [
+    "nest17",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the Tortugas its writer found the eggs laid in slight hollows scooped in the sand.",
+   "key_sha256": "a84b1c50bf7a300e8284309a7524c9a293b60e53f51ed594bb40895d0cfd1e29",
+   "note": "Grounds: 'On the Tortugas ... I found their eggs deposited in slight hollows scooped in the sand'.",
+   "rests_on": [
+    "nest15"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "flocks",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s says these gulls keep in flocks of many families all year, and in the breeding season gather by hundreds of pairs, or even by thousands.",
+   "key_sha256": "2af09b441e095e2c9711766bd9f58f34062c4f333ee783aada3109916102a08d",
+   "note": "Grounds: 'At all periods of the year ... keep in flocks formed of many families; and in the breeding season ... they assemble by hundreds of pairs, or even by thousands'. The book is dated 1840–44.",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "flocksb",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The young can fly at the end of six weeks, it says; soon after, their parents abandon them, and old and young keep apart in flocks until the following spring.",
+   "key_sha256": "a4253376fd7a5dabef9e35c4d570a510c01ff2349a0bf96de1476ac6589e4583",
+   "note": "Matches \"able to fly at the end of six weeks, and soon after this are abandoned by their parents, when the old and young birds keep apart in flocks until the following spring.\"",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "chicks",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In their first 5 days chicks normally keep close to the nest. Both parents feed and brood them.",
+   "key_sha256": "ed75691014dc58eb771ca39ced41a594456fb958119d1e01b9494df78595135d",
+   "note": "Matches \"normally remain near […]\" and \"fed and brooded […]\"; the hedge \"normally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "chicksb",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A young gull takes three years to get the plumage of a grown bird.",
+   "key_sha256": "8e7e27cce1c8e9f01162b1567d5fbe7c55ce57179e5c50f9a05bbf4a2cfc2299",
+   "note": "Matches \"Laughing gulls take […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "season",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the south of the range nesting begins late in April; in the north, in the middle or later part of May.",
+   "key_sha256": "81f2a5a97f7a67da3af810ba298ecf46e5733f46e8e267f697329b63e044205e",
+   "note": "Matches \"from mid to […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Florida, Texas and New Jersey are filled whole, though the book speaks of their shores, keys and islands. “About this map” lists what is not drawn.",
+   "key_sha256": "d158ed77636f6d7ecbbeee08a5c44a3c0cd01524f3e3ca22c1eccd0383c839fc",
+   "note": "The book names \"shores and keys of the Floridas\", \"some islands in the Bay of Galveston in Texas\" and the shores \"of New Jersey\". Filling these lands whole follows the rulings T4, T5 and T11. The map's own text lists the places \"Named in the book, not drawn\"; the grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "nest4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A gull of the Americas, North and South. It breeds in the Caribbean, in the north of South America and along North America’s Atlantic coast.",
+   "key_sha256": "14216a32cba924978bd9a533f4c6e84ffbcd5f6741f6d35e6902a00c325b7dab",
+   "note": "Matches \"gull of North […]\" and \"breeds on the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The gulls that live farthest north move farther south for the winter.",
+   "key_sha256": "6ba58b6d06cb4b544b4dc13e79905111b4e4da7122bc65e0321d5f24a12d938d",
+   "note": "Matches \"Northernmost populations migrate […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Two subspecies of the gull are accepted. One is found as far as the islands of Venezuela, the other from Canada’s south-east to Central America.",
+   "key_sha256": "b96284769e9b13eb6a4c06ba0feaacb9412514a6054e58940c0774533c219223",
+   "note": "Matches \"Two subspecies are accepted\", one \"from the West […] the other \"from southeast Canada […]\". Leaving out the West Indies is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In western Europe it turns up as a rare vagrant.",
+   "key_sha256": "bf5ae1d37724a1901f4281cc5612630253a6e15a98c884f36fd88480b6d7d093",
+   "note": "Matches \"occurs as a […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s found it abundant along the southern coast of the United States, both in winter and in summer.",
+   "key_sha256": "f4abb10ce298ab0faa62a4971f6f7172580f1c24d469f8e90f44e561b65e60a8",
+   "note": "The book is Audubon's, dated 1840–44, which is the 1840s. It says \"found it abundant over all that extent both in winter and in summer\", and the extent is \"the southern coast of the United States\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s tells how this gull follows a diving pelican, lands on its head as it comes up, and snatches the little fish from its mouth.",
+   "key_sha256": "f2102fe130be637559d7292062fdbb8ed69d83ef55ec1bef4ffafaaff302a0b6",
+   "note": "Audubon (1840–44, p. 141) has the gull follow the diving pelican, alight 'on its very head' as it emerges, and snatch 'the glittering fry' from its mouth. The line says no more than that.",
+   "rests_on": [
+    "food9"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its scientific name ends in atricilla, made from the Latin for “black” and a Modern Latin word for “tail”. In young birds the tail is black.",
+   "key_sha256": "edbc64d826777433ae793900b286b234fd1c9bfc609d89abe1b150b22ee4c991",
+   "note": "This matches 'Latin ater meaning […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It may be that Linnaeus had another word in mind: atricapilla, “black-capped”.",
+   "key_sha256": "6cd4c78d2f1ac7795a2f5803f57dadc91ac6191416ffc08946ed0e8aca2b306f",
+   "note": "'It is however […]' is carried by 'It may be that', and the hedge is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A nesting colony may hold only a few pairs, or as many as 25,000.",
+   "key_sha256": "ba3984a755b9b5e002311f98dc14833bd575fc41f5e77cba5bfdf7b9c77f7d2a",
+   "note": "'colonies which vary […]' matches the line's span and number.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s heads its account “Black-headed, or Laughing Gull” and calls the bird the Black-headed Gull in its text.",
+   "key_sha256": "4b70df916cae8b45b12eca52e31d07248779c2ad4f2351a8e43fc47f98d0cf03",
+   "note": "The heading 'BLACK-HEADED, OR LAUGHING GULL.' and the text's 'The Black-headed Gull may be said…' both stand in the 1840–44 volume.",
+   "rests_on": [
+    "H:s",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Carl Linnaeus formally described the bird in 1758, from a “laughing gull” of the Bahamas that Mark Catesby had described and pictured in 1729–1732.",
+   "key_sha256": "5cd663ca5d6fa62ff0fd44a537b9ad4a11a186e17fea050cf45ae51bed88fc1e",
+   "note": "The year 1758, Linnaeus, Catesby's 'laughing gull' from […], and 'described and illustrated […]' are all in the grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The first word of its scientific name, Leucophaeus, joins Ancient Greek words for “white” and “dusky”.",
+   "key_sha256": "67aef6540ad1c01b5912c93ae93d6ceb936bd815652ff74e98cab32ef00061aa",
+   "note": "The genus name […] leukos 'white' and phaios 'dusky'. The genus is the first word of the binomial.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Laughing gull”, the revision of 18 November 2026: no sentence speaks of either; its box gives a status and no more. Wikidata, item Q528764, as it stood on 24 November 2026: a wingspan and a weight, nothing on either. The passages of Audubon, 1840–44, vol. 7, pp. 137–143, that this page was given: no count and no danger to its numbers; one says only that the gulls are at times chased by “the Jager”.",
+   "key_sha256": "246b39f1b5ab5477fdca81a2178ac9d2ab08cfd9c173d27df08b7cab357c1569",
+   "note": "No sentence, list or table of the article speaks of a threat or a trend; the box has only 'Least Concern (IUCN 3.1)'. Q528764 gives a wingspan, a mass and a map image, but nothing on threats. Audubon's passages give flock sizes ('hundreds of pairs, or even by thousands') but no population count or danger, and do have 'chased by the Jager'."
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs.",
+   "key_sha256": "4ebbb214a2b07d9a9362e007a1f7d0bee561d6396c23b58abbe6d1cc208275a2",
+   "note": "This matches 'incubated by both […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "The book names “the southern coast of the United States, from South Carolina to the Sabine river”, and the map does not draw it: a stretch of coast told by a direction and by its two ends (“from … to”); an end is a limit, and the second end is a river.",
+   "key_sha256": "fe88a6b49718546ff02ae1571bbaa22f4caa416a251f92e43334f7fa0b71be3e",
+   "note": "Audubon gives the stretch 'from South Carolina to the Sabine river' as where the bird is 'a constant resident', so it is a place of the bird, not only a limit of a range. The line's reason ('an end is a limit') makes it read as limit-words. Leaving it unfilled is allowed for a part under T10/T11, but the line does not give that ground.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “the Middle and Eastern Districts”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "42fc2f08e0f90a9bbf01ed29a054703ab094325fa7ebd10bd78a6b8229268f97",
+   "note": "The book says they breed along the shores of 'the Middle and Eastern Districts'. That is a regional phrase, and no area of the map's set has the name, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “Long Island, as well as on several islands in the Sound”, and the map does not draw it: an island and a sound; no area of the map’s set has either name.",
+   "key_sha256": "02020e78938ff62efe6a67face0b2ed55b4fd83f0c4cb71c441beb42a4d37b2c",
+   "note": "'Long Island' and 'several islands in the Sound' are an island and a sound. Neither is the name of an area of the map's set, so the line is correct.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “on the Mississippi above New Orleans, although they are plentiful in that neighbourhood during winter”, and the map does not draw it: a river and a town: the book’s writer never met the bird on the river above the town, and no area of the map’s set has the town’s name.",
+   "key_sha256": "b9df6bfe9e6fadb250d78218de3f8186f55d84e302fd87693c40f27fdb51704f",
+   "note": "The book says 'I never met with any of them on the Mississippi above New Orleans' and that they are plentiful 'in that neighbourhood' in winter. That is a river and a town, neither of them an area of the set, and the line reports the book's words rightly.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “the Tortuga Keys”, and the map does not draw it: a group of keys; no area of the map’s set has that name.",
+   "key_sha256": "f2689ca9d6014567bf596f11b3d146fbb9aec653be5cbbc7a0fb182e60c4a474",
+   "note": "The book says only 'on the Tortuga Keys, it produced two broods'. That names a group of keys, which is no area of the map's set.",
+   "rests_on": [
+    "nest13"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "false",
+   "line": "The book names “seldom seen beyond Massachusetts, in which State indeed they are exceedingly rare”, and the map does not draw it: a limit (“seldom seen beyond”); of the State itself the book says only that the bird is exceedingly rare there.",
+   "key_sha256": "9f7206843a3bc6e354a3a098c620b6bebfaea0149acdc97c30375f394daa1784",
+   "note": "'Seldom seen beyond' is a limit, but the book also says that in Massachusetts 'they are exceedingly rare'. Under T2 (row 7: 'filled (rare is not a straggler)'), a land called rare is filled, so leaving Massachusetts undrawn for that reason goes against T2.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "The book names “from Texas to Massachusetts”, and the map does not draw it: the two ends of a stretch (“from … to”); an end is a limit, and these words fill neither.",
+   "key_sha256": "516632325746f8529a8d4dbc823403a15d3271af66fa88e32031c827905506c6",
+   "note": "'Most abundant from Texas to Massachusetts, breeding along the coast' gives a stretch where the bird is abundant and breeds. It is not clearly only a limit like 'north to' or 'as far as', so calling both ends limits that 'fill neither' is unclear. Massachusetts is also called rare elsewhere in the book, which T2 would fill.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "false",
+   "line": "The three states are filled from a book of 1840–44, the Caribbean for a sentence of Wikipedia’s. Of North America and of the United States only these parts are filled. Left plain: South America (only its north is named); Venezuela, Central America and Canada, named where a subspecies’ range ends (of Canada only the south-east); Massachusetts (the book calls the bird exceedingly rare there); western Europe (a rare stray); the Tortugas (no area of the map’s set).",
+   "key_sha256": "44a1d69903301ae30b4c3f36f0fa8246106947028833478273304586ea13e6ff",
+   "note": "Most of the line matches the grounds: northern South America is left plain as T11 allows, and Venezuela, Canada and Central America are named only as ends of subspecies' ranges. But it leaves Massachusetts plain because 'the book calls the bird exceedingly rare there', which goes against T2 (row 7: rare is filled). The T13 entry for Central America is not the owner's ruling; I judged by it all the same, and Central America stands only as a range end ('down to Central America'), so leaving it plain goes against no entry.",
+   "rests_on": [
+    "nest4",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat2",
+    "nest15",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the shores and keys of the Floridas, where I found it breeding, as well as on some islands in the Bay of Galveston in Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5a22b43488b22548cd82e00d53701d1bdb6cbd4b60cabb97bd88f5337bd0af8f",
+   "note": "'the shores and keys of the Floridas, where I found it breeding' uses an older name for Florida and says the bird breeds there. Filling the whole state under 'Breeds' follows the rule and T4, even though the book means only the shores and keys.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the shores and keys of the Floridas, where I found it breeding, as well as on some islands in the Bay of Galveston in Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9663a21620ee0fd59452916d8aaee3440a6b8ca231bf2fd6cf640fa6e2250806",
+   "note": "'where I found it breeding, as well as on some islands in the Bay of Galveston in Texas' says the bird breeds in Texas. The book means only islands of one bay, and filling the whole state follows the rule and T4.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “New Jersey” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “they breed in considerable numbers, particularly on those of New Jersey”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "16728c9626a364c90342b5c4a14cae8c1246e2acd2e2591bfd757dce498f6513",
+   "note": "'they breed in considerable numbers, particularly on those of New Jersey' says the bird nests on New Jersey's shores. Filling the state whole under 'Breeds' follows the rule; the book means only the shores.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a6fe9ebe465592489f27fe626530b3c29252b23dad97340d0cfe47027b9ebdf5",
+   "note": "The sentence says \"It breeds on ... the Caribbean\", naming the Caribbean whole as a breeding place without a hedge. A fill under \"Breeds\" fits that, and T4 and T5 (fill a named land whole) agree.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A call like a laugh",
+   "key_sha256": "ee9b60560476279d1c4fcef039d4957f7a798534a0aa654108cfc737564ae148",
+   "note": "The grounds say the bird is \"Named from its […]\" and that the call \"sounds like a […]\". Audubon speaks of \"loud laughing notes\". The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s5",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata, for an adult:",
+   "key_sha256": "6d7d6941aac763b45ffc8d64f622fc371c3029da359de6a89c67403c56dd3137",
+   "note": "Wikidata gives \"mass: 300 gram\" with the role \"adult weight\", so \"for an adult\" is carried.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "9e0701c85854550825542560a9597156694d72c201c7149ea8014d19265efad2",
+   "note": "The sentence says \"36–41 cm […]\", which is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "9e1f4a26512948238b17cd50abbd893a45fc06782ef3eb734e4fec3279017d7f",
+   "note": "The sentence gives \"a 98–110 […]\". \"Its wings, spread\" is a plain word for wingspan, not wing length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "70c23100846d4740f29ffb9d19c2c8fc78ecb825ac76c2a7e3869098414d1e2e",
+   "note": "Under the title stand the length, wingspan and weight figures and a description of the plumage and bill. \"Size and look\" fits these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A book of the 1840s:",
+   "key_sha256": "68911a6a4255d0dddf4855ac95ab9ac726604547a777f6b07b33f6826b187d21",
+   "note": "The quotation \"I never found more than three eggs in a nest\" is from Audubon's The Birds of America, vol. 7, 1840–44. So \"A book of the 1840s\" names the right kind of source and decade.",
+   "rests_on": [
+    "nest17"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "27001",
+   "verdict": "true",
+   "line": "Florida, Texas and New Jersey are filled whole, though the book speaks of their shores, keys and islands. “About this map” lists what is not drawn.",
+   "key_sha256": "4065fb2620493998b02411c180982a30029fff3f8860020004ee4c49a2104aa6",
+   "note": "The book places the birds on \"the shores and keys of the Floridas\", \"some islands in the Bay of Galveston in Texas\" and the shores \"of New Jersey\", and the map fills Florida, Texas and New Jersey whole, as T4 and T5 rule. The map's own words list what is \"Named in the book, not drawn\", so the second sentence also holds.",
+   "rests_on": [
+    "nest4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "27001",
+   "verdict": "true",
+   "line": "The book names “the southern coast of the United States, from South Carolina to the Sabine river”, and the map does not draw it: a stretch of one coast, along which the book says the bird may be called a constant resident: a part of a land that the map cannot draw. The map’s set has no area for a coast, and the stretch is told by a direction and by its two ends, a State where it begins and a river where it stops; the States between are not named.",
+   "key_sha256": "ecceadd93d9e4c61a973369305a3e2dbcf9fb8f7980f0195b6ef25ed45a62056",
+   "note": "The book says the bird \"may be said to be a constant resident along the southern coast of the United States, from South Carolina to the Sabine river\", and the line keeps that hedge. The stretch is a coast told by its two ends, a part the map cannot draw, and T10 leaves such a part unfilled with the words under the map.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "27001",
+   "verdict": "true",
+   "line": "The book names “from Texas to Massachusetts”, and the map does not draw it: a stretch of coast between two States, where the book calls the bird most abundant: a part of a land that the map cannot draw, since the map’s set has no area for a coast and the States between the two are not named. The two States at its ends are filled for other words of the book: Texas for its islands in a bay, Massachusetts for the words that call the bird exceedingly rare there.",
+   "key_sha256": "73035ed1a63290253aef427e55a3f02ad98504169059465a173cf06b014f810a",
+   "note": "The book says \"Most abundant from Texas to Massachusetts, breeding along the coast\", a stretch of coast the map cannot draw (T10). The legend fills Texas for \"some islands in the Bay of Galveston\" and Massachusetts for \"in which State indeed they are exceedingly rare\", as the line says.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "27001",
+   "verdict": "true",
+   "line": "The four states are filled from a book of 1840–44, the Caribbean for a sentence of Wikipedia’s. Of North America and of the United States only these parts are filled. Massachusetts is one of the four, though the book calls the bird exceedingly rare there. Left plain: South America (only its north is named); Venezuela, Central America and Canada, named where a subspecies’ range ends (of Canada only the south-east); western Europe (a rare stray); the Tortugas (no area of the map’s set).",
+   "key_sha256": "9bac3fd6f3bfc0ae6c595ce553f97df5a578155701c48d702bcb7010a0278d6b",
+   "note": "Florida, Texas, New Jersey and Massachusetts come from the 1840–44 book and the Caribbean from \"It breeds on ... the Caribbean\"; Massachusetts is filled though called \"exceedingly rare\", as T2 rules. What is left plain is described rightly: \"northern South America\" (a part the map cannot draw, T10), the subspecies' ends \"to the Venezuelan […]\", and \"the Tortugas\".",
+   "rests_on": [
+    "nest4",
+    "habitat1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat2",
+    "nest15",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Leucophaeus atricilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "27001",
+   "verdict": "true",
+   "line": "On the map the area “Massachusetts” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Massachusetts”. The legend’s word rests on: “in which State indeed they are exceedingly rare”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2486ddd6d7ff4c119376f3c77bd56f87d58ecb4630eceff27a0bfcc1c1f941bd",
+   "note": "\"in which State indeed they are exceedingly rare\" says the bird is found in Massachusetts, so the area takes \"Lives\". By T2 a land where the bird is called rare, and not a straggler, is filled; T4 fills it whole.",
+   "rests_on": [
+    "habitat2"
+   ]
+  }
+ ]
+}

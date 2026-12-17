@@ -1,0 +1,780 @@
+{
+ "bird": "Thryomanes bewickii",
+ "slug": "bewicks-wren",
+ "name": "Bewick's Wren",
+ "sources": {
+  "wikipedia": "Bewick%27s_wren",
+  "wikidata": "Q997457"
+ },
+ "why": [
+  "The lead is the song: Wikipedia’s article has a male learn it from his neighbours and vary it in up to twenty-two ways, and gives the voice two sections of its own. The long tail, which the article calls the bird’s clearest mark, stands under Size and look.",
+  "The page’s second story is the loss of the East, told under Range and Conservation: a 1903 book has this wren so abundant inland that it replaced the House Wren, and the article of today names the house wren as the likeliest reason it is nearly gone there. The book’s two measures stand beside Wikipedia’s on one ruler. The book has no figure of the bird, so the page opens without a picture."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male Bewick’s wren learns his song from the males that live near him. So he does not sing the same song as his father.",
+      "on": [
+       "wp:Vocalizations/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "One male’s song may have",
+       "stat": {
+        "id": "songs",
+        "wpw": "wp:Vocalizations/p1/s4",
+        "from": "up to twenty-two different variations"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its song comes in two or three separate parts. A male may even add a bit of ventriloquism for more variety.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Males sing to attract a mate and to guard their territory. It is a loud, tuneful song, much like those of other wrens.",
+      "on": [
+       "wp:Vocalizations/p1/s3",
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "13",
+        "unit": "cm",
+        "as": "average length of 13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "18",
+        "unit": "cm",
+        "as": "wingspan of 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "8–12",
+        "unit": "g",
+        "as": "average weight of 8–12 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "Its wings, spread, in a 1903 book",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "Two sources side by side: Wikipedia’s article and a 1903 book."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is brown or grey-brown; below, white to light grey. Over each eye runs a long white stripe, like an eyebrow.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female look very similar. A young bird looks much like an adult, but its beak is usually shorter and stockier, and its belly might show some faint speckles.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "What marks it out most is its long tail: black bars across it, white at the corners. The bird moves its tail about often, which makes the tail even easier to notice.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The beak is long and slender, with a slight curve.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Thickets, hedgerows and piles of brush are its home, and so are open woods and scrubby places. Often a stream is near.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It likes dry, open woodland best, and brushy ground on hillsides and uplands, for example. In some places it lives in humid country too.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Where the land is drier, as in the Southwest, it is more common than the house wren. In California it lives in chaparral, which is a kind of shrubland.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s7",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s; the seeds are food for the winter."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects and spiders are its food. In winter it adds seeds, as many insect-eating birds do.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It picks insects and their eggs off plants, tree trunks among them. It typically does not feed on plants more than 3 metres up, but it will look for food on the ground.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It will visit a backyard feeder. It will eat suet, mealworms, peanut hearts and hulled sunflower seeds.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–7",
+        "unit": "eggs",
+        "as": "5–7 eggs",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 5–9",
+         "to": "eggs 5–9"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "fig": "2",
+        "unit": "broods",
+        "as": "two broods",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It is the male that starts the nest, in a birdhouse or a cavity; the female joins in later.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book finds the nest in holes: in trees, stumps, fences and the like.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The cup-shaped nest is made of twigs and other bits of plants and often has a lining of feathers. It sits in a nook or some kind of cavity.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: white, spotted with brown.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When courting begins, the male sings from his perch. Now and then he stops singing to chase off his rivals.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Male and female form a pair and then look for food together. In the breeding season they keep more or less to one another; through the winter each lives alone.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Both sexes call briefly as they look for food. When upset they scold with a harsh call.",
+      "on": [
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Each region’s wrens have sounds of their own, above all their call notes. The songs of Pacific birds are notably more complicated than those of Southwestern birds.",
+      "on": [
+       "wp:Geographic_variation/p2/s2",
+       "wp:Geographic_variation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "N. to the Middle States and Minnesota",
+       "to": "W. to the edge of the Great Plains"
+      },
+      "why": "directions and limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "the Atlantic States",
+       "to": "the Atlantic States"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the main part of the United States whole, the West too, which the book’s words do not cover. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "from Baja California to British Columbia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled whole from a book of 1903, which says “Eastern U. S.”; Mexico and British Columbia are filled for a sentence of Wikipedia’s. The map does not show what the first line below says: east of the Mississippi the bird has become extremely rare.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It used to live through much of Mexico and the United States, and in parts of Canada. East of the Mississippi it has become extremely rare.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is still found in Mexico, on the Pacific coast between Baja California and British Columbia, and across a sizeable part of the Southwest: Oklahoma, New Mexico, Arizona and Texas are named.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Wrens of the West tend not to migrate. Those of the East used to migrate, before their decline, to the Gulf Coast from the north of their range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book placed it in the eastern United States, “southerly”: north to the Middle States and Minnesota, west to the edge of the Great Plains. It called the bird resident in most of its range.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 2016 the Red List had the bird as Least Concern, because of the size of the range it has and of estimates of its numbers.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Bird scientists report a severe drop in numbers across its eastern range, and in parts of the western range as well. East of the Mississippi the bird has all but disappeared.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2",
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Several explanations have been offered for the eastern decline, pesticide use among them. Forest growing back over land that was once open has hurt the eastern birds too.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The likeliest cause, it seems, is competition from house wrens. House wrens compete with this wren for similar nesting sites, and they will destroy its nests and its eggs.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2",
+       "wp:Status_and_conservation/p2/s3",
+       "wp:Status_and_conservation/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A 1903 book says that in some parts of the interior Bewick’s wren was so abundant that it took the place of the House Wren.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In California the wren has been hurt by habitat lost to development. In San Diego, native bird species, this wren among them, have gradually declined as the canyons were developed.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1",
+       "wp:Status_and_conservation/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "In Washington, development has helped it instead, and its numbers have grown. At the same time the Pacific wren has declined, because the two species now compete more.",
+      "on": [
+       "wp:Status_and_conservation/p4/s1",
+       "wp:Status_and_conservation/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is able to hang upside down to get at food, for example to catch an insect from a branch’s underside.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "After a meal it wipes its beak on its perch, over and over.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Maryland classed the wren as endangered in 1984, under a law of that state. Even so, no breeding pairs are known to remain there.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4",
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John James Audubon, an American ornithologist, chose the name bewickii to honour a friend of his, the engraver Thomas Bewick. He wrote that he had shot his specimen in 1821, near St. Francisville in Louisiana.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book’s heading for the bird reads “Bewick’s Wren”, with the note “To Thomas Bewick”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1827 Audubon showed the bird in a picture in his work The Birds of America, under the scientific name Troglodytes bewickii.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "No other species is placed in its genus today. The genus, Thryomanes, was introduced in 1862 by Philip Sclater, an English zoologist.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Fifteen subspecies are known; two of them have died out.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book has the eggs white, finely dotted and spotted, and gives their size as 0.65 × 0.50.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the egg colour agrees with the article’s line; the passage gives the size without a unit, so the page cannot say what it measures in"
+  },
+  {
+   "say": "A 1903 book: dark greyish-brown above, ashy white below with a brownish wash on the flanks, hidden whitish spots on the rump, and a long whitish stripe over the eye from the nostrils to the nape.",
+   "on": [
+    "look"
+   ],
+   "why": "agrees with the article’s colours; Size and look has its four tiles"
+  },
+  {
+   "say": "An insect it has caught is killed first and then swallowed whole.",
+   "on": [
+    "wp:Feeding/p1/s5"
+   ],
+   "why": "the page stood at 64 statements; the beak-wiping is the fact a child would repeat"
+  },
+  {
+   "say": "The subspecies differ a little in the colour of their back feathers, which is hard to judge on museum specimens because storage alters the colours.",
+   "on": [
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "the page stood at 64 statements; needs “subspecies” and museum work explained"
+  },
+  {
+   "say": "Eastern birds, before they declined, were described as more colourful, with a reddish tint to the brown; Pacific birds are described as darker and those of the Southwest as greyer.",
+   "on": [
+    "wp:Geographic_variation/p1/s2",
+    "wp:Geographic_variation/p1/s3"
+   ],
+   "why": "Size and look is full; of the regional differences the page keeps the one in the voice"
+  },
+  {
+   "say": "Eastern birds were also noted as excellent singers.",
+   "on": [
+    "wp:Geographic_variation/p2/s4"
+   ],
+   "why": "a judgement without a detail; the lead has what the article says of the song itself"
+  },
+  {
+   "say": "The Midwest and the Appalachians once had it as a fairly common bird.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "Range has its three lines; the first says how far the old range went"
+  },
+  {
+   "say": "Its old range ran from the south of British Columbia, Nebraska, the south of Ontario, south-western Pennsylvania and Maryland down to Mexico, to Arkansas and to the north of the Gulf States.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "a long list of old limits; the first line of Range says the same more shortly, and none of these lands is filled for it (a past range)"
+  },
+  {
+   "say": "A watch list kept by a North American initiative for bird conservation has held the eastern birds since 2014.",
+   "on": [
+    "wp:Status_and_conservation/p1/s6"
+   ],
+   "why": "a list that would need explaining; Conservation has four tiles"
+  },
+  {
+   "say": "The Socorro wren used to be placed in the same genus; today it is counted as near kin to the house wrens, while Thryomanes seems to be not far from the Carolina wren.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "mostly about another bird, and about methods a child of ten does not know"
+  },
+  {
+   "say": "It looks similar to the Carolina wren, but has a long tail with a white tip.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the tail has its line under Size and look, with the white corners; a second bird’s name would need its own picture"
+  },
+  {
+   "say": "Like many wrens, Bewick’s wrens are very vocal.",
+   "on": [
+    "wp:Vocalizations/p1/s1"
+   ],
+   "why": "general; the lead shows what the voice does"
+  },
+  {
+   "say": "A 1903 book likens its eggs to those of Catherpes or Salpinctes.",
+   "on": [
+    "nest1"
+   ],
+   "why": "two Latin names of other birds, which the page could not explain from its sources"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia’s article gives two figures, an average of 13 cm under Description and about 14 cm in its opening. The 1903 book’s “about 5.50” inches is 14.0 cm. The average stands on the face (it is said with a weight and a wingspan in one sentence); the opening’s figure is not shown: the box is named for an average, and the opening does not call its figure one; the book’s stands on the ruler.",
+  "The wingspan: Wikipedia has 18 cm, the 1903 book an “extent” of 6.75 inches, which is 17.1 cm; both are on the ruler. The card prints 18.",
+  "The clutch: Wikipedia has 5–7 eggs, the 1903 book “eggs 5–9”. Both are shown, the book’s under Wikipedia’s.",
+  "The colours: the article’s opening has the bird grey-brown above and white below, its Description brown above and light grey below. The line gives both (“brown or grey-brown”, “white to light grey”). The 1903 book’s dark greyish-brown and ashy white lie between them and are among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same status with the year 2016, which is older; it is shown beside Wikidata’s all the same, since it names a year and a reason.",
+  "Maryland’s listing of 1984 is one state’s, under its own law; it is no second line of the status. It is told among the fun facts, and its sentence is named in status_read. The sentence after it (no breeding pairs known to remain in that state) was not found by the generator’s words for a status.",
+  "The map, the United States: the book’s “Eastern U. S.” fills the main part of the United States whole, as on the other pages with this book. That is far more than the bird has today: by the article it has all but gone from the country east of the Mississippi. The line under the map says so. No land is taken out (“not here”): the article names no state as empty but Maryland, and there it speaks only of breeding pairs that are not known to remain.",
+  "The map, Wikipedia’s places: Mexico (named outright) and British Columbia (the northern end of the Pacific coast stretch, joining the filled United States) are added. Texas, Arizona, New Mexico, Oklahoma, California and Washington, which sentences name too, lie inside the book’s fill and cannot be named again. Baja California is not filled by itself: it lies inside the filled Mexico, and the name holds two areas of the map’s set. Nothing is filled for the article’s sentence on the old range (Ontario and the others): it is a past range.",
+  "The map, British Columbia: in the first round the legend showed the land’s name alone, and the reader doubted that an end of a span carries the fill. The place now shows the sentence’s whole span of the Pacific coast, from its southern end to its northern one (six words of Wikipedia’s), and was read true with the clause “end”. Nothing was argued: had it been doubted again, the fill would have gone.",
+  "The map’s kind: the book calls the bird resident in most of its range. “Most” does not carry “All year” for the whole fill, so the kind is “Lives”, and the last line of Range gives the book’s word.",
+  "The book’s range in the last line of Range: a first wording left out the book’s word “southerly”, and a reader doubted that the line then meant the whole eastern United States. The line now gives the word as the book’s.",
+  "Two counts the article writes in words above twelve (the twenty-two variations of the song and the fifteen subspecies) cannot stand as figures: the generator reads number words only as far as twelve. The first stands as Wikipedia’s own words under a name of the page’s, the second is said in a line. A request is written.",
+  "The lead: the song is taken as what the bird is known for. The article calls the long tail its most distinctive feature (under Size and look), and gives most of its sentences to the loss of the East (under Range and Conservation); either could have led.",
+  "House wrens, then and now: the 1903 book has Bewick’s wren replacing the House Wren in parts of the interior; the article of today has house wrens as the most likely reason for its eastern decline. These are two times, not a disagreement; both are shown, the book’s as the book’s.",
+  "“Ventriloquism” in the lead is the article’s word; the sources do not explain it, so the page does not either.",
+  "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s). The item has no other statement the reader tool knows beside the status.",
+  "Length: 60 statements; the words on the face are above the guide’s aim, as on the other pages with a map and a ruler. Four statements were cut for it and are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s4",
+   "why": "a listing by one state, Maryland, under its own law of 1971: not the Red List’s; told as a line among the fun facts"
+  }
+ ]
+}

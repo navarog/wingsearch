@@ -547,7 +547,10 @@ may add a fill or take one away** (S1):
   Hawk's since Brazil); of the 23 pages, twelve. One map of the twenty
   was changed for the rule: the one fill that the rule asked for there, Brazil on the Swainson's Hawk's map
   (its sentence says "southern Brazil"; filled whole, clause "part"), was made on the owner's answer of
-  6 Dec 2026 and read by a second reader with the line under the map, which now says so.
+  6 Dec 2026 and read by a second reader with the line under the map, which now says so. The limit spoken
+  of here is one of a journey and of where a bird goes in a season beyond its range: a land that a sentence
+  names as where the range in which the bird breeds, or the range in which it winters, ends is an end,
+  filled under that word of the legend when it joins the map's other fills (answered on 16 Dec 2026).
 - **A page that rests on no book** has a map only from sentences: each place is a land the map's set has,
   named in a sentence of the article, marked "Wikipedia". Its box "About this map" begins: "This map draws
   no borders. A filled area shows where a sentence of Wikipedia’s places the bird, not whose land it is.",
