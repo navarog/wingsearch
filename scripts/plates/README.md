@@ -420,6 +420,10 @@ plate says of them and that the year was not read (`evidence.others`:
 `read.artist` has to hold). Nothing is made up for the year, and the credit names the painter
 alone. A year that was read goes under `read.died` like anyone's, and one later than 1955 keeps
 the plate out. The firm that printed a plate ("imp.") is no artist of it and is not named.
+A firm that a plate letters as having put it on stone and coloured it, and whose imprint two
+readers read with letters in doubt, stands in a note of the record, with its name as the record
+of the book gives it (`stone-by-a-firm`: "A firm that the plate letters as having put it on
+stone", below); the credit then names the firm and says that no year was read for it.
 
 **`made-by-1849` is for a drawing or a painting that its page tells no print of.** It is there since 16 December
 2026, when it was answered that a drawing or a painting that was never printed may come into the pack where its
@@ -3059,6 +3063,12 @@ letter. The credit names no artist, and the plate stands on a ground that asks f
 record of the book names the work's author as its creator, whom no line of this print was read to
 name as the one who drew it; the credit says that the line is cut off and names nobody
 (`maker-line-cut-off`).
+*A firm that the plate letters as having put it on stone* (answered on 17 December 2026). A leaf
+of a book that letters, beside the line of the one who drew it, the imprint of a firm, which put
+the plate on stone and coloured it; the record of the book names the firm and says that the
+plates bear its imprint. A firm has no year of death, and who of its hands worked on the stone
+was read nowhere. The plate stands on the ground of a painter who died by 1955, which counts who
+drew it, and the credit names the firm and says so (`stone-by-a-firm`).
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3199,6 +3209,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-catalogue-plate` | a leaf of a book on which no name was read, whose own book gives it a name; under the heading of one species a printed catalogue cites the plate's work, volume and plate under that name, and the list of names under the same heading has a name that Wikispecies gives as the one the card's species was first described under | the name the plate is entered under and what gives the plate that name (`by`: `book`), the first name, the plate's number with the line of the volume's list of plates as each of two readers read it on the picture of its leaf, the catalogue's heading and the heading that follows, and the words of the catalogue (the heading, the line that cites the plate's work, the line with the first name), of the plate's own book and of the page Wikispecies has for the card's scientific name | "A printed catalogue enters this plate under …, the name its own book gives it, in the list of names under the heading of one species. The same list has …, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.", or, for a leaf that letters the name itself, where the list of names under the catalogue's heading holds the card's scientific name (`by`: `plate`: the plate's lettering as each of two readers read it in the place of a first name and of the words of Wikispecies, and a pair for each place of the catalogue's line that a machine read with one letter another), "The plate letters this bird …. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has …, this card's scientific name. The plate bears no number: its number is from its volume's list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked." |
 | `printed-name-cut-off` | a leaf of a book whose scan ends above the foot of the plate's title, so that what is left of its letters settles no word; the leaf of text beside the plate is headed with a scientific name, and the volume's list of plates has that name with the plate's number | what is left of the title as each of two readers read it, every letter in doubt in square brackets; the scientific name of the leaf of text's heading and, where it has one, its English name; the heading and the line of the list of plates, each as two readers read it on the picture of its leaf; the plate's number; and the words of the text of the book's scan (the heading, what the leaf says of its plate, the list's line) | "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed … and says of its plate: “…” The book's list of plates has that name as plate …. The book is quoted as a machine read its scan, and the plate's own title was not read." |
 | `maker-line-cut-off` | a leaf of a book whose scan ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone; the credit names no artist, and the plate stands on a ground that asks for none | the margin in which the scan ends (`lower`), where the line stands, in plain words, what each of two readers made of it, with no letter, and the record's words for the book's creator and for the volume, each with its field | "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist." |
+| `stone-by-a-firm` | a leaf of a book on the ground of a painter who died by 1955 that letters, beside the line of the one who drew it, the imprint of a firm that put it on stone and coloured it; the record of the book names the firm, and two readers read the imprint with letters in doubt | the firm's name as the record of the book gives it, the imprint as each of two readers read it, each doubted letter in square brackets, and the record's words for the firm (its creator's field, with no year) and for what its imprint says it did, each with its field | "The plate also letters the imprint of a firm, …, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4646,6 +4657,50 @@ lower margin and cuts off the small line where the plates of this book name who 
 put them on stone, that no letter of it could be read, and that the credit names no artist. **It
 names nobody, the book's author neither.** No plate came in with the kind itself, and the rule is
 shown on the made-up leaf of a book.
+### A firm that the plate letters as having put it on stone
+
+**`stone-by-a-firm`: the imprint of a firm beside the line of the one who drew the plate**
+(answered on 17 December 2026). Some books' plates bear the imprint of a firm that put them on
+stone and coloured them. The pack has a form for somebody the plate prints beside the one who
+drew it and whose year of death no fetched page gives: the record names that one under
+`evidence.others`, with what the plate says of them and "year not read" ("The ground of the two
+years", above), and the import asks that the plate's lettering, quoted as read on the plate,
+names them. **That form does not take a firm whose imprint was read with letters in doubt**: a
+line of which two readers doubt letters is quoted nowhere as read, and a firm has no year of
+death to read. So the firm stands in a note.
+
+The note has the firm's name as the record of the book gives it (`firm`) and the imprint as each
+of two readers read it (`readings`), each doubted letter in square brackets of its own. With the
+brackets taken away the two readings are alike, hold the firm's name and hold the imprint's word
+for putting on stone ("lith") and its word for colouring ("col"): **no doubted letter stands
+outside square brackets**, and the name the credit gives is not read off the imprint. The words
+quoted are of the record of the plate's own book, each with its field: its creator's field that
+names the firm, with no year in it, and words that name the firm and say that it put the plates
+on stone and coloured them.
+
+**The ground.** The note is for a plate on the ground of a painter who died by 1955
+(`died-by-1955`), which counts who painted or drew the plate. The ground of makers who died more
+than 100 years ago (`artist`) counts everyone the plate prints as its maker, and a firm has no
+year: such a plate cannot stand on it, also where the one who drew it died long ago. The test
+"every credit names an artist, a date, the source, the scan's page and a ground or a licence"
+refuses a year of death of 1925 or earlier beside another ground than `artist`, and has one more
+case since this kind: on the ground `died-by-1955` such a year is taken where the record names
+somebody else whom the plate prints and for whom no year was read, in the form `evidence.others`
+or in this note, and in no other case.
+
+The import refuses the note on another ground, on a file of Wikimedia Commons, with a name that
+is no firm's, where the record gives a year of death for the firm or the words quoted for it hold
+a year, where the credit names the firm, where `evidence.others` names it too, with two readings
+that differ beyond the letters they doubt, with one reading, with a bracket that holds more than
+one sign, with an imprint that does not hold the firm's name or its two words for what the firm
+did, without the creator's field quoted for the firm, without quoted words that say what the firm
+did, with words of another page, and with anything else in it: no name of anybody of the firm,
+no year, and no sentence that says who of the firm worked on the stone. The credit is given the
+firm's name, and its sentence says that the plate also letters the imprint of the firm, which put
+it on stone and coloured it, that no year of death was read for the firm, which has none, that
+who of the firm worked on this stone was read nowhere, and that the plate therefore does not
+stand on the ground of makers who died more than 100 years ago. No plate came in with the kind
+itself, and the rule is shown on the made-up plate of the two years.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

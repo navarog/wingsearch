@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -272,7 +272,7 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder', 'licence-version-described': 'stated', 'maker-lines-in-doubt': 'did', 'maker-by-page-lines-unread': 'did', 'one-figure-of-several': 'figure',
     'author-not-credited': 'author', 'which-figure': 'figure',
     'maker-or-direction': 'maker', 'other-kind-left-out': 'title',
-    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading' }
+    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -456,6 +456,17 @@ test('the credits the site shows are what the records give', () => {
 // The credit a visitor is shown: who, what, when, from where, and why it may be shown. A work and
 // the institution that made the scan are the two things a record may lack; each is then left out,
 // not guessed.
+// A year of death beside another ground than that of makers who died more than 100 years ago is the fact the credit
+// adds, that the painter died less than 100 years ago: 1926 or later. One more case (answered on 17 December 2026): a
+// record on the ground of a painter who died by 1955 may give a year of 1925 or earlier for the one who drew its
+// plate where it names somebody else whom the plate prints and for whom no year was read, in the form the pack has
+// for that ("evidence.others") or in the note for a firm that put the plate on stone ("stone-by-a-firm"). The ground
+// of makers who died more than 100 years ago counts everyone the plate prints, so such a plate cannot stand on it.
+// In no other case: without the form or the note, and on any other ground, the year is refused as before.
+const earlyDeathProblems = (id, credit, record) => credit.ground === 'artist' || credit.last === undefined || credit.died > 1925 ? []
+    : credit.ground === 'died-by-1955' && ((record?.evidence?.others ?? []).length > 0 || notesOf(record ?? {}).some(note => note.kind === 'stone-by-a-firm')) ? []
+        : [`${id}: ${credit.last} died in ${credit.died}: the artist ground`]
+
 test('every credit names an artist, a date, the source, the scan\'s page and a ground or a licence', () => {
     for (const [id, plate] of Object.entries(manifest)) {
         assert.ok(plate.artist?.trim(), `${id}: no artist`)
@@ -470,7 +481,9 @@ test('every credit names an artist, a date, the source, the scan\'s page and a g
         // adds, that the painter is known to have died less than 100 years ago.
         if (plate.ground === 'artist') assert.ok(plate.last?.trim() && plate.died <= 1925, `${id}: the artist ground without its year of death`)
         assert.equal(plate.last !== undefined, plate.died !== undefined, `${id}: a name without a year, or a year without a name`)
-        if (plate.ground !== 'artist' && plate.last !== undefined) assert.ok(plate.died > 1925, `${id}: ${plate.last} died in ${plate.died}: the artist ground`)
+        // One more case (earlyDeathProblems()): on the ground of a painter who died by 1955, where the record names somebody
+        // else whom the plate prints and for whom no year was read.
+        assert.deepEqual(earlyDeathProblems(id, plate, everything[id]), [])
         // What the record of a book says of rights where it gives no statement of them: nothing, or a
         // copyright notice of long ago, and then the credit has the year to print.
         assert.ok(plate.rights === undefined || ['none', 'notice'].includes(plate.rights), `${id}: rights ${plate.rights}`)
@@ -4768,6 +4781,7 @@ const NOTE_SENTENCES = {
     'name-tie-catalogue-plate': ['NOTE_NAME_TIE_CATALOGUE_PLATE', 'A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card\'s species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.'],
     'printed-name-cut-off': ['NOTE_PRINTED_NAME_CUT_OFF', 'The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: “{says}” The book\'s list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate\'s own title was not read.'],
     'maker-line-cut-off': ['NOTE_MAKER_LINE_CUT_OFF', 'The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.'],
+    'stone-by-a-firm': ['NOTE_STONE_BY_A_FIRM', 'The plate also letters the imprint of a firm, {firm}, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5124,7 +5138,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5138,7 +5152,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a date that is the span of years of an album, which is for a record whose date is a span of two years: it has a test of its own'
             + ', and a name tied through a printed catalogue that enters the very plate, which is for a leaf on which no name was read and quotes a catalogue: it has a test of its own'
             + ', and a printed name that the scan cuts off, which is for a leaf whose record quotes no name as read on the plate: it has a test of its own'
-            + ', and a maker\'s line that the scan cuts off, which is for a credit that names no artist on a ground that asks for none: it has a test of its own')
+            + ', and a maker\'s line that the scan cuts off, which is for a credit that names no artist on a ground that asks for none: it has a test of its own'
+            + ', and a firm that the plate letters as having put it on stone, which is for a leaf of a book on the ground of a painter who died by 1955: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -11092,6 +11107,121 @@ test('a note says that the scan cuts off the line where a book\'s plates name th
     assert.notEqual(file.code, 0, 'the note on a file of Wikimedia Commons: the import took it')
     assert.match(file.stderr, say('the note is for a leaf of a book at the Internet Archive, whose plates name their makers in a small line under the picture'))
 })
+// A firm that the plate letters as having put it on stone and coloured it (answered on 17 December 2026). Beside
+// the line of the one who drew it the plate letters the imprint of a firm, which the record of the book names. The
+// pack's form for somebody the plate prints beside the one who drew it ("evidence.others") asks that the lettering
+// quoted as read on the plate names that one; an imprint read with letters in doubt cannot be quoted so, and a firm
+// has no year of death. So the firm stands in a note, with its name as the record of the book gives it and the imprint
+// as two readings, each doubted letter in square brackets. Its fixture is the made-up plate on the ground of the two
+// years, with a painter who died in 1899 and the imprint of a made-up firm.
+const FIRM_NOTE = {
+    kind: 'stone-by-a-firm', firm: 'Sample & Co.',
+    readings: ['S[a]mple & Co[.] lith & col[.] Phil[a]d[a][.]', 'Sample & Co[.] [l]ith & col[.] Philada[.]'],
+    quotes: [{ field: 'creator', words: 'Sample & Co., printer' }, { field: 'description', words: 'All plates bear the imprint of Sample & Co. litho. & col. Philada.' }] }
+// The made-up plate of the two years with that note: its painter died in 1899, the plate letters her line, and the
+// record names nobody else whom the plate prints.
+const withAFirm = (change = () => {}) => plate => {
+    plate.evidence.died = 1899
+    plate.read.died[0] = { ...plate.read.died[0], died: 1899, words: 'Example, Cora, 1868-1899' }
+    plate.pageSays.people = [['Cora Example', 1899]]
+    plate.pageSays.creator = 'Example, Cora, 1868-1899'
+    delete plate.evidence.others
+    plate.read.artist = [{ on: 'plate', words: 'C. Example del.' }]
+    plate.pageSays.artist = 'C. Example del.'
+    plate.notes = [structuredClone(FIRM_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says that the plate letters the imprint of a firm that put it on stone, and a painter who died by 1925 may then stand on the ground of a painter who died by 1955', needsPython, async () => {
+    const KIND = 'stone-by-a-firm'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${MADE_UP_ID}.webp`]: flat })
+    const madeUp = { ...structuredClone(MADE_UP_1955_RECORD), picture: pinned(flat) }
+    const tried = change => { const plate = structuredClone(madeUp); change(plate); return runImport({ [MADE_UP_ID]: plate }, { pictures, mode: [] }) }
+    try {
+        // In its form it passes, and the credit has the firm's name.
+        const firm = await tried(withAFirm())
+        assert.equal(firm.code, 0, firm.stderr)
+        assert.deepEqual(firm.written.credits[MADE_UP_ID].notes, [{ kind: KIND, firm: 'Sample & Co.' }])
+        assert.deepEqual(noteCredit(FIRM_NOTE), firm.written.credits[MADE_UP_ID].notes[0])
+        assert.equal(firm.written.credits[MADE_UP_ID].ground, 'died-by-1955')
+        assert.equal(firm.written.credits[MADE_UP_ID].died, 1899)
+        // Two readings that doubt no letter pass too, and so do more words of the record of the book.
+        assert.equal((await tried(withAFirm(note => { note.readings = ['Sample & Co. lith & col. Philada.', 'Sample & Co. lith & col. Philada.'] }))).code, 0)
+        assert.equal((await tried(withAFirm(note => { note.quotes.push({ field: 'volume', words: 'v.2 (1912)' }) }))).code, 0)
+        // And the rule can fail.
+        const refusals = [
+            // On another ground than that of a painter who died by 1955.
+            ['the note on the ground of makers who died more than 100 years ago', withAFirm((note, plate) => { plate.ground = 'artist'; delete plate.evidence.latest }),
+                say('the record stands on the ground "artist": the note is for a plate on the ground "died-by-1955", which counts who drew the plate')],
+            ['the note on a ground that rests on the year', withAFirm((note, plate) => { plate.ground = 'us-before-1929' }),
+                say('the record stands on the ground "us-before-1929": the note is for a plate on the ground "died-by-1955"')],
+            // A firm has no year of death.
+            ['a firm for which the record gives a year of death', withAFirm((note, plate) => { plate.read.died.push({ who: 'Sample & Co.', died: 1890, field: 'creator', words: 'Sample & Co., 1820-1890' }) }),
+                say('the record gives a year of death for \'Sample & Co\\.\' \\("read\\.died"\\): a firm has none')],
+            ['a year in the words quoted for the firm', withAFirm(note => { note.quotes[0].words = 'Sample & Co., 1820-1890, printer' }),
+                say('the words quoted for the firm \\(\'Sample & Co\\., 1820-1890, printer\'\\) hold a year: the note is for a firm, which has no year of death')],
+            ['a person in the firm\'s place', withAFirm(note => { note.firm = 'W. Sample' }), say('"firm", the firm\'s name as the record of the book gives it')],
+            // Nobody of the firm is named, and nothing is said of who worked on the stone.
+            ['a sentence that says who of the firm worked on the stone', withAFirm(note => { note.sentence = 'W. Sample of the firm put this plate on stone.' }),
+                say('the kind, "firm", "readings" and "quotes", and nothing else: no name of anybody of the firm, no year, and no sentence that says who of the firm worked on the stone')],
+            ['a name of somebody of the firm in a field of its own', withAFirm(note => { note.who = 'W. Sample' }), say('the kind, "firm", "readings" and "quotes", and nothing else')],
+            // The imprint: two readings, no doubted letter outside square brackets, with the firm's name and what it did.
+            ['two readings that differ in a letter neither doubts', withAFirm(note => { note.readings[1] = 'Simple & Co[.] [l]ith & col[.] Philada[.]' }),
+                say('the two readings of the imprint differ beyond the letters they doubt')],
+            ['one reading', withAFirm(note => { note.readings.pop() }), say('"readings", the imprint as each of two readers read it, each doubted letter in square brackets: two readings')],
+            ['a bracket that holds two letters', withAFirm(note => { note.readings[0] = 'S[am]ple & Co[.] lith & col[.] Phil[a]d[a][.]' }), say('a reading of the imprint has a square bracket that is not closed or that holds more or less than one sign')],
+            ['an imprint of another firm', withAFirm(note => { note.readings = ['Bowman & Co. lith & col.', 'Bowman & Co. lith & col.'] }), say('the readings of the imprint do not hold \'Sample & Co\\.\': the firm the note names is the one the plate letters')],
+            ['an imprint without a word for colouring', withAFirm(note => { note.readings = ['Sample & Co. lith.', 'Sample & Co. lith.'] }),
+                say('the readings of the imprint do not hold its word for putting on stone \\("lith"\\) and its word for colouring \\("col"\\)')],
+            // The firm's name is the one the record of the book gives, quoted.
+            ['no quote of the creator\'s field with the firm', withAFirm(note => { note.quotes[0].field = 'description' }), say('no words quoted from the field "creator" of the record of the book hold \'Sample & Co\\.\'')],
+            ['no quoted words that say what the firm did', withAFirm(note => { note.quotes.pop() }), say('no quoted words of the record of the book name \'Sample & Co\\.\' with a word for putting on stone and a word for colouring')],
+            ['words of another page', withAFirm(note => { note.quotes.push({ in: 'https://commons.wikimedia.org/wiki/Category:Sample_%26_Co.', field: 'Name', words: 'Sample & Co.' }) }),
+                say('the words quoted are of the record of the plate\'s own book, each with its field \\("field"\\), and of no other page')],
+            ['nothing quoted', withAFirm(note => { delete note.quotes }), /"notes" \(stone-by-a-firm\): /],
+            // The firm is named once, and the credit does not name it.
+            ['the firm under "evidence.others" too', withAFirm((note, plate) => { plate.evidence.others = [{ who: 'Sample & Co.', what: 'put the plate on stone', died: 'year not read' }]; plate.read.artist.push({ on: 'plate', words: 'Sample & Co. lith.' }) }),
+                say('"evidence\\.others" names \'Sample & Co\\.\' too: the firm is named once, in the note')],
+            ['twice in a record', withAFirm((note, plate) => { plate.notes.push(structuredClone(note)) }), /"notes": one note of a kind/],
+        ]
+        for (const [what, change, message] of refusals) {
+            const run = await tried(change)
+            assert.notEqual(run.code, 0, `${what}: the import took it`)
+            assert.match(run.stderr, message, what)
+        }
+        // On a file of Wikimedia Commons the note is refused: the firm's name is the one the record of a book gives.
+        const onAFile = changed(PLAIN_COMMONS_BY_1849, plate => { plate.notes = [structuredClone(FIRM_NOTE)] })
+        const file = await runImport(onAFile, { mode: [] })
+        assert.notEqual(file.code, 0, 'the note on a file of Wikimedia Commons: the import took it')
+        assert.match(file.stderr, say('the note is for a leaf of a book at the Internet Archive, whose record names the firm'))
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+
+    // The test of a credit's ground, one more case: a year of death of 1925 or earlier beside another ground than that
+    // of makers who died more than 100 years ago is taken on the ground of a painter who died by 1955 where the record
+    // names somebody else whom the plate prints and for whom no year was read, and in no other case.
+    const early = { ground: 'died-by-1955', last: 'Cora Example', died: 1899 }
+    const others = { evidence: { others: [{ who: 'W. Sample', what: 'put the plate on stone', died: 'year not read' }] } }
+    assert.deepEqual(earlyDeathProblems('9', early, { notes: [FIRM_NOTE] }), [], 'with the note for a firm')
+    assert.deepEqual(earlyDeathProblems('9', early, others), [], 'with the form for somebody else the plate prints')
+    assert.deepEqual(earlyDeathProblems('9', early, {}), ['9: Cora Example died in 1899: the artist ground'], 'without the form and without the note')
+    assert.deepEqual(earlyDeathProblems('9', early, { notes: [{ kind: 'maker-unsure' }] }), ['9: Cora Example died in 1899: the artist ground'], 'with a note of another kind')
+    assert.deepEqual(earlyDeathProblems('9', { ...early, ground: 'us-before-1929' }, { notes: [FIRM_NOTE], ...others }), ['9: Cora Example died in 1899: the artist ground'], 'on another ground')
+    assert.deepEqual(earlyDeathProblems('9', { ...early, died: 1941 }, {}), [], 'a painter who died less than 100 years ago needs neither')
+    assert.deepEqual(earlyDeathProblems('9', { ground: 'artist', last: 'Cora Example', died: 1899 }, {}), [], 'the ground of makers who died more than 100 years ago')
+    // A record of the pack on the ground of makers who died more than 100 years ago that is moved to the other ground
+    // without the form is still refused.
+    const [onTheArtist] = Object.keys(plates).filter(id => plates[id].ground === 'artist' && manifest[id].last !== undefined)
+    assert.ok(onTheArtist !== undefined && manifest[onTheArtist].died <= 1925)
+    assert.deepEqual(earlyDeathProblems(onTheArtist, { ...manifest[onTheArtist], ground: 'died-by-1955' }, plates[onTheArtist]),
+        [`${onTheArtist}: ${manifest[onTheArtist].last} died in ${manifest[onTheArtist].died}: the artist ground`])
+    // And every credit of the pack that is taken by the one more case names the firm or the other in its record.
+    const taken = Object.keys(manifest).filter(id => manifest[id].ground !== 'artist' && manifest[id].last !== undefined && manifest[id].died <= 1925)
+    for (const id of taken)
+        assert.ok(plates[id].ground === 'died-by-1955' && ((plates[id].evidence.others ?? []).length > 0 || noteOf(plates[id], KIND) !== undefined), `${id}: neither the form nor the note`)
+})
 test('a name the plate prints that is not the card\'s is in the credit, and the record quotes it and what ties it to the card\'s name', needsPython, async () => {
     const flat = flatPicture()
     const pictures = picturesOf({ [`${MADE_UP_ID}.webp`]: flat })
@@ -11858,7 +11988,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{firm}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

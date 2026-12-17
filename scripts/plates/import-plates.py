@@ -2431,7 +2431,16 @@ PRINTED_NAME_CUT_OFF = 'printed-name-cut-off'
 # stands on a ground that asks for none. The record of the book names the work's author as its creator, whom no
 # line of this print was read to name as the one who drew it: the note quotes that field and names nobody.
 MAKER_LINE_CUT_OFF = 'maker-line-cut-off'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF)
+# A firm that the plate letters as having put it on stone and coloured it (answered on 17 December 2026). Beside the
+# line of the one who drew it the plate letters the imprint of a firm, and the record of the book names that firm.
+# The pack's form for somebody the plate prints beside the one who drew it ("evidence.others") asks that the plate's
+# lettering, quoted as read on the plate, names that one; an imprint that two readers read with letters in doubt
+# cannot be quoted so, and a firm has no year of death. So the firm stands in a note: its name is the one the record
+# of the book gives, quoted, and the imprint stands as two readings, each doubted letter in square brackets. The
+# plate stands on the ground of a painter who died by 1955, which counts who drew it, also where that one died more
+# than 100 years ago: the ground of makers who died more than 100 years ago counts everyone the plate prints.
+STONE_BY_A_FIRM = 'stone-by-a-firm'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -7129,6 +7138,103 @@ def maker_line_cut_off_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "edge", "where", "readings" and "quotes", and nothing else: no name, and no sentence '
                      f'that names the book\'s author as the one who drew the plate')
     return found
+# The words of a firm's name, and the words in which an imprint or a record says that a firm put a plate on stone
+# and that it coloured it.
+FIRM_NAME = re.compile(r'&|\b(?:Co|Company|Sons|Bros|Brothers|Cie|Compagnie|Ltd|Limited)\b')
+ON_STONE = re.compile(r'\blith(?:o|og|ogr|ographed)?\b', re.I)
+COLOURED_IT = re.compile(r'\bcol(?:ou?r|ou?red)?\b', re.I)
+
+
+def stone_by_a_firm_problems(record, note, kinds):
+    """A note on a firm that the plate letters as having put it on stone and coloured it (STONE_BY_A_FIRM, answered
+    on 17 December 2026), for a leaf of a book on the ground of a painter who died by 1955.
+
+    The pack has a form for somebody the plate prints beside the one who drew it and whose year of death no fetched
+    page gives ("evidence.others", others_problems()): it asks that the plate's lettering, quoted as read on the
+    plate, names that one. An imprint that two readers read with letters in doubt cannot be quoted so, and a firm has
+    no year of death at all. So the firm stands in a note: "firm" is the firm's name as the record of the book gives
+    it, and "readings" are the imprint as each of two readers read it, each doubted letter in square brackets. With
+    the brackets taken away the two are alike, hold the firm's name, and hold the imprint's word for
+    putting on stone and its word for colouring. The words quoted ("quotes") are of the record of the plate's own
+    book, each with its field: the creator's field that names the firm, with no year in it, and words that name the
+    firm and say that it put the plates on stone and coloured them.
+
+    What the refusals read: the ground is the record's "ground"; a year of death of the firm is looked for under
+    "read.died", in the credit's names ("artist") and in the quoted words; that the firm is named once is held
+    against "evidence.others". The credit's sentence says that the plate also letters the imprint of the firm, which
+    put it on stone and coloured it, that no year of death was read for the firm, that who of the firm worked on the
+    stone was read nowhere, and that the plate therefore does not stand on the ground of makers who died more than
+    100 years ago. It names nobody of the firm.
+    """
+    kind, found = STONE_BY_A_FIRM, []
+    firm = text(note.get('firm'))
+    read = record.get('read') or {}
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose record names the firm; a file of '
+                     f'{COMMONS} that letters a maker whom its credit does not name has the note "{MAKER_LETTERED_NOT_NAMED}"')
+    if record.get('ground') != DIED_BY_1955:
+        found.append(f'"notes" ({kind}): the record stands on the ground "{record.get("ground")}": the note is for a plate on the ground '
+                     f'"{DIED_BY_1955}", which counts who drew the plate; a ground that does not rest on the makers needs no word '
+                     f'of the firm, and the ground of makers who died more than 100 years ago counts everyone the plate prints')
+    if not firm or not FIRM_NAME.search(firm):
+        found.append(f'"notes" ({kind}): "firm", the firm\'s name as the record of the book gives it ("… & Co."): a person whom the '
+                     f'plate prints beside the one who drew it is named under "evidence.others", with what was read of the year')
+        firm = ''
+    readings = note.get('readings')
+    readings = [text(reading) for reading in readings] if isinstance(readings, list) else []
+    sure = [re.sub(r'[\[\]]', '', reading) for reading in readings]
+    if len(readings) != 2 or not all(readings):
+        found.append(f'"notes" ({kind}): "readings", the imprint as each of two readers read it, each doubted letter in square '
+                     f'brackets: two readings')
+    elif any(reading.count('[') != reading.count(']') or re.search(r'\[[^\]]{2,}\]|\[\]', reading) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading of the imprint has a square bracket that is not closed or that holds more or less '
+                     f'than one sign: each doubted letter stands in square brackets of its own')
+    elif plain(sure[0]) != plain(sure[1]):
+        found.append(f'"notes" ({kind}): the two readings of the imprint differ beyond the letters they doubt ({readings[0]!r} and '
+                     f'{readings[1]!r}): a letter that the two readers read otherwise is in square brackets in neither, and no '
+                     f'doubted letter stands outside square brackets')
+    else:
+        if firm and plain(firm.rstrip('.')) not in plain(sure[0]):
+            found.append(f'"notes" ({kind}): the readings of the imprint do not hold {firm!r}: the firm the note '
+                         f'names is the one the plate letters')
+        if not ON_STONE.search(sure[0]) or not COLOURED_IT.search(sure[0]):
+            found.append(f'"notes" ({kind}): the readings of the imprint do not hold its word for putting on stone ("lith") and its '
+                         f'word for colouring ("col"): the sentence says that the firm put the plate on stone and coloured it')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if unquoted or not firm:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the record of the plate\'s own book, each with its field ("field"), '
+                     f'and of no other page')
+    else:
+        named = [quote for quote in quotes if text(quote.get('field')) == 'creator' and plain(firm) in plain(quote['words'])]
+        if not named:
+            found.append(f'"notes" ({kind}): no words quoted from the field "creator" of the record of the book hold {firm!r}: the '
+                         f'firm\'s name is the one that record gives, quoted')
+        elif any(re.search(r'\d{4}', quote['words']) for quote in named):
+            found.append(f'"notes" ({kind}): the words quoted for the firm ({named[0]["words"]!r}) hold a year: the note is for a '
+                         f'firm, which has no year of death; a person with a year is counted by the ground')
+        if not any(plain(firm) in plain(quote['words']) and ON_STONE.search(quote['words']) and COLOURED_IT.search(quote['words'])
+                   for quote in quotes):
+            found.append(f'"notes" ({kind}): no quoted words of the record of the book name {firm!r} with a word for putting on stone '
+                         f'and a word for colouring: what the firm did is what the record says of its imprint, quoted')
+    if firm:
+        died = [text(entry.get('who')) for entry in read.get('died') or [] if isinstance(entry, dict)]
+        credited = [text(each) for each in (drew(record) or [])] + [text(record.get('artist'))]
+        if any(plain(firm) in plain(who) for who in died if who):
+            found.append(f'"notes" ({kind}): the record gives a year of death for {firm!r} ("read.died"): a firm has none, and one who '
+                         f'has a year is counted by the ground')
+        if any(plain(firm) in plain(who) for who in credited if who):
+            found.append(f'"notes" ({kind}): the credit names {firm!r} ("artist"): the note is for a firm that the credit does not name')
+        if any(plain(firm) in plain(text(other.get('who'))) for other in (record.get('evidence') or {}).get('others') or []
+               if isinstance(other, dict)):
+            found.append(f'"notes" ({kind}): "evidence.others" names {firm!r} too: the firm is named once, in the note')
+    if set(note) - {'kind', 'firm', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "firm", "readings" and "quotes", and nothing else: no name of anybody of the '
+                     f'firm, no year, and no sentence that says who of the firm worked on the stone')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -7486,6 +7592,9 @@ def notes_problems(record):
         elif kind == MAKER_LINE_CUT_OFF:
             # The margin in which the scan ends, where the line stands, what each of two readers made of it, with no letter, and the record's words for the book's creator and the volume.
             found += maker_line_cut_off_problems(record, note, kinds)
+        elif kind == STONE_BY_A_FIRM:
+            # The firm's name as the record of the book gives it, the imprint as two readers read it, and the record's words for the firm and for what its imprint says it did.
+            found += stone_by_a_firm_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -7648,7 +7757,8 @@ def notes_credit(record):
              MAKER_BY_SIGNATURE: 'name', DEDICATION_BESIDE_GROUND: 'holder', ONE_FIGURE_OF_SEVERAL: 'figure',
              AUTHOR_NOT_CREDITED: 'author',
              WHICH_FIGURE: 'figure', MAKER_OR_DIRECTION: 'maker', OTHER_KIND_LEFT_OUT: 'title',
-             NAME_TIE_CATALOGUE_PLATE: 'name'}
+             NAME_TIE_CATALOGUE_PLATE: 'name',
+             STONE_BY_A_FIRM: 'firm'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

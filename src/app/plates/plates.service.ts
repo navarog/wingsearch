@@ -234,6 +234,7 @@ export type PlateNote =
   | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string }
   | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
   | { kind: 'maker-line-cut-off' }
+  | { kind: 'stone-by-a-firm', firm: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1029,6 +1030,17 @@ export const NOTE_MAKER_LINE_CUT_OFF = phrase('The scan ends in the plate\'s low
 export const NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED = phrase('The plate letters this bird {name}. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has {card}, this card\'s scientific name. The plate bears no number: its number is from its volume\'s list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.')
 
 /**
+ * A firm that the plate letters as having put it on stone and coloured it (answered on 17 December
+ * 2026), for a leaf of a book on the ground of a painter who died by 1955. `{firm}` is the firm's
+ * name as the record of the book gives it. The sentence names nobody of the firm and gives the firm
+ * no year: it says that no year of death was read for the firm, that who of the firm worked on the
+ * stone was read nowhere, and that the plate therefore does not stand on the ground of makers who
+ * died more than 100 years ago.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_STONE_BY_A_FIRM = phrase('The plate also letters the imprint of a firm, {firm}, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1195,6 +1207,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'printed-name-cut-off': return { text: NOTE_PRINTED_NAME_CUT_OFF, place: '{heading}', fill: note.heading, second: { place: '{says}', fill: note.says }, third: { place: '{plate}', fill: note.plate } }
     case 'maker-line-cut-off': return { text: NOTE_MAKER_LINE_CUT_OFF }
+    case 'stone-by-a-firm': return { text: NOTE_STONE_BY_A_FIRM, place: '{firm}', fill: note.firm }
     default: return null
   }
 }

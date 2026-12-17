@@ -58,6 +58,7 @@ import {
   NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_PRINTED_NAME_CUT_OFF,
   NOTE_MAKER_LINE_CUT_OFF,
   NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED,
+  NOTE_STONE_BY_A_FIRM,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2334,6 +2335,29 @@ describe('historical plates', () => {
           expect(groundFacts(noted(lineCut), (words: string) => words === NOTE_MAKER_LINE_CUT_OFF ? german : words)).toEqual([german])
         })
       })
+      // The kind for a firm that the plate letters as having put it on stone and coloured it (answered on 17 December 2026).
+      describe('a firm that the plate letters as having put it on stone', () => {
+        const firm: PlateNote = { kind: 'stone-by-a-firm', firm: 'Bowen & Co.' }
+        const told = 'The plate also letters the imprint of a firm, Bowen & Co., which put it on stone and coloured it. '
+          + 'No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; '
+          + 'so the plate does not stand on the ground of makers who died more than 100 years ago.'
+
+        it('names the firm, says that no year was read for it and why the plate stands on another ground', () => {
+          expect(groundFacts(noted(firm), english)).toEqual([told])
+          expect(NOTE_STONE_BY_A_FIRM.match(/\{\w+\}/g)).toEqual(['{firm}'])
+          // It names nobody of the firm and gives the firm no year.
+          expect(NOTE_STONE_BY_A_FIRM).not.toMatch(/\d{4}|\{who\}|\{name\}|\{year\}/)
+          expect(NOTE_STONE_BY_A_FIRM).toMatch(/who of the firm worked on this stone was read nowhere/)
+        })
+
+        it('puts the firm where a language\'s own sentence has its place, and is English where the place is lost', () => {
+          const german = 'Die Tafel nennt außerdem die Firma {firm}, die sie auf Stein gebracht und koloriert hat.'
+          expect(groundFacts(noted(firm), words => words === NOTE_STONE_BY_A_FIRM ? german : words))
+            .toEqual(['Die Tafel nennt außerdem die Firma Bowen & Co., die sie auf Stein gebracht und koloriert hat.'])
+          const lost = 'Die Tafel nennt außerdem eine Firma.'
+          expect(groundFacts(noted(firm), words => words === NOTE_STONE_BY_A_FIRM ? lost : words)).toEqual([told])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2578,7 +2602,8 @@ describe('historical plates', () => {
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
-          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off']
+          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
+          'stone-by-a-firm']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

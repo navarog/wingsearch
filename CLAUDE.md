@@ -3424,6 +3424,35 @@ with a role for the book's creator,
 beside the note for a maker's line that was not read for certain,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on the kind for a firm that the plate letters as having put it on stone,
+on the made-up plate of the two years,
+whose painter is made to have died in 1899:
+which passes with the firm's name in its credit,
+also with two readings that doubt no letter and with more words of the record of the book quoted,
+and is refused on the ground of makers who died more than 100 years ago and on a ground that rests on the year,
+with a firm for which the record gives a year of death,
+with a year in the words quoted for the firm,
+with a person in the firm's place,
+with a sentence that says who of the firm worked on the stone,
+with a name of somebody of the firm in a field of its own,
+with two readings that differ in a letter neither doubts,
+with one reading,
+with a bracket that holds two letters,
+with an imprint of another firm,
+with an imprint without a word for colouring,
+without a quote of the creator's field with the firm,
+without quoted words that say what the firm did,
+with words of another page,
+with nothing quoted,
+with the firm under `evidence.others` too,
+twice in a record,
+and on a file of Wikimedia Commons.
+It holds the test of a credit's ground to its one more case on made-up credits:
+a year of death of 1925 or earlier on the ground of a painter who died by 1955 is taken with the note for a firm and with the form for somebody else the plate prints,
+and is refused without both,
+with a note of another kind and on another ground;
+a record of the pack on the ground of makers who died more than 100 years ago that is moved to the other ground without the form is refused,
+and every credit of the pack that the case takes names the firm or the other in its record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17857,6 +17886,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside who drew it,
   somebody whose year of death no fetched page gives,
   because the `artist` ground asks for a year of everyone the plate prints as its artist.
+  Such a one is named in the record with what the plate says of them (`evidence.others`), or, where it is a firm whose imprint two readers read with letters in doubt, in a note (`stone-by-a-firm`).
   The import reads one record and cannot tell which ground would also carry it: that is for whoever writes the record.
   The credit says both years, under the plate and in the list.
   The import takes it only with the two years quoted, and `test/plates.test.mjs` runs it on a made-up plate with each fault.
@@ -20615,6 +20645,48 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a name,
   a role or a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_CUT_OFF` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `stone-by-a-firm`:
+  a firm that the plate letters as having put it on stone and coloured it;
+  beside the line of the one who drew it,
+  a leaf of a book letters the imprint of a firm,
+  and the record of the book names that firm;
+  the pack's form for somebody the plate prints beside the one who drew it (`evidence.others`) asks that the plate's lettering,
+  quoted as read on the plate,
+  names that one,
+  which an imprint that two readers read with letters in doubt cannot be,
+  and a firm has no year of death;
+  the note has the firm's name as the record of the book gives it (`firm`),
+  the imprint as each of two readers read it (`readings`),
+  each doubted letter in square brackets,
+  and the record's words for the firm and for what its imprint says it did,
+  each quoted with its field;
+  the credit's sentence says that the plate also letters the imprint of the firm,
+  which put it on stone and coloured it,
+  that no year of death was read for the firm,
+  which has none,
+  that who of the firm worked on this stone was read nowhere,
+  and that the plate therefore does not stand on the ground of makers who died more than 100 years ago.
+  It names nobody of the firm.
+  The import takes the note only on the ground of a painter who died by 1955 (`died-by-1955`),
+  and refuses it on a file of Wikimedia Commons,
+  with a name that is no firm's,
+  where the record gives a year of death for the firm or the words quoted for it hold a year,
+  where the credit names the firm,
+  where `evidence.others` names it too,
+  with two readings that differ beyond the letters they doubt,
+  with one reading,
+  with an imprint that does not hold the firm's name or its words for putting on stone and for colouring,
+  without the field `creator` of the record of the book quoted for the firm,
+  with words of another page,
+  and with a name of anybody of the firm,
+  a year or a sentence typed into it.
+  **The test of a credit's ground has one more case since this kind**:
+  a record on the ground of a painter who died by 1955 may give a year of death of 1925 or earlier for the one who drew its plate where it names,
+  under `evidence.others` or in this note,
+  somebody else whom the plate prints and for whom no year was read,
+  and in no other case.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_STONE_BY_A_FIRM` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
