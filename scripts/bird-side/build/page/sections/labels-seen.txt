@@ -323,6 +323,7 @@ A cherry stands for “fruits”, which is Wikipedia’s word; “berries” is 
 A cherry stands for “fruits”.
 A cherry stands for “fruits”. Both words are Wikipedia’s.
 A cherry stands for “fruits”. The four words are Wikipedia’s.
+A cherry stands for “fruits”. The three words are Wikipedia’s.
 A cherry stands for “fruits”. “Berries” and “fruits” are a book’s words (1840–44); “caterpillars” is Wikipedia’s.
 A cherry stands for “fruits”. “Seeds”, “fruits” and “berries” are Wikipedia’s words.
 A cherry stands for “fruit”.
@@ -625,6 +626,7 @@ A rat stands for “small mammals”, a beetle for “beetles” of any kind. Th
 A rat stands for “small mammals”, a beetle for “insects” and a snake for “reptiles”. “Frogs” and “insects” are an 1895 book’s words; “small mammals” and “reptiles” are Wikipedia’s.
 A rat stands for “small mammals”, a beetle for “insects”.
 A rat stands for “small mammals”, a beetle for “insects”. “Crabs” is an 1865 book’s word; the other three are Wikipedia’s.
+A rat stands for “small mammals”, a beetle for “insects”. “Insects” is an 1873 book’s word; the other two are Wikipedia’s.
 A rat stands for “small mammals”, a beetle for “large insects”: Wikipedia’s words.
 A rat stands for “small mammals”, a flying beetle for “beetles”.
 A rat stands for “small mammals”, a frog for “amphibians” and a beetle for “insects”. “Insects” is a 1903 book’s word; the other two are Wikipedia’s.
@@ -785,6 +787,7 @@ Adults that survive a year
 Adults thought alive in the wild, as reported in 2019
 Adults, by Wikipedia
 Adults’ average weight
+After 2003 the number went on growing.
 After a predator takes eggs or nestlings, a new clutch can come within
 After dark it may come down to
 After fledging, it takes about two weeks until the young are independent.
@@ -2633,6 +2636,7 @@ Independent only after
 India (its main part), China, Taiwan and Sri Lanka are filled from an 1880 book; China is marked “Breeds” because the book has the bird there in summer and nesting. Japan, Indonesia and the Russian Far East, named in the first line below, are not filled: the sentence of Wikipedia’s behind that line gives them only as the eastern ends of the breeding range. Alaska, where the bird is a vagrant, and Great Britain, with its one sighting, are named in the last line and not filled.
 India and Myanmar are filled from a book of 1895; the places marked “Wikipedia”, from sentences of the article. Russia in Asia is filled whole for “Western Siberia”, Belarus whole for its middle, Kazakhstan whole mainly for its north, and Iran whole for its west, north and east. The winter regions named below (the Middle East, East Africa, the upper Mediterranean, South and Southeast Asia) are not filled as wholes. Poland and Zambia, the two ends of the journey under Fun facts, are left plain.
 India and Nepal are filled from a book of 1880, the places marked “Wikipedia” from the article. In Nepal the book has the bird only as a summer visitor, on one writer’s view. Iran, Afghanistan and Pakistan are filled whole, though the article places the bird in their dry zone. West Asia, the Indian subcontinent and Southeast Asia, wide regions in the first line below, are not filled as regions: of their lands the map fills only the eight that the book or a sentence names. The Arabian peninsula and Indochina are not filled either: no sentence names a land of them.
+India and Sri Lanka are filled from a book of 1880. China, Hainan, Australia, New Zealand, Mauritius, California and Hawaii are filled for sentences of Wikipedia’s. Three of these areas reach further than the words they are filled for: the map fills China for Canton, Australia for eastern Australia, and California for southern California. The first line below names the Indian subcontinent and East and Southeast Asia: of these the map draws only India, Sri Lanka, China and Hainan.
 India is filled from a book of 1880, the places marked “Wikipedia” for one sentence of the article; Myanmar is filled for the form that sentence calls Burmese. China, Thailand and Vietnam are filled whole, though the sentence speaks only of parts of them; of Indonesia only Java is filled. Tropical Asia and the Indian subcontinent, named whole in the first line below, are not filled as regions; nor is Southeast Asia, where a line further down the page tells of a decline. Sri Lanka is not filled: the 1880 book took the birds it met there for escaped cage birds. Hawaii, Japan, Fiji, Singapore, Malaysia, Iran, Egypt, Italy, Portugal, Mexico and southern Spain are not filled either: people introduced the bird there.
 India is filled from a book of 1895, the other lands for sentences of Wikipedia’s; Kazakhstan and the three regions of Russia are filled whole, though those sentences say “much of” or “most of”. The lines below name much more land than the map fills, and in India the second line takes the bird only as far south as four states.
 India is filled from a book of 1895; Pakistan, Bangladesh and Nepal for a sentence of Wikipedia’s, which says the south-west of Pakistan. South-East Asia, where the bird is extinct by the second line below, is not drawn.
@@ -3314,6 +3318,7 @@ North America’s heaviest bird
 North America’s largest native heron
 North Dakota and South Dakota are filled from a book of 1903, as breeding land. The other fills rest on sentences of Wikipedia’s, and each land is filled whole: Canada, though the sentence speaks of its south central part; Mexico, though it speaks of the north; Minnesota and Montana, where the bird is found in summer. The United States’ southern tip, a winter home in the second line below, is not filled.
 North: the north of its breeding range.
+Northern Africa and Sicily are filled from a book of 1873; Germany, the United Kingdom, Sweden, Poland and the main parts of France, Spain and Denmark for two sentences of Wikipedia’s. In Africa the bird no longer breeds, as the first line below says. Portugal, Italy’s mainland, Latvia and Russia, named in the second line, are not drawn.
 Northern Africa is filled from a book of 1899, as a breeding land; Europe, Western Asia, Canada and the United States are filled for words of Wikipedia’s. Africa is the winter land of the Old World birds in the first line below: the map marks the rest of Africa “Winters” for those words and keeps the book’s “Breeds” in the north. Europe is filled whole, as a continent, England too, though the second line below says that England’s breeding birds are gone. Western Asia is filled whole, as a region: the sentence names no land inside it. South America is not filled: the first line below names only the coasts of its north. The book’s “from Canada in summer to Chile in winter” fills nothing: the book says it of the American bird, which it counts as another species. Western Turkestan, the book’s limit in Asia in the third line, is not filled.
 Northern Africa, Egypt and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Europe, Asia and Africa, each whole. Of Africa, a line below names North Africa and the north of the lands south of the Sahara.
 Northern Australia, estimated
@@ -3519,6 +3524,8 @@ Pairs in Europe, at least, by cautious estimates
 Pairs in Germany, 1978
 Pairs in Germany, 2017
 Pairs in Kazakhstan, estimated
+Pairs in Sweden, 1970s
+Pairs in Sweden, 2003
 Pairs in a breeding colony, sometimes even
 Pairs in most colonies
 Pairs in one South Carolina forest
@@ -4112,6 +4119,7 @@ The cock’s display
 The colony in 2001
 The colour in its name
 The colours
+The comeback
 The common tern’s look-alike
 The commonest oropendola
 The companion parrot
@@ -4150,6 +4158,7 @@ The diving duck
 The dodo’s nearest living kin, perhaps
 The dove called manumā
 The dove with emerald wings
+The dove’s length
 The drop a chick glides down
 The drop in numbers by 2026
 The drummer
@@ -4900,6 +4909,7 @@ The species’ average life
 The spiralling song flight
 The spoon of a grown female, in a 1903 book:
 The spots
+The spotted collar
 The spread wings are much wider than the bird is long.
 The spread wings measure more than twice the bird’s length.
 The spurs sit on a male’s legs.

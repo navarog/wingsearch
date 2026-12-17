@@ -1,0 +1,900 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "A black patch dotted with white spots wraps round the back and both sides of this dove’s neck, like half a collar.",
+   "key_sha256": "878ec79fa22579640af140b84a92da36baa8d9baa3c579cb5399bc1f5a2eb176",
+   "note": "The grounds say \"white-spotted black […]\" and \"a half collar\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The collar’s black feathers fork at the end, and each of the two tips has a white spot.",
+   "key_sha256": "ce3adb417432dfc4f2f5297f1035e24e1b642985d947a66ca9ba3ea6b719c3d2",
+   "note": "The grounds say \"black feathers that […]\". \"Fork at the end\" is a fair plain rendering of \"bifurcate\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "A young bird is duller than an adult, and it gets the spots on its neck only when it is mature. Male and female are similar.",
+   "key_sha256": "2fd8999780bf2b26a6f7b06221ac3f037cd3d561ec84c6fc2422db7e1caa6ac2",
+   "note": "The grounds say \"Sexes are similar […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "13005",
+   "verdict": "true",
+   "line": "How long: 28–32 cm",
+   "key_sha256": "13a549f7addfd98a0a0e9de79b8f3047c6c6d37145112c0f97759bb0314a4d6a",
+   "note": "\"The length ranges […]\" gives the same number, unit and span, and the name \"How long\" fits it.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "len-say",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon gives the length in inches, and the wing and the tail after it:",
+   "key_sha256": "b988c04753093142569e6ee08f1ddac5bebf7d2dfaf3ea21874b2447841187a7",
+   "note": "The ground is Legge, A History of the Birds of Ceylon, 1880, which gives \"Length 11·2 to 11·5 inches; wing 5·1 to 5·4; tail 5·25\". The kind of source, the year and the order of the figures are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Below it is rosy buff, a colour that shades into grey on the belly and the head. The feathers of its wings are dark brown and have grey edges.",
+   "key_sha256": "e47e1ffad7f5e28b1cfc18682c4982de041bf917fc4c2b8ceb8db07a698fd320",
+   "note": "The grounds say \"rosy buff below […]\" and \"wing feathers are […]\". The line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The white tips of the outer feathers of its tail come into view as it takes off.",
+   "key_sha256": "7a2903c23682d6c404520ef56ce76061c7587d36ec7e04111e560dc1e559ed56",
+   "note": "The ground says \"outer tail feathers […]\". The line matches this.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "In Asia, where it is native, it lives in many kinds of places, such as woodland, scrub, farmland and where people live. It is also found in light forest, gardens and towns.",
+   "key_sha256": "ccc9ab098a326155ddb67c1e6df8e7bcd4ebeda778559de84a933f6c92f21042",
+   "note": "The grounds say \"native range in Asia ... woodland, scrub, farmland […]\" and \"light forests and […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Within India the spotted dove tends towards the moister regions, while the laughing dove, a close relative, shows up more often where it is drier.",
+   "key_sha256": "5f99cc955c3faf8815d581c2c6ae6a945a493bac5e24800994cc313c244e4160",
+   "note": "The grounds say \"In India it […]\" and call it \"the closely related […]\". The hedge \"tends\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon says this “familiar little Dove” is sure to be found wherever trees stand round open places, or open places round trees.",
+   "key_sha256": "a407122b6f43bfafa55077c5efeba035f168b8bebede899f0bf285900271a7d1",
+   "note": "Legge 1880 says \"Wherever there are trees surrounding, or encircled by, open places, this familiar little Dove is sure to be found\". The source, the year and the quote are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "It finds its food on the ground: grass seeds and the seeds of other plants, grains, and fruit that has fallen.",
+   "key_sha256": "c8cf60efb14a0a7ac2ceca69fc219e94b11a2d52227dee5b070fb680f77054bf",
+   "note": "Matches 'forage on the […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Now and then it may take insects, and there are records of it eating winged termites.",
+   "key_sha256": "9ac5afe8e3d3a8d0162f1c96386d1d9401bd06b79dcb385daa5f2eb2128a93b5",
+   "note": "'Now and then it may take insects' keeps the hedges of 'may however take […]' is carried.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "c281d28e8038de03b005602fa35ac60fdb182dd1d2d5415601ba0518d2d70b59",
+   "note": "The sentence says 'two whitish eggs […]' in the nest cup.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Days to hatching: about 13 days",
+   "key_sha256": "f02f2dbb661f8770d0d65075574abb351495563b6f90cbc8f3c86aa58be529db",
+   "note": "'The eggs hatch […]' gives the figure and keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s12"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The nest is a flimsy cup made of twigs. Mostly it is built in low vegetation, but sometimes it sits right on the ground, or else on a building or other structure.",
+   "key_sha256": "dcca6cae0bb431d0826b105c818b5cc4f52fe8ccb5769c895d9da1c20257bd94",
+   "note": "Carried by 'nest mainly in […]' and 'sometimes placed on […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9",
+    "wp:Behaviour_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The writer of an 1880 book on the birds of Ceylon found nests in bushy, shady trees, about 10 or 15 feet from the ground, and on low date-palms, a favourite place.",
+   "key_sha256": "31411cf988f68c3fa0c98d0b9fb3f2af4129f9f9af020cf4e20ac20e9464aab1",
+   "note": "Legge, A History of the Birds of Ceylon, 1880: 'bushy umbrageous trees at about 10 or 15 feet from the ground ... also on low date-palms (a favourite situation)'. The line names the right kind of source and year.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Building the nest, sitting on the eggs, feeding the young: mother and father both do their part.",
+   "key_sha256": "f023996b2ff97264cedd6f1984c6fd516c7558da39d67128d17d0c74593648b2",
+   "note": "'Both parents take […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s11"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "After a fortnight the chicks fledge, and there may be more than one brood.",
+   "key_sha256": "2835d4ef19eb489505c3b44586000943ace66e489f884602135e8bf63d342a0a",
+   "note": "'the chicks fledge […]' and 'More than one […]', with the hedge 'may' kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s12",
+    "wp:Behaviour_and_ecology/p1/s13"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the ground, where it finds its food, it goes about in a pair or a small group. It flies fast with regular beats, and now and then flicks its wings sharply.",
+   "key_sha256": "79b6d2673eff20cabe34d1cd045d457a5480ad6f522701337e33ca39ec672d15",
+   "note": "'move around in […]' and 'quick with regular […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Males court by cooing, bowing and displaying in the air. For a display flight a bird rises steeply with loud wing-claps, then comes gliding slowly down with its tail spread out.",
+   "key_sha256": "58c3b91b6c94aa389b8c22e89fbba7e619f864e332cbce312e37c3dc4df84de0",
+   "note": "'Males coo, bow […]' and 'taking off at […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon tells of it in the breeding season rising in the air and then circling down to its perch on outspread wings.",
+   "key_sha256": "f201fa147685610ee9bca4253cf33985b4b68ff2c1c6d68d36e69cc79b151442",
+   "note": "Legge 1880, p. 707: \"during the breeding-season ... rising in the air and then circling down with outspread wings to its perch\". The line only leaves out the book's guess about why the birds do it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "In India the number of “kroos” at the end varies. The birds farther east leave them out.",
+   "key_sha256": "44665e3bea89a7776f3394a8519b6f50930fff8d58c9b712d59991ebfd42928c",
+   "note": "\"the number of […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon calls its coo a plaintive note.",
+   "key_sha256": "0c664f291a9c564ef6823c84a03abd9ffbd96827d0635c0b401671f1c14d7eef",
+   "note": "Legge 1880, p. 707: \"Its coo is a plaintive note\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Sri Lanka, the book’s Ceylon, is filled whole, though the book has the bird in the low country and, in the Kandyan province, up to 3000 feet or more. India is filled whole; the Himalayas, up which the book follows the bird, are not drawn. China is filled whole for a sentence that names Canton, and Australia whole for one that names its east and the towns of its south.",
+   "key_sha256": "a87cd2f512c5b0126abf44aa6758bddb6d68d1506a6e101a5cbc9337cc90fbc3",
+   "note": "The legend and map fill Sri Lanka, India, China and Australia under Lives, and list \"from the extreme south to the Himalayas\" as not drawn. The book's low country, Kandyan province and 3000 feet, Wikipedia's \"China (Canton)\" and its eastern and southern Australia are given as the line says; whole fills follow T4, T5 and T11.",
+   "rests_on": [
+    "size6",
+    "size7",
+    "wp:Subspecies/p1/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Its native home is the Indian subcontinent, with East and Southeast Asia. There it is a common bird that stays all year and breeds.",
+   "key_sha256": "163808f18d824b7eeb00b8357b13ea9145e4ad6ebe5f66482dfcf41469774b1c",
+   "note": "\"a common resident […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Outside that range it has taken hold in many areas, among them Australia, New Zealand, Hawaii, Mauritius and southern California.",
+   "key_sha256": "33f41d23bb2f505761bf9cb32d48215dd3e3f80556f71c5b89f4dcac2e9c16a2",
+   "note": "\"established in many […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The doves of Australia go back to the 1860s, when the bird was introduced into Melbourne. They have spread out since.",
+   "key_sha256": "cf28baf48f0b7fa8b6fade27a1f2c065c30924f20fbac57fc0fda51919c31306",
+   "note": "\"introduced into Melbourne […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Today it is common wildlife of streets, parks and gardens in many places throughout the east of Australia, and round the cities and bigger towns of the south.",
+   "key_sha256": "627122ead7397ce4908ce0f67e10de63d8a165dac42e1730271b4e2bf5ad3a45",
+   "note": "\"common urban wildlife […]\". The line leaves out some habitats, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book calls it an exceedingly numerous bird in Ceylon, and generally distributed in India from the far south to the Himalayas, which it climbs to 7000 feet.",
+   "key_sha256": "7431ea3245af84b87c7ff31fa6626ff219da91a44e0c9b4cc912abe7e0993a51",
+   "note": "Legge 1880, p. 706: \"exceedingly numerous bird in Ceylon\" and \"generally distributed throughout India from the extreme south to the Himalayas, which it ascends to an altitude of 7000 feet\".",
+   "rests_on": [
+    "size6",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Around the world, in many places, this dove has been pushing its range outwards.",
+   "key_sha256": "99b6c7119af10006573eee000dff6a045c2bfc5a386d1fdd8c5eb885f0c52642",
+   "note": "\"The species has […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Its numbers may sometimes climb and then drop quickly, all within about five years.",
+   "key_sha256": "e92b0d24d39291e49044157036c4fc9b2ffd055f18d0b345c89647358a513fbe",
+   "note": "The line keeps both hedges: 'may sometimes rise […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "In Australia there is not enough evidence that it competes with the native doves.",
+   "key_sha256": "571c8e536d9f89ca064f6eb11627c9f60d9e1c947b83c2568389974b2a2c831b",
+   "note": "'In Australia … there is insufficient […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "When disturbed, these doves burst up into the air. On airfields that makes them a hazard: they often collide with aircraft, and sometimes that causes damage.",
+   "key_sha256": "5deade6634d676c11925f5d5231cf2cf77f3c93a9bce2472a732a4b472c27df2",
+   "note": "The line follows the sentence and keeps its hedges: 'flushing into the […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon gives their mealtimes: they feed in the morning until about 9, and then again in the afternoon, starting at about 3 o’clock.",
+   "key_sha256": "fd7cf741af888b018bbd2673f96b54757f8c964f5b98a385d4851bff7f5748de",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, p. 707: 'feed in the mornings until about 9 a.m., and then again in the afternoon, commencing about 3 o'clock'. The kind of source, the year and both 'about's are right.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Spotted doves in Hawaii breed the whole year through, and so do the three other dove species brought to the islands.",
+   "key_sha256": "3e7672abef960a2c0806dd025a1baa13a3f738b5b26dea2e4f9970518b060f1a",
+   "note": "'In Hawaii, they […]' carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Another English name for it is the eastern spotted dove.",
+   "key_sha256": "13527afab4e75b7a1831302e7c8670e20cb766ccb302da9dcedea61a8039167e",
+   "note": "'The spotted dove […]' gives the other name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The spotted doves of India and of Sri Lanka differ significantly from the rest in plumage and in voice. So some ornithologists count the Indian form as a separate species and call it the western spotted dove.",
+   "key_sha256": "0e22ecaed28f0be912fbe3819b33e26da6120a858aa561d620c2efbeb7499739",
+   "note": "'suratensis and ceylonensis differ significantly […]', and 'some ornithologists … treat suratensis as a […]'. The grounds call suratensis 'the population in India'.",
+   "rests_on": [
+    "wp:Subspecies/p1/s4",
+    "wp:Subspecies/p1/s10",
+    "wp:Subspecies/p1/s11"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon heads its account “The Spotted Dove”, with the scientific name Turtur suratensis. It tells of the bird in Ceylon and in India.",
+   "key_sha256": "98c779d74b9739a97c74243c49b76a8ab913ba9af3c7b649b8bccfdcddfe777f",
+   "note": "The heading reads 'TURTUR SURATENSIS*. (THE SPOTTED DOVE.)', 1880, p. 705. The Distribution passages on p. 706 speak of Ceylon and of India.",
+   "rests_on": [
+    "H:s",
+    "size6",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Giovanni Antonio Scopoli, a naturalist from Austria, described the bird formally in 1786 and named it Columba chinensis.",
+   "key_sha256": "fe149fc377d4ed4296574036bf8a7e2b8c2ec8e27c326e2c153bfe622f520515",
+   "note": "'formally described in […]' carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia gives it only in a box of measurements, which this page does not cite. Read for it: Wikipedia, “Spotted dove”, the revision of 5 December 2026: a box of measurements under the heading “Description” has rows for the weight of males and of females of the Chinese population; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Legge, 1880, vol. 2, pp. 705–707: none. Wikidata, item Q116686, as it stood on 6 December 2026: no mass.",
+   "key_sha256": "3781da9b9cf26c96d61d63e58226f4a06bab801cd25d9b84d60b847c1876550f",
+   "note": "No sentence of the article gives a weight. Weights stand only in the Description box of measurements, and Wikidata has no P2067. The read-note names only the Chinese population's weight rows, though the box also has them for hainana and tigrina; it does not say 'only', so this is incomplete, not false."
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spotted dove”, the revision of 5 December 2026: no sentence gives one, and neither does a list, a table, a caption or the box; the box of measurements has the length of one wing only. Legge, 1880, vol. 2, pp. 705–707: the wing only (“wing 5·1 to 5·4”). Wikidata, item Q116686, as it stood on 6 December 2026: no wingspan.",
+   "key_sha256": "66f1501975d0a46553b2dc46cab18e2ac7d3d9510f8e56557441d1911d361d73",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The box has only 'Wing' rows, the book has 'wing 5·1 to 5·4', and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "13005",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”. The three words are Wikipedia’s.",
+   "key_sha256": "974ec56abe7e03b9033b75cced2bd8457faa245717393bcede814eb2ece83292",
+   "note": "'seeds', 'grains' and 'fruits' all stand in 'grass seeds, grains […]'. The cherry picture is judged a stand-in, which 'stands for' says.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The book names “the Kandyan province”, and the map does not draw it: a province of Ceylon; no area of the map’s set has that name, and it lies inside Sri Lanka, which is filled.",
+   "key_sha256": "6deb0e90046cccc9f977b6a79b8d78e68c6d0426097ae7c270000ebaec46dc77",
+   "note": "The book speaks of Ceylon and calls the bird 'an inhabitant of the Kandyan province', so the province lies in Ceylon. Leaving a part the map can't draw unfilled matches T10, and Sri Lanka is filled (map-1).",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The book names “from the extreme south to the Himalayas”, and the map does not draw it: two limits (“from … to …”) that say how far the bird goes in India, and the northern one is a range of mountains.",
+   "key_sha256": "a8651ba44987b797c7273dcd88bb39c217df20562adffcd1d65a5d6a6bc7ea9b",
+   "note": "'from the extreme south to the Himalayas' gives limits within India, and the Himalayas are a range of mountains. Limits are not drawn, and India itself is filled for 'throughout India'.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "13005",
+   "verdict": "doubt",
+   "line": "India and Sri Lanka are filled from a book of 1880. China, Hainan, Australia, New Zealand, Mauritius, California and Hawaii are filled for sentences of Wikipedia’s; China, Australia and California are filled whole, though their sentences name Canton, eastern Australia and southern California. The first line below names the Indian subcontinent and East and Southeast Asia: of these the map draws only India, Sri Lanka, China and Hainan.",
+   "key_sha256": "8db42327fd71aee3948c296bfdd7ac4ad7645dcd9f700281bfba05eb9dac1a64",
+   "note": "Most of the line matches the map's list and its sentences. But T18 gives the other parts of the United States in the map's set only as Alaska and United States (main part), with no area 'California'. So whether 'California' is an area filled whole for 'southern California' is unclear from what the item is told.",
+   "rests_on": [
+    "size6",
+    "size7",
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s8",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “exceedingly numerous bird in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc8e9083bba9c9e14e279930de3f39759d86336576f2ff53aca1703abd77526b",
+   "note": "'exceedingly numerous bird in Ceylon': Ceylon is the older name of Sri Lanka, and the book says the bird is found there, which fits 'Lives'.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "872c5db037cdc9fc71113ee1dc31f3792ea63ea840d7cd3ceba761a1c5587c90",
+   "note": "'generally distributed throughout India' names India as a place of the bird. That the book may mean only part of the area (e.g. not the islands) is no fault under the rule. T9 does not bar the fill, since the article names India for the bird.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the map the area “China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China (Canton)”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "adaea6ce56874784d4d862a775c33db1742c10d86305206355fd05fb7fdae6f0",
+   "note": "'The nominate form […])' gives China as a home of the bird. Filling the area China whole matches T4/T5, and Hainan is apart (T13). The sentence names China itself with Canton as its part, so the clause given is a loose but harmless label.",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the map the area “Hainan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hainan Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "52d870a911cb1bf6440ee3e2730cfaeaa9c05a1551f09816bd04882ce080e5fa",
+   "note": "'The population from […]' says, without a hedge, that a population of the bird lives on Hainan.",
+   "rests_on": [
+    "wp:Subspecies/p1/s8"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "54a79d988b0c8afb3ace2595ea3430fc1bd4c19321ead87be0f37ff32c722090",
+   "note": "'a common urban […] ... throughout eastern Australia' says the bird lives there. Filling the land whole for a named part is allowed by T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "doubt",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0c399dd5c03497dcd410bb3af82ab0d3644498ec9ae0abb9b50f1a7a51839815",
+   "note": "The sentence reads “These areas include … Mauritius, Australia and […]”, but the grounds never say what “these areas” are. So it is unclear whether the sentence says the bird lives in New Zealand, as a fill under “Lives” needs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "doubt",
+   "line": "On the map the area “Mauritius” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mauritius”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "94260778e1e4ddad5b2903c2d5e9579816f9e4f322eaa951fba8a83d0e8049cf",
+   "note": "Mauritius is named only among “These areas”, and the grounds do not say what those areas are. So it is unclear whether the sentence makes Mauritius a place where the bird lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "doubt",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "832559523b5840970ea65244e3074fa5af9eb017c7c4352e67cc962d8bff540a",
+   "note": "Filling California whole for the part “southern California” is allowed by T4 and T10. But the sentence names it only among “These areas”, whose meaning the grounds do not give, so it is unclear that the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the map the area “Hawaii” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Hawaii”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3e7cd1612e259309bd9aebdf72be1c490dae0e57ba12e1553dee548621a48868",
+   "note": "“In Hawaii, they […]” says the bird nests in Hawaii, which carries the fill under “Breeds”. Filling Hawaii as one part of the United States, as T11 describes, fits T5.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The spotted collar",
+   "key_sha256": "3dc10df977ca6f71678ab97277e662deb639e282d3557d3268b6459a0d242054",
+   "note": "The grounds give “a white-spotted […]” and “a half collar”. The title “The spotted collar” claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "The dove’s length",
+   "key_sha256": "61c8b0ebddb63b93d74e6fa078bf2379a519084fa6d02bd9a6df87a32ba4784a",
+   "note": "The row stands beside “The length ranges […]”, so the name “The dove’s length” is what the figure is.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6cda106b32d3a5c50523784534170cd4ffe1d42f1d886b0508ce599540c1e5ae",
+   "note": "Everything under the title is length, wing and tail sizes, and colour and plumage, which is size and look.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "size1",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "d1b55662bb29708dbdf33d21fce0611a511a04d33074ed70dc1b2b77eaba67a7",
+   "note": "The quotation is cited to W. Vincent Legge, A History of the Birds of Ceylon, vol. 2, 1880, p. 707, so it is an 1880 book.",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints “nest: platform”, which matches the label and the word under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "a9dbc2a2cb2bd12d400fa0ea7b9f6d9931b833084f9fac83185832146f319dea",
+   "note": "The block quotes the article’s sentence “The vocalizations of […]” word for word.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "13005",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "70f26db398267af5ca0e3dce615e0dfd343d73becfe934a4935060027cfee83f",
+   "note": "The title covers what stands under it: behaviour (foraging 'in pairs or […]', flight 'quick with regular beats', courtship and display flight, the 1880 Legge passage on breeding-season flights) and voice (the 'Krookruk-krukroo... kroo […]' coo and its variation, and Legge's 'plaintive note'). It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "nest2",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "25002",
+   "verdict": "true",
+   "line": "India and Sri Lanka are filled from a book of 1880. China, Hainan, Australia, New Zealand, Mauritius, California and Hawaii are filled for sentences of Wikipedia’s. Three of these areas reach further than the words they are filled for: the map fills China for Canton, Australia for eastern Australia, and California for southern California. The first line below names the Indian subcontinent and East and Southeast Asia: of these the map draws only India, Sri Lanka, China and Hainan.",
+   "key_sha256": "86fae2df188d07ecae5738774bdfdcb90db87a42ba630ee986b591dcec5006b6",
+   "note": "Legge's 1880 book gives Ceylon and \"throughout India\", and the Wikipedia sentences give \"China (Canton)\", Hainan, \"eastern Australia\", New Zealand, Mauritius, \"southern California\" and Hawaii. The map list draws only India, Sri Lanka, China and Hainan of the native range, and the three wider fills are as stated. Under T4 a named land is filled whole, so the Chagos and Tokelau parts held by Mauritius and New Zealand go beyond nothing the sentence names.",
+   "rests_on": [
+    "size6",
+    "size7",
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s8",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "25002",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. A second sentence of the article is given with the first, one that stands before it in the same paragraph: it says what the first speaks of.",
+   "key_sha256": "0ffa464eaa4ef89623e3f6f4d298942f3a6650e88669c03c4465e7b08e3de829",
+   "note": "\"The species has […]. These areas include ... New Zealand\" names New Zealand as a place where the bird lives, with no hedge. Under T4 and T12 the named land is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "25002",
+   "verdict": "true",
+   "line": "On the map the area “Mauritius” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mauritius”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. A second sentence of the article is given with the first, one that stands before it in the same paragraph: it says what the first speaks of.",
+   "key_sha256": "d0f3884ffc1d373390a7d4b3b4ad179e32b3ddc51b3553192cab2aa921916184",
+   "note": "\"These areas include […] ...\" follows \"has become established […]\", so Mauritius is a place where the bird lives, with no hedge. Under T4 the named land is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia chinensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "25002",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does. A second sentence of the article is given with the first, one that stands before it in the same paragraph: it says what the first speaks of.",
+   "key_sha256": "c0a67c7523c82f3b4434554d5760bf46cdd40a48b4a6c5314b7f975eaaf2e90b",
+   "note": "\"southern California\" is named among the areas where the species \"has […]\". Under T4 and T11 a named part fills the land whole, which is what the line says the page does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  }
+ ]
+}
