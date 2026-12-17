@@ -44,6 +44,21 @@ export const FLICK_WAY = 24
  */
 export const RESTED = 500
 
+/**
+ * From this scale of the page on, the page is zoomed in: a visitor has made it larger with two
+ * fingers, and the window shows a part of it. One finger then moves that part, sideways as well,
+ * which is the browser's own, so no drag begins on a zoomed page. A hundredth above 1, because a
+ * pinch seldom ends at 1 to the last digit, and a page that much larger has nothing out of sight.
+ */
+export const ZOOMED_FROM = 1.01
+
+/**
+ * How long after a drag's finger was let go the browser's own press for that touch may still
+ * come, in milliseconds: the mouse events and the click a browser makes of a touch that it takes
+ * for a tap. They are not the visitor's press of what lay under the finger (`sameTouch`).
+ */
+export const PRESS_WITHIN = 700
+
 /** The longest the slide after the finger is let go takes, in milliseconds, and the shortest. */
 export const SLIDE = 280
 export const SLIDE_LEAST = 120
@@ -70,6 +85,11 @@ export function notAFinger(touch: Beginning): 'kind' | 'second' | 'side' | null 
   if (touch.x < EDGE_STRIP || touch.x > touch.width - EDGE_STRIP)
     return 'side'
   return null
+}
+
+/** Whether a page whose visual viewport says `scale` is zoomed in. A browser without one has none: its page is not. */
+export function zoomedIn(scale: number | undefined): boolean {
+  return (scale ?? 1) >= ZOOMED_FROM
 }
 
 /**
@@ -128,6 +148,25 @@ export function taken(across: number, along: number, way: -1 | 1, rested: number
   if (rested > RESTED || Math.abs(across) < ACROSS * Math.abs(along) || Math.sign(across) !== way)
     return 'theirs'
   return 'ours'
+}
+
+/**
+ * Whether an event that follows a drag's end is the browser's own press for the touch that was the
+ * drag. A browser takes a touch that went no further than its own tap region for a tap, and then
+ * sends the mouse events and the click of one after the finger is let go. That region can be wider
+ * than `SLOP` (the tests' browser clicks after 14px of way), so a touch can be a drag of ours and
+ * a tap of the browser's at once. `press` is the event: its kind, its count of presses (`detail`,
+ * 0 for a click that a key or a script made) and the pointer it names, where it names one; `drag`
+ * is the pointer that was the drag's, and `since` how long ago its finger was let go, in
+ * milliseconds. A new touch or a mouse's press begins with a `pointerdown` of its own, after
+ * which nothing is the drag's any more: the caller forgets the drag there.
+ */
+export function sameTouch(press: { type: string, detail: number, pointer?: number }, drag: number, since: number): boolean {
+  if (since > PRESS_WITHIN)
+    return false
+  if (press.type === 'click' && press.detail < 1)
+    return false
+  return press.pointer === undefined || press.pointer === drag
 }
 
 /**

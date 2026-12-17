@@ -9,6 +9,14 @@
     touch-action: pan-y pinch-zoom;
 }
 
+// A page that is zoomed in is the browser's to move under a finger, sideways as well: a browser
+// does not move it sideways under an element that says `pan-y`. So while the page is zoomed this
+// element says nothing of touches, and no drag begins (PageSwipe sets the class from the visual
+// viewport's scale).
+:host(.zoomed-in) {
+    touch-action: auto;
+}
+
 footer {
     display: flex;
     flex-wrap: wrap;

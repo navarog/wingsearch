@@ -1,6 +1,6 @@
 import {
-  ACROSS, BIRDLE_LIES, CARRIED_FROM, EDGE_STRIP, FLICK, FLICK_WAY, RESTED, SLIDE, SLIDE_LEAST, SLOP,
-  ending, keepsOff, notAFinger, slideTime, somethingOver, taken, wayOn,
+  ACROSS, BIRDLE_LIES, CARRIED_FROM, EDGE_STRIP, FLICK, FLICK_WAY, PRESS_WITHIN, RESTED, SLIDE, SLIDE_LEAST, SLOP, ZOOMED_FROM,
+  ending, keepsOff, notAFinger, sameTouch, slideTime, somethingOver, taken, wayOn, zoomedIn,
 } from './swipe-rules'
 
 // The rules of the drag between the list and Birdle, each by itself: which way, who may begin one
@@ -220,6 +220,51 @@ describe('the rules of the drag between the list and Birdle', () => {
       expect(taken(-40, 0, -1, 500)).toBe('ours')
       expect(taken(-40, 0, -1, 501)).toBe('theirs')
       expect(taken(-4, 0, -1, 2000)).withContext('still resting').toBe('open')
+    })
+  })
+
+  describe('a page that is zoomed in', () => {
+    it('is one whose scale is a hundredth above 1 or more: the browser moves the part of it that the window shows', () => {
+      expect(ZOOMED_FROM).toBe(1.01)
+      expect(zoomedIn(2)).toBe(true)
+      expect(zoomedIn(1.01)).toBe(true)
+      expect(zoomedIn(5)).toBe(true)
+    })
+
+    it('is not a page at its own size, or one that a pinch left a hair larger', () => {
+      expect(zoomedIn(1)).toBe(false)
+      expect(zoomedIn(1.009)).toBe(false)
+      expect(zoomedIn(0.5)).withContext('a page that is shown smaller has nothing out of sight').toBe(false)
+    })
+
+    it('is not the page of a browser that says no scale', () => {
+      expect(zoomedIn(undefined)).toBe(false)
+    })
+  })
+
+  describe('the browser\'s own press for a touch that was a drag', () => {
+    it('is the mouse events and the click that come once the finger is let go, each of which names no pointer or the drag\'s', () => {
+      expect(sameTouch({ type: 'mousedown', detail: 1 }, 7, 0)).toBe(true)
+      expect(sameTouch({ type: 'mouseup', detail: 1 }, 7, 2)).toBe(true)
+      expect(sameTouch({ type: 'click', detail: 1, pointer: 7 }, 7, 3)).toBe(true)
+      expect(sameTouch({ type: 'click', detail: 1 }, 7, 3)).withContext('a click of a browser that names no pointer on it').toBe(true)
+    })
+
+    it('may come as late as seven tenths of a second after the finger was let go, and no later', () => {
+      expect(PRESS_WITHIN).toBe(700)
+      expect(sameTouch({ type: 'click', detail: 1, pointer: 7 }, 7, 700)).toBe(true)
+      expect(sameTouch({ type: 'click', detail: 1, pointer: 7 }, 7, 701)).toBe(false)
+      expect(sameTouch({ type: 'mousedown', detail: 1 }, 7, 701)).toBe(false)
+    })
+
+    it('is not a click that a key or a script made, which counts no press', () => {
+      expect(sameTouch({ type: 'click', detail: 0, pointer: -1 }, 7, 3)).toBe(false)
+      expect(sameTouch({ type: 'click', detail: 0 }, 7, 3)).toBe(false)
+    })
+
+    it('is not a press that names another pointer', () => {
+      expect(sameTouch({ type: 'click', detail: 1, pointer: 8 }, 7, 3)).toBe(false)
+      expect(sameTouch({ type: 'click', detail: 1, pointer: -1 }, 7, 3)).toBe(false)
     })
   })
 

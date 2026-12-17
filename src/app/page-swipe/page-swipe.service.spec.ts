@@ -4,8 +4,8 @@ import { NavigationEnd, NavigationStart, Router } from '@angular/router'
 import { Subject } from 'rxjs'
 import { CountService } from '../count.service'
 import { ListPlaceService } from '../list-place'
-import { PageSwipe, STANDS_WITHIN, SwipeStage } from './page-swipe.service'
-import { EDGE_STRIP, SwipePage } from './swipe-rules'
+import { PageSwipe, STANDS_WITHIN, SwipeStage, ZOOMED_IN } from './page-swipe.service'
+import { EDGE_STRIP, PRESS_WITHIN, SwipePage } from './swipe-rules'
 
 // The drag between the list and Birdle, with the shell, the router and the count stood in for: a
 // page of the spec's own in the document, touches that are events of the spec's own with the times
@@ -96,7 +96,7 @@ describe('PageSwipe', () => {
   })
 
   afterEach(() => {
-    // The service goes on listening to the window: its page is none from here on.
+    // The service stops listening when the spec's app is taken down, after this: its page is none from here on.
     shown = null
     layer()?.remove()
     holder.remove()
@@ -219,6 +219,35 @@ describe('PageSwipe', () => {
 
       drags(-100, { on: root.querySelector('.rail button') })
       nothing('a chip of a rail that scrolls sideways')
+    })
+
+    it('on a page that is zoomed in, which the page then says for its stylesheet; at its own size again a drag begins', () => {
+      const scale = spyOnProperty(window.visualViewport, 'scale', 'get').and.returnValue(2)
+      window.visualViewport.dispatchEvent(new Event('resize'))
+      expect(root.classList.contains(ZOOMED_IN)).withContext('told of the zoom, the page says so').toBe(true)
+      expect(ZOOMED_IN).toBe('zoomed-in')
+
+      drags(-100)
+      nothing('a page at twice its size')
+      letGo(width / 2 - 100)
+      expect(slides).toEqual([])
+      expect(navigate).not.toHaveBeenCalled()
+
+      scale.and.returnValue(1)
+      window.visualViewport.dispatchEvent(new Event('resize'))
+      expect(root.classList.contains(ZOOMED_IN)).withContext('at its own size again').toBe(false)
+      expect(root.hasAttribute('class')).withContext('and no empty class is left on the page').toBe(false)
+      drags(-100)
+      expect(layer()).not.toBeNull()
+    })
+
+    it('on a page whose zoom nobody told of: the touch asks the scale itself, and the page says so from then on', () => {
+      spyOnProperty(window.visualViewport, 'scale', 'get').and.returnValue(1.5)
+
+      drags(-100)
+
+      nothing('a zoomed page, with no word of its zoom before the touch')
+      expect(root.classList.contains(ZOOMED_IN)).toBe(true)
     })
 
     it('while something lies over the page: a sheet that is shown, a pane of a dialog', () => {
@@ -354,6 +383,116 @@ describe('PageSwipe', () => {
       expect(swipe.under).toBe(false)
     })
 
+    describe('is no press of what lay under the finger', () => {
+      /** What of a press reached the page: the kinds of event that a listener in the page heard. */
+      let heard: string[]
+      const hears = (event: Event) => heard.push(event.type)
+      /** The mouse events and the click that a browser makes of a touch it takes for a tap, as events of the spec's own on the page. */
+      const press = (how: { pointer?: number, detail?: number } = {}) => {
+        const { pointer = 1, detail = 1 } = how
+        const events = [
+          new MouseEvent('mousedown', { bubbles: true, cancelable: true, detail }),
+          new MouseEvent('mouseup', { bubbles: true, cancelable: true, detail }),
+          new PointerEvent('click', { bubbles: true, cancelable: true, detail, pointerId: pointer, pointerType: 'touch' }),
+        ]
+        events.forEach(event => root.querySelector('p').dispatchEvent(event))
+        return events.map(event => event.defaultPrevented)
+      }
+
+      beforeEach(() => {
+        heard = []
+        for (const type of ['mousedown', 'mouseup', 'click'])
+          root.addEventListener(type, hears)
+      })
+
+      it('the mouse events and the click that a browser makes of a touch that was a drag are cancelled and reach nothing in the page',
+        async () => {
+        // 12px: past what the drag takes for its own, and inside what a browser can still take for a tap.
+        drags(-12)
+        expect(moved(root)).withContext('the touch is a drag').toBe(-12)
+        letGo(width / 2 - 12)
+
+        expect(press()).withContext('each is cancelled: nothing takes the keyboard, nothing is pressed').toEqual([true, true, true])
+        expect(heard).toEqual([])
+        await slidesEnd()
+        expect(navigate).not.toHaveBeenCalled()
+
+        expect(press()).withContext('the next press is the visitor\'s own').toEqual([false, false, false])
+        expect(heard).toEqual(['mousedown', 'mouseup', 'click'])
+      })
+
+      it('so are those of a drag that was carried across', async () => {
+        drags(-Math.ceil(width / 2))
+        letGo(width / 2 - Math.ceil(width / 2))
+
+        expect(press()).toEqual([true, true, true])
+        expect(heard).toEqual([])
+      })
+
+      it('a tap is a press as ever: a finger that went nowhere', () => {
+        pointer('pointerdown', width / 2, 300)
+        pointer('pointerup', width / 2, 300)
+
+        expect(press()).toEqual([false, false, false])
+        expect(heard).toEqual(['mousedown', 'mouseup', 'click'])
+      })
+
+      it('so is the press of a finger that went the other way, or more along than across: no drag was begun', () => {
+        drags(12)
+        letGo(width / 2 + 12)
+        expect(press()).toEqual([false, false, false])
+
+        pointer('pointerdown', width / 2, 300)
+        pointer('pointermove', width / 2 - 6, 312)
+        pointer('pointerup', width / 2 - 6, 312)
+        expect(press()).toEqual([false, false, false])
+        expect(heard).toEqual(['mousedown', 'mouseup', 'click', 'mousedown', 'mouseup', 'click'])
+      })
+
+      it('a click that a key or a script makes straight after a drag is that key\'s, and so is a press that names another pointer', () => {
+        drags(-12)
+        letGo(width / 2 - 12)
+
+        const byKey = new PointerEvent('click', { bubbles: true, cancelable: true, detail: 0, pointerId: -1 })
+        root.querySelector('p').dispatchEvent(byKey)
+        const byAnother = new PointerEvent('click', { bubbles: true, cancelable: true, detail: 1, pointerId: 2, pointerType: 'touch' })
+        root.querySelector('p').dispatchEvent(byAnother)
+
+        expect([byKey.defaultPrevented, byAnother.defaultPrevented]).toEqual([false, false])
+        expect(heard).toEqual(['click', 'click'])
+        expect(press()).withContext('and the touch\'s own press is still none after them').toEqual([true, true, true])
+      })
+
+      it('a press that begins with a touch or a mouse button of its own is that one\'s, however soon it comes', () => {
+        drags(-12)
+        letGo(width / 2 - 12)
+        pointer('pointerdown', width / 2, 300, { kind: 'mouse', id: 5 })
+
+        expect(press({ pointer: 5 })).toEqual([false, false, false])
+        expect(heard).toEqual(['mousedown', 'mouseup', 'click'])
+      })
+
+      it('a press that comes later than seven tenths of a second after the finger was let go is no press of that touch', () => {
+        const clock = performance.now.bind(performance)
+        let later = 0
+        spyOn(performance, 'now').and.callFake(() => clock() + later)
+        drags(-12)
+        letGo(width / 2 - 12)
+
+        later = PRESS_WITHIN + 1
+
+        expect(press()).toEqual([false, false, false])
+        expect(heard).toEqual(['mousedown', 'mouseup', 'click'])
+      })
+
+      it('a touch that the browser took away is followed by no press of its own: the next one is the visitor\'s', () => {
+        drags(-12)
+        pointer('pointercancel', width / 2 - 12, 300)
+
+        expect(press()).toEqual([false, false, false])
+      })
+    })
+
     it('short and fast, a flick: it is carried across', async () => {
       drags(-60)
       letGo(width / 2 - 60, 10)
@@ -406,6 +545,28 @@ describe('PageSwipe', () => {
       letGo(width / 2 + way * Math.ceil(width / 2))
       await slidesEnd()
     }
+
+    it('lies under the layer until the layer is taken away, whatever of it has a z-index: the page is a stacking context of its own, '
+      + 'while it follows the finger and once its transform is gone', async () => {
+      drags(-40)
+      expect(getComputedStyle(root).isolation).withContext('while the page follows the finger').toBe('isolate')
+
+      letGo(width / 2 - 40)
+      await slidesEnd()
+      expect(getComputedStyle(root).isolation).withContext('sprung back: nothing is left').toBe('auto')
+
+      await carried('list')
+      expect(layer()).not.toBeNull()
+      expect(root.style.transform).withContext('carried across: the page stands where it stood, under the layer').toBe('')
+      expect(getComputedStyle(root).isolation).withContext('and is still a stacking context of its own').toBe('isolate')
+      expect(Number(getComputedStyle(layer()).zIndex)).withContext('the layer, over a context that has no z-index of its own')
+        .toBeGreaterThan(0)
+
+      routerEvents.next(new NavigationEnd(1, '/birdle', '/birdle'))
+      TestBed.inject(ApplicationRef).tick()
+      expect(layer()).toBeNull()
+      expect(getComputedStyle(root).isolation).withContext('the layer is gone').toBe('auto')
+    })
 
     it('Birdle: the layer is taken away in the pass that draws the puzzle in the page, after the router has arrived', async () => {
       await carried('list')
@@ -522,6 +683,38 @@ describe('PageSwipe', () => {
       // The finger that is still down moves nothing any more.
       pointer('pointermove', width / 2 - 200, 300)
       expect(root.style.transform).toBe('')
+    })
+  })
+
+  describe('when the app is taken down', () => {
+    it('hears nothing more: a drag that was under way is over, with no layer and no style left, and a later touch begins none', () => {
+      drags(-40)
+      expect(layer()).not.toBeNull()
+
+      swipe.ngOnDestroy()
+
+      expect(layer()).toBeNull()
+      expect(root.hasAttribute('style')).toBe(false)
+      expect(gone).withContext('the shell goes with the app, and is told nothing').not.toHaveBeenCalled()
+      pointer('pointermove', width / 2 - 80, 300)
+      letGo(width / 2 - 80)
+      drags(-60)
+      expect(layer()).toBeNull()
+      expect(slides).toEqual([])
+    })
+
+    it('cancels no press any more: the click after a drag whose finger was let go as the app went', () => {
+      const heard: string[] = []
+      root.addEventListener('click', event => heard.push(event.type))
+      drags(-12)
+      letGo(width / 2 - 12)
+
+      swipe.ngOnDestroy()
+      const click = new PointerEvent('click', { bubbles: true, cancelable: true, detail: 1, pointerId: 1, pointerType: 'touch' })
+      root.dispatchEvent(click)
+
+      expect(click.defaultPrevented).toBe(false)
+      expect(heard).toEqual(['click'])
     })
   })
 
