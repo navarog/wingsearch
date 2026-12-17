@@ -4333,13 +4333,37 @@ to past the end of the last:
 at none of them is the foot of the name or of what carries the bird under the search row's foot,
 and at the first each has its foot on the window's top edge.
 At the end both stand at their places.
-The file's last story but one holds the wait that a test of another file takes before a picture of the head (`headAtRest()` of [fixtures.ts](fixtures.ts)).
+One story holds the wait that a test of another file takes before a picture of the head (`headAtRest()` of [fixtures.ts](fixtures.ts)).
 Brought 700px down in one step, the band still says tall in that moment, with nothing on its way: the wait is not over for that, and ends with the band thin and no animation of the head left.
 With the page's clock for animations held and the page brought back to its top,
 the head stays on its way and the wait does not end within the second and a half it is given;
 with the clock running again it ends with the band tall.
 On the phone the wait is over at once, down the list as at the top.
 The story is red with a wait that goes by the page's animations alone, with one that takes the head on its way for its form, and with one that does not wait.
+Two stories hold what holds the search field's bar, with the head thin and at rest and with the head tall again (the paragraph on how a machine draws letters, below, says why).
+By the page's own styles nothing holds the bar,
+what it holds or anything above it up to the page's body:
+no transform,
+no `will-change`,
+no opacity and the like,
+and no animation that has ended and still holds a value;
+the search row is the one positioned box among them.
+The thin head's own parts keep nothing of their way at rest.
+Down the list at 1280px the bar's box is 276,
+2,
+720 by 54,
+and the row,
+the bar,
+the field and the button stand where they stand in a row whose thin head is taken out by a style of the test's own,
+to a hundredth of a pixel.
+Tall again, they stand where they stood before any scroll.
+The bar is the last of the row's parts to be painted, by `order` and then by the page's order.
+And by the browser's own account of its layers (its debugging interface):
+no layer over the row's own while the caret is not in the field,
+and with the caret in the field none that is wider than the bar.
+On a build whose thin head is painted in the page's order both stories are red at the last two of those statements and at no other:
+the doors' part is painted last,
+and the layer over the caret is 984px wide where the bar is 720.
 **A test of another file that presses a link of the band from down the list has the page at its top for it,
 or finds the link by its role and name**:
 from 1024px of window the band's own name is not shown down the list,
@@ -4365,8 +4389,7 @@ and none once it has landed.
 A picture that the runner takes with `animations: 'disabled'` ends the head's animations first.
 [search-field-outline.spec.ts](search-field-outline.spec.ts) asks that no pixel differs at all deeper inside the bar between its two pictures,
 and took the first of them down the list while the head was on its way.
-It was red once in the workflow, at that statement alone, with 313 such pixels.
-On the machine of the measure it could not be made red as it was:
+On the machine of the measure the test as it was is green:
 green in 40 runs of 40 with traces,
 in 40 without,
 in 40 each on pages 100 and 300 ms late,
@@ -4383,7 +4406,62 @@ at that statement and at no other,
 with 2 such pixels.
 With the wait it is green in 40 runs of 40 with that ending left out as well, and as the test is, in 40 with traces, 40 without and 40 each on pages 100 and 300 ms late.
 So the wait is there because a picture of the bar is to be a picture of the bar at rest, whatever a machine makes of the head on its way.
+**The head on its way is not what that test was red for in the workflow.**
+It was red there twice on 17 Dec 2026, at that statement alone, with 313 such pixels, the second time with the wait in place: those pixels were the letters of the bar's button "Filters" (below).
 A test that counts only pixels that differ by 3 to 1 and asks for at least so many, as the keyboard's walk asks of a ring ([filters-keyboard.spec.ts](filters-keyboard.spec.ts)), needs no such wait.
+**A machine draws the edge of a letter in one of two ways, and a test of pixels sees which.**
+In greys, with one coverage for a pixel, or with a coverage of its own for each of the pixel's three colours, which shows as coloured fringes when a picture is enlarged.
+The workflow's machine draws letters the second way, and so do many screens; the machine these tests were written on draws them the first way.
+A browser draws letters the second way only in a layer that has a ground of its own under its letters.
+And it draws the caret of a text field in a layer of its own, and what is painted after the caret, where it cannot be drawn under it, in a layer above the caret's.
+The thin head's doors stand in the search row after the field's bar, on the row's ground.
+While they were painted after the bar they were in that upper layer with the bar's button whenever the caret was in the field,
+and every letter of that layer was drawn in greys then and in colours without the caret.
+Measured on 17 Dec 2026 at 1280x800,
+down the list,
+with the tests' browser told to draw letters in colours:
+313 pixels of "Filters",
+285 of the door "Cards" and 311 of Birdle's door differ by more than 2 of 255 each time the caret comes or goes,
+and none of the site's name or of the field's own words.
+By the browser's own account the layer over the caret was 984px wide there, from the bar's left end to the doors' right end, where the bar is 720.
+[search-field-outline.spec.ts](search-field-outline.spec.ts) takes its two pictures with the caret in the field and without,
+so it was red in the workflow with exactly those 313 pixels,
+and green on a machine that draws letters in greys.
+The workflow's own shard of that test (`CI=1 npm run test:e2e -- --shard=65/140`) was green on such a machine in 10 runs of 10,
+and red in 3 of 3 once its browser was told to draw letters in colours,
+each with the counts of the workflow's run:
+73 passed,
+1 failed,
+1 skipped.
+The thin head's two parts are painted before the bar now (`order: -1` in `src/app/band/thin-head.component.scss`),
+and with the caret in the field the browser's layers are those of a row without a thin head:
+the row's,
+the caret's,
+and one as large as the bar.
+By what the page computes nothing differed, before or after: no style and no box of the bar, of what it holds or of anything above it, to a hundredth of a pixel, against a build without the thin head.
+**To run a browser test as the workflow's machine draws it**, on Linux: `FONTCONFIG_FILE=$PWD/e2e/letters-in-colours.conf npx playwright test e2e/<file>.spec.ts`.
+That file is the machine's own font configuration with one thing more, `rgba` set to `rgb`; it names no font and changes none.
+**A test of pixels that holds letters and is red in the workflow alone is run that way before anything else is tried.**
+
+[head-letters.spec.ts](head-letters.spec.ts) holds the letters of the page's head in a browser that draws letters in colours, on the desktop project.
+It starts a browser of its own with that font configuration (`launchOptions`, as the two files that draw their scrollbars start theirs without an argument).
+Down the list,
+with the filters hidden and the head thin and at rest,
+it takes the head's rows as the outline's tests take their pictures:
+at rest,
+with the caret in the search field,
+without it and with it again.
+Every part of the head that holds letters and is in the window has the same pixels in all four,
+to 2 of 255 in a colour:
+the thin head's name,
+its doors,
+the field's words and the bar's button "Filters".
+Then the same back at the page's top, with the head tall again: the band's name, its doors and the field's words.
+It first counts the coloured pixels at the edges of the field's words.
+In the workflow (`CI`) it fails where a quarter of them or fewer are coloured,
+so it cannot pass there for a browser that draws letters in greys;
+on a machine whose browser does not follow the font configuration it is skipped and says so.
+On a build whose thin head is painted in the page's order it is red by the door "Cards", by Birdle's door and by the button "Filters".
 The tests of the bird and the doors in the row run only while the site has no rules question page (`RULES_PAGE`).
 With that page the doors are three and the thin head holds the name alone, which the file's last test holds and which is skipped today.
 The pictures of a window narrower than 1024px and of Birdle's page are not compared here: two builds are needed for that, and the visual comparison shoots the list scrolled as one of its views.
@@ -4546,6 +4624,9 @@ which keeps its ring as well.
 That test waits for the page's head at rest before its two pictures (`headAtRest()` of [fixtures.ts](fixtures.ts)):
 in a window from 1024px the scroll down the list changes the head's form,
 and the bar is drawn a little otherwise while the head's parts are on their way beside it (see [header-hop.spec.ts](header-hop.spec.ts) above).
+In the workflow that test was red for another thing,
+the letters of the bar's button,
+which are drawn alike with the caret in the field and without only since the thin head is painted before the bar ([head-letters.spec.ts](head-letters.spec.ts) holds them).
 The file is red on a build whose field draws its own ring inside the bar, which is what the site did before.
 
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.

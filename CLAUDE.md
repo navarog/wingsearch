@@ -4955,10 +4955,30 @@ where the name and the bird come in from the window's top edge and are never dra
 the wait that a test of another file takes before a picture of the head (`headAtRest()` of `e2e/fixtures.ts`),
 which ends when the head stands at rest and not while it is on its way,
 and at once in a window narrower than 1024px;
+what holds the search field's bar with the head thin and at rest and with the head tall again:
+nothing among the page's own styles,
+on the bar,
+on what it holds or on anything above it,
+its box,
+which is the box it has in a row without the thin head and before any scroll,
+the bar as the last of the row's parts to be painted,
+and with the caret in the field no layer of the browser's over the row's own that is wider than the bar;
 and,
 only while the site has the rules question page,
 the thin head with the name alone.
 The tests of the bird and the doors in the row run only while the site has no rules question page.
+`e2e/head-letters.spec.ts` holds the letters of the page's head in a browser that draws letters in colours,
+as the workflow's machine draws them (see "The band, the search row and the filters' frame"):
+it starts its browser with a font configuration of its own,
+`e2e/letters-in-colours.conf`,
+which is the machine's own and asks for a coverage for each of a pixel's three colours,
+and holds every letter of the head that is in the window to the same pixels with the caret in the search field,
+without it and with it again:
+down the list the thin head's name and doors,
+the field's words and the bar's button "Filters",
+and back at the page's top the band's name and doors and the field's words;
+in the workflow it fails where its browser draws no letter in colours,
+and on a machine whose browser does not follow the configuration it is skipped and says so.
 `e2e/look-birdle.spec.ts` holds Birdle in the site's look on the build (see "The daily puzzle"):
 the band above the puzzle against the band above the list at 1280,
 850,
@@ -11956,8 +11976,7 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   70 pixels of the pill's two curves from there until the bird has landed,
   and none once it has landed.
   `e2e/search-field-outline.spec.ts` asks that no pixel differs at all deeper inside the pill, and took its first picture down the list with the head on its way.
-  It was red once in the workflow, at that statement alone, with 313 such pixels.
-  As it was it could not be made red on the machine of the measure,
+  As it was it is green on the machine of the measure,
   in 220 runs,
   plain,
   on late pages and on two and four cores:
@@ -11968,6 +11987,41 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   with 2 such pixels,
   in 40 runs of 40.
   A test that asks only for enough pixels that differ by 3 to 1, as `e2e/filters-keyboard.spec.ts` asks of a ring, needs no such wait.
+  **The head on its way is not what that test was red for in the workflow**:
+  it was red there twice on 17 Dec 2026,
+  with 313 such pixels,
+  the second time with the wait in place,
+  and those were the letters of the bar's button (the next point).
+  **The thin head's two parts are painted before the search field's bar** (`order: -1` on both, in `thin-head.component.scss`), though the bar stands between them in the page and on the screen.
+  A machine draws the edge of a letter in one of two ways: in greys, with one coverage for a pixel, or with a coverage of its own for each of the pixel's three colours.
+  A browser draws letters the second way only on a machine that is set so, and there only in a layer that has a ground of its own under its letters.
+  And it draws the caret of a text field in a layer of its own, and what is painted after the caret, where it cannot be drawn under it, in a layer above the caret's.
+  Painted after the bar, the doors were in that upper layer with the bar's button "Filters" whenever the caret was in the field, on the row's ground, which that layer does not have.
+  So on a machine of the second kind the letters of the button and of the doors were drawn in greys with the caret in the field and in colours without it.
+  Measured on 17 Dec 2026 at 1280x800,
+  down the list,
+  with the tests' browser told to draw letters in colours:
+  313 pixels of "Filters",
+  285 of the door "Cards" and 311 of Birdle's door differed each time the caret came or went,
+  and none of the site's name or of the field's words.
+  The workflow's machine draws letters in colours,
+  so `e2e/search-field-outline.spec.ts`,
+  whose two pictures are with the caret in the field and without,
+  was red there with exactly those 313 pixels,
+  and green in every run on a machine that draws letters in greys.
+  With the thin head painted first, the browser's layers with the caret in the field are those of a row without a thin head, by its own account: the row's, the caret's, and one as large as the bar.
+  `order` changes nothing else: each part's place is its column of the row's grid, and Tab and a screen reader go by the page's order.
+  Nothing of the two parts lies over the bar on its way either: the nearest the bird comes to it is a third of a pixel.
+  By what the page computes nothing differs between the bar beside a thin head and the bar without one:
+  no style and no box,
+  to a hundredth of a pixel,
+  of the bar,
+  of what it holds or of anything above it.
+  **Whatever is added to the search row is painted before the bar, or has a ground of its own under its letters.**
+  Two stories of `e2e/header-hop.spec.ts` hold the row's paint order and the browser's layers, and `e2e/head-letters.spec.ts` holds the letters.
+  **A machine that draws letters in greys cannot see such a fault**:
+  on Linux,
+  `FONTCONFIG_FILE=$PWD/e2e/letters-in-colours.conf npx playwright test e2e/<file>.spec.ts` runs a browser test as the workflow's machine draws it.
   **What moves at a change moves by `transform` and `opacity` alone**, by the stylesheets of the two components.
   The name slides down into the row.
   The bird hops: along the top of the search field, where it perched, and down into the row beside the field, where it is squashed for a moment as it lands; the doors come once it has landed.
