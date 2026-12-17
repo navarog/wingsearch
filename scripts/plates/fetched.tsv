@@ -1421,3 +1421,4 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/stream/birdsofworldpopu00knowrich/birdsofworldpopu00knowrich_djvu.txt	2026-12-09T16:40:50Z	3116476	c4be841b5f4bbee610c058c6a29c525e4cab44a615db89ff73b2cc2413a77012
 226	page	https://commons.wikimedia.org/wiki/File:EB1911_Owl_-_Strix_occidentalis.jpg	2026-12-09T21:19:36Z	81715	5fb586b486095f3c22466c4465741739d1cb7809d84ee7a30e3993edce920b8d
 226	rendition	https://upload.wikimedia.org/wikipedia/commons/4/49/EB1911_Owl_-_Strix_occidentalis.jpg	2026-12-05T02:34:32Z	417538	a227138be9e2af40a4b592b338fe497bde63af6d259c92d7905d29ed038bc0e4
+590	rendition	https://ia902806.us.archive.org/BookReader/BookReaderImages.php?id=illustrationsofb00cass&itemPath=%2F3%2Fitems%2Fillustrationsofb00cass&server=ia902806.us.archive.org&page=n165_w960.jpg	2026-12-05T18:10:34Z	609301	373f0ecb384e514644eafa42cf2de7b49ee495af6d5bed3508bc5846ce1e6740
