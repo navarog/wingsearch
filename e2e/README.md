@@ -4223,11 +4223,261 @@ the list holds as many cards and begins with the same,
 the history has no entry more,
 and the page is at its top;
 a search text is kept the same way.
+In a window from 1024px the test waits,
+after its scroll,
+until the head says that it is thin (`data-head`) before it looks for the link:
+a link that is found while the head is still tall takes no key once the head has turned,
+and a test that looks at once is red in about one run of five on a busy machine.
 The count is told nothing while the band is drawn, and the name of the link and of each door at a press, once each.
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
 The search field is the stop after the band: it draws no ring of its own, and its pill shows the keyboard by an edge in the ring's colour with 2px more of it inside.
 Every text of the band is held to its line against its ground with [contrast.ts](contrast.ts).
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door is cut, none lies over another and the page is no wider than its window.
+
+[header-hop.spec.ts](header-hop.spec.ts) is about the two forms of the head of the list's page in a window from 1024px wide (`src/app/band/head-form.ts`):
+tall at the page's top,
+the band over the search row,
+and thin once the page is scrolled,
+the search row alone with twins of the band's name,
+bird and doors.
+It runs in the desktop project, at 1280x800 unless a test says a size of its own; one test runs on both screens.
+A change of form is waited for by what a visitor then meets,
+the link with the site's name in the search row or in the band,
+and by the page's own list of animations (`document.getAnimations()`) holding nothing of the head any more.
+No test waits for a time.
+Down the list the search row is as tall as the look's measure for it,
+at the window's top,
+and holds the link with the site's name,
+the search field,
+the bird and the navigation "Parts of the site" with "Cards",
+which says that it is the page a visitor is on,
+and Birdle's door,
+which is the puzzle's name alone there and is told whole to a screen reader:
+each inside the row,
+none over another,
+no door under 44px,
+no word cut,
+the line "Unofficial fan site" not shown,
+and the band's own three not shown.
+Back at the page's top every part of the tall form has the box it had before any scroll, and the row holds no link and no navigation.
+Nothing under the head lies elsewhere for a form:
+the row's box,
+the field's place in the row,
+the hint,
+the row with the count,
+the first card and the filters are read at the top,
+a little way down,
+far down and back at the top,
+the filters are held under the row at the row's height and 12px,
+the page is as long at the top as far down with the same cards,
+and a scroll to a place arrives there and stays there.
+The head goes thin with the page at 17px, stays thin and starts no animation with the page at 12, 9, 15, 10 and 16px, and is tall at 8px; from there it stays tall up to 16px.
+The test writes down in the page every animation of the head that starts and every form the band says the head has (`watchTheHead`): one change each way.
+For the hop the page's clock for animations is held by the browser's own switch (`Animation.setPlaybackRate`, by a session of the browser's debugging interface),
+the page is scrolled past the line,
+and every animation the page then lists moves `transform` or `opacity` and nothing else;
+the row's bird and the row's name start where the band has its own;
+each is set to the middle of the bird's way,
+where the bird is past its perch,
+short of its place and clear of the search field,
+and the doors are not shown,
+nor are they as the bird lands;
+the clock then runs again,
+and at the end the bird stands at its place and the list is empty.
+The way home is held the same way.
+With `prefers-reduced-motion` each form stands at once, no animation of the head starts, and the page's list holds none at any change.
+A scroll back while the bird is in the air,
+at a tenth of the pace,
+ends with the bird on its perch:
+the page writes down where the one bird that is shown stands in every frame,
+and no step from one frame to the next is longer than a quarter of the bird's way.
+Tab goes through the thin head from left to right,
+with the filters open and with them hidden,
+where the row's button "Filters" is a stop:
+each stop is in the row,
+shows the look's ring and leaves the page where it was;
+Shift+Tab goes back through them;
+and at the page's top the stops are the band's.
+The search field keeps its text,
+its caret and its selection through a change of form,
+and each of the band's three links that has the keyboard hands it to its twin in the row and back,
+with the page not scrolled for it.
+With the clock held at the first moment of either way, the doors that take the keyboard are shown, where the doors wait for the bird while the keyboard is on the link with the site's name.
+A press on the thin head's name and on "Cards" brings the page to its top with the address, the list and the history as they were, and "Birdle" opens the puzzle.
+Under the published name,
+with the counter's stand-in ([count-stand-in.ts](count-stand-in.ts)),
+a scroll through both forms twice tells the count nothing,
+and those three presses tell it `home-link`,
+`cards-link` and `birdle-link`,
+each once.
+A screen reader's tree (`ariaSnapshot`) holds one link with the site's name and one navigation "Parts of the site" in each form,
+in the band while the head is tall and in the search row while it is thin,
+and both birds are kept from it.
+In a window narrower than 1024px,
+at 390x844 in the phone project and at 800x1000 in the desktop project,
+the search row holds nothing that is drawn outside the field's pill,
+no link,
+no navigation and no bird at the top and at three depths,
+no animation of the head starts,
+and Tab from down the list goes to the band's first door,
+as it always did.
+In German and in Japanese the small doors hold their words whole inside the row.
+At 1024 and at 1239px the thin head holds the name and the field,
+and the band's bird and doors are shown and take a press while the band is still in the window;
+at 1240px the row holds the bird and the doors as well;
+at each the field's pill is the box it is without a thin head and takes a press at its middle and just inside either end.
+Birdle's page has no search row: its band is tall at every depth, leaves with the page, and starts no animation.
+With the filters hidden and the page scrolled the row's button "Filters" stands at the end of the field's pill, 5px from the pill's end and top and 4px after the field, and shows the filters.
+A window made 1000px wide under a thin head shows the row with the field alone and the band as it is at that width,
+and made 1280px wide again the thin form at once,
+with no animation started and no form between.
+At the middle of the bird's way, each way, a reader of roles finds one link with the site's name and one navigation "Parts of the site": the set that is leaving says `aria-hidden` as well as `inert`.
+Brought 3000px down the list in one step, once the list has the cards of that depth, the head goes thin with its band that far above the window.
+With the clock held,
+every animation of the page is set to one moment after the other,
+10 ms apart,
+to past the end of the last:
+at none of them is the foot of the name or of what carries the bird under the search row's foot,
+and at the first each has its foot on the window's top edge.
+At the end both stand at their places.
+One story holds the wait that a test of another file takes before a picture of the head (`headAtRest()` of [fixtures.ts](fixtures.ts)).
+Brought 700px down in one step, the band still says tall in that moment, with nothing on its way: the wait is not over for that, and ends with the band thin and no animation of the head left.
+With the page's clock for animations held and the page brought back to its top,
+the head stays on its way and the wait does not end within the second and a half it is given;
+with the clock running again it ends with the band tall.
+On the phone the wait is over at once, down the list as at the top.
+The story is red with a wait that goes by the page's animations alone, with one that takes the head on its way for its form, and with one that does not wait.
+Two stories hold what holds the search field's bar, with the head thin and at rest and with the head tall again (the paragraph on how a machine draws letters, below, says why).
+By the page's own styles nothing holds the bar,
+what it holds or anything above it up to the page's body:
+no transform,
+no `will-change`,
+no opacity and the like,
+and no animation that has ended and still holds a value;
+the search row is the one positioned box among them.
+The thin head's own parts keep nothing of their way at rest.
+Down the list at 1280px the bar's box is 276,
+2,
+720 by 54,
+and the row,
+the bar,
+the field and the button stand where they stand in a row whose thin head is taken out by a style of the test's own,
+to a hundredth of a pixel.
+Tall again, they stand where they stood before any scroll.
+The bar is the last of the row's parts to be painted, by `order` and then by the page's order.
+And by the browser's own account of its layers (its debugging interface):
+no layer over the row's own while the caret is not in the field,
+and with the caret in the field none that is wider than the bar.
+On a build whose thin head is painted in the page's order both stories are red at the last two of those statements and at no other:
+the doors' part is painted last,
+and the layer over the caret is 984px wide where the bar is 720.
+One story, at 1280 and at 1100px with touch, holds the band that stands above the puzzle beside the list while a finger drags the list towards Birdle (`src/app/page-swipe`), with the head thin.
+The finger comes down over the list, 1200px down it, and is held past a third of the window's width.
+The band in the drag's layer says the tall form, draws no line of the head's form and keeps nothing from a key or a screen reader, and its name, its line, its bird and its two doors are each shown.
+Let go, Birdle stands, and each of those parts is shown in the box it had beside the list, from the page's left edge.
+On a build whose copy of the band is the list's band as it stands the story is red: at 1280px none of the five parts is shown beside the list, and at 1100px the name and its line are not.
+**A test of another file that presses a link of the band from down the list has the page at its top for it,
+or finds the link by its role and name**:
+from 1024px of window the band's own name is not shown down the list,
+and from 1240px its doors are not,
+so a locator that names the band (`cardsDoor` and `birdleDoor` of [daily.ts](daily.ts)) waits in vain there,
+and `app-daily-link` alone is two elements of the list's page.
+**A test of another file that brings the list to another depth in a window from 1024px and then holds pixels of the search row or of the band waits for the head at rest first** (`headAtRest()` of [fixtures.ts](fixtures.ts)):
+the band says the form that the place of its two lines asks for,
+no animation of the band or of the search row is on its way,
+and the page has drawn that.
+While the name,
+the bird and the doors are on their way a browser draws parts of the search row in layers of their own,
+and a picture of the row then differs from one of the row at rest by pixels that are no statement of a test.
+Measured on 17 Dec 2026 at 1280x800,
+on pictures of the field's pill with no caret in the field,
+each against a picture of the pill at rest:
+2 pixels at the edge of the row's button to the filters,
+by 5 of 255,
+while the name slides,
+which is the first third of a second;
+70 pixels of the pill's two curves from there until the bird has landed;
+and none once it has landed.
+A picture that the runner takes with `animations: 'disabled'` ends the head's animations first.
+[search-field-outline.spec.ts](search-field-outline.spec.ts) asks that no pixel differs at all deeper inside the bar between its two pictures,
+and took the first of them down the list while the head was on its way.
+On the machine of the measure the test as it was is green:
+green in 40 runs of 40 with traces,
+in 40 without,
+in 40 each on pages 100 and 300 ms late,
+and in 40 and in 20 with the workflow's own settings on four cores and on two;
+and its steps,
+walked by a script with the processor slowed 4,
+10 and 25 times,
+gave two pictures that differ nowhere deeper inside the bar in 100 runs of 100.
+There the runner's ending of the animations left the first picture as the bar at rest.
+With that ending left out of the test's pictures,
+its first picture taken with the head on its way and its second with the head at rest,
+the test is red on that machine in 40 runs of 40,
+at that statement and at no other,
+with 2 such pixels.
+With the wait it is green in 40 runs of 40 with that ending left out as well, and as the test is, in 40 with traces, 40 without and 40 each on pages 100 and 300 ms late.
+So the wait is there because a picture of the bar is to be a picture of the bar at rest, whatever a machine makes of the head on its way.
+**The head on its way is not what that test was red for in the workflow.**
+It was red there twice on 17 Dec 2026, at that statement alone, with 313 such pixels, the second time with the wait in place: those pixels were the letters of the bar's button "Filters" (below).
+A test that counts only pixels that differ by 3 to 1 and asks for at least so many, as the keyboard's walk asks of a ring ([filters-keyboard.spec.ts](filters-keyboard.spec.ts)), needs no such wait.
+**A machine draws the edge of a letter in one of two ways, and a test of pixels sees which.**
+In greys, with one coverage for a pixel, or with a coverage of its own for each of the pixel's three colours, which shows as coloured fringes when a picture is enlarged.
+The workflow's machine draws letters the second way, and so do many screens; the machine these tests were written on draws them the first way.
+A browser draws letters the second way only in a layer that has a ground of its own under its letters.
+And it draws the caret of a text field in a layer of its own, and what is painted after the caret, where it cannot be drawn under it, in a layer above the caret's.
+The thin head's doors stand in the search row after the field's bar, on the row's ground.
+While they were painted after the bar they were in that upper layer with the bar's button whenever the caret was in the field,
+and every letter of that layer was drawn in greys then and in colours without the caret.
+Measured on 17 Dec 2026 at 1280x800,
+down the list,
+with the tests' browser told to draw letters in colours:
+313 pixels of "Filters",
+285 of the door "Cards" and 311 of Birdle's door differ by more than 2 of 255 each time the caret comes or goes,
+and none of the site's name or of the field's own words.
+By the browser's own account the layer over the caret was 984px wide there, from the bar's left end to the doors' right end, where the bar is 720.
+[search-field-outline.spec.ts](search-field-outline.spec.ts) takes its two pictures with the caret in the field and without,
+so it was red in the workflow with exactly those 313 pixels,
+and green on a machine that draws letters in greys.
+The workflow's own shard of that test (`CI=1 npm run test:e2e -- --shard=65/140`) was green on such a machine in 10 runs of 10,
+and red in 3 of 3 once its browser was told to draw letters in colours,
+each with the counts of the workflow's run:
+73 passed,
+1 failed,
+1 skipped.
+The thin head's two parts are painted before the bar now (`order: -1` in `src/app/band/thin-head.component.scss`),
+and with the caret in the field the browser's layers are those of a row without a thin head:
+the row's,
+the caret's,
+and one as large as the bar.
+By what the page computes nothing differed, before or after: no style and no box of the bar, of what it holds or of anything above it, to a hundredth of a pixel, against a build without the thin head.
+**To run a browser test as the workflow's machine draws it**, on Linux: `FONTCONFIG_FILE=$PWD/e2e/letters-in-colours.conf npx playwright test e2e/<file>.spec.ts`.
+That file is the machine's own font configuration with one thing more, `rgba` set to `rgb`; it names no font and changes none.
+**A test of pixels that holds letters and is red in the workflow alone is run that way before anything else is tried.**
+
+[head-letters.spec.ts](head-letters.spec.ts) holds the letters of the page's head in a browser that draws letters in colours, on the desktop project.
+It starts a browser of its own with that font configuration (`launchOptions`, as the two files that draw their scrollbars start theirs without an argument).
+Down the list,
+with the filters hidden and the head thin and at rest,
+it takes the head's rows as the outline's tests take their pictures:
+at rest,
+with the caret in the search field,
+without it and with it again.
+Every part of the head that holds letters and is in the window has the same pixels in all four,
+to 2 of 255 in a colour:
+the thin head's name,
+its doors,
+the field's words and the bar's button "Filters".
+Then the same back at the page's top, with the head tall again: the band's name, its doors and the field's words.
+At rest each of those parts has its letters in colours as well: more than a quarter of the pixels at their edges are coloured, so none of them stands in a layer without a ground of its own.
+It first draws a line of its own, black on white, on a page of its own, and counts the coloured pixels at that line's edges.
+In the workflow (`CI`) it fails where a quarter of them or fewer are coloured,
+so it cannot pass there for a browser that draws letters in greys;
+on a machine whose browser does not follow the font configuration it is skipped and says so.
+On a build whose thin head is painted in the page's order it is red by the door "Cards", by Birdle's door and by the button "Filters".
+The tests of the bird and the doors in the row run only while the site has no rules question page (`RULES_PAGE`).
+With that page the doors are three and the thin head holds the name alone, which the file's last test holds and which is skipped today.
+The pictures of a window narrower than 1024px and of Birdle's page are not compared here: two builds are needed for that, and the visual comparison shoots the list scrolled as one of its views.
 
 [look-birdle.spec.ts](look-birdle.spec.ts) is about Birdle in the site's look (`src/app/daily`, and the shell that draws the band above it),
 on both screens,
@@ -4384,6 +4634,12 @@ which shows the look's ring of its own while the bar is at its plain edge,
 and one goes down the list,
 where the bar holds its button to the filters,
 which keeps its ring as well.
+That test waits for the page's head at rest before its two pictures (`headAtRest()` of [fixtures.ts](fixtures.ts)):
+in a window from 1024px the scroll down the list changes the head's form,
+and the bar is drawn a little otherwise while the head's parts are on their way beside it (see [header-hop.spec.ts](header-hop.spec.ts) above).
+In the workflow that test was red for another thing,
+the letters of the bar's button,
+which are drawn alike with the caret in the field and without only since the thin head is painted before the bar ([head-letters.spec.ts](head-letters.spec.ts) holds them).
 The file is red on a build whose field draws its own ring inside the bar, which is what the site did before.
 
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.
@@ -6948,7 +7204,8 @@ and writes `visual-diff/index.html` (base, head and the changed pixels side by s
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
-Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
+Each shot but one is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
+The one is the list scrolled 600px down on the desktop, where the head of the page is its thin form (see [header-hop.spec.ts](header-hop.spec.ts)): the window as it stands there.
 A summary that says that none of the views changed means that those screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.

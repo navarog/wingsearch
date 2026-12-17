@@ -81,9 +81,11 @@ test('the search row holds the search field, the row under it the filters\' butt
   await start(page)
   const [SEARCH, UNDER] = ['app-search .fieldrow', 'app-search .found']
   // Everything that is drawn in a row and takes a press or the keyboard for itself, by its name:
-  // what it is labelled with, or its words without its symbol.
+  // what it is labelled with, or its words without its symbol. (From 1024px of window the search row
+  // has the head's thin form laid out in it, which is shown down the list and not at the page's top:
+  // header-hop.spec.ts. What is laid out and not shown is not drawn.)
   const controls = (row: string) => page.locator(row).locator('button, [role="button"], a[href], select, input, textarea, [aria-haspopup]')
-    .evaluateAll(els => els.filter(el => el.getClientRects().length > 0).map(el => {
+    .evaluateAll(els => els.filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden').map(el => {
       const words = [...el.childNodes].filter(node => !(node instanceof Element && node.matches('mat-icon'))).map(node => node.textContent)
       return el.getAttribute('aria-label') || words.join('').trim() || el.tagName
     }))

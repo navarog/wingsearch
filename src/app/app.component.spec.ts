@@ -106,8 +106,13 @@ describe('AppComponent', () => {
 
       expect(compiled.querySelector('app-consent')).toBeNull()
       expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
-      // The form holds what the shell hands it, which is the list and nothing else.
-      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase())).toEqual(['app-display'])
+      // The form holds what the shell hands it: the two parts of the head's thin form, for its
+      // search row, and the list. Nothing else.
+      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase()))
+        .toEqual(['app-thin-head', 'app-thin-head', 'app-display'])
+      const parts = Array.from(compiled.querySelectorAll('app-search > app-thin-head'))
+      expect(parts.map(part => [part.getAttribute('part'), part.hasAttribute('rowStart'), part.hasAttribute('rowEnd')]))
+        .toEqual([['name', true, false], ['doors', false, true]])
     })
 
     it('can be asked for from the footer: its one button is the way to the plate credits', () => {
@@ -229,7 +234,11 @@ describe('AppComponent', () => {
       expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
       // The way to the puzzle is a door of the band, which is told that the page is not the puzzle's.
       expect(fixture.nativeElement.querySelector('app-site-band > app-daily-link')).toBeTruthy()
-      expect(fixture.nativeElement.querySelectorAll('app-daily-link').length).toBe(1)
+      // And its small twin, which the shell hands to the head's thin form in the search row: one door in each form of the head.
+      expect(fixture.nativeElement.querySelectorAll('app-site-band app-daily-link').length).toBe(1)
+      expect(fixture.nativeElement.querySelectorAll('app-search app-thin-head[part="doors"] > app-daily-link').length).toBe(1)
+      expect(fixture.nativeElement.querySelector('app-search app-daily-link').small).toBe(true)
+      expect(fixture.nativeElement.querySelectorAll('app-daily-link').length).toBe(2)
       expect(fixture.nativeElement.querySelector('app-site-band').puzzle).toBe(false)
       expect(fixture.nativeElement.querySelector('app-daily-link').current).toBe(false)
       expect(fixture.nativeElement.querySelector('.daily-wait, .puzzle-room')).toBeNull()

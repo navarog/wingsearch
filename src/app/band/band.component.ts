@@ -1,8 +1,9 @@
-import { Component, inject, input } from '@angular/core'
+import { ChangeDetectorRef, Component, DestroyRef, ElementRef, computed, effect, inject, input, untracked, viewChild } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { CountService } from '../count.service'
 import { State, isRulingsUrl, selectUrl } from '../store/router'
 import { TranslatePipe, phrase } from '../translate.pipe'
+import { HeadForm } from './head-form'
 
 /** The site's name. A name is not translated, so no row of the translators' sheets holds it. */
 export const SITE_NAME = 'Wingsearch'
@@ -15,6 +16,9 @@ export const SITE_NAME = 'Wingsearch'
  */
 export const BAND_LOGO = 'assets/icons/pwa/512-maskable-perch.png'
 
+/** What a screen reader calls the link with the site's name, in the band and in the head's thin form. */
+export const HOME_WORDS = phrase('Wingsearch, unofficial fan site: all cards')
+
 /**
  * The band at the head of the page, the list's and Birdle's alike: the site's name with "Unofficial
  * fan site", which together are one link to the list, the logo's bird, and the doors to the parts
@@ -22,6 +26,12 @@ export const BAND_LOGO = 'assets/icons/pwa/512-maskable-perch.png'
  * shell (app.component.html): the link to Birdle, and before it the link to the rules question
  * page while the site has that page. They are made by the shell, in the shell's order, because the
  * rules link opens and closes its page and has to hear of an address before the list does.
+ *
+ * Above the list, in a window from 1024px wide, the band is the head's tall form, and its name,
+ * bird and doors have twins in the search row for the thin form (ThinHeadComponent). The band
+ * draws the two lines that say which form the head has, and shows what the form leaves it: while
+ * the head is thin its name is not shown, said or given the keyboard, and neither are its bird and
+ * its doors where the thin head has them (HeadForm says all of it).
  *
  * The link to the list and the door "Cards" lead to the list's own address. On the list the router
  * is at that address already, whatever is searched for and filtered (the view is no part of what
@@ -40,6 +50,8 @@ export class BandComponent {
   private translate = inject(TranslatePipe)
   private count = inject(CountService)
   private url = inject<Store<State>>(Store).selectSignal(selectUrl)
+  private head = inject(HeadForm)
+  private changes = inject(ChangeDetectorRef)
 
   /**
    * Whether the page under the band is Birdle's. The shell says it, which draws that page: read from
@@ -50,7 +62,32 @@ export class BandComponent {
 
   readonly name = SITE_NAME
   readonly logo = `url(${BAND_LOGO})`
-  readonly homeWords = phrase('Wingsearch, unofficial fan site: all cards')
+  readonly homeWords = HOME_WORDS
+
+  /** Whether the head has a thin form to go with this band: above the list, in a window wide enough for it. */
+  readonly watched = computed(() => this.head.named() && !this.puzzle())
+  /** The head's form, as the band shows it: tall wherever the head has no thin form. */
+  readonly form = computed(() => this.watched() ? this.head.phase() : 'tall')
+  /** Whether the head is thin or on its way there: the band's name is then the thin head's. */
+  readonly thin = computed(() => this.watched() && this.head.thin())
+  /** Whether the bird and the doors are the thin head's while the head is thin. */
+  readonly flies = computed(() => this.watched() && this.head.flies())
+  private readonly thinLine = viewChild<ElementRef<HTMLElement>>('thinLine')
+  private readonly tallLine = viewChild<ElementRef<HTMLElement>>('tallLine')
+
+  constructor() {
+    this.head.stage({ root: inject<ElementRef<HTMLElement>>(ElementRef).nativeElement, draw: () => this.changes.detectChanges() })
+    // The two lines are in the page only while the head has a thin form: the form is watched by them, or not at all.
+    effect(() => {
+      const thin = this.thinLine()?.nativeElement
+      const tall = this.tallLine()?.nativeElement
+      untracked(() => this.head.watch(thin && tall ? { thin, tall } : null))
+    })
+    inject(DestroyRef).onDestroy(() => {
+      this.head.watch(null)
+      this.head.stage(null)
+    })
+  }
 
   /** Whether the page is the cards': every page the band is drawn on but Birdle's and the rules question page. */
   onCards(): boolean {

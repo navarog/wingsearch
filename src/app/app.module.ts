@@ -66,6 +66,7 @@ import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
 import { BandComponent } from './band/band.component'
+import { ThinHeadComponent } from './band/thin-head.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { FanArtComponent } from './fan-art/fan-art.component'
@@ -123,6 +124,7 @@ import { SitePlatformLocation } from './browser-history'
     SpeciesLinksComponent,
     DailyLinkComponent,
     BandComponent,
+    ThinHeadComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
     FanArtComponent,

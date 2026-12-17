@@ -6,6 +6,11 @@
      top while the page scrolls. -->
 <div class="fieldrow" #fieldRow [class.is-docked]="docked()" [class.filters-open]="filtersOpen()">
   <div class="fieldrow-in">
+    <!-- What the page's shell hands the row for the head's thin form, in a window from 1024px
+         (src/app/band/thin-head.component.ts): the site's name before the field, in the row's first
+         column, and after the field, in its third, the logo's bird and the doors. In the page's
+         order as on the screen, so that Tab goes through the row from left to right. -->
+    <ng-content select="[rowStart]"></ng-content>
     <div class="perch" role="search" (keydown)="onKeyDown($event)">
       <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
         [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
@@ -21,6 +26,7 @@
       <button #dockToggle type="button" class="dockbtn" aria-controls="site-filters" aria-expanded="false"
         (click)="toggleFilters(dockToggle)"><span appWords="Filters"></span><ng-container [ngTemplateOutlet]="howMany"></ng-container></button>
     </div>
+    <ng-content select="[rowEnd]"></ng-content>
   </div>
 </div>
 <div class="hintrow"><p class="hint" id="main-search-hint" appWords="Name, scientific name or power text."></p></div>
