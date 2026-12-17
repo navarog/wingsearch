@@ -4441,7 +4441,8 @@ nobody.** To whom the sheets were attributed before is not the page's own attrib
 import refuses a quote that speaks of an attribution, and no credit says it. The import also
 refuses the note where the credit's artist is not the name in the quoted author field, without
 the page's words that the sheets are unsigned, with words of another page or with other words
-of the page, on a record that gives a year of anybody's death (a name that is no person's has
+of the page, on a record that gives a year of anybody's death, the life dates of a person that
+its page links to a name among them (`pageSays.people`; a name that is no person's has
 none), on a ground that rests on who made the plate (`artist`, `died-by-1955`), on a record that
 quotes a maker's line read on the sheet, beside the notes `maker-by-signature`,
 `maker-lettered-not-named` and `author-not-credited`, and with a name, a reading or a sentence

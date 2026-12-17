@@ -6180,8 +6180,9 @@ def maker_not_a_person_problems(record, note, kinds):
     are the work of several (SEVERAL_HANDS). The note holds nothing else: to whom the sheets were attributed before
     is not the page's own attribution and is no word of a note or of a credit, and the credit's sentence names nobody.
 
-    The note is for a record that gives no year of anybody's death and whose ground does not rest on who made the
-    plate: a name that is no person's has no year of death. It stands beside the note for a sheet on which no maker's
+    The note is for a record that gives no year of anybody's death, under its evidence, among what it read or as the
+    life dates of a person that its page links to a name ("pageSays.people"), and whose ground does not rest on who made
+    the plate: a name that is no person's has no year of death. It stands beside the note for a sheet on which no maker's
     line was found (MAKER_NOT_LETTERED), which says what two readings found on the sheet itself, and beside no note
     for a maker whom the print letters, whose signature names them or whom the credit does not name."""
     kind, found = note['kind'], []
@@ -6219,10 +6220,11 @@ def maker_not_a_person_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): {neither!r} says neither that the sheets are unsigned nor that they are the work of several: the '
                          f'note quotes the page\'s author field, its words that the sheets are unsigned and, where it has them, its words '
                          f'that they are the work of several, and nothing else')
-    if any(evidence.get(name) is not None for name in ('last', 'died', 'painter')) or read.get('died') is not None:
-        found.append(f'"notes" ({kind}): the record gives a year of death ("evidence.last", "evidence.died", "evidence.painter" or '
-                     f'"read.died"): a name that is no known person\'s has none, and a record that reads a year of death for its artist '
-                     f'names a person')
+    if (any(evidence.get(name) is not None for name in ('last', 'died', 'painter')) or read.get('died') is not None
+            or (record.get('pageSays') or {}).get('people')):
+        found.append(f'"notes" ({kind}): the record gives a year of death ("evidence.last", "evidence.died", "evidence.painter", '
+                     f'"read.died" or the life dates of "pageSays.people"): a name that is no known person\'s has none, and a record '
+                     f'that reads a year of death for its artist names a person')
     if record.get('ground') in GROUNDS_ON_THE_MAKERS:
         found.append(f'"notes" ({kind}): the ground "{record["ground"]}" rests on who made the plate and on when they died, and the note says '
                      f'that the name in the credit is no known person\'s: such a plate stands on another ground '

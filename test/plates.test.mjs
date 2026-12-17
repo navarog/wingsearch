@@ -10074,9 +10074,12 @@ test('a note says that the artist\'s line is its page\'s name for whoever drew a
         ['with nothing quoted', plate => { delete note(plate).quotes }, /"notes" \(maker-not-a-person\): "quotes", the words of a fetched page the note rests on/],
         // A name that is no person's has no year of death, and no ground rests on it.
         ['on a record that gives a year of death for its artist', plate => { plate.read.died = [{ who: 'Example Bird Painter', died: 1800, field: 'Author', words: 'died 1800' }] },
-            /"notes" \(maker-not-a-person\): the record gives a year of death \("evidence\.last", "evidence\.died", "evidence\.painter" or "read\.died"\): a name that is no known person's has none/],
+            /"notes" \(maker-not-a-person\): the record gives a year of death \("evidence\.last", "evidence\.died", "evidence\.painter", "read\.died" or the life dates of "pageSays\.people"\): a name that is no known person's has none/],
         ['on a record whose evidence names who died last', plate => { plate.evidence.last = 'Example Bird Painter'; plate.evidence.died = 1800 },
             /"notes" \(maker-not-a-person\): the record gives a year of death/],
+        // The life dates that a page links to a name are a year of death too: a record that keeps them names a person.
+        ['on a record that has the life dates of a person from its page', plate => { plate.pageSays.people = [['Ann Example', 1800]] },
+            /"notes" \(maker-not-a-person\): the record gives a year of death \("evidence\.last", "evidence\.died", "evidence\.painter", "read\.died" or the life dates of "pageSays\.people"\)/],
         // No name, no reading and no sentence is typed into it: its sentence names nobody.
         ['with a person\'s name typed into it', plate => { note(plate).name = 'Ann Example' }, /"notes" \(maker-not-a-person\): the kind and "quotes", and nothing else: the credit's sentence names nobody/],
         ['with to whom the sheets were attributed typed into it', plate => { note(plate).attributed = 'Ann Example' }, /"notes" \(maker-not-a-person\): the kind and "quotes", and nothing else/],
