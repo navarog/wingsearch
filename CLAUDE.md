@@ -489,6 +489,11 @@ It holds the page to having no way to the list of its own: its head is the puzzl
 It holds the sheet that says how to play to opening by itself until it has been closed once in the browser,
 by each of its ways out,
 and to what the browser's one entry holds then (see "The daily puzzle", Storage).
+It holds the puzzle that is drawn beside the list while a finger drags the list away to doing nothing before it is the page (see "A finger's drag between the list and Birdle"):
+no sheet for a newcomer,
+no keyboard in its guess field,
+no entry of the history followed,
+and nothing told to the count or written to the browser.
 It holds the hints as well (see "The daily puzzle", the hints):
 the sentence about the bird and its set offered from the third guess and the first letter from the fifth,
 a bird without a sentence offered the two hints it had,
@@ -676,8 +681,15 @@ a browser that refuses to keep it,
 and the place:
 noted at a door,
 handed to the list once,
-and never at an entry that Back or Forward reaches.
+handed at Back to the list that was left and at Forward to the list a door made,
+which show the view the puzzle's entry keeps,
+after a reload on the puzzle and after a card that lay over the puzzle too,
+by what a step of the history hands over with it,
+and never at an entry with another view,
+at an entry whose view was changed since,
+or after a puzzle that an address opened.
 `src/app/list-place.spec.ts` holds what the service and the list hand each other of the place,
+and whoever waits to being told once when the list says that it stands,
 and `src/app/display/display.component.spec.ts` the list to saying where it stands and to standing there again:
 exactly what was drawn,
 its rulings among it where the list shows them,
@@ -690,6 +702,92 @@ the filters as they were left,
 the view's language asked for where the page shows another,
 a list that begins anew brought there once more until the visitor touches the page,
 and nothing where no place was handed over.
+It holds a ruling's panel and a card's tile to being no element the browser holds the page by,
+the page to being brought to its place once,
+also when the list's faces and pictures arrive after it,
+and the list to saying when it stands:
+at once where no place was handed over,
+with its faces and pictures here where one was,
+at a touch,
+and once nothing is on its way where the page is too short for its place.
+`src/app/page-swipe/swipe-rules.spec.ts` holds the rules of the drag between the list and Birdle,
+each by itself (see "A finger's drag between the list and Birdle"):
+which way a finger goes on either page and the one word that turns it,
+who may begin a drag,
+which is one finger and no mouse,
+pen or second finger,
+the strip at either side of the window,
+where inside the page none begins (a text field, a box that scrolls by itself, a box that says something of touches itself, a layer beside the page),
+what lies over the page (a pane or a backdrop of the overlay, a page that a dialog holds still, a sheet that is shown, a box shown as a popover),
+from which scale on a page is zoomed in,
+when a touch is a drag of ours,
+the browser's or still open,
+which events after a drag's finger was let go are the browser's own press for that touch (the mouse events and the click, for seven tenths of a second, and no click of a key or of another pointer),
+how a drag ends by how far it went and how fast the finger was,
+and how long the slide takes.
+`src/app/page-swipe/page-swipe.service.spec.ts` holds the drag itself,
+with the shell,
+the router and the count stood in for and touches that carry the times the spec gives them:
+the other page drawn into a layer outside the page that takes no press and is kept from a screen reader,
+the page and the layer moved by a transform alone,
+edge to edge,
+and no further than the page's width,
+what reaches out of the box around the page cut sideways for the time of the drag,
+no drag under a mouse or a pen,
+within the strip,
+on a page that is zoomed in,
+which the page then says for its stylesheet,
+whether the page was told of the zoom or the touch asks,
+in a text field or a box that scrolls,
+under a sheet or a pane,
+on a page that is neither,
+with reduced motion,
+the other way,
+more along than across,
+after a rested finger,
+with a second finger down and after a touch that was taken away,
+a drag let go past a third of the width or with a flick carried across,
+by slides of the transform that take under 300 ms,
+and only then the router sent to the other address,
+with no control's name told to the count,
+a drag let go short,
+flicked back or taken away by the browser sprung back,
+with no navigation,
+nothing counted,
+no layer and no style left on the page,
+the mouse events and the click that a browser makes of a touch that was a drag cancelled before the page hears them,
+after a drag that sprang back and after one that was carried across,
+and a tap,
+a touch that began no drag,
+a key's click,
+another pointer's press,
+a press that begins with a touch of its own and a press that comes later left as they are,
+the page a stacking context of its own under the layer until the layer is taken away,
+with its transform and without,
+the layer taken away in the pass that draws the puzzle after the router has arrived,
+and for the list when the list says that it stands,
+after nine seconds at the most,
+or when the router refuses,
+one drag at a time,
+a drag ended when somebody else leaves the page,
+nothing heard any more once the app is taken down,
+and whether a finger has touched the page.
+`src/app/page-swipe/kept-list.spec.ts` holds the list as it is kept beside the puzzle,
+on a page of the spec's own:
+kept only for a list that is on the page and says where it stands,
+and not behind a dialog,
+the rows near the window held and the room of the others made the list's padding,
+used only for the list the puzzle's entry keeps,
+in the page's language and once the app has taken the list off the page,
+shown as the list's own element between a copy of the band and of the footer,
+at the place it was left at,
+with a copy of the page's style sheets,
+and taken out again whole and shown again for the next drag.
+`src/app/page-swipe/band-beside.spec.ts` holds the copy of the band that stands above the puzzle beside the list to the band the shell draws above the puzzle,
+mark for mark,
+with the real band and Birdle's real door,
+to leaving the page's own band as it is,
+and to telling the count nothing at a press.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -956,6 +1054,17 @@ told that the puzzle is on the page,
 with Birdle's door told that it is the page's,
 in one box with the puzzle or the wait for its code,
 and with the search form and the list not drawn.
+It also holds the shell's part in a finger's drag between the list and Birdle (see that section):
+its own element handed over as the page that follows the finger,
+which page that is at the list's address,
+at Birdle's and at a card's,
+the puzzle's room drawn into the drag's layer under a copy of the band,
+with the puzzle told that it is not the page yet,
+the wait for the puzzle's code there,
+nothing of the title or the address changed for it,
+the layer emptied when the drag is over,
+and beside Birdle the list as it was left for the puzzle,
+kept only where a finger has touched the page and shown only for the list the puzzle's entry keeps.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -5026,6 +5135,76 @@ left among the rulings and among the cards after them,
 the filters shown or hidden as they were left,
 and the top wherever nothing was left.
 `e2e/new-version.spec.ts` holds the same list after the page's own load for a new version on the puzzle.
+`e2e/swipe-birdle.spec.ts` holds the finger's drag between the list and Birdle on the build (see "A finger's drag between the list and Birdle"),
+with a finger that is the browser's own touch and carries the time the test gives it:
+a list with a search and three filters left from three screens down by a drag and brought back by a drag,
+as it was left and one entry more each way,
+with on the puzzle's entry what a door writes;
+the page's edge where the finger has taken it at five places of its way and the other page's edge meeting it,
+with the page not scrolled and nothing moved or animated but by a transform,
+and the band beside the list box for box the band of Birdle's page;
+a drag let go short or taken away by the browser,
+after which the address,
+the history,
+the storages and cookies,
+the title,
+the keyboard,
+the place and what was drawn are what they were,
+with nothing asked for but files of the site;
+a flick;
+no drag from the strip at either side,
+on both pages;
+the chips' rail moving under a finger and the page not,
+and no drag in the search field,
+in the fields of the open filters,
+in Birdle's guess field or on its list of birds;
+a finger that goes up or more along than across scrolling the page,
+a rested finger and a second finger dragging nothing,
+and a drag that is ours not scrolling the page;
+no drag under a card's page,
+the language picker's sheet,
+the list of bonus cards,
+a ruling's note,
+the list of plate credits or either of Birdle's sheets;
+no drag the other way;
+the sheet that says how to play closed while the finger is down and after a drag that sprang back,
+and open after one that was carried across;
+no drag with reduced motion,
+and the doors leading across;
+a mouse's press dragged across the list moving no page,
+and Tab meeting the band's doors and the search field,
+at 1280 by 800;
+a finger at 1280 by 800 with touch,
+and none in the filters' own box beside the list;
+a puzzle that an address opened,
+from which a drag leads to the plain list at its top over the page's plain ground;
+the count,
+under the published name with its stand-in,
+told no control's name by a drag,
+Birdle's own line once as by any way in,
+nothing by a drag that sprang back,
+and each door's name at that door's first press afterwards;
+five times there and back from five places,
+with a second drag during a slide doing nothing,
+ten entries more and the document at rest holding what it held;
+a phone that is turned on Birdle,
+where nothing of the list as it was drawn is shown and the list stands as the door brings it;
+a guess kept across a drag there and back;
+the browser's Back and Forward between the puzzle and the list it was left for,
+by the door and by a drag,
+with an entry of another view at its top and nothing brought back after a puzzle that an address opened;
+a list left among its rulings standing where it was left after a reload on Birdle;
+a page that two fingers have zoomed in,
+on both pages,
+where one finger moves the part of the page that the window shows,
+sideways as well,
+no drag begins and the page says nothing of touches,
+and where a drag leads across again once two fingers have brought the page back to its own size;
+and a finger that goes 12px the way Birdle lies on a card of the list,
+which moves the page,
+springs back and opens no card,
+with nothing of a press heard in the page and the keyboard where it was,
+while the same touch the other way and the next tap open the card.
 `e2e/search-field-outline.spec.ts` holds the search field to one outline,
 its pill's (the same section):
 with the caret in the field,
@@ -11187,6 +11366,7 @@ Nothing is added for it on screen.
   The picture pack is not in the address.
 - **The count without cookies is not told the view**: it is never handed an address (see "The count without cookies").
 - **The daily puzzle's address is plain, and a door of the band leads back from it to the list as it was left** (asked on 15 December 2026).
+  A finger's drag across the page is a door as well (see "A finger's drag between the list and Birdle").
   The puzzle's address is the one people share, and it carries nothing of the list.
   Until December 2026 the service forgot the view there, so the door "Cards" and the link with the site's name led to the plain list, and only the browser's Back showed the list as it was left.
   Now the service keeps what was left on the puzzle's own entry of the history, when the router arrives there from the list by a door: the list's query as the address had it, and where the list stood.
@@ -11201,9 +11381,39 @@ Nothing is added for it on screen.
   **The page is brought to its place once each time the list has become as whole as it was left, and at no other pass.**
   What scrolls the page afterwards is the visitor's, also where no wheel, touch, pointer or key began it: a screen reader that moves on down the list, a find in the page.
   A list that begins anew when a language's file arrives is made whole and brought there once more, until the visitor touches the page or presses a key, eight seconds at the most (`PLACE_HELD_FOR`).
+  **A ruling's panel is not what the browser holds the page by, as a card's tile is none** (since December 2026; `.ruling-tile` in `display.component.scss`).
+  A list that is drawn again after a reload asks for its faces only then, and its rulings are shorter until those are here.
+  The browser held the page by the ruling in the window while the rulings above it grew,
+  and the page ended that much further down than it was left:
+  32px on a phone and 42px in a wide window,
+  after a reload on the puzzle.
+  Held by the list's own box, whose top does not move, the page stays where the list brought it.
+  **The list says when it stands** (`ListPlaceService.stands`): whole, at its place, with its faces and its pictures here.
+  A list that is whole and too short for its place, as in a window of another width, stands where it is once nothing more is on its way, and a list that was handed no place stands as it is drawn.
   **A press on a door brings the page to the door first, and the doors are in the band at the page's top.**
   So a visitor leaves the list from there, with every card that was drawn, and the place far down the page is kept for whatever leaves the list from down there.
-  **Back and Forward are as they were**: every entry shows its own view, and the list they reach is drawn anew, at its top, with its first cards.
+  **Back and Forward show every entry's own view,
+  and between the puzzle and the list it was left for they bring the list back where it was left** (since December 2026;
+  until then the list they reached was drawn anew,
+  at its top,
+  with its first cards).
+  An entry of the list that Back or Forward reaches from the puzzle's entry,
+  and that shows the view that entry keeps,
+  stands at the place that entry keeps,
+  with what was drawn and the filters as they were:
+  the list that was left,
+  and the list a door made of it.
+  The service remembers,
+  while the router is at the puzzle,
+  what that entry keeps (`atPuzzle`):
+  it wrote it,
+  a step of the history handed it over with the entry's state,
+  or it read the entry once where the page was loaded there.
+  An entry with another view stands as a list that is drawn anew, at its top, and so does an entry whose view was changed since a door led back to it.
+  **That place is where the list was left for the puzzle by a door**:
+  a list that was scrolled on before Forward led to the puzzle comes back there too,
+  because the puzzle's entry keeps what it was reached with.
+  Nothing new is kept for it: the place is the one on the puzzle's entry.
   **An address wins**: a page that an address opens shows that address's view, and a puzzle that an address opened keeps nothing, so its doors lead to the plain list at its top.
   A card that lies over the puzzle is an entry of its own and keeps nothing: a ruling's link in it leads to a card over the plain list, as before.
   Where two views could be meant (the list, the puzzle, the list changed, two steps back to the puzzle),
@@ -11258,7 +11468,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and at three sizes every control of the puzzle's page does.
   It also holds the doors: one row of the band at 1280, 850 and 390px, with the cards where a later visit finds them.
   It names the controls of each state of the puzzle's page, the band's link and doors among them, so **a control added to the puzzle's page fails there until it is named.**
-- **The band stands above the puzzle as above the list, and is the one way between the two.**
+- **The band stands above the puzzle as above the list, and its doors are the way between the two.**
+  On a touch screen a finger that drags the page sideways is a second way, which is a door (see "A finger's drag between the list and Birdle").
   The shell draws one band (`<app-site-band>` in `app.component.html`), under no condition, and tells it whether the puzzle is on the page (`puzzle`).
   It is the same element on both pages, so the keyboard stays on a door that led from one to the other.
   Above the puzzle Birdle's door says that it is the page a visitor is on (`aria-current="page"`, filled, as "Cards" is above the list), and "Cards" does not.
@@ -11789,6 +12000,135 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   at the widths on either side of both steps.
   A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: the band is drawn with the puzzle's page, and nothing that was drawn moves.
   `HOME_TITLE`'s counterpart is `DAILY_TITLE` in `daily-route.ts`, and `test:pages` holds the two to each other.
+
+### A finger's drag between the list and Birdle
+
+On a touch screen a finger that drags the list's page sideways leads to Birdle,
+and a finger that drags Birdle's page the other way leads back to the list as it was left (since December 2026; [src/app/page-swipe/](src/app/page-swipe/)).
+It is a second way between the two beside the band's doors, which stay the way for a mouse, a pen and the keyboard, and for a finger as before.
+Nothing on the page tells of it: no hint, no sign and no word.
+
+- **A drag is a door.**
+  Carried across, it is the router's own navigation to the other address.
+  So it adds the one entry a door adds,
+  the puzzle's entry keeps what a door keeps,
+  the list comes back as a door brings it back (see "View in the address"),
+  and the tab's title and the count of the page are the door's.
+  `ViewAddressService` knows nothing of it.
+- **Which way: Birdle lies to the right of the list**, as its door stands to the right of "Cards" (`BIRDLE_LIES` in `swipe-rules.ts`, the one word that turns it).
+  On the list a finger that goes left takes the list with it and Birdle comes in from the right, and on Birdle a finger that goes right brings the list back in from the left.
+  It is the way the frame of a bird's two maps turns.
+  A finger that goes the other way moves nothing.
+- **Who: one finger**, a pointer of the kind `touch` that is the first one down, at every width.
+- **Where a drag never begins** (`swipe-rules.ts`, plain functions).
+  Within a strip of 24px at either side of the window (`EDGE_STRIP`), which is the browser's for its own Back and Forward: twice the 12px a phone's page keeps at its sides.
+  What a given phone takes for its own gesture there was not measured.
+  In a text field.
+  In or over a box that scrolls by itself, sideways like the chips' rail or up and down like Birdle's list of birds to guess from and the filters' own box beside the list.
+  In a box that says something of touches itself (`touch-action`), as the frame of a bird's two maps does.
+  While anything lies over the page: a card's page or any other pane of Material's overlay, a page that a dialog holds still, a sheet that is shown as a dialog, a box that is shown as a popover.
+  On any page but the two: a card's address, the rules question page.
+  With a second finger down, after a finger that has rested for more than half a second, and once the browser has taken the touch for a scroll (`pointercancel`).
+  **On a page that is zoomed in** (`zoomedIn()`: the visual viewport's scale is a hundredth above 1 or more).
+  A visitor who has made the page larger with two fingers sees a part of it, and moves that part with one finger, sideways as well: that is the browser's, as it was before there was a drag.
+  **A box that is added to either page and that moves sideways or scrolls by itself is kept off by its computed style, with no line here.**
+  **A layer that is added over the page is kept off only if it is one of those four kinds** (`somethingOver`).
+- **When a touch is a drag of ours**: after 10px of way, where it has gone the page's way and half as far again across as along, which is the measure of the maps' frame.
+  Otherwise it is the browser's scroll.
+  The app's own element says `touch-action: pan-y pinch-zoom` (`app.component.scss`), so the browser scrolls the page up and down and zooms it as ever and leaves a finger that goes sideways to the page.
+  Without it the browser took every touch away after its first move.
+  A mouse feels nothing of it, and once a drag is ours the page does not scroll under it.
+  **While the page is zoomed in, the app's own element says nothing of touches** (`touch-action: auto`, by the class `zoomed-in`).
+  A browser does not move a zoomed page sideways under an element that says `pan-y`:
+  until the class was there,
+  the zoomed window stood still under every finger in the tests' browser,
+  and a finger that reached for the rest of the page slid the page away to Birdle.
+  `PageSwipe` sets the class from the visual viewport's scale, when the viewport says that it was resized, which a pinch does, and at every touch that could begin a drag.
+  What a browser is told of touches is read when a touch begins, so the class is there before the first touch after the pinch.
+  **A touch that was a drag is no press.**
+  A browser takes a touch that went no further than its own tap region for a tap, and sends the mouse events and the click of one once the finger is let go.
+  That region can be wider than the 10px:
+  the tests' browser still clicks after 14px of way and not after 16px,
+  so a finger that went 11 to 14px the page's way began a drag and then opened the card under it.
+  `PageSwipe` cancels the `mousedown`,
+  the `mouseup` and the `click` that follow a drag's finger being let go,
+  at the window,
+  before anything in the page hears them (`sameTouch()`):
+  for seven tenths of a second,
+  until the next `pointerdown`,
+  and never a click that a key or a script made or that names another pointer.
+  So nothing under the finger is pressed, counted or given the keyboard.
+  A touch that began no drag is a tap as ever: a finger that went nowhere, the other way, or more along than across.
+  Which devices have a tap region wider than 10px was not checked.
+- **While the finger moves, the page follows it and the other page stands beside it, edge to edge.**
+  The page is the app's own element, moved by `transform`.
+  The other page is drawn into a layer outside it, `div.page-beside`, the last thing in `body`: fixed over the window, as large as the window, `inert` and `aria-hidden`.
+  Only `transform` moves anything.
+  **The layer lies over everything of the page for as long as it stands.**
+  The page is a stacking context of its own for that time (`isolation: isolate` on the app's own element, taken off with the layer),
+  so nothing of the page that has a `z-index`,
+  the search row or Birdle's guess box,
+  is painted over the layer once the page's transform is gone and the page that left still stands under the layer.
+  The box around the page cuts what reaches out of it sideways for the time of the drag (`overflow-x: clip` on the app's parent):
+  a page that was moved to the right made the window wider,
+  and a phone laid the page out anew for it.
+- **Beside the list stands the puzzle itself under a copy of the band.**
+  The shell draws its template `#puzzleBeside` into the layer: the puzzle's room in the box it has on Birdle's page, with the puzzle's page made by an injector that says `DRAWN_BESIDE`.
+  The puzzle's code is asked for at the first drag that is ours, and until it has arrived the layer shows the room the page shows while it waits.
+  The band above it is a copy of the page's own band with the three marks the band has above the puzzle (`bandAbovePuzzle()` in `band-beside.ts`):
+  the shell draws the band once,
+  and no part of the app is made a second time for a drag.
+  **A band that comes to say which page it is in another place of its markup needs that function changed**; `band-beside.spec.ts` fails until it is.
+- **The page that comes does nothing before it is the page.**
+  The puzzle that is told `DRAWN_BESIDE` opens no sheet, takes no keyboard, follows no entry of the history and counts and keeps nothing (`DailyPageComponent`).
+  When the drag is carried across the router arrives at Birdle's address, the shell draws the puzzle in the page as its door does, and that puzzle does what it does when its door opens it.
+- **Beside Birdle stands the list as it was left**, where it was kept (`KeptList` in `kept-list.ts`).
+  When the list is left for the puzzle after a finger has touched the page,
+  the shell keeps the search form's own element as the app takes it off the page:
+  the list's own nodes,
+  moved and not copied,
+  with a copy of the band,
+  of the footer and of the page's style sheets.
+  Of the list's rows only those near the window are kept, and the room of the others is the list's padding.
+  A list of 216 cards that was kept whole took 568 ms to show with the processor slowed four times, and 115 ms with the rows near the window alone.
+  It is shown at the place the list was left at, for the list the puzzle's entry keeps and no other, in a window as wide as it was and in the language the page had.
+  It is a picture for the time of a drag:
+  the app draws the list anew when the router arrives,
+  and the layer is taken away when that list says that it stands (`ListPlaceService.stands`),
+  nine seconds later at the most.
+  **Where nothing was kept**,
+  Birdle follows the finger over the page's plain ground,
+  and the list is seen when it stands:
+  after a reload on Birdle,
+  on a puzzle that an address opened,
+  for a visitor who came by the door with a mouse,
+  and in a window that was turned.
+- **How it ends.**
+  Let go past a third of the window's width, or sooner with a flick, the drag is carried across: both slide the rest of the way in 120 to 280 ms, and then the router goes.
+  A flick is half a pixel a millisecond or more over the last tenth of a second, after 24px of way.
+  Let go short, flicked back, or taken away by the browser, it springs back.
+  **A drag that springs back has changed nothing**: no address, no entry of the history, no cookie or storage, no count, no title, not the keyboard's place and not the page's.
+  That holds for the shortest drag too, which a browser can take for a tap as well: its click is cancelled (above).
+  The puzzle's code may have been fetched for it, with the faces the puzzle's page is set in.
+- **With `prefers-reduced-motion: reduce` there is no drag at all**: no page moves under a finger, and the doors are the way.
+- **The count is told no name by a drag.**
+  The page a drag leads to is counted as by any way in: Birdle's own line, a page view, the screen that is drawn (see "The count without cookies").
+  A door's name, `birdle-link` or `birdle-to-list`, is said by that door's press alone, as before.
+  The count's sentence in the README says that only a click, a tap or a key press on a control is counted as its use, and a drag across the page is none of them.
+  A drag that springs back tells the count nothing, and no name is the drag's own.
+- **Nothing new is kept on a visitor's device**, and no word, picture, font or library came with it.
+- **Not checked**: a real phone, any browser but the tests' Chromium, and a screen reader.
+  Nor whether a browser's own Back gesture from the window's side needs a sideways pan that `touch-action` on the app's own element now tells it not to make:
+  the strip is the app's rule,
+  and what the element says of touches holds inside the strip as well.
+- **The service stops when the app is taken down** (`ngOnDestroy`): it hears nothing more and a drag that was under way is over.
+  On the site the app is never taken down; a spec's app is, after each of its tests, so one spec's drag, or the press it is waiting to cancel, never reaches the next.
+- **For a test.**
+  A finger is the browser's own touch, sent through its debugging interface with the time it is to carry (`fingerOn()` in `e2e/swipe-birdle.spec.ts`).
+  A mouse and a locator's `click()` never begin a drag, so no other browser test meets one.
+  `touchscreen.tap()` is a touch that goes nowhere, begins no drag, and is a tap as ever.
+  A page is zoomed in by two fingers of that helper (`pinches()`), and where its window stands is read after a pass of the page (`visualViewport.offsetLeft`).
+  While a drag runs the document holds a second list or puzzle inside `.page-beside`, so a test that reads the page then asks inside `app-root`.
 
 ### Species links in the card dialog
 
@@ -13021,6 +13361,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
   A name that could not be sent, because the page was never in sight or sixteen requests were waiting, is not kept, and the control's next use is counted.
   **Only a visitor's own click, tap or key press on a control is a use.**
+  A finger's drag between the list and Birdle is none: it says no name, a door's neither, and the page it leads to is counted as by any way in (see "A finger's drag between the list and Birdle").
   What the page does by itself is none:
   a search,
   filters or a language that an address or a cookie brings,

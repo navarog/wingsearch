@@ -48,4 +48,35 @@ describe('ListPlaceService', () => {
 
     expect(places.again()).toBeNull()
   })
+
+  // What shows something in the list's stead until the list stands is told when it does: the layer
+  // of a finger's drag back from the puzzle (PageSwipe).
+  it('tells whoever waits that the list stands, once, when the list says so', () => {
+    const heard = jasmine.createSpy('heard')
+    places.whenStands(heard)
+    expect(heard).not.toHaveBeenCalled()
+
+    places.stands()
+    expect(heard).toHaveBeenCalledTimes(1)
+
+    places.stands()
+    expect(heard).withContext('a list that stands again later').toHaveBeenCalledTimes(1)
+  })
+
+  it('tells nobody who has ended the wait, and everybody else who waits', () => {
+    const first = jasmine.createSpy('first')
+    const second = jasmine.createSpy('second')
+    const forget = places.whenStands(first)
+    places.whenStands(second)
+
+    forget()
+    places.stands()
+
+    expect(first).not.toHaveBeenCalled()
+    expect(second).toHaveBeenCalledTimes(1)
+  })
+
+  it('says that a list stands to nobody where nobody waits', () => {
+    expect(() => places.stands()).not.toThrow()
+  })
 })

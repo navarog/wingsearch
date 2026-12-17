@@ -1102,6 +1102,167 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
 
       expect(scrolls()).toEqual([])
     })
+
+    // A list that is drawn again asks for its faces and its symbols then, and is some pixels shorter
+    // until they are here. Where a ruling stood in the window the browser held the page by it while
+    // the list grew, and the page ended that much further down than it was left (32px on a phone and
+    // 42px in a wide window, after a reload on the puzzle). Since December 2026 a ruling's panel is
+    // not what the browser holds the page by, as a card's tile is none: the page stays where it was
+    // brought. The list itself brings the page nowhere a second time.
+    describe('and stays there while its faces and pictures arrive', () => {
+      let y: number
+
+      /** A picture of the list that is still on its way: what is handed back says that it has arrived. */
+      const late = () => {
+        const picture = document.createElement('img')
+        let here = false
+        Object.defineProperty(picture, 'complete', { get: () => here })
+        fixture.nativeElement.append(picture)
+        return () => {
+          here = true
+          picture.dispatchEvent(new Event('load'))
+        }
+      }
+      /** The frames after which the list has looked at the page again. */
+      const looked = async () => {
+        await new Promise(done => setTimeout(done))
+        for (let frame = 0; frame < 3; frame++)
+          await new Promise(done => requestAnimationFrame(done))
+      }
+
+      beforeEach(() => {
+        // The spec's page goes where it is told to, and stands where the spec says.
+        y = 0
+        spyOnProperty(window, 'scrollY').and.callFake(() => y)
+        scrolled.and.callFake((_x: number, to: number) => { y = to })
+      })
+
+      it('holds the page by no ruling\'s panel and by no card\'s tile: by its own box, whose top does not move', () => {
+        drawn(null, { displayedCards: [...rulings(3), ...all.slice(0, 18)], displayedCardsHidden: all.slice(18) })
+        const list: HTMLElement = fixture.nativeElement
+        const panels = Array.from(list.querySelectorAll('.card-grid .ruling-tile'))
+        const tiles = Array.from(list.querySelectorAll('.card-grid .card-tile'))
+
+        expect([panels.length, tiles.length]).toEqual([3, 18])
+        for (const part of [...panels, ...tiles])
+          expect(getComputedStyle(part).overflowAnchor).withContext(part.className).toBe('none')
+        expect(getComputedStyle(list.querySelector('.card-grid')).overflowAnchor).withContext('the list\'s own box').toBe('auto')
+      })
+
+      it('is not brought there a second time when they have arrived: what has scrolled the page meanwhile is the visitor\'s', async () => {
+        drawn(BACK)
+        const arrives = late()
+        show(40)
+        expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+
+        // A script, a screen reader or a find in the page has moved the page on.
+        y = 5200
+        arrives()
+        await looked()
+
+        expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+        expect(y).toBe(5200)
+      })
+
+      it('is brought there when they have arrived where the page was too short for its place until then, once', async () => {
+        const long = spyOnProperty(document.documentElement, 'scrollHeight').and.returnValue(window.innerHeight + 880)
+        drawn(BACK)
+        const arrives = late()
+        show(40)
+        expect(scrolled).withContext('the page is 20px too short to stand 900px down').not.toHaveBeenCalled()
+
+        // The faces are here, and the rulings are as tall as they were.
+        long.and.returnValue(window.innerHeight + 920)
+        arrives()
+        await looked()
+        expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+
+        y = 5200
+        show(40)
+        await looked()
+        expect(scrolled.calls.count()).withContext('and not again').toBe(1)
+      })
+
+      it('is not brought anywhere once the visitor has touched the page, or once the list is off the page', async () => {
+        const long = spyOnProperty(document.documentElement, 'scrollHeight').and.returnValue(window.innerHeight + 880)
+        for (const ends of ['a touch', 'the list taken off the page']) {
+          long.and.returnValue(window.innerHeight + 880)
+          drawn(BACK)
+          const arrives = late()
+          show(40)
+
+          if (ends === 'a touch')
+            window.dispatchEvent(new Event('touchstart'))
+          else
+            fixture.destroy()
+          long.and.returnValue(window.innerHeight + 920)
+          arrives()
+          await looked()
+
+          expect(scrolled).withContext(ends).not.toHaveBeenCalled()
+          fixture.destroy()
+        }
+      })
+    })
+
+    // Whoever shows something in the list's stead until the list stands is told when it does: the
+    // layer of a finger's drag back from the puzzle (PageSwipe).
+    describe('and says when it stands', () => {
+      let stands: jasmine.Spy
+
+      const looked = async () => {
+        await new Promise(done => setTimeout(done))
+        for (let frame = 0; frame < 3; frame++)
+          await new Promise(done => requestAnimationFrame(done))
+      }
+
+      beforeEach(() => {
+        stands = jasmine.createSpy('stands')
+        places.whenStands(stands)
+      })
+
+      it('at once where no place was handed over: a list that is drawn anew stands as it is drawn', () => {
+        drawn()
+
+        expect(stands).toHaveBeenCalledTimes(1)
+      })
+
+      it('not before it is whole and at its place with its faces and pictures here', async () => {
+        drawn(BACK)
+        expect(stands).withContext('the cards are not there yet').not.toHaveBeenCalled()
+
+        show(40)
+        expect(stands).withContext('at its place, in the pass that brought it there').not.toHaveBeenCalled()
+        await looked()
+
+        expect(stands).toHaveBeenCalledTimes(1)
+      })
+
+      it('when the visitor touches the page before that: the list is theirs', () => {
+        drawn(BACK)
+
+        window.dispatchEvent(new Event('pointerdown'))
+
+        expect(stands).toHaveBeenCalledTimes(1)
+      })
+
+      it('where it is whole and the page is too short for its place, as in a window of another width: once nothing is on its way',
+        async () => {
+        const long = spyOnProperty(document.documentElement, 'scrollHeight').and.returnValue(window.innerHeight + 100)
+        drawn(BACK)
+        show(40)
+        expect(stands).not.toHaveBeenCalled()
+        await looked()
+
+        expect(stands).toHaveBeenCalledTimes(1)
+        expect(scrolled).withContext('the page is too short to stand 900px down').not.toHaveBeenCalled()
+
+        // And it is still brought to its place where the page comes to be that long.
+        long.and.returnValue(window.innerHeight + 5000)
+        show(40)
+        expect(scrolled.calls.allArgs()).toEqual([[0, 900]])
+      })
+    })
   })
 
   describe('in the language of its view', () => {

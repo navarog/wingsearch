@@ -143,7 +143,8 @@ export class DisplayComponent implements OnInit, AfterViewInit {
         history.scrollRestoration = onCard || isRulingsUrl(url) ? 'manual' : 'auto'
     })
     // The list says where it stands for as long as it is on the page, and stands again where it
-    // stood when it was left for the daily puzzle and a door of the band has led back (ListPlaceService).
+    // stood when it was left for the daily puzzle and a door of the band, a finger's drag or the
+    // browser's Back or Forward has led back to it (ListPlaceService).
     this.cards$.pipe(takeUntilDestroyed()).subscribe(cards => this.drawn = cards.length)
     this.destroyRef.onDestroy(this.places.says(() => this.place()))
     this.back = this.places.again()
@@ -199,27 +200,74 @@ export class DisplayComponent implements OnInit, AfterViewInit {
    * A list that begins anew meanwhile, as it does when a language's file arrives after it, is made
    * whole and brought there once more, until the visitor touches the page or presses a key, and no
    * longer than `PLACE_HELD_FOR`.
+   *
+   * The list says that it stands (ListPlaceService, since December 2026) when it is whole, at its
+   * place, and what it waits for has arrived: the faces its texts are set in and its pictures,
+   * which a page that was loaded anew on the puzzle asks for only now. A text is as tall as its
+   * face makes it, and a symbol takes its room when its file is here, so the list is some pixels
+   * longer once they are. The page is not brought anywhere for that: the browser holds it by the
+   * list's own box, whose top does not move, and by no ruling or card in the window
+   * (display.component.scss), so it stays where it was brought and what stood in the window comes
+   * to stand where it stood. A list that is whole and too short for its place, as in a window of
+   * another width, stands where it is once nothing more is on its way. And the list says that it
+   * stands where the hold ends before.
    */
   private standAgain(place: ListPlace) {
     const touches = ['wheel', 'touchstart', 'pointerdown', 'keydown']
     // Whether the list is as whole as it was left, and whether the page is still to be brought to its place for it.
     let whole = false
     let due = false
+    let held = true
+    // The latest wait for the list's faces and pictures: an older one says nothing any more.
+    let placing = 0
     const letGo = () => {
+      if (!held)
+        return
+      held = false
       touches.forEach(type => window.removeEventListener(type, letGo, true))
       window.clearTimeout(timer)
       list.unsubscribe()
       placed.destroy()
+      this.places.stands()
     }
     touches.forEach(type => window.addEventListener(type, letGo, { capture: true, passive: true }))
     const timer = window.setTimeout(letGo, PLACE_HELD_FOR)
-    // The page goes to its place when the list is drawn whole: not before it is long enough to stand there.
-    const placed = afterEveryRender(() => {
-      if (!due || document.documentElement.scrollHeight - window.innerHeight < place.y)
+    const longEnough = () => document.documentElement.scrollHeight - window.innerHeight >= place.y
+    // Once for each time the list has become whole: what scrolls the page afterwards is the visitor's.
+    const toItsPlace = () => {
+      if (!due || !longEnough())
         return
       due = false
       if (Math.abs(window.scrollY - place.y) > 1)
         window.scrollTo(0, place.y)
+    }
+    // The list stands once its faces and its pictures are here as well: until then a text can still
+    // be set anew and a symbol can still take its room. A text is fitted anew in the frame after its
+    // face has arrived (FitTextDirective), so the page is looked at two frames later, and again for
+    // as long as something is still on its way. A list that was too short for its place until then
+    // is brought there now.
+    const whenArrived = () => {
+      const turn = ++placing
+      this.arrived().then(() => requestAnimationFrame(() => requestAnimationFrame(() => {
+        if (!held || turn !== placing)
+          return
+        if (whole)
+          toItsPlace()
+        if (this.arriving())
+          whenArrived()
+        else
+          this.places.stands()
+      })))
+    }
+    // The page goes to its place when the list is drawn whole: not before it is long enough to
+    // stand there. A list that is whole and too short for its place (a window of another width)
+    // stands where it is once nothing more is on its way, and is still brought to its place if it
+    // comes to be that long.
+    const placed = afterEveryRender(() => {
+      if (!due)
+        return
+      toItsPlace()
+      whenArrived()
     }, { injector: this.injector })
     const list = this.store.select(({ app }) => app).pipe(
       map(({ displayedCards, displayedCardsHidden }) => ({
@@ -242,6 +290,25 @@ export class DisplayComponent implements OnInit, AfterViewInit {
       this.store.dispatch(cards ? scroll({ across: cards + lacks, rowOnly: true }) : scroll())
     })
     this.destroyRef.onDestroy(letGo)
+  }
+
+  /** The list's pictures that have not arrived yet: a symbol in a text takes its room only when its file is here. */
+  private late(): HTMLImageElement[] {
+    return Array.from(this.host.querySelectorAll('img')).filter(picture => !picture.complete)
+  }
+
+  /** Whether a face or a picture of the list is still on its way. */
+  private arriving(): boolean {
+    return document.fonts?.status === 'loading' || this.late().length > 0
+  }
+
+  /** Ends when the faces that the page's texts ask for are ready and the list's pictures have arrived, or have failed. */
+  private arrived(): Promise<unknown> {
+    const pictures = this.late().map(picture => new Promise<void>(done => {
+      picture.addEventListener('load', () => done(), { once: true })
+      picture.addEventListener('error', () => done(), { once: true })
+    }))
+    return Promise.all([document.fonts?.ready, ...pictures])
   }
 
   ngOnInit(): void {
@@ -393,6 +460,9 @@ export class DisplayComponent implements OnInit, AfterViewInit {
     drawn = true
     if (this.back)
       this.standAgain(this.back)
+    else
+      // A list that is drawn anew stands as it is drawn.
+      this.places.stands()
     this.back = null
     if (typeof ResizeObserver === 'undefined') return
     const rows = new ResizeObserver(() => this.wholeRow())
