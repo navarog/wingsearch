@@ -278,7 +278,7 @@ test('every way out of the card ends on the puzzle\'s entry, with the game, the 
   await page.clock.install({ time: at() })
   await page.goto('./')
   await expect(tiles(page).first()).toBeVisible()
-  await page.locator('a.daily-link').click()
+  await page.locator('app-site-band a.daily-link').click()
   await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
   await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
   const guesses = wrongGuesses(5)

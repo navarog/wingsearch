@@ -3,6 +3,9 @@ import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { RouterTestingModule } from '@angular/router/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BandComponent } from '../band/band.component'
+import { HeadForm } from '../band/head-form'
+import { headStandIns } from '../band/head-form.fake'
+import { DOORS_FROM, THIN_FROM } from '../band/head-widths'
 import { CountDirective } from '../count.directive'
 import { CountService } from '../count.service'
 import { DailyLinkComponent } from '../daily/daily-link.component'
@@ -91,5 +94,134 @@ describe('the band above the puzzle that is drawn beside the list', () => {
 
     expect(used).not.toHaveBeenCalled()
     copy.remove()
+  })
+})
+
+// The same copy from a band that says more than which page it is (the head's two forms, since
+// December 2026): above the list, in a window from 1024px wide, the band draws the two lines the
+// head's form goes by and says the form, and while the head is thin it does not show, say or give
+// a key to its name, nor to its bird and its doors where the thin head has them. Above the puzzle
+// the band is tall. A copy of a band that stood thin was a band without its name, its bird and its
+// doors beside the list for the time of a drag. The window's width and the lines' watcher are the
+// spec's (head-form.fake.ts).
+describe('the band above the puzzle that is drawn beside a list whose head is not tall', () => {
+  let fixture: ComponentFixture<ShellComponent>
+  let stand: ReturnType<typeof headStandIns>
+
+  const band = () => (fixture.nativeElement as HTMLElement).querySelector('app-site-band')
+  const header = () => band().querySelector('header.band')
+  const drawn = (element: Element): unknown => [
+    element.tagName.toLowerCase(),
+    Array.from(element.attributes, ({ name, value }) => `${name}=${name === 'class' ? value.split(/\s+/).filter(Boolean).sort().join(' ') : value}`).sort(),
+    Array.from(element.childNodes).filter(node => node.nodeType !== Node.COMMENT_NODE)
+      .map(node => node instanceof Element ? drawn(node) : node.textContent),
+  ]
+  /** The band above the list in a window of a width, with the thin head's doors in the search row or without them. */
+  function above(width: number, doors: boolean) {
+    stand = headStandIns(width)
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule, CountDirective],
+      declarations: [BandComponent, ShellComponent, DailyLinkComponent, ...WORDS],
+      providers: [
+        provideMockStore({
+          initialState: { router: { state: { url: '/' }, navigationId: 1 }, app: { language: 'en', translatedContent: {} } },
+        }),
+        TranslatePipe,
+        { provide: CountService, useValue: { used: () => {} } },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    TestBed.inject(MockStore)
+    fixture = TestBed.createComponent(ShellComponent)
+    fixture.detectChanges()
+    if (doors) {
+      TestBed.inject(HeadForm).join('doors', { root: document.createElement('div'), draw: () => {} })
+      fixture.detectChanges()
+    }
+  }
+  /** What the watcher of the band's two lines is told: the page is past both, or above both. */
+  const scrolled = (down: boolean) => {
+    const [lower, upper] = Array.from(band().querySelectorAll('.head-line'))
+    stand.watcher().sees([lower, down], [upper, down])
+  }
+  /** What the copy shows of the band's parts once it is in a page, by what the page computes for each. */
+  const shows = (copy: Element) => {
+    document.body.append(copy)
+    const of = (selector: string) => getComputedStyle(copy.querySelector(selector))
+    const seen = {
+      name: of('.wordmark').visibility, line: of('.tagline').opacity, link: of('a.home').visibility,
+      bird: of('.logobird').visibility, doors: `${of('nav.doors').visibility} ${of('nav.doors').opacity}`,
+      kept: copy.querySelectorAll('[inert], a[aria-hidden], .mid[aria-hidden]').length,
+    }
+    copy.remove()
+    return seen
+  }
+  const whole = { name: 'visible', line: '1', link: 'visible', bird: 'visible', doors: 'visible 1', kept: 0 }
+
+  afterEach(() => {
+    fixture.destroy()
+    stand.restore()
+  })
+
+  for (const [width, doors, where] of [
+    [THIN_FROM, false, 'a window of 1024px, where the thin head has the name alone'],
+    [DOORS_FROM, true, 'a window of 1240px, where the thin head has the bird and the doors as well'],
+  ] as const) {
+    it(`is the band above the puzzle, mark for mark, from a band that stands thin in ${where}: ` +
+      'tall, with no line, and its name, its bird and its doors shown, said and given a key', () => {
+      above(width, doors)
+      // The first word of the watcher is where the page stands: far down the list, the head thin.
+      scrolled(true)
+      expect(header().getAttribute('data-head')).withContext('the list\'s band').toBe('thin')
+      expect(header().classList.contains('flies')).withContext('the bird and the doors are the thin head\'s').toBe(doors)
+      expect(band().querySelectorAll('.head-line').length).withContext('the lines the form goes by').toBe(2)
+      const before = drawn(band())
+
+      const copy = bandAbovePuzzle(band())
+
+      expect(shows(copy)).toEqual(whole)
+      expect(drawn(band())).withContext('the page\'s own band, left as it stands').toEqual(before)
+      fixture.componentInstance.puzzle.set(true)
+      fixture.detectChanges()
+      expect(drawn(copy)).toEqual(drawn(band()))
+    })
+  }
+
+  for (const [phase, first] of [['thinning', false], ['growing', true]] as const) {
+    it(`is the band above the puzzle from a band whose head is on its way (${phase}), too`, async () => {
+      above(DOORS_FROM, true)
+      // Something of the head still moves: the form stays on its way until it has come to rest.
+      const part = document.createElement('div')
+      document.body.append(part)
+      TestBed.inject(HeadForm).join('name', { root: part, draw: () => {} })
+      const moving = part.animate([{ opacity: 0 }, { opacity: 1 }], 60_000)
+      scrolled(first)
+      scrolled(!first)
+      expect(header().getAttribute('data-head')).withContext('the list\'s band').toBe(phase)
+
+      const copy = bandAbovePuzzle(band())
+
+      expect(shows(copy)).toEqual(whole)
+      moving.finish()
+      part.remove()
+      await new Promise<void>(done => setTimeout(done))
+      fixture.componentInstance.puzzle.set(true)
+      fixture.detectChanges()
+      expect(drawn(copy)).toEqual(drawn(band()))
+    })
+  }
+
+  it('is the band above the puzzle from a tall band that draws its two lines, at the list\'s top in a wide window', () => {
+    above(DOORS_FROM, true)
+    scrolled(false)
+    expect(header().getAttribute('data-head')).withContext('the list\'s band').toBe('tall')
+    expect(band().querySelectorAll('.head-line').length).withContext('the lines the form goes by').toBe(2)
+
+    const copy = bandAbovePuzzle(band())
+
+    expect(shows(copy)).toEqual(whole)
+    fixture.componentInstance.puzzle.set(true)
+    fixture.detectChanges()
+    expect(drawn(copy)).toEqual(drawn(band()))
   })
 })

@@ -370,6 +370,43 @@ the same band with the same doors,
 "Cards" handing the count the name of the way from the puzzle to the list there and its own name on the list,
 the names of the other two as on the list,
 and Birdle's door bringing the page to its top on Birdle alone.
+It also holds the band's part in the head's two forms (see "The band, the search row and the filters' frame"),
+with the window's width and the watcher of the two lines stood in for:
+the two lines drawn and watched above the list in a window from 1024px and neither in a narrower one or above Birdle,
+the band tall above Birdle whatever the head was above the list,
+its name not shown,
+said or given a key while the head is thin,
+its bird and its doors kept where the thin head has none and not shown,
+said or given a key where it has them,
+and the form drawn in the call that changes it.
+`src/app/band/head-form.spec.ts` holds the head's form by its two lines,
+on stand-ins for the band and for the thin head's two parts:
+the two widths the form goes by,
+thin once the lower line has left the window,
+kept between the two,
+tall once the upper one is back,
+one change each way,
+the form that the lines say first taken plainly,
+tall and no observer once the lines are no longer watched,
+no listener for a scroll,
+the phase on its way until every animation of the parts has ended,
+a change that is turned back in the middle,
+what is measured for the name and for the bird at a change and not for a form taken plainly,
+a name and a bird that the band has above the window started from just above the window's top edge,
+and the keyboard going with a link to its twin and back,
+without a scroll,
+and staying where it is on anything else.
+`src/app/band/thin-head.component.spec.ts` holds the head's thin form in a stand-in for the search row:
+nothing drawn in a window narrower than 1024px,
+the name alone from there and the bird and the doors with it from 1240px,
+the name alone where the shell hands the row no doors,
+the name as the band's link without the line under it,
+the bird as the band's picture by its one address,
+kept from a screen reader and taking no press,
+the doors as a navigation with "Cards" as the page a visitor is on and what the shell hands in after it,
+both parts laid out and not shown while the head is tall and shown while it is thin,
+and the names a press tells the count.
+`src/app/band/head-form.fake.ts` is what those three share: the window's width as the form asks for it, and the observer of the two lines in a spec's hands.
 `src/app/search/filter-range/filter-range.component.spec.ts` holds a typed range of the filters (see "The filters: tiles, steps, typed ranges and what is set").
 `src/app/store/typed-range.spec.ts` holds the rules of a typed range to the cards the site ships.
 `src/app/search/what-is-set.spec.ts` holds the list of what is set, which the chips, the lines at the heads of the groups and the number on the buttons are drawn from.
@@ -787,7 +824,13 @@ and taken out again whole and shown again for the next drag.
 mark for mark,
 with the real band and Birdle's real door,
 to leaving the page's own band as it is,
-and to telling the count nothing at a press.
+to telling the count nothing at a press,
+and,
+with the window's width and the watcher of the head's two lines stood in for,
+to being that band from a band that stands thin above the list,
+at 1024px with its name put away and at 1240px with its bird and its doors put away as well,
+from a band whose head is on its way to either form,
+and from a tall band that draws its two lines.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -5312,6 +5355,87 @@ which is nothing while they are drawn;
 the order of Tab and the ring;
 every text of the band standing out from its ground;
 and the band in German and in Japanese at three sizes.
+`e2e/header-hop.spec.ts` holds the head's two forms on the build,
+in a window from 1024px wide (the same section):
+the thin head down the list,
+with the site's name,
+the search field,
+the bird and the doors "Cards" and "Birdle" inside the search row,
+none over another and none cut;
+the tall form back at the page's top,
+each of its parts in the box it had before any scroll;
+the row,
+the field,
+the hint,
+the filters and the first card in the same places for either form,
+the page as long,
+and a scroll to a place arriving there;
+the two lines the form goes by,
+with nothing started between them and one change each way;
+only `transform` and `opacity` moving at a change,
+the doors not shown before the bird has landed,
+and nothing running at the end;
+each form at once and no animation in the page's list for a visitor who asked for less motion;
+a scroll back while the bird is on its way,
+which ends with the bird on its perch and no jump;
+Tab through the thin head in the order of the screen,
+each stop with its ring;
+the caret,
+the text and the selection of the search field kept through a change,
+and a link's keyboard handed to its twin without a scroll,
+with the doors that take it shown from the change's first moment;
+a press on the thin head's name and on "Cards",
+which bring the page to its top and keep the search and the filters,
+and on "Birdle";
+what the count is told,
+which is nothing for a scroll through both forms and the band's names for those presses;
+one link with the site's name and one navigation in a screen reader's tree in each form;
+a window narrower than 1024px,
+on both screens,
+where the search row holds the field alone;
+the small doors in German and in Japanese;
+the thin head at 1024,
+1239 and 1240px;
+Birdle's page,
+whose band is tall at every depth;
+the row's button "Filters" in its place in the field's pill;
+a window that changes its width under a thin head;
+a page brought far down the list in one step,
+where the name and the bird come in from the window's top edge and are never drawn under the search row;
+the wait that a test of another file takes before a picture of the head (`headAtRest()` of `e2e/fixtures.ts`),
+which ends when the head stands at rest and not while it is on its way,
+and at once in a window narrower than 1024px;
+what holds the search field's bar with the head thin and at rest and with the head tall again:
+nothing among the page's own styles,
+on the bar,
+on what it holds or on anything above it,
+its box,
+which is the box it has in a row without the thin head and before any scroll,
+the bar as the last of the row's parts to be painted,
+and with the caret in the field no layer of the browser's over the row's own that is wider than the bar;
+on a wide touch screen,
+at 1280 and at 1100px,
+a finger that drags the list towards Birdle from down the list,
+where the band above the puzzle beside the list says the tall form and shows its name,
+its line,
+its bird and its doors,
+each where the band has it once Birdle stands;
+and,
+only while the site has the rules question page,
+the thin head with the name alone.
+The tests of the bird and the doors in the row run only while the site has no rules question page.
+`e2e/head-letters.spec.ts` holds the letters of the page's head in a browser that draws letters in colours,
+as the workflow's machine draws them (see "The band, the search row and the filters' frame"):
+it starts its browser with a font configuration of its own,
+`e2e/letters-in-colours.conf`,
+which is the machine's own and asks for a coverage for each of a pixel's three colours,
+and holds every letter of the head that is in the window to being drawn in colours at rest and to the same pixels with the caret in the search field,
+without it and with it again:
+down the list the thin head's name and doors,
+the field's words and the bar's button "Filters",
+and back at the page's top the band's name and doors and the field's words;
+in the workflow it fails where its browser draws no letter in colours,
+and on a machine whose browser does not follow the configuration it is skipped and says so.
 `e2e/look-birdle.spec.ts` holds Birdle in the site's look on the build (see "The daily puzzle"):
 the band above the puzzle against the band above the list at 1280,
 850,
@@ -5480,7 +5604,8 @@ every box of the page's head and the first card where it stood;
 the same with something typed,
 beside the button that clears the field,
 and down the list,
-beside the pill's button to the filters;
+beside the pill's button to the filters,
+with the page's head at rest before the two pictures (see "The band, the search row and the filters' frame");
 and each of those two buttons with the look's ring of its own,
 and the pill at its plain edge,
 while the keyboard is on the button.
@@ -12340,7 +12465,19 @@ Nothing on the page tells of it: no hint, no sign and no word.
   The band above it is a copy of the page's own band with the three marks the band has above the puzzle (`bandAbovePuzzle()` in `band-beside.ts`):
   the shell draws the band once,
   and no part of the app is made a second time for a drag.
+  **The copy is the tall band, whatever form the head has above the list.**
+  In a window from 1024px wide the band above the list also says the head's form (see "The band, the search row and the filters' frame"):
+  by the two lines the form goes by,
+  by `data-head` and `flies`,
+  and,
+  while the head is thin,
+  by what it keeps from a key and from a screen reader.
+  Above the puzzle the band is tall, so the function takes those out of the copy as well.
+  The copy of a band that stood thin was a band in the band's colour without its name, and from 1240px without its bird and its doors, until the finger was let go.
+  `e2e/header-hop.spec.ts` drags the list from down it on a wide touch screen and holds the band beside it.
   **A band that comes to say which page it is in another place of its markup needs that function changed**; `band-beside.spec.ts` fails until it is.
+  That spec draws the band in its own window, which is narrower than 1024px.
+  What the band says only in a wider window is held there by stories that stand in for the window's width, and a new mark of that kind needs its story there.
 - **The page that comes does nothing before it is the page.**
   The puzzle that is told `DRAWN_BESIDE` opens no sheet, takes no keyboard, follows no entry of the history and counts and keeps nothing (`DailyPageComponent`).
   When the drag is carried across the router arrives at Birdle's address, the shell draws the puzzle in the page as its door does, and that puzzle does what it does when its door opens it.
@@ -12494,7 +12631,9 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   its target,
   its name for the count and what it says.
   Birdle's door says the puzzle's name and after it "Guess today's bird",
-  which is not drawn in a window narrower than 420px and is cut with an ellipsis where the door has no room for all of it;
+  which is not drawn in a window narrower than 420px,
+  nor in the small door of the head's thin form (below),
+  and is cut with an ellipsis where the door has no room for all of it;
   a screen reader is told the whole line at every width.
   The picture of a die that the link had is gone.
   Every door is as wide as the next, and 44px high or more.
@@ -12510,8 +12649,138 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   Above the puzzle the two lead from Birdle to the list, which is then the list as it was left for the puzzle, and Back brings the game back.
   Where no list was left for the puzzle it is the list of the plain address, at its top (see "View in the address").
   From a card's page or the rules question page the band is behind a dialog and cannot be pressed.
+- **In a window from 1024px wide the head of the list's page has two forms** (December 2026; `HeadForm` in [src/app/band/head-form.ts](src/app/band/head-form.ts)).
+  At the page's top it is tall: the band and, under it, the search row.
+  Scrolled, it is thin: the search row alone, which then holds twins of the band's three things (`app-thin-head`, `src/app/band/thin-head.component.ts`).
+  Until then the band scrolled away whole and the row held the search field alone.
+  The site's name stands before the search field, in the row's first column, without the line "Unofficial fan site".
+  From 1240px (`DOORS_FROM` in `src/app/band/head-widths.ts`) the logo's bird and the doors stand after the field,
+  at the end of the row's third column,
+  in a small form:
+  "Cards" and Birdle's door,
+  which is the puzzle's name alone there.
+  That column is the window's width less 1036px, and the bird with its two small doors takes 192px.
+  In a window of 1024 to 1239px the thin head holds the name and the field, and the bird and the doors stay the band's and leave with it.
+  **The search row is the same row in both forms, and nothing of the page's layout goes by the form.**
+  The twins are cells of the row's grid,
+  no taller than the field's pill,
+  laid out in both forms and shown only while the head is thin:
+  the row,
+  the field,
+  the filters and the list lie where they lie without them.
+  **Two lines of the band say which form it is.**
+  The head goes thin when the page is scrolled past a line 16px under the band's top,
+  and tall again only when it is back above a line 8px under it;
+  between the two nothing changes,
+  so the form cannot flicker.
+  An `IntersectionObserver` tells of both lines, as `docked` is told: nothing listens to the page's scroll, and nothing is measured while it scrolls.
+  The form a page opens in, and the form that a window's width brings or takes away, is taken plainly, with nothing moving.
+  **One set is shown at a time.**
+  From the moment the head goes thin the band's name is not said to a screen reader and takes no key (`inert`, and `aria-hidden` with it), and once the head is thin it is not shown.
+  So it is with the band's bird and doors where the thin head has them, and with the thin head's own while the head is tall.
+  At every moment the page has one link with the site's name and one navigation "Parts of the site".
+  `aria-hidden` says nothing more to a screen reader than `inert` does.
+  It is there for a reader that goes by roles and does not know `inert`, as the browser tests' own is: while the form changes both sets are drawn, and such a reader finds one.
+  A link that has the keyboard when the form changes hands it to its twin in the other form, and the page does not scroll for it; the search field is one element in both forms and keeps its caret.
+  The link lets go of the keyboard before it is kept from a screen reader, and its twin takes it in the same call.
+  **A browser test finds a link of the head by its role and name, or has the page at its top.**
+  A locator that names the band (`app-site-band …`, and `cardsDoor` and `birdleDoor` of `e2e/daily.ts`) is the band's own link.
+  Down the list that link is not shown and takes no press, in a window from 1024px for the name and from 1240px for the doors, so a press on it waits in vain there.
+  A link that is found by its role and name is the one of the form that stands.
+  And `app-daily-link` is two elements of the list's page from 1240px: a locator that means Birdle's door names the band or the search row.
+  **A browser test that brings the list to another depth in a window from 1024px and then holds pixels of the search row or of the band waits for the head at rest first** (`headAtRest()` of `e2e/fixtures.ts`).
+  At rest the band says the form that the place of its two lines asks for, no animation of the band or of the search row is on its way, and the page has drawn that.
+  While the name, the bird and the doors are on their way a browser draws parts of the search row in layers of their own, and a picture of the row differs from one of the row at rest.
+  Measured on 17 Dec 2026 at 1280x800,
+  on pictures of the field's pill with no caret in the field:
+  2 pixels at the edge of the row's button "Filters",
+  by 5 of 255,
+  while the name slides,
+  70 pixels of the pill's two curves from there until the bird has landed,
+  and none once it has landed.
+  `e2e/search-field-outline.spec.ts` asks that no pixel differs at all deeper inside the pill, and took its first picture down the list with the head on its way.
+  As it was it is green on the machine of the measure,
+  in 220 runs,
+  plain,
+  on late pages and on two and four cores:
+  the runner's own step that ends a page's animations before a picture left the first picture as the bar at rest there.
+  With that step left out of its pictures,
+  its first picture taken with the head on its way and its second with the head at rest,
+  it is red there at that statement alone,
+  with 2 such pixels,
+  in 40 runs of 40.
+  A test that asks only for enough pixels that differ by 3 to 1, as `e2e/filters-keyboard.spec.ts` asks of a ring, needs no such wait.
+  **The head on its way is not what that test was red for in the workflow**:
+  it was red there twice on 17 Dec 2026,
+  with 313 such pixels,
+  the second time with the wait in place,
+  and those were the letters of the bar's button (the next point).
+  **The thin head's two parts are painted before the search field's bar** (`order: -1` on both, in `thin-head.component.scss`), though the bar stands between them in the page and on the screen.
+  A machine draws the edge of a letter in one of two ways: in greys, with one coverage for a pixel, or with a coverage of its own for each of the pixel's three colours.
+  A browser draws letters the second way only on a machine that is set so, and there only in a layer that has a ground of its own under its letters.
+  And it draws the caret of a text field in a layer of its own, and what is painted after the caret, where it cannot be drawn under it, in a layer above the caret's.
+  Painted after the bar, the doors were in that upper layer with the bar's button "Filters" whenever the caret was in the field, on the row's ground, which that layer does not have.
+  So on a machine of the second kind the letters of the button and of the doors were drawn in greys with the caret in the field and in colours without it.
+  Measured on 17 Dec 2026 at 1280x800,
+  down the list,
+  with the tests' browser told to draw letters in colours:
+  313 pixels of "Filters",
+  285 of the door "Cards" and 311 of Birdle's door differed each time the caret came or went,
+  and none of the site's name or of the field's words.
+  The workflow's machine draws letters in colours,
+  so `e2e/search-field-outline.spec.ts`,
+  whose two pictures are with the caret in the field and without,
+  was red there with exactly those 313 pixels,
+  and green in every run on a machine that draws letters in greys.
+  With the thin head painted first, the browser's layers with the caret in the field are those of a row without a thin head, by its own account: the row's, the caret's, and one as large as the bar.
+  `order` changes nothing else: each part's place is its column of the row's grid, and Tab and a screen reader go by the page's order.
+  Nothing of the two parts lies over the bar on its way either: the nearest the bird comes to it is a third of a pixel.
+  By what the page computes nothing differs between the bar beside a thin head and the bar without one:
+  no style and no box,
+  to a hundredth of a pixel,
+  of the bar,
+  of what it holds or of anything above it.
+  **Whatever is added to the search row is painted before the bar, or has a ground of its own under its letters.**
+  Two stories of `e2e/header-hop.spec.ts` hold the row's paint order and the browser's layers, and `e2e/head-letters.spec.ts` holds the letters.
+  **A machine that draws letters in greys cannot see such a fault**:
+  on Linux,
+  `FONTCONFIG_FILE=$PWD/e2e/letters-in-colours.conf npx playwright test e2e/<file>.spec.ts` runs a browser test as the workflow's machine draws it.
+  **What moves at a change moves by `transform` and `opacity` alone**, by the stylesheets of the two components.
+  The name slides down into the row.
+  The bird hops: along the top of the search field, where it perched, and down into the row beside the field, where it is squashed for a moment as it lands; the doors come once it has landed.
+  On the way home it turns to face its way, and the band's doors wait for it.
+  **Doors that show the keyboard do not wait for the bird** (`:has(:focus-visible)` in the two stylesheets):
+  the keyboard goes with a link to its twin at the change,
+  so the doors that take it are drawn from that moment,
+  with its ring,
+  and on the way home the bird comes in front of the band's doors.
+  A browser without `:has()` drops the two rules, and the doors wait there as they do without the keyboard (not tried in such a browser).
+  Its way is sideways first and down after, because its picture is the logo's, on the logo's own ground: that way lies over the band's colour and never over the field.
+  The bird is the band's own picture, the same file by its one address (`BAND_LOGO`) and the same rectangle of it, and it takes no press.
+  Where the name and the bird start is measured once, at the change, in the observer's own call.
+  **A thing that the band has above the window starts from just above the window's top edge.**
+  A page can be brought far down in one step: by a script, as the page's own load for a new version puts it back at its place, by a find in the page and by the scroll bar.
+  The band is then that far above the window at the change.
+  From where the band is, the name would slide the whole distance and swing past its place by a twentieth of it, out of the search row and across the filters and the cards.
+  A quick scroll does the same in small: where the band has left the window before the head turns, the name and the bird come in from the window's top edge.
+  The bird is on its way for 0.46s (`--ws-hop`), and the whole change takes 0.66s going thin and 0.62s going tall.
+  A change that is turned back in the middle goes back from where it is.
+  While something still moves the head's phase is `thinning` or `growing`,
+  and it is `thin` or `tall` once the page's own list of animations for the head is empty (`data-head` on the band's header and on the twins).
+  **With `prefers-reduced-motion` nothing moves**: the stylesheets have no transition and no animation of the head then, and the form changes in one step.
+  **With a third door the thin head holds the name alone.**
+  The shell hands the thin head its doors only while the site has no rules question page: that page's door opens the page, and a second such door on the page would open it twice.
+  The bird and the doors then stay the band's at every width.
+  **While the head is thin the page still says that the site is an unofficial fan site** in the name of the thin head's link for a screen reader and in the foot of every page;
+  the band's own line stands again at the page's top.
+  Birdle's page has no search row and so no thin head: its band is tall at every depth.
+  So is the copy of the band that stands above the puzzle beside the list while a finger drags the list away on a touch screen,
+  whatever form the head has above the list (see "A finger's drag between the list and Birdle").
+  The count is told nothing for a change of form, and a press on a twin says what a press on the band's own says.
+  Nothing is kept of the form.
 - **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.
   It holds the field, in a pill, inside an element with `role="search"`.
+  In a window from 1024px it also holds the head's thin form, in its two side columns, which the page's shell hands it (the point above).
   The field is the control it was: a text field bound to `query.main`, so the search, the address (`find`) and the count's `search-typed` are what they were.
   Its name is "Search birds and bonus cards", which is also its placeholder, and it is described by the hint under the row, "Name, scientific name or power text."
   (`aria-describedby`).
@@ -12693,6 +12962,7 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   the filters' controls while they are open,
   what stands above the list,
   and the list.
+  While the head is thin, the first stops are the search row's, from left to right: the thin head's name, the search field, the row's button "Filters" where it is drawn, and the thin head's doors.
 - **What is counted.**
   The old names stay with their controls: `search-typed`, `filter-reset` for either Reset, `birdle-link` and `rules-link` for the doors.
   `filters-opened` is sent for a visitor's press that opens the filters,
@@ -12703,7 +12973,8 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   A press that hides them is `filters-hidden`,
   "Show {n} cards" is `filters-show-cards`,
   the button that clears the search field `search-cleared`,
-  the band's link `home-link` and the door "Cards" `cards-link`.
+  the band's link `home-link` and the door "Cards" `cards-link`,
+  and so are their twins in the head's thin form.
   Pressed above the puzzle, "Cards" says `birdle-to-list`, the name the puzzle's own link to the list had.
   The door is one element on both pages and hands no name over in its template: the band's code says which (`toCards()`; see "The count without cookies").
 - **Every colour, face, type size and corner of the band, the two rows and the frame is a token of the new look** (`src/_tokens.scss`); the widths and the steps of the window are their own.
@@ -14429,10 +14700,10 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
 | `art-wanted-sign` | The sign "Draw this bird?" under the card, which opens the place that says what is asked | A bird's page, where no free painted plate was found for the bird and the display is the historical plates | `src/app/art-wanted/art-wanted.component.html` |
 | `art-wanted-form` | The link "Continue on GitHub", which leads to the form a picture is sent with | The place that the sign opens over a bird's page | `src/app/art-wanted/draw-ask.component.html` |
-| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, above the list and above Birdle, in a window from 1024px wide | `src/app/band/band.component.html` |
-| `cards-link` | The door "Cards" pressed on the list, where it is the door of the page a visitor is on | The band at the page's head, above the list | `src/app/band/band.component.ts` |
+| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, above the list and above Birdle, and the head's thin form above the list, in a window from 1024px wide | `src/app/band/band.component.html`, `src/app/band/thin-head.component.html` |
+| `cards-link` | The door "Cards" pressed on the list, where it is the door of the page a visitor is on | The band at the page's head, above the list, and the head's thin form there | `src/app/band/band.component.ts`, `src/app/band/thin-head.component.ts` |
 | `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
-| `birdle-link` | The door to Birdle, wherever it is pressed | The band at the page's head, above the list and above Birdle | `src/app/daily/daily-link.component.html` |
+| `birdle-link` | The door to Birdle, wherever it is pressed | The band at the page's head, above the list and above Birdle, and the head's thin form above the list | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
 | `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-page.component.ts`, `src/app/daily/daily-reveal.component.html` |
@@ -14913,6 +15184,7 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   the installed app's icon in which the drawing has the size it was drawn in,
   of which the band shows the rectangle that holds the bird (see "The band, the search row and the filters' frame").
   So the band's bird is the script's, like every file of the logo, and follows the drawing with that icon.
+  The head's thin form draws the band's bird a second time, the same rectangle of the same file by the same address, and moves it by `transform` alone.
   **An icon that is renamed is renamed for the band as well** (`BAND_LOGO` in `src/app/band/band.component.ts`), and the build test fails until the service worker's list names the file the band draws.
   The head of every page names the first two, because every page of the build is a copy of the shell.
   The third is named by the head of the home page and of the two pages that have no picture of their own,
@@ -15586,7 +15858,15 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 
 The site's new look is built part by part, and its parts take what they share from one list, [src/_tokens.scss](src/_tokens.scss).
 The list is one `:root` rule of custom properties.
-They are the colours of the band, of the page and of the cards' print, two lists of faces, the sizes of text, the steps of space, the corners, the shadows and two measures.
+They are the colours of the band,
+of the page and of the cards' print,
+two lists of faces,
+the sizes of text,
+the steps of space,
+the corners,
+the shadows,
+two measures and one length of time,
+how long the logo's bird is on its way between the band and the search row.
 `src/styles.scss` loads it second, directly under the fonts (`@use 'tokens';`), so the fonts' rules still open the built stylesheet and the list follows them, each token once.
 The build also writes the list's rule into the styles it puts into each page's own file.
 With the 54 tokens the list began with, the stylesheet was 1,320 bytes larger for it and every page of the build 1,266 bytes (about 0.5 kB gzipped).
