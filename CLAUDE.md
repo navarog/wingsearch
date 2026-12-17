@@ -9656,7 +9656,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The Plain Chachalaca's is one of the nine plates from Cassin's *Illustrations*:
     the book's title takes three lines,
     and after the ground comes the sentence about the copyright notice in the source's record of the book.
-    And it is one of those of the eight that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
+    And it is one of those of the nine that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
     Its line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
     And its book gives the bird a name that was first given to another bird, which is a sentence of two or three lines more.
     The Greater Roadrunner's credit has all of that but the last sentence and comes to 321.5px in both columns (in the wide one in German and Japanese only),

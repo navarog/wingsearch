@@ -12770,6 +12770,11 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
         ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,
             [credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length]],
+        // The same count stands twice more, three lines apart, where the room a page holds for a credit is told: the
+        // second of the two had no line in the scripts that count, and stayed behind when the first moved.
+        ['of how many plates of that book the Plain Chachalaca\'s is one, and of how many those that were edited are some',
+            /is one of the (\w+) plates from Cassin's \*Illustrations\*:.{0,400}? And it is one of those of the (\w+) that were edited after the cut,/,
+            Array(2).fill(credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length)],
         ['how many plates say that the source states no rights', /(\w+) plates? of the pack ha(?:s|ve) the first:/,
             [credits.filter(credit => credit.rights === 'none').length]],
         ['how many plates say when their painter died', /(\w+) plates? of the pack ha(?:s|ve) the third today:/,
