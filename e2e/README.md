@@ -4892,7 +4892,11 @@ and a page that draws no frame of its own knows the place of the last frame it d
 a finger that went 120px took it 67px,
 to the page's side,
 or 121px,
-and on a busy machine it was seen to stop after 9px and after 35px (17 Dec 2026).
+and on a busy machine an earlier form of the story read 9px and 35px (17 Dec 2026).
+By a second measure of that day those were readings taken while the window was still on its way.
+With four workers of a spec beside the story's steps its first readings were 8, 9, 21, 33 and 45px, and the window went on by 12px with each of the finger's ten moves.
+On a quiet machine the first reading was the whole way.
+The story asks for more than 6px, which the first of those steps is.
 That it goes at all is what is held, because under an element that says `pan-y` it does not move.
 The story is red on a site without the mend at the page saying nothing of touches, and each half of the mend has a wrong change of its own.
 Two more are about the list's place and drag nothing.

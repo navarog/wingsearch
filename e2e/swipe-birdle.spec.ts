@@ -915,8 +915,9 @@ test.describe('a finger that drags the page sideways', () => {
       await finger.pinches([x, y], 100, 220)
       await expect.poll(async () => (await lens()).scale, `${where}: how large the page is after two fingers went apart`).toBeGreaterThan(1.5)
       // A finger that goes 120px takes the window with it. How far is the browser's: by as much, or as far as
-      // the page's side, and on a busy machine it was seen to stop after 9px and after 35px. That the
-      // window goes at all is what is held: under an element that says `pan-y` it does not move.
+      // the page's side, and on a busy machine a reading can come while the window is still on its way, whose
+      // first step was measured at 8 to 9px. That the window goes at all is what is held: under an element
+      // that says `pan-y` it does not move.
       const least = 6
       await expect.poll(touches, `${where}, zoomed in: the page says nothing of touches`).toBe('auto')
       await nothingMoved(page, `${where}, after the pinch`, drags)
