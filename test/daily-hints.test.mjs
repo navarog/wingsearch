@@ -130,12 +130,6 @@ test('the file is what the script makes of the card data and the language files 
     `${FILE} is not what scripts/daily/hints.mjs makes: the card data, a language file or the rule has changed. ${WAY_OUT}`)
 })
 
-// The rule's own words, and nothing else, may stand in a sentence where the printed text has others.
-const RULE_WORDS = new Set(['this', 'these', 'bird', 'birds'])
-/** A text as its words and its marks, in order: a possessive's ending is a piece of its own, a space is none. */
-const pieces = text => (text.toLowerCase().match(/['’]s(?![\p{L}])|[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu) ?? []).map(piece => piece.replace('’', '\''))
-
-/**
 test('the script checks the file when it is started as a command, by a path that has a link in it too', () => {
   const said = /^hints: .+ is what the card data makes \(\d+ sentences, \d+ birds without one\)\.\n$/
   const direct = spawnSync(process.execPath, [join(root, 'scripts', 'daily', 'hints.mjs'), '--check'], { encoding: 'utf8' })
@@ -155,6 +149,12 @@ test('the script checks the file when it is started as a command, by a path that
   }
 })
 
+// The rule's own words, and nothing else, may stand in a sentence where the printed text has others.
+const RULE_WORDS = new Set(['this', 'these', 'bird', 'birds'])
+/** A text as its words and its marks, in order: a possessive's ending is a piece of its own, a space is none. */
+const pieces = text => (text.toLowerCase().match(/['’]s(?![\p{L}])|[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu) ?? []).map(piece => piece.replace('’', '\''))
+
+/**
  * Whether `hint` is `printed` with nothing changed but the bird's name: read side by side, every
  * piece of the hint is the printed text's next piece or one of the rule's words (a possessive's
  * ending after "bird" among them), and every piece of the printed text that the hint lacks is a
@@ -218,15 +218,25 @@ const NO_SPACES = new Set(['ja', 'zh', 'zh-Hans', 'zh-Hant', 'th', 'lo', 'km', '
 /** The words of a text in any script: runs of letters and their marks, in small letters, without the marks that belong to no one script. */
 const anyWords = text => text.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[\p{L}\p{M}]+/gu) ?? []
 
+/** Every run of four letters of a word, as a set. */
+const fours = letters => new Set(letters.map((_, at) => letters.slice(at, at + 4)).filter(run => run.length === 4).map(run => run.join('')))
+
 /**
  * The rule for a language that bends its words. A name's word of one or two letters is no word of
  * its own ("de", "à"). A text's word counts as a name's word when it is that word; when the two
  * begin with the same four letters, or with the same three and neither goes on for more than three
  * ("sowa" and "sowy", "uil" and "uilen"); or when one is inside the other, as it is or less its last
  * letter or two, with four letters left (a name written as one word: "Eulen" and "Kreischeule").
- * For a word of the name the language itself gives the bird (`own`), three letters are enough where
- * the name's word ends with them: a name written as one word ends with its kind's word ("uilen" and
- * "Kerkuil").
+ *
+ * For a word of the name the language itself gives the bird (`own`) more counts, because such a
+ * name is often one word made of several and its kind's word comes back in other such words, with
+ * an ending of any length: the two words have a run of four letters in common, wherever it stands
+ * in either ("hackspettar" and "Guldspett"); the name word's last three letters stand at the end of
+ * the text's word, or one or two letters before its end ("uilen" and "Kerkuil", "gräsänder" and
+ * "Stillahavssvartand"); or they stand at its beginning. The same is asked once more of the two
+ * words with a doubled letter written once, "z" as "s" and "v" as "f", which is how a kind's word
+ * changes when it is bent ("tikat" and "Kultatikka", "ganzen" and "Sneeuwgans"). Much of what that
+ * takes is chance, and a text that is taken by chance shows the English sentence.
  */
 function bent(word, name, own = false) {
   const a = [...word]
@@ -237,8 +247,18 @@ function bent(word, name, own = false) {
   const begin = same === -1 ? a.length : same
   if (begin >= 4) return true
   if (begin === 3 && a.length - 3 <= 3 && b.length - 3 <= 3) return true
+  if (own) {
+    const more = (one, other) => {
+      const mine = fours(one)
+      if ([...fours(other)].some(run => mine.has(run))) return true
+      const last = other.slice(-3).join('')
+      const at = left => one.slice(left, left + 3).join('') === last
+      return at(0) || [0, 1, 2].some(after => one.length - 3 - after >= 0 && at(one.length - 3 - after))
+    }
+    const once = text => [...text.replace(/z/g, 's').replace(/v/g, 'f').replace(/(.)\1+/gu, '$1')]
+    return more(a, b) || more(once(word), once(name))
+  }
   const shortened = (letters, least) => [letters, letters.slice(0, -1), letters.slice(0, -2)].filter(left => left.length >= least).map(left => left.join(''))
-  if (own && shortened(a, 3).some(part => name.endsWith(part))) return true
   return shortened(a, 4).some(part => name.includes(part)) || shortened(b, 4).some(part => word.includes(part))
 }
 
@@ -247,7 +267,9 @@ const bentIn = (text, own, others = []) => [...new Set(anyWords(text).filter(wor
   anyWords(own).some(name => bent(word, name, true)) || others.flatMap(anyWords).some(name => bent(word, name))))]
 
 test('the rule for bent words finds a name in a translated sentence', () => {
-  assert.deepEqual(bentIn('Die Eulen leben in der Nähe von Menschen.', 'Ost-Kreischeule'), ['eulen'])
+  assert.deepEqual(bentIn('Die Eulen leben in der Nähe von Häusern.', 'Ost-Kreischeule'), ['eulen'])
+  // Chance counts too: "Menschen" and "Kreischeule" have "sche" in common, and the text then shows the English sentence.
+  assert.deepEqual(bentIn('Die Eulen leben in der Nähe von Menschen.', 'Ost-Kreischeule'), ['eulen', 'menschen'])
   assert.deepEqual(bentIn('Stockenten gehören zu den häufigsten Enten der Welt.', 'Stockente'), ['stockenten', 'enten'])
   assert.deepEqual(bentIn('Sowy żyją blisko ludzi.', 'Sowa wschodnia'), ['sowy'])
   assert.deepEqual(bentIn('Ці птахи живуть поруч із людьми.', 'Сова східна', ['Megascops asio']), [])
@@ -258,6 +280,34 @@ test('the rule for bent words finds a name in a translated sentence', () => {
   // A word of the English name is looked for as it is, not by three letters at its end: "den" is no word of "Golden Eagle".
   assert.deepEqual(bentIn('Sie jagen in den Bergen.', 'Steinadler', ['Golden Eagle', 'Aquila chrysaetos']), [])
   assert.deepEqual(bentIn('Der Golden Eagle jagt Hasen.', 'Steinadler', ['Golden Eagle', 'Aquila chrysaetos']), ['golden', 'eagle'])
+})
+
+test('the rule finds the kind\'s word of a name written as one word, inside another such word and with an ending of any length', () => {
+  // Words of listed texts that a rule which took at most two letters off a word let through.
+  assert.deepEqual(bentIn('Dessa storkars varierade kost', 'Jabirustork'), ['storkars'])
+  assert.deepEqual(bentIn('Disse storkene har et variert kosthold', 'Jabirustork'), ['storkene'])
+  assert.deepEqual(bentIn('Disse vipenes utbredelsesområde', 'Bronsevipe'), ['vipenes'])
+  assert.deepEqual(bentIn('Dessa hackspettar söker', 'Guldspett'), ['hackspettar'])
+  assert.deepEqual(bentIn('yksi pienimmistä haikaroista', 'Pikkuhaikara'), ['haikaroista'])
+  assert.deepEqual(bentIn('Tämä suuri hedelmiä syövä kyyhkynen', 'Uudenseelanninkyyhky'), ['kyyhkynen'])
+  // A telling part of the name, which is no kind's word.
+  assert.deepEqual(bentIn('eine hornartige Struktur', 'Nashornalk'), ['hornartige'])
+  assert.deepEqual(bentIn('een hoornachtige structuur', 'Neushoornalk'), ['hoornachtige'])
+  assert.deepEqual(bentIn('szarvszerű képződmény', 'Orrszarvú alka'), ['szarvszeru'])
+  assert.deepEqual(bentIn('eikenøtter om høsten', 'Nøtteskrike'), ['eikenøtter'])
+  // A kind's word of three letters, at the end of both words, at the beginning of one, and alone.
+  assert.deepEqual(bentIn('parar sig med gräsänder', 'Stillahavssvartand'), ['grasander'])
+  assert.deepEqual(bentIn('ferskvannsanden lever i elver', 'Brasilfiskand'), ['ferskvannsanden'])
+  assert.deepEqual(bentIn('a sasoknak nagy fészkük van', 'Rétisas'), ['sasoknak'])
+  assert.deepEqual(bentIn('deze uilen jagen', 'Kerkuil'), ['uilen'])
+  // A kind's word that changes a letter when it is bent: a doubled letter once, "z" for "s", "v" for "f".
+  assert.deepEqual(bentIn('nämä tikat etsivät muurahaisia', 'Kultatikka'), ['tikat'])
+  assert.deepEqual(bentIn('de ganzen en de duiven', 'Sneeuwgans Holenduif'), ['ganzen', 'duiven'])
+  assert.deepEqual(bentIn('andere mezen', 'Koolmees'), ['mezen'])
+  // That net is the name\'s in the language alone: against the English and the scientific name a like run of letters is chance.
+  assert.deepEqual(bentIn('nationalfugl i Nepal', 'Glansfasan', ['Himalayan Monal', 'Lophophorus impejanus']), [])
+  // Chance is taken with it: such a text shows the English sentence.
+  assert.deepEqual(bentIn('pero no es un pájaro carpintero', 'Carpintero de Carolina'), ['pero', 'carpintero'])
 })
 
 test('a language\'s own text is a hint only for a bird it names itself, and only where the text holds no word of the bird\'s names', () => {

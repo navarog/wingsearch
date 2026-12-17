@@ -1483,11 +1483,11 @@ and which the test tries on sentences of its own first;
 the file is,
 byte for byte,
 what the script makes of the card data and the language files;
-a sentence is its card's printed flavour text or differs from it only where the name gave way to "this bird",
-"these birds",
 the script checks the file when it is started as a command,
 by a path that has a link in it too,
 where it once did nothing and ended without a word;
+a sentence is its card's printed flavour text or differs from it only where the name gave way to "this bird",
+"these birds",
 "bird" or "birds",
 which the test tries on planted sentences,
 and has five words or more;
@@ -1496,6 +1496,11 @@ the English sentence is the printed text,
 and the text holds no word of the bird's name in that language,
 in English or of its scientific name,
 by a rule for bent words that the test tries first,
+which for the bird's name in that language also takes a run of four letters that the two words share,
+the name word's last three letters at the end or at the beginning of the text's word,
+and both once more with a doubled letter read once,
+"z" as "s" and "v" as "f",
+each tried on words of texts that the rule once let through,
 with no bird listed for a language that sets no spaces between its words.
 `test/look-words.test.mjs` holds the words of the new look,
 `scripts/look/strings.json` (see "The tokens and the words of the new look"):
@@ -11291,13 +11296,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The sentence and the set can each be asked for after the third guess, by two presses of the button, and the letter after the fifth (`HINT_AFTER` is `[3, 3, 5]`).
   **The sentence is the card's printed flavour text with the bird's own name taken out, and no sentence is worded by hand.**
   `src/app/daily/daily-hints.json` has it for every card that can be a day's bird and has one, by the card's scientific name, because ids are positions.
+  The page finds a bird's sentence by the scientific name its card has today (`daily-hints.ts`), which is the name the script writes the file by.
+  The older name that the schedule keeps for a bird whose name was corrected (`KNOWN_AS`) is the schedule's alone: asked by it, the file would have no sentence for such a bird.
   `node scripts/daily/hints.mjs` makes the file from the card data and the language files and prints how many cards have a sentence and how many have none.
   `--check` writes nothing and says whether the file is what the script makes, and `--tables <folder>` writes what was changed and what was left out as tables for a reader.
   The rule is typed in the script.
   Where a text names its bird, by the whole name or by the end of it, the name gives way to "this bird", "these birds", "bird" or "birds", and nothing else of the text changes.
   A text that still holds a word of the bird's English name or of its scientific name after that has no sentence.
-  The page finds a bird's sentence by the scientific name its card has today (`daily-hints.ts`), which is the name the script writes the file by.
-  The older name that the schedule keeps for a bird whose name was corrected (`KNOWN_AS`) is the schedule's alone: asked by it, the file would have no sentence for such a bird.
   Neither has a text that reads badly without the name or says something else without it.
   The script's typed list (`NO_SENTENCE`) names each such card with its reason, and the script stops at a card that is in neither.
   A word counts as a name's word as it stands,
@@ -11318,6 +11323,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   where they begin with the same four letters,
   or three in two short words,
   and where one holds the other or the other less its ending.
+  **For the name the language itself gives the bird the net is wider.**
+  Such a name is often one word made of several, and its kind's word comes back in other words made the same way, with an ending of any length.
+  So a word of the text is the name's as well where the two share a run of four letters, wherever it stands in either ("hackspettar" and "Guldspett", "haikaroista" and "Pikkuhaikara").
+  It is the name's where the name word's last three letters stand at its end, one or two letters before its end or at its beginning ("gräsänder" and "Stillahavssvartand").
+  Both are asked of the two words as they are, and once more with a doubled letter read once, "z" as "s" and "v" as "f", which is how a kind's word changes when it is bent ("tikat" and "Kultatikka").
+  Most of what the wider net takes is chance ("pero" and "carpintero"), and such a text shows the English sentence.
+  Against the bird's English name and its scientific name a like run of letters was chance in every listed text that had one, so the wider net is not asked of them.
+  **A rule by letters does not find a kind's word that changes in another way when it is bent**, as the Finnish "kurki" does in "kurjet": the nets that were run over the listed texts found none.
   A language's text is shown as the card has it: no word of it is changed.
   **After a change of the card data or of a language's file, run `node scripts/daily/hints.mjs`**: `test/daily-hints.test.mjs` fails until the file is what the script makes.
   The page puts the lines together in `hintLines` of `daily-page.component.ts`,

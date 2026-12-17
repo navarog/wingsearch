@@ -391,14 +391,32 @@ export const NO_SPACES = ['ja', 'zh', 'zh-Hans', 'zh-Hant', 'th', 'lo', 'km', 'm
 /** The words of a text in any script: letters and marks, lower case, without the marks that belong to no one script. */
 export const anyWords = text => text.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().split(/[^\p{L}\p{M}]+/u).filter(Boolean)
 
+/** Whether two words, as their letters, share a run of `least` letters or more, wherever it stands in either. */
+const shareRun = (letters, other, least = 4) => letters.some((_, at) => at + least <= letters.length && other.includes(letters.slice(at, at + least).join('')))
+
+/**
+ * A word's letters as a kind's word keeps them when it is bent: a doubled letter once, "z" as "s"
+ * and "v" as "f" ("tikka" and "tikat", "gans" and "ganzen", "duif" and "duiven").
+ */
+const folded = letters => letters.map(letter => letter === 'z' ? 's' : letter === 'v' ? 'f' : letter).filter((letter, at, all) => letter !== all[at - 1])
+
 /**
  * Whether a translated text's word is a name's word, for a language that bends its words. A name's
  * word of one or two letters is none ("de", "à"). Else: the word itself; two words that begin
  * alike, by four letters, or by three where neither is more than three letters longer ("sowa" and
  * "sowy", "uil" and "uilen"); or one inside the other, whole or less its last one or two letters,
- * with four letters left (a compound name: "Eulen" and "Kreischeule"). For a word of the name the
- * language itself gives the bird (`own`), three letters are enough at the name's end, where a
- * compound has its kind's word ("uilen" and "Kerkuil").
+ * with four letters left (a name written as one word: "Eulen" and "Kreischeule").
+ *
+ * For a word of the name the language itself gives the bird (`own`) the net is wider. Such a name
+ * is often one word made of several, and its kind's word comes back in other words made the same
+ * way, with an ending of any length. So there a text's word is the name's word as well where the
+ * two share a run of four letters or more, wherever it stands in either ("hackspettar" and
+ * "Guldspett", "haikaroista" and "Pikkuhaikara", "hornartige" and "Nashornalk"); where the text's
+ * word, as it is or less its last one or two letters, ends with the name word's last three letters
+ * ("uilen" and "Kerkuil", "gräsänder" and "Stillahavssvartand"); and where it begins with them.
+ * All three are asked of the two words as they are and once more as `folded` reads them ("tikat"
+ * and "Kultatikka"). Most of what the wider net takes is chance ("pero" and "carpintero"). Such a
+ * text shows the English sentence, which is no fault; a kind's word that slips through is one.
  */
 export function sameAnyWord(textWord, nameWord, own = false) {
   const text = [...textWord]
@@ -410,7 +428,13 @@ export function sameAnyWord(textWord, nameWord, own = false) {
   if (alike >= 4 || (alike === 3 && text.length <= 6 && name.length <= 6)) return true
   const cut = (letters, least = 4) => [0, 1, 2].map(off => letters.slice(0, letters.length - off)).filter(left => left.length >= least)
     .map(left => left.join(''))
-  if (own && cut(text, 3).some(part => nameWord.endsWith(part))) return true
+  if (own) {
+    const wider = (word, of) => {
+      const end = of.slice(-3).join('')
+      return shareRun(word, of.join('')) || word.join('').startsWith(end) || cut(word, 3).some(part => part.endsWith(end))
+    }
+    return wider(text, name) || wider(folded(text), folded(name))
+  }
   return cut(text).some(part => nameWord.includes(part)) || cut(name).some(part => textWord.includes(part))
 }
 
@@ -424,7 +448,7 @@ export function sameAnyWord(textWord, nameWord, own = false) {
  *   - the bird's English sentence is the printed one: where the printed text names the bird, its
  *     translation does too, in a form no rule here can be sure to find;
  *   - the text holds no word of the bird's name in the language, of its English name or of its
- *     scientific name (`sameAnyWord`).
+ *     scientific name (`sameAnyWord`, with its wider net for the name in the language).
  * `birds` is the `birds` of the language's file.
  */
 export function ownOf(code, birds, pool) {
