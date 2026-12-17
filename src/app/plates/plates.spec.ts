@@ -54,7 +54,7 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
-  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_FILE_DATA_SOFTWARE_FILE,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_FILE_DATA_SOFTWARE_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2222,6 +2222,31 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a name tied through a printed catalogue that enters the very plate (answered on 17 December 2026).
+      describe('a name tied through a printed catalogue that enters the very plate', () => {
+        const entered: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'Threskiornis strictipennis', first: 'Ibis molucca' }
+        const told = 'A printed catalogue enters this plate under Threskiornis strictipennis, the name its own book gives it, '
+          + 'in the list of names under the heading of one species. The same list has Ibis molucca, which Wikispecies gives '
+          + 'as the name this card\'s species was first described under. The catalogue is quoted as a machine read its scan, '
+          + 'the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.'
+
+        it('says under which name the catalogue enters the plate, how its list reaches the card\'s bird and what the tie rests on', () => {
+          expect(groundFacts(noted(entered), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE.match(/\{\w+\}/g)).toEqual(['{name}', '{first}'])
+          // It does not say that the catalogue's plate is this plate for certain, and it says what was not asked.
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE).not.toMatch(/for certain|is this plate|the same plate/)
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE)
+            .toMatch(/as a machine read its scan.*Wikispecies, which volunteers write.*no present-day authority was asked/)
+        })
+
+        it('puts both names where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Ein gedruckter Katalog führt diese Tafel unter {name}, in einer Liste mit {first}.'
+          expect(groundFacts(noted(entered), words => words === NOTE_NAME_TIE_CATALOGUE_PLATE ? german : words))
+            .toEqual(['Ein gedruckter Katalog führt diese Tafel unter Threskiornis strictipennis, in einer Liste mit Ibis molucca.'])
+          const lost = 'Ein gedruckter Katalog führt diese Tafel unter {name}.'
+          expect(groundFacts(noted(entered), words => words === NOTE_NAME_TIE_CATALOGUE_PLATE ? lost : words)).toEqual([told])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2466,7 +2491,7 @@ describe('historical plates', () => {
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
-          'maker-not-a-person', 'date-of-the-album']
+          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -231,6 +231,7 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
+  | { kind: 'name-tie-catalogue-plate', name: string, first?: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -979,6 +980,19 @@ export const NOTE_MAKER_NOT_A_PERSON = phrase('The artist\'s name in this credit
 export const NOTE_DATE_OF_THE_ALBUM = phrase('The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.')
 
 /**
+ * A name tied through a printed catalogue that enters the very plate (answered on 17 December 2026),
+ * for a leaf of a book on which no name was read: a printed catalogue cites the plate's own work,
+ * volume and plate under the name its own book gives the plate, under the heading of one species,
+ * and the list of names under that heading has a name that Wikispecies gives as the one the card's
+ * species was first described under. `{name}` is the name the plate is entered under and `{first}`
+ * that first name. The sentence does not say that the catalogue's plate is this plate for certain:
+ * it says what the catalogue enters, that it is quoted as a machine read its scan, on what the last
+ * step rests, and that no present-day authority was asked.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE = phrase('A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card\'s species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1138,6 +1152,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'volume-margins-cropped': return { text: NOTE_VOLUME_MARGINS_CROPPED, place: '{says}', fill: note.says }
     case 'maker-not-a-person': return { text: NOTE_MAKER_NOT_A_PERSON }
     case 'date-of-the-album': return { text: NOTE_DATE_OF_THE_ALBUM }
+    // eslint-disable-next-line max-len
+    case 'name-tie-catalogue-plate': return { text: NOTE_NAME_TIE_CATALOGUE_PLATE, place: '{name}', fill: note.name, second: { place: '{first}', fill: note.first } }
     default: return null
   }
 }

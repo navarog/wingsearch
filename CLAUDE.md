@@ -1997,6 +1997,7 @@ the credits are what the records give,
 every plate is a file of Wikimedia Commons or a leaf of a book at the Internet Archive,
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
 only the picture of a leaf may have a query in its address,
+the picture of a leaf of a plate's own book is a row of a book only where a note read a line on it twice,
 and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
@@ -3180,6 +3181,50 @@ also where the page holds them,
 on a page that shows such a table,
 on a page that lists two versions,
 and with a comment that the file history's entry does not hold.
+It runs the import on the kind for a name tied through a printed catalogue that enters the very plate,
+on the made-up leaf of a book:
+which passes with the name the plate is entered under and the first name in its credit,
+also where the catalogue's text lies under a machine of the Internet Archive and with a Roman plate number,
+and is refused with a quoted line that is the next heading or another numbered heading,
+without a quote of the heading,
+without the two headings,
+with a line that cites another author,
+another work of the same author,
+a short form that stops before the title's last word or another year,
+on a record whose book has no creator,
+with a line that cites another plate or none,
+with a list of plates that gives the name another number,
+with a line of the list for another name,
+with two readings of the list that differ,
+with one reading,
+with a list of another volume or a list that is no picture of a leaf,
+without a plate number or with one in words,
+with a catalogue's line without the name,
+with a first name that the catalogue's words do not hold,
+that Wikispecies does not give as the protonym or gives in another spelling,
+without words of Wikispecies,
+with the page Wikispecies has for another species,
+without a first name,
+with the name itself as the first name,
+with a catalogue whose list has the card's scientific name,
+without words of the plate's own book that hold the name,
+with another word for what gives the name,
+with the card's own name or a name of three words,
+with words of two catalogues,
+with the plate's own book in the catalogue's place,
+with a quote of a field of the plate's own page or of the page of another file,
+with nothing quoted,
+beside the kind for a tie through the plate's own book,
+beside the name the plate prints,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where every word quoted from the catalogue stands between the note's two headings in the made-up text of the catalogue's scan,
+and is refused with the citing line under the next heading,
+with a heading that the text does not have,
+with a catalogue's text that is no row of the fetch table,
+and with a picture of the list of plates that is no row.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -19943,6 +19988,60 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its second wording is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE_FILE` in `plates.service.ts`).
   No plate came in with the form itself.
   The Willie-Wagtail's plate (card 356) carries a note of this form since 16 December 2026, which came into the pack with it.
+  **Kinds of note that were answered on 17 December 2026** say what a visitor has to be told of a plate that no kind could say.
+  `name-tie-catalogue-plate`:
+  a name tied through a printed catalogue that enters the very plate;
+  the plate is a leaf of a book on which no name was read,
+  and its own book gives it a name;
+  under the heading of one species a printed catalogue cites the plate's work,
+  its volume and its plate under that name,
+  and the list of names under the same heading has a name that the page Wikispecies has for the card's scientific name gives as the protonym,
+  the name the species was first described under;
+  the note has the name under which the catalogue enters the plate (`name`),
+  what gives the plate that name (`by`: `book`),
+  the first name (`first`),
+  the plate's number as the volume's list of plates letters it (`plate`),
+  that list's line as each of two readers read it on the picture of its leaf (`list`),
+  the catalogue's heading of the one species and the heading that follows (`heading`, `next`),
+  and the words of three places,
+  each quoted with its address:
+  the text of the scan of one printed catalogue,
+  the text of the scan of the plate's own book and that page of Wikispecies;
+  the credit's sentence says under which name the catalogue enters the plate and that its own book gives it that name,
+  that the same list has the first name,
+  which Wikispecies gives as the name the card's species was first described under,
+  that the catalogue is quoted as a machine read its scan,
+  that the last step rests on Wikispecies,
+  which volunteers write,
+  and that no present-day authority was asked.
+  It does not say that the catalogue's plate is this plate: that stays a judgement of the words quoted.
+  The import refuses the note on a file of Wikimedia Commons,
+  with a quoted line of the catalogue that is a heading itself,
+  without a quote of the heading,
+  where the line quoted with the name does not cite the record's work,
+  by the surname of the creator that the record of the book names (`pageSays.creator`),
+  by a short form of the record's work (`work`) and by the year of the record's date (`date`) in round brackets,
+  where that line does not cite the plate's number after "pl.",
+  which a machine reads as "pi." as well,
+  where the two readings of the list's line differ,
+  do not hold the name or do not end with the number,
+  where the list is read on no picture of a leaf of the plate's own book,
+  where no quoted words of the catalogue hold the name or the first name,
+  where the catalogue's words hold the card's scientific name,
+  where the words of Wikispecies do not hold the first name letter for letter as the protonym,
+  where no words of the plate's own book hold the name,
+  with words of two catalogues or of a page that is none of the three,
+  beside another note on how a name is tied,
+  beside `printedName` or `nameOfAnother`,
+  and with a sentence typed into it.
+  `check-fetched.py` finds every word quoted from the catalogue between the note's two headings in the fetched text of its scan,
+  and holds the picture of the leaf with the list of plates to being a row of the fetch table.
+  **The picture of a leaf on which a note read a line twice is a row of a book in the fetch table**,
+  with the query that a leaf's picture has in its address:
+  `test/plates.test.mjs` takes such a row only where a note of a plate from the same book reads a line on it (`list`),
+  and nothing quotes it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

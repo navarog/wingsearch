@@ -16204,6 +16204,9 @@
     },
     "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.": {
       "Translated": null
+    },
+    "A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.": {
+      "Translated": null
     }
   },
   "parameters": {

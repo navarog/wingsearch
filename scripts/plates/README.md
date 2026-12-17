@@ -3036,6 +3036,13 @@ which the page Wikispecies has for the card's scientific name gives as the name 
 first described under. The credit says each step, what the page of the scan names, and what the
 tie rests on (`name-tie-catalogue`). "How a name is tied", below, has it.
 
+*A name tied through a printed catalogue that enters the very plate* (answered on 17 December
+2026). A leaf of a book on which no name was read, whose own book gives it a name: under the
+heading of one species a printed catalogue cites the plate's work, volume and plate under that
+name, and the list of names under that heading has a name that the page Wikispecies has for the
+card's scientific name gives as the name the species was first described under. The credit says
+under which name the catalogue enters the plate, how its list reaches the card's bird, and what
+the tie rests on (`name-tie-catalogue-plate`). "How a name is tied", below, has it.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3173,6 +3180,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `volume-margins-cropped` | a leaf of a book whose record at the Internet Archive, the library's record of the scanned copy, says that some of its plates have cropped margins, and does not say which | the record's words, with their field | "The library's record of the scanned book says: "…". It does not say which plates, so whether this plate is one of them is not known.", with the record's own words on the margins |
 | `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." |
 | `date-of-the-album` | the date of its credit is a span of two years that the date field of its own page gives, which is the span the title of the album ends with, and no reading of the sheet found a year on it | the words of the page's date field and the title of the album, each as the record quotes it; no year of the sheet and nothing else | "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." |
+| `name-tie-catalogue-plate` | a leaf of a book on which no name was read, whose own book gives it a name; under the heading of one species a printed catalogue cites the plate's work, volume and plate under that name, and the list of names under the same heading has a name that Wikispecies gives as the one the card's species was first described under | the name the plate is entered under and what gives the plate that name (`by`: `book`), the first name, the plate's number with the line of the volume's list of plates as each of two readers read it on the picture of its leaf, the catalogue's heading and the heading that follows, and the words of the catalogue (the heading, the line that cites the plate's work, the line with the first name), of the plate's own book and of the page Wikispecies has for the card's scientific name | "A printed catalogue enters this plate under …, the name its own book gives it, in the list of names under the heading of one species. The same list has …, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5508,6 +5516,79 @@ writes the record. `test/plates.test.mjs` fails on such a note with a quote of a
 that says that the last step rests on Wikispecies. The sentence is a row of the translators'
 sheets that no language has translated. No plate came in with the kind itself.
 
+**`name-tie-catalogue-plate`: a printed catalogue enters the very plate under the heading of one
+species** (answered on 17 December 2026). The British Museum's *Catalogue of the Birds* cites
+plates of older books by author, work, volume, plate and year, each under a name, in the list of
+names of the species it takes the plate for. Where no name was read on a leaf, its own book gives
+it one (the heading of its leaf of text, the volume's list of plates), and the catalogue's entry
+of that very plate is what ties the name:
+
+```json
+"notes": [{ "kind": "name-tie-catalogue-plate", "name": "Ardea minor", "by": "book", "first": "Ardea mokoho",
+            "plate": "12",
+            "list": { "in": "https://ia800000.us.archive.org/BookReader/BookReaderImages.php?id=…&page=n9_w960.jpg",
+                      "readings": ["Ardea minor . . . Little Bittern . . . . 12", "Ardea minor . . . Little Bittern . . . . 12"] },
+            "heading": "7. Botaurus mokoho.", "next": "8. Botaurus stellaris.",
+            "quotes": [{ "in": "https://…/catalogueofbirds…_hocr_searchtext.txt.gz", "words": "7. Botaurus mokoho." },
+                       { "in": "https://…/catalogueofbirds…_hocr_searchtext.txt.gz", "words": "Ardea mokoho, Vieill. N. Diet. xiv. p. 440 (1817)" },
+                       { "in": "https://…/catalogueofbirds…_hocr_searchtext.txt.gz", "words": "Ardea minor, Example, M. Hist. Sh. B. ii. pi. 12 (1862)" },
+                       { "in": "https://…/the-plates-own-book_djvu.txt", "words": "ARDEA MINOR. Little Bittern." },
+                       { "in": "https://species.wikimedia.org/wiki/Botaurus_lentiginosus", "words": "Ardea mokoho (protonym)" }] }]
+```
+
+`name` is the name under which the catalogue enters the plate, and `by` says what gives the plate
+that name: `book`, its own book, whose words are quoted from the text of its scan. `first` is a
+name of the catalogue's list that the page Wikispecies has for the card's scientific name gives
+as the protonym, the name the species was first described under. `plate` is the plate's number
+as the volume's list of plates letters it, and `list` has that list's line as each of two
+readers read it on the picture of its leaf: the picture is a leaf of the plate's own book and a
+row of a book in the fetch table (below). `heading` and `next` are the catalogue's heading of
+the one species and the heading that follows its list of names. Every quote has an address
+(`in`) and no field, and is of one of three places: the text of the scan of ONE printed
+catalogue, which is not the plate's own book; the text of the scan of the plate's own book; and
+that page of Wikispecies.
+
+**The cited work is the record's work.** The line quoted with the name is held against three
+fields of the record: it has the surname of the creator that the record of the book names
+(`pageSays.creator`, up to its first comma); after it a short form of the record's work (`work`),
+words that each begin a word of the title, in the title's order, down to its last word ("B.
+Austr." for *The Birds of Australia*); and the year of the record's date (`date`) in round
+brackets. It cites the plate's number after "pl.", which a machine reads as "pi." as well, and
+the number is the one both readings of the list's line end with.
+
+The import refuses the note on a file of Wikimedia Commons; with a quoted line of the catalogue
+that is the next heading or begins as a numbered heading does (the words are from under ONE
+heading); without a quote of the heading; where the line quoted with the name does not cite the
+record's work or its plate; where the two readings of the list's line differ, do not hold the
+name or do not end with the number; where the list is read on no picture of a leaf of the
+plate's own book; where no quoted words of the catalogue hold the name, by its letters, or the
+first name, as a whole name; where the catalogue's words hold the card's scientific name (the
+list then reaches the card's bird by that name); where the words of Wikispecies do not hold the
+first name letter for letter as the protonym; where no words of the plate's own book hold the
+name; with words of two catalogues or of a page that is none of the three; beside another note
+on how a name is tied, beside `printedName` or `nameOfAnother`; and with a sentence or anything
+else typed into it. **`check-fetched.py` finds every word quoted from the catalogue between the
+note's two headings in the fetched text of its scan**, so that a line from under another
+heading is refused where the fetched files are, and holds the picture of the leaf with the list
+of plates to being a row of the fetch table.
+
+**The picture of a leaf on which a note read a line twice is a row of a book.** The fetch table
+had pictures of leaves as the renditions of plates alone. A leaf of the plate's own book on
+which a note read a line twice (the volume's list of plates, under `list`) is a row without a
+card, of the kind `book`, with the query that a leaf's picture has in its address;
+`test/plates.test.mjs` takes such a row only where a note of a plate from the same book reads a
+line on it, and where nothing quotes it: no script reads a picture, and the readings are the
+note's.
+
+The credit is given the name and the first name, and its sentence says under which name the
+catalogue enters the plate and that its own book gives it that name, that the same list has the
+first name, which Wikispecies gives as the name the card's species was first described under,
+that the catalogue is quoted as a machine read its scan, that the last step rests on Wikispecies,
+which volunteers write, and that no present-day authority was asked. **That the catalogue's
+plate is this plate stays a judgement of the words quoted**, written down in the note, and the
+sentence does not say it. The kind is not one of those whose `name` the rule for one numbered
+figure of a sheet of several reads. No plate came in with the kind itself, and the rule is shown
+on the made-up leaf of a book.
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the
 plate); quoted words that the fetched page does not hold (`check-fetched.py`); a tie to another

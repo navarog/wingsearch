@@ -2400,7 +2400,17 @@ ATTRIBUTED = re.compile(r'\battribut(?:ed|ion|ions)\b', re.I)
 # that the year in which this sheet was drawn was read nowhere. It says nothing of a print or of a publication: the
 # kinds for a year of a volume, an edition or a whole work tell when a plate was printed, and are for prints.
 DATE_OF_THE_ALBUM = 'date-of-the-album'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM)
+# A name tied through a printed catalogue that enters the very plate (answered on 17 December 2026). The plate is a
+# leaf of a book. Under the heading of ONE species a printed catalogue cites the plate's own work, with its volume
+# and its plate, under a name; and the list of names under the same heading reaches the card's bird: here by a name
+# that the page Wikispecies has for the card's species gives as the name the species was first described under. The
+# name under which the plate is cited is the one its own book gives it, where no name was read on the plate. Every
+# word of the catalogue is quoted from the text of its scan, as a machine read it, from under the one heading; the
+# plate's number is the one two readings of the volume's list of plates give. That the catalogue's plate is this
+# plate stays a judgement of the words quoted, written down in the note. The kind is not one of those whose name
+# the rule for one numbered figure of a sheet of several reads (NAMES_TIED_TO_THE_BIRD): no card needs it there.
+NAME_TIE_CATALOGUE_PLATE = 'name-tie-catalogue-plate'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -6530,6 +6540,184 @@ def album_date_problems(record, note, kinds):
     return found
 
 
+def cited_plates(words):
+    """The numbers of the plates a line cites after "pl." (a machine reads the word as "pi." as well), in small letters."""
+    return [number.lower() for number in re.findall(r'(?<![^\W\d_])p[li]\.\s*(\d+|[ivxlcIVXLC]+)(?![^\W_])', words)]
+
+
+def work_not_cited(words, record):
+    """Why a line of a catalogue does not cite the record's work, or nothing where it cites it. A catalogue cites a
+    work by its author's surname, a short form of its title, its volume and plate, and its year in round brackets
+    ("Gould, B.Austr. vi. pl. 46 (1848)"). Three things are held, each against a field of the record: the surname is
+    the creator's of the record of the book ("pageSays.creator", up to its first comma); the words that follow it are
+    each the beginning of a word of the record's work ("work"), in the title's order, the last of them of the title's
+    last word; and the year is the record's ("date"), in round brackets."""
+    surname = text((record.get('pageSays') or {}).get('creator')).split(',')[0].strip()
+    year, title = text(record.get('date')), title_words(text(record.get('work'))).split()
+    if not surname or not year or not title:
+        return 'the record names no creator of its book ("pageSays.creator"), no date or no work to hold the citation against'
+    after = re.split(rf'(?<![^\W\d_]){re.escape(surname)}(?![^\W\d_])', words, maxsplit=1)
+    if len(after) != 2:
+        return f'the line does not have {surname}, whom the record of the book names as its creator ("pageSays.creator")'
+    at, short = 0, []
+    for token in re.findall(r'[^\W\d_]+', unmarked(after[1].lower())):
+        ahead = next((place for place in range(at, len(title)) if title[place].startswith(token)), None)
+        if ahead is None:
+            break
+        at, short = ahead + 1, short + [token]
+    if not short or at != len(title):
+        return (f'after {surname} the line has no short form of {text(record.get("work"))!r}, the record\'s work ("work"): words that '
+                f'each begin a word of the title, in the title\'s order, down to its last word')
+    if f'({year})' not in words:
+        return f'the line does not have ({year}), the year of the record\'s date ("date"), in round brackets'
+    return None
+
+
+def catalogue_plate_problems(record, note, kinds):
+    """A note on a name tied through a printed catalogue that enters the very plate (NAME_TIE_CATALOGUE_PLATE, answered
+    on 17 December 2026), for a leaf of a book. Nobody settled such a tie by hand against a list of today, so every
+    step of it is quoted, and none is inferred.
+
+    "name" is the name under which the catalogue enters the plate, and "by" says what gives the plate that name: its
+    own book ("book"), where no name was read on the plate. "plate" is the plate's number as the volume's list of
+    plates letters it, and "list" has that list's line as each of two readers read it on the picture of its leaf
+    ("in", "readings"). "heading" and "next" are the heading of the ONE species under which the catalogue cites the
+    plate and the heading that follows its list of names. "first" is a name of that list which Wikispecies gives as
+    the name the card's species was first described under. The words quoted ("quotes", each with "in" and no field)
+    are of three places and no other: the text of the scan of ONE printed catalogue, which is not the plate's own
+    book (the heading itself; the line that cites the plate's work under the name, with the plate's number; the line
+    that holds the first name); the text of the scan of the plate's own book, which gives the plate the name; and the
+    page Wikispecies has for the card's scientific name, which gives the first name as the protonym.
+
+    What the refusals read, each field by its name: the cited work is held against "pageSays.creator", "work" and
+    "date" of the record (work_not_cited()); the plate's number against "plate" and the two readings under "list";
+    the names against the words quoted. That the catalogue's plate is this plate stays a judgement of the words
+    quoted; the check of the fetched files finds every quoted word of the catalogue between the two headings there.
+    The credit's sentence says under which name the catalogue enters the plate and what gives the plate that name,
+    how the list reaches the card's bird, that the catalogue is quoted as a machine read its scan, that the last
+    step rests on Wikispecies, and that no present-day authority was asked.
+    """
+    kind, found = NAME_TIE_CATALOGUE_PLATE, []
+    name, first, plate = text(note.get('name')), text(note.get('first')), text(note.get('plate'))
+    heading, following = text(note.get('heading')), text(note.get('next'))
+    scientific = text(record.get('scientific'))
+    page = WIKISPECIES + scientific.replace(' ', '_')
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    scanned = lambda address: SCAN_TEXT.fullmatch(address).group(1) if SCAN_TEXT.fullmatch(address) else None
+    own_text = lambda address: bool(item) and scanned(address) == item.group(1)
+    if not from_a_book(record) or not item:
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose work, volume and plate a printed '
+                     f'catalogue cites; a file of {COMMONS} is tied by its own page or by a catalogue\'s list ("{NAME_TIE_CATALOGUE}")')
+    if not SCIENTIFIC_NAME.fullmatch(name) or len(name.split()) != 2:
+        found.append(f'"notes" ({kind}): "name", the name under which the catalogue enters the plate: a scientific name of two words, '
+                     f'which the credit gives')
+    elif scientific and lettered(name) == lettered(scientific):
+        found.append(f'"notes" ({kind}): {name!r} is the card\'s scientific name: a plate that its own book or a catalogue gives the '
+                     f'card\'s name is tied plainly ("{NAME_TIE_BOOK}"), and this note is for a plate under another name')
+    if note.get('by') != 'book':
+        found.append(f'"notes" ({kind}): "by", what gives the plate the name under which the catalogue enters it: "book", the plate\'s '
+                     f'own book, where no name was read on the plate')
+    if not SCIENTIFIC_NAME.fullmatch(first) or len(first.split()) != 2:
+        found.append(f'"notes" ({kind}): "first", a name of the catalogue\'s list, a scientific name of two words, which Wikispecies '
+                     f'gives as the name the card\'s species was first described under')
+    elif lettered(first) in (lettered(scientific), lettered(name)):
+        found.append(f'"notes" ({kind}): {first!r} is the card\'s scientific name or the name the catalogue enters the plate under: '
+                     f'"first" is another name of the same list')
+    listed = note.get('list') if isinstance(note.get('list'), dict) else {}
+    readings = listed.get('readings')
+    readings = [text(reading) for reading in readings] if isinstance(readings, list) else []
+    if not re.fullmatch(r'\d+|[IVXLC]+', plate):
+        found.append(f'"notes" ({kind}): "plate", the plate\'s number as the volume\'s list of plates letters it: Arabic figures, or a '
+                     f'Roman number in capitals')
+    elif not (isinstance(note.get('list'), dict) and set(listed) == {'in', 'readings'} and len(readings) == 2 and all(readings)):
+        found.append(f'"notes" ({kind}): "list", the line of the volume\'s list of plates: the address of the picture of that leaf '
+                     f'("in") and the line as each of two readers read it there ("readings"), and nothing else')
+    else:
+        picture = re.fullmatch(r'https://[\w.-]+\.archive\.org/BookReader/BookReaderImages\.php\?id=([\w.-]+)&\S+', text(listed.get('in')))
+        if not picture or not item or picture.group(1) != item.group(1):
+            found.append(f'"notes" ({kind}): "list" is read on the picture of a leaf of the plate\'s own book in the {ARCHIVE}\'s book '
+                         f'reader ("in"): a list of plates of another volume than the record\'s gives this plate no number')
+        if plain(readings[0]) != plain(readings[1]):
+            found.append(f'"notes" ({kind}): the two readings of the list\'s line differ ({readings[0]!r} and {readings[1]!r}): the '
+                         f'plate\'s number is the one both readers read')
+        elif name and not holds_by_letters(readings[0], name):
+            found.append(f'"notes" ({kind}): the line of the list of plates does not hold {name!r}: the number of another name\'s plate '
+                         f'is not this plate\'s')
+        elif not re.search(rf'(?<![^\W_]){re.escape(plate)}\W*$', readings[0], re.IGNORECASE):
+            found.append(f'"notes" ({kind}): the line of the list of plates does not end with {plate}, the number the note gives the '
+                         f'plate: the number is the one the volume\'s list of plates gives')
+    if not heading or not following or heading == following:
+        found.append(f'"notes" ({kind}): "heading" and "next", the heading of the one species under which the catalogue cites the '
+                     f'plate and the heading that follows its list of names, as they stand in the text of the catalogue\'s scan')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    plain_in = lambda quote: 'field' not in quote and text(quote.get('in'))
+    wikispecies = [quote for quote in quotes if plain_in(quote) == page]
+    book = [quote for quote in quotes if plain_in(quote) and own_text(text(quote.get('in')))]
+    printed = [quote for quote in quotes if plain_in(quote) and SCAN_TEXT.fullmatch(text(quote.get('in'))) and quote not in book]
+    if unquoted or not scientific or not SCIENTIFIC_NAME.fullmatch(name) or not SCIENTIFIC_NAME.fullmatch(first) or not heading or not following:
+        pass
+    elif len(wikispecies) + len(book) + len(printed) != len(quotes):
+        stray = next(quote for quote in quotes if quote not in wikispecies and quote not in book and quote not in printed)
+        found.append(f'"notes" ({kind}): the words quoted are of the text of a printed catalogue\'s scan at the {ARCHIVE}, of the text of '
+                     f'the scan of the plate\'s own book and of the page Wikispecies has for the card\'s scientific name ({page}), each '
+                     f'with its address ("in") and no field, and of no other page: {text(stray.get("in")) or repr(stray)} is none of the three')
+    elif len({quote['in'] for quote in printed}) != 1:
+        found.append(f'"notes" ({kind}): the words quoted are of {len({quote["in"] for quote in printed})} texts of a catalogue\'s scan: '
+                     f'the note is for ONE printed catalogue, which is not the plate\'s own book, and every quote of it has the '
+                     f'address of the same text')
+    elif not any(plain(quote['words']) == plain(heading) for quote in printed):
+        found.append(f'"notes" ({kind}): no words quoted from the catalogue are its heading ({heading!r}): the heading of the one '
+                     f'species is quoted')
+    elif any(plain(quote['words']) != plain(heading) and (plain(quote['words']) == plain(following) or re.match(r'\d[\d ]*\.\s', quote['words']))
+             for quote in printed):
+        second = next(quote['words'] for quote in printed if plain(quote['words']) != plain(heading)
+                      and (plain(quote['words']) == plain(following) or re.match(r'\d[\d ]*\.\s', quote['words'])))
+        found.append(f'"notes" ({kind}): {second!r} is a heading itself: the words quoted from the catalogue are from under ONE '
+                     f'heading, and a line from under the next ties nothing')
+    elif any(holds_name(quote['words'], scientific) for quote in printed):
+        found.append(f'"notes" ({kind}): the catalogue\'s words hold {scientific}, the card\'s scientific name: the list then reaches the '
+                     f'card\'s bird by that name, and "first" and the step through Wikispecies are left out')
+    elif not any(holds_by_letters(quote['words'], name) for quote in printed):
+        found.append(f'"notes" ({kind}): no words quoted from the catalogue hold {name!r} by their letters: the line that cites the '
+                     f'plate\'s work under that name is quoted')
+    elif all(work_not_cited(quote['words'], record) for quote in printed if holds_by_letters(quote['words'], name)):
+        why = next(work_not_cited(quote['words'], record) for quote in printed if holds_by_letters(quote['words'], name))
+        found.append(f'"notes" ({kind}): the line quoted with {name!r} does not cite the record\'s work: {why}. A catalogue that cites '
+                     f'another work under the name enters another plate')
+    elif re.fullmatch(r'\d+|[IVXLC]+', plate) and not any(
+            plate.lower() in cited_plates(quote['words']) for quote in printed
+            if holds_by_letters(quote['words'], name) and not work_not_cited(quote['words'], record)):
+        found.append(f'"notes" ({kind}): the line that cites the record\'s work under {name!r} does not cite plate {plate} ("pl. '
+                     f'{plate.lower()}"), the number the volume\'s list of plates gives this plate: the catalogue enters another plate')
+    elif not any(holds_name(quote['words'], first) for quote in printed):
+        found.append(f'"notes" ({kind}): no words quoted from the catalogue hold {first!r} as a whole name: the first name is quoted '
+                     f'from the same list')
+    elif not wikispecies:
+        found.append(f'"notes" ({kind}): no words are quoted from the page Wikispecies has for {scientific} ("in": {page}): the last '
+                     f'step of the tie is that page\'s, and it is quoted')
+    elif not any(re.search(rf'(?<![^\W\d_]){re.escape(first)}(?![^\W\d_])', quote['words']) and PROTONYM in quote['words'].lower() for quote in wikispecies):
+        found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies for {scientific} do not hold {first!r} letter '
+                     f'for letter as the protonym, the name the species was first described under: the list\'s first name ties '
+                     f'nothing otherwise')
+    elif not any(holds_by_letters(quote['words'], name) for quote in book):
+        found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book hold {name!r} by their letters: where '
+                     f'the note says that the plate\'s own book gives it the name ("by": "book"), the book\'s words are quoted')
+    beside = [said for said in NAMES_TIED_TO_THE_BIRD + (RACE_NOT_TOLD, NAME_WORD_UNSURE, NAME_TIE_PIECES) if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): one note on how the plate\'s name is tied: beside "{beside[0]}" this note is left out')
+    if ANOTHER_BIRD in kinds:
+        found.append(f'"notes" ({kind}): a plate whose own page says that it shows another bird than the card\'s ("{ANOTHER_BIRD}") '
+                     f'is tied to the card by no name')
+    if 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the note says under which name a catalogue enters the plate, a name its own book gives it '
+                     f'where none was read on the plate: beside "{"printedName" if "printedName" in record else "nameOfAnother"}", '
+                     f'a name that was read on the plate, it is left out')
+    if set(note) - {'kind', 'name', 'by', 'first', 'plate', 'list', 'heading', 'next', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "name", "by", "first", "plate", "list", "heading", "next" and "quotes", and nothing '
+                     f'else: no sentence on the tie is typed into the note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -6878,6 +7066,9 @@ def notes_problems(record):
         elif kind == DATE_OF_THE_ALBUM:
             # The page's date field, which gives a span of two years, and the title of the album, which ends with that span.
             found += album_date_problems(record, note, kinds)
+        elif kind == NAME_TIE_CATALOGUE_PLATE:
+            # The name, what gives the plate that name, the plate's number with two readings of the list of plates, the catalogue's one heading and its words, and the words of Wikispecies.
+            found += catalogue_plate_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -7039,10 +7230,13 @@ def notes_credit(record):
              NAME_TIE_OTHER_FILE_CATEGORY: 'name', NAME_TIE_CATALOGUE: 'name',
              MAKER_BY_SIGNATURE: 'name', DEDICATION_BESIDE_GROUND: 'holder', ONE_FIGURE_OF_SEVERAL: 'figure',
              AUTHOR_NOT_CREDITED: 'author',
-             WHICH_FIGURE: 'figure', MAKER_OR_DIRECTION: 'maker', OTHER_KIND_LEFT_OUT: 'title'}
+             WHICH_FIGURE: 'figure', MAKER_OR_DIRECTION: 'maker', OTHER_KIND_LEFT_OUT: 'title',
+             NAME_TIE_CATALOGUE_PLATE: 'name'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
+              # the name of the catalogue's list that Wikispecies gives as the one the card's species was first described under
+              **({'first': note['first'].strip()} if note['kind'] == NAME_TIE_CATALOGUE_PLATE and text(note.get('first')) else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page
