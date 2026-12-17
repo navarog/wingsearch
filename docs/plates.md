@@ -12,7 +12,7 @@ Most plates are by John James Audubon, by John Gerrard Keulemans, or from the bo
 
 ## How many, and which are held back
 
-The 697 plates are in the public domain; the scans of 49 of them are also under a Creative Commons licence (45 under CC BY 2.0, which is what two of those plates' records rest on, the Cocoi Heron's and the Willow Tit's, three under CC BY-SA 3.0 and one, the Scarlet Ibis's, under CC BY-SA 4.0, which is what that plate's record rests on), and the credit of each names that licence, with a link to its text, and whom it asks to be named: a library for 44 of those under CC BY 2.0 and for the one under CC BY-SA 4.0, the account at Flickr that the scan came from for the forty-fifth under CC BY 2.0, the Great Argus's, and the author of the scan for the three under CC BY-SA 3.0. A further 5 plates have a record and are held back, because the file was changed after the scan was made, because its page says that the plate shows another bird, or because the plate is to be looked at again.
+The 698 plates are in the public domain; the scans of 49 of them are also under a Creative Commons licence (45 under CC BY 2.0, which is what two of those plates' records rest on, the Cocoi Heron's and the Willow Tit's, three under CC BY-SA 3.0 and one, the Scarlet Ibis's, under CC BY-SA 4.0, which is what that plate's record rests on), and the credit of each names that licence, with a link to its text, and whom it asks to be named: a library for 44 of those under CC BY 2.0 and for the one under CC BY-SA 4.0, the account at Flickr that the scan came from for the forty-fifth under CC BY 2.0, the Great Argus's, and the author of the scan for the three under CC BY-SA 3.0. A further 5 plates have a record and are held back, because the file was changed after the scan was made, because its page says that the plate shows another bird, or because the plate is to be looked at again.
 
 ## Every plate, from a scan to a card
 
@@ -25,7 +25,7 @@ The bird itself is never repainted, recoloured or mirrored, and no model draws o
 
 Many of the scans come from a library or a museum, and where the page of a scan names who it comes from, the credit does too; for a book at the Internet Archive that is the library its record there names as the contributor.
 The artist, book, year, source and scan of every plate, the ground on which it is in the public domain and the licence of its scan where the scan has one, are in [src/assets/data/plates.json](../src/assets/data/plates.json), which the site lists under "Plate credits"; what each ground rests on, the words of the scan's page for each thing a credit shows, the source's own public-domain statement, or what its record says of rights where it gives no such statement, and a hash of each picture are in [scripts/plates/records.json](../scripts/plates/records.json).
-The scans, their pages and the records of the books were fetched from 4 to 15 December 2026, and [scripts/plates/fetched.tsv](../scripts/plates/fetched.tsv) lists every file with its address and its SHA-256.
+The scans, their pages and the records of the books were fetched from 4 to 16 December 2026, and [scripts/plates/fetched.tsv](../scripts/plates/fetched.tsv) lists every file with its address and its SHA-256.
 A plate from another source can join the pack if it comes with the same record.
 
 ## The tools
