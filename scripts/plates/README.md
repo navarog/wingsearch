@@ -2336,7 +2336,7 @@ larger pictures that were looked at after their plates came in on the answer of 
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 39.4 MB (the card's pictures are 18.4 MB); the mean is 71 kB and
+Together the larger pictures are 39.4 MB (the card's pictures are 18.4 MB); the mean is 70 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
