@@ -824,7 +824,13 @@ and taken out again whole and shown again for the next drag.
 mark for mark,
 with the real band and Birdle's real door,
 to leaving the page's own band as it is,
-and to telling the count nothing at a press.
+to telling the count nothing at a press,
+and,
+with the window's width and the watcher of the head's two lines stood in for,
+to being that band from a band that stands thin above the list,
+at 1024px with its name put away and at 1240px with its bird and its doors put away as well,
+from a band whose head is on its way to either form,
+and from a tall band that draws its two lines.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -5149,6 +5155,13 @@ its box,
 which is the box it has in a row without the thin head and before any scroll,
 the bar as the last of the row's parts to be painted,
 and with the caret in the field no layer of the browser's over the row's own that is wider than the bar;
+on a wide touch screen,
+at 1280 and at 1100px,
+a finger that drags the list towards Birdle from down the list,
+where the band above the puzzle beside the list says the tall form and shows its name,
+its line,
+its bird and its doors,
+each where the band has it once Birdle stands;
 and,
 only while the site has the rules question page,
 the thin head with the name alone.
@@ -12194,7 +12207,19 @@ Nothing on the page tells of it: no hint, no sign and no word.
   The band above it is a copy of the page's own band with the three marks the band has above the puzzle (`bandAbovePuzzle()` in `band-beside.ts`):
   the shell draws the band once,
   and no part of the app is made a second time for a drag.
+  **The copy is the tall band, whatever form the head has above the list.**
+  In a window from 1024px wide the band above the list also says the head's form (see "The band, the search row and the filters' frame"):
+  by the two lines the form goes by,
+  by `data-head` and `flies`,
+  and,
+  while the head is thin,
+  by what it keeps from a key and from a screen reader.
+  Above the puzzle the band is tall, so the function takes those out of the copy as well.
+  The copy of a band that stood thin was a band in the band's colour without its name, and from 1240px without its bird and its doors, until the finger was let go.
+  `e2e/header-hop.spec.ts` drags the list from down it on a wide touch screen and holds the band beside it.
   **A band that comes to say which page it is in another place of its markup needs that function changed**; `band-beside.spec.ts` fails until it is.
+  That spec draws the band in its own window, which is narrower than 1024px.
+  What the band says only in a wider window is held there by stories that stand in for the window's width, and a new mark of that kind needs its story there.
 - **The page that comes does nothing before it is the page.**
   The puzzle that is told `DRAWN_BESIDE` opens no sheet, takes no keyboard, follows no entry of the history and counts and keeps nothing (`DailyPageComponent`).
   When the drag is carried across the router arrives at Birdle's address, the shell draws the puzzle in the page as its door does, and that puzzle does what it does when its door opens it.
@@ -12491,6 +12516,8 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   **While the head is thin the page still says that the site is an unofficial fan site** in the name of the thin head's link for a screen reader and in the foot of every page;
   the band's own line stands again at the page's top.
   Birdle's page has no search row and so no thin head: its band is tall at every depth.
+  So is the copy of the band that stands above the puzzle beside the list while a finger drags the list away on a touch screen,
+  whatever form the head has above the list (see "A finger's drag between the list and Birdle").
   The count is told nothing for a change of form, and a press on a twin says what a press on the band's own says.
   Nothing is kept of the form.
 - **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.

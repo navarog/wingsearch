@@ -4371,6 +4371,11 @@ and with the caret in the field none that is wider than the bar.
 On a build whose thin head is painted in the page's order both stories are red at the last two of those statements and at no other:
 the doors' part is painted last,
 and the layer over the caret is 984px wide where the bar is 720.
+One story, at 1280 and at 1100px with touch, holds the band that stands above the puzzle beside the list while a finger drags the list towards Birdle (`src/app/page-swipe`), with the head thin.
+The finger comes down over the list, 1200px down it, and is held past a third of the window's width.
+The band in the drag's layer says the tall form, draws no line of the head's form and keeps nothing from a key or a screen reader, and its name, its line, its bird and its two doors are each shown.
+Let go, Birdle stands, and each of those parts is shown in the box it had beside the list, from the page's left edge.
+On a build whose copy of the band is the list's band as it stands the story is red: at 1280px none of the five parts is shown beside the list, and at 1100px the name and its line are not.
 **A test of another file that presses a link of the band from down the list has the page at its top for it,
 or finds the link by its role and name**:
 from 1024px of window the band's own name is not shown down the list,
