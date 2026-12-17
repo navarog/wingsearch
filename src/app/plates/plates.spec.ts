@@ -60,6 +60,7 @@ import {
   NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED,
   NOTE_STONE_BY_A_FIRM,
   NOTE_NAME_TIE_FIGURE_NUMBER,
+  NOTE_MAKER_BY_TITLE_WORDS,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2385,6 +2386,25 @@ describe('historical plates', () => {
           expect(groundFacts(noted(numbered), words => words === NOTE_NAME_TIE_FIGURE_NUMBER ? lost : words)).toEqual([told])
         })
       })
+      // The kind for a maker whom the words of the book's title name (answered on 17 December 2026).
+      describe('a maker whom the words of the book\'s title name', () => {
+        const titled: PlateNote = { kind: 'maker-by-title-words' }
+        const told = 'The figure bears no signature. The credit names the one whom the book\'s title, as the page of this scan gives it, '
+          + 'names for the book\'s drawings; the page\'s author field names the one who wrote the book before that one.'
+
+        it('says that the figure bears no signature and whom the credit names, and has no place', () => {
+          expect(groundFacts(noted(titled), english)).toEqual([told])
+          expect(NOTE_MAKER_BY_TITLE_WORDS.match(/\{\w+\}/g)).toBeNull()
+          // It does not say that the figure is signed, and names nobody.
+          expect(NOTE_MAKER_BY_TITLE_WORDS).not.toMatch(/is signed|signed by|drew this figure/i)
+          expect(NOTE_MAKER_BY_TITLE_WORDS).toMatch(/^The figure bears no signature\..*names for the book's drawings/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Die Figur ist nicht signiert.'
+          expect(groundFacts(noted(titled), (words: string) => words === NOTE_MAKER_BY_TITLE_WORDS ? german : words)).toEqual([german])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2630,7 +2650,7 @@ describe('historical plates', () => {
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
-          'stone-by-a-firm', 'name-tie-figure-number']
+          'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -3497,6 +3497,35 @@ whose other pages are rows of a book and of a species,
 such a plate passes,
 and is refused without the note,
 with the scan's text no row of the table and with a row that says the text is something else.
+It runs the import on the kind for a maker whom the words of the book's title name,
+on a file of the pack that was found by the bird's name,
+changed so that its page gives a book's title in its Description:
+which passes with the kind alone in its credit,
+also without another figure's signature,
+with the page of the person quoted as the record quotes it,
+and with the title's words on the drawings and on the writer in one quote,
+and is refused on a record whose artist the quoted words of the title do not name,
+with words of the title that give the book and no drawings by the credited one,
+with the words on the drawings in another field than the Description,
+without the author field,
+with an author field that names the credited one first or alone,
+without words of the title that give the book by its writer,
+with words that the record does not quote for its artist,
+with a reading that says that the figure is signed,
+with the other figure's signature taken for this figure's,
+with one reading,
+with a doubted letter outside square brackets,
+with two readings of the signature that differ,
+with one reading of the signature and with a bracket that is not closed,
+with a sentence that says that the figure is signed,
+with a name typed into it,
+with words of the person's page that the record does not quote,
+with words of the page of another file,
+with nothing quoted,
+on a record that quotes a maker's line read on the plate,
+beside the note for a picture on which no maker's line was found,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -20810,6 +20839,47 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` takes it where every other page the note quotes is a row of a book or of a species in the fetch table,
   and takes the note's quote of Wikispecies as it takes one by a note on a name that a list ties.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_FIGURE_NUMBER` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `maker-by-title-words`:
+  a maker whom the words of the book's title name,
+  where the figure bears no signature;
+  the picture is one figure of a page of a book,
+  on a file of Wikimedia Commons whose Description gives the book's title;
+  the title says by whom the book's drawings are,
+  and the page's author field names the one who wrote the book first and the one the credit names after;
+  the note has what each of two readers found lettered on the figure,
+  in plain words and with no name (`readings`),
+  the words of the Description on the book's drawings and on its writer and the words of the author field,
+  each quoted with its field,
+  where another figure of the same page is signed that signature as each of two readers read it,
+  each doubted letter in square brackets (`other`),
+  and,
+  where the note quotes it,
+  the words of the page of the person for the year of death,
+  as the record quotes them under `read.died`;
+  the credit is given the kind alone,
+  and its sentence says that the figure bears no signature,
+  that the credit names the one whom the book's title names for its drawings,
+  and that the page's author field names the one who wrote the book before that one.
+  It does not say that the figure is signed, and it says nothing of the other figure's signature: that is a fact of the page and no proof for this figure.
+  The note for a picture on which no maker's line was found (`maker-not-lettered`) is not bent to such a page:
+  its sentence says that the credit names what its page gives that one as,
+  and this page's author field gives two names.
+  The import refuses the note on a leaf of a book,
+  on a credit that names nobody,
+  where no quoted words of the Description say that the book's drawings are by the one the credit names,
+  without the author field or with one that names the credited one first,
+  where no quoted words of the Description give the book by the one the author field names first,
+  where the record does not quote those words for its artist,
+  with a reading that has a capital letter or a name of the credit,
+  with a reading that says that the figure is signed,
+  with a signature of the other figure in which a letter that one reading doubts stands outside square brackets in the other,
+  with words of a person's page that the record does not quote for the year of death,
+  with words of any other page,
+  on a record that quotes a maker's line read on the plate,
+  beside another note on how the credit comes by its maker,
+  and with a sentence or a name typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_BY_TITLE_WORDS` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

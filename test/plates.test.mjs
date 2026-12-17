@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4812,6 +4812,7 @@ const NOTE_SENTENCES = {
     'maker-line-cut-off': ['NOTE_MAKER_LINE_CUT_OFF', 'The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.'],
     'stone-by-a-firm': ['NOTE_STONE_BY_A_FIRM', 'The plate also letters the imprint of a firm, {firm}, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago.'],
     'name-tie-figure-number': ['NOTE_NAME_TIE_FIGURE_NUMBER', 'The page of this scan names no bird: the scan is page {page} of its book. Beside the figure the print letters the number {number} alone; the text of that number on the same page names the bird {race}, the name of a race of this card\'s species, broken over two lines, and the book\'s table of its birds gives that name with that page. The credit names the card\'s bird and does not say the race.'],
+    'maker-by-title-words': ['NOTE_MAKER_BY_TITLE_WORDS', 'The figure bears no signature. The credit names the one whom the book\'s title, as the page of this scan gives it, names for the book\'s drawings; the page\'s author field names the one who wrote the book before that one.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5168,7 +5169,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5184,7 +5185,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a printed name that the scan cuts off, which is for a leaf whose record quotes no name as read on the plate: it has a test of its own'
             + ', and a maker\'s line that the scan cuts off, which is for a credit that names no artist on a ground that asks for none: it has a test of its own'
             + ', and a firm that the plate letters as having put it on stone, which is for a leaf of a book on the ground of a painter who died by 1955: it has a test of its own'
-            + ', and a figure of a page of several that the number printed beside it ties to its bird, which is for a file whose own page names no bird: it has a test of its own')
+            + ', and a figure of a page of several that the number printed beside it ties to its bird, which is for a file whose own page names no bird: it has a test of its own'
+            + ', and a maker whom the words of the book\'s title name where the figure bears no signature, which is for a file whose page gives the book\'s title in its Description: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -11382,6 +11384,102 @@ test('a note ties a figure of a page of several to its bird by the number printe
         })
         assert.notEqual(onALeaf.code, 0)
         assert.match(onALeaf.stderr, say('the note is for a file of Wikimedia Commons whose own page names no bird; a plate from a book is tied by its book'))
+    })
+})
+// A maker whom the words of the book's title name, where the figure bears no signature (answered on 17 December 2026).
+// The picture is one figure of a page of a book. The figure bears no signature; the credit names the one whom the
+// book's title, as the Description of the file's page gives it, names for the book's drawings; and the page's author
+// field names the one who wrote the book before that one. The note has what each of two readers found on the figure,
+// in plain words and with no name; the words of the Description on the drawings and on the book's writer; the author
+// field; where another figure of the page is signed, that signature as two readings, each doubted letter in square
+// brackets, which is a fact of the page and no proof for this figure; and, where the note quotes it, the page of the
+// person for the year of death, as the record quotes it. The credit is given the kind alone. That the quoted words
+// stand on the fetched pages is held by check-fetched.py. Shown on a file of the pack, changed, and on the made-up leaf.
+test('a note says that the figure bears no signature and that the credit names the one whom the book\'s title names for its drawings', needsPython, async () => {
+    const KIND = 'maker-by-title-words'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const ofAPerson = entry => /^https:\/\/commons\.wikimedia\.org\/wiki\/(?:Category|Creator):/.test(entry.in ?? '')
+    const id = foundByName.find(key => key in plates && !everything[key].notes && everything[key].ground === 'artist' && !/, | and |artist not named/.test(everything[key].artist)
+        && everything[key].read.died?.some(ofAPerson))
+    assert.ok(id, 'no file of the pack to try the kind on')
+    const artist = everything[id].artist, death = everything[id].read.died.find(ofAPerson)
+    const drawn = { field: 'Description', words: `with upward of 300 drawings by ${artist}` }
+    const wrote = { field: 'Description', words: 'A made-up key to birds, by Anne B. Writer' }
+    const author = { field: 'Author', words: `Writer, Anne B.; ${artist}` }
+    const SIGNED = ['E.[X].[A]MPLE', 'E[.][X].[A]MPLE']
+    const note = { kind: KIND, readings: ['the number 87. under the figure', 'the number 87. under the figure'], other: SIGNED, quotes: [drawn, wrote, author] }
+    // The record as such a file's: it quotes the title's words on the drawings and the author field for its artist.
+    const shape = plate => { plate.read.artist = [structuredClone(drawn), structuredClone(author)] }
+    const onAFile = (change = () => {}) => runImport(changed(id, plate => { shape(plate); plate.notes = [structuredClone(note)]; change(plate.notes[0], plate) }), { mode: [] })
+    // In its form it passes, and the credit has the kind alone: no name, and nothing of the other figure's signature.
+    const taken = await onAFile()
+    assert.equal(taken.code, 0, taken.stderr)
+    assert.deepEqual(taken.written.credits[id].notes, [{ kind: KIND }])
+    assert.deepEqual(noteCredit(note, everything[id]), taken.written.credits[id].notes[0])
+    // Without another figure's signature, with the page of the person quoted as the record quotes it, and with the
+    // title's words on the drawings and on the writer in one quote, it passes as well.
+    const plainer = await onAFile(given => { delete given.other; given.quotes.push({ in: death.in, words: death.words }) })
+    assert.equal(plainer.code, 0, plainer.stderr)
+    const whole = { field: 'Description', words: `${wrote.words} ... ${drawn.words}` }
+    const inOne = await onAFile((given, plate) => { given.quotes = [whole, author]; plate.read.artist = [structuredClone(whole), structuredClone(author)] })
+    assert.equal(inOne.code, 0, inOne.stderr)
+    const refused = async list => {
+        const runs = await Promise.all(list.map(([, change]) => onAFile(change)))
+        list.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    }
+    // And the rule can fail.
+    await refused([
+        // The title's words name the credited one for the book's drawings, and the book's writer for the book.
+        ['a record whose artist the quoted words of the title do not name', given => { given.quotes[0].words = 'with upward of 300 drawings by Somebody Else' },
+            say(`no words quoted from the Description of the file's page say that the book's drawings are by ${artist}, whom the credit names`)],
+        ['words of the title that give the book, and no drawings, by the credited one', given => { given.quotes[0].words = `A made-up key to birds, by ${artist}` },
+            say('no words quoted from the Description of the file\'s page say that the book\'s drawings are by')],
+        ['the words on the drawings in another field than the Description', given => { given.quotes[0].field = 'Title' }, say('no words quoted from the Description of the file\'s page say that the book\'s drawings are by')],
+        ['no words of the author field', given => { given.quotes.pop() }, say(`no words quoted from the author field of the file's page name ${artist}`)],
+        ['an author field that names the credited one first', given => { given.quotes[2].words = `${artist}; Writer, Anne B.` },
+            say('the author field of the file\'s page \\(.*\\) names the one the credit names first: the note is for a page whose author field names the one who wrote the book before that one')],
+        ['an author field that names the credited one alone', given => { given.quotes[2].words = artist }, say('the author field of the file\'s page \\(.*\\) names the one the credit names first')],
+        ['no words of the title that give the book by its writer', given => { given.quotes.splice(1, 1) },
+            say('no words quoted from the Description of the file\'s page give the book as by Writer, Anne B\\., whom its author field names first')],
+        ['words that the record does not quote for its artist', (given, plate) => { plate.read.artist = [{ field: 'Author', words: author.words }] },
+            say('the words on the drawings and the words of the author field are words the record quotes for its artist \\("read\\.artist"\\), field for field and word for word')],
+        // What each of two readers found on the figure: plain words, no name, and no signature.
+        ['a reading that says that the figure is signed', given => { given.readings = ['signed at the lower left', 'signed at the lower left'] },
+            say('the reading \'signed at the lower left\' says that the figure is signed: the note is for a figure that bears no signature')],
+        ['the other figure\'s signature taken for this figure\'s', given => { given.readings = SIGNED },
+            say('\'E\\.\\[X\\]\\.\\[A\\]MPLE\' has a capital letter or a name of the credit: a reading says in plain words, small letters throughout, what the reader found on the figure, and it found no name of a maker; the signature of another figure of the page is no reading of this figure')],
+        ['one reading', given => { given.readings.pop() }, say('"readings", what each of two readers found lettered on the figure, in plain words: two readings')],
+        // The signature of another figure: two readings with the same signs, and a doubted letter in brackets in both.
+        ['a doubted letter outside square brackets', given => { given.other = ['E.[X].[A]MPLE', 'E.[X].AMPLE'] },
+            say('"other": the letter \'A\' is in doubt in one reading and stands outside square brackets in the other: a letter that one reader doubts is given in square brackets in both, and a doubted letter stands nowhere outside them')],
+        ['two readings of the signature that differ', given => { given.other = ['E.[X].[A]MPLE', 'E.[X].[A]MPLY'] }, say('"other": the two readings differ')],
+        ['one reading of the signature', given => { given.other = ['E.[X].[A]MPLE'] }, say('"other", the signature of another figure of the page as each of two readers read it, each doubted letter in square brackets: two readings')],
+        ['a bracket that is not closed', given => { given.other = ['E.[X.[A]MPLE', 'E.[X].[A]MPLE'] }, say('"other", the signature of another figure of the page')],
+        // Nothing typed: no sentence says that the figure is signed, and no name.
+        ['a sentence that says that the figure is signed', given => { given.sentence = 'The figure is signed E. X. Ample.' },
+            say('the kind, "readings", "quotes" and, where the page has another figure that is signed, "other", and nothing else: no sentence says that the figure is signed, and no name is typed into the note')],
+        ['a name typed into the note', given => { given.name = artist }, say('the kind, "readings", "quotes" and, where the page has another figure that is signed, "other", and nothing else')],
+        // The pages quoted: the file's own, and the person's as the record quotes it.
+        ['words of the person\'s page that the record does not quote', given => { given.quotes.push({ in: death.in, words: 'Date of death 2 May 1901' }) },
+            say('the words quoted from the page of a person are those the record quotes for the year of death of the one the credit names')],
+        ['words of the page of another file', given => { given.quotes.push({ in: 'https://commons.wikimedia.org/wiki/File:A_made-up_file_of_another_print.jpg', field: 'Author', words: artist }) },
+            say('the words quoted are of the file\'s own page, each with its field \\("field"\\), and of the page of the person at Wikimedia Commons \\("in"\\), and of no other page: .* is neither')],
+        ['nothing quoted', given => delete given.quotes, say('"quotes", the words of a fetched page the note rests on')],
+        // A print that letters its maker names that one; and one note says how the credit comes by its maker.
+        ['a record that quotes a maker\'s line read on the plate', (given, plate) => { plate.read.artist.push({ on: 'plate', words: `${artist} del.` }) },
+            say('the record quotes a line of the print that says who made it \\("read\\.artist", "on": "plate"\\), so the print letters its maker')],
+        ['the kind beside the note for a picture on which no maker\'s line was found', (given, plate) => { plate.notes.push({ kind: 'maker-not-lettered', readings: ['nothing', 'nothing'], role: 'author', quotes: [structuredClone(author)] }) },
+            say('the record also has the note "maker-not-lettered": one note says how the credit comes by its maker')],
+        ['the kind twice in a record', (given, plate) => { plate.notes.push(structuredClone(note)) }, /"notes": one note of a kind/],
+    ])
+    // The record of a book names its makers, or its plate letters them: the kind is for a file of Wikimedia Commons.
+    await onTheMadeUpPlate(async ({ tried }) => {
+        const onALeaf = await tried(plate => { plate.notes = [structuredClone(note)] })
+        assert.notEqual(onALeaf.code, 0)
+        assert.match(onALeaf.stderr, say('the note is for a file of Wikimedia Commons, whose page gives the book\'s title in its Description'))
     })
 })
 test('a name the plate prints that is not the card\'s is in the credit, and the record quotes it and what ties it to the card\'s name', needsPython, async () => {

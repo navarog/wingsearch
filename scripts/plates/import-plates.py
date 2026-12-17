@@ -2447,7 +2447,15 @@ STONE_BY_A_FIRM = 'stone-by-a-firm'
 # the page; and the page Wikispecies has for the card's species lists the race. One kind says both things of that one
 # line of the print: how the figure is tied, and that the name is a race's, which the credit does not say of the bird.
 NAME_TIE_FIGURE_NUMBER = 'name-tie-figure-number'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER)
+# A maker whom the words of the book's title name, where the figure bears no signature (answered on 17 December 2026).
+# The figure of the card's bird bears no signature. The credit names the one whom the book's title, as the
+# Description of the file's page gives it, names for the book's drawings; the page's author field names the one who
+# wrote the book before that one. The note for a picture on which no maker's line was found says that the credit
+# names what its page gives that one as, and the page's author field gives two names; so this is a kind of its own.
+# Where another figure of the same page is signed, the note has that signature as two readings: a fact of the page,
+# and no proof for this figure.
+MAKER_BY_TITLE_WORDS = 'maker-by-title-words'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -7407,6 +7415,144 @@ def figure_number_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "figure", "head", "next", "foot", "race" and "quotes", and nothing else: no sentence '
                      f'on the bird is typed into the note, and the race is not called the card\'s bird')
     return found
+# The words in which a title says that a book has drawings, and the words in which a reader says that a figure is
+# signed where they are no words for a figure that is not.
+DRAWN_FOR_A_BOOK = re.compile(r'\b(?:drawings?|illustrations?|illustrated|drawn)\b', re.I)
+SAYS_SIGNED = re.compile(r'\bsign|\binitial|\bmonogram', re.I)
+
+
+def given_by(words, surname, drawings):
+    """Whether words give something as "by" the one of this surname: the drawings of a book (drawings=True), where a
+    word for drawings stands before that "by" and after the "by" before it, or something that is no drawings."""
+    parts = re.split(r'\bby\b', words, flags=re.I)
+    named = lambda piece: re.search(rf'(?<![^\W\d_]){re.escape(plain(surname))}(?![^\W\d_])', plain(piece)) is not None
+    return any(bool(DRAWN_FOR_A_BOOK.search(before)) == drawings and named(after) for before, after in zip(parts, parts[1:]))
+
+
+def read_with_doubts(reading):
+    """A reading as its signs, each with whether the reading sets it in square brackets, or None where a bracket is
+    not closed or holds another."""
+    signs, doubted = [], False
+    for sign in text(reading):
+        if sign in '[]':
+            if (sign == '[') == doubted:
+                return None
+            doubted = sign == '['
+        else:
+            signs.append((sign, doubted))
+    return None if doubted else signs
+
+
+def by_title_words_problems(record, note, kinds):
+    """A note on a maker whom the words of the book's title name, where the figure bears no signature
+    (MAKER_BY_TITLE_WORDS, answered on 17 December 2026), on a file of Wikimedia Commons.
+
+    "readings" is what each of two readers found lettered on the figure, in plain words and small letters, with no
+    name: neither says that the figure is signed. The words quoted ("quotes") are of the file's own page, each with
+    its field. Words of the page's Description, where the page gives the book's title, say that the book's drawings
+    are by the one the credit names, and words of it give the book by the one who wrote it; the page's author field
+    names that writer first and the credited one after. The record quotes the words on the drawings and the author
+    field for its artist ("read.artist"). Where the page has a figure beside this one that is signed, "other" is that
+    signature as each of two readers read it, each doubted letter in square brackets: a fact of the page, and no
+    proof for this figure; the two readings have the same signs, and a letter that one doubts the other doubts too.
+    Where the note also quotes the page of the person at Wikimedia Commons ("in"), the words are those the record
+    quotes for that one's year of death ("read.died").
+
+    The credit is given the kind alone. Its sentence says that the figure bears no signature, that the credit names
+    the one whom the book's title names for its drawings, and that the page's author field names the one who wrote
+    the book before that one. It does not say that this figure is that one's own: the title says it of the book's
+    drawings, and no page says it of this figure alone.
+    """
+    kind, found = MAKER_BY_TITLE_WORDS, []
+    names = drew(record)
+    surnames = [name.strip().split(' ')[-1] for name in names or []]
+    read = record.get('read') or {}
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page gives the book\'s title in its Description; '
+                     f'the record of a book names its makers, or its plate letters them')
+    if names is None:
+        found.append(f'"notes" ({kind}): the credit names nobody: the note says whom the book\'s title names for its drawings, and the '
+                     f'credit names that one')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers found lettered on the figure, in plain words: two readings')
+    else:
+        named = [reading for reading in readings if reading != reading.lower() or any(plain(surname) in plain(reading) for surname in surnames)]
+        signed = [reading for reading in readings if SAYS_SIGNED.search(UNSIGNED.sub('', reading))]
+        if named:
+            found.append(f'"notes" ({kind}): {named[0]!r} has a capital letter or a name of the credit: a reading says in plain words, small '
+                         f'letters throughout, what the reader found on the figure, and it found no name of a maker; the signature of '
+                         f'another figure of the page is no reading of this figure ("other")')
+        elif signed:
+            found.append(f'"notes" ({kind}): the reading {signed[0]!r} says that the figure is signed: the note is for a figure that bears no '
+                         f'signature; a figure that is signed names its maker itself')
+    if 'other' in note:
+        other = note['other']
+        signs = [read_with_doubts(reading) for reading in other] if isinstance(other, list) and len(other) == 2 else []
+        if len(signs) != 2 or any(not each for each in signs):
+            found.append(f'"notes" ({kind}): "other", the signature of another figure of the page as each of two readers read it, each '
+                         f'doubted letter in square brackets: two readings')
+        elif [sign for sign, _ in signs[0]] != [sign for sign, _ in signs[1]]:
+            found.append(f'"notes" ({kind}): "other": the two readings differ ({other[0]!r}, {other[1]!r}) beyond what they doubt: the '
+                         f'signature is given as both readers read it')
+        else:
+            loose = next((one[0] for one, two in zip(*signs) if one[0].isalpha() and one[1] != two[1]), None)
+            if loose:
+                found.append(f'"notes" ({kind}): "other": the letter {loose!r} is in doubt in one reading and stands outside square '
+                             f'brackets in the other: a letter that one reader doubts is given in square brackets in both, and a '
+                             f'doubted letter stands nowhere outside them')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and names:
+        quotes = note_quotes(note)
+        own = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote]
+        of_a_person = [quote for quote in quotes if PERSON_PAGE.fullmatch(text(quote.get('in')))]
+        described = [quote for quote in own if DESCRIPTION_FIELD.search(quote['field'])]
+        authors = [quote for quote in own if AUTHOR_FIELD.search(quote['field'])]
+        drawn = [quote for quote in described if all(given_by(quote['words'], surname, True) for surname in surnames)]
+        credited = [quote for quote in authors if all(plain(surname) in plain(quote['words']) for surname in surnames)]
+        # the names of the author field, cut at ";", "and" and "&": the first of them is the one the field names first
+        first = re.split(r';|\band\b|&', credited[0]['words'])[0] if credited else ''
+        writer = re.findall(r'[^\W\d_]{3,}', first)
+        quoted_for_the_artist = [(text(entry.get('field')), text(entry.get('words'))) for entry in read.get('artist') or []
+                                 if isinstance(entry, dict) and entry.get('on') is None and entry.get('in') is None]
+        deaths = [(text(entry.get('in')), text(entry.get('words'))) for entry in read.get('died') or [] if isinstance(entry, dict)]
+        if len(own) + len(of_a_person) != len(quotes):
+            stray = next(quote for quote in quotes if quote not in own and quote not in of_a_person)
+            found.append(f'"notes" ({kind}): the words quoted are of the file\'s own page, each with its field ("field"), and of the page '
+                         f'of the person at {COMMONS} ("in"), and of no other page: {text(stray.get("in")) or repr(stray)} is neither')
+        elif not drawn:
+            found.append(f'"notes" ({kind}): no words quoted from the Description of the file\'s page say that the book\'s drawings are by '
+                         f'{text(record.get("artist"))}, whom the credit names: the note is for a credit that names the one whom the '
+                         f'book\'s title names for its drawings')
+        elif not credited:
+            found.append(f'"notes" ({kind}): no words quoted from the author field of the file\'s page name {text(record.get("artist"))}: '
+                         f'the note quotes that field, which names the one who wrote the book before the one the credit names')
+        elif not writer or first == credited[0]['words'] or any(plain(surname) in plain(first) for surname in surnames):
+            found.append(f'"notes" ({kind}): the author field of the file\'s page ({credited[0]["words"]!r}) names the one the credit names '
+                         f'first: the note is for a page whose author field names the one who wrote the book before that one; a page '
+                         f'that names the credited one alone has the note "{MAKER_NOT_LETTERED}"')
+        elif not any(all(given_by(quote['words'], word, False) for word in writer) for quote in described):
+            found.append(f'"notes" ({kind}): no words quoted from the Description of the file\'s page give the book as by '
+                         f'{first.strip()}, whom its author field names first: the credit says that the author field names the one '
+                         f'who wrote the book, and the title\'s words for that are quoted')
+        elif any((quote['field'], quote['words']) not in quoted_for_the_artist for quote in (drawn[0], credited[0])):
+            found.append(f'"notes" ({kind}): the words on the drawings and the words of the author field are words the record quotes for '
+                         f'its artist ("read.artist"), field for field and word for word')
+        elif len({quote['in'] for quote in of_a_person}) > 1 or any((quote['in'], quote['words']) not in deaths for quote in of_a_person):
+            found.append(f'"notes" ({kind}): the words quoted from the page of a person are those the record quotes for the year of death '
+                         f'of the one the credit names ("read.died", the same page and the same words), and of no other page')
+    if lettered_makers(record):
+        found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), so '
+                     f'the print letters its maker: the credit names that one, and the note is left out')
+    beside = [said for said in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_BY_SIGNATURE, MAKER_FROM_OTHER_FILE, AUTHOR_NOT_CREDITED,
+                                MAKER_NOT_A_PERSON, MAKER_LINE_CUT_OFF) if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note says how the credit comes by its maker')
+    if set(note) - {'kind', 'readings', 'other', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "quotes" and, where the page has another figure that is signed, "other", '
+                     f'and nothing else: no sentence says that the figure is signed, and no name is typed into the note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -7770,6 +7916,9 @@ def notes_problems(record):
         elif kind == NAME_TIE_FIGURE_NUMBER:
             # The number beside the figure, the head of the text of that number and the line after it, the page's number at the foot, the race's name, and the words of the four pages.
             found += figure_number_problems(record, note, kinds)
+        elif kind == MAKER_BY_TITLE_WORDS:
+            # What each of two readers found on the figure, the title's words on the book's drawings and on its writer, the page's author field, and where the page has one the signature of another figure.
+            found += by_title_words_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)

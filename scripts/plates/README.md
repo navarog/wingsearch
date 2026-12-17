@@ -3077,6 +3077,13 @@ beside it and the text of that number on the same page. The text names the bird 
 scientific name and the name of a race after it, broken over two lines, and the book's table of
 its birds gives that name with the page. The credit says so, names the card's bird and does not
 say the race (`name-tie-figure-number`). "How a name is tied", below, has it.
+*A maker whom the words of the book's title name* (answered on 17 December 2026). A file whose
+picture is one figure of a page of a book and bears no signature. The Description of its page
+gives the book's title, which says by whom the book's drawings are, and its author field names
+the one who wrote the book first and that one after. The credit names the one whom the title
+names for the drawings, and says so (`maker-by-title-words`). The note for a picture on which no
+maker's line was found is not bent to such a page: it says that the credit names what its page
+gives that one as, and this page's author field gives two names.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3219,6 +3226,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-line-cut-off` | a leaf of a book whose scan ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone; the credit names no artist, and the plate stands on a ground that asks for none | the margin in which the scan ends (`lower`), where the line stands, in plain words, what each of two readers made of it, with no letter, and the record's words for the book's creator and for the volume, each with its field | "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist." |
 | `stone-by-a-firm` | a leaf of a book on the ground of a painter who died by 1955 that letters, beside the line of the one who drew it, the imprint of a firm that put it on stone and coloured it; the record of the book names the firm, and two readers read the imprint with letters in doubt | the firm's name as the record of the book gives it, the imprint as each of two readers read it, each doubted letter in square brackets, and the record's words for the firm (its creator's field, with no year) and for what its imprint says it did, each with its field | "The plate also letters the imprint of a firm, …, which put it on stone and coloured it. No year of death was read for the firm, which has none, and who of the firm worked on this stone was read nowhere; so the plate does not stand on the ground of makers who died more than 100 years ago." |
 | `name-tie-figure-number` | a file whose own page names no bird, which is one figure of a page of a book with several: beside the figure the print letters a number alone, the text of that number on the same page names the bird with the card's scientific name and the name of a race after it, broken over two lines, and the book's table of its birds gives that name with the page | the number beside the figure, the head of the text of that number, the line after it and the page's number at the foot of the leaf, each as two readers read it, alike; the name the two lines print (`race`); and the words of the file's own page for the page's number, of the text of one scan of the book for the line of its table, of the record of that scan for its title, and of the page Wikispecies has for the card's scientific name for the race | "The page of this scan names no bird: the scan is page … of its book. Beside the figure the print letters the number … alone; the text of that number on the same page names the bird …, the name of a race of this card's species, broken over two lines, and the book's table of its birds gives that name with that page. The credit names the card's bird and does not say the race." |
+| `maker-by-title-words` | a file whose picture is one figure of a page of a book and bears no signature; the book's title, as the Description of the file's page gives it, names the one the credit names for the book's drawings, and the page's author field names the one who wrote the book before that one | what each of two readers found lettered on the figure, in plain words and with no name; the words of the Description on the book's drawings and on its writer, and the author field, each with its field; where another figure of the page is signed, that signature as each of two readers read it, each doubted letter in square brackets (`other`); and, where the note quotes it, the page of the person for the year of death, as the record quotes it | "The figure bears no signature. The credit names the one whom the book's title, as the page of this scan gives it, names for the book's drawings; the page's author field names the one who wrote the book before that one." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4710,6 +4718,58 @@ it on stone and coloured it, that no year of death was read for the firm, which 
 who of the firm worked on this stone was read nowhere, and that the plate therefore does not
 stand on the ground of makers who died more than 100 years ago. No plate came in with the kind
 itself, and the rule is shown on the made-up plate of the two years.
+### A maker whom the words of the book's title name
+
+**`maker-by-title-words`** (answered on 17 December 2026) is for a file of Wikimedia Commons
+whose picture is one figure of a page of a book. The figure bears no signature and no maker's
+line. The page's Description gives the book's title, and the title says whose the book's
+drawings are; the page's author field names the one who wrote the book first and the one the
+credit names after:
+
+```json
+"notes": [{ "kind": "maker-by-title-words",
+            "readings": ["the number 87. under the figure", "the number 87. under the figure"],
+            "other": ["E.[X].[A]MPLE", "E[.][X].[A]MPLE"],
+            "quotes": [{ "field": "Description", "words": "with upward of 300 drawings by Emil X. Ample" },
+                       { "field": "Description", "words": "A made-up key to birds, by Anne B. Writer" },
+                       { "field": "Author", "words": "Writer, Anne B.; Ample, Emil X." },
+                       { "in": "https://commons.wikimedia.org/wiki/Category:Emil_X._Ample", "words": "Date of death 1 May 1900" }] }]
+```
+
+`readings` is what each of two readers found lettered on the figure, in plain words and small
+letters: no name, and no word that says that the figure is signed. The quotes of the file's own
+page each have their field. Words of the Description say that the book's drawings are by the
+one the credit names (a word for drawings stands before the "by" that the name follows), and
+words of it give the book itself by the one the author field names first; the author field
+names the credited one after that one. The record quotes the words on the drawings and the
+author field for its artist (`read.artist`), field for field and word for word. `other` is
+there where another figure of the same page is signed: that signature as each of two readers
+read it, each doubted letter in square brackets. It is a fact of the page and no proof for this
+figure, and the credit says nothing of it. The two readings have the same signs, and a letter
+that one of them doubts stands in square brackets in both. A quote of the page of the person at
+Wikimedia Commons (`in`) is the one the record quotes for that one's year of death (`read.died`,
+the same page and the same words).
+
+The import refuses the note on a leaf of a book; on a credit that names nobody; where no quoted
+words of the Description say that the book's drawings are by the one the credit names; without
+the author field, or with one that names the credited one first or alone; where no quoted words
+of the Description give the book by the one the author field names first; where the record does
+not quote those words for its artist; with a reading that has a capital letter or a name of the
+credit, which is how the other figure's signature is kept from standing for this figure's; with
+a reading that says that the figure is signed; with one reading; with a signature of the other
+figure whose two readings differ, that has one reading, or in which a letter that one reading
+doubts stands outside square brackets in the other; with words of a person's page that the
+record does not quote for the year of death, or words of any other page; on a record that
+quotes a maker's line read on the plate; beside another note on how the credit comes by its
+maker; and with a sentence, a name or anything else typed into it.
+
+The credit is given the kind alone, and its sentence says that the figure bears no signature,
+that the credit names the one whom the book's title names for its drawings, and that the page's
+author field names the one who wrote the book before that one. **It does not say that this
+figure is that one's own drawing**: the title says it of the book's drawings, and no page says
+it of this figure alone. **The year of death that such a record's ground counts is read as for
+any plate**, on the page of the person, which the record quotes under `read.died`. No plate
+came in with the kind itself, and the rule is shown on a file of the pack, changed.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

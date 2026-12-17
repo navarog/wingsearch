@@ -236,6 +236,7 @@ export type PlateNote =
   | { kind: 'maker-line-cut-off' }
   | { kind: 'stone-by-a-firm', firm: string }
   | { kind: 'name-tie-figure-number', page: string, number: string, race: string }
+  | { kind: 'maker-by-title-words' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1053,6 +1054,15 @@ export const NOTE_STONE_BY_A_FIRM = phrase('The plate also letters the imprint o
 export const NOTE_NAME_TIE_FIGURE_NUMBER = phrase('The page of this scan names no bird: the scan is page {page} of its book. Beside the figure the print letters the number {number} alone; the text of that number on the same page names the bird {race}, the name of a race of this card\'s species, broken over two lines, and the book\'s table of its birds gives that name with that page. The credit names the card\'s bird and does not say the race.')
 
 /**
+ * A maker whom the words of the book's title name, where the figure bears no signature (answered on
+ * 17 December 2026), on a file whose page gives the book's title in its Description. The sentence
+ * has no place: the credit's first line names the one it speaks of. It does not say that this
+ * figure is signed, and it does not say that no other figure of the page is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_BY_TITLE_WORDS = phrase('The figure bears no signature. The credit names the one whom the book\'s title, as the page of this scan gives it, names for the book\'s drawings; the page\'s author field names the one who wrote the book before that one.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1222,6 +1232,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'stone-by-a-firm': return { text: NOTE_STONE_BY_A_FIRM, place: '{firm}', fill: note.firm }
     // eslint-disable-next-line max-len
     case 'name-tie-figure-number': return { text: NOTE_NAME_TIE_FIGURE_NUMBER, place: '{page}', fill: note.page, second: { place: '{number}', fill: note.number }, third: { place: '{race}', fill: note.race } }
+    case 'maker-by-title-words': return { text: NOTE_MAKER_BY_TITLE_WORDS }
     default: return null
   }
 }
