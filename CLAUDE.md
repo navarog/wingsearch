@@ -11265,7 +11265,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
   The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
   **The sentences of the first hint are in that chunk and in no script of the first load**: `daily-hints.json` is read by the game's code alone (the hints, below).
-  With them the chunk is 141 kB, 41 kB gzipped, where it was 84 kB and 22 kB (16 Dec 2026).
+  With them the chunk is 140 kB, 41 kB gzipped, where it was 84 kB and 22 kB (17 Dec 2026).
 - **The day is the visitor's own calendar day** (`daily-schedule.ts`): No. 1 is 5 December 2026, counted in whole calendar dates, never by dividing a time span.
   So a visitor further east has a bird up to about a day before one further west; that is the price of a new bird at everyone's own midnight.
   A clock before the first day shows No. 1, and the countdown on the solved page then runs to the end of the first day (`nextBird`): the midnight that begins the first day brings no new bird.
