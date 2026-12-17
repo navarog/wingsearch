@@ -231,7 +231,7 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
-  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string }
+  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string, volume?: string }
   | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
   | { kind: 'maker-line-cut-off' }
   | { kind: 'stone-by-a-firm', firm: string }
@@ -1034,6 +1034,18 @@ export const NOTE_MAKER_LINE_CUT_OFF = phrase('The scan ends in the plate\'s low
 export const NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED = phrase('The plate letters this bird {name}. A printed catalogue enters this plate under that name in the list of names under the heading of one species, and the same list has {card}, this card\'s scientific name. The plate bears no number: its number is from its volume\'s list of plates. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.')
 
 /**
+ * The third wording of a name tied through a printed catalogue that enters the very plate (answered
+ * on 17 December 2026): for a leaf that letters the name itself and bears no number, whose volume's
+ * list of plates gives it none either. `{name}` is the name the plate letters, `{card}` the card's
+ * scientific name, which the catalogue's list holds, and `{volume}` the volume of the plate's work
+ * that the catalogue's line cites, as the title page of the plate's own book letters it. The
+ * sentence does not say that the catalogue's plate is this plate: it says that the plate bears no
+ * number and that the number of the plate the catalogue cites was held against none.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME = phrase('The plate letters this bird {name}. A printed catalogue has that name in the list of names under the heading of one species and cites this plate\'s work there, with its volume {volume}; the same list has {card}, this card\'s scientific name. The plate bears no number, and the number of the plate that the catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.')
+
+/**
  * A firm that the plate letters as having put it on stone and coloured it (answered on 17 December
  * 2026), for a leaf of a book on the ground of a painter who died by 1955. `{firm}` is the firm's
  * name as the record of the book gives it. The sentence names nobody of the firm and gives the firm
@@ -1156,6 +1168,9 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined && note.volume !== undefined)
+    // eslint-disable-next-line max-len
+    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card }, third: { place: '{volume}', fill: note.volume } }
   if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined)
     return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {

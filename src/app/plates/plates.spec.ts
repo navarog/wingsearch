@@ -58,6 +58,7 @@ import {
   NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_PRINTED_NAME_CUT_OFF,
   NOTE_MAKER_LINE_CUT_OFF,
   NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED,
+  NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME,
   NOTE_STONE_BY_A_FIRM,
   NOTE_NAME_TIE_FIGURE_NUMBER,
   NOTE_MAKER_BY_TITLE_WORDS,
@@ -2284,6 +2285,42 @@ describe('historical plates', () => {
             .toEqual(['Die Tafel nennt den Vogel Falco aurantius; ein gedruckter Katalog führt sie in einer Liste mit Falco rufigularis.'])
           const lost = 'Die Tafel nennt den Vogel {name}.'
           expect(groundFacts(noted(lettered), words => words === NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED ? lost : words)).toEqual([told])
+        })
+      })
+      // Its third wording (answered on 17 December 2026): the plate letters the name and bears no number, its volume's list
+      // of plates gives it none, and the catalogue's line is held by the work and its volume.
+      describe('a name that the plate letters, tied through a printed catalogue by the work and its volume', () => {
+        const byVolume: PlateNote = {
+          kind: 'name-tie-catalogue-plate', name: 'Ortygometra tabuensis', card: 'Zapornia tabuensis', volume: 'II',
+        }
+        const told = 'The plate letters this bird Ortygometra tabuensis. A printed catalogue has that name in the list of names '
+          + 'under the heading of one species and cites this plate\'s work there, with its volume II; the same list has '
+          + 'Zapornia tabuensis, this card\'s scientific name. The plate bears no number, and the number of the plate that the '
+          + 'catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day '
+          + 'authority was asked.'
+
+        it('says which name the plate letters, how the catalogue cites its work and that the plate\'s number was held against none', () => {
+          expect(groundFacts(noted(byVolume), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME.match(/\{\w+\}/g)).toEqual(['{name}', '{volume}', '{card}'])
+          // It does not say that the catalogue's plate is this plate, and it gives no number of a plate.
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME).not.toMatch(/for certain|is this plate|the same plate|enters this plate|Wikispecies|\d/)
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME).toMatch(/the number of the plate that the catalogue cites was held against none/)
+        })
+
+        it('is the kind\'s second wording for a note without a volume, and this one for a note with it', () => {
+          const lettered: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'Falco aurantius', card: 'Falco rufigularis' }
+          expect(groundFacts(noted(lettered), english)[0]).toContain('its number is from its volume\'s list of plates')
+          expect(groundFacts(noted(byVolume), english)[0]).not.toContain('its number is from its volume\'s list of plates')
+        })
+
+        it('puts its three things where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Band {volume}: die Tafel nennt den Vogel {name}, und die Liste des Katalogs hat {card}.'
+          const said = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME ? german : words
+          expect(groundFacts(noted(byVolume), said))
+            .toEqual(['Band II: die Tafel nennt den Vogel Ortygometra tabuensis, und die Liste des Katalogs hat Zapornia tabuensis.'])
+          const short = 'Die Tafel nennt den Vogel {name} ({card}).'
+          const lost = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME ? short : words
+          expect(groundFacts(noted(byVolume), lost)).toEqual([told])
         })
       })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).

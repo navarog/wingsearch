@@ -16246,6 +16246,9 @@
     },
     "The data inside the scan's file name {library} as the file's provider, its source and its author, and hold two addresses on that library's site, under the words {under}. The plate is shown on the ground its credit names.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. A printed catalogue has that name in the list of names under the heading of one species and cites this plate's work there, with its volume {volume}; the same list has {card}, this card's scientific name. The plate bears no number, and the number of the plate that the catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.": {
+      "Translated": null
     }
   },
   "parameters": {

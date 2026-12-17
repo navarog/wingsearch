@@ -358,6 +358,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'name-tie-catalogue-plate' && note.first ? { first: note.first } : {}),
     // where the plate letters the name itself, the card's scientific name, which the catalogue's list holds
     ...(note.kind === 'name-tie-catalogue-plate' && note.by === 'plate' ? { card: (plate ?? MADE_UP_RECORD).scientific } : {}),
+    // where nothing gives the plate a number, the volume of its work that the catalogue's line cites
+    ...(note.kind === 'name-tie-catalogue-plate' && note.volume ? { volume: note.volume } : {}),
     // the second name of a printed catalogue's list, and the other species that the page of the scan names for the print
     ...(note.kind === 'name-tie-catalogue' ? { first: note.first, other: note.other } : {}),
     // the age that the plumage shows, where neither the print nor its page says it
@@ -10967,6 +10969,132 @@ test('a note says how a printed catalogue that enters the very plate ties the na
     assert.doesNotMatch(NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, /Wikispecies|for certain|is this plate|the same plate/)
     assert.match(NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, /The plate bears no number: its number is from its volume's list of plates\. The catalogue is quoted as a machine read its scan, and no present-day authority was asked\.$/)
 })
+// One more form of that kind (answered on 17 December 2026): the plate letters the name itself and bears no number, and
+// its volume's list of plates gives it none. The catalogue's list of names under the one heading has the lettered name
+// and cites the plate's work in the run of those who used it, with its volume; the same list holds the card's
+// scientific name. The note has the volume, as the title page of the plate's own book letters it, in the place of a
+// plate's number, and quotes that title page. The credit's sentence is the kind's third wording, which says that the
+// number of the plate the catalogue cites was held against none.
+const NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME = 'The plate letters this bird {name}. A printed catalogue has that name in the list of names under the heading of one species and cites this plate\'s work there, with its volume {volume}; the same list has {card}, this card\'s scientific name. The plate bears no number, and the number of the plate that the catalogue cites was held against none. The catalogue is quoted as a machine read its scan, and no present-day authority was asked.'
+const CATALOGUE_VOLUME_NOTE = {
+    kind: 'name-tie-catalogue-plate', name: 'Ardea minor', by: 'plate', readings: ['ARDEA MINOR.', 'ARDEA MINOR.'], volume: 'II',
+    heading: '7. Botaurus mokoho.', next: '8. Botaurus stellaris.',
+    machine: [['Fxample', 'Example']],
+    quotes: [
+        { in: MADE_UP_CATALOGUE, words: '7. Botaurus mokoho.' },
+        { in: MADE_UP_CATALOGUE, words: 'Ardea minor, Wils. Am. Orn. viii. p. 35 (1814) ;' },
+        { in: MADE_UP_CATALOGUE, words: 'Fxample, M. Hist. Sh. B. 2nd ed. ii. p. 101, pi. 23. fig. 1 (1862)' },
+        { in: MADE_UP_CATALOGUE, words: 'Botaurus lentiginosus, Steph. Gen. Zool. xi. p. 596 (1819)' },
+        { in: MADE_UP_BOOK_TEXT, words: 'Little Bittern {Ardea minor).' },
+        { in: MADE_UP_BOOK_TEXT, words: 'SECOND EDITION.' },
+        { in: MADE_UP_BOOK_TEXT, words: 'VOLUME II.' }] }
+const [VOL_HEADING, VOL_NAMED, VOL_CITES, VOL_CARD, VOL_LISTED, VOL_EDITION, VOL_TITLE] = [0, 1, 2, 3, 4, 5, 6]
+// The made-up leaf with that note: the print letters the name, and the record quotes it as read on the plate.
+const citedByVolume = (change = () => {}) => plate => {
+    plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }]
+    plate.notes = [structuredClone(CATALOGUE_VOLUME_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says how a printed catalogue ties the name the plate letters where nothing gives the plate a number: by the work and its volume', needsPython, async () => {
+    const KIND = 'name-tie-catalogue-plate'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the lettered name, the card's scientific name and the volume.
+        const tied = await tried(citedByVolume())
+        assert.equal(tied.code, 0, tied.stderr)
+        assert.deepEqual(tied.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Ardea minor', card: 'Botaurus lentiginosus', volume: 'II' }])
+        assert.deepEqual(noteCredit(CATALOGUE_VOLUME_NOTE), tied.written.credits[MADE_UP_ID].notes[0])
+        // A line that the machine read as it is printed needs no pair; a line that names no edition needs no quote of one.
+        assert.equal((await tried(citedByVolume(note => { delete note.machine; note.quotes[VOL_CITES].words = 'Example, M. Hist. Sh. B. 2nd ed. ii. p. 101, pl. 23. fig. 1 (1862)' }))).code, 0)
+        assert.equal((await tried(citedByVolume(note => { note.quotes[VOL_CITES].words = 'Fxample, M. Hist. Sh. B. ii. p. 101, pi. 23 (1862)'; note.quotes.splice(VOL_EDITION, 1) }))).code, 0)
+        // The record of the book may give the volume too: then it is the same number.
+        assert.equal((await tried(citedByVolume((note, plate) => { plate.pageSays.volume = '2' }))).code, 0)
+        // The two forms that are held by the plate's number stand as they were: the form for a plate that letters the
+        // name still asks its number where the note has no volume.
+        await refused([['a plate that letters the name, with neither a number nor a volume', letteredEntry(note => { delete note.plate; delete note.list }),
+            say('"plate", the plate\'s number as the volume\'s list of plates letters it')]])
+        // And the rule can fail.
+        await refused([
+            // The catalogue's line is held by the work and its volume.
+            ['a line that cites another volume', citedByVolume(note => { note.quotes[VOL_CITES].words = 'Fxample, M. Hist. Sh. B. 2nd ed. iii. p. 101, pi. 23. fig. 1 (1862)' }),
+                say('the line that cites the record\'s work does not cite volume II \\("ii\\."\\), the volume the note gives')],
+            ['a volume that the record of the book gives otherwise', citedByVolume((note, plate) => { plate.pageSays.volume = '3' }),
+                say('"volume" is II, and the record of the book gives volume 3 \\("pageSays\\.volume"\\)')],
+            ['no quote of the volume on the title page', citedByVolume(note => { note.quotes.splice(VOL_TITLE, 1) }),
+                say('no words quoted from the text of the plate\'s own book are its volume as the title page letters it \\("VOLUME II\\."\\)')],
+            ['a title page of another volume', citedByVolume(note => { note.quotes[VOL_TITLE].words = 'VOLUME III.' }),
+                say('no words quoted from the text of the plate\'s own book are its volume as the title page letters it')],
+            ['a volume in figures', citedByVolume(note => { note.volume = '2' }), say('"volume", the volume\'s number as the title page of the plate\'s own book letters it: a Roman number in capitals')],
+            ['an edition that the plate\'s own book is not quoted for', citedByVolume(note => { note.quotes.splice(VOL_EDITION, 1) }),
+                say('the line that cites the record\'s work names an edition \\(\'2nd ed\\.\'\\), and no words quoted from the text of the plate\'s own book say which edition it is \\("second edition"\\)')],
+            ['a title page of another edition', citedByVolume(note => { note.quotes[VOL_EDITION].words = 'THIRD EDITION.' }),
+                say('the line that cites the record\'s work names an edition')],
+            ['a line that cites another author', citedByVolume(note => { delete note.machine; note.quotes[VOL_CITES].words = 'Sample, M. Hist. Sh. B. 2nd ed. ii. p. 101, pi. 23. fig. 1 (1862)' }),
+                say('no line quoted from the catalogue cites the record\'s work: the line does not have Example, whom the record of the book names as its creator')],
+            ['a line that cites the work under another year', citedByVolume(note => { note.quotes[VOL_CITES].words = 'Fxample, M. Hist. Sh. B. 2nd ed. ii. p. 101, pi. 23. fig. 1 (1873)' }),
+                say('no line quoted from the catalogue cites the record\'s work: the line does not have \\(1862\\)')],
+            // The plate bears no number, and nothing gives it one: the note has none.
+            ['a number of the plate', citedByVolume(note => { note.plate = '23' }), say('"plate" is not given beside "volume": the form is for a plate that bears no number')],
+            ['a line of the list of plates', citedByVolume(note => { note.list = { in: MADE_UP_LIST_PICTURE, readings: ['— MINOR.', '— MINOR.'] } }), say('"list" is not given beside "volume"')],
+            ['a first name', citedByVolume(note => { note.first = 'Ardea mokoho' }), say('"first" is not given beside "volume"')],
+            ['a number of the plate under a field of its own', citedByVolume(note => { note.number = '23' }),
+                say('the kind, "name", "by", "readings", "volume", "heading", "next", "machine" and "quotes", and nothing else: no sentence on the tie is typed into the note, and no number of the plate')],
+            // The list of names under the one heading has the lettered name and the card's own name.
+            ['a list that does not hold the card\'s scientific name', citedByVolume(note => { note.quotes[VOL_CARD].words = 'Botaurus minor, Steph. Gen. Zool. xi. p. 596 (1819)' }),
+                say('no words quoted from the catalogue hold Botaurus lentiginosus, the card\'s scientific name, as a whole name')],
+            ['a list that does not hold the lettered name', citedByVolume(note => { note.quotes[VOL_NAMED].words = 'Ardea stellaris, Wils. Am. Orn. viii. p. 35 (1814) ;' }),
+                say('no words quoted from the catalogue hold \'Ardea minor\' by their letters')],
+            ['a volume whose list of plates is not quoted for the lettered name', citedByVolume(note => { note.quotes[VOL_LISTED].words = 'Little Bittern {Ardea stellaris).' }),
+                say('no words quoted from the text of the plate\'s own book hold \'Ardea minor\' by their letters')],
+            // The words quoted from the catalogue are from under ONE heading.
+            ['a quoted line that is the next heading', citedByVolume(note => { note.quotes.push({ in: MADE_UP_CATALOGUE, words: '8. Botaurus stellaris.' }) }),
+                say('\'8\\. Botaurus stellaris\\.\' is a heading itself: the words quoted from the catalogue are from under ONE heading')],
+            ['no quote of the heading', citedByVolume(note => { note.quotes[VOL_HEADING].words = 'Botaurus, Steph.' }), say('no words quoted from the catalogue are its heading')],
+            ['a quote of Wikispecies', citedByVolume(note => { note.quotes.push({ in: MADE_UP_SPECIES_PAGE, words: 'Ardea mokoho (protonym)' }) }),
+                say('the words quoted are of the text of a printed catalogue\'s scan at the Internet Archive and of the text of the scan of the plate\'s own book, each with its address \\("in"\\) and no field, and of no other page')],
+            // The plate's lettering: two readings, alike, with the name, with no figure, as the record quotes it.
+            ['two readings of the plate\'s lettering that differ', citedByVolume(note => { note.readings[1] = 'ARDEA MINCR.' }), say('the two readings of the plate\'s lettering differ')],
+            ['one reading of the plate\'s lettering', citedByVolume(note => { note.readings.pop() }), say('"readings", the plate\'s lettering of the name as each of two readers read it: two readings')],
+            ['a lettering with a number', citedByVolume((note, plate) => { note.readings = ['ARDEA MINOR. 23', 'ARDEA MINOR. 23']; plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR. 23' }] }),
+                say('a reading of the plate\'s lettering has a figure \\(\'ARDEA MINOR\\. 23\'\\): the form is for a plate that bears no number')],
+            ['a lettering that the record does not quote as read on the plate', citedByVolume((note, plate) => { plate.read.name = [{ on: 'plate', words: 'THE LITTLE BITTERN.' }] }),
+                say('"read\\.name" does not quote \'ARDEA MINOR\\.\' as read on the plate \\("on": "plate"\\)')],
+            ['the card\'s own name as the lettered name', citedByVolume(note => { note.name = 'Botaurus lentiginosus' }), say('\'Botaurus lentiginosus\' is the card\'s scientific name: a plate that letters the card\'s name needs no tie')],
+            ['a volume in the form of a leaf on which no name was read', citedByVolume(note => { note.by = 'book' }), say('"volume" is for a plate that letters the name itself \\("by": "plate"\\) and bears no number')],
+            // A place that a machine read with one letter another.
+            ['a line that does not cite the record\'s work as the text has it, with no pair', citedByVolume(note => { delete note.machine }),
+                say('no line quoted from the catalogue cites the record\'s work: the line does not have Example')],
+            ['a pair that differs by two letters', citedByVolume(note => { note.machine = [['Fxample', 'Exemple']] }), say('"machine": \'Fxample\' and \'Exemple\' differ by more than ONE letter of the printed words')],
+            // Beside the record's own name of the plate, and beside other notes.
+            ['a name of another bird in the record that is not the lettered name', citedByVolume((note, plate) => { plate.nameOfAnother = 'Ardea stellaris' }),
+                say('"nameOfAnother" is \'Ardea stellaris\', and the note says that the plate letters \'Ardea minor\'')],
+            ['beside the note for a printed name that the scan cuts off', plate => { citedByVolume()(plate); plate.notes.push(structuredClone(NAME_CUT_OFF_NOTE)) },
+                say('one note on how the plate\'s name is tied: beside "printed-name-cut-off" this note is left out')],
+            ['a sentence typed into it', citedByVolume(note => { note.sentence = 'The catalogue\'s plate is this plate.' }),
+                say('the kind, "name", "by", "readings", "volume", "heading", "next", "machine" and "quotes", and nothing else')],
+        ])
+    })
+    // On a file of Wikimedia Commons the form is refused as the kind is: a catalogue cites a book's volume and plate.
+    const onAFile = changed(PLAIN_COMMONS_BY_1849, plate => { plate.notes = [structuredClone(CATALOGUE_VOLUME_NOTE)] })
+    const file = await runImport(onAFile, { mode: [] })
+    assert.notEqual(file.code, 0, 'the form on a file of Wikimedia Commons: the import took it')
+    assert.match(file.stderr, say('the note is for a leaf of a book at the Internet Archive, whose work, volume and plate a printed catalogue cites'))
+    // The site says the form in the kind's third wording, which is a string of the pack.
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const service = read('src/app/plates/plates.service.ts')
+    assert.ok(strings.includes(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME), 'the third wording of a name tied through a catalogue that enters the plate is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME = phrase('${NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME is not that sentence')
+    assert.ok(service.includes('  if (note.kind === \'name-tie-catalogue-plate\' && note.card !== undefined && note.volume !== undefined)\n'
+        + '    // eslint-disable-next-line max-len\n'
+        + '    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, place: \'{name}\', fill: note.name, second: { place: \'{card}\', fill: note.card }, third: { place: \'{volume}\', fill: note.volume } }\n'
+        + '  if (note.kind === \'name-tie-catalogue-plate\' && note.card !== undefined)\n'),
+    'the site does not choose the third wording, before the second, where the note of the credit has the volume')
+    assert.deepEqual(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME.match(/\{\w+\}/g), ['{name}', '{volume}', '{card}'])
+    // It does not say that the catalogue's plate is this plate, it names no step through Wikispecies, and it gives no number of a plate.
+    assert.doesNotMatch(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, /Wikispecies|for certain|is this plate|the same plate|enters this plate|\d/)
+    assert.match(NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, /The plate bears no number, and the number of the plate that the catalogue cites was held against none\. The catalogue is quoted as a machine read its scan, and no present-day authority was asked\.$/)
+})
+
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed
 // with a scientific name, and the volume's list of plates has that name with the plate's number. The note holds the
@@ -12437,7 +12565,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
