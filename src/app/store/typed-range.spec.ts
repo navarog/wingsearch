@@ -146,7 +146,7 @@ describe('a typed range', () => {
         ['wingspan', '', '20', null, 'the higher end alone'],
         ['wingspan', 'x', 'y', null, 'letters in both fields'],
         ['points', '.5', '5.', null, 'numbers that begin and end with their point'],
-        ['wingspan', '0', '0', null, 'the number the hummingbird cards hold; "*" untouched, so on'],
+        ['wingspan', '0', '0', null, 'the 0 that the hummingbird cards\' data holds; "*" untouched, so on'],
         ['wingspan', '0', '0', false, 'the same, "*" pressed off'],
         ['wingspan', '1', '5', false, 'a range under what any card holds, "*" pressed off'],
     ]
@@ -346,9 +346,7 @@ describe('a typed range', () => {
     })
 
     describe('the line under the fields', () => {
-        const held: { [key in RangeKey]: Held } = {
-            points: { lo: 0, hi: 9, hummingbirds: 0 }, wingspan: { lo: 8, hi: 303, hummingbirds: 0 },
-        }
+        const held: { [key in RangeKey]: Held } = { points: { lo: 0, hi: 9 }, wingspan: { lo: 8, hi: 303 } }
         const line = (key: RangeKey, from: string, to: string) => rangeLine(key, fields(from, to), held[key])
 
         it('says nothing while what is typed is a range some bird can have, or nothing is typed', () => {
@@ -384,29 +382,21 @@ describe('a typed range', () => {
             expect(line('wingspan', '80', '20').swap).toBe(true)
         })
 
-        it('says what the site\'s birds hold where no bird holds such a number, and what the hummingbird cards hold where they do', () => {
-            expect(line('points', '12', '15')).toEqual({
-                said: { text: 'No card holds such a number: the site’s birds have {lo} to {hi} points.', fill: { lo: 0, hi: 9, n: 0 } },
-                swap: false,
-            })
-            expect(line('points', '-3', '-1').said).toEqual({
-                text: 'No card holds such a number: the site’s birds have {lo} to {hi} points.', fill: { lo: 0, hi: 9, n: 0 },
-            })
-            expect(line('wingspan', '400', '500').said).toEqual({
-                text: 'No card holds such a number: the site’s birds have {lo} to {hi} cm, or *.', fill: { lo: 8, hi: 303, n: 0 },
-            })
-            // 0 to 5 cm is under every bird and holds the hummingbird cards' 0.
-            expect(line('wingspan', '0', '5').said).toEqual({
-                text: 'No bird holds such a number: the site’s birds have {lo} to {hi} cm, or *. The hummingbird cards hold {n}.',
-                fill: { lo: 8, hi: 303, n: 0 },
-            })
-            expect(line('wingspan', '', '7').said).toEqual({
-                text: 'No bird holds such a number: the site’s birds have {lo} to {hi} cm, or *. The hummingbird cards hold {n}.',
-                fill: { lo: 8, hi: 303, n: 0 },
-            })
+        it('says what the birds hold where no bird holds such a number, also of a range with the hummingbird cards\' 0 in it', () => {
+            const points = 'No card holds such a number: the site’s birds have {lo} to {hi} points.'
+            const wingspan = 'No card holds such a number: the site’s birds have {lo} to {hi} cm, or *.'
+
+            expect(line('points', '12', '15')).toEqual({ said: { text: points, fill: { lo: 0, hi: 9 } }, swap: false })
+            expect(line('points', '-3', '-1').said).toEqual({ text: points, fill: { lo: 0, hi: 9 } })
+            expect(line('wingspan', '400', '500').said).toEqual({ text: wingspan, fill: { lo: 8, hi: 303 } })
+            // 0 to 5 cm is under every bird and holds the 0 of the hummingbird cards' data: their card shows no
+            // wingspan, and the list holds none of them under a typed range (bird-filter.ts).
+            expect(line('wingspan', '0', '5')).toEqual({ said: { text: wingspan, fill: { lo: 8, hi: 303 } }, swap: false })
+            expect(line('wingspan', '', '7').said).toEqual({ text: wingspan, fill: { lo: 8, hi: 303 } })
         })
 
-        it('says "no card" where no card holds such a number in its data, and "no bird" where only the hummingbird cards do', () => {
+        it('says "no card" where no bird holds a number of the range, also where the hummingbird cards\' data does', () => {
+            let withHummingbirds = 0
             for (const [key, from, to, star] of CASES) {
                 const said = rangeLine(key, fields(from, to, star), held[key])?.said
                 const text = said && 'text' in said ? said.text : ''
@@ -414,20 +404,70 @@ describe('a typed range', () => {
                 const numbered = birdCards.filter(card => ids.has(card.id) && card[FIELD[key]] !== '*').length
                 const crossed = number(from) !== null && number(to) !== null && number(from) > number(to)
 
-                // The cards whose data holds a number of the range, the hummingbird cards' 0 among them: the
-                // line goes by the data. The list no longer holds a hummingbird card under a typed range
-                // (bird-filter.ts), so where the line says what those cards hold, the list has none of them.
+                // The cards whose data holds a number of the range: the birds, and the hummingbird cards, whose
+                // data holds 0. The line goes by the birds. Where it says that no card holds such a number, no
+                // bird's data does; the hummingbird cards' data may, all of them or none, and the list holds no
+                // hummingbird card under a typed range (bird-filter.ts), so no listed card holds one.
                 const [lo, hi] = [number(from), number(to)]
-                const holding = crossed || (lo === null && hi === null) ? 0 : birdCards.filter(card => card[FIELD[key]] !== '*'
-                    && (lo === null || lo <= Number(card[FIELD[key]])) && (hi === null || Number(card[FIELD[key]]) <= hi)).length
+                const holds = (card: typeof birdCards[number]) => !crossed && !(lo === null && hi === null) && card[FIELD[key]] !== '*'
+                    && (lo === null || lo <= Number(card[FIELD[key]])) && (hi === null || Number(card[FIELD[key]]) <= hi)
+                const holding = {
+                    birds: birdCards.filter(card => !isHummingbirdCard(card as never) && holds(card)).length,
+                    hummingbirds: birdCards.filter(card => isHummingbirdCard(card as never) && holds(card)).length,
+                }
 
-                if (/^No card holds/.test(text))
-                    expect([numbered, holding]).withContext(`${key} ${from}–${to}`).toEqual([0, 0])
-                if (/^No bird holds/.test(text))
-                    expect([numbered, holding]).withContext(`${key} ${from}–${to}`).toEqual([0, 40])
+                if (/^No card holds/.test(text)) {
+                    expect(numbered).withContext(`${key} ${from}–${to}`).toBe(0)
+                    expect(holding.birds).withContext(`${key} ${from}–${to}`).toBe(0)
+                    expect([0, HummingbirdCards.length]).withContext(`${key} ${from}–${to}`).toContain(holding.hummingbirds)
+                    withHummingbirds += holding.hummingbirds ? 1 : 0
+                }
                 if (!numbered && !crossed)
-                    expect(/^No (card|bird) holds/.test(text) || (key === 'wingspan' && star === true)).withContext(`${key} ${from}–${to}`).toBe(true)
+                    expect(/^No card holds/.test(text) || (key === 'wingspan' && star === true)).withContext(`${key} ${from}–${to}`).toBe(true)
             }
+            // Some of the cases are ranges that hold the hummingbird cards' 0 and no bird's number.
+            expect(withHummingbirds).toBeGreaterThan(0)
+        })
+
+        it('names the hummingbird cards for no typed range, of the points or of the wingspan', () => {
+            // What the site's birds hold is reckoned from the card data, as the form reckons it.
+            const numbers = (key: RangeKey) => birdCards.filter(card => !isHummingbirdCard(card as never))
+                .map(card => card[FIELD[key]]).filter(value => typeof value === 'number') as number[]
+            const reckoned = (key: RangeKey): Held => ({ lo: Math.min(...numbers(key)), hi: Math.max(...numbers(key)) })
+            expect({ points: reckoned('points'), wingspan: reckoned('wingspan') }).toEqual(held)
+
+            const TYPED = ['', '-3', '0', '1', '5', '7', '8', '9', '10', '12', '303', '304', '400', '600']
+            const typedIn: [RangeKey, TypedFields][] = [
+                ...CASES.map(([key, from, to, star]) => [key, fields(from, to, star)] as [RangeKey, TypedFields]),
+                ...(['points', 'wingspan'] as RangeKey[]).flatMap(key => TYPED.flatMap(from => TYPED.flatMap(to =>
+                    [null, true, false].map(star => [key, fields(from, to, star)] as [RangeKey, TypedFields])))),
+            ]
+            const said = { 'no card': 0, 'of a range that holds 0': 0 }
+            for (const [key, typedFields] of typedIn) {
+                const line = rangeLine(key, typedFields, held[key])?.said
+                const text = line && 'text' in line ? line.text : ''
+                const context = `${key} ${typedFields.from}–${typedFields.to}`
+
+                expect(text).withContext(context).not.toMatch(/hummingbird|^No bird holds/)
+                if (/^No card holds/.test(text)) {
+                    // Nothing of the hummingbird cards fills the line either: the lowest and the highest number of a bird.
+                    expect(line).withContext(context).toEqual({ text, fill: { lo: held[key].lo, hi: held[key].hi } })
+                    const [lo, hi] = [number(typedFields.from), number(typedFields.to)]
+                    said['no card']++
+                    said['of a range that holds 0'] += (lo === null || lo <= 0) && (hi === null || hi >= 0) ? 1 : 0
+                }
+            }
+            // The line was said, and for ranges that hold the 0 of the hummingbird cards' data: all of the wingspan.
+            expect(said['no card']).toBeGreaterThan(100)
+            expect(said['of a range that holds 0']).toBeGreaterThan(20)
+
+            // With the card data as it is no range of points says the line and holds 0: the birds' points begin
+            // at 0. So here are birds made up to hold 1 to 9 points, which leaves the hummingbird cards' 0 under
+            // them, as it is under every wingspan: one rule for both fields.
+            const above: Held = { lo: 1, hi: 9 }
+            const noCard = { text: 'No card holds such a number: the site’s birds have {lo} to {hi} points.', fill: { lo: 1, hi: 9 } }
+            expect(rangeLine('points', fields('0', '0'), above)).toEqual({ said: noCard, swap: false })
+            expect(rangeLine('points', fields('', '0'), above).said).toEqual(noCard)
         })
     })
 

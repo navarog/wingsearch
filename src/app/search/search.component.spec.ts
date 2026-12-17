@@ -29,6 +29,8 @@ import { CountSearch } from '../count-search'
 import { CountService } from '../count.service'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
+import { initialState } from '../store/app.reducer'
+import { isBirdCard, isHummingbirdCard } from '../store/app.interfaces'
 import { tryFanArtFilter } from '../store/fan-art-filter'
 import { THREE_STATES } from './three-states'
 import { defaultQuery } from '../store/view-address'
@@ -1992,6 +1994,33 @@ describe('SearchComponent template', () => {
       expect(field('points-from').closest('section').getAttribute('aria-labelledby')).toBe('fg-points')
       expect(field('wingspan-to').closest('section').getAttribute('aria-labelledby')).toBe('fg-wingspan')
       expect(fixture.nativeElement.querySelectorAll('app-filter-range').length).toBe(2)
+    })
+
+    // What the form hands a range for its line: the lowest and the highest number of a bird, and nothing of
+    // the hummingbird cards, whose data holds 0 points and 0 cm and whose card shows neither. The store here
+    // holds the site's own cards.
+    it('are handed what the site\'s birds hold, and say with it that no card holds a number under every bird\'s', () => {
+      const cards = initialState.birdCards
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], translatedContent: {}, displayedStats: { rulingCards: 0, fanArtCards: 255 }, birdCards: cards,
+      } })
+      fixture.detectChanges()
+      const numbers = (field: 'Victory points' | 'Wingspan') =>
+        cards.filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
+      const [points, wingspan] = [numbers('Victory points'), numbers('Wingspan')]
+      const lowest = Math.min(...wingspan)
+
+      expect<object>(component().held()).toEqual({
+        points: { lo: Math.min(...points), hi: Math.max(...points) }, wingspan: { lo: lowest, hi: Math.max(...wingspan) },
+      })
+      // The hummingbird cards are among the cards, and their 0 cm lies under every bird's wingspan.
+      expect(cards.filter(isHummingbirdCard).every(card => Number(card.Wingspan) === 0)).toBe(true)
+      expect(cards.filter(isHummingbirdCard).length).toBeGreaterThan(0)
+      expect(lowest).toBeGreaterThan(1)
+
+      type('wingspan-to', String(lowest - 1))
+      expect(fixture.nativeElement.querySelector('#wingspan-say span').textContent)
+        .toBe(`No card holds such a number: the site’s birds have ${lowest} to ${Math.max(...wingspan)} cm, or *.`)
     })
 
     it('search with what is typed, at every letter, and write it to the address as one step back', () => {
