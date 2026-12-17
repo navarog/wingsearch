@@ -422,6 +422,9 @@ def image_size(raw):
 # field of the page of the scan that names a species for the print, and a category that names a species before a
 # bracket.
 NAME_TIE_CATALOGUE = 'name-tie-catalogue'
+# The note on a name tied through a printed catalogue that enters the very plate, as the import has it
+# (NAME_TIE_CATALOGUE_PLATE, answered on 17 December 2026).
+NAME_TIE_CATALOGUE_PLATE = 'name-tie-catalogue-plate'
 NEW_NAME_FIELD = 'New Latin name'
 SPECIES_CATEGORY = re.compile(r'([A-Z][a-z]+ [a-z]+) \(')
 
@@ -643,6 +646,45 @@ def main():
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE}): {entry.get("words")!r} is no category the fetched page is filed '
                                     f'under ({"; ".join(under) or "it names none"}) ({address})')
 
+    # A note on a name tied through a printed catalogue that enters the very plate ("name-tie-catalogue-plate", answered
+    # on 17 December 2026) quotes the catalogue from under ONE heading: every word it quotes from the text of the
+    # catalogue's scan (a text that is not of the plate's own book) stands there between the heading the note gives
+    # and the heading that follows. And the picture of the leaf on which the list of plates was read twice ("list",
+    # "in") is a row of the table: no script reads a picture, and the two readings are the note's.
+    entered = 0
+    for key, record in records.items():
+        own_item = str((record.get('source') or {}).get('page') or '').rstrip('/').split('/')[-1]
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != NAME_TIE_CATALOGUE_PLATE:
+                continue
+            entries = [entry for entry in note.get('quotes') or [] if isinstance(entry, dict)]
+            of_the_catalogue = [entry for entry in entries if 'archive.org/' in str(entry.get('in', '')) and f'/{own_item}/' not in str(entry.get('in', ''))]
+            for address in sorted({entry['in'] for entry in of_the_catalogue}):
+                if address not in by_address:
+                    continue    # named below: no page of fetched.tsv
+                entered += 1
+                book = squash(page_words(by_address[address].read_bytes()))
+                heading, following = squash(str(note.get('heading', ''))), squash(str(note.get('next', '')))
+                wanted = [squash(str(entry.get('words', ''))) for entry in of_the_catalogue if entry['in'] == address]
+                starts = [at.start() for at in re.finditer(re.escape(heading), book)] if heading else []
+                between = [book[start:book.find(following, start + len(heading))] for start in starts
+                           if following and book.find(following, start + len(heading)) > 0]
+                if not starts:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the text of the catalogue\'s scan does not have the heading '
+                                    f'{note.get("heading")!r} ({address})')
+                elif not between:
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the text of the catalogue\'s scan does not have the heading '
+                                    f'{note.get("next")!r} after the heading {note.get("heading")!r} ({address})')
+                elif not any(all(words in part for words in wanted) for part in between):
+                    part = max(between, key=lambda part: sum(words in part for words in wanted))
+                    stray = next(entry.get('words') for entry in of_the_catalogue if entry['in'] == address and squash(str(entry.get('words', ''))) not in part)
+                    problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): {stray!r} does not stand between the heading {note.get("heading")!r} '
+                                    f'and the heading {note.get("next")!r} in the text of the catalogue\'s scan: the note says that the catalogue '
+                                    f'enters the plate under the heading of one species, and every quoted word of it stands under that heading ({address})')
+            picture = note['list'].get('in') if isinstance(note.get('list'), dict) else None
+            if picture and not any(row['address'] == picture for row in table):
+                problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the picture of the leaf on which the list of plates was read is '
+                                f'no row of fetched.tsv ({picture})')
     # A note on a maker whom the drawing's own signature names where the page names nobody ("maker-by-signature",
     # answered on 14 December 2026) quotes the page of one person at Wikimedia Commons as the page of the one the
     # credit names: the fetched page has that name.
