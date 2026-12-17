@@ -7615,6 +7615,10 @@ test('a note says which figure of a sheet of more than one kind the picture show
 // note's figure to it. The credit is given the figure, what the choice rests on, and how many birds of how many kinds
 // the sheet shows. Shown on the made-up leaf of a book, whose sheet is made to letter three kinds on two lines and to
 // show four birds. The kind's two other forms, and their test above, stand as they were.
+// The two orders have to agree where they can be held to each other (since 17 December 2026): the names of one line
+// stand side by side, so the figures they stand for go from left to right as the names do. Where the figure of the
+// right name stands further left than the figure of the left name, or the two stand one above the other, the order
+// gives two answers or none, and the note is refused, whichever of the two figures it names.
 test('a note says which figure of a sheet of several the picture shows, by the order of the names and of the figures', needsPython, async () => {
     const KIND = 'which-figure'
     const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
@@ -7631,6 +7635,12 @@ test('a note says which figure of a sheet of several the picture shows, by the o
     const heron = 'THE HERON[,] ARDEA HERODIAS. (MALE AND FEMALE.)', bittern = 'THE BITTERN. BOTAURUS LENTIGINOSUS.', rail = 'THE RAIL. RALLUS ELEGANS.'
     const names = () => [[heron], [bittern, rail]]
     const stand = () => ['upper left', 'upper right', 'middle left', 'lower right']
+    // The same sheet with the second line's two figures the other way round, and with the two one above the other.
+    const across = () => ['upper left', 'upper right', 'middle right', 'lower left']
+    const above = () => ['upper left', 'upper right', 'middle left', 'lower left']
+    const twoAnswers = (lefts, rights) => say(`the names 'THE BITTERN\\. BOTAURUS LENTIGINOSUS\\.' and 'THE RAIL\\. RALLUS ELEGANS\\.' stand side by side on one line of the print, `
+        + `from left to right, and the figures that the order gives them stand at '${lefts}' and '${rights}', which is not from left to right: `
+        + 'there the order of the names and the order of the figures give two answers, so the choice cannot rest on them')
     const byNames = { kind: KIND, figure: 'middle left', by: 'names', readings: [names(), names()], places: [stand(), stand()],
         quotes: [{ in: MADE_UP_BOOK_TEXT, list: true, words: 'The Bittern ( Botaurus lentiginosus).' },
             { in: MADE_UP_BOOK_TEXT, account: 'other', words: 'The rail is rufous on the breast, and its flanks are barred.' },
@@ -7686,6 +7696,14 @@ test('a note says which figure of a sheet of several the picture shows, by the o
                 say('"figure" is \'the bittern, by its streaked neck\', and by the order of the names and of the figures')],
             ['places that are not in the order of the figures', onTheLeaf(note => { note.places = [['middle left', 'upper left', 'upper right', 'lower right'], ['middle left', 'upper left', 'upper right', 'lower right']]; note.figure = 'upper right' }),
                 say('the places are not in the order of the figures \\(\\[\'middle left\', \'upper left\', \'upper right\', \'lower right\'\\]\\): from the top down, and from left to right at one height, each place once; the choice rests on that order')],
+            // The figures that the names of one line stand for go from left to right as the names do.
+            ['the second line\'s two figures from right to left, with the figure that the order of the figures gives the card\'s name',
+                onTheLeaf(note => { note.places = [across(), across()]; note.figure = 'middle right' }), twoAnswers('middle right', 'lower left')],
+            ['the second line\'s two figures from right to left, with the left figure for the left name',
+                onTheLeaf(note => { note.places = [across(), across()]; note.figure = 'lower left' }), twoAnswers('middle right', 'lower left')],
+            ['the second line\'s two figures from right to left by one reader alone',
+                onTheLeaf(note => { note.places[1] = across() }), twoAnswers('middle right', 'lower left')],
+            ['the second line\'s two figures one above the other', onTheLeaf(note => { note.places = [above(), above()] }), twoAnswers('middle left', 'lower left')],
             ['a place in words of the note\'s own', onTheLeaf(note => { note.places.forEach(each => { each[2] = 'on the mound' }) }),
                 say('\'on the mound\' is no place of a figure: one of upper, middle, lower, one of left, middle, right, or one of the first with one of the second \\("middle left"\\)')],
             ['one reader who gives a place more', onTheLeaf(note => { note.places[1].push('lower') }), say('one reader gives 4 places and the other 5: the note holds the place of each figure of the sheet as both readers give it')],

@@ -3854,7 +3854,11 @@ the second ("middle left"), in the order of the figures, from the top down and f
 at one height. **The names stand for the figures in that order**: a name stands for one figure,
 and a name that letters a male and a female for two. So the card's name gives the place of the
 card's figure, both readers give that place alike, and the import refuses a `figure` that is not
-that place. `quotes` are words of a text of the plate's own book, each with what it is of: the
+that place. **The two orders have to agree where they can be held to each other** (since 17
+December 2026): the names of one line stand side by side, so the figures they stand for go from
+left to right as the names do, each figure of a name further left than every figure of the name
+after it on the line, by each reader's places. Where they do not, the order of the names and the
+order of the figures give two answers, and the import refuses the note. `quotes` are words of a text of the plate's own book, each with what it is of: the
 book's account of the card's bird or of another bird of the sheet (`account`: `card` or `other`),
 the volume's list of its plates (`"list": true`) or the leaf's own text as a machine read it
 (`"leaf": true`); the note quotes both accounts, so that whoever looks at the plate can hold the
@@ -3869,7 +3873,8 @@ file of Wikimedia Commons, with a figure number in a name (a digit, or "Fig."), 
 readings that differ in a letter or with one, with a letter in square brackets, with a name of
 the card that the record does not quote as read on the plate or another name that it does not
 quote there for another bird, with as many names as do not go with the record's `also`, with
-places that are not in the order of the figures or that are no places, with more or fewer places
+places that are not in the order of the figures or that are no places, with the figures of one
+line's names standing from right to left or one above the other, with more or fewer places
 than the names stand for, with a place of the card's figure that the two readers do not give
 alike, with a `figure` that the order does not give, on a sheet of two names and two figures,
 which has the form for two lines, with a quote of another page than a text of the plate's own

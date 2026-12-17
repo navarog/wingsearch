@@ -5611,6 +5611,28 @@ def place_rank(place):
     return None
 
 
+def names_against_figures(lines, names, birds, stands):
+    """Where the names of one line of a print and the figures they stand for do not go the same way. `lines` is how
+    many names each line of the print letters, `names` the names in their order (line by line, from left to right in
+    a line), `birds` how many figures each name stands for, and `stands` the places of the figures as each of two
+    readers gives them, in the order of the figures. The names of one line stand side by side, from left to right;
+    so the figures they stand for go from left to right as well, each figure of a name further left than every
+    figure of the name after it on the line. The first two neighbouring names of a line for which that is not so, by
+    either reader, with the places of their figures; None where every line's figures go as its names do."""
+    for each in stands:
+        at, groups = 0, []
+        for birds_of_name in birds:
+            groups.append(each[at:at + birds_of_name])
+            at += birds_of_name
+        first = 0
+        for count in lines:
+            for left in range(first, first + count - 1):
+                if max(place_rank(place)[1] for place in groups[left]) >= min(place_rank(place)[1] for place in groups[left + 1]):
+                    return names[left], names[left + 1], ', '.join(groups[left]), ', '.join(groups[left + 1])
+            first += count
+    return None
+
+
 def figure_by_names_problems(record, note, kinds):
     """A note on which figure of a sheet is the card's bird, by the order of the names and of the figures (the form
     "by": "names" of WHICH_FIGURE, answered on 16 December 2026), for a leaf of a book whose sheet letters more than
@@ -5628,7 +5650,10 @@ def figure_by_names_problems(record, note, kinds):
     of places (place_rank), in the order of the figures, from the top down and from left to right at one height.
     The names stand for the figures in that order: a name stands for one figure, and a name that letters a male
     and a female for two. So the card's name gives the place of the card's figure, which both readers give alike,
-    and "figure" is that place. The choice rests on the order of the names and of the figures alone.
+    and "figure" is that place. The choice rests on the order of the names and of the figures alone. So the two
+    orders have to agree where they can be held to each other (since 17 December 2026): the names of one line stand
+    side by side, and the figures they stand for go from left to right as the names do, by each reader's places
+    (names_against_figures). Where they do not, the order gives two answers, and the note is refused.
 
     "quotes" are words of a text of the plate's own book, each with the address of that text ("in") and with what
     it is of: the book's account of the card's bird or of another bird of the sheet ("account": "card" or
@@ -5722,6 +5747,12 @@ def figure_by_names_problems(record, note, kinds):
             elif birds[own[0]] != 1:
                 found.append(f'"notes" ({kind}): the card\'s name ({names[own[0]]!r}) letters a male and a female, which are two figures: '
                              f'the note is for a picture that shows one figure, and the order of the names does not say which of the two it is')
+            elif names_against_figures([len(line) for line in readings[0]], names, birds, stands):
+                left, right, lefts, rights = names_against_figures([len(line) for line in readings[0]], names, birds, stands)
+                found.append(f'"notes" ({kind}): the names {left!r} and {right!r} stand side by side on one line of the print, from left to '
+                             f'right, and the figures that the order gives them stand at {lefts!r} and {rights!r}, which is not from left to '
+                             f'right: there the order of the names and the order of the figures give two answers, so the choice cannot rest '
+                             f'on them')
             elif stands[0][at] != stands[1][at]:
                 found.append(f'"notes" ({kind}): the two readers do not give the place of the card\'s figure alike ({stands[0][at]!r} and '
                              f'{stands[1][at]!r}): the note holds where the figure stands as both readers give it')

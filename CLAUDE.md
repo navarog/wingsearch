@@ -2932,6 +2932,9 @@ with places that are not in the order of the figures,
 that are no places,
 that one reader gives more of or that are more than the names stand for,
 with places of one reader alone,
+with the figures of the second line's two names standing from right to left,
+whichever of the two figures the note then names,
+or one above the other,
 with two readings that differ in a letter,
 with a letter in square brackets,
 with one reading,
@@ -19337,6 +19340,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one figure a name and two for a name that letters a male and a female,
   so the card's name gives the place of the card's figure,
   and the import holds the note's figure to that place.
+  The figures that the names of one line stand for go from left to right as the names do (since 17 December 2026):
+  where they do not,
+  the order of the names and the order of the figures give two answers,
+  and the import refuses the note.
   The credit is given the figure,
   how many birds the sheet shows and of how many kinds,
   and its sentence says that the figure is taken for the card's bird by the order of the names and of the figures alone,
@@ -19349,6 +19356,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with readings that differ in a letter,
   with a name that the record does not quote as read on the plate,
   with places that are not in the order of the figures,
+  with the figures of one line's names standing from right to left or one above the other,
   with a place of the card's figure that the two readers do not give alike,
   with a figure that the order does not give,
   on a sheet of two names and two figures,
