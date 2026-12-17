@@ -293,7 +293,8 @@ async function picturesLost(page: Page) {
  * A third kind is the box of a passage of a book that runs over two pages of its scan: the line under the passage
  * that leads to the two pages is one run of text that does not break, and is 85px wider than the box on the
  * phone. One box of the Emu's page, two of the Twite's, one of the Green Pheasant's, one of the Common
- * Little Bittern's and one of the European Goldfinch's are such. In a window 1280px wide none of these scrolls.
+ * Little Bittern's, one of the European Goldfinch's and two of the Goldcrest's are such. In a window 1280px wide
+ * none of these scrolls.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -318,6 +319,7 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'common-little-bittern': ['p-common-little-bittern-ff2'],
   'european-goldfinch': ['p-european-goldfinch-hab1b'],
   'white-throated-dipper': ['p-white-throated-dipper-span'],
+  'goldcrest': ['p-goldcrest-ff1', 'p-goldcrest-ff1b'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],

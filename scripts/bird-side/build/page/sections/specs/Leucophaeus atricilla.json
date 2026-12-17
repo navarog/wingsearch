@@ -1,0 +1,760 @@
+{
+ "bird": "Leucophaeus atricilla",
+ "slug": "laughing-gull",
+ "name": "Laughing Gull",
+ "sources": {
+  "wikipedia": "Laughing_gull",
+  "wikidata": "Q528764",
+  "wikidata_status": "Q25674579"
+ },
+ "why": [
+  "The bird is named for its call, and both sources dwell on it: the article likens the call to a laugh and writes it out, and the book of 1840–44 tells how the birds stretch forward and give their laughing notes. So the lead is the laugh.",
+  "The article is short (35 sentences), so the old book carries much of the page, each line named as the book’s: the pelican robbed of its catch, the eggs, the flocks. Where the article gives numbers they are drawn (the length against the spread wings; the days on the eggs against the age of first flight). The page has no picture, because the packet names no figure of the book. The map is the book’s four states, with the Caribbean added for a sentence of the article; what the sources name beyond them is told in the line under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A call like a laugh",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This gull owes its name to its call: it sounds like laughter.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The call is harsh, like a laugh that is high in pitch.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A book of the 1840s tells how: they stretch their heads forward, then, with open bill and vibrating tongue, give their loud laughing notes.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "36–41",
+        "unit": "cm",
+        "as": "36–41 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "98–110",
+        "unit": "cm",
+        "as": "98–110 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "203–371",
+        "unit": "g",
+        "as": "203–371 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata, for an adult:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In summer a grown bird has a black head; its back and wings are dark grey and the rest of its body is white. Its long beak is red.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In winter most of the black hood is lost.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A book of the 1840s describes a grown male in spring: bill, feet, eyelid edges and the inside of the mouth a rich deep carmine red; claws brownish-black.",
+      "on": [
+       "size10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It usually nests on low islands along the coast.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of the 1840s says these gulls dislike rocky shores, and so are seldom seen beyond Massachusetts, where it calls them exceedingly rare.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore and a scavenger, and it takes its food wherever the chance comes.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In May 1832, on the Tortugas, the writer of an 1840s book often saw this gull sucking the eggs of two birds he names Sterna fuliginosa and Sterna stolida.",
+      "on": [
+       "nest19",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "usually three eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A book of the 1840s:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest17",
+         "from": "never found more than three eggs",
+         "to": "in a nest"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "22–27",
+         "unit": "days",
+         "as": "22-27 days",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Can fly at the age of",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "40",
+         "unit": "days",
+         "as": "around 40 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Both parents sit on the eggs."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The male and the female both build the nest, from the plants at hand.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of the 1840s gives the eggs as usually a light earthy olive, blotched and spotted with dull reddish-brown and some black.",
+      "on": [
+       "nest17",
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "On the Tortugas its writer found the eggs laid in slight hollows scooped in the sand.",
+      "on": [
+       "nest15"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "flocks",
+      "say": "A book of the 1840s says these gulls keep in flocks of many families all year, and in the breeding season gather by hundreds of pairs, or even by thousands.",
+      "on": [
+       "habits5"
+      ]
+     },
+     "more": {
+      "id": "flocksb",
+      "say": "The young can fly at the end of six weeks, it says; soon after, their parents abandon them, and old and young keep apart in flocks until the following spring.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks",
+      "say": "In their first 5 days chicks normally keep close to the nest. Both parents feed and brood them.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "chicksb",
+      "say": "A young gull takes three years to get the plumage of a grown bird.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "In the south of the range nesting begins late in April; in the north, in the middle or later part of May.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-FL",
+       "US-TX"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest4",
+       "from": "the shores and keys of the Floridas",
+       "to": "Galveston in Texas"
+      }
+     },
+     {
+      "area": "US-NJ",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "they breed in considerable numbers",
+       "to": "New Jersey"
+      }
+     },
+     {
+      "area": "US-MA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "Massachusetts",
+       "to": "Massachusetts"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "habitat2",
+       "from": "in which State indeed they are exceedingly rare",
+       "to": "in which State indeed they are exceedingly rare"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest4",
+       "from": "the southern coast of the United States",
+       "to": "the Sabine river"
+      },
+      "why": "a stretch of one coast, along which the book says the bird may be called a constant resident: a part of a land that the map cannot draw. The map’s set has no area for a coast, and the stretch is told by a direction and by its two ends, a State where it begins and a river where it stops; the States between are not named"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "the Middle and Eastern Districts",
+       "to": "the Middle and Eastern Districts"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Long Island",
+       "to": "several islands in the Sound"
+      },
+      "why": "an island and a sound; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest5",
+       "from": "on the Mississippi above New Orleans",
+       "to": "during winter"
+      },
+      "why": "a river and a town: the book’s writer never met the bird on the river above the town, and no area of the map’s set has the town’s name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest13",
+       "from": "the Tortuga Keys",
+       "to": "the Tortuga Keys"
+      },
+      "why": "a group of keys; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range8",
+       "from": "from Texas to Massachusetts",
+       "to": "from Texas to Massachusetts"
+      },
+      "why": "a stretch of coast between two States, where the book calls the bird most abundant: a part of a land that the map cannot draw, since the map’s set has no area for a coast and the States between the two are not named. The two States at its ends are filled for other words of the book: Texas for its islands in a bay, Massachusetts for the words that call the bird exceedingly rare there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida, Texas and New Jersey are filled whole, though the book speaks of their shores, keys and islands. “About this map” lists what is not drawn.",
+    "on": [
+     "nest4",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-caribbean",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Caribbean"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The four states are filled from a book of 1840–44, the Caribbean for a sentence of Wikipedia’s. Of North America and of the United States only these parts are filled. Massachusetts is one of the four, though the book calls the bird exceedingly rare there. Left plain: South America (only its north is named); Venezuela, Central America and Canada, named where a subspecies’ range ends (of Canada only the south-east); western Europe (a rare stray); the Tortugas (no area of the map’s set).",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1",
+     "rng3",
+     "rng3b",
+     "hab2",
+     "eggs1b",
+     "con1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "A gull of the Americas, North and South. It breeds in the Caribbean, in the north of South America and along North America’s Atlantic coast.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The gulls that live farthest north move farther south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Two subspecies of the gull are accepted. One is found as far as the islands of Venezuela, the other from Canada’s south-east to Central America.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In western Europe it turns up as a rare vagrant.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of the 1840s found it abundant along the southern coast of the United States, both in winter and in summer.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of the 1840s tells how this gull follows a diving pelican, lands on its head as it comes up, and snatches the little fish from its mouth.",
+      "on": [
+       "food9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its scientific name ends in atricilla, made from the Latin for “black” and a Modern Latin word for “tail”. In young birds the tail is black.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It may be that Linnaeus had another word in mind: atricapilla, “black-capped”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A nesting colony may hold only a few pairs, or as many as 25,000.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of the 1840s heads its account “Black-headed, or Laughing Gull” and calls the bird the Black-headed Gull in its text.",
+      "on": [
+       "H:s",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus formally described the bird in 1758, from a “laughing gull” of the Bahamas that Mark Catesby had described and pictured in 1729–1732.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The first word of its scientific name, Leucophaeus, joins Ancient Greek words for “white” and “dusky”.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Among gulls of about its size only Franklin’s gull, a smaller bird, has wings of so dark a grey; this gull’s black wing tips lack the white crescent that Franklin’s shows.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "it tells the bird from another gull that the page would first have to explain; Size and look has its four tiles"
+  },
+  {
+   "say": "Birds not yet grown are darker, at every age, than most gulls of their size, Franklin’s aside. In the first year the whole tail is black; in the second the wing pattern tells them, and a little black may be left on the tail.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "marks for telling the ages apart, each set against another gull; too fine for a child of ten. The black tail of the young is told with the name"
+  },
+  {
+   "say": "Its genus was set up in 1855 by Carl Friedrich Bruch, a German ornithologist, and today holds five gulls of the New World.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a matter of classification; Its names keeps to what the names mean and who first described the bird"
+  },
+  {
+   "say": "The 1840s book’s writer thought that on the Tortuga Keys the bird raised two broods each season.",
+   "on": [
+    "nest13"
+   ],
+   "why": "a guess of the old writer’s about one place; the page has its three fun facts"
+  },
+  {
+   "say": "The 1840s book found nests in New Jersey formed of dried seaweeds and land plants, two and sometimes three inches high, with a rounded hollow four and a half to five inches across and an inch and a half deep.",
+   "on": [
+    "size4"
+   ],
+   "why": "the page ran long; the article’s line on the nest stands, and the book’s measures are in inches"
+  },
+  {
+   "say": "It gives the eggs’ average length as two inches and half an eighth, their greatest breadth as a trifle more than an inch and a half, and says the markings are rather more abundant towards the larger end.",
+   "on": [
+    "size5",
+    "range3"
+   ],
+   "why": "the line on the eggs has the colour; the measures, in the book’s inches, were cut for length"
+  },
+  {
+   "say": "The book calls the bird most abundant from Texas to Massachusetts, breeding along the coast.",
+   "on": [
+    "range8"
+   ],
+   "why": "another passage of the same book calls it exceedingly rare in Massachusetts; the page tells that one in a line, and shows these words only in the map’s legend, beside Massachusetts; the doubts tell the difference"
+  },
+  {
+   "say": "The book’s writer never met the bird on the Mississippi above New Orleans, though it was plentiful near that town in winter.",
+   "on": [
+    "nest5"
+   ],
+   "why": "one more place for a page that already names many; the map’s box tells it"
+  },
+  {
+   "say": "The book says the laughing notes resemble those of many other species in a general sense, without being precisely like any.",
+   "on": [
+    "voice2"
+   ],
+   "why": "it says little that a child could picture; the lead keeps how the bird calls"
+  },
+  {
+   "say": "Its colonies are large.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the size of a colony is a fun fact, with its numbers"
+  },
+  {
+   "say": "The 1840s book says that at one time of the year their laughing-like cries are noisy enough to stun your ear, while at other seasons the gulls are generally silent, unless suddenly alarmed or chased.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the lead keeps the call and how the bird gives it"
+  },
+  {
+   "say": "Its writer thought that this gull never travels beyond the tide-waters of any stream.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the page ran long; a guess of the old writer’s"
+  },
+  {
+   "say": "The book says it differs from the larger gulls: as far as its writer had seen, it never picks up bivalve shells to let them fall and break, and then feed on what is inside.",
+   "on": [
+    "food5"
+   ],
+   "why": "the page ran long; it tells what the bird does not do"
+  },
+  {
+   "say": "The book has the bird breed, according to the latitude, from the 1st of March to the middle of June.",
+   "on": [
+    "nest13"
+   ],
+   "why": "the page ran long; the article’s dates stand on the face, and the doubts tell the difference"
+  },
+  {
+   "say": "The book says that at the approach of spring a very great number move towards what it calls the Middle and Eastern Districts and breed on their shores, particularly those of New Jersey and Long Island.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the map’s legend shows the book’s own words for New Jersey"
+  },
+  {
+   "say": "The book’s writer thought that by the spring after their first the young nearly have their parents’ plumage, though they are still smaller and have a band at the end of the tail.",
+   "on": [
+    "habits3"
+   ],
+   "why": "a thought of the old writer’s; the article’s three years stand on the face"
+  },
+  {
+   "say": "The 1840s book says the female looks exactly like the male but is considerably smaller.",
+   "on": [
+    "size25"
+   ],
+   "why": "the page ran long; the line on the male in spring keeps the book’s colours"
+  },
+  {
+   "say": "The book’s writer saw gulls catch a little fish as it leapt from the pelican’s partly open bill.",
+   "on": [
+    "food2"
+   ],
+   "why": "the page ran long; the fun fact keeps the gull on the pelican’s head"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Laughing gull”, the revision of 18 November 2026: no sentence speaks of either; its box gives a status and no more. Wikidata, item Q528764, as it stood on 24 November 2026: a wingspan and a weight, nothing on either. The passages of Audubon, 1840–44, vol. 7, pp. 137–143, that this page was given: no count and no danger to its numbers; one says only that the gulls are at times chased by “the Jager”."
+  }
+ ],
+ "doubts": [
+  "The book is Audubon’s octavo edition, vol. 7; the packet’s citation dates the work 1840–44, and the page calls it a book of the 1840s. Its writer calls the bird the Black-headed Gull in his text; the page tells that name as the book’s.",
+  "The wingspan: the article’s 98–110 cm stands alone. The card prints 104 cm (not shown: only the card’s nest is). Wikidata has a wingspan of 1050 in a unit for which the pinned item page has no word, so it cannot be shown.",
+  "The weight: the article’s 203–371 g stands on the face. Wikidata’s 300 g, marked as an adult’s weight and with a paper as its source, lies inside that span and stands under it in a small line, named as Wikidata’s.",
+  "The clutch: the article says usually three, the book that its writer never found more than three. They agree; both are shown.",
+  "First flight: the article says at about 40 days, the book at the end of six weeks. Both are shown, the book’s in its own words.",
+  "The grown bird’s plumage: the article gives three years. The book’s writer thought the young nearly had it by the spring after their first; that thought is among the candidates and not on the page.",
+  "The season: by the article, nesting starts late in April in the range’s south and in the middle or later part of May in its north; the book has the bird breed from the 1st of March to the middle of June, by latitude. The article’s dates stand on the face; the book’s were cut for length and are among the candidates.",
+  "Massachusetts: one passage of the book calls the bird exceedingly rare in that State, another calls it most abundant from Texas to Massachusetts. The line under Habitat tells the first, which speaks of the State itself. The State was filled as “Lives” in the first build, as a land the book calls rare for the bird (the ruling of 7 Dec 2026: rare is not a straggler). A second reader doubted the fill in round 601, and another in round 602 with the second passage’s words set beside it: both took “exceedingly rare” as close to a straggler. The fill was taken out, and the map’s box listed the words of both passages as not drawn. The State is filled again as “Lives”, with the first passage’s words on it as the fill’s ground in the legend (answered on 16 December 2026: a land that the bird’s own book says in words may be filled); the words of the second passage stay in the map’s box as not drawn, and the line under the map counts four states.",
+  "The eggs’ colour: the passage on it (range3) says “they” and does not name the egg; on the book’s page it follows, after one sentence on their size, the sentence on the eggs in a nest (nest17), and the line cites both. If a reader will not take it as said of the eggs, the line is dropped.",
+  "The book’s “at this time” (voice1) names no season; the line that rested on it was cut for length and is among the candidates.",
+  "The book’s two birds whose eggs the gull sucked (nest19) are given by the book’s own names for them; the page does not say which birds they are today, because no source in hand says so.",
+  "The map, the book’s part: Florida and Texas are filled as “Breeds” for the words on the shores and keys of the Floridas and the islands of a bay in Texas; New Jersey as “Breeds”; Massachusetts as “Lives”, for the words that call the bird exceedingly rare in that State. The United States, which the book names for its southern coast, is not filled whole: the same passage names states, and the parts are filled. South Carolina and the Sabine river are the ends of a stretch (“from … to”) and are not filled; Long Island, the Sound, the Tortuga Keys, New Orleans and the Middle and Eastern Districts are no areas of the map’s set.",
+  "The map, the article’s part: the Caribbean is filled as “Breeds” (clause “named”), and nothing else. Venezuela was filled as “Lives” for the islands of Venezuela, where one subspecies’ range ends (a part of the land, and an end that joins the filled Caribbean across a narrow water): a reader doubted it in round 601 under the clause “end”, another in round 602 under the clause “part”, and the fill was taken out. Central America, the other subspecies’ southern end, was filled in the first build (clause “end”: the set’s Central America takes in Mexico and so joins Texas); a reader of round 601 doubted whether a range that runs down to a land takes the land in, the article has no other sentence for it, and the fill was taken out. Not filled either: North America as a whole (other words name parts of it that the set has); South America, of which the sentences name only the north, a part the set does not have, and small beside the land for a gull of the coast (left plain, as the answer of 7 Dec 2026 allows; the line under the map says which part); Canada (an end that would stand apart from the other fills, and the sentence names only its south-east, a small part); western Europe (a vagrant). The Bahamas, named under Its names for the bird Linnaeus went by, lie inside the filled Caribbean.",
+  "The article’s sentences on where the bird stood among the gulls before, and on the study that moved it (the last of the opening, the second paragraph of Taxonomy), are not used: a matter of classification, hard for a child of ten.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article speaks of a status; the article’s box gives the same status, and the box is not cited.",
+  "Food pictures: none. The build holds no picture of a fish, and the other foods the sources name are said in lines.",
+  "Length: the first build had 60 statements and 1,320 words on the face, far above the aim. Ten statements were moved to the candidates, three places of the map went out after the readings, and lines were shortened. The page still stands above 900 words: the map with its legend and its two lines took about 230 of them then, and takes some 20 more since Massachusetts is filled again (53 statements and 974 words on the face in all), and the fixed lines of the status and of the two rulers about 90."
+ ],
+ "status_read": []
+}
