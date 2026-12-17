@@ -680,6 +680,22 @@ describe('appReducer', () => {
       expect(new Set(pointing(search({ beak: { left: false, right: true } })))).toEqual(new Set(['R']))
     })
 
+    // Left as it is: a habitat's tile counts the hummingbird cards that the list holds among its birds, by the
+    // three habitats their data fills in. So the tile counts cards that a press on it does not list: all 40
+    // on the whole list, and under a beak filter the ones whose beak points that way.
+    it('still counts the hummingbird cards the list holds on a habitat\'s tile, which a press on that tile does not list', () => {
+      const inForest = birds.filter(card => !!card.Forest)
+      const left = { beak: { left: true, right: false } }
+      const leftInForest = inForest.filter(card => LeftBeakDirections.includes(card['Beak direction'])).length
+
+      expect(search().displayedStats.habitat.forest).toBe(inForest.length + TOTAL_HUMMINGBIRDS)
+      expect(counts(search(habitat(1)))).toEqual({ birds: inForest.length, hummingbirds: 0, bonus: 0 })
+      expect(search(habitat(1)).displayedStats.habitat.forest).toBe(inForest.length)
+
+      expect(search(left).displayedStats.habitat.forest).toBe(leftInForest + 34)
+      expect(counts(search({ ...left, ...habitat(1) }))).toEqual({ birds: leftInForest, hummingbirds: 0, bonus: 0 })
+    })
+
     it('shows the birds with a Fan Art card, no bonus card and no hummingbird for the Fan Art Pack, while the site has it', () => {
       tryFanArtFilter(true)
       const drawn = counts(search({ fanArt: true }))

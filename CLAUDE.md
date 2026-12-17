@@ -436,6 +436,8 @@ a sentence that names every power colour,
 which narrows no control of the form and is such a filter by what the reducer hands the rule;
 a sentence that names the hummingbirds beside a property their card does not show,
 which lists none;
+a habitat's tile to counting the hummingbird cards the list holds,
+which a press on that tile does not list;
 the switches of the kinds of card left as they are and every card back once the filter is taken back;
 a word and a filter together;
 a word that finds only bonus cards beside a filter;
@@ -13125,6 +13127,14 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   **Left as it is**:
   the line under the wingspan's fields still says "The hummingbird cards hold 0." for a range that lies under every bird's wingspan and holds 0,
   where the list no longer shows a hummingbird card.
+  **A habitat's tile still counts the hummingbird cards the list holds among its birds**,
+  by the three habitats their data fills in (`calculateDisplayedStats` in the reducer),
+  so the number on the tile is not what a press on the tile lists:
+  on the whole list each habitat's tile counts every hummingbird card with its birds,
+  under a beak filter the ones whose beak points that way,
+  and a press on the tile lists the birds alone,
+  after which the tile counts those.
+  The reducer's spec pins both numbers.
   The reducer's spec holds each control ("a filter for a bird"), and `e2e/filter-for-a-bird.spec.ts` walks it on both screens.
 - **Reset takes everything off but the expansions and the promo packs**, as it always did, and the line under "Expansions" says so.
 - **The address says a set of steps and the flightless birds the least new way** (see "View in the address").
