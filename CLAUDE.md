@@ -11365,15 +11365,21 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   One that was kept with two shows the sentence and the set, with the letter one press away.
   Nothing is written into the kept entry for it, and its `v` stays 1.
   The sheet that says how to play names the third and the fifth guess, as it did.
-  **The list of hints is the last part of the guess box, which stays at the window's top, so the box is taller with three hints than it was with two.**
-  With the file's longest English sentence,
+  **The list of hints is the last part of the guess box, which stays at the window's top, so the box is taller now that a game has three hints than it was while a game had two.**
+  **On a phone the box is at its tallest while two hints are shown and the note on the third stands under them.**
+  After the third guess and before the fifth, with two hints shown, the row under the hints holds the note on the next hint, and on a phone "Give up" stands on a row of its own under that note.
+  From the fifth guess on that row is one line.
+  The heights that follow say "with two hints" for the first of these states and "with three hints" for a game after its fifth guess with every hint shown.
+  With two hints and the file's longest English sentence,
   which takes three lines on a phone,
   the box is 285px tall on a phone 320px wide and 287px on one 390px wide,
-  where it was 220 and 222px at the most (measured on 16 Dec 2026),
-  and with a language's own text it can be taller:
-  the tallest that was measured,
-  with a Hungarian text of 157 characters on its bird's own day,
-  is 346px at 320px wide and 324px at 390px (17 Dec 2026).
+  where the site before had 220 and 222px in the same state of a game,
+  with its one hint shown and the note under it,
+  each with a set's line of one line (measured on 16 Dec 2026).
+  The line that names the European or the Americas expansion takes two lines at 320px, and with two hints an English sentence of three lines over it gives a box of 306.5px there (17 Dec 2026).
+  With a language's own text the box is taller.
+  The tallest that was measured with two hints, with a German text of four lines on its bird's own day, is 371px at 320px wide and 359px at 390px (17 Dec 2026).
+  The tallest that was measured with three hints is 346px at 320px wide, with a Hungarian text of five lines on its bird's own day, and 324px at 390px (17 Dec 2026).
   **Not built**: a fact from the bird's own page as a hint, for the birds without a sentence.
 - **A tile never says it by colour alone** (`daily-tiles.ts`):
   each state has its own mark (`=`, `≈`, `↑`/`↓`, `↑↑`/`↓↓`, `×`),
