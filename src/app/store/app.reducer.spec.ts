@@ -620,6 +620,9 @@ describe('appReducer', () => {
     const birds = initialState.birdCards.filter(isBirdCard)
     const flightless = (card: BirdCard) => String(card.Wingspan) === '*'
     const habitat = (forest: number) => ({ stats: { habitat: { forest, grassland: 0, wetland: 0 } } })
+    const german = { birds: { 182: { 'Common name': 'Fischadler' } }, bonuses: {}, other: {}, parameters: {} }
+    const translated = (from: AppState) =>
+      appReducer(from, appActions.setLanguage({ payload: german, language: 'de', expansion: allExpansions() } as any))
 
     // Each control alone away from its start, with the birds that fit it, reckoned here from the card data, and
     // the hummingbirds the list holds: none, but for the beak, where they are the ones whose beak points that way.
@@ -716,6 +719,11 @@ describe('appReducer', () => {
       expect(allResults(back).map(card => card.id)).toEqual(allResults(search()).map(card => card.id))
     })
 
+    // A change of language runs the search again, by the query the state holds.
+    it('lists the same under a filter for a bird once the language has changed', () => {
+      expect(counts(translated(search({ nest: only(start.nest, 'bowl') })))).toEqual({ birds: 153, hummingbirds: 0, bonus: 0 })
+    })
+
     it('shows the birds a word finds and the filter keeps, and no bonus card, also not one that the word finds', () => {
       const word = search({ main: 'forest' })
       const both = search({ main: 'forest', nest: only(start.nest, 'bowl') })
@@ -774,13 +782,8 @@ describe('appReducer', () => {
         expect(counts(search({ bonus: [1000] }))).toEqual({ birds: birds.filter(fitting).length, hummingbirds, bonus: 0 })
       })
 
-      it('another language, which shows a filter\'s list again as the filter has it', () => {
-        const payload = { birds: { 182: { 'Common name': 'Fischadler' } }, bonuses: {}, other: {}, parameters: {} }
-        const translated = (from: AppState) =>
-          appReducer(from, appActions.setLanguage({ payload, language: 'de', expansion: allExpansions() } as any))
-
+      it('another language', () => {
         expect(counts(translated(search()))).toEqual(EVERY_CARD)
-        expect(counts(translated(search({ nest: only(start.nest, 'bowl') })))).toEqual({ birds: 153, hummingbirds: 0, bonus: 0 })
       })
     })
 
