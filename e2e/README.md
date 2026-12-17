@@ -1141,7 +1141,9 @@ at 320,
 900 and 1280px wide,
 for a bird with a long text beside its card,
 one with a short text,
-a hummingbird card and a bird that has no species links.
+a hummingbird card and,
+at 390 and 1280px,
+a bird whose file of links cannot be fetched.
 The symbols (for the first card),
 the fonts (for the second),
 both (for the others) and the links' file (for all) are held back as a slow connection holds them,
@@ -1157,6 +1159,11 @@ every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+The last card's request for the links' file is held like the others' and then ends without an answer (`holdToLose` in `e2e/page-watch.ts`):
+the page is told that the file could not be fetched,
+must show no link and must keep the links' place of 74px,
+and nothing in it may move.
+No card of the site is without links, so a file that cannot be fetched is the one way a page shows none; `src/app/species-links/species-links.spec.ts` holds a card that the file has no entry for.
 At the end of each load of a bird that has a power the test reads the power's tile,
 the last of the card in words:
 its symbols were waited for with the rest,

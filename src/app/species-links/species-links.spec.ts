@@ -24,6 +24,10 @@ import EnglishSpecies from '../../assets/data/species/en.json'
 import GermanSpecies from '../../assets/data/species/de.json'
 
 const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
+// No card of the site is without an entry in the file of links today, so a spec about a card without one takes the
+// entry out: the English file as the site has it, less that card's entry.
+const without = (bird: BirdCard) =>
+  Object.fromEntries(Object.entries(EnglishSpecies).filter(([scientific]) => scientific !== bird['Scientific name']))
 
 describe('species links', () => {
 
@@ -165,8 +169,12 @@ describe('species links', () => {
     })
 
     it('shows no links, and no empty row, for a bird with no confident species', () => {
-      const fixture = open(BirdCardDetailComponent, card('Rufous-Naped Wren'))
-      http.expectOne('assets/data/species/en.json').flush(EnglishSpecies)
+      // The Rufous-Naped Wren was the one such bird until 17 December 2026, and has links now: the file is
+      // answered without its entry, which is what a card without a species has.
+      const wren = card('Rufous-Naped Wren')
+      expect(Object.keys(EnglishSpecies)).toContain(wren['Scientific name'])
+      const fixture = open(BirdCardDetailComponent, wren)
+      http.expectOne('assets/data/species/en.json').flush(without(wren))
       fixture.detectChanges()
 
       expect((fixture.nativeElement as HTMLElement).querySelector('.species-links')).toBeNull()
@@ -205,13 +213,14 @@ describe('species links', () => {
     // The page holds 74px for the links until they are known. A card that was drawn before they were
     // keeps that place, whether or not it has links, because giving it up would move everything under
     // the card; a card reached once the file is here knows at once, and one without links has no place.
+    // The card without links is the Rufous-Naped Wren with its entry taken out of the file, as above.
     it('holds the links\' place for a card that was drawn before they were known, and for no other', () => {
       const rail = (fixture: ComponentFixture<unknown>) => (fixture.nativeElement as HTMLElement).querySelector('.rail')
       const wren = card('Rufous-Naped Wren')
       const fixture = open(BirdCardDetailComponent, wren)
       expect(Array.from(rail(fixture).classList)).toEqual(['rail', 'links-pending'])
 
-      http.expectOne('assets/data/species/en.json').flush(EnglishSpecies)
+      http.expectOne('assets/data/species/en.json').flush(without(wren))
       fixture.detectChanges()
       expect(Array.from(rail(fixture).classList)).toEqual(['rail', 'links-late'])
       expect(rail(fixture).querySelector('.species-links')).toBeNull()

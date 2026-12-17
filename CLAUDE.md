@@ -10084,9 +10084,8 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   never under the 9px at which the fit stops:
   `e2e/card-page.spec.ts` names each such language with the size (`SMALLER`) and holds every language's longest line at 320 and at 761px.
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
-  one bird has none,
-  the Rufous-Naped Wren,
-  and so has every card when the file cannot be fetched,
+  no bird is without links today,
+  but every card is without them when the file cannot be fetched,
   and giving the place up then moved everything under the card by 74px.
   A card reached once the file is here knows at once and has no place if it has no links.
   A line added under the card that arrives late needs the same.
@@ -10094,6 +10093,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   at the widths where the card is narrowest and widest as well as the two usual ones,
   and requires every element of the page to be where it was once they have arrived,
   and no layout shift inside the page.
+  At the two usual sizes it loses the links' file of one more card, whose request ends without an answer once the page is shown: that page shows no link, keeps the place, and nothing in it moves.
+  `src/app/species-links/species-links.spec.ts` holds a card that the file has no entry for,
+  by answering with the file less one card's entry:
+  such a card shows no row,
+  and keeps the place only where its page was drawn before the file came.
 
 ### The bird side of a bird's page
 
@@ -12164,13 +12168,28 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
   the scientific name printed on the card picks the species that kept it** (answered on 13 December 2026):
   the Australasian Pipit links the New Zealand Pipit and the Olive-Backed Sunbird the Garden Sunbird.
   Each is one species of the split and not the whole of the card's bird, which the entry's reason says.
-  One bird gets **no links at all** rather than a guess, the Rufous-Naped Wren, whose card does not say which species of its split it is.
-  The rule of the name is not applied to it:
-  its scientific name went with the Veracruz Wren,
-  the card marks Central America,
-  and which species of the split the card means waits until the two others have been looked at;
-  its entry is as it was.
-  Wikipedia has mostly followed the splits, which is why it gets no Wikipedia link either.
+  **Every bird has links.**
+  The Rufous-Naped Wren was the one card without them until 17 December 2026:
+  eBird counts its bird as three species today,
+  the Veracruz Wren,
+  the Russet-naped Wren,
+  which the entry's reason calls Sclater's Wren,
+  and the Rufous-backed Wren,
+  and the card does not say which of them it is.
+  Its links go to the Rufous-backed Wren (chosen on 17 December 2026).
+  The rule of the name is not applied to it: its scientific name went with the Veracruz Wren, and the links do not follow it.
+  The card's mark, Central America, picks none of the three, because on this game's cards that mark stands on most birds of Mexico too.
+  Of the three species' English Wikipedia articles only the Rufous-backed Wren's names lands beyond Mexico, and that is what picks it.
+  The entry's reason says it in those terms: what the articles name, and of the mark no more than that.
+  It is one species of the three and not the whole of the card's bird, and the map of recorded sightings goes on counting all three, as far as they are filed under the card's name.
+  **A hand decision's code never comes without the Wikidata item of the same bird.**
+  Where `wikidata.json` has no item with an article for a code, the script goes on to the item of the card's own scientific name.
+  With the code alone it gave the wren's card an eBird link to the Rufous-backed Wren and the Wikipedia article "Veracruz wren".
+  So the item came into `wikidata.json` in the same commit as the code (see "Species mapping"),
+  and `test/species-links.test.mjs` holds every hand decision's two links to one bird:
+  the article's item was found by the eBird code or by eBird's scientific name and carries one of the two,
+  or the entry says `"wikipedia": "card name"`.
+  A card that came without a species would get no Wikipedia link either, for the same reason it has no eBird one, and `test/species-links.test.mjs` fails until its name is listed there with why.
   **An entry may stand for its Wikipedia link alone.**
   The Western Rockhopper Penguin's eBird code is the one its scientific name finds by itself,
   but the Wikidata item that carries that code is a subspecies' and has no English article,
@@ -21121,6 +21140,12 @@ because the script carries no User-Agent of its own and Wikimedia asks scripts t
 from the Internet Archive's CDX index,
 because the guide itself sits behind a bot challenge).
 `ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why.
+One item of `wikidata.json` did not come by the query:
+the Rufous-backed Wren's `Q12255626` was laid in on 17 December 2026 from the item's own data file (`Special:EntityData/Q12255626.json`, revision 2534032133),
+in the form the query gives,
+because the query of 3 December 2026 had not asked for it,
+and a refresh asks for it by itself,
+since the card has the code.
 Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy, with `--old-taxonomy` to list every card whose species concept changed.
 `EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
 

@@ -98,8 +98,9 @@ test('every hand decision names a card and gives a reason', () => {
 
 test('a bird with no confident species gets no links at all', () => {
   const unmapped = Object.entries(matched).filter(([, m]) => !m.code).map(([sci]) => sci)
-  // Rufous-naped Wren alone: eBird split it since printing, and its card does not say which species of the split it is.
-  assert.deepEqual(unmapped.sort(), ['Campylorhynchus rufinucha'])
+  // No card is without a species today: the Rufous-Naped Wren was the one, until 17 December 2026 (its statement is
+  // below). A card that comes without a code is named here with why, and gets no entry in any file.
+  assert.deepEqual(unmapped.sort(), [])
   for (const file of Object.values(files))
     for (const sci of unmapped)
       assert.equal(file[sci], undefined, sci)
@@ -144,6 +145,26 @@ test('a hand decision may stand for the Wikipedia link alone', () => {
   const m = matched[sci]
   assert.deepEqual([m.method, m.code, m.ebirdSci, m.reason], ['override', 'rocpen2', sci, overrides[sci]?.reason])
   assert.deepEqual([overrides[sci]?.wikipedia, m.wikipediaFrom, m.wikidataBy], ['card name', 'card name', 'card name'])
+  for (const [language, file] of Object.entries(files))
+    assert.ok(file[sci]?.w ?? file[sci]?.en, `${language}: ${sci} has no Wikipedia title`)
+})
+
+test('the Rufous-Naped Wren links the Rufous-backed Wren, one species of its split and not the one that kept its scientific name', () => {
+  // eBird counts the card's bird as three species today, and the scientific name printed on the card went with the
+  // Veracruz Wren. The links do not follow that name here, because of the three species' English Wikipedia articles
+  // only the Rufous-backed Wren's names lands beyond Mexico (chosen on 17 December 2026; the reason is in
+  // overrides.json). It is one species of the three, not the whole of the card's bird.
+  const sci = 'Campylorhynchus rufinucha'
+  assert.deepEqual(files.en[sci], { e: 'runwre4', w: 'Rufous-backed wren' })
+  // By a hand decision, whose reason the record carries; the species is not the one that has the card's scientific name.
+  const m = matched[sci]
+  assert.deepEqual([m.method, m.code, m.ebirdName, m.ebirdSci, m.reason],
+    ['override', 'runwre4', 'Rufous-backed Wren', 'Campylorhynchus capistratus', overrides[sci]?.reason])
+  assert.notEqual(m.ebirdSci, sci)
+  // The article is the same bird's: the item is the Rufous-backed Wren's own, found by the eBird code, and the
+  // decision does not send the article after the card's name.
+  assert.deepEqual([overrides[sci]?.wikipedia, m.wikipediaFrom, m.wikidata, m.wikidataBy],
+    [undefined, undefined, 'Q12255626', 'eBird code'])
   for (const [language, file] of Object.entries(files))
     assert.ok(file[sci]?.w ?? file[sci]?.en, `${language}: ${sci} has no Wikipedia title`)
 })
@@ -195,6 +216,30 @@ test('a language whose Wikipedia the committed titles lack links the English art
     if (has(wiki)) assert.ok(entries.some(entry => entry.w), `${language}: no article of its own Wikipedia`)
     else assert.ok(entries.every(entry => entry.w === undefined) && entries.some(entry => entry.en),
       `${language}: wikidata.json has no title of ${wiki}.wikipedia.org, so every article is the English one, under "en"`)
+  }
+})
+
+test('a hand decision\'s eBird link and its Wikipedia link are of one bird', () => {
+  // The article is the one of the item that carries the decision's eBird code, or eBird's scientific name for that
+  // code. Where wikidata.json has no such item the script goes on to the item of the card's own scientific name,
+  // which for a card that names a species as it was before a split can be another bird's: the code alone gave the
+  // Rufous-Naped Wren an eBird link to the Rufous-backed Wren and the article "Veracruz wren". So a decision's code
+  // never comes without the item of the same bird. Only a decision that says `"wikipedia": "card name"` takes the
+  // item of the card's name, and says so.
+  const decided = Object.entries(overrides).filter(([sci, o]) => o.code && matched[sci].wikidata)
+  assert.ok(decided.length > 1, 'no hand decision has a code and an item')
+  for (const [sci, o] of decided) {
+    const m = matched[sci]
+    if (o.wikipedia === 'card name') {
+      assert.equal(m.wikidataBy, 'card name', sci)
+      continue
+    }
+    assert.ok(['eBird code', 'eBird name'].includes(m.wikidataBy),
+      `${m.card}: the article was found by "${m.wikidataBy}", so wikidata.json has no item with an article for ${m.code} ` +
+      `(${m.ebirdSci}): the item of that bird comes with the code`)
+    const item = wikidata[m.wikidata]
+    assert.ok(item.codes.includes(m.code) || item.taxa.includes(m.ebirdSci),
+      `${m.card}: ${m.wikidata} carries neither the code ${m.code} nor the name ${m.ebirdSci}`)
   }
 })
 
