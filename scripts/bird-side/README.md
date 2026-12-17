@@ -92,6 +92,17 @@ the list it stops as soon as a leaf's record names one. A hand-over is asked for
 repository holds a file of it (`ONCE_KEPT` in the tool), since until a hand-over has brought it the
 repository's own pages, given out again, are a hand-over without it.
 
+**So it is, since the eleventh build, with the build's record of plain sentences and the tool that reads
+it**: `build/page/sections/plain/`, a file a page, and `build/tools/sections_plain.py`. A file of the record
+holds a second reader's word on a line of the page's own wording that holds a short sentence (five to
+seven words) which also stands in ANOTHER bird's article: the line's place and key, the article, the
+sentence's place and its count of words, never the sentence. The build's checker and its check of a
+hand-over load the tool and let such a sentence through where the record says the line was read "true";
+a hand-over made on an earlier list has neither the tool nor a file of the record. Each of the two names
+is asked of a hand-over once the repository holds a file of its own, and what a name asks is one file of
+its kind: the record follows the hand-over, a file a page, and a page's file that a later hand-over does
+not give is taken out with everything else it does not give.
+
 ## Where things lie
 
 | | |
@@ -134,7 +145,8 @@ sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every 
 | `test/bird-side.test.mjs`: the four above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`; in the workflow the four run in the job `bird-pages`, which runs the file as parts side by side (`test/ci-bird-pages-parts.test.mjs` holds the parts to running each check once), and the frame's checks with the other data tests | |
 | `tools/card-pages/bird-side.test.mjs`: the build serves the repository's files and fetches none ahead of time | `npm run test:pages`, in the workflow | a build |
 | `e2e/bird-side.spec.ts`: the part as a browser draws it, against the record and against the handed-over page; `site-maps.py` on pictures of every bird's map | `npm run test:e2e`, in the workflow | a build, `python3` |
-| `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |
+| `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what the build makes and in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |
+| `test_with_sources.py`: the step `--scrub` of `with-sources.py` on a made-up world of two birds: a line that the build's record of plain sentences lets through is let through where the build's check knows the line and nowhere else, a file that is what the take-in makes is not read a second time, a file of the site's own is read by its new lines | by hand, until `test/bird-side.test.mjs` runs it beside `test_take_in.py` | `python3` |
 | the one test of `test_borders.py` that reads Natural Earth's layers | by hand: `NATURAL_EARTH_DIR=<folder>` with either of the two above | the layers (49 MB) |
 
 ```bash
@@ -187,11 +199,15 @@ today.
 
 ## What never comes into the repository
 
-A pinned article of Wikipedia, or any whole sentence of one outside a marked block; an item of Wikidata
+A pinned article of Wikipedia, or any whole sentence of one outside a marked block (but, since the
+eleventh build, a short sentence of five to seven words that stands in ANOTHER bird's article, in a line
+of the page's own wording that a second reader has read as a plain statement of fact in common words:
+the build's record of plain sentences says which lines); an item of Wikidata
 as it was fetched; a scan, a text layer or a page picture of a book, beyond the pictures cut from them
 (`build/figures/`); a layer of Natural Earth; a path of a machine. `take-in.py` refuses such a file by
 its name, `test/bird-side.test.mjs` holds the folders to the same names, and `with-sources.py --scrub`
-reads everything that is about to be committed beside the pinned articles.
+reads what the repository's build is and makes, whole, and every other file that is about to be
+committed, beside the pinned articles.
 
 ## Licences
 

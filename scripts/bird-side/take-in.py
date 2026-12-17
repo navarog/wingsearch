@@ -39,7 +39,9 @@ reaches into the folders below, so a new kind of file in a new folder is on neit
 A hand-over that lacks a name of TAKE is refused as well: the repository would be left without a file that its build
 reads. One list of the build came to TAKE when the repository had pages already, the build's list of people, which
 the build reads for the name of the one who signed an account. A hand-over is asked for it once the repository
-holds a file of it (ONCE_KEPT below).
+holds a file of it (ONCE_KEPT below). So it is with the record of plain sentences and the tool that reads it, which
+came with the eleventh build: the checker and the hand-over's check of that build load the tool, and a hand-over
+made on an earlier list has neither.
 
 Standard library only. No request.
 """
@@ -81,6 +83,10 @@ TAKE = (
     # what a later bird adds beside the shared lists of the first twenty, a file a bird: its links out, the readings of its food pictures
     'build/page/sections/links/*.json', 'build/page/sections/icon-readings/*.json',
     'build/page/sections/landed/*.sha256',            # the SHA-256 of every page that has landed, a list a batch: the checker holds each page to it
+    # the record of plain sentences (since the eleventh build), a file a page: a second reader's word on a line of the page's
+    # own that holds a short sentence of another bird's article. It holds the line's place and key, the article and the
+    # sentence's place and count of words, and never the sentence. The checker and the hand-over's check read it
+    'build/page/sections/plain/*.json',
     # the tools the generator, the checker and the map's tests load
     'build/tools/booktext.py', 'build/tools/map_rule.py', 'build/tools/overlap.py', 'build/tools/proof.py',
     'build/tools/map_ruled.py',                       # the words of a book that the map fills by a ruling, read: the generator loads it
@@ -91,6 +97,7 @@ TAKE = (
     'build/tools/wikidata_entity.py', 'build/tools/wikidata_figures.py', 'build/tools/wikidata_hold.py',
     'build/tools/wikidata_read.py', 'build/tools/wikipedia_read.py',
     'build/tools/sections_readings.py', 'build/tools/sections_scrub.py', 'build/tools/sections_handover.py',
+    'build/tools/sections_plain.py',                  # the record of plain sentences, read: the checker and the hand-over's check load it (since the eleventh build)
     'build/tools/sections_fonts.py',
     'build/tools/sections_texts.py',                  # the texts of the pages by what a translation would take: the checker loads it
     'build/tools/map_borders.py', 'build/tools/map_build.py', 'build/tools/map_fit.py', 'build/tools/map_seams.py',
@@ -164,7 +171,17 @@ LEFT = (
 # without it (the build reads the people only where a leaf's record names a signer, and makes every other page without
 # them), and so is the hand-over that test_take_in.py and with-sources.py make of the repository's build. From the first
 # hand-over that brings the people on, one without them is refused, as one that lacks any other name of TAKE is.
-ONCE_KEPT = ('build/tools/in/people.json', 'build/tools/in/people/*.json')
+#
+# The record of plain sentences and its tool came the same way, with the eleventh build. A hand-over made on an earlier
+# list has neither, and its checker does not load the tool; one made on the eleventh list or a later one has both, for
+# the build itself holds a file of the record. From the first hand-over that brings them on, one that has NO file of a
+# name is refused: without the tool the repository's checker would load a tool that is not there, and without any file
+# of the record it would name every line that a reader has read. That is all a name here asks, one file of its kind. A
+# hand-over that has a file of the record and lacks another page's file, which the repository holds, is taken, and the
+# file it lacks is taken out with everything else it does not give (6 in the head): the record follows the hand-over, a
+# file a page, and where a page's file is gone the build's checker names that page's line again (with-sources.py, 2).
+ONCE_KEPT = ('build/tools/in/people.json', 'build/tools/in/people/*.json',
+             'build/tools/sections_plain.py', 'build/page/sections/plain/*.json')
 
 # What is read and cut, not copied.
 CUT = ('FACTS.tsv', 'PAGE-TEXTS.tsv', 'sections/*.html', 'sections/map/*.json')

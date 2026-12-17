@@ -22,10 +22,23 @@ It copies the repository's build to a folder of its own and there
      rests on, the readings by the key of their grounds, the words of Wikipedia's on a page, the pictures' readings;
   3. runs the build's test of the base's borders whole, where NATURAL_EARTH_DIR names the folder of Natural
      Earth's layers (the one test that reads them is left out of the workflow's check);
-  4. with --scrub <git ref>: runs build/tools/sections_handover.py on every file that differs from that commit or
-     is not yet in a commit, laid beside the pinned articles: no sentence of Wikipedia's whole outside a marked
-     block, and no path of a machine, in anything that is about to be committed. Of a file that commit already
-     has, the lines this change adds are read and no other: what that commit holds is not about to be committed;
+  4. with --scrub <git ref>: runs build/tools/sections_handover.py twice, each time beside the pinned articles: no
+     sentence of Wikipedia's whole outside a marked block, and no path of a machine, in anything that is about to
+     be committed.
+     (a) On what the repository's build is and what it makes of the sources (step 1), whole, as a hand-over lies.
+         There the build's check knows where a line stands. Since the eleventh build a short sentence (five to
+         seven words) that also stands in ANOTHER bird's article is no finding in a line of the page's own wording
+         that a second reader has read "true" (the build's record of plain sentences, build/page/sections/plain/),
+         and the check can tell such a line only in the build's own files: a spec, a record, the generator's
+         tables and pages. An earlier build's check knows no such line, and (a) is then the same strict reading.
+     (b) On every other file that differs from that commit or is not yet in a commit. Of a file that commit
+         already has, the lines this change adds are read and no other: what that commit holds is not about to be
+         committed.
+     A file that is, byte for byte, what take-in.py makes of (a) is read in (a), in the file it is a copy of or is
+     cut from, and is not read a second time in (b): cut for the site (the record of a page, the site's data) it
+     lies where the build's check knows no line, and every statement that holds such a sentence would be a
+     finding there. The generator's FACTS.tsv lies in (b) for its marked blocks alone; (a) has read it. A file of
+     the take-in's folders that is NOT what the take-in makes (step 1 names it) is read in (b), and whole;
   5. with --red: runs the build's own planted faults (build/page/red_run_sections.py; all of them take hours, so
      names of changes can follow).
 
@@ -79,6 +92,73 @@ def added_lines(ref, rel):
     return [line[1:] for line in lines if line.startswith('+') and not line.startswith('+++ ')]
 
 
+def shown(out, limit=60):
+    """The lines of the build's check that are printed: all but the places it lets through, which its closing lines count."""
+    return [line for line in out.strip().split('\n') if not line.startswith(('PLAIN ', 'BEGINS ', 'NOT READ '))][:limit]
+
+
+def taken_in(rel):
+    """Whether a path from the repository's top lies where only take-in.py writes."""
+    return rel in pieces.OWNED_FILES or any(rel.startswith(folder + '/') for folder in pieces.OWNED)
+
+
+def scrub(top, sources, ref, env, made, differ):
+    """Step 4: nothing of Wikipedia's, and no path, in what is about to be committed. Prints what it finds; True where
+    both readings end without a finding.
+
+    `top` holds the copy of the repository's build and what the generator made beside it (step 1), `made` is what
+    take-in.py makes of that ({path from the repository's top: bytes}) and `differ` the paths of it that the
+    repository does not have in those bytes."""
+    tool = os.path.join(top, 'build', 'tools', 'sections_handover.py')
+    ok = True
+
+    # (a) what the build is and makes, whole, as a hand-over lies: the pinned articles are its build/sources there
+    beside = os.path.join(top, 'build', 'sources')
+    if os.path.lexists(beside):
+        raise SystemExit('with-sources: the repository’s build holds a folder “sources” (%s/sources): pinned sources are never in a repository' % pieces.BUILD)
+    shutil.copytree(os.path.join(sources, 'sections', 'wikipedia'), os.path.join(beside, 'sections', 'wikipedia'))
+    code, out = run([sys.executable, '-I', '-B', tool, top], {k: v for k, v in env.items() if k != 'HANDOVER_NOT_READ'})
+    through = sum(1 for line in out.split('\n') if line.startswith('PLAIN '))
+    print('4a. build/tools/sections_handover.py on what the repository’s build is and makes, whole (%d places of a short sentence of another bird’s article '
+          'let through by the build’s record of plain sentences):' % through)
+    print('\n'.join('     ' + line for line in shown(out)))
+    if code:
+        ok = False
+
+    # (b) every other file that is about to be committed
+    names = sorted(set(git('diff', '--name-only', '--diff-filter=d', ref) + git('ls-files', '--others', '--exclude-standard')))
+    as_made = set(made) - set(differ)
+    folder = os.path.join(top, 'to-be-committed')
+    os.makedirs(folder)
+    whole = lines_alone = in_a = 0
+    for rel in names:
+        src = os.path.join(pieces.REPO, *rel.split('/'))
+        if not os.path.isfile(src):
+            continue
+        if rel in as_made:                      # what the take-in makes of (a): read there
+            in_a += 1
+            continue
+        os.makedirs(os.path.dirname(os.path.join(folder, rel)), exist_ok=True)
+        # a file of the take-in's folders that the take-in does not make so: whole (a spec cut to some lines is no spec)
+        added = None if taken_in(rel) else added_lines(ref, rel)
+        if added is None:
+            whole += 1
+            shutil.copy(src, os.path.join(folder, rel))
+        else:
+            lines_alone += 1
+            with open(os.path.join(folder, rel), 'w', encoding='utf-8') as f:
+                f.write('\n'.join(added) + '\n')
+    shutil.copy(os.path.join(top, 'FACTS.tsv'), os.path.join(folder, 'FACTS.tsv'))        # the tool reads the marked blocks there
+    os.rename(beside, os.path.join(folder, 'sources'))
+    code, out = run([sys.executable, '-I', '-B', tool, folder], dict(env, HANDOVER_NOT_READ='FACTS.tsv'))
+    print('4b. build/tools/sections_handover.py on the files that differ from %s or are in no commit yet: %d files; %d are what take-in.py makes of 4a and were read there; '
+          '%d read whole, of %d the lines that are new:' % (ref, whole + lines_alone + in_a, in_a, whole, lines_alone))
+    print('\n'.join('     ' + line for line in shown(out)))
+    if code:
+        ok = False
+    return ok
+
+
 def main(argv):
     sources = os.environ.get('BIRD_SIDE_SOURCES')
     if not sources or not os.path.isdir(os.path.join(sources, 'sections', 'wikipedia')):
@@ -97,7 +177,7 @@ def main(argv):
         print('with-sources: %d pages have a line that rests on the open data set (the first: %s), and ANAGE_ARCHIVE is not set: '
               'the pinned archive lies in no folder of the build. Nothing was checked.' % (len(with_a_line), with_a_line[0]))
         return 2
-    scrub = argv[argv.index('--scrub') + 1] if '--scrub' in argv and argv.index('--scrub') + 1 < len(argv) else None
+    ref = argv[argv.index('--scrub') + 1] if '--scrub' in argv and argv.index('--scrub') + 1 < len(argv) else None
     red = argv[argv.index('--red') + 1:] if '--red' in argv else None
     ok = True
     top = tempfile.mkdtemp(prefix='bird-side-with-sources-')
@@ -155,28 +235,8 @@ def main(argv):
             print('3. NATURAL_EARTH_DIR is not set: the test of the borders that reads %s was NOT run' % NEEDS_THE_LAYERS)
 
         # 4. nothing of Wikipedia's, and no path, in what is about to be committed
-        if scrub:
-            names = sorted(set(git('diff', '--name-only', '--diff-filter=d', scrub) + git('ls-files', '--others', '--exclude-standard')))
-            folder = os.path.join(top, 'to-be-committed')
-            whole = 0
-            for rel in names:
-                src = os.path.join(pieces.REPO, *rel.split('/'))
-                if os.path.isfile(src):
-                    os.makedirs(os.path.dirname(os.path.join(folder, rel)), exist_ok=True)
-                    added = added_lines(scrub, rel)
-                    if added is None:
-                        whole += 1
-                        shutil.copy(src, os.path.join(folder, rel))
-                    else:
-                        with open(os.path.join(folder, rel), 'w', encoding='utf-8') as f:
-                            f.write('\n'.join(added) + '\n')
-            shutil.copy(os.path.join(top, 'FACTS.tsv'), os.path.join(folder, 'FACTS.tsv'))        # the tool reads the marked blocks there
-            shutil.copytree(os.path.join(sources, 'sections', 'wikipedia'), os.path.join(folder, 'sources', 'sections', 'wikipedia'))
-            code, out = run([sys.executable, '-I', '-B', os.path.join(top, 'build', 'tools', 'sections_handover.py'), folder], env)
-            print('4. build/tools/sections_handover.py on the %d files that differ from %s or are in no commit yet (%d read whole, of the others the lines that are new):'
-                  % (len(names), scrub, whole))
-            print('\n'.join('     ' + line for line in out.strip().split('\n')[:60]))
-            if code:
+        if ref:
+            if not scrub(top, sources, ref, env, files, differ):
                 ok = False
         else:
             print('4. --scrub <git ref> was not given: what is about to be committed was NOT read for Wikipedia’s sentences')
