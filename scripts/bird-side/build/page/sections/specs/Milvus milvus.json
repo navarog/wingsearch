@@ -1,0 +1,886 @@
+{
+ "bird": "Milvus milvus",
+ "slug": "red-kite",
+ "name": "Red Kite",
+ "sources": {
+  "wikipedia": "Red_kite",
+  "wikidata": "Q156250"
+ },
+ "why": [
+  "The lead is the kite’s return to Britain. The 1873 book is one long complaint that the bird, once a street scavenger of London, was all but gone; the article’s longest section tells how people brought it back. No other bird of the pages has this story.",
+  "Numbers are drawn where the sources give two of a unit: length against spread wings, male against female, Sweden’s pairs then and now. The old life in the streets stands under Behaviour, the theft of sandwiches and washing among the fun facts. The map is the book’s where it names a land of the set (Northern Africa, Sicily) and Wikipedia’s for the lands of Europe."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The comeback",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the 1400s the red kite was a common bird in the United Kingdom. By the 1900s only a handful of pairs still bred, and those in the south of Wales. More recently people have brought kites back to England and Scotland.",
+      "on": [
+       "wp:United_Kingdom/p1/s1",
+       "wp:United_Kingdom/p3/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The writer of an 1873 book reckoned that in 1868 there were probably not five pairs of kites left in the British Islands.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the Chilterns the return has been a success: 90 birds were set free there between 1989 and 1993, and by 2002 there were 139 breeding pairs.",
+      "on": [
+       "wp:United_Kingdom/p3/s8",
+       "wp:United_Kingdom/p3/s9"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "As of July 2011, kites that are not breeding are seen regularly in every part of Britain, and the breeding pairs are too many for the RSPB to go on surveying each year.",
+      "on": [
+       "wp:United_Kingdom/p8/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The kites of the UK were judged stable enough in the 2020s to spare some: since 2022 a few chicks have been moved to Spain, to help the kites there recover.",
+      "on": [
+       "wp:United_Kingdom/p9/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "60–70",
+         "unit": "cm",
+         "as": "60 to 70 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "175–195",
+         "unit": "cm",
+         "as": "175–195 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "span-wd",
+           "wd": "P2050"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "800–1,200",
+         "unit": "g",
+         "as": "800–1,200 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "1,000–1,300",
+         "unit": "g",
+         "as": "1,000–1,300 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is rufous, a reddish brown, on the body, on the upper side of the tail and on the wing coverts. The wing tips are black and the secondaries dark; the primary flight feathers are white and stand out against them.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight",
+      "say": "Its long forked tail twists whenever the bird changes direction. It soars with its long wings raised in a V: an elegant bird in the air.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Valleys, pastures and mixed farmland are home to red kites, and so are broadleaf woods and the edges of wetlands. They live as high as 1,600 metres above the sea, at least.",
+      "on": [
+       "wp:Distribution_and_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab-book",
+      "say": "An 1873 book says the bird was once numerous in the great forests and big clumps of trees of every English county.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a beetle for “insects”. “Insects” is an 1873 book’s word; the other two are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Red kites both scavenge and hunt, and take many kinds of food. Mostly they eat carrion: roadkill, stranded fish, and big farm animals that have died, such as pigs and sheep.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Small mammals are on the list too, such as voles, mice and shrews, young hares and rabbits, and stoats. Live birds are caught as well, above all young or wounded ones.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Earthworms and other animals without a backbone are an important part of what it eats, in spring above all.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1873 book says that kites drop suddenly on their prey but never chase it, and have neither the courage nor the wish to face even a farmyard hen.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–3",
+        "unit": "eggs",
+        "as": "usually between one and three eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "two, and sometimes three eggs",
+         "to": "two, and sometimes three eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days until an egg hatches",
+       "stat": {
+        "id": "incub",
+        "fig": "31–32",
+        "unit": "days",
+        "as": "31 to 32 days",
+        "on": [
+         "wp:Breeding/p2/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest normally sits in a fork of a big hardwood tree, 12 to 15 m above the ground. Male and female build it together, of dead twigs, with a lining of grass and sometimes sheep’s wool as well.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white with red-brown spots and have no gloss. One is laid every three days.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "From 45 days old the nestlings climb out onto branches round the nest. A first flight at less than 48–50 days old is rare, and now and then it comes only at 60–70 days.",
+      "on": [
+       "wp:Breeding/p2/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the 1400s the United Kingdom had many kites, most of all in its towns, where they scavenged the animal waste that people threw into the streets. For clearing it away they and the ravens got special protection by royal law in England and Wales: the first species protected there for a reason other than hunting.",
+      "on": [
+       "wp:United_Kingdom/p1/s1",
+       "wp:United_Kingdom/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1873 book cites a visitor of 1571: kites had once been abundant in London’s streets, and killing one was forbidden, because they worked as scavengers.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Not everyone agreed. In the middle of the 1400s Scotland’s King James II ordered kites to be killed wherever that could be done, while England and Wales went on protecting them for another 100 years.",
+      "on": [
+       "wp:United_Kingdom/p2/s1",
+       "wp:United_Kingdom/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "It calls with a thin, piping sound: something like the call of a common buzzard, though less mewling.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-northern-africa",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "in North Africa",
+       "to": "it still holds its own"
+      }
+     },
+     {
+      "area": "su-ITY",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "it is very common and a constant resident in Sicily",
+       "to": "it is very common and a constant resident in Sicily"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat3",
+       "from": "in every English county",
+       "to": "Scotland, Wales, and Ireland"
+      },
+      "why": "the book tells of the past here, and says in the same sentence that the bird is almost wiped out in these lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "on the continent of Europe",
+       "to": "on the continent of Europe"
+      },
+      "why": "the book says only that the bird was persecuted less there, and means the mainland as against Britain; no area of the map’s set is the mainland alone"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "rather abundant in Acarnania",
+       "to": "rather abundant in Acarnania"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range3",
+       "from": "and Calabria",
+       "to": "and Calabria"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "It is not found so far to the eastward as India",
+       "to": "It is not found so far to the eastward as India"
+      },
+      "why": "the book says the bird is missing there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Northern Africa is filled whole for the book’s “North Africa”. Sicily is drawn as “All year”: the book calls the bird a constant resident there. The mainland of Europe and the British Islands are not filled for the book; “About this map” lists what it names there and does not draw.",
+    "on": [
+     "range3",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-ESX",
+      "su-FXX",
+      "DEU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Continental_Europe/p1/s10",
+      "from": "Spain, France and Germany"
+     }
+    },
+    {
+     "area": [
+      "su-DNK",
+      "POL",
+      "SWE",
+      "GBR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Continental_Europe/p1/s11",
+      "from": "Denmark, Poland, Sweden and the United Kingdom"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Northern Africa and Sicily are filled from a book of 1873; Germany, the United Kingdom, Sweden, Poland and the main parts of France, Spain and Denmark for two sentences of Wikipedia’s. In Africa the bird no longer breeds, as the first line below says. Portugal, Italy’s mainland, Latvia and Russia, named in the second line, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Today the red kite breeds only in Europe. West Asia and north-west Africa once had breeding kites too; the last pair known outside Europe was in Morocco, in 2004.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Today it breeds from Spain and Portugal across the middle of the continent to European Russia in the east. Northward it reaches the United Kingdom, Latvia and the south of Scandinavia; southward, the south of Italy. In the Balkans few kites still breed, if any.",
+      "on": [
+       "wp:Distribution_and_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Most kites of northern mainland Europe used to fly south or west for the winter, typically to Spain and other mild parts of western Europe. In recent decades more and more of them have stayed in the north all year.",
+      "on": [
+       "wp:Distribution_and_status/p1/s5",
+       "wp:Distribution_and_status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "All of the 32,200–37,700 breeding pairs known today are in Europe, and almost half of them in Germany alone.",
+      "on": [
+       "wp:Distribution_and_status/p1/s2",
+       "wp:Distribution_and_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "From 1990 to 2000 the species fell by almost 20%. Since then other countries have gained kites, and the number as a whole is now going up.",
+      "on": [
+       "wp:Distribution_and_status/p2/s1",
+       "wp:Distribution_and_status/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Pairs in Sweden, 1970s",
+        "stat": {
+         "id": "swe70",
+         "fig": "30–50",
+         "unit": "pairs",
+         "as": "30 to 50 pairs",
+         "on": [
+          "wp:Continental_Europe/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Pairs in Sweden, 2003",
+        "other": true,
+        "stat": {
+         "id": "swe03",
+         "fig": "1,200",
+         "unit": "pairs",
+         "as": "1,200 breeding pairs",
+         "on": [
+          "wp:Continental_Europe/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "After 2003 the number went on growing."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Poison is one of the two main threats: some is laid against the law, some comes from pesticides. The other is a change in farming that leaves the kites less food.",
+      "on": [
+       "wp:Distribution_and_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Now and then a red kite may steal food straight from people. In a park in the town of Marlow, kites swooped down and took people’s sandwiches.",
+      "on": [
+       "wp:Food_and_feeding/p3/s1",
+       "wp:Food_and_feeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "An 1873 book tells of kites that sometimes grew bold enough to snatch a joint of meat as it was carried from the kitchen to the house or tent.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At nesting time kites would make off with washing that people had hung up to dry. Shakespeare wrote a line about it.",
+      "on": [
+       "wp:United_Kingdom/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Now and then a kite hatches white. In Wales this rare form makes up about 1% of the hatchlings, and such birds have a harder time surviving.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Kite” goes back to the Anglo-Saxon “cyta”, by way of the medieval “kyte”. The old word may imitate the bird’s call.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "For the kite that people fly, the word is first recorded in the 17th century.",
+      "on": [
+       "wp:Etymology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, described the bird in 1758 and called it Falco milvus. Milvus was what the bird was called in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1873 book heads its account “Kite or Glead”, with the scientific name Milvus regalis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A female’s tail is 31.4 to 37.6 cm long, a male’s 30.1 to 35.1 cm.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the forked tail is told in the line on its flight"
+  },
+  {
+   "say": "One author suggests that females are the larger sex because they spend more time at the nest and do more to defend it.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "one author’s idea of 1979, and the weights of the two sexes are drawn"
+  },
+  {
+   "say": "Male and female look alike but for their weight; a young bird’s breast and belly are buff.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page ran long; the 1873 book says of the sexes the same"
+  },
+  {
+   "say": "Kites usually breed first at two years old, and a pair keeps together.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A pair sometimes takes last year’s nest again, or now and then an old nest of a common buzzard.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An egg is 57 by 45 mm on average, with a reckoned weight of 63 g.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the sentence does not say which measure is the length; the 1873 book gives its own in inches and lines"
+  },
+  {
+   "say": "The female does most of the sitting; the male takes over for short spells and brings her food.",
+   "on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In their first two weeks the chicks are brooded by the female; the food comes from the male.",
+   "on": [
+    "wp:Breeding/p2/s11"
+   ],
+   "why": "the page ran long; the line on the young tells when they leave the nest"
+  },
+  {
+   "say": "A ringed kite in Germany reached 25 years, 8 months; one of the first birds set free in the UK was 29 when it died in 2023.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "a record is not, by itself, a fun fact; the three chosen are things the bird does or is"
+  },
+  {
+   "say": "Here and there in the UK people feed kites in their gardens on purpose, which is why kites are seen in towns; at most 5% of the householders there have done so, mostly with chicken.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "the page ran long; the stolen sandwiches tell of kites and people in towns"
+  },
+  {
+   "say": "As a scavenger the kite is easily poisoned; poison baits laid against the law for foxes or crows kill other animals too.",
+   "on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "the line on the main threats names poison already"
+  },
+  {
+   "say": "Other threats: electrocution, hunting and trapping, loss of forest, egg collecting and perhaps the black kite as a rival.",
+   "on": [
+    "wp:Distribution_and_status/p2/s4"
+   ],
+   "why": "a list; the page keeps to the two main threats"
+  },
+  {
+   "say": "It can breed with the black kite; the kites of the Cape Verde Islands, which stood between the two, are counted as gone since 2000.",
+   "on": [
+    "wp:Taxonomy/p4/s2",
+    "wp:Cape_Verde_kites/p1/s1",
+    "wp:Cape_Verde_kites/p1/s6"
+   ],
+   "why": "needs species, subspecies and hybrids explained; not for a child of ten"
+  },
+  {
+   "say": "In Germany it was hunted nearly to its end late in the 1800s and began to come back in the 1920s.",
+   "on": [
+    "wp:Continental_Europe/p1/s1"
+   ],
+   "why": "the lead tells the same story of Britain, where the sources tell it at length"
+  },
+  {
+   "say": "Spain’s breeding kites fell by up to 43% between 1994 and 2001–02; on the Balearic Islands 41 to 47 pairs of 1993 were 10 by 2003.",
+   "on": [
+    "wp:Continental_Europe/p1/s4",
+    "wp:Continental_Europe/p1/s5"
+   ],
+   "why": "figures of single countries; Conservation keeps the whole of Europe and one ruler"
+  },
+  {
+   "say": "Under the vermin laws of Tudor times parishes paid for dead animals that were held to compete for the land’s produce.",
+   "on": [
+    "wp:United_Kingdom/p2/s4"
+   ],
+   "why": "the sentence does not name the kite; the line on King James II tells of the bird itself"
+  },
+  {
+   "say": "The releases one by one: Swedish birds in 1989, birds from Germany in 1995 and 1996, 80 from Wales in Northern Ireland, Spanish birds in Rockingham Forest in 2000, 90 for Grizedale Forest from 2010.",
+   "on": [
+    "wp:United_Kingdom/p3/s3",
+    "wp:United_Kingdom/p3/s5",
+    "wp:United_Kingdom/p3/s7",
+    "wp:United_Kingdom/p3/s12",
+    "wp:United_Kingdom/p6/s1"
+   ],
+   "why": "a list of places and years; the lead keeps one release and its outcome"
+  },
+  {
+   "say": "In Ireland it was gone by the middle of the 19th century; birds from Wales were set free in County Wicklow from 2007, and in 2026 the work was declared done.",
+   "on": [
+    "wp:Ireland/p1/s1",
+    "wp:Ireland/p1/s3",
+    "wp:Ireland/p1/s5"
+   ],
+   "why": "the page ran long; the lead tells the return in Britain"
+  },
+  {
+   "say": "A British trust for the study of birds named it Bird of the Century in 1999; it is the landscape bird of Scania in Sweden.",
+   "on": [
+    "wp:United_Kingdom/p5/s1",
+    "wp:Continental_Europe/p1/s12"
+   ],
+   "why": "honours given by people, not facts about the bird"
+  },
+  {
+   "say": "Kites are commonly seen using the rising air over the M40 motorway.",
+   "on": [
+    "wp:United_Kingdom/p3/s10"
+   ],
+   "why": "the page ran long, and “thermals” would need a line of its own"
+  },
+  {
+   "say": "An 1873 book: in olden times nobody could go out from London to Highgate or Epping Forest without seeing kites circle overhead.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the line on London’s streets tells the same of the same years"
+  },
+  {
+   "say": "An 1873 book: Shakespeare alludes to the kite many times, and in reproachful terms.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the fun fact on the washing has Shakespeare from the article"
+  },
+  {
+   "say": "An 1873 book: the nest is usually on the fork of a large tree, of sticks, lined with dry grass, wool and other soft things; the eggs are dull white with a few reddish spots at the larger end.",
+   "on": [
+    "size3"
+   ],
+   "why": "agrees with the article’s sentences, which the lines of Nesting rest on; the book’s clutch is shown"
+  },
+  {
+   "say": "An 1873 book lists the food as partly carrion, dead fish, insects, small rodents and young birds of the fowl kind.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s list is fuller; the book’s word stands under a food picture"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives 175–195 cm, Wikidata 1.66 m (its source is a paper on the flight speeds of birds), the game card 157 cm. Wikipedia’s stands on the face; Wikidata’s, which lies below Wikipedia’s span, is behind the “i” as another source; the card’s is not a source of a page.",
+  "The weight: Wikidata’s adult weights (1.012 kg for a male, 1.232 kg for a female, from a paper on avian body sizes) lie inside Wikipedia’s spans and are not shown. Its 63 g is marked as a birth weight; the article gives 63 g as the reckoned weight of an egg. Neither is shown.",
+  "The clutch: Wikipedia has usually one to three, the 1873 book two and sometimes three; both are shown. Wikidata’s 2 (from a paper on clutch sizes) agrees with both and is not shown. Days to hatching: Wikipedia’s 31 to 32 stand; Wikidata’s 31 (British Trust for Ornithology) agrees and is not shown.",
+  "The status: the pinned item has one statement of a conservation status, Least Concern, with a reference to the Red List’s edition 2021.3, and that statement carries the rank “deprecated”. The checker refuses a page that shows a deprecated statement and counts such an item as one without a status, so the spec has the tile that says none was found; the packet had named the statement as one that may be shown. The frozen generator stops on this item with either tile (it finds no statement of the best rank); the hand-back and the requests file say where. The article has no sentence that names a Red List status; its one sentence found by the status words tells of breeding populations lost in the past.",
+  "The lead: the return to Britain is taken as what the bird is known for; the old book and the longest section of the article both tell that story. The first line joins two sentences, one on the 15th century and one on the 20th; the place “United Kingdom” stands in the first only, and the line is worded so that it says no more than each carries.",
+  "The 1873 book speaks in three of its passages of “the Kites” as a kind (how they hunt, what they eat, how bold they grow near houses), inside the account of this species. The lines that rest on them say “kites”, as the book does.",
+  "The map, the book’s Europe: the book says only that the bird was persecuted less on the continent of Europe than in Britain. The page reads that as the mainland set against Britain, of which the book does not say where the bird is found, and does not fill the set’s Europe, which holds the British Islands, Iceland and the far north. A reader could take the words as naming the continent; then the rule of names would fill Europe whole.",
+  "The map, Northern Africa: the set’s area of that name is filled whole as “Lives” for the book’s “North Africa”, where in 1873 the bird still held its own; the article names only the north-west of Africa (Algeria, Morocco, Tunisia). The article says the bird no longer breeds in Africa (the last pair known in Morocco, 2004); the line under the map says so. Ruling 2 of 7 Dec 2026 does not reach this fill: the article itself names north-western Africa. The Lesser Whitethroat’s page fills the same area for its book in the same way.",
+  "The map, Britain and Ireland: the book names the English counties, Scotland, Wales and Ireland for the past and calls the bird almost extirpated there; they are not filled for the book. The United Kingdom is filled for a sentence of the article. Other sentences name Wales, England, Scotland and Northern Ireland one by one, which are all the parts the set has, so the land is filled whole.",
+  "The map, the lands from Wikipedia: Spain, France and Germany for the sentence that calls them the traditional strongholds; the United Kingdom, Sweden, Poland and Denmark for the sentence that has the kites increasing there. Spain, France and Denmark are drawn as their main parts (ruling 1 of 7 Dec 2026). Not added, to keep to about six areas: Portugal, Italy’s mainland, Latvia, Russia in Europe (ends of the range), Switzerland, Ireland, Corsica and the Balearic Islands; Morocco, Algeria, Tunisia and Turkey as winter lands of the past.",
+  "The map, Sicily and Calabria: Sicily is an area of the set and is filled as “All year” for the book’s “constant resident”. Calabria, the same sentence’s second land, is a part of Italy’s mainland that no area of the set names; it is not drawn.",
+  "Rufous is glossed as a reddish brown and a dihedral as wings raised in a V; neither gloss stands in a source.",
+  "The article’s sentence with two lines of an old manuscript in quotation marks (Etymology, the second paragraph) is not used. The fun fact on the washing rests on a sentence of the article’s own that holds a few words of Shakespeare’s; the page shows none of them.",
+  "The game card prints a line on mothers that signal their young to play dead; no source of this page says so, and the page does not tell it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_status/p1/s3",
+   "why": "it tells where breeding populations of the past were lost and when the last pair outside Europe was known; it names no Red List status and no year of a listing",
+   "speaks_of_no_status": true
+  }
+ ]
+}

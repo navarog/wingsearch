@@ -152,7 +152,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "The eggs are speckled. More than one brood may be raised, and a later brood has fewer eggs.",
+   "line": "The eggs are speckled. More than one […], and a later brood has fewer eggs.",
    "key_sha256": "2759ad104ba77635fdd6284439cacf9742fa667339c0ca4bd4bb898ddab81ecb",
    "note": "\"speckled eggs and […]\": the line keeps \"may\" and says the same.",
    "rests_on": [
@@ -1021,7 +1021,7 @@
    "kind": "say",
    "round": "631",
    "verdict": "true",
-   "line": "Breeding goes on from April to July. More than one brood may be raised, and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
+   "line": "Breeding goes on from April to July. More than one […], and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
    "key_sha256": "4130f32cb0f194e4c963fff3cae418e1547adfbb84920fcfc52468304133bcef",
    "note": "Matches \"The breeding season […]\" and \"chicks fledging within […]\".",
    "rests_on": [
@@ -1691,6 +1691,21 @@
     "wp:Distribution_and_habitat/p1/s5",
     "wp:Distribution_and_habitat/p1/s6",
     "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla cinerea",
+   "fact": "season2",
+   "kind": "say",
+   "round": "25003",
+   "verdict": "true",
+   "line": "Breeding goes on from April to July. It may raise more than one brood, and a later brood has fewer eggs. The chicks fledge within a fortnight, which is two weeks.",
+   "key_sha256": "a6d7605057f0c9b0154937787034505cbcd4e5351e71a61f3bbb3a058e331daa",
+   "note": "The grounds say \"The breeding season […]\" and \"chicks fledging within […]\". The line keeps the \"may\" and adds nothing; \"fortnight\" is rightly glossed as two weeks.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s7"
    ]
   }
  ]

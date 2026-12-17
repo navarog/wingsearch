@@ -6904,6 +6904,7 @@ it is about a two-hundred-and-ninth longer again,
 nearly nine tenths of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
+With 733 birds, on 17 Dec 2026, it is about a hundred-and-seventy-fifth longer again, all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

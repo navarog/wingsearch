@@ -268,6 +268,14 @@ MAP_RULES = {
     'part': 'the sentence names a part of the land; a part fills the land whole, as a book’s part does',
     'end': 'the sentence names the land as an end of the bird’s range, and on the map it joins the other fills',
 }
+# A place that rests on a sentence may name one second sentence of the pinned article ("sentence_before"), where its own sentence does
+# not say what its lands are and a sentence before it in the same paragraph does (answered on 14 Dec 2026). The second sentence is a
+# ground for the place's second reader, after the place's own, and nothing of the page: the place shows its words of its own sentence
+# as before, and the page and its record of facts are what they are without the key. The generator holds that it is a sentence of the
+# pinned revision, of the paragraph of the place's own and before it, one and no more, on a filled place of a page made after the first
+# twenty; whether the two together say what the map does with the land, the reader holds. The place's line says so in this clause:
+SECOND_SENTENCE = 'sentence_before'
+MAP_SECOND_SENTENCE = ' A second sentence of the article is given with the first, one that stands before it in the same paragraph: it says what the first speaks of.'
 MAP_PART_WORDS = re.compile(r'(?:\b(?:north|south|east|west|centr|interior|coast|inland)\w*(?:[- ](?:north|south|east|west|centr)\w*)?|\bparts?|\bmuch|\bmost|\bhalf|\bportions?'
                             r'|\bcorner|\btip|\bedges?|\bextreme|\bfar|\bupper|\blower|\bregions?|\bareas?)(?:\s+(?:and|or|to)\s+[\w-]+)?(?:\s+of)?(?:\s+the)?\s*$', re.I)
 MAP_END_WORDS = re.compile(r'\b(?:north|south|east|west)(?:ward)?s?\s+(?:to|as far as|through)\b|\bas far(?:\s+\w+)?\s+as\b|\bfrom\b|\bdown to\b|\bup to\b', re.I)
@@ -415,6 +423,17 @@ STATUS_NONE_SHOWN = ('Wikidata gives this bird no Red List status with a referen
 STATUS_BODY_NAMED = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
                      'ground names the IUCN and speaks of no status and of no listing of the bird; the page states no status from it.')
 THE_BODY = re.compile(r'\bIUCN\b', re.I)
+# A sentence may also be known by a word that stands in it in its plain sense (a population that is said to be extirpated from a
+# land) and speak of no status and of no listing at all. On a page that shows no status the first question is untrue of it too. The
+# row of "status_read" may say it: "speaks_of_no_status": true. The generator takes that only on a page that shows no status, and
+# only of a sentence that holds neither the word “IUCN” nor the words “Red List” (answered on 14 Dec 2026: a sentence that names
+# the body goes by "names_the_body" or by the first question) and that does hold a word such a sentence is known by; a row says
+# one of the two words. The sentence is still named in the spec and still read by a second reader, who is asked this instead.
+STATUS_PLAIN_SENSE = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
+                      'ground speaks of no status and of no listing of the bird: a word by which a sentence that speaks of one is known stands in it in its plain sense; '
+                      'the page states no status from it.')
+SPEAKS_OF_NO_STATUS = 'speaks_of_no_status'
+THE_LIST = re.compile(r'\bRed List\b', re.I)
 # The least a page must have (9 Dec 2026; before it a page had 26 statements or more and a thinner one was not shown):
 # the lead, and one more part that holds a statement resting on a pinned source of its own: a sentence of the pinned
 # article, a statement of the pinned item (a status read from Wikidata counts) or a passage of a book. What the game
@@ -1573,10 +1592,13 @@ class SBird(make.Bird):
         """S3, held when the page is whole: every sentence of the article that speaks of a status is either shown beside
         Wikidata's status (the status tile's “also” rests on it), or the spec names it ("status_read", with why it is not
         shown: the same status and no year; a list of one country, not the Red List; not about this bird) and a second reader
-        is asked whether the sentence states no other Red List status and no newer year (self.status_reads)."""
+        is asked whether the sentence states no other Red List status and no newer year (self.status_reads). On a page that
+        shows no status a row may say one word of its sentence, and the reader is then asked that: "names_the_body" (it names
+        the IUCN and speaks of no status), "speaks_of_no_status" (it speaks of none: a word stands in it in its plain sense)."""
         shown = {r for f in self.facts if f.get('status_also') for r in f['refs']}
         given = {x['on']: x.get('why', '') for x in self.spec.get('status_read', [])}
         body = {x['on']: x['names_the_body'] for x in self.spec.get('status_read', []) if 'names_the_body' in x}
+        plain = {x['on']: x[SPEAKS_OF_NO_STATUS] for x in self.spec.get('status_read', []) if SPEAKS_OF_NO_STATUS in x}
         if getattr(self, 'status_none', False):
             # B5: the page shows no status. No line of its own may then state one (the status is Wikidata's alone), and every
             # sentence of the article that speaks of one is named in the spec and given to a second reader.
@@ -1592,6 +1614,29 @@ class SBird(make.Bird):
         for ref in given:
             if ref[3:] not in self.wp_sentences:
                 raise SystemExit('%s: status_read names %s, which is no sentence of the pinned revision' % (self.name, ref))
+            if ref in plain:
+                # the row says the sentence speaks of no status and of no listing, a word such a sentence is known by standing in it in its plain sense:
+                # taken on a page that shows no status, of a sentence that names neither the IUCN nor the Red List and holds such a word
+                text = self.wp_sentences[ref[3:]]
+                if ref in body:
+                    raise SystemExit('%s: status_read says both "names_the_body" and "%s" of %s: a row says one of the two. A sentence that holds the word “IUCN” goes by '
+                                     '"names_the_body", or by neither where it speaks of a status; a sentence without that word goes by "%s", or by neither: leave one of '
+                                     'the two out' % (self.name, SPEAKS_OF_NO_STATUS, ref, SPEAKS_OF_NO_STATUS))
+                if plain[ref] is not True:
+                    raise SystemExit('%s: status_read says "%s" of %s with a value that is not true: the row says it (true) or leaves it out' % (self.name, SPEAKS_OF_NO_STATUS, ref))
+                if st is not None:
+                    raise SystemExit('%s: status_read says of %s that it speaks of no status and of no listing ("%s"); that is said only on a page that shows no status. '
+                                     'This page shows Wikidata’s, and the reader is asked whether the sentence states another Red List status or a newer year: that is true '
+                                     'of a sentence that speaks of no status already; leave the word out' % (self.name, ref, SPEAKS_OF_NO_STATUS))
+                if THE_BODY.search(text) or THE_LIST.search(text):
+                    raise SystemExit('%s: status_read says of %s that it speaks of no status and of no listing ("%s"), and the sentence (“%s …”) holds the %s: of a sentence '
+                                     'that names the body or its list the row says "names_the_body" (where the sentence holds the word “IUCN” and no other word such a '
+                                     'sentence is known by), or the reader is asked of it what is asked of every sentence that speaks of a status; leave the word out'
+                                     % (self.name, ref, SPEAKS_OF_NO_STATUS, few(text, 3), 'word “IUCN”' if THE_BODY.search(text) else 'words “Red List”'))
+                if not STATUS_SENTENCE.search(text):
+                    raise SystemExit('%s: status_read says of %s that it speaks of no status and of no listing ("%s"), and the sentence (“%s …”) holds no word by which a '
+                                     'sentence that speaks of a status is known: nothing is asked of such a sentence, and it needs no row; take the row out'
+                                     % (self.name, ref, SPEAKS_OF_NO_STATUS, few(text, 3)))
             if ref in body:
                 # the row says the sentence names the IUCN and speaks of no status: taken on a page that shows no status, of a sentence known by that word alone
                 text = self.wp_sentences[ref[3:]]
@@ -1608,6 +1653,8 @@ class SBird(make.Bird):
             if ref not in shown:
                 self.status_reads.append({'on': ref, 'text': STATUS_BODY_NAMED if ref in body else STATUS_NONE_SHOWN if st is None else
                                           STATUS_NOT_SHOWN % (st['value'], (lambda w: w[0].lower() + w[1:].rstrip('.'))(STATUS_WHEN[how] % year))})
+                if ref in plain:                     # the row says that the sentence speaks of no status: its reader is asked that
+                    self.status_reads[-1]['text'] = STATUS_PLAIN_SENSE
         for ref in self.status_sentences():
             if ref not in shown and not given.get(ref):
                 raise SystemExit('%s: the article’s sentence %s speaks of a status (“%s …”); show what it says beside Wikidata’s status (the status tile’s “also”, when it '
@@ -1774,12 +1821,15 @@ class SBird(make.Bird):
             # its reader is told the entry. Its ground, where it has one, is a line of the page's own with the passages it rests on.
             self.quotations_stand(w.get('why'), w['word']['id'])
             told = self.ruled_place(w, words, lands, sentence=self.entry(w['word']['wpw'])['text'])
+            second = w.get(SECOND_SENTENCE)          # a second sentence of the article that the place names (held in map_block): a second ground for its reader
             self.map_reads.append({'fact': w['word']['id'], 'on': w['word']['wpw'], 'place_words': words, 'place_areas': lands,     # one item for a second reader: the lands, what the map does with them, the words
+                                   **({'more': [self.ground(second)]} if second else {}),
                                    'text': 'On the map the %s %s %s, for these words of Wikipedia’s: “%s”.' % (
                                        'area' if len(lands) == 1 else 'areas', names[0] if len(lands) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1],
                                        ('is' if len(lands) == 1 else 'are') + (' left unfilled and listed under “Not here” (the bird is missing there)' if w['kind'] == MAP_KIND_NOT_HERE
                                                                                else ' filled and listed under “%s”' % map_rule.KIND_WORD[w['kind']]), words)
                                            + ((' The page fills it by this clause of its rule: %s.' % MAP_RULES[w['rule']]) if w.get('rule') and not self.first else '')
+                                           + (MAP_SECOND_SENTENCE if second else '')
                                            + (((MAP_GROUND_FEWER if w.get('narrower') else MAP_GROUND_WORD) % w['why']['say']) if w.get('why') else '')
                                            + ((' ' + told) if told else '')})
         return bm
@@ -1857,6 +1907,30 @@ class SBird(make.Bird):
                                                        'Wikipedia’s words' if fact['kind'] == 'wpw' else 'the book’s words', ', '.join(areas[a]['name'] for a in lands)))
         return 'The map’s legend, as the page shows it: ' + ' '.join(out)
 
+    def second_sentence(self, w):
+        """The second sentence that a place of the map names ("sentence_before"), held: one sentence of the pinned revision, of the
+        paragraph of the place's own sentence and before it, on a filled place of a page made after the first twenty. Else the page
+        is refused, with what to do. The sentence goes to the place's reader as a second ground (bird_map); the page shows nothing of it."""
+        ref, own = w[SECOND_SENTENCE], w['word']['wpw']
+        what = '%s: %s: a second sentence ("%s")' % (self.name, w['word']['id'], SECOND_SENTENCE)
+        if w['kind'] == MAP_KIND_NOT_HERE:
+            raise SystemExit(what + ' is named on a land that is “not here”: such a land rests on its own sentence’s saying that the bird is missing there. Take the key out')
+        if self.first:
+            raise SystemExit(what + ' is named on a page that is one of the first twenty: their places are read as they stand, each on its one sentence. Take the key out')
+        if not isinstance(ref, str):
+            raise SystemExit(what + ' is one sentence, named by its place ("wp:<part>/p<n>/s<n>"): a place names no more than one, and a list of them is not taken. '
+                             'Name the one sentence before the place’s own that says what it speaks of')
+        if not ref.startswith('wp:') or ref[3:] not in self.wp['sentences']:
+            raise SystemExit(what + ' names %s, which is no sentence of the pinned revision: name a sentence by its place ("wp:<part>/p<n>/s<n>")' % ref)
+        if ref == own:
+            raise SystemExit(what + ' names the place’s own sentence, %s: name the sentence before it that says what it speaks of, or take the key out' % ref)
+        a, b = self.entry(ref), self.entry(own)
+        if (a['section'], a['paragraph']) != (b['section'], b['paragraph']):
+            raise SystemExit(what + ' names %s, a sentence of another paragraph than the place’s own (%s): a place names a sentence of its own paragraph that stands '
+                             'before its own, or none' % (ref, own))
+        if a['sentence'] > b['sentence']:
+            raise SystemExit(what + ' names %s, which stands after the place’s own sentence (%s): a place names a sentence that stands before its own, or none' % (ref, own))
+
     def map_block(self, p):
         """The map with its legend and its box, as make.py builds them (part_lives), without that part's heading."""
         if '.coast path' not in map_rule.SHARED_CSS:
@@ -1882,8 +1956,15 @@ class SBird(make.Bird):
                                      'Say by which clause this land is filled ("rule": "named", "part" or "end"), or take the fill out'
                                      % (self.name, w['word']['id'], ' and '.join({'part': 'a part of the land', 'end': 'an end of a range', 'hedge': 'a hedge or a cut-off population'}[t]
                                                                                  for t in sorted(tells)), few(window, 5)))
+            if SECOND_SENTENCE in w:
+                self.second_sentence(w)
         # the legend lists the book's places and, after them, Wikipedia's of the same kind; a land that is “not here” has a line of its own under them
         pm = p.get('map') or {'fills': []}
+        for f in pm['fills']:
+            if SECOND_SENTENCE in f:
+                raise SystemExit('%s: %s: a second sentence ("%s") is named on a place that rests on a sentence of Wikipedia’s (map_wikipedia). A book’s fill rests on its '
+                                 'passage, and where another passage says what that one speaks of, the fill’s ground quotes it ("why"): take the key out'
+                                 % (self.name, f['word']['id'], SECOND_SENTENCE))
         new = not self.first
         self.map_books = bool(pm['fills'])
         if not self.map_books and not [w for w in self.map_wiki if w['kind'] != MAP_KIND_NOT_HERE]:
