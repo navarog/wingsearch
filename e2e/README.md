@@ -4220,7 +4220,7 @@ In a window from 1024px the test waits,
 after its scroll,
 until the head says that it is thin (`data-head`) before it looks for the link:
 a link that is found while the head is still tall takes no key once the head has turned,
-and the test was red about one run in five while it looked at once.
+and a test that looks at once is red in about one run of five on a busy machine.
 The count is told nothing while the band is drawn, and the name of the link and of each door at a press, once each.
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
 The search field is the stop after the band: it draws no ring of its own, and its pill shows the keyboard by an edge in the ring's colour with 2px more of it inside.

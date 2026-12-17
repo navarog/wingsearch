@@ -11737,7 +11737,8 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   **A thing that the band has above the window starts from just above the window's top edge.**
   A page can be brought far down in one step: by a script, as the page's own load for a new version puts it back at its place, by a find in the page and by the scroll bar.
   The band is then that far above the window at the change.
-  From there the name slid the whole distance and swung past its place by a twentieth of it, out of the search row and across the filters and the cards, until December 2026.
+  From where the band is, the name would slide the whole distance and swing past its place by a twentieth of it, out of the search row and across the filters and the cards.
+  A quick scroll does the same in small: where the band has left the window before the head turns, the name and the bird come in from the window's top edge.
   The bird is on its way for 0.46s (`--ws-hop`), and the whole change takes 0.66s going thin and 0.62s going tall.
   A change that is turned back in the middle goes back from where it is.
   While something still moves the head's phase is `thinning` or `growing`,
