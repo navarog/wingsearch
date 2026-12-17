@@ -707,8 +707,10 @@ pen or second finger,
 the strip at either side of the window,
 where inside the page none begins (a text field, a box that scrolls by itself, a box that says something of touches itself, a layer beside the page),
 what lies over the page (a pane or a backdrop of the overlay, a page that a dialog holds still, a sheet that is shown, a box shown as a popover),
+from which scale on a page is zoomed in,
 when a touch is a drag of ours,
 the browser's or still open,
+which events after a drag's finger was let go are the browser's own press for that touch (the mouse events and the click, for seven tenths of a second, and no click of a key or of another pointer),
 how a drag ends by how far it went and how fast the finger was,
 and how long the slide takes.
 `src/app/page-swipe/page-swipe.service.spec.ts` holds the drag itself,
@@ -721,6 +723,9 @@ and no further than the page's width,
 what reaches out of the box around the page cut sideways for the time of the drag,
 no drag under a mouse or a pen,
 within the strip,
+on a page that is zoomed in,
+which the page then says for its stylesheet,
+whether the page was told of the zoom or the touch asks,
 in a text field or a box that scrolls,
 under a sheet or a pane,
 on a page that is neither,
@@ -738,12 +743,22 @@ flicked back or taken away by the browser sprung back,
 with no navigation,
 nothing counted,
 no layer and no style left on the page,
+the mouse events and the click that a browser makes of a touch that was a drag cancelled before the page hears them,
+after a drag that sprang back and after one that was carried across,
+and a tap,
+a touch that began no drag,
+a key's click,
+another pointer's press,
+a press that begins with a touch of its own and a press that comes later left as they are,
+the page a stacking context of its own under the layer until the layer is taken away,
+with its transform and without,
 the layer taken away in the pass that draws the puzzle after the router has arrived,
 and for the list when the list says that it stands,
 after nine seconds at the most,
 or when the router refuses,
 one drag at a time,
 a drag ended when somebody else leaves the page,
+nothing heard any more once the app is taken down,
 and whether a finger has touched the page.
 `src/app/page-swipe/kept-list.spec.ts` holds the list as it is kept beside the puzzle,
 on a page of the spec's own:
@@ -4987,7 +5002,18 @@ a guess kept across a drag there and back;
 the browser's Back and Forward between the puzzle and the list it was left for,
 by the door and by a drag,
 with an entry of another view at its top and nothing brought back after a puzzle that an address opened;
-and a list left among its rulings standing where it was left after a reload on Birdle.
+a list left among its rulings standing where it was left after a reload on Birdle;
+a page that two fingers have zoomed in,
+on both pages,
+where one finger moves the part of the page that the window shows,
+sideways as well,
+no drag begins and the page says nothing of touches,
+and where a drag leads across again once two fingers have brought the page back to its own size;
+and a finger that goes 12px the way Birdle lies on a card of the list,
+which moves the page,
+springs back and opens no card,
+with nothing of a press heard in the page and the keyboard where it was,
+while the same touch the other way and the next tap open the card.
 `e2e/search-field-outline.spec.ts` holds the search field to one outline,
 its pill's (the same section):
 with the caret in the field,
@@ -11702,6 +11728,8 @@ Nothing on the page tells of it: no hint, no sign and no word.
   While anything lies over the page: a card's page or any other pane of Material's overlay, a page that a dialog holds still, a sheet that is shown as a dialog, a box that is shown as a popover.
   On any page but the two: a card's address, the rules question page.
   With a second finger down, after a finger that has rested for more than half a second, and once the browser has taken the touch for a scroll (`pointercancel`).
+  **On a page that is zoomed in** (`zoomedIn()`: the visual viewport's scale is a hundredth above 1 or more).
+  A visitor who has made the page larger with two fingers sees a part of it, and moves that part with one finger, sideways as well: that is the browser's, as it was before there was a drag.
   **A box that is added to either page and that moves sideways or scrolls by itself is kept off by its computed style, with no line here.**
   **A layer that is added over the page is kept off only if it is one of those four kinds** (`somethingOver`).
 - **When a touch is a drag of ours**: after 10px of way, where it has gone the page's way and half as far again across as along, which is the measure of the maps' frame.
@@ -11709,10 +11737,37 @@ Nothing on the page tells of it: no hint, no sign and no word.
   The app's own element says `touch-action: pan-y pinch-zoom` (`app.component.scss`), so the browser scrolls the page up and down and zooms it as ever and leaves a finger that goes sideways to the page.
   Without it the browser took every touch away after its first move.
   A mouse feels nothing of it, and once a drag is ours the page does not scroll under it.
+  **While the page is zoomed in, the app's own element says nothing of touches** (`touch-action: auto`, by the class `zoomed-in`).
+  A browser does not move a zoomed page sideways under an element that says `pan-y`:
+  until the class was there,
+  the zoomed window stood still under every finger in the tests' browser,
+  and a finger that reached for the rest of the page slid the page away to Birdle.
+  `PageSwipe` sets the class from the visual viewport's scale, when the viewport says that it was resized, which a pinch does, and at every touch that could begin a drag.
+  What a browser is told of touches is read when a touch begins, so the class is there before the first touch after the pinch.
+  **A touch that was a drag is no press.**
+  A browser takes a touch that went no further than its own tap region for a tap, and sends the mouse events and the click of one once the finger is let go.
+  That region can be wider than the 10px:
+  the tests' browser still clicks after 14px of way and not after 16px,
+  so a finger that went 11 to 14px the page's way began a drag and then opened the card under it.
+  `PageSwipe` cancels the `mousedown`,
+  the `mouseup` and the `click` that follow a drag's finger being let go,
+  at the window,
+  before anything in the page hears them (`sameTouch()`):
+  for seven tenths of a second,
+  until the next `pointerdown`,
+  and never a click that a key or a script made or that names another pointer.
+  So nothing under the finger is pressed, counted or given the keyboard.
+  A touch that began no drag is a tap as ever: a finger that went nowhere, the other way, or more along than across.
+  Which devices have a tap region wider than 10px was not checked.
 - **While the finger moves, the page follows it and the other page stands beside it, edge to edge.**
   The page is the app's own element, moved by `transform`.
   The other page is drawn into a layer outside it, `div.page-beside`, the last thing in `body`: fixed over the window, as large as the window, `inert` and `aria-hidden`.
   Only `transform` moves anything.
+  **The layer lies over everything of the page for as long as it stands.**
+  The page is a stacking context of its own for that time (`isolation: isolate` on the app's own element, taken off with the layer),
+  so nothing of the page that has a `z-index`,
+  the search row or Birdle's guess box,
+  is painted over the layer once the page's transform is gone and the page that left still stands under the layer.
   The box around the page cuts what reaches out of it sideways for the time of the drag (`overflow-x: clip` on the app's parent):
   a page that was moved to the right made the window wider,
   and a phone laid the page out anew for it.
@@ -11752,6 +11807,7 @@ Nothing on the page tells of it: no hint, no sign and no word.
   A flick is half a pixel a millisecond or more over the last tenth of a second, after 24px of way.
   Let go short, flicked back, or taken away by the browser, it springs back.
   **A drag that springs back has changed nothing**: no address, no entry of the history, no cookie or storage, no count, no title, not the keyboard's place and not the page's.
+  That holds for the shortest drag too, which a browser can take for a tap as well: its click is cancelled (above).
   The puzzle's code may have been fetched for it, with the faces the puzzle's page is set in.
 - **With `prefers-reduced-motion: reduce` there is no drag at all**: no page moves under a finger, and the doors are the way.
 - **The count is told no name by a drag.**
@@ -11761,9 +11817,16 @@ Nothing on the page tells of it: no hint, no sign and no word.
   A drag that springs back tells the count nothing, and no name is the drag's own.
 - **Nothing new is kept on a visitor's device**, and no word, picture, font or library came with it.
 - **Not checked**: a real phone, any browser but the tests' Chromium, and a screen reader.
+  Nor whether a browser's own Back gesture from the window's side needs a sideways pan that `touch-action` on the app's own element now tells it not to make:
+  the strip is the app's rule,
+  and what the element says of touches holds inside the strip as well.
+- **The service stops when the app is taken down** (`ngOnDestroy`): it hears nothing more and a drag that was under way is over.
+  On the site the app is never taken down; a spec's app is, after each of its tests, so one spec's drag, or the press it is waiting to cancel, never reaches the next.
 - **For a test.**
   A finger is the browser's own touch, sent through its debugging interface with the time it is to carry (`fingerOn()` in `e2e/swipe-birdle.spec.ts`).
   A mouse and a locator's `click()` never begin a drag, so no other browser test meets one.
+  `touchscreen.tap()` is a touch that goes nowhere, begins no drag, and is a tap as ever.
+  A page is zoomed in by two fingers of that helper (`pinches()`), and where its window stands is read after a pass of the page (`visualViewport.offsetLeft`).
   While a drag runs the document holds a second list or puzzle inside `.page-beside`, so a test that reads the page then asks inside `app-root`.
 
 ### Species links in the card dialog

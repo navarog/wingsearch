@@ -4860,7 +4860,11 @@ the count under the published name,
 which a drag tells no control's name (16);
 five times there and back (17);
 a phone that is turned (18);
-and a guess kept (19).
+a guess kept (19);
+and a finger that goes 12px the way Birdle lies on a card of the list (23).
+Story 23 is a touch that is a drag of the page's and a tap of the browser's at once: the tests' browser still clicks after 14px of way, and the page takes a touch for a drag after 10px.
+The page follows the finger, springs back, and the click is cancelled: no card opens, nothing of a press is heard in the page, and everything that story 4 reads is as it was.
+The same touch the other way begins no drag and opens the card, as it did before there was a drag, and so does the next tap.
 The stories that hold a finger to dragging nothing are green on a site without the drag,
 because nothing is dragged there at all,
 and each is proved by a wrong change of the app that was planted for it:
@@ -4872,6 +4876,25 @@ what lies over the page (9),
 the other way (10),
 reduced motion (12),
 and a mouse and the keyboard at 1280 by 800 (13).
+Story 22 is a page that is zoomed in.
+Two fingers of the story's helper go apart (`pinches`), which is the browser's own pinch, and the page is then about five times its size.
+One finger moves the part of the page that the window shows,
+left and right,
+no drag begins,
+and the app's own element says nothing of touches (`touch-action: auto`);
+two fingers that come together bring the page back to its own size,
+where a drag leads across again.
+It is held on both pages.
+**Where the window stands is read after a pass of the page** (`visualViewport.offsetLeft`, after two frames):
+the browser moves the window by itself,
+and a page that draws no frame of its own knows the place of the last frame it drew.
+**How far the window goes under the finger is not held**:
+a finger that went 120px took it 67px,
+to the page's side,
+or 121px,
+and on a busy machine it was seen to stop after 9px and after 35px (17 Dec 2026).
+That it goes at all is what is held, because under an element that says `pan-y` it does not move.
+The story is red on a site without the mend at the page saying nothing of touches, and each half of the mend has a wrong change of its own.
 Two more are about the list's place and drag nothing.
 Story 20 is the browser's Back and Forward between the puzzle and the list it was left for,
 reached by the door and by a drag:
