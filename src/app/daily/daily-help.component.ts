@@ -32,7 +32,8 @@ export class DailyHelpComponent {
   /** Whether a game is counted without cookies, which it is wherever visits are: the sheet says so only where it is. */
   readonly countsGames = inject(CountService).countsVisits
   readonly limit = GUESS_LIMIT
-  readonly hintAfter = HINT_AFTER
+  /** When the first hint may be asked for and when the last: the sheet's sentence names the two. */
+  readonly hintAfter = [HINT_AFTER[0], HINT_AFTER.at(-1)]
   /** Opened by itself for a newcomer: the button then says "Start guessing". */
   readonly welcome = signal(false)
 
