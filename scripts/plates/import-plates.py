@@ -2425,7 +2425,13 @@ NAME_TIE_CATALOGUE_PLATE = 'name-tie-catalogue-plate'
 # The picture of a leaf of the Internet Archive's book reader, by the item it is a leaf of:
 LEAF_PICTURE = re.compile(r'https://[\w.-]+\.archive\.org/BookReader/BookReaderImages\.php\?id=([\w.-]+)&\S+')
 PRINTED_NAME_CUT_OFF = 'printed-name-cut-off'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF)
+# A maker's line that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends in the
+# plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on
+# stone: both readings give the tips of some tall letters and no letter. The credit names no artist, and the plate
+# stands on a ground that asks for none. The record of the book names the work's author as its creator, whom no
+# line of this print was read to name as the one who drew it: the note quotes that field and names nobody.
+MAKER_LINE_CUT_OFF = 'maker-line-cut-off'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -6858,6 +6864,70 @@ def name_cut_off_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "readings", "name", "called", "leaf", "plate", "list", "says" and "quotes", and nothing '
                      f'else: no sentence is typed into the note, and none that gives the cut title as if it were read')
     return found
+def maker_line_cut_off_problems(record, note, kinds):
+    """A note on a maker's line that the scan cuts off (MAKER_LINE_CUT_OFF, answered on 17 December 2026), for a leaf
+    of a book. The scan ends in the plate's lower margin and cuts off the small line where the plates of the book name
+    who drew them and put them on stone: no letter of it could be read, and the credit names no artist.
+
+    "edge" is the margin of the plate in which the scan ends: "lower", the one the kind's sentence names. "where" says
+    in plain words where the line stands, and "readings" what each of two readers made of it, in plain words and with
+    no letter. The words quoted ("quotes") are of the record of the plate's own book, each with its field: its words
+    for the book's creator, whom no line of this print was read to name as the one who drew it, and for the volume.
+
+    What the refusals read: that the credit names an artist is read under "artist"; that the ground rests on who made
+    the plate is the ground's own word ("ground", one of GROUNDS_ON_THE_MAKERS); a maker's line that was read is
+    looked for under "read.artist" ("on": "plate", with a word for who made it: lettered_makers()).
+    The credit's sentence says that the scan ends in the plate's lower margin and cuts off the small line where the
+    plates of this book name their makers, that no letter of it could be read, and that the credit names no artist.
+    It names nobody: not the book's creator either.
+    """
+    kind, found = MAKER_LINE_CUT_OFF, []
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose plates name their makers in a small '
+                     f'line under the picture; a file of {COMMONS} whose maker\'s line could not be read says so in "{MAKER_LINE_UNREAD}"')
+    if text(record.get("artist")) != ARTIST_NOT_NAMED:
+        found.append(f'"notes" ({kind}): the credit names {text(record.get("artist"))!r} ("artist"): the note is for a credit that '
+                     f'names no artist ("{ARTIST_NOT_NAMED}"), because the line that would name one is cut off; a credit that names the one '
+                     f'its page gives says what was read in "{MAKER_LINE_UNREAD}"')
+    if record.get('ground') in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the record stands on the ground "{record.get("ground")}", which rests on who made the plate '
+                     f'and on when they died: a plate whose maker\'s line is cut off stands on a ground that asks for no artist')
+    if lettered_makers(record):
+        found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), '
+                     f'so the line was read: the credit names that one, and the note is left out')
+    if note.get('edge') != 'lower':
+        found.append(f'"notes" ({kind}): "edge", the margin of the plate in which the scan ends: "lower", the one the kind\'s sentence '
+                     f'names')
+    where = text(note.get('where'))
+    if not where or not PART_OF_A_BIRD.fullmatch(where) or A_LETTER_ALONE.search(where):
+        found.append(f'"notes" ({kind}): "where", where on the plate the line stands: at most twelve plain words, small letters, with '
+                     f'no full stop, figure or bracket, and no letter that stands alone')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers made of the line, in plain words and with no letter: '
+                     f'two readings')
+    else:
+        spelled = [reading for reading in readings if reading != reading.lower() or SPELLS_A_LETTER.search(reading) or A_LETTER_ALONE.search(reading)]
+        if spelled:
+            found.append(f'"notes" ({kind}): {spelled[0]!r} has a capital letter, a letter with a point, a figure, a bracket or a letter '
+                         f'that stands alone: no letter of the line was read, and none is given, in a note either; a reading says in '
+                         f'plain words, small letters throughout, what the reader made of the line')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if not unquoted and not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the record of the plate\'s own book, each with its field ("field"), and '
+                     f'of no other page: what the record says of the book\'s creator and of the volume')
+    elif not unquoted and not any(quote['field'] == 'creator' for quote in quotes):
+        found.append(f'"notes" ({kind}): no words are quoted from the field "creator" of the record of the book: the note quotes whom '
+                     f'the record names as the book\'s creator, whom no line of this print was read to name as the one who drew it')
+    beside = [said for said in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, AUTHOR_NOT_CREDITED, MAKER_NOT_A_PERSON) if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): one note on the maker\'s line: beside "{beside[0]}" this note is left out')
+    if set(note) - {'kind', 'edge', 'where', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "edge", "where", "readings" and "quotes", and nothing else: no name, and no sentence '
+                     f'that names the book\'s author as the one who drew the plate')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -7212,6 +7282,9 @@ def notes_problems(record):
         elif kind == PRINTED_NAME_CUT_OFF:
             # What is left of the title, the heading of the leaf of text and the line of the list of plates, each as two readers read it, and the words of the book's text.
             found += name_cut_off_problems(record, note, kinds)
+        elif kind == MAKER_LINE_CUT_OFF:
+            # The margin in which the scan ends, where the line stands, what each of two readers made of it, with no letter, and the record's words for the book's creator and the volume.
+            found += maker_line_cut_off_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)

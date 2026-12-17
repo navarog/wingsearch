@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4765,6 +4765,7 @@ const NOTE_SENTENCES = {
     'date-of-the-album': ['NOTE_DATE_OF_THE_ALBUM', 'The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere.'],
     'name-tie-catalogue-plate': ['NOTE_NAME_TIE_CATALOGUE_PLATE', 'A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card\'s species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.'],
     'printed-name-cut-off': ['NOTE_PRINTED_NAME_CUT_OFF', 'The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: “{says}” The book\'s list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate\'s own title was not read.'],
+    'maker-line-cut-off': ['NOTE_MAKER_LINE_CUT_OFF', 'The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5121,7 +5122,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5134,7 +5135,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and an artist\'s line that is no person\'s name, which is for a credit whose artist the author field of a file\'s page gives: it has a test of its own'
             + ', and a date that is the span of years of an album, which is for a record whose date is a span of two years: it has a test of its own'
             + ', and a name tied through a printed catalogue that enters the very plate, which is for a leaf on which no name was read and quotes a catalogue: it has a test of its own'
-            + ', and a printed name that the scan cuts off, which is for a leaf whose record quotes no name as read on the plate: it has a test of its own')
+            + ', and a printed name that the scan cuts off, which is for a leaf whose record quotes no name as read on the plate: it has a test of its own'
+            + ', and a maker\'s line that the scan cuts off, which is for a credit that names no artist on a ground that asks for none: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -10898,6 +10900,80 @@ test('a note says that the scan cuts off the name printed under a plate, and whi
     assert.deepEqual(tableProblems(rows(MADE_UP_TEXT_LEAF), { [MADE_UP_ID]: plate }, { artists: {} }), [])
     // And the rule can fail: the picture of a leaf that no note reads is a page that nothing reads.
     assert.match(tableProblems(rows(MADE_UP_TEXT_LEAF.replace('page=n124_', 'page=n125_')), { [MADE_UP_ID]: plate }, { artists: {} }).join('\n'), /page=n125_w960\.jpg: a page that nothing reads/)
+})
+// A maker's line that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends in the
+// plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on
+// stone. The credit names no artist, and the plate stands on a ground that asks for none: the made-up leaf, with no
+// artist named, on the ground of a plate in print by 1849.
+const MAKER_LINE_CUT_OFF_NOTE = {
+    kind: 'maker-line-cut-off', edge: 'lower', where: 'under the picture at its lower left',
+    readings: ['only the tips of some tall letters stand, a row of dots', 'not readable: only the tips of the tall letters stand'],
+    quotes: [{ field: 'creator', words: 'Example, Ann, 1815-1890' }, { field: 'volume', words: 'v.2 (1848)' }] }
+const lineCutOff = (change = () => {}) => plate => {
+    plate.artist = 'artist not named'
+    plate.date = '1848'
+    plate.ground = 'printed-by-1849'
+    plate.evidence = { latest: 1848, read: 'the year is the volume\'s, quoted from the record of the book; the scan cuts off the line of the makers' }
+    plate.read.artist = [{ on: 'plate', words: 'THE LITTLE BITTERN.' }]
+    plate.read.date = [{ field: 'volume', words: 'v.2 (1848)' }]
+    delete plate.read.died
+    plate.pageSays = { creator: 'Example, Ann, 1815-1890', date: '1848', volume: 'v.2 (1848)', licence: 'NOT_IN_COPYRIGHT', licenceField: 'possible-copyright-status' }
+    plate.notes = [structuredClone(MAKER_LINE_CUT_OFF_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says that the scan cuts off the line where a book\'s plates name their makers, and that the credit names no artist', needsPython, async () => {
+    const KIND = 'maker-line-cut-off'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the kind alone: the sentence has no place and names nobody.
+        const cut = await tried(lineCutOff())
+        assert.equal(cut.code, 0, cut.stderr)
+        assert.equal(cut.written.credits[MADE_UP_ID].artist, 'artist not named')
+        assert.deepEqual(cut.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(noteCredit(MAKER_LINE_CUT_OFF_NOTE), { kind: KIND })
+        // Without the record's word for the volume it passes too: the creator is what the note has to quote.
+        assert.equal((await tried(lineCutOff(note => { note.quotes.pop() }))).code, 0)
+        // And the rule can fail.
+        await refused([
+            // No letter of the line was read, and none is given.
+            ['a reading that gives a letter in brackets', lineCutOff(note => { note.readings[0] = 'the tips of some letters, perhaps [j]' }),
+                say('\'the tips of some letters, perhaps \\[j\\]\' has a capital letter, a letter with a point, a figure, a bracket or a letter that stands alone: no letter of the line was read, and none is given, in a note either')],
+            ['a reading that gives capitals', lineCutOff(note => { note.readings[1] = 'perhaps Gould and Richter del et lith' }), say('\'perhaps Gould and Richter del et lith\' has a capital letter')],
+            ['a reading that gives a letter with a point', lineCutOff(note => { note.readings[1] = 'a line that begins with j. and ends in lith' }), say('\'a line that begins with j\\. and ends in lith\' has a capital letter, a letter with a point')],
+            ['a reading that gives a letter alone', lineCutOff(note => { note.readings[1] = 'a tall letter, perhaps h, and dots' }), say('\'a tall letter, perhaps h, and dots\' has a capital letter, a letter with a point, a figure, a bracket or a letter that stands alone')],
+            ['one reading', lineCutOff(note => { note.readings.pop() }), say('"readings", what each of two readers made of the line, in plain words and with no letter: two readings')],
+            // The credit names no artist, and the ground asks for none.
+            ['a record whose credit names an artist', lineCutOff((note, plate) => { plate.artist = 'Ann Example' }),
+                say('the credit names \'Ann Example\' \\("artist"\\): the note is for a credit that names no artist \\("artist not named"\\), because the line that would name one is cut off')],
+            ['a record whose credit names the book\'s author', lineCutOff((note, plate) => { plate.artist = 'Ann Example'; plate.read.artist = [{ field: 'creator', words: 'Example, Ann, 1815-1890' }] }),
+                say('the credit names \'Ann Example\' \\("artist"\\)')],
+            ['a record on the ground of makers who died more than 100 years ago', lineCutOff((note, plate) => { plate.ground = 'artist' }),
+                say('the record stands on the ground "artist", which rests on who made the plate and on when they died: a plate whose maker\'s line is cut off stands on a ground that asks for no artist')],
+            ['a record on the ground of a painter who died by 1955', lineCutOff((note, plate) => { plate.ground = 'died-by-1955' }), say('the record stands on the ground "died-by-1955", which rests on who made the plate')],
+            ['a record that quotes a maker\'s line read on the plate', lineCutOff((note, plate) => { plate.read.artist = [{ on: 'plate', words: 'Ann Example del. et lith.' }] }),
+                say('the record quotes a line of the print that says who made it \\("read\\.artist", "on": "plate"\\), so the line was read: the credit names that one, and the note is left out')],
+            // The margin, the place and the quotes.
+            ['another margin', lineCutOff(note => { note.edge = 'upper' }), say('"edge", the margin of the plate in which the scan ends: "lower", the one the kind\'s sentence names')],
+            ['no place', lineCutOff(note => { delete note.where }), say('"where", where on the plate the line stands: at most twelve plain words')],
+            ['a place that gives a name', lineCutOff(note => { note.where = 'under the picture, where Gould and Richter are lettered' }), say('"where", where on the plate the line stands')],
+            ['no quote of the book\'s creator', lineCutOff(note => { note.quotes.shift() }),
+                say('no words are quoted from the field "creator" of the record of the book: the note quotes whom the record names as the book\'s creator, whom no line of this print was read to name as the one who drew it')],
+            ['words of another page', lineCutOff(note => { note.quotes.push({ in: MADE_UP_PERSON, words: 'Ann Example (1815–1890)' }) }),
+                say('the words quoted are of the record of the plate\'s own book, each with its field \\("field"\\), and of no other page')],
+            ['nothing quoted', lineCutOff(note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            // Nobody is named, and nothing is typed.
+            ['a sentence that names the book\'s author as the one who drew the plate', lineCutOff(note => { note.sentence = 'Ann Example drew the plate.' }),
+                say('the kind, "edge", "where", "readings" and "quotes", and nothing else: no name, and no sentence that names the book\'s author as the one who drew the plate')],
+            ['a role for the book\'s creator', lineCutOff(note => { note.role = 'artist' }), say('the kind, "edge", "where", "readings" and "quotes", and nothing else: no name, and no sentence that names the book\'s author as the one who drew the plate')],
+            ['beside the note for a maker\'s line that was not read for certain', lineCutOff((note, plate) => { plate.notes.push({ kind: 'maker-unsure', readings: [['del'], ['del']], role: 'creator', quotes: [{ field: 'creator', words: 'Example, Ann, 1815-1890' }] }) }),
+                say('one note on the maker\'s line: beside "maker-unsure" this note is left out')],
+            ['twice in a record', lineCutOff((note, plate) => { plate.notes.push(structuredClone(note)) }), /"notes": one note of a kind/],
+        ])
+    })
+    // On a file of Wikimedia Commons the note is refused.
+    const file = await runImport(changed(PLAIN_COMMONS_BY_1849, plate => { plate.notes = [structuredClone(MAKER_LINE_CUT_OFF_NOTE)] }), { mode: [] })
+    assert.notEqual(file.code, 0, 'the note on a file of Wikimedia Commons: the import took it')
+    assert.match(file.stderr, say('the note is for a leaf of a book at the Internet Archive, whose plates name their makers in a small line under the picture'))
 })
 test('a name the plate prints that is not the card\'s is in the credit, and the record quotes it and what ties it to the card\'s name', needsPython, async () => {
     const flat = flatPicture()

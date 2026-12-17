@@ -233,6 +233,7 @@ export type PlateNote =
   | { kind: 'date-of-the-album' }
   | { kind: 'name-tie-catalogue-plate', name: string, first?: string }
   | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
+  | { kind: 'maker-line-cut-off' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1006,6 +1007,15 @@ export const NOTE_NAME_TIE_CATALOGUE_PLATE = phrase('A printed catalogue enters 
 export const NOTE_PRINTED_NAME_CUT_OFF = phrase('The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: “{says}” The book\'s list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate\'s own title was not read.')
 
 /**
+ * A maker's line that the scan cuts off (answered on 17 December 2026), for a leaf of a book: the
+ * scan ends in the plate's lower margin and cuts off the small line where the plates of the book
+ * name who drew them and put them on stone. The sentence has no place and names nobody: not the
+ * book's author either, whom no line of this print was read to name as the one who drew it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_LINE_CUT_OFF = phrase('The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1169,6 +1179,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'name-tie-catalogue-plate': return { text: NOTE_NAME_TIE_CATALOGUE_PLATE, place: '{name}', fill: note.name, second: { place: '{first}', fill: note.first } }
     // eslint-disable-next-line max-len
     case 'printed-name-cut-off': return { text: NOTE_PRINTED_NAME_CUT_OFF, place: '{heading}', fill: note.heading, second: { place: '{says}', fill: note.says }, third: { place: '{plate}', fill: note.plate } }
+    case 'maker-line-cut-off': return { text: NOTE_MAKER_LINE_CUT_OFF }
     default: return null
   }
 }

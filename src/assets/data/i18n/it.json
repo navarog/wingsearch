@@ -17237,6 +17237,9 @@
     },
     "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: \u201c{says}\u201d The book's list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate's own title was not read.": {
       "Translated": null
+    },
+    "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist.": {
+      "Translated": null
     }
   },
   "parameters": {

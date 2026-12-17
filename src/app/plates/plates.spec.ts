@@ -54,7 +54,9 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
-  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_PRINTED_NAME_CUT_OFF, NOTE_FILE_DATA_SOFTWARE_FILE,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_FILE_DATA_SOFTWARE_FILE,
+  NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_PRINTED_NAME_CUT_OFF,
+  NOTE_MAKER_LINE_CUT_OFF,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2282,6 +2284,24 @@ describe('historical plates', () => {
           expect(both[1]).toContain('A printed catalogue enters this plate under Threskiornis strictipennis')
         })
       })
+      // The kind for a maker's line that the scan cuts off (answered on 17 December 2026).
+      describe('a maker\'s line that the scan cuts off', () => {
+        const lineCut: PlateNote = { kind: 'maker-line-cut-off' }
+        const told = 'The scan ends in the plate\'s lower margin and cuts off the small line where the plates of this book name '
+          + 'who drew them and put them on stone. No letter of it could be read, so the credit names no artist.'
+
+        it('says that the scan cuts the line off and that the credit names no artist, and names nobody', () => {
+          expect(groundFacts(noted(lineCut), english)).toEqual([told])
+          // It has no place, so it gives no name: not the book's author either.
+          expect(NOTE_MAKER_LINE_CUT_OFF.match(/\{\w+\}/g)).toBeNull()
+          expect(NOTE_MAKER_LINE_CUT_OFF).not.toMatch(/its page gives|author|creator/i)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Der Scan endet im unteren Rand der Tafel und schneidet die Zeile der Zeichner ab.'
+          expect(groundFacts(noted(lineCut), (words: string) => words === NOTE_MAKER_LINE_CUT_OFF ? german : words)).toEqual([german])
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2526,7 +2546,7 @@ describe('historical plates', () => {
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
-          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off']
+          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

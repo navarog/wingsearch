@@ -3050,6 +3050,13 @@ same volume is headed with a scientific name, and the volume's list of plates ha
 the plate's number. The credit says that the scan cuts the name off, which name the leaf of text
 and the list of plates give the plate, and that the plate's own title was not read
 (`printed-name-cut-off`); how that name reaches the card's bird is said by another note.
+*A maker's line that the scan cuts off* (answered on 17 December 2026). A leaf of a book whose
+scan ends in the plate's lower margin, through the small line where the plates of the book name
+who drew them and put them on stone: both readings give the tips of some tall letters and no
+letter. The credit names no artist, and the plate stands on a ground that asks for none. The
+record of the book names the work's author as its creator, whom no line of this print was read to
+name as the one who drew it; the credit says that the line is cut off and names nobody
+(`maker-line-cut-off`).
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3189,6 +3196,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `date-of-the-album` | the date of its credit is a span of two years that the date field of its own page gives, which is the span the title of the album ends with, and no reading of the sheet found a year on it | the words of the page's date field and the title of the album, each as the record quotes it; no year of the sheet and nothing else | "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." |
 | `name-tie-catalogue-plate` | a leaf of a book on which no name was read, whose own book gives it a name; under the heading of one species a printed catalogue cites the plate's work, volume and plate under that name, and the list of names under the same heading has a name that Wikispecies gives as the one the card's species was first described under | the name the plate is entered under and what gives the plate that name (`by`: `book`), the first name, the plate's number with the line of the volume's list of plates as each of two readers read it on the picture of its leaf, the catalogue's heading and the heading that follows, and the words of the catalogue (the heading, the line that cites the plate's work, the line with the first name), of the plate's own book and of the page Wikispecies has for the card's scientific name | "A printed catalogue enters this plate under …, the name its own book gives it, in the list of names under the heading of one species. The same list has …, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
 | `printed-name-cut-off` | a leaf of a book whose scan ends above the foot of the plate's title, so that what is left of its letters settles no word; the leaf of text beside the plate is headed with a scientific name, and the volume's list of plates has that name with the plate's number | what is left of the title as each of two readers read it, every letter in doubt in square brackets; the scientific name of the leaf of text's heading and, where it has one, its English name; the heading and the line of the list of plates, each as two readers read it on the picture of its leaf; the plate's number; and the words of the text of the book's scan (the heading, what the leaf says of its plate, the list's line) | "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed … and says of its plate: “…” The book's list of plates has that name as plate …. The book is quoted as a machine read its scan, and the plate's own title was not read." |
+| `maker-line-cut-off` | a leaf of a book whose scan ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone; the credit names no artist, and the plate stands on a ground that asks for none | the margin in which the scan ends (`lower`), where the line stands, in plain words, what each of two readers made of it, with no letter, and the record's words for the book's creator and for the volume, each with its field | "The scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone. No letter of it could be read, so the credit names no artist." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4603,6 +4611,39 @@ with the form itself, and the rule is shown on a changed copy of a file of the p
 made-up file page. The Willie-Wagtail's plate (card 356) carries a note of this form since
 16 December 2026, which came into the pack with it.
 
+**`maker-line-cut-off`: the scan cuts off the line where a book's plates name their makers**
+(answered on 17 December 2026). The kinds for a maker's line that was not read each say whom the
+credit names all the same, the one its page gives (`maker-line-unread`, `maker-not-lettered`), or
+what the page says of the one its author field names (`author-not-credited`, for a line that both
+readings take for the printer's). A scan can end in the plate's lower margin and cut the makers'
+line off: then the credit names no artist, and the record of the book names only the work's
+author, whom no line of this print was read to name as the one who drew it.
+
+```json
+"artist": "artist not named",
+"notes": [{ "kind": "maker-line-cut-off", "edge": "lower", "where": "under the picture at its lower left",
+            "readings": ["only the tips of some tall letters stand, a row of dots",
+                         "not readable: only the tips of the tall letters stand"],
+            "quotes": [{ "field": "creator", "words": "Example, Ann, 1815-1890" },
+                       { "field": "volume", "words": "v.2 (1848)" }] }]
+```
+
+`edge` is the margin of the plate in which the scan ends: `lower`, the one the kind's sentence
+names. `where` says in plain words where the line stands, and `readings` what each of two readers
+made of it, in plain words, small letters throughout, with no letter of the line. The quotes are
+of the record of the plate's own book, each with its field: its words for the book's creator,
+which the note has to quote, and for the volume. The import refuses the note on a file of
+Wikimedia Commons; on a record whose credit names an artist (`artist`); on a record whose ground
+rests on who made the plate (`artist`, `died-by-1955`); on a record that quotes a maker's line as
+read on the plate (`read.artist`, with a word for who made it); with a reading that has a capital
+letter, a letter with a point, a figure, a bracket or a letter that stands alone; with one
+reading; with another margin; without a quote of the field `creator`; with words of another
+page; beside another note on the maker's line; and with a name, a role or a sentence typed into
+it. The credit is given the kind alone, and its sentence says that the scan ends in the plate's
+lower margin and cuts off the small line where the plates of this book name who drew them and
+put them on stone, that no letter of it could be read, and that the credit names no artist. **It
+names nobody, the book's author neither.** No plate came in with the kind itself, and the rule is
+shown on the made-up leaf of a book.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

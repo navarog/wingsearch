@@ -3261,6 +3261,28 @@ beside the note of a leaf that letters no name,
 twice in a record,
 and on a file of Wikimedia Commons.
 It holds its rule of the fetch table to taking the picture of the leaf of text as a row of a book that the note reads, and to refusing the picture of a leaf that no note reads.
+It runs the import on the kind for a maker's line that the scan cuts off,
+on the made-up leaf of a book,
+whose credit is made to name no artist on the ground of a plate in print by 1849:
+which passes with the kind alone in its credit,
+also without the record's word for the volume,
+and is refused with a reading that gives a letter in brackets,
+capitals,
+a letter with a point or a letter alone,
+with one reading,
+on a record whose credit names an artist or the book's author,
+on the ground `artist` and on the ground of the two years,
+on a record that quotes a maker's line read on the plate,
+with another margin,
+without a place or with a place that gives a name,
+without a quote of the book's creator,
+with words of another page,
+with nothing quoted,
+with a sentence that names the book's author as the one who drew the plate,
+with a role for the book's creator,
+beside the note for a maker's line that was not read for certain,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -20121,6 +20143,40 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a sentence typed into it.
   The picture of the leaf of text is a row of a book in the fetch table as the picture of the list of plates is (`leaf`).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_PRINTED_NAME_CUT_OFF` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `maker-line-cut-off`:
+  a maker's line that the scan cuts off;
+  the scan of a leaf of a book ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone,
+  and both readings give the tips of some tall letters and no letter;
+  the credit names no artist,
+  and the plate stands on a ground that asks for none;
+  the note has the margin in which the scan ends (`edge`: `lower`),
+  where the line stands,
+  in plain words (`where`),
+  what each of two readers made of it,
+  with no letter (`readings`),
+  and the record's words for the book's creator and for the volume,
+  each quoted with its field;
+  the credit's sentence says that the scan ends in the plate's lower margin and cuts off the small line where the plates of this book name who drew them and put them on stone,
+  that no letter of it could be read,
+  and that the credit names no artist.
+  It names nobody, the book's author neither.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a record whose credit names an artist,
+  on a record whose ground rests on who made the plate (`artist`, `died-by-1955`),
+  on a record that quotes a maker's line as read on the plate,
+  with a reading that has a capital letter,
+  a letter with a point,
+  a figure,
+  a bracket or a letter that stands alone,
+  with one reading,
+  with another margin,
+  without a quote of the field `creator` of the record of the book,
+  with words of another page,
+  beside another note on the maker's line,
+  and with a name,
+  a role or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_CUT_OFF` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
