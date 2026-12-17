@@ -332,6 +332,9 @@ test('the link with the site\'s name and the door "Cards" keep a visitor\'s sear
     // Down the list, with the keyboard put on the link without bringing it into view, as Shift+Tab from the search field does.
     await page.evaluate(() => scrollTo(0, 400))
     await expect.poll(() => page.evaluate(() => scrollY), `the page is scrolled before ${what} is pressed`).toBeGreaterThan(300)
+    // The head goes thin a frame or two after the scroll, and a link of the form that is leaving
+    // takes no key from then on: the link is looked for once the form stands.
+    if (wide(page) >= NAME_FROM) await expect(band(page), `the head's form down the list, before ${what} is pressed`).toHaveAttribute('data-head', 'thin')
     await link.evaluate((element: HTMLElement) => element.focus({ preventScroll: true }))
     await page.keyboard.press('Enter')
     await expect.poll(() => page.evaluate(() => scrollY), `where the page stands after ${what}`).toBe(0)
