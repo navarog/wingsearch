@@ -27,6 +27,17 @@
         align-items: center;
         min-width: 0;
         height: 54px;
+        // Painted before the search field's bar, which stands between the two parts in the page
+        // and on the screen. A browser draws a text field's caret in a layer of its own, and what
+        // is painted after the caret, where it cannot be drawn under it, in a layer above it. The
+        // doors' letters stand on the row's ground, which such a layer does not have, and a
+        // browser draws the letters of a layer without a ground another way: painted after the
+        // bar, the doors changed their letters, and the letters of the bar's button with them,
+        // each time the caret came and went, on every machine that draws a letter's edge with a
+        // coverage of its own for each of a pixel's colours. `order` says what a grid paints first
+        // and nothing else here: each part's place is its column, and Tab and a screen reader go
+        // by the page's order. Nothing of the two parts lies over the bar, on its way either.
+        order: -1;
     }
 
     :host(.of-name) {

@@ -17,7 +17,9 @@ import { test, expect, expectPath, searchBox, tiles, filtersButton, headAtRest }
 // the keyboard, and where it is after a change; what a press does and what the count is told;
 // what a screen reader's tree holds; a window narrower than 1024px and Birdle's page, where nothing
 // of it is; two other languages; the widths between 1024 and 1240px; the row's button "Filters";
-// a window that changes its width; and a page that is brought far down the list in one step.
+// a window that changes its width; a page that is brought far down the list in one step; the wait
+// that another file's picture of the head takes; and what holds the search field's bar, thin and
+// tall again: nothing of the page's styles, its own box, and a layer over the caret that is its alone.
 //
 // The thin head has the bird and the doors only while the doors are two, which they are while the
 // site has no rules question page (src/app/store/rules-page.ts). With that page they are three:
@@ -1057,6 +1059,179 @@ test('the wait that another file takes before a picture of the head ends when th
   await headAtRest(page)
   expect(await says(), 'the band after the wait, at the page\'s top').toBe('tall')
   expect(await running(), 'animations of the head that run after the wait').toEqual([])
+})
+
+// ---- 21. and 22. What holds the search field's bar ----
+
+// A browser draws the caret of a text field in a layer of its own, and what is painted after the
+// caret, where it cannot be drawn under it, in a layer above the caret's. The head's thin form
+// stands in the search row beside the field's bar. Painted after the bar, its doors were drawn in
+// that upper layer with the bar's button, and a layer that holds letters on no ground of its own
+// draws all its letters another way: on a machine that gives each of a pixel's three colours a
+// coverage of its own, the letters of the bar's button and of the doors changed each time the caret
+// came and went (e2e/head-letters.spec.ts holds the pixels). So the bar is held here by what the
+// page computes and by the browser's own account of its layers, which no machine draws otherwise.
+
+/** What may hold an element at another place or draw it through something, and what each says of an element that nothing holds. */
+const HELD_BY = {
+  transform: 'none', translate: 'none', rotate: 'none', scale: 'none', 'will-change': 'auto', opacity: '1', filter: 'none', 'backdrop-filter': 'none',
+  contain: 'none', isolation: 'auto', 'mix-blend-mode': 'normal', perspective: 'none',
+}
+
+/**
+ * The search field's bar as the page computes it: what holds the bar, anything it holds or anything
+ * above it up to the page's body (and which animations one of them still has: one that has ended
+ * and still holds a value is among them); which of those are positioned; what of the thin head's
+ * own parts is held; the boxes to a hundredth of a pixel; and the row's parts in the order they
+ * are painted, which is by `order` first and by the page's order after it.
+ */
+const theBar = (page: Page) => page.evaluate(plain => {
+  const name = (part: Element) => part.tagName.toLowerCase() + [...part.classList].filter(word => !word.startsWith('ng-')).map(word => `.${word}`).join('')
+  const held = (parts: Element[]) => parts.flatMap(part => {
+    const style = getComputedStyle(part)
+    return [
+      ...Object.entries(plain).filter(([property, value]) => style.getPropertyValue(property) !== value).map(([property]) => `${name(part)} ${property}: ${style.getPropertyValue(property)}`),
+      ...part.getAnimations().map(animation => `${name(part)} still has an animation (${animation.playState})`),
+    ]
+  })
+  const bar = document.querySelector('app-search .perch')
+  const above: Element[] = []
+  for (let part = bar.parentElement; part && part !== document.documentElement; part = part.parentElement) above.push(part)
+  const box = (part: Element) => {
+    const { left, top, width, height } = part.getBoundingClientRect()
+    return [left, top, width, height].map(px => Math.round(px * 100) / 100)
+  }
+  const inRow = [...document.querySelector('app-search .fieldrow-in').children].filter(part => part.getClientRects().length)
+  return {
+    held: held([bar, ...bar.querySelectorAll('*'), ...above]),
+    positioned: [bar, ...above].filter(part => getComputedStyle(part).position !== 'static').map(part => `${name(part).split('.').slice(0, 2).join('.')} ${getComputedStyle(part).position} ${getComputedStyle(part).zIndex}`),
+    thinHead: held([...document.querySelectorAll('app-search .fieldrow app-thin-head, app-search .fieldrow app-thin-head *')]),
+    boxes: { row: box(document.querySelector('app-search .fieldrow')), bar: box(bar), field: box(bar.querySelector('.main-field')), button: bar.querySelector('.dockbtn').getClientRects().length ? box(bar.querySelector('.dockbtn')) : null },
+    painted: inRow.map((part, at) => ({ part: name(part), order: Number(getComputedStyle(part).order), at })).sort((a, b) => a.order - b.order || a.at - b.at).map(({ part }) => part),
+  }
+}, HELD_BY)
+
+/**
+ * The layers the browser draws the search row in, but for the row's own, by the browser's own
+ * account (its debugging interface): for each the element it is named after and how wide it is.
+ * The caret's own layer has no element.
+ */
+async function layersOverTheRow(page: Page) {
+  const session = await page.context().newCDPSession(page)
+  type Layer = { layerId: string, backendNodeId?: number, width: number, height: number, drawsContent: boolean }
+  const told: Layer[][] = []
+  session.on('LayerTree.layerTreeDidChange', event => { if (event.layers) told.push(event.layers as Layer[]) })
+  await session.send('DOM.enable')
+  await session.send('LayerTree.enable')
+  // The browser tells of its layers when it has drawn the page anew.
+  await expect.poll(async () => {
+    await frames(page, 2)
+    return told.length
+  }, 'the browser tells of its layers').toBeGreaterThan(0)
+  const over: { of: string, width: number, height: number }[] = []
+  for (const layer of told.at(-1)) {
+    if (!layer.drawsContent || !layer.backendNodeId) continue
+    const { object } = await session.send('DOM.resolveNode', { backendNodeId: layer.backendNodeId })
+    const { result } = await session.send('Runtime.callFunctionOn', {
+      objectId: object.objectId, returnByValue: true,
+      functionDeclaration: `function () {
+        const part = this.nodeType === 1 ? this : this.parentElement
+        const row = document.querySelector('app-search .fieldrow')
+        return part && part !== row && row.contains(part) ? part.tagName.toLowerCase() + '.' + [...part.classList].join('.') : null
+      }`,
+    })
+    if (result.value) over.push({ of: result.value as string, width: Math.round(layer.width), height: Math.round(layer.height) })
+  }
+  await session.send('LayerTree.disable')
+  await session.detach()
+  return over
+}
+
+/** The bar's boxes with nothing of the thin head in the row: what they are where the row holds the field alone. */
+async function boxesWithoutTheThinHead(page: Page) {
+  const style = await page.addStyleTag({ content: 'app-search .fieldrow app-thin-head { display: none !important }' })
+  const { boxes } = await theBar(page)
+  await style.evaluate((node: Element) => node.remove())
+  await frames(page)
+  return boxes
+}
+
+/** With the caret in the search field and without: the layers over the row's own. */
+async function layersWithTheCaret(page: Page) {
+  const without = await layersOverTheRow(page)
+  await searchBox(page).evaluate((field: HTMLElement) => field.focus({ preventScroll: true }))
+  await expect(searchBox(page)).toBeFocused()
+  await frames(page, 2)
+  const withCaret = await layersOverTheRow(page)
+  await searchBox(page).evaluate((field: HTMLElement) => field.blur())
+  await frames(page, 2)
+  return { without, withCaret, again: await layersOverTheRow(page) }
+}
+
+test('with the head thin and at rest the search field\'s bar is held by nothing and drawn with nothing of the thin head: the thin head is painted before it, and the layer the browser draws over the caret is the bar\'s alone', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the head has a thin form from 1024px of window: the desktop project')
+  await open(page)
+  await filtersButton(page).press('Enter')
+  await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+  await scrollTo(page, 700)
+  await headAtRest(page)
+  await standsThin(page)
+  await expect(row(page).getByRole('button', { name: 'Filters', exact: true }), 'the bar\'s button to the filters').toBeVisible()
+
+  const thin = await theBar(page)
+  // By the page's own styles: no transform, no will-change, no opacity and the like on the bar, on
+  // what it holds or on anything above it, and no animation that has ended and still holds a value.
+  expect.soft(thin.held, 'what holds the bar, what it holds or anything above it').toEqual([])
+  expect.soft(thin.positioned, 'the positioned boxes among the bar and what is above it: the search row, which stays at the window\'s top').toEqual(['div.fieldrow sticky 30'])
+  // The thin head at rest keeps nothing of its way.
+  expect.soft(thin.thinHead, 'what holds a part of the thin head at rest').toEqual([])
+  // By the boxes: the bar stands on whole pixels, and it, the field and the button stand where they stand in a row that holds the field alone.
+  expect.soft(thin.boxes.bar, 'the bar\'s box, down the list at 1280px').toEqual([276, 2, 720, 54])
+  expect.soft(thin.boxes.row, 'the search row\'s box').toEqual([0, 0, 1280, await token(page, '--ws-field-h')])
+  expect.soft(thin.boxes, 'the boxes of the row, the bar, the field and the button, against a row without the thin head').toEqual(await boxesWithoutTheThinHead(page))
+  // What is painted last is the bar: nothing of the thin head is painted after the field and its caret.
+  expect.soft(thin.painted.at(-1), `the last of the row's parts to be painted (${thin.painted.join(', ')})`).toBe('div.perch')
+
+  // By the browser's own account of its layers: none over the row's own without the caret; with it,
+  // nothing wider than the bar, so nothing of the thin head beside the bar is in that layer.
+  const layers = await layersWithTheCaret(page)
+  expect.soft(layers.without, 'layers over the row\'s own, the caret not in the field').toEqual([])
+  expect.soft(layers.again, 'layers over the row\'s own, the caret gone again').toEqual([])
+  expect.soft(Math.max(0, ...layers.withCaret.map(layer => layer.width)), `the widest layer over the row's own with the caret in the field, against the bar's ${thin.boxes.bar[2]}px (${JSON.stringify(layers.withCaret)})`)
+    .toBeLessThanOrEqual(thin.boxes.bar[2])
+})
+
+test('with the head tall again the search field\'s bar is held by nothing, stands where it stood before any scroll, and the layer the browser draws over the caret is the bar\'s alone', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  await open(page)
+  await filtersButton(page).press('Enter')
+  await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+  await headAtRest(page)
+  const before = await theBar(page)
+  await scrollTo(page, 700)
+  await headAtRest(page)
+  await standsThin(page)
+  await scrollTo(page, 0)
+  await headAtRest(page)
+  await standsTall(page)
+
+  const tall = await theBar(page)
+  expect.soft(tall.held, 'what holds the bar, what it holds or anything above it').toEqual([])
+  expect.soft(tall.positioned, 'the positioned boxes among the bar and what is above it').toEqual(['div.fieldrow sticky 30'])
+  // The boxes are those of before any scroll, and those of a row that holds the field alone.
+  expect.soft(tall.boxes, 'the boxes of the row, the bar, the field and the button, against before any scroll').toEqual(before.boxes)
+  expect.soft([tall.boxes.bar[0], ...tall.boxes.bar.slice(2)], 'the bar\'s left edge, width and height, at 1280px').toEqual([276, 720, 54])
+  expect.soft(tall.boxes, 'the same boxes against a row without the thin head').toEqual(await boxesWithoutTheThinHead(page))
+  // The thin head's parts keep their places for the next change, where the band has them, and none is drawn.
+  expect.soft(await row(page).locator('app-thin-head :is(.home, .twin)').evaluateAll(parts => parts.map(part => getComputedStyle(part).visibility)), 'whether the thin head\'s two parts are drawn')
+    .toEqual(RULES_PAGE ? ['hidden'] : ['hidden', 'hidden'])
+  expect.soft(tall.painted.at(-1), `the last of the row's parts to be painted (${tall.painted.join(', ')})`).toBe('div.perch')
+
+  const layers = await layersWithTheCaret(page)
+  expect.soft(layers.without, 'layers over the row\'s own, the caret not in the field').toEqual([])
+  expect.soft(layers.again, 'layers over the row\'s own, the caret gone again').toEqual([])
+  expect.soft(Math.max(0, ...layers.withCaret.map(layer => layer.width)), `the widest layer over the row's own with the caret in the field, against the bar's ${tall.boxes.bar[2]}px (${JSON.stringify(layers.withCaret)})`)
+    .toBeLessThanOrEqual(tall.boxes.bar[2])
 })
 
 // ---- With the rules question page ----
