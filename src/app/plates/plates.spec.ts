@@ -54,7 +54,7 @@ import {
   NOTE_NAME_TIE_BOOK_UNDER, NOTE_SEX_NOT_TOLD_BOOK, NOTE_OTHER_KIND_LEFT_OUT, NOTE_NAME_TIE_CATEGORY_TITLE,
   NOTE_PART_OF_WORK_NOT_NAMED, NOTE_PART_OF_WORK_NOT_NAMED_GROUND,
   NOTE_AGES_NOT_TOLD, NOTE_VOLUME_MARGINS_CROPPED, NOTE_NAME_TIE_BOOK_LIST_SPELLED,
-  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_FILE_DATA_SOFTWARE_FILE,
+  NOTE_MAKER_NOT_A_PERSON, NOTE_DATE_OF_THE_ALBUM, NOTE_NAME_TIE_CATALOGUE_PLATE, NOTE_PRINTED_NAME_CUT_OFF, NOTE_FILE_DATA_SOFTWARE_FILE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2247,6 +2247,41 @@ describe('historical plates', () => {
           expect(groundFacts(noted(entered), words => words === NOTE_NAME_TIE_CATALOGUE_PLATE ? lost : words)).toEqual([told])
         })
       })
+      // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
+      describe('a printed name that the scan cuts off', () => {
+        const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
+          says: 'The Plate represents two birds rather less than two-thirds of the natural size.', plate: '46' }
+        const told = 'The scan cuts off the name printed under this plate, and what is left of its letters settles no word. '
+          + 'The leaf of text beside the plate in its own book is headed Threskiornis strictipennis, White Ibis and says of its plate: '
+          + '“The Plate represents two birds rather less than two-thirds of the natural size.” '
+          + 'The book\'s list of plates has that name as plate 46. '
+          + 'The book is quoted as a machine read its scan, and the plate\'s own title was not read.'
+
+        it('says that the scan cuts the name off, how the leaf of text is headed, what it says of its plate and the list\'s number', () => {
+          expect(groundFacts(noted(cutOff), english)).toEqual([told])
+          expect(NOTE_PRINTED_NAME_CUT_OFF.match(/\{\w+\}/g)).toEqual(['{heading}', '{says}', '{plate}'])
+          // It gives no letter of the cut title, and says that the title was not read.
+          expect(NOTE_PRINTED_NAME_CUT_OFF).not.toMatch(/the plate letters|is lettered/i)
+          expect(NOTE_PRINTED_NAME_CUT_OFF).toMatch(/settles no word.*the plate's own title was not read\.$/)
+        })
+
+        it('puts its three things where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Tafel {plate}: der Scan schneidet den Namen ab. Das Textblatt heißt {heading} und sagt: „{says}“'
+          expect(groundFacts(noted(cutOff), words => words === NOTE_PRINTED_NAME_CUT_OFF ? german : words))
+            .toEqual(['Tafel 46: der Scan schneidet den Namen ab. Das Textblatt heißt Threskiornis strictipennis, White Ibis und sagt: '
+              + '„The Plate represents two birds rather less than two-thirds of the natural size.“'])
+          const lost = 'Der Scan schneidet den Namen ab. Das Textblatt heißt {heading} und sagt: „{says}“'
+          expect(groundFacts(noted(cutOff), words => words === NOTE_PRINTED_NAME_CUT_OFF ? lost : words)).toEqual([told])
+        })
+
+        it('stands before the note that says how a printed catalogue ties the name, in the credit\'s order', () => {
+          const entered: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'Threskiornis strictipennis', first: 'Ibis molucca' }
+          const both = groundFacts(noted(cutOff, entered), english)
+          expect(both.length).toBe(2)
+          expect(both[0]).toBe(told)
+          expect(both[1]).toContain('A printed catalogue enters this plate under Threskiornis strictipennis')
+        })
+      })
       // The second wording of the kind for a file's data (answered on 16 December 2026): the file's own data, read
       // from the file itself where its page shows no table of them.
       describe('a file whose own data name a program, where its page shows no table of them', () => {
@@ -2491,7 +2526,7 @@ describe('historical plates', () => {
           'year-plate-or-volume', 'one-figure-of-several',
           'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
-          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate']
+          'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

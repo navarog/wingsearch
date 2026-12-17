@@ -232,6 +232,7 @@ export type PlateNote =
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
   | { kind: 'name-tie-catalogue-plate', name: string, first?: string }
+  | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -993,6 +994,18 @@ export const NOTE_DATE_OF_THE_ALBUM = phrase('The date in the credit is the span
 export const NOTE_NAME_TIE_CATALOGUE_PLATE = phrase('A printed catalogue enters this plate under {name}, the name its own book gives it, in the list of names under the heading of one species. The same list has {first}, which Wikispecies gives as the name this card\'s species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked.')
 
 /**
+ * A printed name that the scan cuts off (answered on 17 December 2026), for a leaf of a book: the
+ * scan ends above the foot of the plate's title, and what is left of its letters settles no word.
+ * `{heading}` is how the leaf of text beside the plate is headed (its scientific name and, where it
+ * has one, its English name), `{says}` the words by which that leaf speaks of its plate, in the
+ * book's own words, and `{plate}` the number the book's list of plates gives that name. The
+ * sentence gives no letter of the cut title, and says that the title was not read. How the name
+ * reaches the card's bird is said by another note.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_PRINTED_NAME_CUT_OFF = phrase('The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed {heading} and says of its plate: “{says}” The book\'s list of plates has that name as plate {plate}. The book is quoted as a machine read its scan, and the plate\'s own title was not read.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1154,6 +1167,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'date-of-the-album': return { text: NOTE_DATE_OF_THE_ALBUM }
     // eslint-disable-next-line max-len
     case 'name-tie-catalogue-plate': return { text: NOTE_NAME_TIE_CATALOGUE_PLATE, place: '{name}', fill: note.name, second: { place: '{first}', fill: note.first } }
+    // eslint-disable-next-line max-len
+    case 'printed-name-cut-off': return { text: NOTE_PRINTED_NAME_CUT_OFF, place: '{heading}', fill: note.heading, second: { place: '{says}', fill: note.says }, third: { place: '{plate}', fill: note.plate } }
     default: return null
   }
 }

@@ -1370,10 +1370,15 @@ def read_problems(record):
         found.append('"scan.cite": the citation the institution in "scan.by" asks for')
     if not found:
         found += shown_problems(record)
-    if from_a_book(record) and not unlettered(record) and not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
-                                                                   for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
+    # A leaf whose printed name the scan cuts off says so in a note of its own (answered on 17 December 2026), and stands
+    # without a name quoted as read on the plate: name_cut_off() is the one more case of this sentence.
+    if from_a_book(record) and not unlettered(record) and not name_cut_off(record) and not any(
+            isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
+            for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
         found.append(f'"read.name": the name the plate prints for its bird, marked "on": "plate"; a leaf that letters no name says so '
-                     f'in a note ("{NAME_TIE_UNLETTERED}"), with the name its own book gives the bird')
+                     f'in a note ("{NAME_TIE_UNLETTERED}"), with the name its own book gives the bird; a leaf whose printed name '
+                     f'the scan cuts off says so in a note ("{PRINTED_NAME_CUT_OFF}"), with the name the leaf of text beside the '
+                     f'plate gives it')
     if record.get('ground') == DIED_BY_1955 and not found:
         # Both years of this ground are read on a fetched page, and the record says on which: a field of
         # the plate's own page, another fetched page ("in": its address), or the plate itself ("on").
@@ -2410,7 +2415,17 @@ DATE_OF_THE_ALBUM = 'date-of-the-album'
 # plate stays a judgement of the words quoted, written down in the note. The kind is not one of those whose name
 # the rule for one numbered figure of a sheet of several reads (NAMES_TIED_TO_THE_BIRD): no card needs it there.
 NAME_TIE_CATALOGUE_PLATE = 'name-tie-catalogue-plate'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE)
+# A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
+# foot of the plate's title: two readings give what is left of its letters alike, most of them in doubt, and settle
+# no word. The leaf of text that follows the plate in the same volume is headed with a scientific name, and the
+# volume's list of plates has that name with the plate's number: the note holds the title's rest, the heading as a
+# machine read the scan and as two readers read it on the picture of that leaf, what the leaf says of its plate,
+# and the list's line. A leaf whose record carries the note stands without a name quoted as read on the plate
+# (name_cut_off(), which read_problems() asks). How the name reaches the card's bird is another note's.
+# The picture of a leaf of the Internet Archive's book reader, by the item it is a leaf of:
+LEAF_PICTURE = re.compile(r'https://[\w.-]+\.archive\.org/BookReader/BookReaderImages\.php\?id=([\w.-]+)&\S+')
+PRINTED_NAME_CUT_OFF = 'printed-name-cut-off'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -2603,6 +2618,12 @@ def unlettered(record):
     """Whether the record says, in a note, that its leaf letters no name for its bird (NAME_TIE_UNLETTERED)."""
     notes = record.get('notes')
     return isinstance(notes, list) and any(isinstance(note, dict) and note.get('kind') == NAME_TIE_UNLETTERED for note in notes)
+
+
+def name_cut_off(record):
+    """Whether the record says, in a note, that the scan cuts off the name printed under its plate (PRINTED_NAME_CUT_OFF)."""
+    notes = record.get('notes')
+    return isinstance(notes, list) and any(isinstance(note, dict) and note.get('kind') == PRINTED_NAME_CUT_OFF for note in notes)
 
 
 def lettered(words):
@@ -6718,6 +6739,125 @@ def catalogue_plate_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "name", "by", "first", "plate", "list", "heading", "next" and "quotes", and nothing '
                      f'else: no sentence on the tie is typed into the note')
     return found
+def read_on_a_leaf(kind, note, field, what, item):
+    """A line that two readers read on the picture of a leaf of the plate's own book: the note's field has the address of
+    that picture in the Internet Archive's book reader ("in") and the line as each of the two read it ("readings"),
+    alike. Gives what is wrong with it, and the line where both readers read it alike."""
+    held = note.get(field)
+    readings = held.get('readings') if isinstance(held, dict) else None
+    readings = [text(reading) for reading in readings] if isinstance(readings, list) else []
+    if not (isinstance(held, dict) and set(held) == {'in', 'readings'} and len(readings) == 2 and all(readings)):
+        return [f'"notes" ({kind}): "{field}", {what}: the address of the picture of that leaf ("in") and the line as each of two '
+                f'readers read it there ("readings"), and nothing else'], None
+    found = []
+    picture = LEAF_PICTURE.fullmatch(text(held.get('in')))
+    if not picture or not item or picture.group(1) != item.group(1):
+        found.append(f'"notes" ({kind}): "{field}" is read on the picture of a leaf of the plate\'s own book in the {ARCHIVE}\'s book '
+                     f'reader ("in"): a leaf of another volume than the record\'s says nothing of this plate')
+    if plain(readings[0]) != plain(readings[1]):
+        return found + [f'"notes" ({kind}): the two readings under "{field}" differ ({readings[0]!r} and {readings[1]!r}): the line '
+                        f'is the one both readers read'], None
+    return found, readings[0]
+
+
+def name_cut_off_problems(record, note, kinds):
+    """A note on a printed name that the scan cuts off (PRINTED_NAME_CUT_OFF, answered on 17 December 2026), for a leaf
+    of a book. The scan ends above the foot of the plate's title, and what is left of its letters settles no word.
+
+    "readings" is what is left of the title as each of two readers read it, alike, every letter that its rest does
+    not settle in square brackets: every word of it has such a letter. "name" is the scientific name with which the
+    leaf of text beside the plate is headed, and "called" the English name of that heading, where it has one; "leaf"
+    has the heading as each of two readers read it on the picture of that leaf. "plate" is the plate's number, and
+    "list" the line of the volume's list of plates as each of two readers read it on the picture of its leaf. The
+    words quoted ("quotes", each with "in" and no field) are of the text of the scan of the plate's own book and of
+    no other page: the heading as a machine read it, the words of that leaf that speak of its plate ("says", which is
+    one quote, whole), and the list's line. How the name reaches the card's bird is another note's.
+
+    What the refusals read: a name read on the plate is looked for under "read.name" ("on": "plate"), under
+    "printedName" and under "nameOfAnother", the three places where the pack's records keep one; the volume is the
+    record's own ("source.page"), against which the two pictures and the text are held.
+    The credit's sentence says that the scan cuts off the name printed under the plate, that what is left of its
+    letters settles no word, how the leaf of text beside the plate is headed and what it says of its plate, which
+    number the book's list of plates gives that name, that the book is quoted as a machine read its scan, and that
+    the plate's own title was not read. The import's sentence on a leaf's printed name gains one case by this kind: a
+    leaf whose record carries the note stands without a name quoted as read on the plate.
+    """
+    kind, found = PRINTED_NAME_CUT_OFF, []
+    name, called, says, plate = text(note.get('name')), text(note.get('called')), text(note.get('says')), text(note.get('plate'))
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    scanned = lambda address: SCAN_TEXT.fullmatch(address).group(1) if SCAN_TEXT.fullmatch(address) else None
+    if not from_a_book(record) or not item:
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose own text and list of plates give the '
+                     f'plate a name; a file of {COMMONS} is tied by its own page')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what is left of the title under the picture as each of two readers read it, every '
+                     f'letter that its rest does not settle in square brackets: two readings')
+    elif readings[0] != readings[1]:
+        found.append(f'"notes" ({kind}): the two readings of the title\'s rest differ ({readings[0]!r} and {readings[1]!r}): the note '
+                     f'holds what both readers give of it, alike')
+    elif any('[' not in word for word in readings[0].split()):
+        word = next(word for word in readings[0].split() if '[' not in word)
+        found.append(f'"notes" ({kind}): {word!r} of the title has no letter in square brackets: a word that was read is quoted as read '
+                     f'on the plate ("read.name", "on": "plate"), and the note is for a title of which the scan leaves no word settled')
+    if any(isinstance(entry, dict) and entry.get('on') == 'plate' for entry in (record.get('read') or {}).get('name') or []):
+        found.append(f'"notes" ({kind}): the record quotes a name as read on the plate ("read.name", "on": "plate"): a name that was '
+                     f'read ties the plate, and the note is for a title that the scan cuts off')
+    if 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the record gives a name that the plate prints ("{"printedName" if "printedName" in record else "nameOfAnother"}"): '
+                     f'a name that was read ties the plate, and the note is for a title that the scan cuts off')
+    if not SCIENTIFIC_NAME.fullmatch(name) or len(name.split()) != 2:
+        found.append(f'"notes" ({kind}): "name", the scientific name with which the leaf of text beside the plate is headed: two words')
+    if 'called' in note and (not called or re.search(r'[\d\[\]]', called)):
+        found.append(f'"notes" ({kind}): "called", the English name of that heading, where it has one: plain words')
+    wrong, heading = read_on_a_leaf(kind, note, 'leaf', 'the heading of the leaf of text beside the plate', item)
+    found += wrong
+    if heading and SCIENTIFIC_NAME.fullmatch(name) and not holds_by_letters(heading, name):
+        found.append(f'"notes" ({kind}): the heading of the leaf of text, as both readers read it ({heading!r}), does not hold {name!r}: '
+                     f'the name is the one the leaf of text is headed with')
+    elif heading and called and not holds_by_letters(heading, called):
+        found.append(f'"notes" ({kind}): the heading of the leaf of text, as both readers read it ({heading!r}), does not hold '
+                     f'{called!r}, the English name the note gives it')
+    if not re.fullmatch(r'\d+|[IVXLC]+', plate):
+        found.append(f'"notes" ({kind}): "plate", the plate\'s number as the volume\'s list of plates letters it: Arabic figures, or a '
+                     f'Roman number in capitals')
+    wrong, line = read_on_a_leaf(kind, note, 'list', 'the line of the volume\'s list of plates', item)
+    found += wrong
+    if line and SCIENTIFIC_NAME.fullmatch(name) and not holds_by_letters(line, name):
+        found.append(f'"notes" ({kind}): the line of the list of plates ({line!r}) does not hold {name!r}, the heading\'s name: the '
+                     f'number of another name\'s plate is not this plate\'s')
+    elif line and re.fullmatch(r'\d+|[IVXLC]+', plate) and not re.search(rf'(?<![^\W_]){re.escape(plate)}\W*$', line, re.IGNORECASE):
+        found.append(f'"notes" ({kind}): the line of the list of plates ({line!r}) does not end with {plate}, the number the note gives '
+                     f'the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    own = [quote for quote in quotes if 'field' not in quote and item and scanned(text(quote.get('in'))) == item.group(1)]
+    if unquoted or not SCIENTIFIC_NAME.fullmatch(name):
+        pass
+    elif len(own) != len(quotes):
+        stray = next(quote for quote in quotes if quote not in own)
+        found.append(f'"notes" ({kind}): the words quoted are of the text of the scan of the plate\'s own book, each with its address '
+                     f'("in") and no field, and of no other page: {text(stray.get("in")) or repr(stray)} is not that text. A leaf of '
+                     f'text or a list of another volume than the record\'s gives this plate no name')
+    elif not any(holds_by_letters(quote['words'], name) and not (called and not holds_by_letters(quote['words'], called)) for quote in own):
+        found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book are the heading of the leaf of text, '
+                     f'with {name!r}{" and " + repr(called) if called else ""}: the heading is quoted as a machine read the scan')
+    elif not says or not any(plain(quote['words']) == plain(says) for quote in own):
+        found.append(f'"notes" ({kind}): "says", the words of the leaf of text that speak of its plate, which the credit gives: they '
+                     f'are, whole, the words of one quote of the book\'s text')
+    elif not re.search(r'(?<![^\W\d_])plates?(?![^\W\d_])', says.lower()):
+        found.append(f'"notes" ({kind}): "says" ({says!r}) does not speak of a plate: the words are those by which the leaf of text '
+                     f'speaks of its plate')
+    elif holds_by_letters(says, name):
+        found.append(f'"notes" ({kind}): "says" holds {name!r}: the words that speak of the plate are another quote than the heading')
+    if NAME_TIE_UNLETTERED in kinds:
+        found.append(f'"notes" ({kind}): a leaf that letters no name ("{NAME_TIE_UNLETTERED}") is not a leaf whose printed name the scan '
+                     f'cuts off: the record says one of the two')
+    if set(note) - {'kind', 'readings', 'name', 'called', 'leaf', 'plate', 'list', 'says', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "name", "called", "leaf", "plate", "list", "says" and "quotes", and nothing '
+                     f'else: no sentence is typed into the note, and none that gives the cut title as if it were read')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -7069,6 +7209,9 @@ def notes_problems(record):
         elif kind == NAME_TIE_CATALOGUE_PLATE:
             # The name, what gives the plate that name, the plate's number with two readings of the list of plates, the catalogue's one heading and its words, and the words of Wikispecies.
             found += catalogue_plate_problems(record, note, kinds)
+        elif kind == PRINTED_NAME_CUT_OFF:
+            # What is left of the title, the heading of the leaf of text and the line of the list of plates, each as two readers read it, and the words of the book's text.
+            found += name_cut_off_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -7237,6 +7380,9 @@ def notes_credit(record):
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
               # the name of the catalogue's list that Wikispecies gives as the one the card's species was first described under
               **({'first': note['first'].strip()} if note['kind'] == NAME_TIE_CATALOGUE_PLATE and text(note.get('first')) else {}),
+              # how the leaf of text beside the plate is headed, what it says of its plate, and the number the list of plates gives the name
+              **({'heading': ', '.join(part for part in (note['name'].strip(), text(note.get('called'))) if part), 'says': note['says'].strip(), 'plate': note['plate'].strip()}
+                 if note['kind'] == PRINTED_NAME_CUT_OFF else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page

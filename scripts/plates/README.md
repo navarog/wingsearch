@@ -3043,6 +3043,13 @@ name, and the list of names under that heading has a name that the page Wikispec
 card's scientific name gives as the name the species was first described under. The credit says
 under which name the catalogue enters the plate, how its list reaches the card's bird, and what
 the tie rests on (`name-tie-catalogue-plate`). "How a name is tied", below, has it.
+*A printed name that the scan cuts off* (answered on 17 December 2026). A leaf of a book whose
+scan ends above the foot of the plate's title: two readings give what is left of its letters
+alike, most of them in doubt, and settle no word. The leaf of text that follows the plate in the
+same volume is headed with a scientific name, and the volume's list of plates has that name with
+the plate's number. The credit says that the scan cuts the name off, which name the leaf of text
+and the list of plates give the plate, and that the plate's own title was not read
+(`printed-name-cut-off`); how that name reaches the card's bird is said by another note.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3181,6 +3188,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-not-a-person` | the artist's line of its credit is the name that the author field of its own page gives, in brackets, for whoever drew the unsigned sheets of an album, and not the name of a known person | the page's author field, as the record quotes it for its artist, the page's words that the sheets are unsigned and, where the page has them, its words that they are the work of several; no name, no reading and nothing else | "The artist's name in this credit is the name its page gives for whoever drew the unsigned sheets of an album; it is not the name of a known person, and who drew this sheet is not known." |
 | `date-of-the-album` | the date of its credit is a span of two years that the date field of its own page gives, which is the span the title of the album ends with, and no reading of the sheet found a year on it | the words of the page's date field and the title of the album, each as the record quotes it; no year of the sheet and nothing else | "The date in the credit is the span of years its page gives for the album the sheet is from; the year in which this sheet was drawn was read nowhere." |
 | `name-tie-catalogue-plate` | a leaf of a book on which no name was read, whose own book gives it a name; under the heading of one species a printed catalogue cites the plate's work, volume and plate under that name, and the list of names under the same heading has a name that Wikispecies gives as the one the card's species was first described under | the name the plate is entered under and what gives the plate that name (`by`: `book`), the first name, the plate's number with the line of the volume's list of plates as each of two readers read it on the picture of its leaf, the catalogue's heading and the heading that follows, and the words of the catalogue (the heading, the line that cites the plate's work, the line with the first name), of the plate's own book and of the page Wikispecies has for the card's scientific name | "A printed catalogue enters this plate under …, the name its own book gives it, in the list of names under the heading of one species. The same list has …, which Wikispecies gives as the name this card's species was first described under. The catalogue is quoted as a machine read its scan, the last step rests on Wikispecies, which volunteers write, and no present-day authority was asked." |
+| `printed-name-cut-off` | a leaf of a book whose scan ends above the foot of the plate's title, so that what is left of its letters settles no word; the leaf of text beside the plate is headed with a scientific name, and the volume's list of plates has that name with the plate's number | what is left of the title as each of two readers read it, every letter in doubt in square brackets; the scientific name of the leaf of text's heading and, where it has one, its English name; the heading and the line of the list of plates, each as two readers read it on the picture of its leaf; the plate's number; and the words of the text of the book's scan (the heading, what the leaf says of its plate, the list's line) | "The scan cuts off the name printed under this plate, and what is left of its letters settles no word. The leaf of text beside the plate in its own book is headed … and says of its plate: “…” The book's list of plates has that name as plate …. The book is quoted as a machine read its scan, and the plate's own title was not read." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5589,6 +5597,60 @@ plate is this plate stays a judgement of the words quoted**, written down in the
 sentence does not say it. The kind is not one of those whose `name` the rule for one numbered
 figure of a sheet of several reads. No plate came in with the kind itself, and the rule is shown
 on the made-up leaf of a book.
+**`printed-name-cut-off`: the scan cuts off the name printed under the plate** (answered on 17
+December 2026). The import asks of every leaf of a book that its record quotes the name the plate
+prints, marked as read on the plate, or says in a note that the leaf letters none
+(`name-tie-unlettered`). A scan can end above the foot of the title: then a name is lettered, and
+nobody read it. Such a leaf says so in this note, and **the import's sentence on a leaf's printed
+name gains this one case and no other**: a leaf whose record carries the note stands without a name
+quoted as read on the plate.
+
+```json
+"notes": [{ "kind": "printed-name-cut-off",
+            "readings": ["A[R][D]E[A] M[I]N[O][R]", "A[R][D]E[A] M[I]N[O][R]"],
+            "name": "Ardea minor", "called": "Little Bittern",
+            "leaf": { "in": "https://ia800000.us.archive.org/BookReader/BookReaderImages.php?id=…&page=n124_w960.jpg",
+                      "readings": ["ARDEA MINOR. / Little Bittern.", "ARDEA MINOR. / Little Bittern."] },
+            "plate": "12",
+            "list": { "in": "https://ia800000.us.archive.org/BookReader/BookReaderImages.php?id=…&page=n9_w960.jpg",
+                      "readings": ["Ardea minor . . . Little Bittern . . . . 12", "Ardea minor . . . Little Bittern . . . . 12"] },
+            "says": "The Plate represents a male of the natural size.",
+            "quotes": [{ "in": "https://…/the-plates-own-book_djvu.txt", "words": "ARDEA MINOR. Little Bittern." },
+                       { "in": "https://…/the-plates-own-book_djvu.txt", "words": "The Plate represents a male of the natural size." },
+                       { "in": "https://…/the-plates-own-book_djvu.txt", "words": "Ardea stellaris Ardea minor Ardea exilis" }] }]
+```
+
+`readings` is what is left of the title as each of two readers read it, alike, with every letter
+that its rest does not settle in square brackets: every word of it has such a letter, or the word
+was read and is quoted as read on the plate. `name` is the scientific name with which the leaf of
+text beside the plate is headed and `called` its English name, where the heading has one; `leaf`
+has the heading, and `list` the line of the volume's list of plates, each as two readers read it
+on the picture of its leaf, alike. Both pictures are leaves of the plate's own book and rows of a
+book in the fetch table. `plate` is the number the list's line ends with. The quotes are of the
+text of the scan of the plate's own book and of no other page: the heading as a machine read it,
+the words by which the leaf of text speaks of its plate (`says`, which is one quote, whole, and
+has the word "plate"), and the list's line.
+
+The import refuses the note on a file of Wikimedia Commons; on a record that quotes a name as
+read on the plate (`read.name` with `"on": "plate"`) or gives one (`printedName`,
+`nameOfAnother`): a name that was read ties the plate; with a word of the title that has no
+letter in square brackets, which is a title given as if it were read; with two readings of the
+title, of the heading or of the list's line that differ; with a heading that does not hold the
+name, or the English name the note gives it; with a line of the list that does not hold the
+heading's name or does not end with the plate's number; with a leaf of text or a list of another
+volume than the record's, picture or text; without a quote of the heading; with words on the
+plate that no quote holds or that do not speak of a plate; beside the note of a leaf that letters
+no name; and with a sentence or anything else typed into it.
+
+The credit is given how the leaf of text is headed (the scientific name and, after a comma, the
+English one), the leaf's words on its plate and the number, and its sentence says that the scan
+cuts off the name printed under the plate, that what is left of its letters settles no word, how
+the leaf of text beside the plate is headed and what it says of its plate, which number the
+book's list of plates gives that name, that the book is quoted as a machine read its scan, and
+that the plate's own title was not read. **It gives no letter of the cut title.** How the name
+reaches the card's bird is another note's (`name-tie-catalogue-plate`, whose `by` is `book` for
+such a leaf), and the two stand in one record. No plate came in with the kind itself, and the
+rule is shown on the made-up leaf of a book.
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the
 plate); quoted words that the fetched page does not hold (`check-fetched.py`); a tie to another

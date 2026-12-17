@@ -3225,6 +3225,42 @@ and is refused with the citing line under the next heading,
 with a heading that the text does not have,
 with a catalogue's text that is no row of the fetch table,
 and with a picture of the list of plates that is no row.
+It runs the import on the kind for a printed name that the scan cuts off,
+on the made-up leaf of a book,
+whose record is made to quote no name as read on the plate:
+which passes with the heading of the leaf of text,
+its words on its plate and the plate's number in its credit,
+also with a heading that has no English name and with the book's text under a machine of the Internet Archive,
+and beside the note that says how a printed catalogue ties the name,
+and is refused without the note and with a note of another kind,
+in the words of the import's sentence on a leaf's printed name,
+on a record that quotes a name as read on the plate,
+that gives the name the plate prints or a name of another bird that the plate prints,
+with a word of the title without a letter in doubt,
+with the title given as if it were read,
+with two readings of the title that differ,
+with one reading,
+with a heading that the two readings do not give alike,
+with a heading that has another name or lacks the English name the note gives it,
+with one reading of the heading,
+with a leaf of text of another volume,
+with a line of the list that does not hold the heading's name or has another number,
+with a list of another volume,
+with two readings of the list that differ,
+without a plate number,
+with a text of another volume,
+with a quote of a field of the record of the book,
+without a quote of the heading,
+with words on the plate that no quote holds,
+that do not speak of a plate or that are missing,
+with nothing quoted,
+with a name of one word,
+with a sentence that gives the cut title as if it were read,
+with the cut title in a field of its own,
+beside the note of a leaf that letters no name,
+twice in a record,
+and on a file of Wikimedia Commons.
+It holds its rule of the fetch table to taking the picture of the leaf of text as a row of a book that the note reads, and to refusing the picture of a leaf that no note reads.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -20041,6 +20077,50 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` takes such a row only where a note of a plate from the same book reads a line on it (`list`),
   and nothing quotes it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `printed-name-cut-off`:
+  a printed name that the scan cuts off;
+  the scan of a leaf of a book ends above the foot of the plate's title,
+  two readings give what is left of its letters alike,
+  most of them in doubt,
+  and settle no word;
+  the leaf of text that follows the plate in the same volume is headed with a scientific name,
+  and the volume's list of plates has that name with the plate's number;
+  the note has what is left of the title as each of two readers read it,
+  every letter that its rest does not settle in square brackets (`readings`),
+  the scientific name of the heading (`name`) and,
+  where the heading has one,
+  its English name (`called`),
+  the heading and the line of the list of plates,
+  each as two readers read it on the picture of its leaf (`leaf`, `list`),
+  the plate's number (`plate`),
+  the words by which the leaf of text speaks of its plate (`says`),
+  and the words of the text of the scan of the plate's own book,
+  each quoted with its address;
+  the credit's sentence says that the scan cuts off the name printed under the plate,
+  that what is left of its letters settles no word,
+  how the leaf of text beside the plate is headed and what it says of its plate,
+  which number the book's list of plates gives that name,
+  that the book is quoted as a machine read its scan,
+  and that the plate's own title was not read.
+  It gives no letter of the cut title, and how the name reaches the card's bird is said by another note.
+  **The import's sentence on a leaf's printed name gains this one case and no other**:
+  a leaf whose record carries the note stands without a name quoted as read on the plate,
+  and the test of the records says the same.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a record that quotes a name as read on the plate or gives one (`printedName`, `nameOfAnother`),
+  with a word of the title that has no letter in square brackets,
+  with two readings of the title,
+  of the heading or of the list's line that differ,
+  with a heading that does not hold the name or the English name the note gives it,
+  with a line of the list that does not hold the heading's name or does not end with the plate's number,
+  with a leaf of text or a list of another volume than the record's,
+  without a quote of the heading,
+  with words on the plate that no quote holds or that do not speak of a plate,
+  beside the note of a leaf that letters no name,
+  and with a sentence typed into it.
+  The picture of the leaf of text is a row of a book in the fetch table as the picture of the list of plates is (`leaf`).
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_PRINTED_NAME_CUT_OFF` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
