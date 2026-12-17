@@ -4333,12 +4333,57 @@ to past the end of the last:
 at none of them is the foot of the name or of what carries the bird under the search row's foot,
 and at the first each has its foot on the window's top edge.
 At the end both stand at their places.
+The file's last story but one holds the wait that a test of another file takes before a picture of the head (`headAtRest()` of [fixtures.ts](fixtures.ts)).
+Brought 700px down in one step, the band still says tall in that moment, with nothing on its way: the wait is not over for that, and ends with the band thin and no animation of the head left.
+With the page's clock for animations held and the page brought back to its top,
+the head stays on its way and the wait does not end within the second and a half it is given;
+with the clock running again it ends with the band tall.
+On the phone the wait is over at once, down the list as at the top.
+The story is red with a wait that goes by the page's animations alone, with one that takes the head on its way for its form, and with one that does not wait.
 **A test of another file that presses a link of the band from down the list has the page at its top for it,
 or finds the link by its role and name**:
 from 1024px of window the band's own name is not shown down the list,
 and from 1240px its doors are not,
 so a locator that names the band (`cardsDoor` and `birdleDoor` of [daily.ts](daily.ts)) waits in vain there,
 and `app-daily-link` alone is two elements of the list's page.
+**A test of another file that brings the list to another depth in a window from 1024px and then holds pixels of the search row or of the band waits for the head at rest first** (`headAtRest()` of [fixtures.ts](fixtures.ts)):
+the band says the form that the place of its two lines asks for,
+no animation of the band or of the search row is on its way,
+and the page has drawn that.
+While the name,
+the bird and the doors are on their way a browser draws parts of the search row in layers of their own,
+and a picture of the row then differs from one of the row at rest by pixels that are no statement of a test.
+Measured on 17 Dec 2026 at 1280x800,
+on pictures of the field's pill with no caret in the field,
+each against a picture of the pill at rest:
+2 pixels at the edge of the row's button to the filters,
+by 5 of 255,
+while the name slides,
+which is the first third of a second;
+70 pixels of the pill's two curves from there until the bird has landed;
+and none once it has landed.
+A picture that the runner takes with `animations: 'disabled'` ends the head's animations first.
+[search-field-outline.spec.ts](search-field-outline.spec.ts) asks that no pixel differs at all deeper inside the bar between its two pictures,
+and took the first of them down the list while the head was on its way.
+It was red once in the workflow, at that statement alone, with 313 such pixels.
+On the machine of the measure it could not be made red as it was:
+green in 40 runs of 40 with traces,
+in 40 without,
+in 40 each on pages 100 and 300 ms late,
+and in 40 and in 20 with the workflow's own settings on four cores and on two;
+and its steps,
+walked by a script with the processor slowed 4,
+10 and 25 times,
+gave two pictures that differ nowhere deeper inside the bar in 100 runs of 100.
+There the runner's ending of the animations left the first picture as the bar at rest.
+With that ending left out of the test's pictures,
+its first picture taken with the head on its way and its second with the head at rest,
+the test is red on that machine in 40 runs of 40,
+at that statement and at no other,
+with 2 such pixels.
+With the wait it is green in 40 runs of 40 with that ending left out as well, and as the test is, in 40 with traces, 40 without and 40 each on pages 100 and 300 ms late.
+So the wait is there because a picture of the bar is to be a picture of the bar at rest, whatever a machine makes of the head on its way.
+A test that counts only pixels that differ by 3 to 1 and asks for at least so many, as the keyboard's walk asks of a ring ([filters-keyboard.spec.ts](filters-keyboard.spec.ts)), needs no such wait.
 The tests of the bird and the doors in the row run only while the site has no rules question page (`RULES_PAGE`).
 With that page the doors are three and the thin head holds the name alone, which the file's last test holds and which is skipped today.
 The pictures of a window narrower than 1024px and of Birdle's page are not compared here: two builds are needed for that, and the visual comparison shoots the list scrolled as one of its views.
@@ -4498,6 +4543,9 @@ which shows the look's ring of its own while the bar is at its plain edge,
 and one goes down the list,
 where the bar holds its button to the filters,
 which keeps its ring as well.
+That test waits for the page's head at rest before its two pictures (`headAtRest()` of [fixtures.ts](fixtures.ts)):
+in a window from 1024px the scroll down the list changes the head's form,
+and the bar is drawn a little otherwise while the head's parts are on their way beside it (see [header-hop.spec.ts](header-hop.spec.ts) above).
 The file is red on a build whose field draws its own ring inside the bar, which is what the site did before.
 
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.

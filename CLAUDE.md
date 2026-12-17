@@ -4838,6 +4838,9 @@ the row's button "Filters" in its place in the field's pill;
 a window that changes its width under a thin head;
 a page brought far down the list in one step,
 where the name and the bird come in from the window's top edge and are never drawn under the search row;
+the wait that a test of another file takes before a picture of the head (`headAtRest()` of `e2e/fixtures.ts`),
+which ends when the head stands at rest and not while it is on its way,
+and at once in a window narrower than 1024px;
 and,
 only while the site has the rules question page,
 the thin head with the name alone.
@@ -4940,7 +4943,8 @@ every box of the page's head and the first card where it stood;
 the same with something typed,
 beside the button that clears the field,
 and down the list,
-beside the pill's button to the filters;
+beside the pill's button to the filters,
+with the page's head at rest before the two pictures (see "The band, the search row and the filters' frame");
 and each of those two buttons with the look's ring of its own,
 and the pill at its plain edge,
 while the keyboard is on the button.
@@ -11721,6 +11725,29 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   Down the list that link is not shown and takes no press, in a window from 1024px for the name and from 1240px for the doors, so a press on it waits in vain there.
   A link that is found by its role and name is the one of the form that stands.
   And `app-daily-link` is two elements of the list's page from 1240px: a locator that means Birdle's door names the band or the search row.
+  **A browser test that brings the list to another depth in a window from 1024px and then holds pixels of the search row or of the band waits for the head at rest first** (`headAtRest()` of `e2e/fixtures.ts`).
+  At rest the band says the form that the place of its two lines asks for, no animation of the band or of the search row is on its way, and the page has drawn that.
+  While the name, the bird and the doors are on their way a browser draws parts of the search row in layers of their own, and a picture of the row differs from one of the row at rest.
+  Measured on 17 Dec 2026 at 1280x800,
+  on pictures of the field's pill with no caret in the field:
+  2 pixels at the edge of the row's button "Filters",
+  by 5 of 255,
+  while the name slides,
+  70 pixels of the pill's two curves from there until the bird has landed,
+  and none once it has landed.
+  `e2e/search-field-outline.spec.ts` asks that no pixel differs at all deeper inside the pill, and took its first picture down the list with the head on its way.
+  It was red once in the workflow, at that statement alone, with 313 such pixels.
+  As it was it could not be made red on the machine of the measure,
+  in 220 runs,
+  plain,
+  on late pages and on two and four cores:
+  the runner's own step that ends a page's animations before a picture left the first picture as the bar at rest there.
+  With that step left out of its pictures,
+  its first picture taken with the head on its way and its second with the head at rest,
+  it is red there at that statement alone,
+  with 2 such pixels,
+  in 40 runs of 40.
+  A test that asks only for enough pixels that differ by 3 to 1, as `e2e/filters-keyboard.spec.ts` asks of a ring, needs no such wait.
   **What moves at a change moves by `transform` and `opacity` alone**, by the stylesheets of the two components.
   The name slides down into the row.
   The bird hops: along the top of the search field, where it perched, and down into the row beside the field, where it is squashed for a moment as it lands; the doors come once it has landed.
