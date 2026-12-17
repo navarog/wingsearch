@@ -1,0 +1,48 @@
+{
+ "bird": "Thraupis episcopus",
+ "fills": [
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "eastern Colombia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "northern Venezuela",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTG",
+   "kind": "lives",
+   "words": "Tobago",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "northern Brazil",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "northeast Bolivia",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

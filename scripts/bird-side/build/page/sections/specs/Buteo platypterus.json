@@ -1,0 +1,786 @@
+{
+ "bird": "Buteo platypterus",
+ "slug": "broad-winged-hawk",
+ "name": "Broad-Winged Hawk",
+ "sources": {
+  "wikipedia": "Broad-winged_hawk",
+  "wikidata": "Q1075004"
+ },
+ "why": [
+  "The article gives this hawk one thing that sets it apart: the birds that migrate go in flocks that can number several thousand, and such a flock has a name of its own. So the lead is the flocks, with the length of the journey and the height of the flight as figures; the page has no picture, because the packet names no figure of the book.",
+  "The book is a report of 1893 on what hawks eat, so it stands beside the article where it knows a thing at first hand: what was found in stomachs, the nest and the eggs, how near the bird lets a person come, and its measures in inches. The map is filled from the book’s one region of North America and from two lands that sentences of the article name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Flocks called kettles",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A medium-sized hawk. Those that migrate travel in flocks: over 40 birds together, and up to several thousand.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "kettle",
+      "say": "A huge soaring flock of these hawks is called a kettle. Thermals carry the birds along their journey.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s7",
+       "wp:Habitat_and_distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Length of the journey",
+       "stat": {
+        "id": "trip",
+        "fig": "3,000–6,000",
+        "unit": "km",
+        "as": "3,000–6,000 km",
+        "on": [
+         "wp:Habitat_and_distribution/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How high flocks fly",
+       "stat": {
+        "id": "high",
+        "fig": "550–1,300",
+        "unit": "m",
+        "as": "from 550 to 1,300 m",
+        "on": [
+         "wp:Habitat_and_distribution/p1/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "32–44",
+         "unit": "cm",
+         "as": "from 32 to 44 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "74–100",
+         "unit": "cm",
+         "as": "from 74 to 100 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size2",
+      "say": "It weighs 265 to 560 g. A female is a little bigger than a male.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "sizebook",
+      "say": "An 1893 book gives its length as 13.25 to 18 inches and its “extent” as 33 to 36 inches.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a dark brown body; its chest and belly are white, with bars that run across. The wings are fairly short and broad, and somewhat pointed at the tip.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:lead/p1/s5",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in deciduous forest that is good for nesting, and looks for its food mainly in wetlands and meadows.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1893 book says that in early summer it may often be seen sitting for hours on the dead top of a high tree.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food7",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "word": "food7",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "word": "food7",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a rat for “small mammals”, a snake for “reptiles” and a frog for “amphibians”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food changes with the seasons: insects, reptiles, amphibians, mammals no bigger than small rabbits, and birds no bigger than grouse.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1893 book says the mammals it takes most often are the smaller squirrels and wood mice.",
+      "on": [
+       "food10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "one to four eggs",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1893 book:",
+        "stat": {
+         "id": "clutch-book",
+         "quote": "nest4",
+         "from": "the complement is usually two or three",
+         "to": "the complement is usually two or three"
+        }
+       }
+      },
+      {
+       "kicker": "Days brooding, at least",
+       "stat": {
+        "id": "incub",
+        "fig": "28",
+        "unit": "days",
+        "as": "28 days or longer",
+        "on": [
+         "wp:Reproduction/p3/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks before leaving nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "5–6",
+        "unit": "weeks",
+        "as": "5–6 weeks",
+        "on": [
+         "wp:Reproduction/p6/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a deciduous tree. Both parents make it, of twigs and sticks.",
+      "on": [
+       "wp:Reproduction/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1893 book puts it in a fork of an evergreen or a deciduous tree, usually not over 25 feet from the ground.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are spotted with brown. Typically one measures 49 mm by 39 mm and weighs about 42 g.",
+      "on": [
+       "wp:Reproduction/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care",
+      "say": "The female sits on the eggs and gives most of the care in the nest.",
+      "on": [
+       "wp:Reproduction/p3/s3",
+       "wp:Reproduction/p4/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "hunt",
+      "say": "It watches from a low branch, hidden among leaves, then takes its prey in a short, fast glide.",
+      "on": [
+       "wp:Diet/p1/s5",
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "Its call is a kee-ee pitched very high, almost a whistle.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court",
+      "say": "Courting males fly a display with cartwheels and dives. Birds come together in flight, lock their feet and spiral down as one.",
+      "on": [
+       "wp:Reproduction/p2/s1",
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tame",
+      "say": "An 1893 book says that of all “our Hawks” this one seems the most unsuspicious: it often lets a person come within a few yards.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "ranging south through the United States",
+       "to": "ranging south through the United States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "inhabits eastern North America",
+       "to": "inhabits eastern North America"
+      },
+      "why": "no fill rests on these words. The lands they stand for, Canada and the main part of the United States, are filled already: the United States for the book’s “through the United States”, Canada for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "from New Brunswick and the Saskatchewan River",
+       "to": "from New Brunswick and the Saskatchewan River"
+      },
+      "why": "limits (“from …”): the two names tell where the range begins in the north, and the second is a river"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "east of the Great Plains",
+       "to": "east of the Great Plains"
+      },
+      "why": "a limit (“east of …”), told by a stretch of plains: it says how far west the bird goes in the United States"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "to Middle America, West Indies, and northern South America",
+       "to": "to Middle America, West Indies, and northern South America"
+      },
+      "why": "ends of the range (“ranging south … to …”): the book says how far south the range reaches, not that the bird fills these lands"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "from the region north of latitude 40°",
+       "to": "southward"
+      },
+      "why": "a line of latitude and a direction; the book names no land here"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, though the book takes the bird through it only east of the Great Plains. Nothing else is drawn for the book.",
+    "on": [
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Caribbean islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled whole for an 1893 book’s words “through the United States”; the book names only the part east of the Great Plains. Canada and the Caribbean are filled for sentences of Wikipedia’s: Canada whole, though its sentence names only the south of Canada. No fill rests on the book’s “eastern North America”: the lands these words stand for, Canada and the main part of the United States, are filled already. Middle America, the West Indies and northern South America, where the book’s range ends in the south, are not drawn for the book. Central America is not filled: the line on the autumn flight, below, has the birds migrate through it. South America is left plain too, though that flight ends there and the sentence that fills Canada has the range reach the south of Brazil. The map marks no winter land.",
+    "of": [
+     "map1",
+     "nd5",
+     "nd2",
+     "nd3",
+     "mapw5",
+     "mapw4",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Some subspecies summer across eastern North America, west as far as Texas and British Columbia, and winter from Mexico down to the south of Brazil.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Five subspecies do not migrate: they live only in the Caribbean, all year round.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The autumn flight lasts 70 days, at about 100 km a day, from North America by way of Central America into South America, over no salt water.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1893 book has it leave the region north of latitude 40° in September and October, and pass north again in March and early April.",
+      "on": [
+       "range1",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "As a whole its numbers are growing, but they are falling in some places where it breeds, because forest is being broken up.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It rarely drinks. The water inside its prey is enough for it to live on.",
+      "on": [
+       "wp:Diet/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It skins frogs and snakes before it eats them, and plucks the feathers from birds. Small mammals mostly go down whole.",
+      "on": [
+       "wp:Diet/p1/s7",
+       "wp:Diet/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of an 1893 book got one in May, just after a shower. It was gorged with large earthworms.",
+      "on": [
+       "food8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1893 book heads its account “Broad-winged Hawk” and gives the scientific name Buteo latissimus. Wikipedia’s article gives Buteo platypterus.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Six subspecies are told apart at present. Each is named for where it is found.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Habitat_and_distribution/p3/s1",
+   "why": "the same status as Wikidata’s, least concern, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Kettles are typical of North America’s many spectacles of migrating hawks, such as Hawk Mountain (Pennsylvania), Hawk Ridge (Minnesota), Hawk Cliff (Ontario) and Veracruz’s River of Raptors.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s7"
+   ],
+   "why": "left out for length; the four are watch sites and no statement of where the bird lives; three lie inside lands the map fills, and Veracruz lies in Mexico, which is not filled"
+  },
+  {
+   "say": "Its tail is 14.5–19 cm long, its tarsus 5.6–6.6 cm, and the bone of the stretched wing 22.7–30 cm.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ],
+   "why": "smaller measures; the ruler keeps to the length and the spread wings"
+  },
+  {
+   "say": "The tail can be dark, of a grey-black, and has lines of white at its base, its middle and its tip.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "There are two colour forms: a light one, and a rare dark one with fewer white areas.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Young birds are whiter, and their bars run lengthwise, not across.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A light bird is most easily taken for a red-shouldered hawk, whose tail is longer and more heavily barred.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a mark for telling two hawks apart, more than a child needs"
+  },
+  {
+   "say": "It stays in places up to a height of around 2,000 m.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In winter the migrants settle in forests, mixed or deciduous. Some birds have got used to people nearby, yet even those keep away from settlements.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s4",
+    "wp:Habitat_and_distribution/p2/s3"
+   ],
+   "why": "left out for length; the 1893 book’s line on how near it lets a person come stands under Behaviour"
+  },
+  {
+   "say": "An 1893 book adds that at other times it is on the smaller trees in the deep woods, along streams, or on the ground, where it more often gets its food.",
+   "on": [
+    "habitat7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "While nesting, parents and chicks eat frogs, lizards and small animals such as voles, shrews and chipmunks; in winter the bird has been seen eating grasshoppers, dragonflies, crabs and earthworms.",
+   "on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the line on its food by season and the book’s two lines say the main things; left out for length"
+  },
+  {
+   "say": "An 1893 book says it eats birds only occasionally, and then young or disabled ones; field mice and shrews were found in stomachs too.",
+   "on": [
+    "food7",
+    "food10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1893 book says that in August and September a considerable part of its food is the larvae of certain large moths; it was the exception to find none in the stomachs examined.",
+   "on": [
+    "food11"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1893 book says the eggs are laid from the middle to the latter part of May, which puts it among the latest of the hawks to breed, and that the nest is occasionally in the tops of the highest trees.",
+   "on": [
+    "nest4",
+    "nest6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It breeds from April to August, first when about two years of age, and has one mate and one brood in a season.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The male may bring some food to the nest, but his visits are brief. Chicks often fight over a piece of food, and the younger ones usually lose.",
+   "on": [
+    "wp:Reproduction/p4/s4",
+    "wp:Reproduction/p5/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It guards its nest with a show of aggression, diving and chasing, but generally touches nothing.",
+   "on": [
+    "wp:Reproduction/p6/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Eggs and nestlings are taken by crows, raccoons, American black bears and porcupines; grown birds have fallen to eagles, great horned owls and red-tailed hawks.",
+   "on": [
+    "wp:Reproduction/p6/s2",
+    "wp:Reproduction/p6/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In Puerto Rico some may be eaten by boa constrictors, which are invasive there.",
+   "on": [
+    "wp:Reproduction/p7/s1"
+   ],
+   "why": "said with a “may”, and of one island; Puerto Rico lies inside the Caribbean, which the map fills"
+  },
+  {
+   "say": "Faced with a threat it gives an alarm of stuttered, squealing whistles; a young bird can call by the age of one month.",
+   "on": [
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "the call itself stands under Behaviour"
+  },
+  {
+   "say": "An 1893 book says one of its notes is quite close to that of the wood pewee.",
+   "on": [
+    "voice2"
+   ],
+   "why": "a likeness only someone who knows the pewee can use"
+  },
+  {
+   "say": "Males also fight one another over who gets to mate.",
+   "on": [
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1893 book says it breeds throughout the eastern United States, as far north as its range reaches, and that in spring it passes north often in considerable flocks.",
+   "on": [
+    "range2",
+    "habits1"
+   ],
+   "why": "left out for length; the United States is on the map as “Lives”, for the book’s words on eastern North America"
+  },
+  {
+   "say": "It belongs to the genus Buteo and the family Accipitridae.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the two scientific names under Its names show the genus; the article gives the order two ways"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, the book’s part. The book’s range passage (range4) names five regions. “Eastern North America” is a region of North America named as a whole; a ruling of 7 Dec 2026 draws such words as Canada and the United States, and the first build filled both for these words (the United States as its main part, the smallest area that holds an eastern region). The second reader, who is given the rule of names and not that ruling, read Canada “false” and the United States “doubt” for these words: they name neither land. The fill for these words was dropped, and the words stand under not_drawn.",
+  "The United States is filled, as its main part, for the book’s own words “through the United States”. The part the book names, east of the Great Plains, is said in the line under the map, and the plains stand under not_drawn as a limit. The kind is “Lives”: the book says “breeds” of the eastern United States, and also that the bird winters from latitude 40° southward.",
+  "Canada is filled for a sentence of the article that runs the range from the south of Canada to the south of Brazil: clause “end” (it joins the United States), the land whole though the sentence says its south. The book names Canada by no name of its own, only by two limits (New Brunswick, the Saskatchewan River), which are not drawn.",
+  "“Middle America, West Indies, and northern South America” stand after “ranging south … to”: by the guide the names after such a “to” are ends of a range and not places of their own, so nothing is filled for the book. “Middle America” is also no name of an area of the map’s set. I was not sure here: read as places, the three would fill Mexico with Central America, the Caribbean and South America for the book. Of these lands the article’s sentences fill only the Caribbean, as “All year”; Mexico and South America are not filled.",
+  "The map, the article’s part: Canada (above), and the Caribbean as “All year”, from the opening. Florida, Mexico and South America are not filled: the one sentence that names Florida, the south of Mexico and the north of South America has some of the birds migrate there in the winter. That is the end of a journey in a season, said of a part of the birds: a limit, and no place of the map.",
+  "Central America is not filled. The only sentence that names it has the birds migrate through it in autumn, and the legend has no kind for a land of passage; another sentence puts the winter range from Mexico to southern Brazil without naming Central America. Mexico and South America are not filled either, so the map shows no land south of the United States but the Caribbean; the line under the map says that Central America and South America are left plain.",
+  "Ontario, Minnesota, Pennsylvania and Veracruz are named in the article as sites of migration spectacles. They are taken as watch sites, not as parts of a range that would narrow Canada, the United States or Mexico to those parts; three of the four lie inside lands the map fills, and Veracruz lies in Mexico, which is not filled. The line that names them stands under candidates.",
+  "British Columbia and Texas are named as the western ends of the summer range; both lie inside lands the map fills, and nothing is added for them.",
+  "Winter: the book has the bird winter from latitude 40° southward, which is much of the United States; the article names Florida, the south of Mexico and the north of South America, and a winter range from Mexico to the south of Brazil. The map shows the United States as “Lives” and marks no winter land: the article’s three names stand where a winter journey ends.",
+  "Size: Wikipedia has 32 to 44 cm of length and a wingspan of 74–100 cm; the 1893 book 13.25 to 18 inches and an “extent” of 33 to 36 inches. Both are shown. The book’s measures stand in a line in the book’s own inches, not as figures, because a figure of the book’s would be shown turned into centimetres.",
+  "Wikidata’s wingspan of 85 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies: not shown. The game card prints the same 85 cm; only the card’s nest is shown.",
+  "The nest: the article says a deciduous tree, the 1893 book a fork of an evergreen or a deciduous tree. Both are shown, the book’s under the article’s.",
+  "The clutch: the article’s one to four eggs is the figure; the book’s “usually two or three” stands under it in the book’s words.",
+  "People: the article says even birds used to living near people avoid settlements; the 1893 book calls the bird the most unsuspicious of the hawks it treats, letting a person come within a few yards. The book’s line is shown as the book’s; the article’s is under candidates.",
+  "Its names: the book’s heading gives Buteo latissimus, the article Buteo platypterus. The page says what each gives and does not say which is the older name, since neither source says so in words.",
+  "S3: one sentence of the article names the Red List (the same status as Wikidata’s, without a year); it is in status_read. The opening’s sentence on rising and falling numbers states no status and carries the line under the status.",
+  "Food pictures: all four pairs were read before, and all four are stand-ins, named under the pictures. Three words are the 1893 book’s, one (“amphibians”) is Wikipedia’s: the book’s word for them is “batrachians”, a pair no reader has held.",
+  "Length: 50 statements and 918 words on the face. The map’s legend has three places fewer than it had, and the line under the map is longer."
+ ]
+}

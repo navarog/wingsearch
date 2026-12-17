@@ -1,0 +1,914 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A male Bewick’s wren learns his song from the males that live near him. So he does not sing the same song as his father.",
+   "key_sha256": "37052e7651e8c26237f7a0a4c9d37cca9f63b201fc51055af2d04bf100840357",
+   "note": "Matches 'learns its song […].'",
+   "rests_on": [
+    "wp:Vocalizations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its song comes in two or three separate parts. A male may even add a bit of ventriloquism for more variety.",
+   "key_sha256": "a2043f27d4d2849c1e6024c32fc80d688f4c5ad0bb82a5d5f565310b5ee1ce42",
+   "note": "Matches 'broken into two […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Males sing to attract a mate and to guard their territory. It is a loud, tuneful song, much like those of other wrens.",
+   "key_sha256": "7dff29c6de139a533cc7d6fee27c6478e134705c3a8af63fe3bebd437de54d2c",
+   "note": "Matches 'sing in order […]' and 'loud and melodious […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long, on average: 13 cm",
+   "key_sha256": "c8791a6cd1085bd16647865bbdf5bc9cd4aa626c4a4ace694379e1e6a69e7f46",
+   "note": "The sentence gives 'an average length […]'; the number, unit and 'average' agree.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wings spread: 18 cm",
+   "key_sha256": "56bf4b852672bcb97f4e1843001a5d1584d2c2bd64eafe9795b75367ed5de64e",
+   "note": "The sentence gives 'a wingspan of […]'; 'Wings spread' names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy, on average: 8–12 g",
+   "key_sha256": "f8164a38a1b6206818043f840e716c2aebead8769753a638afae77c778cf0d69",
+   "note": "The sentence gives 'an average weight […]'; the span, unit and 'average' agree.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Above it is brown or grey-brown; below, white to light grey. Over each eye runs a long white stripe, like an eyebrow.",
+   "key_sha256": "7af6e48549f5c922fe930fdfa0898ef0007fa5c93e208dec5052054638322911",
+   "note": "The line joins 'grey-brown above […]' with 'brown on top […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Male and female look very similar. A young bird looks much like an adult, but its beak is usually shorter and stockier, and its belly might show some faint speckles.",
+   "key_sha256": "1b1638a00555b60e069db370e555fb0ab1d8dd1af4fda9e13dbb765ba285e2ad",
+   "note": "Matches 'very similar in appearance', 'usually shorter and stockier' and 'might feature some […]'. The hedges 'usually' and 'might' are kept.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "What marks it out most is its long tail: black bars across it, white at the corners. The bird moves its tail about often, which makes the tail even easier to notice.",
+   "key_sha256": "9643b668a4481569bb616c25315d32751676ec241b9d1e3696804845268a775f",
+   "note": "Matches 'most distinctive feature […]' and 'moves its tail […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The beak is long and slender, with a slight curve.",
+   "key_sha256": "d39fd854a515a7e723dd0ab29cfd0bc31bab60492aac486304f2e2102c14f86d",
+   "note": "Matches 'long, slender, and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Thickets, hedgerows and piles of brush are its home, and so are open woods and scrubby places. Often a stream is near.",
+   "key_sha256": "3c507095dd81fd891b3c5844549aa20f8c69b7a6181a4a1a7b93b233e1cee0a6",
+   "note": "The line keeps the hedge: \"It lives in […].\"",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It likes dry, open woodland best, and brushy ground on hillsides and uplands, for example. In some places it lives in humid country too.",
+   "key_sha256": "9521e1d45e1581db3b5c399b179474d6554722a264893449aac49cfc9b694907",
+   "note": "\"Preferred habitat … arid open woodlands […]\" carries \"likes best … for example\". \"Will reside in […]\" carries \"in some places\". Leaving out the zones is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Where the land is drier, as in the Southwest, it is more common than the house wren. In California it lives in chaparral, which is a kind of shrubland.",
+   "key_sha256": "56a5334218710972ff2681cfdd12ff57844e0d4dc110f01a83ebfb40f8baca24",
+   "note": "\"More common than […]\" and \"inhabit a shrubland […]\" say both claims.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Insects and spiders are its food. In winter it adds seeds, as many insect-eating birds do.",
+   "key_sha256": "29ba1779016d9d8285e46197c89dc6bb1173da5351c622de1f4f8a26005dd7aa",
+   "note": "\"It eats insects […]\" and \"Like many insect […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It picks insects and their eggs off plants, tree trunks among them. It typically does not feed on plants more than 3 metres up, but it will look for food on the ground.",
+   "key_sha256": "986fa50948b6daf2ffb9429c021881b05a2567a806c5ea36a3411c0240ffe267",
+   "note": "\"Glean insects and […]\" and \"typically do not […]\" match, and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It will visit a backyard feeder. It will eat suet, mealworms, peanut hearts and hulled sunflower seeds.",
+   "key_sha256": "79ab983641270624e4693a8d222a290c52b3c02ed6e5b03962090f1a1142c29a",
+   "note": "\"Will visit backyard feeders\" and \"will eat suet […]\" match.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–7 eggs",
+   "key_sha256": "cac41f4444c127e5028f36a64bfd5ab7ba98ca8ab2ae6eb5fb23b7f00382566f",
+   "note": "\"It lays 5 […]\": the number and span match, and eggs laid at one nesting are a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Broods in a season: 2 broods",
+   "key_sha256": "f8a3c9c7c56d2a3527b19bcb4258e2f933feb06b23429312a1e83bcd254505d1",
+   "note": "\"Produces two broods […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is the male that starts the nest, in a birdhouse or a cavity; the female joins in later.",
+   "key_sha256": "824d6864442515ab4be5def600969a0dc5fd9d1fc6fa6d971b1b1fc98ddc0845",
+   "note": "\"The male wren […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest in holes: in trees, stumps, fences and the like.",
+   "key_sha256": "31d99c810710d0075f07de1af94ec6eab93f028df3a179a687bbabe1d7ee8a26",
+   "note": "Coues, Key to North American Birds, 1903, is a book of 1903. \"Nest in holes in trees, stumps, fences, etc.\" carries the line.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The cup-shaped nest is made of twigs and other bits of plants and often has a lining of feathers. It sits in a nook or some kind of cavity.",
+   "key_sha256": "66842d02aaabd9efccec1542a79519a50764d42f989c8ec2ef3ba312c9681daa",
+   "note": "Matches 'constructed from twigs […]' and 'cup-shaped and […]'; the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Egg colour: white, spotted with brown.",
+   "key_sha256": "ca3184d6acbe514ccfe030887cc0963fcb132be714288c9ea292f8bb635933a2",
+   "note": "Matches 'white with brown spots'.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "When courting begins, the male sings from his perch. Now and then he stops singing to chase off his rivals.",
+   "key_sha256": "0166084e5b387223ae0a28c41f8d3208c5def8ae0dc5426de97c299fbd05a82b",
+   "note": "Matches 'Courtship begins with […]' and 'occasionally pause its […]'; 'now and then' keeps the hedge 'occasionally'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Male and female form a pair and then look for food together. In the breeding season they keep more or less to one another; through the winter each lives alone.",
+   "key_sha256": "edffbd4af9ca61690141e9580c6ec17a1ca6be2a4459ea56d3e451e0bd940c7c",
+   "note": "Matches 'form monogamous pairs […]' and 'more or less […]'; 'more or less' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Both sexes call briefly as they look for food. When upset they scold with a harsh call.",
+   "key_sha256": "00bc71ee5a2e6ad9bdeebc1ab0648190b99205eff2c32f2a210c461841d26c41",
+   "note": "Matches 'Both females and […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Each region’s wrens have sounds of their own, above all their call notes. The songs of Pacific birds are notably more complicated than those of Southwestern birds.",
+   "key_sha256": "9b8564b2a7b2c8ed6f3dd1f0d54c2ca573880636ca9d50120f8318b641b562fe",
+   "note": "Matches 'Each regional population ... have distinctive vocalizations […]' and 'Pacific populations sing […]'.",
+   "rests_on": [
+    "wp:Geographic_variation/p2/s2",
+    "wp:Geographic_variation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S.”; the map fills the main part of the United States whole, the West too, which the book’s words do not cover. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "53a8edc49350db46b3629fdd555592f68f44fec9b99997b5acf3e5c63ea39f72",
+   "note": "The book (Coues, Key to North American Birds, 1903) says 'Eastern U. S.'. The map's list shows 'United States (main part)' filled, and per T2 and T13 the whole main part is filled, so the line rightly says the West is filled too though the book's words do not cover it. The map's list does name the book's places not drawn ('N. to the Middle States and Minnesota, W. to the edge of the Great Plains; the Atlantic States'). The T2 entry is not the owner's ruling; I judged by it all the same.",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It used to live through much of Mexico and the United States, and in parts of Canada. East of the Mississippi it has become extremely rare.",
+   "key_sha256": "787f71e837215518cd6a7b0f084eaab2e46397050a054907cfd1d03371628b83",
+   "note": "Matches 'once had a […]' and 'now extremely rare […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is still found in Mexico, on the Pacific coast between Baja California and British Columbia, and across a sizeable part of the Southwest: Oklahoma, New Mexico, Arizona and Texas are named.",
+   "key_sha256": "83031e3de0c1ef09375d836086298623ee234abd7e7ff8772450dc3e6ac92b93",
+   "note": "Matches 'still found along […]'. The states are given as examples ('named'), not as the whole list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wrens of the West tend not to migrate. Those of the East used to migrate, before their decline, to the Gulf Coast from the north of their range.",
+   "key_sha256": "4961b3fd485de055e559d8dacddd6d2c3d558e1c19c4e24bb44757e38a805228",
+   "note": "Matches 'Western populations do […]' and 'Eastern populations, prior […]'; the hedge 'tend' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book placed it in the eastern United States, “southerly”: north to the Middle States and Minnesota, west to the edge of the Great Plains. It called the bird resident in most of its range.",
+   "key_sha256": "60af5b7b5019f9a57baf207fb0d6a3b87d9d41dfe53eb91013258497f1f35d34",
+   "note": "Coues 1903 reads 'Eastern U. S., southerly, N. to the Middle States and Minnesota, W. to the edge of the Great Plains; resident in most of its range.' The line matches this, and the source type and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In 2016 the Red List had the bird as Least Concern, because of the size of the range it has and of estimates of its numbers.",
+   "key_sha256": "e279587383c587eb5c9ad0c41bef873b573ac20724f986211f92fd807547f6bf",
+   "note": "The grounds read 'In 2016 … listed as least […].' The line keeps the year and both reasons.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Bird scientists report a severe drop in numbers across its eastern range, and in parts of the western range as well. East of the Mississippi the bird has all but disappeared.",
+   "key_sha256": "866fb6e60abf85534d67a2a3154f7da499c87e41499ed57ec2620078a026cb2c",
+   "note": "The grounds read 'severe decline in […]' and 'virtually disappeared from […].' 'All but disappeared' renders 'virtually disappeared' faithfully.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Several explanations have been offered for the eastern decline, pesticide use among them. Forest growing back over land that was once open has hurt the eastern birds too.",
+   "key_sha256": "fce1c38e8190424f200d6311dbb1193baace99854f6b8102f86453e46ad48e7b",
+   "note": "The grounds read 'Several theories … including pesticide use […]' and 'reforestation of once […].' The line leaves out the competition theory, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The likeliest cause, it seems, is competition from house wrens. House wrens compete with this wren for similar nesting sites, and they will destroy its nests and its eggs.",
+   "key_sha256": "5b3942aa930791abf01226b726aa3f51790e7497660438d7ba16936beac1f08d",
+   "note": "The grounds read 'The most likely […]', 'compete … for similar nesting sites' and 'will destroy both […].' The line keeps the hedge 'it seems'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book says that in some parts of the interior Bewick’s wren was so abundant that it took the place of the House Wren.",
+   "key_sha256": "6ae37dfd3ab6ffe5e070c114497ade93cd2814452c6ef8dc89414c18753cae87",
+   "note": "Coues 1903 reads 'so abundant as to replace the House Wren in some parts of the interior.' The line keeps 'some parts' and names the source type and year correctly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In California the wren has been hurt by habitat lost to development. In San Diego, native bird species, this wren among them, have gradually declined as the canyons were developed.",
+   "key_sha256": "9b73ebc9155df437c9eb00b8e416269dc894a610dde2e6a3016cbe5f73684557",
+   "note": "The grounds read 'In California, habitat […]' and 'In San Diego […].' The line matches both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In Washington, development has helped it instead, and its numbers have grown. At the same time the Pacific wren has declined, because the two species now compete more.",
+   "key_sha256": "ebd66e17ab037a603e990996fc202a8ecbd0b5239940e49b8122e1f80424a9a7",
+   "note": "The grounds read 'development has actually benefited … leading to an […]' and 'coincided with the […].' The line matches both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s1",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is able to hang upside down to get at food, for example to catch an insect from a branch’s underside.",
+   "key_sha256": "3599ed99ef557caeeb03f4830cd16b9fadbc7d0ab14940dfdb64ead69ef65b8d",
+   "note": "The grounds read 'capable of hanging […].' The line keeps 'able to' and gives the same example.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "After a meal it wipes its beak on its perch, over and over.",
+   "key_sha256": "7d0ac37044a513953c01c590f06252bf119822808b401476c8bc9cf44ab96e90",
+   "note": "The grounds read 'will repeatedly wipe […].' 'Over and over' renders 'repeatedly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Maryland classed the wren as endangered in 1984, under a law of that state. Even so, no breeding pairs are known to remain there.",
+   "key_sha256": "663478c09e91a8f4577f133a983f3b4787ce249aa0396db096d13dc4898d9bcb",
+   "note": "The grounds say that in 1984 Maryland classified the wren as endangered […], and that no breeding pairs are known to remain. \"A law of that state\" is a plainer wording of the same thing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "John James Audubon, an American ornithologist, chose the name bewickii to honour a friend of his, the engraver Thomas Bewick. He wrote that he had shot his specimen in 1821, near St. Francisville in Louisiana.",
+   "key_sha256": "28a693e2642b86efb67d6c116724751aebc2887628261165b068c01fe0010732",
+   "note": "The Ornithological Biography passage says Audubon shot the specimen […] chose bewickii in honour […]. \"He wrote\" fits that work.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book’s heading for the bird reads “Bewick’s Wren”, with the note “To Thomas Bewick”.",
+   "key_sha256": "25352817b0897c7e1b8a7ae529c244205e3b61df26fc42ca4f9d475b24c6a70c",
+   "note": "Coues's 1903 Key prints \"T. be'wicki. (To Thomas Bewick.) Bewick's Wren.\", so the line gives the heading name and its note as they stand.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In 1827 Audubon showed the bird in a picture in his work The Birds of America, under the scientific name Troglodytes bewickii.",
+   "key_sha256": "6f4e541d2e2da353d04e8440b49d8f042374c8ad3fff8debea321c68bf80cc79",
+   "note": "The grounds say that in 1827 Audubon included an illustration under the binomial […] The Birds of America.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "No other species is placed in its genus today. The genus, Thryomanes, was introduced in 1862 by Philip Sclater, an English zoologist.",
+   "key_sha256": "7ba3b039e34f0e037aa171c3d29bf2b3a1a5f1b76379f3067c80536f41fbd41f",
+   "note": "The grounds say it is \"now the […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Fifteen subspecies are known; two of them have died out.",
+   "key_sha256": "8ca4734c780a208c9d6ed7fbbeea124dd3929d8aefc40e43ffb49fd8252cbd29",
+   "note": "The grounds say \"Fifteen subspecies are […]\". \"Known\" and \"died out\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Two sources side by side: Wikipedia’s article and a 1903 book.",
+   "key_sha256": "b64d14fb0f573a145a09a8a9c724364b5dd05ce5a87f96b446d307a10e581ec8",
+   "note": "The figures beside the line come from Wikipedia's article (13 cm, 18 cm) and from Coues's 1903 Key (length about 5.50, extent 6.75), so the two sources do stand side by side.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s; the seeds are food for the winter.",
+   "key_sha256": "0a63e876c68d53f9b034c27ca0aa58d5f44e442077a1496e13047957845da6a7",
+   "note": "The picture is a beetle, held as a stand-in for \"insects\". Both \"insects\" and \"seeds\" are Wikipedia's words, and the article says the wren widens its […].",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “N. to the Middle States and Minnesota, W. to the edge of the Great Plains”, and the map does not draw it: directions and limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes.",
+   "key_sha256": "d92aac95e2efdec69252342322c8b170e883000a4de20e1f42415b345eb782d2",
+   "note": "\"N. to the Middle States and Minnesota, W. to the edge of the Great Plains\" are limits of the range, not places of the bird, so they are not drawn under T1 and T2. The entry in T2 covers only \"Eastern U. S.\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “the Atlantic States”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "9af11ce16086806c040b52de4a2faa2eb6d4421f867cb5970c50128b6a71e2fc",
+   "note": "\"Not very common in the Atlantic States\" names a part of the United […] no area of the map's set has that name. Under T11 such a part stays unfilled, with the words under the map; T3's rule on uncommon lands does not make the part drawable, and the main part of the United States is filled anyway under T2.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of 1903, which says “Eastern U. S.”; Mexico and British Columbia are filled for a sentence of Wikipedia’s. The map does not show what the first line below says: east of the Mississippi the bird has become extremely rare.",
+   "key_sha256": "7c6d0034b95e831cd5084602331aed4a402ef0140e4808e74520fa7c9f8a5b4f",
+   "note": "The map lists Lives: United States (main part), Mexico, British Columbia. The US fill rests on Coues 1903 \"Eastern U. S.\" under T2 (a reading the owner has not ruled; judged by it all the same), and Mexico and British Columbia rest on the Wikipedia sentence. The whole-US fill indeed does not show \"now extremely rare […]\", and the note says so.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "349e04d87e829697f825b40af9d109ae45b1c7d45c2f95320c253431d7b0532b",
+   "note": "Coues gives \"Eastern U. S.\" as the bird's range (\"resident in most of its range\"), not as a limit, so Lives fits. T2 fills the main part of the US whole for these words; it is not the owner's ruling but I judged by it. That the book means only the eastern part is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bfc12bf8eff97680a62cc5ddf7c4b0d5bc1e3fb1d46484a64b81e5c3e37c6d5a",
+   "note": "\"It is still found ... in Mexico\" names Mexico as a place of the bird, with no hedge, so Lives fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “from Baja California to British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "bc6909defa1a84147f0f4792bea3870888d0ed0380b458d38e960ba1fa1dc8ba",
+   "note": "British Columbia stands only as the end of a span: \"along the Pacific […]\". The page's clause itself fills it as \"an end of the bird's range\", and limits of a range are not drawn, so it is unclear whether the sentence gives British Columbia as a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "42c82ae8a6dcd0aa174e89085030c32b45d2c4e1b58f5e851f91930b9209289c",
+   "note": "The sentence gives only Maryland's state listing as endangered under a state act, which is not a Red List status. It states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "One male’s song may have",
+   "key_sha256": "c3957952aff1439daf46a1e6f67fad3f1dd688f8756535634161b8723b1d6429",
+   "note": "\"one individual male […]\" carries \"One male's song may have\", with the hedge kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The song",
+   "key_sha256": "3cca26b8b42016b4f1fb5e49e3d15af1442516e76dbf05029d8f8714524b3573",
+   "note": "Everything under the title (learning from neighbours, two or three parts, the variations, ventriloquism, why males sing, a loud melodious song) is about the song.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "5ba72622b981653fea47b60403b9ab834c5b5b4ff2440388f79aa4d5cc947e84",
+   "note": "\"an average length […]\" matches \"Its length, on average\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "ba562b76aaab0006ab917faac43f1970d172ac5fb56b9c073c7ced0e1b773dee",
+   "note": "Coues 1903, \"Length about 5.50\" (inches) is about 14.0 cm. The book's year and the hedge are kept.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "fb242bd31a8fada44a1e611db7d87888fb2e959cc0789ad283db9fce072ae206",
+   "note": "\"a wingspan of […]\" matches \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread, in a 1903 book",
+   "key_sha256": "7e51adcf8a58427c5f85e0fa579b78e59638186b1ab93ea63dea057e9c3139d5",
+   "note": "The ground is Coues, Key to North American Birds, 1903: 'extent 6.75'. In such keys 'extent' is the span of the spread wings, and 6.75 in is 17.1 cm, so the label's year, kind of source and figure match.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1e5fe9762cd3e77ef2d1443316fa0f3525db471c262e2d43cef58d2e4613209f",
+   "note": "Everything under the title is about size (length, wingspan, weight) or look (plumage, the sexes, young birds, tail, beak), so 'Size and look' claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "ea7c9c3c80371aa4d9c4cd4d84a20c3d3d0b621a7eb99b979edac8855cf5c749",
+   "note": "The quoted words 'eggs 5–9…' come from Coues, Key to North American Birds, vol. 1, 1903, p. 295, so 'A 1903 book says:' names the right kind of source and the right year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label names exactly that field.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "len-lead",
+   "kind": "fig",
+   "round": "26002",
+   "verdict": "doubt",
+   "line": "How long, on average: about 14 cm",
+   "key_sha256": "61e4dd8f1d648ec1ffe4e0169e317aab55a09aafbde5829b1e5ef134d08adb00",
+   "note": "The sentence says \"At about 14 […]\", so the figure, the unit and the hedge match. But the name \"on average\" claims more than the sentence: it gives a typical length, not an average.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryomanes bewickii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "26002",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “from Baja California to British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "bc6909defa1a84147f0f4792bea3870888d0ed0380b458d38e960ba1fa1dc8ba",
+   "note": "\"It is still […]\" names British Columbia as an end of where the bird is found, and T11 fills such an end when it joins other fills, as the line says it does. The grounds do not show the other fills, so the join is taken from the line; filling the whole land though the sentence speaks of the coast follows T4 and T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}
