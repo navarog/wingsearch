@@ -214,8 +214,12 @@ test('the line under a wingspan typed below every bird\'s says that no card hold
   await address(page, `?wingspan=0-${lowest - 1}`)
 
   // From 0 to 0, the very number of the hummingbird cards' data: the same line, and still none of them.
+  // The line and the counts are what they were, so the wait is for the address, which the typing changes,
+  // and for the page's pass after it (two frames, which that pass comes before).
   await rangeField(page, 'wingspan', 'from').fill('0')
   await rangeField(page, 'wingspan', 'to').fill('0')
+  await address(page, '?wingspan=0')
+  await page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
   await expect(rangeSays(page, 'wingspan'))
     .toHaveText(`No card holds such a number: the site’s birds have ${lowest} to ${highest} cm, or *.`)
   await lists(page, flightless, 0, 0)
