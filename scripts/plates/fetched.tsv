@@ -1442,3 +1442,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://ia902808.us.archive.org/28/items/cu31924022565174/cu31924022565174_hocr_searchtext.txt.gz	2026-12-16T21:34:52Z	258361	49a265c5ceada2f31f9dc1be2fe7ff43ab6b32aaf18651a2f243ec6b37a81a1f
 -	book	https://archive.org/metadata/cu31924022565174	2026-12-16T21:34:21Z	76322	ddce20a23642772c9b1a88f40e6f606f78709c03eb03eb10dba31af6a6b4e8ad
 -	species	https://species.wikimedia.org/wiki/Nyctidromus_albicollis	2026-12-16T22:35:37Z	82853	c90b12b744a8cbc0a779ae4476d92172941b1a411f80ee20c228ff05c72048be
+66	page	https://commons.wikimedia.org/wiki/File:Peucaea_cassinii.png	2026-12-11T23:43:34Z	88565	ef8e283587e6ed12c7e676a2ef08eae12bbc56a642089cdbc806a35219203cbd
+66	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Peucaea_cassinii.png/500px-Peucaea_cassinii.png	2026-12-09T15:55:23Z	243832	7582ec6dd789c9e61044ca21af2acaa83e9ec6887e36f000ac31183d8bd713ac

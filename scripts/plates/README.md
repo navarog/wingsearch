@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 703 plates: 663 birds and 40 hummingbirds; 555 are files of Wikimedia Commons and 148 are leaves of books at the Internet Archive. The scans of 49 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, and 3 held to be looked at again. 422 credits name who the scan comes from.
+The pack holds 704 plates: 664 birds and 40 hummingbirds; 556 are files of Wikimedia Commons and 148 are leaves of books at the Internet Archive. The scans of 49 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, and 3 held to be looked at again. 423 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -334,7 +334,7 @@ The ground says what must be true. The record says where that was read.
 | `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 529 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 54 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 57 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 58 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 24 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 | `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 10 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and
@@ -1258,7 +1258,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 192 plates of that kind have had their scene taken away since (the
+  any plate was edited. 193 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1523,6 +1523,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was made by
   17 December 2026 ("One figure of a page of a field key, tied to its bird by its printed number, in the pack since 17 December 2026: card 621", below), a row of that table too:
   the Common Pauraque (621);
+  it had no painted scene either and is counted for its credit's words: what
+  was taken away there is told in its row of the table;
+  and one more file of Wikimedia Commons, whose picture was made by
+  17 December 2026 ("A file whose data name a library and hold two addresses on its site, in the pack since 17 December 2026: card 66", below), a row of that table too:
+  the Cassin's Sparrow (66);
   it had no painted scene either and is counted for its credit's words: what
   was taken away there is told in its row of the table; six
   of the eighty-two others
@@ -2069,6 +2074,7 @@ masks:
 | Australian Ibis (266) | the plain cut took the white bodies of both birds and the pale sand under their feet for paper and kept the painted shore, sea and reeds: both birds stand by their own mask, the scene is taken away, and a soft patch of the sand stays under the front bird's feet and fades to nothing all round; the picture is cut again with a lower threshold so that this sand is whole | recut, background removed, edges softened |
 | Bat Falcon (608) | the plain cut took the upper bird's white throat for paper, so that the ground showed through it, and kept the scan's paper in the closed gaps between the leaves, the twig and the trunk and beside the lower bird's leg: the picture is cut again with a smaller hole area, which clears those gaps but for two small ones by the lower bird's tail, and the throat is solid by the bird's own mask inside a region round it | recut, background removed |
 | Common Pauraque (621) | the plain cut ended in a flat line through the tail's tip and the log and took the pale head, throat, neck, flank and tail feathers of the pen drawing for paper: the picture is cut again in a taller box so that the bird is whole and its log is kept but for some thin loose strokes that stand apart, which the cutter drops, the pale parts of the bird are whole again by the cutter's own numbers and, at head and neck up to the drawn line of the throat and the bill's base, by the bird's own outline, and the head of the page's next figure is cleared; the bird is not touched | recut, background removed |
+| Cassin's Sparrow (66) | the plain cut ends above the scan's lower edge and cuts through the toes of the lower foot, so the plate is cut again from the whole scan, which has that foot whole; the cutter takes the white of the throat, the breast and the belly and the pale edges of the tail's end for paper, so the bird's own mask stands in the cut's place and brings them back as the scan's own pixels, and a mask of the twig keeps the twig above and below the bird, with the line drawn between twig and bird; the twig's straight end at the scan's lower edge fades to nothing, while the bird's mask keeps the leg and the foot on the twig solid | recut, background removed, edges softened |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -2350,11 +2356,11 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-566 of the 703 plates have a larger picture: 566 from the scan's own pixels and none
+567 of the 704 plates have a larger picture: 567 from the scan's own pixels and none
 enlarged by an upscaler. 137 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 121 that were edited after the cut and have no larger picture of their edit
-(209 of the 330 plates that were edited after the cut have the larger picture of their edit: "An
+(210 of the 331 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
@@ -2403,9 +2409,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 330 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+Of the 331 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 313 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 314 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2446,8 +2452,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, two hundred and nine edited plates
-have the larger picture of their edit, and the pack has 566). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred and ten edited plates
+have the larger picture of their edit, and the pack has 567). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2477,13 +2483,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and nine larger
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and ten larger
 pictures of edited plates, the pack's larger pictures are 39.9 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 70 kB, so the pack has room for about two more.
+**When the 40 MB are full.** A larger picture is about 70 kB, so the pack has room for about one more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -6656,6 +6662,9 @@ the Spotted Owl's (card 226).
 One more file of Wikimedia Commons had its picture made by 17 December 2026, went through an edit
 after the cut and is told below ("One figure of a page of a field key, tied to its bird by its printed number, in the pack since 17 December 2026: card 621"):
 the Common Pauraque's (card 621).
+One more file of Wikimedia Commons had its picture made by 17 December 2026, went through an edit
+after the cut and is told below ("A file whose data name a library and hold two addresses on its site, in the pack since 17 December 2026: card 66"):
+the Cassin's Sparrow's (card 66).
 Two files of the twenty that came first have an edit too and were not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above),
@@ -8979,6 +8988,20 @@ One plate came into the pack on 17 December 2026: the Common Pauraque's (card 62
 **One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer and is shown as it is. Its row of the table of edited plates ("The edit", above) says what was done, and the fresh look names each:
 
 - the Common Pauraque (621): a pale ink dot of three pixels by three of the card's picture stays beside the tail's outer edge, which the card's size does not show, and a speck of nine pixels of the scan in the neck is half see-through at its lowest, which no view at the picture's own size shows; and of the log some thin loose strokes that stand apart from the rest are not shown
+
+### A file whose data name a library and hold two addresses on its site, in the pack since 17 December 2026: card 66
+
+One plate came into the pack on 17 December 2026: the Cassin's Sparrow's (card 66). It is the picture of a bird that had none: one sparrow on a twig, a figure of a plate of the atlas of Spencer Fullerton Baird's *The Birds of North America*, of 1860, in a file of Wikimedia Commons that the search by the bird's name found ("The plates found by the bird's name", above). The file holds that one figure, cut out of its sheet: its page gives the card's scientific name in its Description and is filed under the category of that name, so the record has no line under `species`. The card was not on the list of the cards that carry the sign that asks for hand-made art, and no sign changes with the plate.
+
+**The credit and the ground.** The credit is "artist not named · The Birds of North America · 1860", with the scan by Smithsonian Libraries, whom the Description of the file's page names as where the file was taken from. Two readings of the scan, made apart, give alike and for certain a figure number, "Fig. 2.", in the open paper above the bird's back, and nothing else: no title, no plate number, no signature and no line of a maker. The page's Author field names Spencer Fullerton Baird, who wrote the book; the credit does not call him the one who drew the bird. The plate stands on `old-publication`: the page's date field gives 1860, and the page states that the work's author died more than 70 years ago.
+
+**What the data inside the file say.** The page shows a table of the file's embedded data with seventeen rows. The record quotes sixteen of them under `pageSays.embedded`, each by its name with its value; the one row it leaves out, "Contact information", holds an e-mail address, and no record and no note of the pack quotes one. Three rows name Smithsonian Libraries: as the file's provider ("Credit/Provider"), as its source and as its author. Two rows hold an address each, both on that library's site, one under the words "Online copyright statement" and one under "Usage terms"; as the import reads a row, both speak of a copyright. It was answered on 16 December 2026 that such rows are treated as a library that is named as a scan's holder is on every plate: the plate stands on its own ground, the library is named in the credit, and the credit's note says what the file's data say. The record carries that in a note of the kind `file-data-terms-of-use` ("What the data inside a scan's file say of a provider and of terms of use", above), which quotes those five rows. The two addresses were not followed: what stands at them was not read, and the credit says neither that the library allows the use nor that it does not. No row of the table names software, the file's history lists one version, and the page says nothing of a change to the picture.
+
+**The picture.** The plain cut ended above the scan's lower edge and went through the toes of the lower foot, and it took the white of the throat, the breast and the belly and the pale edges of the tail's end for paper. The plate is cut again from the whole scan, which has the foot whole; the bird stands by its own mask, which brings the white parts back as the scan's own pixels, and the twig by a mask of its own, above and below the bird; the paper around them and the figure number are taken away; and the twig's straight end at the scan's lower edge fades to nothing, while the leg and the foot on the twig stay solid (its row of the table of edited plates). The larger picture, 451 by 286, is made of the scan's own pixels at their own size.
+
+**One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer and is shown as it is. Its row of the table of edited plates ("The edit", above) says what was done, and the fresh look names each:
+
+- the Cassin's Sparrow (66): paper of the scan stays inside the small loop of the upper foot's hind claw, about 3 by 6 pixels of the card's picture, which shows on a dark ground only; the hind claw of the lower foot is a thin grey line that is nowhere solid, and the bill's last pixels and one corner of the upper toes end soft, each softer than the scan has it; and the hair-thin tips of the twig, at its top and at the end of its fork, are clipped
 
 ## The American Bittern's wider scan
 
