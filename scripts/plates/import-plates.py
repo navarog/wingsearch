@@ -7454,10 +7454,16 @@ def stone_by_a_firm_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): no quoted words of the record of the book name {firm!r} with a word for putting on stone '
                          f'and a word for colouring: what the firm did is what the record says of its imprint, quoted')
     if firm:
-        died = [text(entry.get('who')) for entry in read.get('died') or [] if isinstance(entry, dict)]
+        # A year of death is looked for wherever a record keeps one: under "read.died", among the people whose life
+        # dates the record has from its page ("pageSays.people") and as the one the ground counts ("evidence.last").
+        evidence = record.get('evidence') if isinstance(record.get('evidence'), dict) else {}
+        died = [('read.died', text(entry.get('who'))) for entry in read.get('died') or [] if isinstance(entry, dict)]
+        died += [('pageSays.people', text(pair[0])) for pair in (record.get('pageSays') or {}).get('people') or []
+                 if isinstance(pair, (list, tuple)) and pair]
+        died.append(('evidence.last', text(evidence.get('last'))))
         credited = [text(each) for each in (drew(record) or [])] + [text(record.get('artist'))]
-        if any(plain(firm) in plain(who) for who in died if who):
-            found.append(f'"notes" ({kind}): the record gives a year of death for {firm!r} ("read.died"): a firm has none, and one who '
+        for where in dict.fromkeys(where for where, who in died if who and plain(firm) in plain(who)):
+            found.append(f'"notes" ({kind}): the record gives a year of death for {firm!r} ("{where}"): a firm has none, and one who '
                          f'has a year is counted by the ground')
         if any(plain(firm) in plain(who) for who in credited if who):
             found.append(f'"notes" ({kind}): the credit names {firm!r} ("artist"): the note is for a firm that the credit does not name')
@@ -7887,7 +7893,8 @@ def terms_of_use_problems(record, note, kinds):
     ("quotes") are rows of the table, each by its name ("row") and its value, each a row the record quotes under
     "pageSays.embedded" with the same value: a row whose name has "provider", the row "Source" and the row "Author",
     each of which holds the library's name, and two rows whose whole value is an address, both of one site. No other
-    row is quoted, and none that holds an e-mail address.
+    row is quoted, and none that holds an e-mail address; nor does the record quote such a row under
+    "pageSays.embedded", whether the note quotes it or not.
 
     The credit is given the library's name and the names of the two rows that hold an address, and its sentence says
     whom the file's data name as its provider, its source and its author, that they hold two addresses on that
@@ -7915,6 +7922,12 @@ def terms_of_use_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the record quotes a row of the page\'s table that names software ("pageSays.embedded", '
                      f'{SOFTWARE_ROW!r}): what the file\'s data say of a program is told by the note "{FILE_DATA_SOFTWARE}", which then '
                      f'stands beside this one')
+    # An e-mail address is looked for in the record's own rows too, not only in those the note quotes.
+    quoted_rows = {text(quote.get('row')) for quote in note.get('quotes') or [] if isinstance(quote, dict)}
+    mailed = [name for name, words in embedded.items() if AN_EMAIL_ADDRESS.search(text(words)) and name not in quoted_rows]
+    if mailed:
+        found.append(f'"notes" ({kind}): the record quotes the row {mailed[0]!r} of the page\'s table, which holds an e-mail address '
+                     f'("pageSays.embedded"): no record and no note quotes one, and the row is left out')
     unquoted = quotes_problems(kind, note)
     found += unquoted
     if not unquoted:

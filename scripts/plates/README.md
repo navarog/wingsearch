@@ -4754,7 +4754,8 @@ somebody else whom the plate prints and for whom no year was read, in the form `
 or in this note, and in no other case.
 
 The import refuses the note on another ground, on a file of Wikimedia Commons, with a name that
-is no firm's, where the record gives a year of death for the firm or the words quoted for it hold
+is no firm's, where the record gives a year of death for the firm (wherever a record keeps one:
+`read.died`, `pageSays.people`, `evidence.last`) or the words quoted for it hold
 a year, where the credit names the firm, where `evidence.others` names it too, with two readings
 that differ beyond the letters they doubt, with one reading, with a bracket that holds more than
 one sign, with an imprint that does not hold the firm's name or its two words for what the firm
@@ -4893,7 +4894,8 @@ The import refuses the note on a leaf of a book; with a library that the credit 
 that speak of terms of use hold no plate back only where the plate stands on a ground of its
 own; on a record whose page's table has a row that names software, unless the note for that
 (`file-data-software`) stands beside this one; with a row that the record does not quote, a row
-twice, or words of another field; with a row that holds an e-mail address; without one of the
+twice, or words of another field; with a row that holds an e-mail address, whether the note
+quotes it or the record alone does (`pageSays.embedded`); without one of the
 three rows that name the library, or with one that names somebody else; with one address or
 three, or two of two sites; with any other row; and with a sentence or anything else typed into
 it, what the terms are among that.
