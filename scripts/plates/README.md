@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 698 plates: 658 birds and 40 hummingbirds; 553 are files of Wikimedia Commons and 145 are leaves of books at the Internet Archive. The scans of 49 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, and 3 held to be looked at again. 419 credits name who the scan comes from.
+The pack holds 699 plates: 659 birds and 40 hummingbirds; 553 are files of Wikimedia Commons and 146 are leaves of books at the Internet Archive. The scans of 49 of them are under a licence that asks for credit, 45 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, 1 whose page says that the plate shows another bird, and 3 held to be looked at again. 420 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -222,19 +222,19 @@ The record of such a plate is the same record, read from other files:
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (80 of the plates from books that have a record: an older
+  the tie. Where they hold neither (81 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, a name that is no
   longer the bird's at all, or, on the card of a race, the name of the species alone), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 57 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 58 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
   or the list of names of the plate's account in the same volume (for the Greylag Goose's, card 143, whose plate is lettered *Anser ferus*, the account's list begins with *Anas anser*, which Wikispecies has as the name the card's *Anser anser* was first described under, so that its line says that its last step rests on Wikispecies), for two plates a list of the volume's own
   (its list of illustrations for Cassin's Finch's, card 65, below, and its lists of the birds collected and of its plates
   for the Verdin's, card 700, which give the figure under another genus, so that the line says that its last step rests
-  on Wikispecies), and for twenty-three plates a second
+  on Wikispecies), and for twenty-four plates a second
   book (Gould's own *Handbook to the Birds of Australia* of 1865 for Lewin's Honeyeater, whose
   plate prints *Ptilotis chrysotis*, and for the Noisy Miner, whose plate prints *Myzantha garrula*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
   plate in Temminck is headed *Falco leucopterus*; and the British Museum's *Catalogue of the
-  Birds* for sixteen plates of Audubon, of Cassin, of Gould, of Spix and of Temminck, each of which a volume of the
+  Birds* for seventeen plates of Audubon, of Cassin, of Elliot, of Gould, of Spix and of Temminck, each of which a volume of the
   Catalogue enters by its book, volume and plate number: eight under the name the card has, among
   them the Red-Legged Seriema, whose plate in Temminck is lettered *Cariama de Marcgrave* and
   whose text is headed *Dicholophus cristatus*, and the Greater Flamingo, whose plate in Gould is lettered *Phoenicopterus ruber*, a name that the Catalogue lists there as not Linnaeus's bird of that name, and the Plain Chachalaca, whose plate in Cassin is lettered *Ortalida poliocephala*, a name that the Catalogue lists there as not Wagler's bird of that name; the
@@ -266,7 +266,8 @@ The record of such a plate is the same record, read from other files:
   and Hartert's *Die Vögel der paläarktischen Fauna* alone for the Great Grey Owl, whose plate in Gould is lettered *Strix Lapponica* and *Surnia cinerea* under its English title: Hartert has *Strix lapponica* as the name of the Lapland race of *Strix nebulosa* and *Strix cinerea* among the names of its American race;
   and the Qupanuaq, whose plate in Audubon is lettered *Harris' Finch*: the Catalogue enters that plate as *Fringilla harrisii* among the names of the species it heads *Zonotrichia querula*;
   and the Lazuli Bunting, whose plate in Audubon is lettered *Lazuli Finch*: the Catalogue enters that plate under the species it heads *Cyanospiza amœna* and gives *Passerina amœna*, Gray, among the names of the same bird;
-  and the Australian Ibis, whose scan cuts off the plate's title and whose leaf of text in Gould is headed *Threskiornis strictipennis*: the Catalogue enters that plate, by its book, its volume and its plate number, under that name in the list of names of the species it heads *Ibis molucca*, which Wikispecies has as the name the card's *Threskiornis moluccus* was first described under, so that this line too says that its last step rests on Wikispecies; its record has two notes beside the line, `printed-name-cut-off` and `name-tie-catalogue-plate`, so that the credit says what was read and what was not).
+  and the Australian Ibis, whose scan cuts off the plate's title and whose leaf of text in Gould is headed *Threskiornis strictipennis*: the Catalogue enters that plate, by its book, its volume and its plate number, under that name in the list of names of the species it heads *Ibis molucca*, which Wikispecies has as the name the card's *Threskiornis moluccus* was first described under, so that this line too says that its last step rests on Wikispecies; its record has two notes beside the line, `printed-name-cut-off` and `name-tie-catalogue-plate`, so that the credit says what was read and what was not;
+  and the Bat Falcon, whose plate in Elliot is lettered *Falco aurantius*, a name that was first given to another falcon: the Catalogue enters that plate under that name in the list of names of the species it heads *Falco albigularis*, whose list holds the card's *Falco rufigularis*; its record has a note beside the line, `name-tie-catalogue-plate` in its form for a leaf that letters the name itself).
   Six more plates from books print neither name of their cards and have no line under `species`: the
   Forster's Tern's (card 126, `name-tie-book-other-file`), the Greater Prairie-Chicken's (card 139,
   `name-tie-unlettered`), the Inca Dove's (card 154, `name-tie-list`), the Northern Bobwhite's (card
@@ -334,7 +335,7 @@ The ground says what must be true. The record says where that was read.
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 57 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 24 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
-| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 9 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and
+| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 10 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and
 `read.date`: the words that give each year, each with the page it was read on |
 | `made-by-1849` | the sheet is a drawing or a painting of which its page tells no print and no publication, it was made in 1849 or earlier, and its page states the public domain; so whoever made it cannot have died after 1955, which is more than 70 years ago | 1 | a file of Wikimedia Commons, never a leaf of a book; `pageSays.licence`: the page's statement of the public domain (a notice that no known restrictions exist is none); `evidence.made`: `"drawing"` or `"painting"`, and `read.made`: the page's words that say so, each with its field; a `date` that is a year, or a span of years, of making, 1849 or earlier, quoted from the date field of its page (`read.date`), and the same year in `evidence.latest`; no publisher, no place and no year of a publication, no quoted words that speak of a print, no year of a death, and no `licence` |
 
@@ -2051,6 +2052,7 @@ masks:
 | Willie-Wagtail (356) | the plain cut took the white belly for paper, so that the ground showed through the bird, and ended the branch in straight cuts at the sheet's left and bottom: the bird's own mask stands over the belly inside three regions whose sides lie on bare paper or inside the bird, and the branch fades to nothing at the left and at the bottom; the sheet has bare paper behind the bird and no painted background, and the branch is otherwise as the plain cut has it, without its pale lit side and with the twig's base a little apart from the trunk | background removed, edges softened |
 | Mandarin Duck (409) | the plain cut kept the scan's paper in the gap between the two legs, a piece of the print's small line of lettering under the left end of the bank and a speck of the page under the water: the cut is made again with a smaller number for closed gaps, which clears the paper between the legs and opens nothing of the white belly or of the head's white stripe, and the piece of lettering and the speck are taken away where they lie on bare paper; the duck, the bank it stands on and the water under it are as the cutter cut them, and nothing is drawn | recut, background removed |
 | Australian Ibis (266) | the plain cut took the white bodies of both birds and the pale sand under their feet for paper and kept the painted shore, sea and reeds: both birds stand by their own mask, the scene is taken away, and a soft patch of the sand stays under the front bird's feet and fades to nothing all round; the picture is cut again with a lower threshold so that this sand is whole | recut, background removed, edges softened |
+| Bat Falcon (608) | the plain cut took the upper bird's white throat for paper, so that the ground showed through it, and kept the scan's paper in the closed gaps between the leaves, the twig and the trunk and beside the lower bird's leg: the picture is cut again with a smaller hole area, which clears those gaps but for two small ones by the lower bird's tail, and the throat is solid by the bird's own mask inside a region round it | recut, background removed |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -2332,11 +2334,11 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-561 of the 698 plates have a larger picture: 561 from the scan's own pixels and none
+562 of the 699 plates have a larger picture: 562 from the scan's own pixels and none
 enlarged by an upscaler. 137 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 121 that were edited after the cut and have no larger picture of their edit
-(204 of the 325 plates that were edited after the cut have the larger picture of their edit: "An
+(205 of the 326 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
@@ -2385,9 +2387,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 325 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+Of the 326 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 308 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 309 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2428,8 +2430,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, two hundred and four edited plates
-have the larger picture of their edit, and the pack has 561). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred and five edited plates
+have the larger picture of their edit, and the pack has 562). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2459,13 +2461,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and four larger
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and five larger
 pictures of edited plates, the pack's larger pictures are 39.5 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 70 kB, so the pack has room for about eight more.
+**When the 40 MB are full.** A larger picture is about 70 kB, so the pack has room for about seven more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -8594,6 +8596,20 @@ One plate came into the pack on 17 December 2026: the Australian Ibis's (card 26
 **One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer and is shown as it is. Its row of the table of edited plates ("The edit", above) says what was done, and the fresh look names each:
 
 - the Australian Ibis (266): the second bird has no legs because the plate draws none, and it reads as a bird standing behind the first; the fringe of the black plumes and the hanging tuft of the breast keep painted ground between their strands and lose strand ends under one pixel of the card's picture wide; and one-pixel pinholes sit where the mask's entries meet, which show only when the larger picture is enlarged ten times
+
+### A leaf that letters the name of another falcon and the imprint of a firm, in the pack since 17 December 2026: card 608
+
+One plate came into the pack on 17 December 2026: the Bat Falcon's (card 608). It is the plate of a bird that had none: Joseph Wolf's plate of two falcons on a branch from the second volume of Daniel Giraud Elliot's *The New and Heretofore Unfigured Species of the Birds of North America* (1869), leaf n20 of the volume's scan at the Internet Archive, from Smithsonian Libraries. The card stood on the list of the cards that carry the sign that asks for hand-made art, and left it with this plate.
+
+**The name.** The plate letters *Falco aurantius*, as two readings of the scan, made apart, give it letter for letter; it bears no English name and no number. That name was first given, by Gmelin in 1788, to another falcon: the British Museum's *Catalogue of the Birds* (vol. 1, 1874) has it as the heading of the species that follows the one it takes this plate for. The record says so (`nameOfAnother`, with the Catalogue's words under `read.name`), and the credit says that the name was first another bird's. The same Catalogue enters this very plate, "Elliot, B. N. Am. ii. pl. xxxii. (1869)", which a machine read as "B. K. Am." and "pi.", in a line that begins "Falco aurantius, Licht.", in the list of names of the species it heads *Falco albigularis*; and the same list holds *Falco rufigularis*, Daud., the card's scientific name. The plate's number, XXXII, is from the volume's list of plates, as two readings of that leaf's picture give the line from its dash on (one of the two doubts a figure of the line's own number, which the note therefore gives in neither reading). The record carries the tie in a note of the kind `name-tie-catalogue-plate`, in its form for a leaf that letters the name itself ("A credit says what is not known", above), and has its line under `species`. The picture of the leaf with the list of plates is a row of a book in the fetch table, read by the note alone. **What speaks against the tie** is in the line under `species`: of the four names the plate's own account gives its bird, two stand in the Catalogue under the next species, one under this one and one in neither list. That the Catalogue's plate is this plate, and that its list is right, stay judgements of the words quoted; no present-day authority was asked.
+
+**The credit and the ground.** The record of the book names Joseph Wolf as an artist of its plates, with his years, 1820 to 1899, and the plate's own account calls the picture the work of his pencil. The small line under the picture's lower left corner was read twice, by the shapes of its words and not for certain letter for letter, so the record has the note `maker-unsure`, as it came, and the credit names the artist the record of the book gives. At the lower right corner the plate letters the imprint of a firm, Bowen & Co. of Philadelphia, as having put it on stone and coloured it; the record of the book names the firm as its printer and says that all plates bear its imprint. A firm has no year of death, and both readings of the imprint doubt letters of it, so the firm stands in a note (`stone-by-a-firm`) and the plate stands on the ground of a painter who died by 1955 (`died-by-1955`). **It is the first plate of the pack whose painter died by 1925 on that ground**: its credit's line says that Joseph Wolf died in 1899, more than 70 years ago, and that the plate was published in 1869, before 1929. The pack shows another plate of the same work, the Western Screech-Owl's (card 596), on the ground of makers who died more than 100 years ago, with a record that quotes the firm's imprint as read on its plate and counts the one who drew it alone. Which of the two holds for a firm that a plate letters as having put it on stone was not settled here: each record stands as it was written.
+
+**The picture.** The plain cut took the upper bird's white throat for paper, so that the ground showed through it, and kept the scan's paper in the closed gaps between the leaves, the twig and the trunk and beside the lower bird's leg. The picture is cut again with a smaller hole area (the record's `cut`), which clears those gaps but for two small ones by the lower bird's tail, and the throat is solid by the bird's own mask inside a region round it, with the scan's own pixels (its row of the table of edited plates). The larger picture, 644 by 926, is made of the scan's own pixels.
+
+**One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer and is shown as it is. Its row of the table of edited plates ("The edit", above) says what was done, and the fresh look names each:
+
+- the Bat Falcon (608): two small rests of the scan's paper stay in closed gaps between the lower bird's tail, the leaves and the trunk, about 5 by 7 and 5 by 9 pixels of the card's picture, which show only on a dark ground or enlarged; and the outline has a step of under 2 pixels of the scan where the region's lower side crosses the upper bird's breast
 
 ## The American Bittern's wider scan
 

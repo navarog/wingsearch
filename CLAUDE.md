@@ -9782,7 +9782,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (561 of the 698; see "The larger picture" under "The historical plates"):
+    where the plate has one (562 of the 699; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -17002,15 +17002,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-698 public-domain plates from old bird books (658 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+699 public-domain plates from old bird books (659 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 18.5 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 698 of the 747 bird and hummingbird cards (93.4%).
-561 of the 698 plates have a larger picture for a card's page as well,
+a plate for 699 of the 747 bird and hummingbird cards (93.6%).
+562 of the 699 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
 39.5 MB,
 which no list names and only that page asks for ("The larger picture" below).
-553 are files of Wikimedia Commons and 145 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+553 are files of Wikimedia Commons and 146 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 49 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 5 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -17079,7 +17079,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (265 kB, 27 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (51 of the 698 show no work,
+  artist · work · year (51 of the 699 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -17115,7 +17115,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 419 of the 698),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 420 of the 699),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -17223,7 +17223,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     (`nameOfAnother` in the record and in the credit, `NAME_OF_ANOTHER` with `{name}` where the name goes).
     It is drawn with the three and marked as they are: English, and said so, in a language that has no words for it.
     A reader who looks such a name up finds the other bird, so the credit says it.
-    Three plates have it,
+    Four plates have it,
     the Double-Crested Cormorant's (card 99):
     Audubon's octavo edition heads its account *Phalacrocorax dilophus*,
     and the British Museum's *Catalogue of the Birds* enters the plate under *Phalacrocorax auritus*,
@@ -17244,6 +17244,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     read here as `(nec Wagl.)`:
     not Wagler's bird of that name.
     For this plate the Catalogue's entry is also what ties it to the card.
+    The Bat Falcon's (card 608) has it too:
+    Elliot's *The New and Heretofore Unfigured Species of the Birds of North America* letters the plate *Falco aurantius*,
+    and the British Museum's *Catalogue of the Birds* has that name,
+    with Gmelin's authorship,
+    as the heading of the species that follows the one in whose list of names it enters the plate.
+    For this plate too the Catalogue's entry is what ties it to the card, and a note of its record says so (`name-tie-catalogue-plate`).
     The import takes the field only where the record quotes the name twice under `read.name`:
     where the plate or its own book gives it,
     and where another fetched text says whose it was first,
@@ -17689,12 +17695,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (80 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (81 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 57 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 58 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
   the volume's own lists of the birds collected and of its plates for card 700,
-  and a second book for twenty-three cards).
+  and a second book for twenty-four cards).
   Six more plates from books print neither name of their cards and have no line under `species`:
   the Forster's Tern's (card 126, `name-tie-book-other-file`),
   the Greater Prairie-Chicken's (card 139, `name-tie-unlettered`),
@@ -17726,14 +17732,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The twenty-three are cards 151,
+  The twenty-four are cards 151,
   305,
   317,
   395,
   466,
-  479 and 602 and the sixteen whose plate the British Museum's *Catalogue of the Birds* enters by book,
-  volume and plate number (55, 70, 98, 119, 138, 159, 266, 316, 385, 442, 491, 660, 665, 673, 693 and 708).
-  Nine of the sixteen stand there under the card's scientific name.
+  479 and 602 and the seventeen whose plate the British Museum's *Catalogue of the Birds* enters by book,
+  volume and plate number (55, 70, 98, 119, 138, 159, 266, 316, 385, 442, 491, 608, 660, 665, 673, 693 and 708).
+  Nine of the seventeen stand there under the card's scientific name.
+  The Bat Falcon's (608),
+  whose plate in Elliot is lettered *Falco aurantius*,
+  stands in an account that the Catalogue heads *Falco albigularis* and whose list of names has the card's *Falco rufigularis*;
+  its record has a note beside the line (`name-tie-catalogue-plate`, in its form for a leaf that letters the name itself).
   The Lazuli Bunting's (159),
   whose plate in Audubon is lettered *Lazuli Finch*,
   stands in an account that the Catalogue heads *Cyanospiza amœna* and whose list of names has the card's *Passerina amoena*,
@@ -17789,9 +17799,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A note on how a name is tied quotes the page of Wikispecies for the card's species too, and needs no such line: the test holds that page to being a row of the fetch table.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
   `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.
-  Four plates from books say `review` instead:
+  Five plates from books say `review` instead:
   the California Scrub-Jay's (card 583),
-  the Franklin's Gull's (card 127) and the Northern Bobwhite's (card 174),
+  the Franklin's Gull's (card 127),
+  the Northern Bobwhite's (card 174) and the Bat Falcon's (card 608),
   which stand on the ground `died-by-1955`,
   and the Inca Dove's (card 154),
   whose print names its maker in a line that could not be read for certain,
@@ -18128,7 +18139,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  561 of the 698 plates have a larger picture: 561 from the scan's own pixels and none enlarged by an upscaler.
+  562 of the 699 plates have a larger picture: 562 from the scan's own pixels and none enlarged by an upscaler.
   137 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -18173,9 +18184,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    204 of the 325 plates that were edited after the cut have the larger picture of their edit.
+    205 of the 326 plates that were edited after the cut have the larger picture of their edit.
     17 have a scan that gives none worth its file.
-    **Each of the other 308 was looked at before it came in**,
+    **Each of the other 309 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -18799,10 +18810,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the leaf of the Forster's Tern's plate,
   and the record of the book that the Western Screech-Owl's plate is from,
   and the leaf of the Spotted Towhee's plate and the record of the book that the Spotted Towhee's plate is from,
-  and the leaf of the Australian Ibis's plate and the leaf of text that follows it),
+  and the leaf of the Australian Ibis's plate and the leaf of text that follows it,
+  and the leaf of the Bat Falcon's plate and the text of the scan of the book that the Bat Falcon's plate is from),
   one on the 14th (the leaf of the Mountain Bluebird's plate),
   one on the 15th (the leaf of the Western House Martin's plate),
-  and the last two on the 16th (the text of the scan of the book that the Australian Ibis's plate is from and the leaf with that book's list of plates),
+  and the last three on the 16th (the text of the scan of the book that the Australian Ibis's plate is from and the leaf with that book's list of plates,
+  and the leaf with the list of plates of the book that the Bat Falcon's plate is from),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -20530,6 +20543,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and nothing quotes it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE` in `plates.service.ts`).
   No plate came in with the kind itself.
+  The Australian Ibis's plate (card 266) carries the note since 17 December 2026, which came into the pack with it.
   **That kind has a second form** (answered on 17 December 2026), for a leaf that letters the name itself, where the list of names under the catalogue's one heading holds the card's scientific name.
   The note then says that the plate gives the name (`by`: `plate`) and has the plate's lettering as each of two readers read it (`readings`),
   alike,
@@ -20568,6 +20582,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The form for a leaf on which no name was read stands as it was.
   Its second wording is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED` in `plates.service.ts`).
   No plate came in with the form itself.
+  The Bat Falcon's plate (card 608) carries a note of this form since 17 December 2026, which came into the pack with it.
   `printed-name-cut-off`:
   a printed name that the scan cuts off;
   the scan of a leaf of a book ends above the foot of the plate's title,
@@ -20612,6 +20627,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The picture of the leaf of text is a row of a book in the fetch table as the picture of the list of plates is (`leaf`).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_PRINTED_NAME_CUT_OFF` in `plates.service.ts`).
   No plate came in with the kind itself.
+  The Australian Ibis's plate (card 266) carries the note since 17 December 2026, which came into the pack with it.
   `maker-line-cut-off`:
   a maker's line that the scan cuts off;
   the scan of a leaf of a book ends in the plate's lower margin and cuts off the small line where the plates of the book name who drew them and put them on stone,
@@ -20646,6 +20662,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a role or a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_CUT_OFF` in `plates.service.ts`).
   No plate came in with the kind itself.
+  The Australian Ibis's plate (card 266) carries the note since 17 December 2026, which came into the pack with it.
   `stone-by-a-firm`:
   a firm that the plate letters as having put it on stone and coloured it;
   beside the line of the one who drew it,
@@ -20688,6 +20705,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and in no other case.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_STONE_BY_A_FIRM` in `plates.service.ts`).
   No plate came in with the kind itself.
+  The Bat Falcon's plate (card 608) carries the note since 17 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
