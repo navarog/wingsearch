@@ -223,6 +223,13 @@
     transition: opacity .16s ease var(--ws-hop);
 }
 
+// Doors that show the keyboard do not wait: the keyboard goes with a link to its twin at the
+// change, and its ring is not drawn on doors that are not there yet. The bird then comes home in
+// front of them.
+.band.flies[data-head='growing'] .doors:has(:focus-visible) {
+    transition: none;
+}
+
 // A visitor who asked for less motion is shown the change of form plainly: nothing fades.
 @media (prefers-reduced-motion: reduce) {
     .band[data-head='thinning'] .tagline,

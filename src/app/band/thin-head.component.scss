@@ -200,6 +200,12 @@
     transition: opacity .14s ease var(--ws-hop), transform .2s cubic-bezier(.3, 1.7, .6, 1) var(--ws-hop);
 }
 
+// Doors that show the keyboard do not wait for the bird. The keyboard goes with a link to its twin
+// at the change (head-form.ts), and its ring is not drawn on doors that are not there yet.
+.twin[data-head='thinning'] .doors:has(:focus-visible) {
+    transition: none;
+}
+
 // Going tall. The doors go first and the name slides back up. The bird hops home the way it came:
 // up beside the field, then along the top of the field to its perch, turned to face its way.
 .home[data-head='growing'] .wordmark {
