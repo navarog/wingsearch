@@ -6016,6 +6016,40 @@ test('a note says which numbered figure of its sheet a picture is, and that it w
             ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
         ])
     })
+    // The other kind whose "name" is no name of a bird is the note on a signature, whose "name" is the signature's word.
+    // It is for a file of Wikimedia Commons and is refused on the made-up leaf of a book for that alone, so it is tried
+    // on the file of the pack on which the signature's own test stands, changed as that test changes it, with the
+    // figure's note beside the signature's. A right record is taken although the signature's word stands in the line
+    // of another figure, with the credit it has without the word there; and a line for the picture's figure that
+    // letters another bird and ends with the signature's word is refused: the word ties no name to the card's bird.
+    const signedId = foundByName.find(key => key in plates && !everything[key].notes && !everything[key].printedName && !everything[key].nameOfAnother && everything[key].ground === 'artist'
+        && !everything[key].licence && !(key in (decisions.credit ?? {})))
+    assert.ok(signedId, 'no file of the pack to try the signature\'s kind on')
+    const person = 'https://commons.wikimedia.org/wiki/Category:Ann_van_Example'
+    const signed = { kind: 'maker-by-signature', name: 'Example', readings: ['v. Exampl[e] | [v]Example Del: 1[8]2[4]', 'v. Example | [v] Example Del: 182[4]'],
+        quotes: [{ field: 'Artist', words: 'Unknown author' }, { in: person, words: 'Member of a made-up commission (1820–1829)' }, { in: person, words: 'Date of death 17 April 1829' }] }
+    const cardsName = everything[signedId].scientific
+    const besideASignature = (lines, own) => runImport(changed(signedId, plate => {
+        plate.artist = 'Ann van Example'
+        delete plate.work
+        delete plate.read.work
+        plate.evidence = { last: 'Ann van Example', died: 1829, names: 'printed', read: 'the drawing\'s own signature, and the page of the person for the year of death' }
+        plate.read.artist = [{ on: 'plate', words: 'Example Del:' }]
+        plate.read.died = [{ who: 'Ann van Example', died: 1829, in: person, words: 'Date of death 17 April 1829' }]
+        plate.pageSays = { ...plate.pageSays, artist: 'Unknown author', people: [['Ann van Example', 1829]] }
+        plate.read.name = [...plate.read.name, { on: 'plate', words: own }]
+        plate.notes = [structuredClone(signed), { kind: KIND, figure: '2', readings: [[...lines], [...lines]],
+            quotes: plate.read.name.filter(quote => quote.field).map(({ field, words }) => ({ field, words })) }]
+    }), { mode: [] })
+    const wordInNoLine = await besideASignature(['1 Ardea exilis.', `2 ${cardsName}.`, '3'], `2 ${cardsName}.`)
+    assert.equal(wordInNoLine.code, 0, wordInNoLine.stderr)
+    const wordInAnotherLine = await besideASignature([`1 Ardea exilis. ${signed.name}`, `2 ${cardsName}.`, '3'], `2 ${cardsName}.`)
+    assert.equal(wordInAnotherLine.code, 0, wordInAnotherLine.stderr)
+    assert.deepEqual(wordInAnotherLine.written.credits[signedId], wordInNoLine.written.credits[signedId])
+    assert.deepEqual(wordInAnotherLine.written.credits[signedId].notes, [{ kind: 'maker-by-signature', name: signed.name }, { kind: KIND, figure: '2', figures: '3' }])
+    const wordForTheBird = await besideASignature(['1 Ardea exilis.', `2 Ardea stellaris. ${signed.name}`, '3'], `2 Ardea stellaris. ${signed.name}`)
+    assert.notEqual(wordForTheBird.code, 0, 'a line for the figure that letters another bird and ends with the signature\'s word: the import took it')
+    assert.match(wordForTheBird.stderr, /"notes" \(one-figure-of-several\): the legend's line for figure 2 \('2 Ardea stellaris\. Example'\) holds neither a name of the card /)
     // The sentence says which figure of how many, and of no other figure that it is, or is not, the card's bird.
     const sentence = NOTE_SENTENCES[KIND][1]
     assert.match(sentence, /^This picture is figure \{figure\} of the \{figures\} on its sheet; the print letters the others with other names, /)
