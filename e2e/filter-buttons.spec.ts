@@ -136,9 +136,11 @@ const atRest = (page: Page) => page.evaluate(selector => new Promise<void>((done
   requestAnimationFrame(look)
 }), TILES)
 
-async function openPanel(page: Page, at = './') {
+/** The list with the filters open. `holds` says a list that an address opens without a card. */
+async function openPanel(page: Page, at = './', holds: 'cards' | 'no card' = 'cards') {
   await page.goto(at)
-  await expect(tiles(page).first()).toBeVisible()
+  if (holds === 'cards') await expect(tiles(page).first()).toBeVisible()
+  else await expect(page.locator('app-search h1')).toHaveText('0 cards')
   await openFilters(page)
   await atRest(page)
 }
@@ -230,7 +232,10 @@ test('in every group of one-value tiles the first click keeps what was clicked, 
   await openPanel(page)
   const all = { birds: BIRDS.length, hummingbirds: HUMMINGBIRDS.length }
   const figures = async () => ({ birds: await figure(page, 'birds'), hummingbirds: await figure(page, 'hummingbirds') })
-  const count = (keep: (bird: Bird) => boolean) => ({ birds: BIRDS.filter(keep).length, hummingbirds: HUMMINGBIRDS.filter(keep).length })
+  // A hummingbird card shows the way its beak points, and neither a power nor a nest: of these groups
+  // it is in the list for a beak alone (src/app/store/bird-filter.ts).
+  const count = (id: Group, keep: (bird: Bird) => boolean) =>
+    ({ birds: BIRDS.filter(keep).length, hummingbirds: id === 'beak' ? HUMMINGBIRDS.filter(keep).length : 0 })
   const left = (bird: Bird) => ['L', 'LL', 'LR'].includes(bird['Beak direction'])
   const right = (bird: Bird) => ['R', 'LR'].includes(bird['Beak direction'])
   const neither = (bird: Bird) => bird['Beak direction'] === 'N'
@@ -250,7 +255,7 @@ test('in every group of one-value tiles the first click keeps what was clicked, 
       const [written, chip, word] = says(name)
       await tile(page, name).click()
 
-      await expect.poll(figures, `after a click on ${name}`).toEqual(count(keeps(name)))
+      await expect.poll(figures, `after a click on ${name}`).toEqual(count(id, keeps(name)))
       await expect.poll(() => pressed(page, names), `after a click on ${name}`).toEqual([name])
       await expect(groupSays(page, id), `after a click on ${name}`).toHaveText(word)
       await expect.poll(() => address(page)).toBe(written)
@@ -925,11 +930,12 @@ test.describe('an address from before', () => {
     await context.close()
   })
 
-  test('with no colour at all opens the list without a bird, as it did, and a click then shows that colour', async ({ page }) => {
-    await openPanel(page, './?power=')
+  // It opened without a bird and with every bonus card. A filter for a bird lists no bonus card now.
+  test('with no colour at all opens the list without a card, and a click then shows that colour', async ({ page }) => {
+    await openPanel(page, './?power=', 'no card')
 
     expect(await figure(page, 'birds')).toBe(0)
-    expect(await figure(page, 'bonus cards')).toBeGreaterThan(0)
+    expect(await figure(page, 'bonus cards')).toBe(0)
     await expect.poll(() => pressed(page, POWER_NAMES)).toEqual([])
     // No colour is in the list. The filters say that it is the colours that leave the list
     // without a bird, at the head of their group, and one chip offers the way back, as for every

@@ -70,6 +70,9 @@ test('every door of the filter asks the flag', () => {
     'src/app/store/app.reducer.ts': /const fanArtOnly = fanArtFilter\(\) && !!query\.fanArt\b/,
     'src/app/store/view-address.ts': /fanArtFilter\(\) \|\| !asked\.query\.fanArt \? asked :[\s\S]*if \(!fanArtFilter\(\)\)\s*query\.fanArt = false/,
     'src/app/store/sentence-search.ts': /TERMS\.filter\(\(\{ filter \}\) => fanArt \|\| !filter\.fanArt\)[\s\S]*vocabulary\.fanArt !== fanArtFilter\(\)/,
+    // No door of the filter, and it reads the filter's field: the rule that says whether a filter for a bird
+    // is set, by which the bonus cards and the hummingbirds leave the list. The hidden filter is none.
+    'src/app/store/bird-filter.ts': /fanArt: \{ set: query => fanArtFilter\(\) && !!query\.fanArt\b/,
   }
   for (const [file, asks] of Object.entries(doors)) {
     const text = code(read(file))

@@ -506,7 +506,10 @@ describe('a search read as a sentence', () => {
         it('shows the panel\'s own result again once the sentence is gone', () => {
             const after = searchFrom(search('cheap birds that tuck', forestBowl), '', forestBowl)
 
-            expect(idsOf(panelOnly).length).toBe(171)
+            // The panel's forest birds with a bowl nest. The 61 bonus cards that used to be listed with
+            // them are not: the panel's filters are for a bird (bird-filter.ts).
+            expect(idsOf(panelOnly).length).toBe(110)
+            expect(panelOnly.displayedStats.bonusCards).toBe(0)
             expect(idsOf(after)).toEqual(idsOf(panelOnly))
             expect(after.understood).toBeNull()
         })
