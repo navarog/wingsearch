@@ -19693,7 +19693,6 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a work or a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_HAND_NOTE_OF_A_BOOK` in `plates.service.ts`).
   No plate came in with the kind itself.
-  The Mandarin Duck's plate (card 409) carries the note since 16 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

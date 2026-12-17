@@ -1503,7 +1503,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   it had no painted scene either and is counted for its credit's words: what
   was taken away there is told in its row of the table;
   and one more file of Wikimedia Commons, whose picture was made on
-  15 December 2026 ("A print with a note by hand that seems to name a book, in the pack since 16 December 2026: card 409", below), a row of that table too:
+  15 December 2026 ("A print of the collection Iconographia Zoologica whose page names its book, in the pack since 16 December 2026: card 409", below), a row of that table too:
   the Mandarin Duck (409);
   it had no painted scene either and is counted for its credit's words: what
   was taken away there is told in its row of the table; six
@@ -4546,8 +4546,7 @@ the two readings as two lines and with one reading, with words that the record d
 for its work or words of another page, where the quoted words do not hold the work the credit
 names, on a record that names no work, and with a name of a book, a work, a sentence or anything
 else typed into it. No plate came in with the kind itself, and the rule is shown on a file of
-the pack whose record quotes its page for its work. The Mandarin Duck's plate (card 409) carries the
-note since 16 December 2026, which came into the pack with it.
+the pack whose record quotes its page for its work.
 
 ### How a name is tied
 
@@ -6070,7 +6069,7 @@ One more file of Wikimedia Commons, for a bird whose first file the hand review 
 by 15 December 2026, went through an edit after the cut and is told below ("The drawing of an album that is the first plate on the ground of a sheet made by 1849, in the pack since 16 December 2026: card 356"):
 the Willie-Wagtail's (card 356).
 One more file of Wikimedia Commons had its picture made on 15 December 2026, went through an edit
-after the cut and is told below ("A print with a note by hand that seems to name a book, in the pack since 16 December 2026: card 409"):
+after the cut and is told below ("A print of the collection Iconographia Zoologica whose page names its book, in the pack since 16 December 2026: card 409"):
 the Mandarin Duck's (card 409).
 Two files of the twenty that came first have an edit too and were not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
@@ -8206,13 +8205,13 @@ The Spotted Nothura's plate (card 684) is told under "The plates that were edite
 
 **The file's data.** The table of the file's embedded data on its page names a program, Adobe Photoshop CS3 Windows, and a change of the file at 10:15, 23 June 2010, while the page says nothing of a change to the picture and its file history lists one version. The record has the note for such a file (`file-data-software`; "A credit says what is not known", above), which quotes those two rows; the credit gives them and says that the page says nothing of a change. It says neither that the picture was changed nor that it was not.
 
-### A print with a note by hand that seems to name a book, in the pack since 16 December 2026: card 409
+### A print of the collection Iconographia Zoologica whose page names its book, in the pack since 16 December 2026: card 409
 
 One plate came into the pack on 16 December 2026: the Mandarin Duck's (card 409). It is the plate of a bird that had none: a coloured lithograph of the collection Iconographia Zoologica (1825–1834), a file of Wikimedia Commons that the search by the bird's name found, with one duck standing on a small bank at the edge of water, on bare paper without a frame. Its picture was made on 15 December 2026. The list of painted scenes has a row for the bird, of a leaf of another book, which stays as it is; the pack's decisions have no line for the card.
 
 **The print and its names.** The print is lettered "Pl: 287." at the top right and, in one line under the picture, "La Sarcelle de la Chine, Anas Galericulata.": two readings of the scan, made apart, give that line letter for letter. It is a French name and a Latin name in another genus than the card's. The file's page gives the print the New Latin name "Aix galericulata", the card's scientific name, in a field of its own, and files it under "Aix galericulata (illustrations)"; no page that was read says in words that the lettered names are names of that bird. The record quotes the lettered line as read on the plate and has the note `name-tie-page` ("How a name is tied", above), and the credit says: "The plate letters this bird La Sarcelle de la Chine, Anas Galericulata, and the page of this plate gives it this card's scientific name."
 
-**The note by hand.** Above the plate number somebody wrote a note in pencil that seems to name a book the print belongs to. Two readings give it with doubt, each with other letters in doubt, and no page that was read names that book: the credit names the collection that the file's page names, Iconographia Zoologica, and the two makers its page gives. The record has the note `hand-note-of-a-book` ("A credit says what is not known", above), which holds the pieces of the note by hand that both readers give for certain and the page's words for the collection, and the credit says: "A note written by hand on the print seems to name a book; it was not read for certain, and the credit names the collection that the page of this plate names." It gives no word of the note by hand.
+**The book.** The file's page names the collection in its field "Notes" ("This object is part of the collection Iconographia Zoologica") and the book and the plate in its field "Source/Photographer" ("Vieillot, La galerie des oiseaux, pl. 287"); the print is lettered "Pl: 287.". The record quotes both fields for its work (`read.work`), as the records of the pack's two other prints of that book from the same collection do (cards 342 and 662), and the credit names the collection, Iconographia Zoologica, and the two makers its page gives. Above the plate number somebody wrote a line in pencil; the record quotes none of it and no note of the record speaks of it, because the page names the book.
 
 **The makers.** The page's Artist field names Paul Louis Oudart (1796–1860) and Charles Étienne Pierre Motte (died 1836), and the record's ground rests on the year the later of them died. Under the lettered line the print has a small line at the left of who drew it and one at the right of the lithographer's shop: one reading gives the first for certain and the other doubts its small marks and one letter, and both give the name Motte with doubts in the marks round it. Those two names are the ones the page's Artist field gives, so the credit names nobody the print does not letter; the record quotes neither small line.
 
