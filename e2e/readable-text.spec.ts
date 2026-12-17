@@ -200,12 +200,15 @@ test('with the birds switched off, the habitat counts can still be read', async 
   await openFilters(page)
   const hummingbirds = (await tile(page, 'hummingbirds').locator('.tile-n').textContent()).trim()
   await tile(page, 'birds').click()
-  // No bird is in the list, and each habitat counts the hummingbird cards, which live in all three.
+  // No bird is in the list, so each habitat counts none: a habitat's tile counts birds, and none of the
+  // hummingbird cards, which the list still holds and their own tile still counts.
   await expect(tile(page, 'birds').locator('.tile-n')).toHaveText('0')
-  for (const habitat of ['forest', 'grassland', 'wetland']) await expect(tile(page, `${habitat} birds`).locator('.tile-n')).toHaveText(hummingbirds)
+  for (const habitat of ['forest', 'grassland', 'wetland']) await expect(tile(page, `${habitat} birds`).locator('.tile-n')).toHaveText('0')
+  expect(Number(hummingbirds), 'hummingbird cards in the list').toBeGreaterThan(0)
+  await expect(tile(page, 'hummingbirds').locator('.tile-n')).toHaveText(hummingbirds)
   await settled(page)
   const texts = await paintedTexts(page, { root: FILTERS })
-  expect(numbers(texts).map(text => text.text).slice(3), 'the numbers of the three habitats').toEqual([hummingbirds, hummingbirds, hummingbirds])
+  expect(numbers(texts).map(text => text.text).slice(3), 'the numbers of the three habitats').toEqual(['0', '0', '0'])
   for (const habitat of ['forest', 'grassland', 'wetland']) expect(await strength(tile(page, `${habitat} birds`)), habitat).toEqual(['1'])
   expect(faint(texts)).toEqual([])
 })

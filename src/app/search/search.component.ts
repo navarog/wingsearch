@@ -5,7 +5,7 @@ import {
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard, SearchQuery, Understood, englishOnly, isBirdCard, isHummingbirdCard } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery, Understood, englishOnly, isBirdCard } from '../store/app.interfaces'
 import { stillTyped } from '../store/sentence-search'
 import { AddressView, RANGE_STEPS, defaultQuery, stepsOf, stepsSet } from '../store/view-address'
 import { BeakSide, beakSide, choose, chooseBeak, chooseStep, showsEverything } from '../store/filter-choice'
@@ -330,16 +330,14 @@ export class SearchComponent implements OnInit, AfterViewInit {
 
   /**
    * What the site's birds hold, for the line under a typed range that says no card holds such a
-   * number: the lowest and the highest points and wingspan of a bird, and what the hummingbird
-   * cards hold. A wingspan printed as `*` is no number.
+   * number: the lowest and the highest points and wingspan of a bird. A wingspan printed as `*`
+   * is no number. Nothing of the hummingbird cards: the line does not name them (typed-range.ts).
    */
   private readonly cards = this.store.selectSignal(({ app }) => app.birdCards)
   readonly held = computed<{ points: Held, wingspan: Held }>(() => {
     const of = (field: 'Victory points' | 'Wingspan'): Held => {
-      const cards = this.cards() ?? []
-      const birds = cards.filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
-      const hummingbird = cards.find(isHummingbirdCard)
-      return { lo: Math.min(...birds), hi: Math.max(...birds), hummingbirds: Number(hummingbird?.[field] ?? 0) }
+      const birds = (this.cards() ?? []).filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
+      return { lo: Math.min(...birds), hi: Math.max(...birds) }
     }
     return { points: of('Victory points'), wingspan: of('Wingspan') }
   })
@@ -405,12 +403,16 @@ export class SearchComponent implements OnInit, AfterViewInit {
     return !showsEverything(this.query.nest, NEST_TILES.map(tile => tile.value))
   }
 
-  /** How many cards of a kind the list holds, and how many birds of a habitat. */
+  /** How many cards of a kind the list holds. */
   kindCount(kind: string): number {
     const stats = this.stats()
     return (kind === 'birds' ? stats.birdCards : kind === 'hummingbirds' ? stats.hummingbirdCards : stats.bonusCards) ?? 0
   }
 
+  /**
+   * How many bird cards of the list live in a habitat, which is what a press on that habitat's tile
+   * lists while the tile is not set. No hummingbird card is among them (app.reducer.ts).
+   */
   habitatCount(habitat: string): number {
     return this.stats().habitat?.[habitat] ?? 0
   }

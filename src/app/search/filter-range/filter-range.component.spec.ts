@@ -25,7 +25,7 @@ type Range = SearchQuery['wingspan']
 class FormStandInComponent {
   readonly points = signal<Range>({ min: 0, max: 9 })
   readonly wingspan = signal<Range>({ min: 0, max: 500 })
-  held: { [key in RangeKey]: Held } = { points: { lo: 0, hi: 9, hummingbirds: 0 }, wingspan: { lo: 8, hi: 303, hummingbirds: 0 } }
+  held: { [key in RangeKey]: Held } = { points: { lo: 0, hi: 9 }, wingspan: { lo: 8, hi: 303 } }
   changes: [string, Range, boolean][] = []
 
   take(key: RangeKey, range: Range, pressed: boolean) {
@@ -471,8 +471,9 @@ describe('FilterRangeComponent', () => {
       type('points', 'from', '12')
       expect(said('points')).toBe('No card holds such a number: the site’s birds have 0 to 9 points.')
 
+      // Up to 5 cm lies under every bird and holds the 0 of the hummingbird cards' data, which the line does not name.
       type('wingspan', 'to', '5')
-      expect(said('wingspan')).toBe('No bird holds such a number: the site’s birds have 8 to 303 cm, or *. The hummingbird cards hold 0.')
+      expect(said('wingspan')).toBe('No card holds such a number: the site’s birds have 8 to 303 cm, or *.')
     })
 
     it('says where the flightless birds are, to a visitor who types their star into a field', () => {

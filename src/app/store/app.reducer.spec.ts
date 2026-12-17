@@ -1,13 +1,17 @@
 import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import {
-  AppState, BirdCard, BonusCard, CardType, LeftBeakDirections, RightBeakDirections, RulingCard,
+  AppState, BirdCard, BonusCard, CardType, LeftBeakDirections, RightBeakDirections, RulingCard, SearchQuery,
   englishOnly, notPrinted, writerOf, isBirdCard, isBonusCard, isBirdOrHummingbirdCard, isHummingbirdCard, isRulingCard
 } from './app.interfaces'
+import { offeredPowers } from './bird-filter'
 import { bonusSearchMap } from './bonus-search-map'
 import { generalRulings } from './card-data'
+import { hasFanArtCard } from './fan-art'
 import { tryFanArtFilter } from './fan-art-filter'
-import { defaultQuery } from './view-address'
+import { choose, chooseBeak, chooseStep } from './filter-choice'
+import { toQuery } from './typed-range'
+import { RANGE_STEPS, defaultQuery, stepsOf, stepsSet } from './view-address'
 
 /**
  * Characterization tests for the search/filter/pagination reducer.
@@ -680,20 +684,209 @@ describe('appReducer', () => {
       expect(new Set(pointing(search({ beak: { left: false, right: true } })))).toEqual(new Set(['R']))
     })
 
-    // Left as it is: a habitat's tile counts the hummingbird cards that the list holds among its birds, by the
-    // three habitats their data fills in. So the tile counts cards that a press on it does not list: all 40
-    // on the whole list, and under a beak filter the ones whose beak points that way.
-    it('still counts the hummingbird cards the list holds on a habitat\'s tile, which a press on that tile does not list', () => {
-      const inForest = birds.filter(card => !!card.Forest)
+    // A habitat's tile counts the bird cards of the list that have the habitat, and no hummingbird card: a
+    // hummingbird card's data fills in all three habitats, its card shows none, and a press on the tile lists
+    // none (above). So the number on a tile that is not set is the number of cards a press on it lists.
+    describe('and the number on a habitat\'s tile', () => {
+      const HABITATS = ['forest', 'grassland', 'wetland'] as const
+      const LIVES_IN = { forest: 'Forest', grassland: 'Grassland', wetland: 'Wetland' } as const
+      const tiles = ({ displayedStats }: AppState) => displayedStats.habitat
+      /** The birds that fit, by habitat, reckoned from the card data. */
+      const living = (fits: (card: BirdCard) => boolean = () => true) => {
+        const of = (name: typeof HABITATS[number]) => birds.filter(card => fits(card) && !!card[LIVES_IN[name]]).length
+        return { forest: of('forest'), grassland: of('grassland'), wetland: of('wetland') }
+      }
+      const NONE = { forest: 0, grassland: 0, wetland: 0 }
       const left = { beak: { left: true, right: false } }
-      const leftInForest = inForest.filter(card => LeftBeakDirections.includes(card['Beak direction'])).length
+      const pointsLeft = (card: BirdCard) => LeftBeakDirections.includes(card['Beak direction'])
+      const leftHummingbirds = initialState.birdCards.filter(isHummingbirdCard).filter(pointsLeft).length
 
-      expect(search().displayedStats.habitat.forest).toBe(inForest.length + TOTAL_HUMMINGBIRDS)
-      expect(counts(search(habitat(1)))).toEqual({ birds: inForest.length, hummingbirds: 0, bonus: 0 })
-      expect(search(habitat(1)).displayedStats.habitat.forest).toBe(inForest.length)
+      it('counts the birds of the habitat on the whole list, and none of the hummingbird cards the list holds', () => {
+        const whole = search()
 
-      expect(search(left).displayedStats.habitat.forest).toBe(leftInForest + 34)
-      expect(counts(search({ ...left, ...habitat(1) }))).toEqual({ birds: leftInForest, hummingbirds: 0, bonus: 0 })
+        expect(counts(whole)).toEqual(EVERY_CARD)
+        // Every hummingbird card's data says all three habitats: counted, they would be on each tile.
+        expect(allResults(whole).filter(isHummingbirdCard).every(card => !!card.Forest && !!card.Grassland && !!card.Wetland)).toBe(true)
+        expect(Object.values(living()).every(some => some > 0)).toBe(true)
+        expect(tiles(whole)).toEqual(living())
+      })
+
+      it('counts the birds whose beak points that way under a beak, the one filter for a bird that keeps hummingbird cards', () => {
+        const pointing = search(left)
+
+        expect(leftHummingbirds).toBeGreaterThan(0)
+        expect(counts(pointing).hummingbirds).toBe(leftHummingbirds)
+        expect(Object.values(living(pointsLeft)).every(some => some > 0)).toBe(true)
+        expect(tiles(pointing)).toEqual(living(pointsLeft))
+      })
+
+      // Under any other filter for a bird the list holds no hummingbird card, so the number was this before too.
+      it('counts the birds that fit under another filter for a bird, a nest', () => {
+        const nested = search({ nest: only(start.nest, 'none') })
+
+        expect(counts(nested).hummingbirds).toBe(0)
+        expect(tiles(nested)).toEqual(living(card => card['Nest type'] === 'none'))
+      })
+
+      it('is 0 with the birds switched off, while the list holds every hummingbird card', () => {
+        const off = search({ stats: { birds: false } })
+
+        expect(counts(off)).toEqual({ birds: 0, hummingbirds: TOTAL_HUMMINGBIRDS, bonus: TOTAL_BONUS })
+        expect(tiles(off)).toEqual(NONE)
+      })
+
+      it('is 0 for a sentence that lists hummingbird cards alone', () => {
+        const sentence = search({ main: 'left facing hummingbirds' })
+
+        expect(counts(sentence)).toEqual({ birds: 0, hummingbirds: leftHummingbirds, bonus: 0 })
+        expect(tiles(sentence)).toEqual(NONE)
+      })
+
+      it('leaves the other numbers as they are: the three kinds of card, the rulings and the Fan Art cards', () => {
+        const others = ({ displayedStats: { habitat: _tiles, ...rest } }: AppState) => rest
+        const fanArt = (fits: (card: BirdCard) => boolean) => birds.filter(card => fits(card) && hasFanArtCard(card)).length
+        const withRulings = search({ stats: { rulings: true } })
+
+        expect(others(search())).toEqual({
+          birdCards: TOTAL_BIRDS, hummingbirdCards: TOTAL_HUMMINGBIRDS, bonusCards: TOTAL_BONUS, rulingCards: 0, fanArtCards: TOTAL_FAN_ART,
+        })
+        expect(others(search(left))).toEqual({
+          birdCards: birds.filter(pointsLeft).length, hummingbirdCards: leftHummingbirds, bonusCards: 0, rulingCards: 0,
+          fanArtCards: fanArt(pointsLeft),
+        })
+        expect(others(search({ stats: { birds: false } })))
+          .toEqual({ birdCards: 0, hummingbirdCards: TOTAL_HUMMINGBIRDS, bonusCards: TOTAL_BONUS, rulingCards: 0, fanArtCards: 0 })
+        expect(others(search({ main: 'left facing hummingbirds' })))
+          .toEqual({ birdCards: 0, hummingbirdCards: leftHummingbirds, bonusCards: 0, rulingCards: 0, fanArtCards: 0 })
+        expect(others(withRulings)).toEqual({
+          birdCards: TOTAL_BIRDS, hummingbirdCards: TOTAL_HUMMINGBIRDS, bonusCards: TOTAL_BONUS,
+          rulingCards: allResults(withRulings).filter(isRulingCard).length, fanArtCards: TOTAL_FAN_ART,
+        })
+        expect(others(withRulings).rulingCards).toBeGreaterThan(0)
+      })
+
+      // One press on a tile that is not set asks for the birds that have the habitat. What the list then holds:
+      // its bird cards, and its cards of every kind, which are the same number, because the bonus cards and the
+      // hummingbird cards leave for a habitat. A ruling among them is no card.
+      const press = (query: SearchQuery, name: typeof HABITATS[number]): SearchQuery =>
+        ({ ...query, stats: { ...query.stats, habitat: { ...query.stats.habitat, [name]: 1 } } })
+      const listedBy = (query: SearchQuery) => {
+        const cards = allResults(appReducer(initialState, appActions.search(query as any))).filter(card => !isRulingCard(card))
+        return { birds: cards.filter(isBirdCard).length, cards: cards.length }
+      }
+      /** For each tile that is not set: its number, and what one press on it lists. Told where the two differ. */
+      const differing = (query: SearchQuery, said: string, state = appReducer(initialState, appActions.search(query as any))): string[] => {
+        return HABITATS.filter(name => query.stats.habitat[name] === 0).flatMap(name => {
+          const [number, after] = [tiles(state)[name], listedBy(press(query, name))]
+          return number === after.birds && number === after.cards ? []
+            : [`${said}: the ${name} tile reads ${number}, and a press on it lists ${after.birds} bird cards among ${after.cards} cards`]
+        })
+      }
+      const withQuery = (change: (query: SearchQuery) => void): SearchQuery => {
+        const query = defaultQuery()
+        change(query)
+        return query
+      }
+
+      it('is the number of cards a press on the tile lists, on the whole list, under a beak and with the rulings shown', () => {
+        expect(differing(defaultQuery(), 'the whole list')).toEqual([])
+        expect(differing(withQuery(query => query.beak = { left: true, right: false }), 'a beak that points left')).toEqual([])
+        expect(differing(withQuery(query => query.beak = { left: false, right: true }), 'a beak that points right')).toEqual([])
+        expect(differing(withQuery(query => query.stats.birds = false), 'the birds switched off')).toEqual([])
+        expect(differing(withQuery(query => query.stats.rulings = true), 'the rulings shown')).toEqual([])
+        // What a press lists is birds: on the whole list, the birds of the forest. The tile, which is set then,
+        // still reads them; set to the birds without the habitat, it reads 0.
+        expect(listedBy(press(defaultQuery(), 'forest'))).toEqual({ birds: living().forest, cards: living().forest })
+        expect(tiles(search(habitat(1))).forest).toBe(living().forest)
+        expect(tiles(search(habitat(2))).forest).toBe(0)
+        expect(counts(search(habitat(2))).birds).toBe(birds.length - living().forest)
+      })
+
+      // Every press a visitor can make on the form, in two long rows with a fixed seed (the rows of
+      // bird-filter.spec.ts), with nothing typed or a word that the text search finds a card for: after each
+      // press, every tile that is not set is held to what one press on it lists.
+      const walk = (seed: number, presses: number) => {
+        let state = seed
+        const next = (below: number) => {
+          state = (state * 1103515245 + 12345) % 2147483648
+          return Math.floor(state / 2147483648 * below)
+        }
+        const one = <T>(of: T[]): T => of[next(of.length)]
+        const typedNumbers = { points: ['', '', '0', '3', '5', '9', '12'], wingspan: ['', '', '0', '10', '41', '303', '500', '600'] }
+        const turned = (states: { [name: string]: number }) => {
+          const name = one(Object.keys(states))
+          states[name] = (states[name] + 1) % 3
+        }
+        const step = (set: SearchQuery['eggs'], all: number[]) => stepsSet(chooseStep(stepsOf(set, all), one(all), all), all)
+        const [POWERS, NESTS] = [Object.keys(defaultQuery().colors), Object.keys(defaultQuery().nest)]
+        const moves: ((query: SearchQuery) => void)[] = [
+          query => query.colors = choose(query.colors, one(POWERS), offeredPowers(query)),
+          query => query.nest = choose(query.nest, one(NESTS), NESTS),
+          query => turned(query.food),
+          query => turned(query.stats.habitat),
+          query => query.eggs = step(query.eggs, RANGE_STEPS.eggs),
+          query => query.foodCost = step(query.foodCost, RANGE_STEPS.foodCost),
+          query => query.points = toQuery('points', { from: one(typedNumbers.points), to: one(typedNumbers.points), star: null }),
+          query => query.wingspan =
+            toQuery('wingspan', { from: one(typedNumbers.wingspan), to: one(typedNumbers.wingspan), star: one([null, null, true, false]) }),
+          query => query.beak = chooseBeak(query.beak, one(['left', 'right', 'neither'])),
+          query => { const set = one(Object.keys(query.expansion)); query.expansion[set] = !query.expansion[set] },
+          query => { const set = one(Object.keys(query.promoPack)); query.promoPack[set] = !query.promoPack[set] },
+          query => { const kind = one(['birds', 'hummingbirds', 'bonuses', 'rulings']); query.stats[kind] = !query.stats[kind] },
+          query => query.main = one(['', '', 'heron', 'anatomist']),
+        ]
+        const differ: string[] = []
+        const met = { tiles: 0, withHummingbirds: 0, typed: 0, rulings: 0 }
+        const query = defaultQuery()
+        for (let made = 0; made < presses; made++) {
+          one(moves)(query)
+          // Every few presses the form is reset: a list holds hummingbird cards only while no filter for a bird
+          // but a beak's is set, and the row is to meet many such lists.
+          if (next(8) === 0)
+            Object.assign(query, defaultQuery())
+          const now = appReducer(initialState, appActions.search(structuredClone(query) as any))
+          // The list is what the form and the word themselves find: no guess of a name, no reading as a sentence.
+          if (now.suggestionsFor !== null || now.understood !== null)
+            differ.push(`after press ${made}: the search guessed, for ${JSON.stringify(query)}`)
+          differ.push(...differing(structuredClone(query), `after press ${made}, for ${JSON.stringify(query)}`, now))
+          met.tiles += HABITATS.filter(name => query.stats.habitat[name] === 0).length
+          met.withHummingbirds += now.displayedStats.hummingbirdCards ? 1 : 0
+          met.typed += query.main ? 1 : 0
+          met.rulings += query.stats.rulings ? 1 : 0
+        }
+        return { differ: differ.slice(0, 3), met }
+      }
+
+      it('is the number of cards a press on the tile lists after each of 400 presses of the form, in two rows', () => {
+        for (const seed of [20261217, 17122026]) {
+          const { differ, met } = walk(seed, 400)
+
+          expect(differ).withContext(`the row of seed ${seed}`).toEqual([])
+          // The row met tiles that are not set, lists with hummingbird cards in them, a typed word and the rulings.
+          expect(Object.values(met).every(some => some > 20)).withContext(`the row of seed ${seed}: ${JSON.stringify(met)}`).toBe(true)
+        }
+      })
+
+      // Not so where the typed text finds no card and the search guesses: the closest names, of which it shows
+      // six at the most, or a reading as a sentence. A press runs the guess anew for the birds of the habitat,
+      // which can bring names that were not among the six, or another reading. Pinned as it is: the search is
+      // left as it is, and the tile counts the list that stands.
+      it('is not always what a press lists where the search has guessed names or read a sentence, which a press runs anew', () => {
+        const owls = search({ main: 'owls' })
+        const osprey = search({ main: 'wetland ospray' })
+
+        expect(owls.suggestionsFor).toBe('owls')
+        expect(counts(owls)).toEqual({ birds: 6, hummingbirds: 0, bonus: 0 })
+        expect(tiles(owls).wetland).toBe(1)
+        expect(listedBy(press({ ...defaultQuery(), main: 'owls' }, 'wetland'))).toEqual({ birds: 6, cards: 6 })
+
+        expect(osprey.understood.chips.map(chip => chip.words)).toEqual(['wetland'])
+        expect(names(osprey)).toEqual(['Osprey'])
+        expect(tiles(osprey).forest).toBe(0)
+        // With the forest asked for, the misspelt name fits no bird, and the sentence is read without it.
+        expect(search({ main: 'wetland ospray', ...habitat(1) }).understood.unused).toBe('ospray')
+        expect(listedBy(press({ ...defaultQuery(), main: 'wetland ospray' }, 'forest')).birds).toBeGreaterThan(1)
+      })
     })
 
     it('shows the birds with a Fan Art card, no bonus card and no hummingbird for the Fan Art Pack, while the site has it', () => {

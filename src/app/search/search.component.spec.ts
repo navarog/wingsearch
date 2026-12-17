@@ -29,6 +29,8 @@ import { CountSearch } from '../count-search'
 import { CountService } from '../count.service'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
+import { initialState } from '../store/app.reducer'
+import { isBirdCard, isHummingbirdCard } from '../store/app.interfaces'
 import { tryFanArtFilter } from '../store/fan-art-filter'
 import { THREE_STATES } from './three-states'
 import { defaultQuery } from '../store/view-address'
@@ -1128,7 +1130,7 @@ describe('SearchComponent template', () => {
       activeBonusCards: [], bonusCards: [], translatedContent: {},
       displayedStats: {
         rulingCards: 0, fanArtCards: 255, birdCards: 707, hummingbirdCards: 40, bonusCards: 61,
-        habitat: { forest: 403, grassland: 378, wetland: 376 }, ...state,
+        habitat: { forest: 363, grassland: 338, wetland: 336 }, ...state,
       },
     } })
 
@@ -1159,9 +1161,9 @@ describe('SearchComponent template', () => {
 
       // A kind of card is in the list from the start, and says so. A habitat is no filter until it is pressed.
       expect(six().map(tile => tile.getAttribute('aria-label'))).toEqual([
-        '707 birds, on', '40 hummingbirds, on', '61 bonus cards, on', '403 forest birds', '378 grassland birds', '376 wetland birds',
+        '707 birds, on', '40 hummingbirds, on', '61 bonus cards, on', '363 forest birds', '338 grassland birds', '336 wetland birds',
       ])
-      expect(six().map(tile => tile.querySelector('.tile-n').textContent)).toEqual(['707', '40', '61', '403', '378', '376'])
+      expect(six().map(tile => tile.querySelector('.tile-n').textContent)).toEqual(['707', '40', '61', '363', '338', '336'])
       expect(six().map(tile => tile.querySelector('.tile-name').textContent)).toEqual([
         'birds', 'hummingbirds', 'bonus cards', 'Forest', 'Grassland', 'Wetland',
       ])
@@ -1202,7 +1204,7 @@ describe('SearchComponent template', () => {
       forest().click()
       fixture.detectChanges()
       expect(fixture.componentInstance.query.stats.habitat.forest).toBe(1)
-      expect(forest().getAttribute('aria-label')).toBe('403 forest birds, on')
+      expect(forest().getAttribute('aria-label')).toBe('363 forest birds, on')
       expect(forest().getAttribute('aria-pressed')).toBe('true')
       expect(forest().getAttribute('aria-describedby')).toBe('food-state-1')
 
@@ -1215,13 +1217,13 @@ describe('SearchComponent template', () => {
       expect(forest().querySelector('.tile-badge').textContent).toBe('not')
       expect(forest().getAttribute('aria-describedby')).toBe('food-state-2')
       // The number is still what the tile shows.
-      expect(forest().querySelector('.tile-n').textContent).toBe('403')
+      expect(forest().querySelector('.tile-n').textContent).toBe('363')
 
       forest().click()
       fixture.detectChanges()
       expect(fixture.componentInstance.query.stats.habitat.forest).toBe(0)
       expect(forest().getAttribute('aria-pressed')).toBe('false')
-      expect(forest().getAttribute('aria-label')).toBe('403 forest birds')
+      expect(forest().getAttribute('aria-label')).toBe('363 forest birds')
       expect(forest().getAttribute('aria-describedby')).toBe('food-state-0')
     })
 
@@ -1235,7 +1237,7 @@ describe('SearchComponent template', () => {
         expect(fixture.componentInstance.query.stats.habitat).withContext(`forest at ${state}`)
           .toEqual({ forest: state, grassland: 0, wetland: 0 })
         expect(others().map(tile => tile.getAttribute('aria-label'))).withContext(`forest at ${state}`)
-          .toEqual(['378 grassland birds', '376 wetland birds'])
+          .toEqual(['338 grassland birds', '336 wetland birds'])
         expect(others().map(tile => tile.getAttribute('aria-pressed'))).toEqual(['false', 'false'])
         expect(others().map(tile => tile.getAttribute('aria-describedby'))).toEqual(['food-state-0', 'food-state-0'])
         expect(others().map(tile => tile.querySelector('.tile-badge'))).toEqual([null, null])
@@ -1992,6 +1994,33 @@ describe('SearchComponent template', () => {
       expect(field('points-from').closest('section').getAttribute('aria-labelledby')).toBe('fg-points')
       expect(field('wingspan-to').closest('section').getAttribute('aria-labelledby')).toBe('fg-wingspan')
       expect(fixture.nativeElement.querySelectorAll('app-filter-range').length).toBe(2)
+    })
+
+    // What the form hands a range for its line: the lowest and the highest number of a bird, and nothing of
+    // the hummingbird cards, whose data holds 0 points and 0 cm and whose card shows neither. The store here
+    // holds the site's own cards.
+    it('are handed what the site\'s birds hold, and say with it that no card holds a number under every bird\'s', () => {
+      const cards = initialState.birdCards
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], translatedContent: {}, displayedStats: { rulingCards: 0, fanArtCards: 255 }, birdCards: cards,
+      } })
+      fixture.detectChanges()
+      const numbers = (field: 'Victory points' | 'Wingspan') =>
+        cards.filter(isBirdCard).map(card => card[field]).filter(value => typeof value === 'number') as number[]
+      const [points, wingspan] = [numbers('Victory points'), numbers('Wingspan')]
+      const lowest = Math.min(...wingspan)
+
+      expect<object>(component().held()).toEqual({
+        points: { lo: Math.min(...points), hi: Math.max(...points) }, wingspan: { lo: lowest, hi: Math.max(...wingspan) },
+      })
+      // The hummingbird cards are among the cards, and their 0 cm lies under every bird's wingspan.
+      expect(cards.filter(isHummingbirdCard).every(card => Number(card.Wingspan) === 0)).toBe(true)
+      expect(cards.filter(isHummingbirdCard).length).toBeGreaterThan(0)
+      expect(lowest).toBeGreaterThan(1)
+
+      type('wingspan-to', String(lowest - 1))
+      expect(fixture.nativeElement.querySelector('#wingspan-say span').textContent)
+        .toBe(`No card holds such a number: the site’s birds have ${lowest} to ${Math.max(...wingspan)} cm, or *.`)
     })
 
     it('search with what is typed, at every letter, and write it to the address as one step back', () => {

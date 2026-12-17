@@ -219,7 +219,9 @@ test.describe('a tile of the filters', () => {
     await expect(tile(page, 'birds')).toHaveAttribute('aria-label', `${BIRDS.length} birds, on`)
     await expect(tile(page, 'hummingbirds')).toHaveAttribute('aria-label', `${HUMMINGBIRDS.length} hummingbirds, on`)
     await expect(tile(page, 'bonus cards')).toHaveAttribute('aria-label', `${BONUSES.length} bonus cards, on`)
-    const forest = BIRDS.filter(card => card.Forest).length + HUMMINGBIRDS.filter(card => card.Forest).length
+    // A habitat's tile counts the birds that live there, and none of the hummingbird cards, whose data says every habitat.
+    const forest = BIRDS.filter(card => card.Forest).length
+    expect(HUMMINGBIRDS.filter(card => card.Forest).length, 'hummingbird cards whose data says the forest').toBeGreaterThan(0)
     await expect(tile(page, 'forest birds')).toHaveAttribute('aria-label', `${forest} forest birds`)
     await expect(tile(page, 'forest birds').locator('.tile-n')).toHaveText(String(forest))
 

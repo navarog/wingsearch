@@ -125,8 +125,12 @@ export const RANGE_PILLS: { [key in RangeKey]: readonly { min: number, max: numb
 /** What the count is told of the flightless birds' button: a member of the wingspan's family. */
 export const FLIGHTLESS_PRESSED = 'flightless'
 
-/** What the birds of the site hold: the lowest and the highest number, and the number of the hummingbird cards. */
-export interface Held { lo: number, hi: number, hummingbirds: number }
+/**
+ * What the birds of the site hold: the lowest and the highest number. Nothing of the hummingbird
+ * cards, whose data holds 0 points and 0 cm: their card shows neither, and the list holds none of
+ * them under a typed range (bird-filter.ts).
+ */
+export interface Held { lo: number, hi: number }
 
 /**
  * Something the form says: a text of the interface (a row of the translators' sheet) with what
@@ -142,7 +146,10 @@ const TWO_NO_NUMBERS = phrase('“{first}” and “{second}” are no numbers: 
 
 /**
  * The line under the fields: what is wrong with what was typed, or that no card holds such a
- * number. Null where there is nothing to say. `swap` says that the two numbers can change places.
+ * number, which is said wherever no bird holds a number of the range. The line never names the
+ * hummingbird cards, for the points or for the wingspan: no typed range lists one, also a range
+ * that holds the 0 of their data. Null where there is nothing to say. `swap` says that the two
+ * numbers can change places.
  */
 export const rangeLine = (key: RangeKey, fields: TypedFields, held: Held): { said: Said, swap: boolean } | null => {
     const { lo, hi, open, crossed, badFrom, badTo } = readFields(key, fields)
@@ -157,16 +164,10 @@ export const rangeLine = (key: RangeKey, fields: TypedFields, held: Held): { sai
         return { said: { text: phrase('From {lo} is above To {hi}: no bird fits.'), fill: { lo, hi } }, swap: true }
     if (open || !((lo !== null && lo > held.hi) || (hi !== null && hi < held.lo)))
         return null
-    const hummingbirds = (lo === null || lo <= held.hummingbirds) && (hi === null || hi >= held.hummingbirds)
-    const fill = { lo: held.lo, hi: held.hi, n: held.hummingbirds }
     const text = key === 'points'
-        ? (hummingbirds
-            ? phrase('No bird holds such a number: the site’s birds have {lo} to {hi} points. The hummingbird cards hold {n}.')
-            : phrase('No card holds such a number: the site’s birds have {lo} to {hi} points.'))
-        : (hummingbirds
-            ? phrase('No bird holds such a number: the site’s birds have {lo} to {hi} cm, or *. The hummingbird cards hold {n}.')
-            : phrase('No card holds such a number: the site’s birds have {lo} to {hi} cm, or *.'))
-    return { said: { text, fill }, swap: false }
+        ? phrase('No card holds such a number: the site’s birds have {lo} to {hi} points.')
+        : phrase('No card holds such a number: the site’s birds have {lo} to {hi} cm, or *.')
+    return { said: { text, fill: { lo: held.lo, hi: held.hi } }, swap: false }
 }
 
 /**

@@ -80,7 +80,10 @@ const calculateDisplayedStats = (cards: (BirdCard | BonusCard | RulingCard)[]): 
     const rulingCards = cards.filter(isRulingCard).length
     const fanArtCards = cards.filter(isBirdCard).filter(hasFanArtCard).length
 
-    const habitat = cards.filter(isBirdOrHummingbirdCard).reduce((acc, val: BirdCard) => {
+    // A habitat's tile counts bird cards alone, so that its number is the number of cards a press on it
+    // lists. A hummingbird card's data fills in all three habitats and its card shows none, so a habitat
+    // that is asked for lists no hummingbird card (bird-filter.ts), and none is counted here.
+    const habitat = cards.filter(isBirdCard).reduce((acc, val: BirdCard) => {
         acc.forest += val.Forest ? 1 : 0
         acc.grassland += val.Grassland ? 1 : 0
         acc.wetland += val.Wetland ? 1 : 0
