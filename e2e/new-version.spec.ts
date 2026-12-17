@@ -407,7 +407,10 @@ test.describe('a new version of the site', () => {
       const far = await place(page)
       expect(far.cards, 'cards drawn, down the list').toBeGreaterThan(firstPage(page))
       const names = await tiles(page).locator('.title').allTextContents()
-      // A press on the door brings the page to the door first: the list is left from its top, with the cards that were drawn.
+      // The band's door is at the page's top, where the head is tall: down the list, in a window from 1024px
+      // wide, the band's doors are not shown. The list is left from its top, with the cards that were drawn.
+      await page.evaluate(() => window.scrollTo(0, 0))
+      await expect(birdleDoor(page)).toBeVisible()
       await birdleDoor(page).click()
       await expect(page).toHaveURL(/\/wingsearch\/birdle$/)
       await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()

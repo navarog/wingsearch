@@ -1,12 +1,20 @@
-<header class="band" [class.ends]="puzzle()">
+<header class="band" [class.ends]="puzzle()" [class.flies]="flies()" [attr.data-head]="form()">
+  @if (watched()) {
+    <!-- The two lines the head's form goes by, above the list in a window from 1024px (HeadForm):
+         thin once the lower one has left the window at its top, tall again once the upper one is back. -->
+    <span class="head-line goes-thin" #thinLine></span>
+    <span class="head-line goes-tall" #tallLine></span>
+  }
   <div class="band-in">
     <!-- The site's name and what the site is: one link to the list. Its name for a screen reader
          also says where it leads. Not drawn in a window narrower than 1024px. -->
-    <a class="home" routerLink="/" appCount="home-link" [attr.aria-label]="homeName()" (click)="toTop()">
+    <a class="home" routerLink="/" appCount="home-link" [attr.aria-label]="homeName()" [attr.inert]="thin() ? '' : null"
+      [attr.aria-hidden]="thin() ? 'true' : null" (click)="toTop()">
       <span class="wordmark">{{ name }}</span>
       <span class="tagline" appWords="Unofficial fan site"></span>
     </a>
-    <div class="mid">
+    <!-- While the head is thin and the bird and the doors are the thin head's, the band's take no key and are not said. -->
+    <div class="mid" [attr.inert]="thin() && flies() ? '' : null" [attr.aria-hidden]="thin() && flies() ? 'true' : null">
       <!-- The logo's bird: the logo's own file, of which the band shows the part that holds the bird. -->
       <span class="logobird" aria-hidden="true"><span class="bird" [style.background-image]="logo"></span></span>
       <nav class="doors" [attr.aria-label]="words('Parts of the site')">

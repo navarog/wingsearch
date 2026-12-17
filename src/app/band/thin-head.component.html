@@ -1,0 +1,22 @@
+@if (part() === 'name') {
+  @if (head.named()) {
+    <!-- The site's name: the band's link, without the line under the name. Its letters slide from
+         where the band has them (`.rest` is where they come to rest). Until the head goes thin it
+         takes no key and is not said, also while it is still on its way back to the band. -->
+    <a class="home" routerLink="/" appCount="home-link" [attr.aria-label]="homeName()" [attr.data-head]="head.phase()"
+      [attr.inert]="head.thin() ? null : ''" [attr.aria-hidden]="head.thin() ? null : 'true'" (click)="toTop()">
+      <span class="rest"><span class="wordmark">{{ name }}</span></span>
+    </a>
+  }
+} @else if (head.flies()) {
+  <div class="twin" [attr.data-head]="head.phase()" [attr.inert]="head.thin() ? null : ''" [attr.aria-hidden]="head.thin() ? null : 'true'">
+    <!-- The logo's bird: the band's picture, which hops here from its perch (`.rest` is where it lands). -->
+    <span class="logobird rest" aria-hidden="true"><span class="hop-x"><span class="hop-y"><span class="bird" [style.background-image]="logo"></span></span></span></span>
+    <nav class="doors" [attr.aria-label]="words('Parts of the site')">
+      <!-- The door to the list, which is the page a visitor is on: a press brings the page to its top. -->
+      <a class="door" routerLink="/" aria-current="page" (click)="toCards()" appWords="Cards"></a>
+      <!-- Birdle's door, from the page's shell. -->
+      <ng-content></ng-content>
+    </nav>
+  </div>
+}

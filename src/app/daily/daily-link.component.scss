@@ -32,17 +32,26 @@
     border: 0;
 }
 
-// In a window narrower than 420px the door is the puzzle's name alone. The line is still said to a
-// screen reader, so the link has one name at every width.
+// In a window narrower than 420px the door is the puzzle's name alone, and so is the small door of
+// the head's thin form at every width. The line is still said to a screen reader, so the link has
+// one name wherever it is drawn.
+@mixin said-not-drawn {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.small .about {
+    @include said-not-drawn;
+}
+
 @media (max-width: 419.98px) {
     .about {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        margin: -1px;
-        padding: 0;
-        clip-path: inset(50%);
-        white-space: nowrap;
-        border: 0;
+        @include said-not-drawn;
     }
 }

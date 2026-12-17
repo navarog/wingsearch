@@ -137,7 +137,13 @@ describe('the rules question page behind its flag', () => {
 
         expect(el.querySelectorAll('app-ruling-finder-link').length).toBe(on ? 1 : 0)
         expect(el.querySelectorAll('app-site-band nav.doors > app-daily-link').length).toBe(1)
-        expect(el.querySelectorAll('app-daily-link').length).toBe(1)
+        // The head's thin form, in the search row: without the page its doors are two, and Birdle's
+        // door has a small twin there. With the page they would be three, and one door to the page
+        // may be on the page: the thin head is then handed the name alone.
+        expect(Array.from(el.querySelectorAll('app-search app-thin-head'), part => part.getAttribute('part')))
+          .toEqual(on ? ['name'] : ['name', 'doors'])
+        expect(el.querySelectorAll('app-search app-ruling-finder-link').length).toBe(0)
+        expect(el.querySelectorAll('app-daily-link').length).toBe(on ? 1 : 2)
       })
 
       // ---- the dialog ----

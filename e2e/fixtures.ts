@@ -169,6 +169,40 @@ export async function tabToBack(page: Page) {
  */
 export const searchBox = (page: Page) => page.locator('app-search .perch').getByRole('textbox')
 
+/**
+ * The page's head stands at rest: the wait of a test that has brought the list to another depth and
+ * then holds pixels of the page's head.
+ *
+ * In a window from 1024px wide the head of the list's page has two forms (src/app/band/head-form.ts).
+ * A scroll past the band's two lines changes the form, and for two thirds of a second the site's
+ * name, the logo's bird and the doors are on their way between the band and the search row. While
+ * they move, a browser draws parts of the search row in layers of their own, and a picture of the row
+ * then differs from one of the row at rest by pixels that are no statement of a test: the edge of the
+ * row's button to the filters while the name slides, and the curves of the field's pill until the
+ * bird has landed (README.md, where it tells of header-hop.spec.ts, has the measure).
+ *
+ * At rest: the band says the form that the place of its two lines asks for (thin once the lower one
+ * has left the window at its top, tall once the upper one is back, either between the two), nothing
+ * of the band or of the search row is on its way, and the page has drawn that. Where the head has one
+ * form (a narrower window, the puzzle's page, a page without a band) that is so at once.
+ * (`within`: how long the wait may take, in ms, where a test holds the wait itself.)
+ */
+export async function headAtRest(page: Page, within?: number) {
+  await expect.poll(() => page.evaluate(() => {
+    const band = document.querySelector('app-site-band .band')
+    if (!band) return 'at rest'
+    const top = (line: string) => band.querySelector(line)?.getBoundingClientRect().top
+    const [thin, tall] = [top('.goes-thin'), top('.goes-tall')]
+    const asked = thin === undefined || tall === undefined ? ['tall'] : thin < 0 ? ['thin'] : tall >= 0 ? ['tall'] : ['thin', 'tall']
+    const form = band.getAttribute('data-head')
+    if (!asked.includes(form)) return `the head is ${form} where the page asks for ${asked.join(' or ')}`
+    const moving = document.getAnimations().filter(animation => animation.playState !== 'finished' && animation.playState !== 'idle'
+      && (animation.effect as KeyframeEffect | null)?.target?.closest('app-site-band, app-search .fieldrow'))
+    return moving.length ? `${moving.length} animations of the head on their way` : 'at rest'
+  }), { message: 'the page\'s head: the form its place asks for, with nothing of it on its way', timeout: within }).toBe('at rest')
+  await page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+}
+
 /** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
 export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
 
