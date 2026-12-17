@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, showList, countTile, searchBox } from './fixtures'
-import { chipsSay, setChip, tile } from './filter-controls'
+import { chipsSay, rangeField, rangeSays, setChip, tile } from './filter-controls'
 
 // A filter for a bird (src/app/store/bird-filter.ts), as a visitor meets it. A control that reads
 // what only a bird card prints, set away from its start, lists birds: no bonus card, which prints
@@ -9,16 +9,32 @@ import { chipsSay, setChip, tile } from './filter-controls'
 // points. The switches of the kinds of card stay on, their tiles count what the list holds, and the
 // cards are back as soon as the filter is taken back. A typed word is no such filter.
 //
+// The tiles and the lines of the filters say the same as the list. The number on a habitat's tile
+// is the number of bird cards the list holds with that habitat, and no hummingbird card is in it:
+// so the number on a tile that is not set is the number of cards a press on the tile lists. And the
+// line under the fields of a typed range names no hummingbird card: for a wingspan under every
+// bird's it says that no card holds such a number, also where the range holds the 0 of the
+// hummingbird cards' data.
+//
 // The numbers are reckoned from the card data the build ships. Where the filters stand in the
 // list's place (a window narrower than 1080px) they are opened for a press and closed for a look
 // at the list, as a visitor does it.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
-interface Card { 'Nest type': string, 'Beak direction': string }
+interface Card {
+  'Nest type': string, 'Beak direction': string, Wingspan: number | string
+  Forest: string | null, Grassland: string | null, Wetland: string | null
+}
 const cards = (file: string): Card[] => JSON.parse(readFileSync(`${SITE}/assets/data/${file}.json`, 'utf8'))
 const [BIRDS, HUMMINGBIRDS, BONUSES] = [cards('master'), cards('hummingbirds'), cards('bonus')]
 
 const KINDS = ['birds', 'hummingbirds', 'bonus cards']
+// A habitat's tile by its name, the word under its picture, which is also what its chip says, and the address's word for it.
+const HABITATS = [
+  { name: 'forest birds', word: 'Forest', at: 'forest' },
+  { name: 'grassland birds', word: 'Grassland', at: 'grassland' },
+  { name: 'wetland birds', word: 'Wetland', at: 'wetland' },
+] as const
 const NO_NEST = 'no nest'
 const LEFT = 'beak pointing left'
 // A beak that points both ways counts as pointing left too.
@@ -108,4 +124,99 @@ test('a filter for a bird lists birds: no bonus card, and a hummingbird only by 
   await lists(page, left, leftHummingbirds, 0)
   await expect(tile(page, 'bonus cards')).toHaveAttribute('aria-pressed', 'true')
   await address(page, '?beak=left')
+})
+
+/** The number on a habitat's tile. textContent, as for the kinds: the tile is not drawn while the filters are closed. */
+const habitatReads = async (page: Page, word: string) => Number((await countTile(page, word).locator('.tile-n').textContent()).trim())
+
+/** The list as it is drawn holds cards, and bird cards alone. */
+async function drawsBirdsAlone(page: Page) {
+  await showList(page)
+  await expect(tiles(page).first()).toBeVisible()
+  await expect(tiles(page).locator('app-hummingbird-card, app-bonus-card')).toHaveCount(0)
+  await expect.poll(async () => await tiles(page).count() - await tiles(page).locator('app-bird-card').count()).toBe(0)
+}
+
+test('the number on a habitat\'s tile is the number of cards a press on the tile lists', async ({ page }) => {
+  // The hummingbird cards' data says all three habitats, and their card shows none: counted, they would be in every number.
+  for (const { word } of HABITATS)
+    expect(HUMMINGBIRDS.length > 0 && HUMMINGBIRDS.every(card => !!card[word]), `the hummingbird cards' data says ${word}`).toBe(true)
+
+  await page.goto('./')
+  await expect(tiles(page).first()).toBeVisible()
+  await lists(page, BIRDS.length, HUMMINGBIRDS.length, BONUSES.length)
+
+  // From the list as it opens, each habitat in its turn.
+  for (const { name, word, at } of HABITATS) {
+    const living = BIRDS.filter(bird => !!bird[word]).length
+    expect(living, `the birds of the card data that live there: ${word}`).toBeGreaterThan(0)
+
+    // The tile is not set, and reads the birds that live there, while the list holds every hummingbird card.
+    await openFilters(page)
+    await expect(tile(page, name)).toHaveAttribute('aria-label', `${living} ${name}`)
+    await expect(tile(page, name).locator('.tile-n')).toHaveText(String(living))
+
+    // A press lists that many cards, all of them birds, and the tile still reads the number.
+    await press(page, name)
+    await lists(page, living, 0, 0)
+    await expect(tile(page, name)).toHaveAttribute('aria-label', `${living} ${name}, on`)
+    await expect(tile(page, name).locator('.tile-n')).toHaveText(String(living))
+    await drawsBirdsAlone(page)
+    await address(page, `?habitat=${at}`)
+
+    // The filter taken back, by its chip: every card again.
+    await takeBack(page, word)
+    await lists(page, BIRDS.length, HUMMINGBIRDS.length, BONUSES.length)
+    await address(page, '')
+  }
+
+  // Under a beak, the one filter for a bird that keeps hummingbird cards in the list: each tile reads
+  // the birds of its habitat whose beak points that way, and none of the hummingbird cards listed.
+  const leftHummingbirds = HUMMINGBIRDS.filter(pointsLeft).length
+  expect(leftHummingbirds, 'hummingbird cards whose beak points left').toBeGreaterThan(0)
+  await press(page, LEFT)
+  await lists(page, BIRDS.filter(pointsLeft).length, leftHummingbirds, 0)
+  const livingLeft = HABITATS.map(({ word }) => BIRDS.filter(bird => pointsLeft(bird) && !!bird[word]).length)
+  expect(livingLeft.every(some => some > 0), 'the card data has such a bird in each habitat').toBe(true)
+  await expect.poll(() => Promise.all(HABITATS.map(({ word }) => habitatReads(page, word)))).toEqual(livingLeft)
+
+  const [{ name, word }] = HABITATS
+  await press(page, name)
+  await lists(page, livingLeft[0], 0, 0)
+  await expect(tile(page, name).locator('.tile-n')).toHaveText(String(livingLeft[0]))
+  await drawsBirdsAlone(page)
+  await expect(page).toHaveURL(url => url.searchParams.get('beak') === 'left' && url.searchParams.get('habitat') === 'forest'
+    && Array.from(url.searchParams.keys()).length === 2)
+  await takeBack(page, word)
+  await lists(page, BIRDS.filter(pointsLeft).length, leftHummingbirds, 0)
+})
+
+test('the line under a wingspan typed below every bird\'s says that no card holds it, and names no hummingbird card', async ({ page }) => {
+  const wingspans = BIRDS.map(bird => bird.Wingspan).filter(value => typeof value === 'number') as number[]
+  const [lowest, highest] = [Math.min(...wingspans), Math.max(...wingspans)]
+  const flightless = BIRDS.filter(bird => bird.Wingspan === '*').length
+  // The hummingbird cards' data holds 0 cm, which lies under every bird's wingspan.
+  expect(HUMMINGBIRDS.every(card => card.Wingspan === 0), 'the hummingbird cards\' data holds 0 cm').toBe(true)
+  expect(lowest, 'the smallest wingspan of a bird').toBeGreaterThan(1)
+
+  await page.goto('./')
+  await expect(tiles(page).first()).toBeVisible()
+  await lists(page, BIRDS.length, HUMMINGBIRDS.length, BONUSES.length)
+
+  // Up to a centimetre under the smallest bird: the range holds 0, and no bird's wingspan.
+  await openFilters(page)
+  await expect(rangeSays(page, 'wingspan')).toHaveText('')
+  await rangeField(page, 'wingspan', 'to').fill(String(lowest - 1))
+  await expect(rangeSays(page, 'wingspan'))
+    .toHaveText(`No card holds such a number: the site’s birds have ${lowest} to ${highest} cm, or *.`)
+  // The list holds the birds printed "*", which pass every typed range, and no hummingbird card: its tile reads 0.
+  await lists(page, flightless, 0, 0)
+  await address(page, `?wingspan=0-${lowest - 1}`)
+
+  // From 0 to 0, the very number of the hummingbird cards' data: the same line, and still none of them.
+  await rangeField(page, 'wingspan', 'from').fill('0')
+  await rangeField(page, 'wingspan', 'to').fill('0')
+  await expect(rangeSays(page, 'wingspan'))
+    .toHaveText(`No card holds such a number: the site’s birds have ${lowest} to ${highest} cm, or *.`)
+  await lists(page, flightless, 0, 0)
 })
