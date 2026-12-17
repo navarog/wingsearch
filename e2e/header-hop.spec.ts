@@ -17,7 +17,7 @@ import { test, expect, expectPath, searchBox, tiles, filtersButton } from './fix
 // the keyboard, and where it is after a change; what a press does and what the count is told;
 // what a screen reader's tree holds; a window narrower than 1024px and Birdle's page, where nothing
 // of it is; two other languages; the widths between 1024 and 1240px; the row's button "Filters";
-// and a window that changes its width.
+// a window that changes its width; and a page that is brought far down the list in one step.
 //
 // The thin head has the bird and the doors only while the doors are two, which they are while the
 // site has no rules question page (src/app/store/rules-page.ts). With that page they are three:
@@ -37,6 +37,8 @@ const LOGO = /BAND_LOGO = '([^']+)'/.exec(readFileSync('src/app/band/band.compon
 const PAST = 17
 const BETWEEN = [12, 9, 15, 10, 16]
 const ABOVE = 8
+/** A place far down the list, to which the page is brought in one step. */
+const FAR = 3000
 
 /** How many doors the band has: "Cards", Birdle's, and the rules question page's while the site has that page. */
 const DOORS = RULES_PAGE ? 3 : 2
@@ -359,7 +361,12 @@ test('while the form changes only transform and opacity move; the doors are not 
     expect(list.filter(one => /hop-x|hop-y|bird/.test(one.of)).map(one => one.moves.join()), `what moves the bird on the way ${way}`).toEqual(['transform', 'transform', 'transform'])
     // One bird is shown: the row's, which starts where the band has its own.
     await expect(birdIn(band(page)), 'the band\'s bird, while the row\'s is on its way').toBeHidden()
-    if (way === 'to the row') expect(rounded(await box(birdIn(row(page)))), 'where the bird starts').toEqual(rounded(await box(band(page).locator('.bird'))))
+    if (way === 'to the row') {
+      expect(rounded(await box(birdIn(row(page)))), 'where the bird starts').toEqual(rounded(await box(band(page).locator('.bird'))))
+      // The band's letters stand in a box as wide as their column: the place is where the letters begin, and how tall they are.
+      const letters = async (where: Locator) => (({ x, y, height }) => ({ x, y, height }))(rounded(await box(where.locator('.wordmark'))))
+      expect(await letters(row(page)), 'where the name starts').toEqual(await letters(band(page)))
+    }
 
     // The middle of the bird's way: every animation is set to that moment.
     await page.evaluate(at => document.getAnimations().forEach(animation => { animation.currentTime = at }), hop / 2)
@@ -594,10 +601,25 @@ test('a caret in the search field keeps its text and its selection through a cha
     await open(page)
     for (let press = 0; press < tabs; press++) await page.keyboard.press('Tab')
     expect(await held(), `the keyboard on "${name}" of the band`).toEqual({ name, inRow: false, inBand: true, shown: true, page: 0 })
+    // The page's clock for animations is held at the change's first moment. The doors that take
+    // the keyboard there are shown from that moment, with its ring: they do not wait for the bird,
+    // as doors without the keyboard do.
+    const pace = await paceOf(page)
+    const shown = name === HOME_NAME ? '0' : '1'
+    await pace(0)
     await scrollTo(page, 300)
+    await expect.poll(async () => (await moving(page)).length, 'animations of the head, on the way to the row').toBeGreaterThan(0)
+    expect(await held(), `the keyboard on "${name}", at the first moment of the way to the row`).toEqual({ name, inRow: true, inBand: false, shown: true, page: 300 })
+    await expect(doorsIn(row(page)), `the small doors at that moment, with the keyboard on "${name}"`).toHaveCSS('opacity', shown)
+    await pace(1)
     await standsThin(page)
     expect(await held(), `the keyboard on "${name}", with the head thin`).toEqual({ name, inRow: true, inBand: false, shown: true, page: 300 })
+    await pace(0)
     await scrollTo(page, 0)
+    await expect.poll(async () => (await moving(page)).length, 'animations of the head, on the way home').toBeGreaterThan(0)
+    expect(await held(), `the keyboard on "${name}", at the first moment of the way home`).toEqual({ name, inRow: false, inBand: true, shown: true, page: 0 })
+    await expect(band(page).locator('nav.doors'), `the band's doors at that moment, with the keyboard on "${name}"`).toHaveCSS('opacity', shown)
+    await pace(1)
     await standsTall(page)
     expect(await held(), `the keyboard on "${name}", with the head tall again`).toEqual({ name, inRow: false, inBand: true, shown: true, page: 0 })
   }
@@ -942,6 +964,57 @@ test('a window made narrower than 1024px while the head is thin shows the row wi
 })
 
 // ---- With the rules question page ----
+
+// ---- 19. Brought far down at once ----
+
+test('brought far down the list in one step, the name and the bird come in from the window\'s top edge, and neither is ever drawn under the search row', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
+  test.skip(RULES_PAGE, NAME_ALONE)
+  await open(page)
+  // The list takes the cards of that depth first, so that the page can be brought there in one step: as a script does, a find in the page or the scroll bar.
+  await scrollTo(page, FAR)
+  await standsThin(page)
+  await scrollTo(page, 0)
+  await standsTall(page)
+  const pace = await paceOf(page)
+  const hop = await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ws-hop')) * 1000)
+
+  // The page's clock for animations is held: what the change starts stays at its first moment.
+  await pace(0)
+  expect(await page.evaluate(depth => {
+    window.scrollTo({ top: depth, behavior: 'instant' })
+    return Math.round(scrollY)
+  }, FAR), 'where the page stands after the one step').toBe(FAR)
+  await expect.poll(async () => (await moving(page)).length, 'animations of the head').toBeGreaterThan(0)
+  // Every animation of the page is set to one moment after the other, to past the end of the last,
+  // and the name and what carries the bird are looked at in each.
+  const seen = await page.evaluate(until => {
+    const foot = document.querySelector('app-search .fieldrow').getBoundingClientRect().bottom
+    const name = document.querySelector('app-search .fieldrow app-thin-head .wordmark')
+    const bird = document.querySelector('app-search .fieldrow app-thin-head .hop-y')
+    const at: { name: number[], bird: number[] }[] = []
+    for (let ms = 0; ms <= until; ms += 10) {
+      document.getAnimations().forEach(animation => { animation.currentTime = ms })
+      at.push({ name: [name.getBoundingClientRect().top, name.getBoundingClientRect().bottom], bird: [bird.getBoundingClientRect().top, bird.getBoundingClientRect().bottom] })
+    }
+    return { foot, at }
+  }, hop + 400)
+  expect(seen.at.length, 'moments at which the two were looked at').toBeGreaterThan(50)
+  expect(Math.round(seen.foot), 'the search row\'s foot, at the window\'s top').toBe(await token(page, '--ws-field-h'))
+  for (const what of ['name', 'bird'] as const) {
+    const feet = seen.at.map(one => one[what][1])
+    expect(Math.max(...feet), `the lowest the ${what}'s foot is on its way, against the search row's foot at ${seen.foot}px`).toBeLessThanOrEqual(seen.foot + 0.5)
+    // It starts just above the window: its foot on the window's top edge, and not where the band has it, ${FAR}px up the page.
+    expect(Math.abs(feet[0]), `the ${what}'s foot at the first moment, against the window's top edge (its top is at ${seen.at[0][what][0]}px)`).toBeLessThanOrEqual(1)
+  }
+
+  // The end: the clock runs again, and both stand at their places.
+  await pace(1)
+  await standsThin(page)
+  expect(rounded(await box(row(page).locator('.wordmark'))), 'where the name stands at the end').toEqual(rounded(await box(row(page).locator('a .rest'))))
+  expect(rounded(await box(birdIn(row(page)))), 'where the bird stands at the end').toEqual(rounded(await box(row(page).locator('.logobird'))))
+  expect(await moving(page), 'what still runs at the end').toEqual([])
+})
 
 test('with the rules question page the doors are three: the thin head holds the name alone, and the bird and the doors stay the band\'s', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the head has two forms from 1024px of window: the desktop project')
