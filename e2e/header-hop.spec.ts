@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import { Locator, Page } from '@playwright/test'
+import { BrowserContext, Locator, Page } from '@playwright/test'
 import { DOORS_FROM, THIN_FROM } from '../src/app/band/head-widths'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { CONTROL_NAMES, counted, leave } from './count-stand-in'
@@ -18,8 +18,10 @@ import { test, expect, expectPath, searchBox, tiles, filtersButton, headAtRest }
 // what a screen reader's tree holds; a window narrower than 1024px and Birdle's page, where nothing
 // of it is; two other languages; the widths between 1024 and 1240px; the row's button "Filters";
 // a window that changes its width; a page that is brought far down the list in one step; the wait
-// that another file's picture of the head takes; and what holds the search field's bar, thin and
-// tall again: nothing of the page's styles, its own box, and a layer over the caret that is its alone.
+// that another file's picture of the head takes; what holds the search field's bar, thin and
+// tall again: nothing of the page's styles, its own box, and a layer over the caret that is its
+// alone; and, on a wide touch screen, the band that stands above the puzzle beside a list whose
+// head is thin while a finger drags the list away.
 //
 // The thin head has the bird and the doors only while the doors are two, which they are while the
 // site has no rules question page (src/app/store/rules-page.ts). With that page they are three:
@@ -1232,6 +1234,103 @@ test('with the head tall again the search field\'s bar is held by nothing, stand
   expect.soft(layers.again, 'layers over the row\'s own, the caret gone again').toEqual([])
   expect.soft(Math.max(0, ...layers.withCaret.map(layer => layer.width)), `the widest layer over the row's own with the caret in the field, against the bar's ${tall.boxes.bar[2]}px (${JSON.stringify(layers.withCaret)})`)
     .toBeLessThanOrEqual(tall.boxes.bar[2])
+})
+
+// ---- 23. Beside a drag ----
+
+// On a touch screen a finger that drags the list's page sideways brings Birdle (src/app/page-swipe),
+// and while the finger is down the puzzle stands beside the list under a copy of the page's band.
+// Down the list the page's band is the head's tall form put away: its name is not shown, and from
+// 1240px neither are its bird and its doors. Above the puzzle the band is tall, whatever the head
+// was above the list, so the copy has to be: until December 2026 the copy of a band that stood
+// thin was a band of the band's colour and nothing else, and the name, the bird and the doors came
+// when the finger was let go.
+
+/** A band inside `holder`, the page or the drag's layer: the form it says, what it keeps from a key, and each of its parts as it is shown, from the holder's left edge. */
+const bandIn = (page: Page, holder: string) => page.evaluate(within => {
+  const root = document.querySelector(within)
+  const header = root?.querySelector('app-site-band header.band')
+  if (!root || !header) return null
+  const from = root.getBoundingClientRect().left
+  const part = (element: Element) => {
+    let opacity = 1
+    for (let node = element; node && node !== root; node = node.parentElement) opacity *= Number(getComputedStyle(node).opacity)
+    const { left, top, width, height } = element.getBoundingClientRect()
+    return { shown: getComputedStyle(element).visibility === 'visible' && opacity === 1 && width > 0 && height > 0, box: [left - from, top, width, height].map(Math.round) }
+  }
+  const parts = {
+    name: header.querySelector('.wordmark'), line: header.querySelector('.tagline'), bird: header.querySelector('.logobird .bird'),
+    cards: header.querySelector('nav.doors > a.door'), birdle: header.querySelector('nav.doors app-daily-link > a'),
+  }
+  return {
+    form: header.getAttribute('data-head'),
+    lines: header.querySelectorAll('.head-line').length,
+    kept: header.querySelectorAll('[inert], a.home[aria-hidden], .mid[aria-hidden]').length,
+    parts: Object.fromEntries(Object.entries(parts).map(([name, element]) => [name, element ? part(element) : null])),
+  }
+}, holder)
+
+/**
+ * A finger comes down on the page and goes `across` px sideways, by the browser's own touches, and
+ * is held there; what is handed back lets it go. A touch carries its time, and the times lie
+ * behind the real time and after the page's own start, as the drag's own spec says they have to
+ * (e2e/swipe-birdle.spec.ts): the browser reads a finger's way by them.
+ */
+async function fingerHeld(context: BrowserContext, page: Page, [x, y]: [number, number], across: number) {
+  const session = await context.newCDPSession(page)
+  const age = await page.evaluate(() => new Event('now').timeStamp) / 1000
+  let now = Math.max(Date.now() / 1000 - age + 0.05, Date.now() / 1000 - 1.4)
+  await session.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }], timestamp: now })
+  for (let step = 1; step <= 10; step++) {
+    now += 0.02
+    await session.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x + across * step / 10, y }], timestamp: now })
+  }
+  return async () => {
+    now += 0.4
+    await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [], timestamp: now })
+  }
+}
+
+test.describe('a wide touch screen, with the head thin', () => {
+  test.skip(({ isMobile }) => isMobile, 'the head has two forms from 1024px of window: the desktop project, here with touch')
+  test.use({ hasTouch: true })
+
+  for (const [width, height] of [[1280, 800], [1100, 800]] as const) {
+    const withDoors = width >= DOORS_FROM && !RULES_PAGE
+    test(`at ${width}px a finger that drags the list towards Birdle from down the list is shown the puzzle under the tall band: its name, its line, its bird and its doors, ` +
+      'each where the band has it once Birdle stands', async ({ page, context }) => {
+      await page.setViewportSize({ width, height })
+      await open(page)
+      await scrollTo(page, 1200)
+      await standsThin(page)
+      const list = await bandIn(page, 'app-root')
+      expect(list.form, 'down the list, the form the page\'s own band says').toBe('thin')
+      expect([list.parts.name.shown, list.parts.bird.shown, list.parts.cards.shown], 'down the list, the band shows its name, its bird, its doors')
+        .toEqual([false, !withDoors, !withDoors])
+
+      // Over the list, clear of the filters' own box and of the window's sides, and past a third of the window's width.
+      const letGo = await fingerHeld(context, page, [Math.round(width * 0.7), 500], -Math.round(width * 0.45))
+      await expect(page.locator('.page-beside app-daily-page h1'), 'the puzzle beside the list').toHaveText('Birdle')
+      await frames(page, 3)
+      const beside = await bandIn(page, '.page-beside')
+      expect.soft(beside.form, 'the form the band above the puzzle says, beside the list').toBe('tall')
+      expect.soft([beside.lines, beside.kept], 'beside the list: the lines the head\'s form goes by, and parts kept from a key or a screen reader').toEqual([0, 0])
+      expect.soft(Object.entries(beside.parts).filter(([, part]) => !part?.shown).map(([name]) => name), 'parts of the band above the puzzle that are not shown, beside the list').toEqual([])
+      // The page under the finger is the list still, with its head as it stood.
+      expect.soft((await bandIn(page, 'app-root')).form, 'the form the list\'s own band says while the finger is down').toBe('thin')
+
+      await letGo()
+      await expectPath(page, 'birdle')
+      await expect(page.locator('.page-beside'), 'the drag\'s layer').toHaveCount(0)
+      await expect(page.locator('app-root app-daily-page h1')).toHaveText('Birdle')
+      await rests(page)
+      const stands = await bandIn(page, 'app-root')
+      expect(stands.form, 'the form the band says once Birdle stands').toBe('tall')
+      expect(Object.entries(stands.parts).filter(([, part]) => !part?.shown).map(([name]) => name), 'parts of the band that are not shown once Birdle stands').toEqual([])
+      // What stood beside the list is what stands: no part comes, goes or moves when the finger is let go.
+      expect(beside.parts, 'the band beside the list against the band once Birdle stands: each part shown, and its box from the page\'s left edge').toEqual(stands.parts)
+    })
+  }
 })
 
 // ---- With the rules question page ----
