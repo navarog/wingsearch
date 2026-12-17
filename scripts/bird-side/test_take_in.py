@@ -48,6 +48,14 @@ on that folder and on changed copies of it:
                              of the people are named as lacking where that repository holds a file of theirs,
                              each by its own, and are not asked where it holds none. So the repository's own
                              pages, given out again, are taken as they are until a hand-over has brought the list;
+  the record of plain        a file of it and the tool that reads it (since the eleventh build), each made up here:
+  sentences                  exit 1, each listed among the files of the build. A file one folder below the folder of
+                             the record, and a file of another kind in that folder: each refused, exit 2, as a file
+                             on neither list. A hand-over without the two, handed to a made-up repository: each
+                             name is named as lacking where that repository holds a file of its own, and is not
+                             asked where it holds none. A name asks one file of its kind and no more: a hand-over
+                             with one file of the record is not asked for another page's file that the repository
+                             holds;
   more files of the build    than the list of them shows (200 lines): exit 1, a file that was here and changes is
                              listed before the new ones, and the list says how many it does not show;
   a page the record lacks    refused, exit 2.
@@ -510,6 +518,57 @@ def cases(given):
            'holds no file of theirs, and each is asked, and named as lacking, by a repository that holds a file of its own',
            asked == [[ties[0]], sorted([ties[0], people]), sorted([ties[0], '%s/people/*.json' % inside])],
            '\n'.join('a repository that holds %s: %s' % (kept, was) for kept, was in zip(('neither', 'the list', 'a person’s file'), asked)))
+
+    # ---- the record of plain sentences (since the eleventh build): a file a page beside the specs, and the tool that
+    #      reads it, which the build's checker and its hand-over's check load. Every name and word here is made up for
+    #      this test; a file of the record holds a line's place and never a sentence of an article.
+    tool, record = 'build/tools/sections_plain.py', 'build/page/sections/plain/Avis ficta.json'
+    folder = copy_of(given)
+    write(folder, tool, '# made up for this test\n')
+    write(folder, record, '{"bird": "Avis ficta", "lines": []}\n')
+    code, said = take_in(folder)
+    listed = said.split('The build:\n', 1)[1].split('\n') if 'The build:\n' in said else []
+    yield ('the record of plain sentences and the tool that reads it: each is taken, and listed among the files of the build',
+           code == 1 and all('  new: %s/%s' % (pieces.HOME, rel) in listed or '  changed: %s/%s' % (pieces.HOME, rel) in listed for rel in (tool, record)), said)
+
+    # ---- ... and nothing else of that folder: a file one folder below it, and a file of another kind in it
+    below, another_kind = 'build/page/sections/plain/a-new-kind/Avis ficta.json', 'build/page/sections/plain/notes-made-up-for-this-test.txt'
+    passed = []
+    for rel in (below, another_kind):
+        write(folder, rel, '{}\n')
+        code, said = take_in(folder)
+        os.remove(os.path.join(folder, *rel.split('/')))
+        if not (code == 2 and 'refused, and nothing written' in said and 'neither on the list of what is taken' in said and rel in said):
+            passed.append('%s: exit %d\n%s' % (rel, code, said[-400:]))
+    yield ('a file one folder below the folder of the record of plain sentences, and a file of another kind in that folder: each refused, as a '
+           'file on neither list, and named', not passed, '\n'.join(passed))
+
+    # ---- a hand-over without the two. As with the people: each name is asked of a hand-over once the repository holds
+    #      a file of its own, and not before. The hand-over lacks the list of ties as well, so that each run ends where
+    #      the way in says what a hand-over lacks, before it cuts a page.
+    for rel in (tool, ties[0]):
+        os.remove(os.path.join(folder, *rel.split('/')))
+    # What a name asks is one file of its kind, no more: the hand-over still holds its one file of the record, and a
+    # repository that holds ANOTHER page's file of the record does not ask for that one. (The way in would take the
+    # other page's file out, with everything else the hand-over does not give.)
+    repository = a_repository('build/page/sections/plain/Avis altera.json')
+    code, said = take_in(folder, repository)
+    shutil.rmtree(repository)
+    yield ('a hand-over with one file of the record of plain sentences, handed to a repository that holds another page’s file of it: the name of '
+           'the record asks no more than one file of its kind, and the list of ties alone is named as lacking',
+           code == 2 and 'refused, and nothing written' in said and lacked(said) == [ties[0]], 'exit %d\n%s' % (code, said[-400:]))
+    shutil.rmtree(os.path.join(folder, *os.path.dirname(record).split('/')))
+    asked = []
+    for kept in ((), (tool,), (record,)):
+        repository = a_repository(*kept)
+        code, said = take_in(folder, repository)
+        shutil.rmtree(repository)
+        asked.append(sorted(lacked(said)) if code == 2 and 'refused, and nothing written' in said and lacked(said) is not None else 'exit %d\n%s' % (code, said[-400:]))
+    shutil.rmtree(folder)
+    yield ('a hand-over without the record of plain sentences and without its tool (and without the list of ties): neither name is asked of it by a '
+           'repository that holds no file of theirs, and each is asked, and named as lacking, by a repository that holds a file of its own',
+           asked == [[ties[0]], sorted([ties[0], tool]), sorted([ties[0], 'build/page/sections/plain/*.json'])],
+           '\n'.join('a repository that holds %s: %s' % (kept, was) for kept, was in zip(('neither', 'the tool', 'a file of the record'), asked)))
 
     # ---- more files of the build than the list of them shows
     folder = copy_of(given)

@@ -11,6 +11,8 @@
 //                                    check cannot quietly stop looking
 //   scripts/bird-side/test_take_in.py  the way in itself, on a hand-over made from the repository's
 //                                    own pages in a folder of temporary files, and on changed copies
+//   scripts/bird-side/test_with_sources.py  the last step of the check that needs the pinned sources
+//                                    (with-sources.py --scrub), on a made-up world and without them
 //   scripts/bird-side/test_site_maps.py  the quicker answer the measure of a map's pixels is given to
 //                                    its one costly question, against the build's own answer
 //
@@ -201,6 +203,57 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
   ran(t, 'test_take_in.py', done, /^test_take_in: \d+ cases, /)
+})
+
+// with-sources.py runs by hand, where the pinned sources are, and its last step (--scrub) is what reads a
+// change for a sentence of an article before the change is committed. So that a change to that step, or
+// to what the build's check of a hand-over asks of the folder it is given, is not first noticed on the day
+// the step is run beside the sources, test_with_sources.py tries the step on a made-up world of two
+// made-up birds, in a folder of temporary files, with the tools of the repository's own copy of the build.
+// The build keeps, a file a page, a record of the lines that were read a second time for a short sentence
+// of another bird's article (the record of plain sentences), and a tool that reads it; both come with a
+// hand-over. Without the tool the script cannot try what the record lets through: it tries one case in
+// their place and says in a line `note` that the cases of the record were not run. Which of the two forms
+// it must answer in is looked up here, in the repository, so the script cannot leave the cases of the
+// record out unseen on the day a hand-over brings the tool.
+test('the step that reads what is about to be committed for an article’s sentences holds on a made-up world, without the pinned sources', needsPython, t => {
+  if (leftTo(t, 'others')) return
+  const done = run('test_with_sources.py')
+  assert.equal(done.status, 0, done.stdout + done.stderr)
+  assert.doesNotMatch(done.stdout, /^NOT SO/m)
+  const lines = done.stdout.split('\n')
+  const cases = lines.filter(line => line.startsWith('ok '))
+  const has = kind => cases.some(line => kind.test(line))
+  // What the step holds whatever build the repository has: a file of the site's own is read by its new
+  // lines, a marked block is let through there, and a folder of sources in the build stops the step.
+  for (const kind of [/a sentence of an article among the new lines of a file of the site’s own is named/,
+    /the same sentence in a line that the commit already has is not read/,
+    /Wikipedia’s own words as the table shows them in a marked block are let through in a file of the site’s own/,
+    /a folder of sources in the repository’s build stops the step/])
+    assert.ok(has(kind), `no case of: ${kind}`)
+  // The cases of the record of plain sentences, where the repository holds the tool that reads it; where
+  // it holds none, the one case that stands in their place, and the script's word that they were not run.
+  const ofTheRecord = [/the line is let through in the spec and in the table, and is counted; what the take-in makes is not read a second time/,
+    /without the record of plain sentences the same line is named, in the spec and in the table/,
+    /a file of the record that is not what the take-in makes is read in \(b\), whole, and the statement is named there/,
+    /a spec and a file of the build’s record that are not what the take-in makes are read whole: no traceback, and the line is named/]
+  const inTheirPlace = /\(a build of before the eleventh\) the short sentence of another bird’s article is named, in the spec and in the table/
+  const notes = lines.filter(line => line.startsWith('note '))
+  const tool = `${HERE}/build/tools/sections_plain.py`
+  if (fs.existsSync(new URL(`../${tool}`, import.meta.url))) {
+    for (const kind of ofTheRecord)
+      assert.ok(has(kind), `the repository holds ${tool}, and the script ran no case of: ${kind}`)
+    assert.ok(!has(inTheirPlace), `the repository holds ${tool}, and the script ran the case of a build without it`)
+    assert.deepEqual(notes, [], `the repository holds ${tool}, and the script says that something was not run`)
+  } else {
+    assert.ok(has(inTheirPlace), `the repository holds no ${tool}, and the script ran no case of: ${inTheirPlace}`)
+    for (const kind of ofTheRecord)
+      assert.ok(!has(kind), `the repository holds no ${tool}, and the script ran a case of the record: ${kind}`)
+    assert.equal(notes.length, 1, `the repository holds no ${tool}, so the script says once that the cases of the record were not run:\n${done.stdout}`)
+    assert.match(notes[0], /\(no scripts\/bird-side\/build\/tools\/sections_plain\.py\): the cases of the record of plain sentences were NOT run$/)
+  }
+  assert.match(done.stdout, new RegExp(`^test_with_sources: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
+  ran(t, 'test_with_sources.py', done, /^test_with_sources: \d+ cases, /)
 })
 
 // site-maps.py hands the build's measure of a map's pixels the pictures a browser test took. What is
