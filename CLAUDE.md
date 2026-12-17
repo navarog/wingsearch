@@ -1498,8 +1498,10 @@ in English or of its scientific name,
 by a rule for bent words that the test tries first,
 which for the bird's name in that language also takes a run of four letters that the two words share,
 the name word's last three letters at the end or at the beginning of the text's word,
-and both once more with a doubled letter read once,
+the three letters before the vowel that a name's word ends in at the same places,
+all of it once more with a doubled letter read once,
 "z" as "s" and "v" as "f",
+and the same three first letters whatever the two words' lengths,
 each tried on words of texts that the rule once let through,
 with no bird listed for a language that sets no spaces between its words.
 `test/look-words.test.mjs` holds the words of the new look,
@@ -11327,10 +11329,30 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Such a name is often one word made of several, and its kind's word comes back in other words made the same way, with an ending of any length.
   So a word of the text is the name's as well where the two share a run of four letters, wherever it stands in either ("hackspettar" and "Guldspett", "haikaroista" and "Pikkuhaikara").
   It is the name's where the name word's last three letters stand at its end, one or two letters before its end or at its beginning ("gräsänder" and "Stillahavssvartand").
-  Both are asked of the two words as they are, and once more with a doubled letter read once, "z" as "s" and "v" as "f", which is how a kind's word changes when it is bent ("tikat" and "Kultatikka").
+  Where the name's word has four letters or more and ends in a vowel,
+  the three letters before that vowel are looked for at the same places,
+  because such a word can lose the vowel when it is bent ("purpurhøns" and "Sultanhøne").
+  All three are asked of the two words as they are,
+  and once more with a doubled letter read once,
+  "z" as "s" and "v" as "f",
+  which is how a kind's word changes when it is bent ("tikat" and "Kultatikka").
+  And it is the name's where the two begin with the same three letters,
+  whatever their lengths,
+  because a word can lose a vowel inside it or take another ending when it is bent ("datlové" and "Datel", "mažiausių" and "Mažasis").
   Most of what the wider net takes is chance ("pero" and "carpintero"), and such a text shows the English sentence.
   Against the bird's English name and its scientific name a like run of letters was chance in every listed text that had one, so the wider net is not asked of them.
-  **A rule by letters does not find a kind's word that changes in another way when it is bent**, as the Finnish "kurki" does in "kurjet": the nets that were run over the listed texts found none.
+  **A telling part of three letters that the rule does not find stays, because the English rule lets a part of three letters stand too**: the Dutch "rode" beside "Roodvoorhoofdkanarie".
+  **A rule by letters does not find a kind's word that changes in another way when it is bent**, as the Finnish "kurki" does in "kurjet".
+  Nets were run over the listed texts on 17 Dec 2026 for words that the rule does not count,
+  and every hit was read:
+  the same three first letters with a doubled letter read once,
+  an end of a name's word one letter apart from the beginning of a text's word or from letters inside it,
+  a stem of three letters,
+  three letters of a name's word inside a text's word,
+  and kind's words that change more,
+  typed by language.
+  They found no word of a bird's own name.
+  They found the plain word for birds beside a name that ends in it, as the Swedish "fåglar" beside "Kungsfågel", which the English rule lets stand as well, and telling parts of three letters.
   A language's text is shown as the card has it: no word of it is changed.
   **After a change of the card data or of a language's file, run `node scripts/daily/hints.mjs`**: `test/daily-hints.test.mjs` fails until the file is what the script makes.
   The page puts the lines together in `hintLines` of `daily-page.component.ts`,
@@ -11344,10 +11366,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Nothing is written into the kept entry for it, and its `v` stays 1.
   The sheet that says how to play names the third and the fifth guess, as it did.
   **The list of hints is the last part of the guess box, which stays at the window's top, so the box is taller with three hints than it was with two.**
-  With the file's longest sentence,
+  With the file's longest English sentence,
   which takes three lines on a phone,
   the box is 285px tall on a phone 320px wide and 287px on one 390px wide,
-  where it was 220 and 222px at the most (measured on 16 Dec 2026).
+  where it was 220 and 222px at the most (measured on 16 Dec 2026),
+  and with a language's own text it can be taller:
+  the tallest that was measured,
+  with a Hungarian text of 157 letters on its bird's own day,
+  is 346px at 320px wide and 324px at 390px (17 Dec 2026).
   **Not built**: a fact from the bird's own page as a hint, for the birds without a sentence.
 - **A tile never says it by colour alone** (`daily-tiles.ts`):
   each state has its own mark (`=`, `≈`, `↑`/`↓`, `↑↑`/`↓↓`, `×`),

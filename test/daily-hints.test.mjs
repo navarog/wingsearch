@@ -218,6 +218,9 @@ const NO_SPACES = new Set(['ja', 'zh', 'zh-Hans', 'zh-Hant', 'th', 'lo', 'km', '
 /** The words of a text in any script: runs of letters and their marks, in small letters, without the marks that belong to no one script. */
 const anyWords = text => text.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[\p{L}\p{M}]+/gu) ?? []
 
+/** A word that ends in a vowel of the scripts the site's languages are written in, read as `anyWords` leaves it. */
+const ENDS_IN_A_VOWEL = /[aeiouyøæœıаеиоуыэюяєіъαεηιουω]$/u
+
 /** Every run of four letters of a word, as a set. */
 const fours = letters => new Set(letters.map((_, at) => letters.slice(at, at + 4)).filter(run => run.length === 4).map(run => run.join('')))
 
@@ -233,10 +236,16 @@ const fours = letters => new Set(letters.map((_, at) => letters.slice(at, at + 4
  * an ending of any length: the two words have a run of four letters in common, wherever it stands
  * in either ("hackspettar" and "Guldspett"); the name word's last three letters stand at the end of
  * the text's word, or one or two letters before its end ("uilen" and "Kerkuil", "gräsänder" and
- * "Stillahavssvartand"); or they stand at its beginning. The same is asked once more of the two
- * words with a doubled letter written once, "z" as "s" and "v" as "f", which is how a kind's word
- * changes when it is bent ("tikat" and "Kultatikka", "ganzen" and "Sneeuwgans"). Much of what that
- * takes is chance, and a text that is taken by chance shows the English sentence.
+ * "Stillahavssvartand"); or they stand at its beginning. Where the name's word has four letters or
+ * more and ends in a vowel, the three letters before that vowel are looked for in the same places,
+ * because such a word can lose the vowel when it is bent ("purpurhøns" and "Sultanhøne"). The same
+ * is asked once more of the two words with a doubled letter written once, "z" as "s" and "v" as
+ * "f", which is how a kind's word changes when it is bent ("tikat" and "Kultatikka", "ganzen" and
+ * "Sneeuwgans"). And two words
+ * whose first three letters are the same are one word there however long either is: a word can
+ * lose a vowel or take another ending in the stem's place when it is bent ("datlové" and "Datel",
+ * "mažiausių" and "Mažasis"). Much of what that takes is chance, and a text that is taken by chance
+ * shows the English sentence.
  */
 function bent(word, name, own = false) {
   const a = [...word]
@@ -248,13 +257,18 @@ function bent(word, name, own = false) {
   if (begin >= 4) return true
   if (begin === 3 && a.length - 3 <= 3 && b.length - 3 <= 3) return true
   if (own) {
+    if (a.length >= 3 && a.slice(0, 3).join('') === b.slice(0, 3).join('')) return true
     const more = (one, other) => {
       if (other.length <= 2) return false
       const mine = fours(one)
       if ([...fours(other)].some(run => mine.has(run))) return true
-      const last = other.slice(-3).join('')
-      const at = left => one.slice(left, left + 3).join('') === last
-      return at(0) || [0, 1, 2].some(after => one.length - 3 - after >= 0 && at(one.length - 3 - after))
+      const shapes = [other.join('')]
+      if (other.length >= 4 && ENDS_IN_A_VOWEL.test(shapes[0])) shapes.push(other.slice(0, other.length - 1).join(''))
+      return shapes.some(shape => {
+        const last = [...shape].slice(-3).join('')
+        const at = left => one.slice(left, left + 3).join('') === last
+        return at(0) || [0, 1, 2].some(after => one.length - 3 - after >= 0 && at(one.length - 3 - after))
+      })
     }
     const once = text => [...text.replace(/z/g, 's').replace(/v/g, 'f').replace(/(.)\1+/gu, '$1')]
     return more(a, b) || more(once(word), once(name))
@@ -319,6 +333,40 @@ test('the rule finds the kind\'s word of a name written as one word, inside anot
   assert.deepEqual(bentIn('nationalfugl i Nepal', 'Glansfasan', ['Himalayan Monal', 'Lophophorus impejanus']), [])
   // Chance is taken with it: such a text shows the English sentence.
   assert.deepEqual(bentIn('pero no es un pájaro carpintero', 'Carpintero de Carolina'), ['pero', 'carpintero'])
+})
+
+test('a word of the name in the language is found where it begins as a text\'s word does, by three letters, and where it has lost its last vowel', () => {
+  // Three listed texts that a rule which asked for four like first letters, or for three in two short words, let through.
+  // Czech, Northern Flicker: "datlové" is the plural of "datel", which loses its "e" there.
+  assert.deepEqual(bentIn('Tito datlové vyhledávají hmyz žijící na zemi, místo aby klovali do dřeva.', 'Datel zlatý'), ['datlove'])
+  // Bulgarian, Common Little Bittern: "малките" is a form of "малък", which loses its "ъ".
+  assert.deepEqual(bentIn('С височина от едва 38 см, това е една от най-малките чапли.', 'Малък воден бик'), ['малките'])
+  // Lithuanian, the same bird: "mažiausių" is a form of "mažasis", with another ending in the stem's place.
+  assert.deepEqual(bentIn('Vos 38 cm aukščio, tai vienas mažiausių garnių.', 'Mažasis baublys'), ['maziausiu'])
+  // The script's rule and this file's reading are written apart, and say the same of these words.
+  for (const [word, name, counts] of [['datlove', 'datel', true], ['малките', 'малък', true], ['maziausiu', 'mazasis', true],
+    ['nocny', 'nocolot', true], ['parce', 'paruline', true], ['dale', 'datel', false], ['da', 'datel', false]]) {
+    assert.equal(sameAnyWord(word, name, true), counts, `the script, of "${word}" and "${name}"`)
+    assert.equal(bent(word, name, true), counts, `this file, of "${word}" and "${name}"`)
+  }
+  // Chance is taken with it: such a text shows the English sentence.
+  assert.deepEqual(bentIn('Parce que ces oiseaux affectionnent les fourrés denses.', 'Paruline polyglotte'), ['parce'])
+  // A listed text whose kind's word had lost the vowel it ends in. Danish, Pūkeko: "høns" is the plural of "høne".
+  assert.deepEqual(bentIn('Disse fugle, også kendt som purpurhøns, kan danne sociale grupper.', 'Østlig Sultanhøne'), ['purpurhøns'])
+  assert.deepEqual(bentIn('dessa duvor och andra hönor', 'Ringduva Präriehöna'), ['duvor', 'honor'])
+  // A name's word that ends in no vowel is asked by its own last three letters alone, as before.
+  assert.deepEqual(bentIn('de vogel trok naar het zuiden', 'Zwarte roodstaart'), [])
+  for (const [word, name, counts] of [['purpurhøns', 'sultanhøne', true], ['duvor', 'ringduva', true], ['naar', 'roodstaart', false],
+    ['hons', 'ona', false]]) {
+    assert.equal(sameAnyWord(word, name, true), counts, `the script, of "${word}" and "${name}"`)
+    assert.equal(bent(word, name, true), counts, `this file, of "${word}" and "${name}"`)
+  }
+  // Against the English and the scientific name three like first letters count in two short words alone, as they did.
+  assert.deepEqual(bentIn('une espèce andalouse', 'Vautour des montagnes', ['Andean Condor', 'Vultur gryphus']), [])
+  assert.equal(sameAnyWord('andalouse', 'andean'), false)
+  assert.equal(bent('andalouse', 'andean'), false)
+  // A telling part of three letters that these rules do not find is let stand, as "red" is beside "Reddish" in English.
+  assert.deepEqual(bentIn('de rode veren op hun kop', 'Roodvoorhoofdkanarie'), [])
 })
 
 test('a language\'s own text is a hint only for a bird it names itself, and only where the text holds no word of the bird\'s names', () => {

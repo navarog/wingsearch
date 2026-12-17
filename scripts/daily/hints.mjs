@@ -400,6 +400,9 @@ const shareRun = (letters, other, least = 4) => letters.some((_, at) => at + lea
  */
 const folded = letters => letters.map(letter => letter === 'z' ? 's' : letter === 'v' ? 'f' : letter).filter((letter, at, all) => letter !== all[at - 1])
 
+/** The vowels of the scripts the site's languages are written in, as `anyWords` leaves them: without their marks. */
+const VOWELS = new Set('aeiouyøæœıаеиоуыэюяєіъαεηιουω')
+
 /**
  * Whether a translated text's word is a name's word, for a language that bends its words. A name's
  * word of one or two letters is none ("de", "à"). Else: the word itself; two words that begin
@@ -414,9 +417,15 @@ const folded = letters => letters.map(letter => letter === 'z' ? 's' : letter ==
  * "Guldspett", "haikaroista" and "Pikkuhaikara", "hornartige" and "Nashornalk"); where the text's
  * word, as it is or less its last one or two letters, ends with the name word's last three letters
  * ("uilen" and "Kerkuil", "gräsänder" and "Stillahavssvartand"); and where it begins with them.
- * All three are asked of the two words as they are and once more as `folded` reads them ("tikat"
- * and "Kultatikka"). Most of what the wider net takes is chance ("pero" and "carpintero"). Such a
- * text shows the English sentence, which is no fault; a kind's word that slips through is one.
+ * A name's word of four letters or more that ends in a vowel can lose that vowel when it is bent,
+ * so the three letters before the vowel are asked in the same two places ("purpurhøns" and
+ * "Sultanhøne", "duvor" and "Ringduva"). All of this is asked of the two words as they are and
+ * once more as `folded` reads them ("tikat" and "Kultatikka"). And there two words that begin
+ * with the same three letters are one word
+ * whatever their lengths, because a word can lose a vowel inside it or change its ending when it
+ * is bent ("datlové" and "Datel", "малките" and "Малък", "mažiausių" and "Mažasis"). Most of
+ * what the wider net takes is chance ("pero" and "carpintero"). Such a text shows the English
+ * sentence, which is no fault; a kind's word that slips through is one.
  */
 export function sameAnyWord(textWord, nameWord, own = false) {
   const text = [...textWord]
@@ -425,15 +434,16 @@ export function sameAnyWord(textWord, nameWord, own = false) {
   if (textWord === nameWord) return true
   let alike = 0
   while (alike < text.length && alike < name.length && text[alike] === name[alike]) alike++
-  if (alike >= 4 || (alike === 3 && text.length <= 6 && name.length <= 6)) return true
+  if (alike >= 4 || (alike === 3 && (own || (text.length <= 6 && name.length <= 6)))) return true
   const cut = (letters, least = 4) => [0, 1, 2].map(off => letters.slice(0, letters.length - off)).filter(left => left.length >= least)
     .map(left => left.join(''))
   if (own) {
     const wider = (word, of) => {
       // A name's word that is shorter than three letters once it is folded ("soo") has no last three letters.
       if (of.length < 3) return false
-      const end = of.slice(-3).join('')
-      return shareRun(word, of.join('')) || word.join('').startsWith(end) || cut(word, 3).some(part => part.endsWith(end))
+      // The name's word, and that word without its last letter where the letter is a vowel and three letters stand before it.
+      const ends = [of, ...(of.length >= 4 && VOWELS.has(of.at(-1)) ? [of.slice(0, -1)] : [])].map(letters => letters.slice(-3).join(''))
+      return shareRun(word, of.join('')) || ends.some(end => word.join('').startsWith(end) || cut(word, 3).some(part => part.endsWith(end)))
     }
     return wider(text, name) || wider(folded(text), folded(name))
   }
