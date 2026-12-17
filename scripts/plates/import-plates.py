@@ -6757,7 +6757,9 @@ def catalogue_plate_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "name", "by", "first", "plate", "list", "heading", "next" and "quotes", and nothing '
                      f'else: no sentence on the tie is typed into the note')
     return found
-def one_letter_apart(has, printed):
+
+
+def read_for_one_letter(has, printed):
     """Whether a machine's reading ("has") is the printed word ("printed") but for ONE letter of it, in whose place
     the machine gave one or two signs ("K" for "N", "tt" for "u"). Everything before that letter and everything after
     it is the same, sign for sign."""
@@ -6794,7 +6796,7 @@ def catalogue_lettered_problems(record, note, kinds):
 
     A machine can read a letter of the catalogue's line as another ("B. K. Am." for "B. N. Am."). "machine" then has
     a pair for each such place: the words as the text of the scan has them, which stand in the catalogue's quoted
-    words once, and the words as they are printed, which are the same but for ONE letter (one_letter_apart()). The
+    words once, and the words as they are printed, which are the same but for ONE letter (read_for_one_letter()). The
     cited work, the name and the card's scientific name are held against the quoted words with those places read as
     printed; the check of the fetched files finds the words as the text has them. That such a place is a machine's
     misreading stays a judgement, written down in the note, and the credit says that the catalogue is quoted as a
@@ -6888,7 +6890,7 @@ def catalogue_lettered_problems(record, note, kinds):
                      f'another: a pair, the words as the text of the scan has them and the words as they are printed')
         pairs = []
     for has, as_printed in pairs:
-        if not one_letter_apart(has, as_printed):
+        if not read_for_one_letter(has, as_printed):
             found.append(f'"notes" ({kind}): "machine": {has!r} and {as_printed!r} differ by more than ONE letter of the printed words, '
                          f'in whose place a machine gave one or two signs: a place that differs by more is another word, and '
                          f'nothing is read into it')
