@@ -405,12 +405,16 @@ export class SearchComponent implements OnInit, AfterViewInit {
     return !showsEverything(this.query.nest, NEST_TILES.map(tile => tile.value))
   }
 
-  /** How many cards of a kind the list holds, and how many birds of a habitat. */
+  /** How many cards of a kind the list holds. */
   kindCount(kind: string): number {
     const stats = this.stats()
     return (kind === 'birds' ? stats.birdCards : kind === 'hummingbirds' ? stats.hummingbirdCards : stats.bonusCards) ?? 0
   }
 
+  /**
+   * How many bird cards of the list live in a habitat, which is what a press on that habitat's tile
+   * lists while the tile is not set. No hummingbird card is among them (app.reducer.ts).
+   */
   habitatCount(habitat: string): number {
     return this.stats().habitat?.[habitat] ?? 0
   }
