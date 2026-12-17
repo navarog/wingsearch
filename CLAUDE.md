@@ -11372,7 +11372,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   where it was 220 and 222px at the most (measured on 16 Dec 2026),
   and with a language's own text it can be taller:
   the tallest that was measured,
-  with a Hungarian text of 157 letters on its bird's own day,
+  with a Hungarian text of 157 characters on its bird's own day,
   is 346px at 320px wide and 324px at 390px (17 Dec 2026).
   **Not built**: a fact from the bird's own page as a hint, for the birds without a sentence.
 - **A tile never says it by colour alone** (`daily-tiles.ts`):
