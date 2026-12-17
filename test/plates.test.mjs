@@ -1630,7 +1630,7 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     for (const [id, plate] of Object.entries(everything))
         for (const note of notesOf(plate))
             for (const quote of (note.quotes ?? []).filter(entry => /species\.wikimedia\.org/.test(entry.in ?? ''))) {
-                assert.ok(['name-tie-list', 'name-tie-unlettered', 'name-tie-older', 'name-tie-page-name', 'name-tie-book-list', 'name-tie-catalogue'].includes(note.kind) || note === raceByAnOlderName(plate),
+                assert.ok(['name-tie-list', 'name-tie-unlettered', 'name-tie-older', 'name-tie-page-name', 'name-tie-book-list', 'name-tie-catalogue', 'name-tie-catalogue-plate'].includes(note.kind) || note === raceByAnOlderName(plate),
                     `${id}: Wikispecies is quoted by a note on how a name is tied, not by the note ${note.kind}`)
                 assert.equal(quote.in, speciesPageAsked(plate), `${id}: the page of the card's species`)
                 assert.ok(ofWikispecies.some(row => row.address === quote.in), `${id}: ${quote.in} is no row of the table`)
