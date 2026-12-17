@@ -1,7 +1,6 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, Injector, afterNextRender, inject } from '@angular/core'
 import { NavigationEnd, NavigationStart, Router } from '@angular/router'
-import { CountService } from '../count.service'
 import { DAILY_PATH } from '../daily/daily-route'
 import { ListPlaceService } from '../list-place'
 import { SwipePage, ending, keepsOff, notAFinger, slideTime, somethingOver, taken, wayOn } from './swipe-rules'
@@ -46,9 +45,11 @@ interface Drag {
  * The drag between the list's page and Birdle's, for one finger on a touch screen (since December
  * 2026). It is a second way between the two beside the band's doors, and it is a door: carried
  * across, it is the router's own navigation to the other address, so it adds the entry a door
- * adds, keeps on the puzzle's entry what a door keeps, brings the list back as a door brings it
- * back (ViewAddressService, ListPlaceService), and tells the count what the door it stands for
- * tells it. A mouse, a pen and the keyboard have the doors.
+ * adds, keeps on the puzzle's entry what a door keeps and brings the list back as a door brings it
+ * back (ViewAddressService, ListPlaceService). The count is told nothing of a drag: the page it
+ * leads to is counted as by any way in, and a door's name is a door's press alone, because only
+ * a click, a tap or a key press on a control is counted as its use. A mouse, a pen and the
+ * keyboard have the doors.
  *
  * - **Which way.** Birdle lies to the right of the list (`BIRDLE_LIES`): a finger that goes left on
  *   the list brings it, and a finger that goes right on Birdle brings the list back. A finger that
@@ -74,7 +75,6 @@ interface Drag {
 export class PageSwipe {
   private document = inject(DOCUMENT)
   private router = inject(Router)
-  private count = inject(CountService)
   private places = inject(ListPlaceService)
   private injector = inject(Injector)
 
@@ -259,9 +259,10 @@ export class PageSwipe {
 
   /**
    * The drag was carried across. The page that came covers the window, and the page that left
-   * stands under it where it stood. Now the door is gone through: the count is told the door's own
-   * name, and the router goes to the other address. The layer is taken away when the page that came
-   * stands: the puzzle once the shell has drawn it, the list once it stands at its place.
+   * stands under it where it stood. Now the door is gone through: the router goes to the other
+   * address, and the shell counts the page it comes to as it counts it by any way in. No control's
+   * name is told. The layer is taken away when the page that came stands: the puzzle once the
+   * shell has drawn it, the list once it stands at its place.
    */
   private arrives(drag: Drag) {
     const root = this.stage.root
@@ -269,7 +270,6 @@ export class PageSwipe {
     root.style.transform = ''
     root.style.willChange = ''
     const toBirdle = drag.to === 'puzzle'
-    this.count.used(toBirdle ? 'birdle-link' : 'birdle-to-list')
     const done = () => this.rest(drag)
     if (!toBirdle)
       this.forget = this.places.whenStands(done)

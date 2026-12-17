@@ -731,7 +731,8 @@ after a rested finger,
 with a second finger down and after a touch that was taken away,
 a drag let go past a third of the width or with a flick carried across,
 by slides of the transform that take under 300 ms,
-and only then the count told the door's name and the router sent to the other address,
+and only then the router sent to the other address,
+with no control's name told to the count,
 a drag let go short,
 flicked back or taken away by the browser sprung back,
 with no navigation,
@@ -4973,7 +4974,10 @@ a puzzle that an address opened,
 from which a drag leads to the plain list at its top over the page's plain ground;
 the count,
 under the published name with its stand-in,
-told the door's name each way once and nothing by a drag that sprang back;
+told no control's name by a drag,
+Birdle's own line once as by any way in,
+nothing by a drag that sprang back,
+and each door's name at that door's first press afterwards;
 five times there and back from five places,
 with a second drag during a slide doing nothing,
 ten entries more and the document at rest holding what it held;
@@ -11744,17 +11748,17 @@ Nothing on the page tells of it: no hint, no sign and no word.
   for a visitor who came by the door with a mouse,
   and in a window that was turned.
 - **How it ends.**
-  Let go past a third of the window's width, or sooner with a flick, the drag is carried across: both slide the rest of the way in 120 to 280 ms, and then the count is told and the router goes.
+  Let go past a third of the window's width, or sooner with a flick, the drag is carried across: both slide the rest of the way in 120 to 280 ms, and then the router goes.
   A flick is half a pixel a millisecond or more over the last tenth of a second, after 24px of way.
   Let go short, flicked back, or taken away by the browser, it springs back.
   **A drag that springs back has changed nothing**: no address, no entry of the history, no cookie or storage, no count, no title, not the keyboard's place and not the page's.
   The puzzle's code may have been fetched for it, with the faces the puzzle's page is set in.
 - **With `prefers-reduced-motion: reduce` there is no drag at all**: no page moves under a finger, and the doors are the way.
-- **The count is told the door's own name**:
-  `birdle-link` for a drag that is carried across to Birdle and `birdle-to-list` for one that is carried back,
-  once for a page load as ever,
-  and the page is counted as by any way in (see "The count without cookies").
-  A drag that springs back tells it nothing, and no name is the drag's own.
+- **The count is told no name by a drag.**
+  The page a drag leads to is counted as by any way in: Birdle's own line, a page view, the screen that is drawn (see "The count without cookies").
+  A door's name, `birdle-link` or `birdle-to-list`, is said by that door's press alone, as before.
+  The count's sentence in the README says that only a click, a tap or a key press on a control is counted as its use, and a drag across the page is none of them.
+  A drag that springs back tells the count nothing, and no name is the drag's own.
 - **Nothing new is kept on a visitor's device**, and no word, picture, font or library came with it.
 - **Not checked**: a real phone, any browser but the tests' Chromium, and a screen reader.
 - **For a test.**
@@ -12993,7 +12997,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   A second use sends nothing: the counter counts a name once for a visitor in eight hours, so a second request would add nothing.
   A name that could not be sent, because the page was never in sight or sixteen requests were waiting, is not kept, and the control's next use is counted.
   **Only a visitor's own click, tap or key press on a control is a use.**
-  One thing stands for a press: a finger's drag that is carried across between the list and Birdle says the name of the door it leads through (see "A finger's drag between the list and Birdle").
+  A finger's drag between the list and Birdle is none: it says no name, a door's neither, and the page it leads to is counted as by any way in (see "A finger's drag between the list and Birdle").
   What the page does by itself is none:
   a search,
   filters or a language that an address or a cookie brings,
@@ -13787,13 +13791,13 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `home-link` | The link with the site's name, which leads to the list | The band at the page's head, above the list and above Birdle, in a window from 1024px wide | `src/app/band/band.component.html` |
 | `cards-link` | The door "Cards" pressed on the list, where it is the door of the page a visitor is on | The band at the page's head, above the list | `src/app/band/band.component.ts` |
 | `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
-| `birdle-link` | The door to Birdle, wherever it is pressed, and a finger's drag across the list's page that is carried across to Birdle | The band at the page's head, above the list and above Birdle, and the list's page on a touch screen | `src/app/daily/daily-link.component.html`, `src/app/page-swipe/page-swipe.service.ts` |
+| `birdle-link` | The door to Birdle, wherever it is pressed | The band at the page's head, above the list and above Birdle | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
 | `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-page.component.ts`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-card` | A card opened over Birdle: the button of a guessed bird's row, or the card the reveal draws | Birdle | `src/app/daily/daily-page.component.ts` |
 | `birdle-results-cleared` | "Yes, clear", which clears the results | The results sheet of Birdle | `src/app/daily/daily-stats.component.html` |
-| `birdle-to-list` | The door "Cards" pressed on Birdle, where it is the way back to the list, and a finger's drag across Birdle's page that is carried across to the list | The band at the page's head, above Birdle, and Birdle's page on a touch screen | `src/app/band/band.component.ts`, `src/app/page-swipe/page-swipe.service.ts` |
+| `birdle-to-list` | The door "Cards" pressed on Birdle, where it is the way back to the list | The band at the page's head, above Birdle | `src/app/band/band.component.ts` |
 | `bird-display` | A display picked in the "Bird display" list | The filter panel | `src/app/search/search.component.html` |
 | `language-picked` | A language picked by the visitor: a row of the language picker, or a button of a first visit's line | The language picker, and above the list | `src/app/search/search.component.ts` |
 | `language-searched` | Something typed into the picker's field that finds a language | The language picker | `src/app/language-picker/language-picker.component.ts` |

@@ -873,7 +873,7 @@ test.describe('a finger that drags the page sideways', () => {
 
 // Under the site's published name, where alone anything is counted, with the counter answered by a
 // stand-in (count-stand-in.ts): no request leaves the machine.
-test('16. the count: a drag that is carried across tells it what the door it stands for tells it, each way, once; one that springs back tells it nothing', async (
+test('16. the count: a drag tells it no control\'s name: carried across, the page it leads to is counted as by any way in; sprung back, nothing', async (
   { browser, baseURL, isMobile },
 ) => {
   test.skip(!isMobile, 'a finger: the project with touch, at 390 by 844')
@@ -897,17 +897,16 @@ test('16. the count: a drag that is carried across tells it what the door it sta
   await expect.poll(told.controls, soon).toEqual(['cards-link'])
   expect(birdle(), 'Birdle\'s own line, after a drag that sprang back').toBe(0)
 
+  // Carried across, there and back, twice: Birdle is counted on its own line, once for the page load, as
+  // by any way in. A drag is no press of a door: no door's name is told, which the next control that
+  // is pressed shows, because its name is the next to arrive.
   await finger.drags(middle(page), across(page, TO_BIRDLE))
   await onThePuzzle(page)
-  await expect.poll(told.controls, soon).toEqual(['cards-link', 'birdle-link'])
   await expect.poll(birdle, soon).toBe(1)
   await finger.drags(middle(page), across(page, TO_LIST))
   await expectPath(page, '')
   await expect(page.locator(BESIDE), 'the layer of the drag, once the list stands').toHaveCount(0)
   await expect(tiles(page).first()).toBeVisible()
-  await expect.poll(told.controls, soon).toEqual(['cards-link', 'birdle-link', 'birdle-to-list'])
-
-  // There and back once more, and then one more control: each name was told once for the page load.
   await finger.drags(middle(page), across(page, TO_BIRDLE))
   await onThePuzzle(page)
   await finger.drags(middle(page), across(page, TO_LIST))
@@ -915,7 +914,17 @@ test('16. the count: a drag that is carried across tells it what the door it sta
   await expect(page.locator(BESIDE), 'the layer of the drag, once the list stands').toHaveCount(0)
   await expect(tiles(page).first()).toBeVisible()
   await filtersButton(page).click()
-  await expect.poll(told.controls, soon).toEqual(['cards-link', 'birdle-link', 'birdle-to-list', 'filters-opened'])
+  await expect.poll(told.controls, soon).toEqual(['cards-link', 'filters-opened'])
+  await filtersButton(page).click()
+  await expect(tiles(page).first()).toBeVisible()
+
+  // The doors are counted as they were: each by its own name at its first press, after all those drags.
+  await birdleDoor(page).click()
+  await onThePuzzle(page)
+  await expect.poll(told.controls, soon).toEqual(['cards-link', 'filters-opened', 'filters-hidden', 'birdle-link'])
+  await cardsDoor(page).click()
+  await expectPath(page, '')
+  await expect.poll(told.controls, soon).toEqual(['cards-link', 'filters-opened', 'filters-hidden', 'birdle-link', 'birdle-to-list'])
   expect(told.views(), 'the list is one screen, counted once for a page load').toEqual(['view-list'])
   expect(birdle(), 'Birdle\'s own line, once for a page load').toBe(1)
   expect(told.members(), 'no filter by its name').toEqual([])

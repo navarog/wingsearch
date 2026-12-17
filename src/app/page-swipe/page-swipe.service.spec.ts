@@ -11,6 +11,8 @@ import { EDGE_STRIP, SwipePage } from './swipe-rules'
 // page of the spec's own in the document, touches that are events of the spec's own with the times
 // the spec gives them, and slides that end when the spec says so. The rules themselves are held by
 // swipe-rules.spec.ts, and a finger drags the built site in e2e/swipe-birdle.spec.ts.
+// The count is stood in for by one that notes every use it is told: a drag tells it none, and a
+// use that somebody comes to tell from the drag again is seen here.
 describe('PageSwipe', () => {
   let swipe: PageSwipe
   let places: ListPlaceService
@@ -317,21 +319,21 @@ describe('PageSwipe', () => {
 
       await slidesEnd()
 
-      expect(used).toHaveBeenCalledOnceWith('birdle-link')
       expect(navigate).toHaveBeenCalledOnceWith('/birdle')
+      expect(used).withContext('no control\'s name is told: a drag is no press of the door').not.toHaveBeenCalled()
       expect(root.style.transform).withContext('the page that left stands where it stood, under the layer').toBe('')
       expect(moved(layer())).withContext('the page that came covers the window').toBe(0)
       expect(layer()).withContext('the layer stays until the page that came is the page').not.toBeNull()
     })
 
-    it('on Birdle: the count is told the name of the way back to the list, and the router goes to the list\'s address', async () => {
+    it('on Birdle: the router goes to the list\'s address, and the count is told no door\'s name', async () => {
       shown = 'puzzle'
       drags(width / 2)
       letGo(width)
       await slidesEnd()
 
-      expect(used).toHaveBeenCalledOnceWith('birdle-to-list')
       expect(navigate).toHaveBeenCalledOnceWith('/')
+      expect(used).not.toHaveBeenCalled()
     })
 
     it('short and slowly: both slide back, and nothing is left: no navigation, nothing counted, no layer, no style on the page',

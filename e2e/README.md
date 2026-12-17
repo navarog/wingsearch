@@ -4856,7 +4856,8 @@ a flick (5);
 the page that comes quiet (11);
 a wide touch screen (14);
 a puzzle that an address opened (15);
-the count under the published name (16);
+the count under the published name,
+which a drag tells no control's name (16);
 five times there and back (17);
 a phone that is turned (18);
 and a guess kept (19).
