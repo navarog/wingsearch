@@ -5683,6 +5683,8 @@ test('a note says how a name is tied where the plate letters another name than t
             { kind: tieOf(plate).kind, name: tieOf(plate).name, ...(tieOf(plate).listed ? { listed: tieOf(plate).listed } : {}),
                 // the name of the book's list under another genus, where a tie through the plate's own book rests on one
                 ...(tieOf(plate).under ? { under: tieOf(plate).under } : {}),
+                // the card's English name, where a tie through the plate's own book rests on it (the kind's third form)
+                ...(tieOf(plate).english ? { english: tieOf(plate).english } : {}),
                 // the title the plate letters beside the name, where a tie that rests on a category has one
                 ...(tieOf(plate).title ? { title: tieOf(plate).title } : {}) }, id)
 })
