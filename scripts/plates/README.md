@@ -3343,6 +3343,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `no-known-restrictions` | a file of Wikimedia Commons whose page states neither the public domain nor a licence: its box on rights is a notice that no known copyright restrictions exist; the record stands on the ground of a publication in the United States before 1929, and the record of the volume the plate is from, which the file's page names, gives the year and the place of publication | the words of the page's box on rights (`"gives": "rights"`), words of the page that name the volume, and the two fields of the volume's record that give the year (`"gives": "year"`) and the place (`"gives": "place"`), each as the record's file writes the field and each a quote that the record has under `read.date` and under `read.publishedIn` | "The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929." |
 | `signature-in-doubt` | the picture, or the border of its frame, bears a signature, or one word where such a print names its maker, that two readings of the scan do not give whole or alike; the kind has a form for each way the readings stand (`as`); in its first form, `not-read`, the signature was not read, the credit names nobody and the ground rests on no maker | where on the picture the signature stands, in plain words (`where`), the form (`as`), what each of two readers made of it (no letter that one of them doubts: no square bracket, no word that begins with a capital, and the letters a reading names by themselves are those the other names), and words of the plate's own page, each with its field | "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody." |
 | `copyright-line-in-print` | a leaf of a book on the ground of a publication in the United States before 1929 whose book record states no rights (`pageSays.rights`: none), where the print of the journal's number that the plate is in carries a copyright line of the volume's year, which is no field of the record, and the volume's own title page prints another publisher than the record's field names | four quotes, each with what it gives (`gives`): the copyright line (`line`) and the title page's line for its publisher (`title page`), both from one text of the scan of the plate's own book, a row of the fetch table, and the record's fields for the year (`year`) and for the publisher (`publisher`), each as the record quotes it; the line has the word for a copyright and one year, the record's; the title page's line names a place in the United States and does not hold the firm of the record's field | "The record of this plate's book states no rights. The print of the journal's number that the plate is in carries a copyright line of the volume's year, as a machine read its scan. The record of the book names one publisher, and the volume's own title page prints another; both give a place in the United States." |
+| `firm-lettered-alone` | a leaf of a book whose print letters one line of a maker, a firm, with what the firm did, and nobody who drew the bird; the credit says "artist not named" and the ground rests on no maker | the firm's name as the record of the book gives it (`firm`); the firm's line as each of two readers read it, each doubted letter in square brackets (alike beyond those, with the firm's name, a word for putting on stone and a word for colouring, and no word for drawing); words of the record of the book, each with its field, one of which names the firm with what it did, and beside them words of a text of the plate's own book where the note has them | "The print letters one line of a maker: a firm, …, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5180,6 +5181,36 @@ is in carries a copyright line of the volume's year, as a machine read its scan.
 the book names one publisher, and the volume's own title page prints another; both give a place
 in the United States." **It says no more**: not who holds a right, not that the line is in
 force, and not that it is not. The plate's ground is held by its own rules, as without the note.
+### A firm that the print letters as its one maker
+
+**`firm-lettered-alone`** (answered on 17 December 2026) is for a leaf of a book whose print
+letters one line of a maker: a firm, with what it did to the print in shortened words. Nothing
+names who drew the bird. A credit does not name a firm, so the credit says "artist not named",
+and the plate stands on a ground that asks for no maker. Two kinds stand near it and take no
+such print: `drawer-not-lettered` is for a person who put the print on stone or engraved it,
+whom the credit names and whom the plate's ground counts; `stone-by-a-firm` is for a firm
+beside the one who drew the plate, on the ground of a painter who died by 1955.
+
+```json
+"artist": "artist not named",
+"notes": [{ "kind": "firm-lettered-alone", "firm": "Sample & Co.",
+            "readings": ["Sample & Co. li[t]h. & col. Philada.", "Sample & Co. lith. & col. Philada."],
+            "quotes": [{ "field": "description", "words": "Most of the plates signed: Lith. et col. Sample & Co. Philada" }] }]
+```
+
+`firm` is the firm's name as the record of the book gives it. The two readings are the firm's
+line as each of two readers read it, each doubted letter in square brackets; with the brackets
+taken away they are alike, hold the firm's name, a word for putting on stone and a word for
+colouring, and no word for drawing or painting. One quote of the record of the book, with its
+field, names the firm with what it did; words of a text of the plate's own book may stand
+beside it, as its preface's words on the plates. The import refuses the note on a record whose
+credit names an artist, on a ground that rests on who made the plate, where the record quotes
+a line of the print that says who drew it, where the record gives a year of death for the
+firm, beside another note on the maker's line, and with anything typed into it. The credit is
+given the firm's name, and its sentence says: "The print letters one line of a maker: a firm,
+…, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit
+says artist not named, and who drew the bird is not known." It does not say who of the firm
+worked on the print, and not that the firm drew the bird.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

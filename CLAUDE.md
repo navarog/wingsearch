@@ -3892,6 +3892,31 @@ with words after the first words that are not the field's end or that begin insi
 with a remark that is named and not quoted,
 with a field that does not speak of rights,
 and with a field that is neither quoted nor named.
+It runs the import on the kind for a firm that the print letters as its one maker,
+on the made-up plate that stands on its year and its place,
+whose credit is made to name nobody:
+which passes with the firm's name in its credit,
+also with two readings that doubt no letter and with the record's one sentence quoted,
+and is refused on a record whose credit names an artist,
+on the ground of a painter who died by 1955 and on the ground of makers who died more than 100 years ago,
+with a firm's name that the quoted record does not give,
+with a person in the firm's place,
+without a firm,
+with a firm that the readings do not hold,
+with a record of the book that does not say what the firm did,
+with words of another book,
+with nothing quoted,
+with a doubted letter outside square brackets,
+with one reading,
+with a bracket that holds two letters,
+with a line without a word for colouring,
+with a line that says that the firm drew the bird,
+on a record that quotes a line of the print for who drew it,
+with a year of death for the firm,
+with a sentence that says who of the firm worked on the print or that the firm drew the bird,
+beside the note for a maker's line that the scan cuts off,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22094,6 +22119,46 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COPYRIGHT_LINE_IN_PRINT` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Bronzed Cowbird's plate (card 52) carries the note since 18 December 2026, which came into the pack with it.
+  **One more kind of 17 December 2026 is for a firm that the print letters as its one maker.**
+  `firm-lettered-alone`:
+  the print of a leaf of a book letters one line of a maker,
+  a firm,
+  with what it did to the print in shortened words,
+  and nobody who drew the bird;
+  the credit names no artist,
+  and the plate stands on a ground that asks for none;
+  the kind for a print that letters who put it on stone and nobody as having drawn it (`drawer-not-lettered`) is for a person,
+  whom the credit names and whom the ground counts,
+  and the kind for a firm (`stone-by-a-firm`) is for a firm beside the one who drew the plate,
+  on the ground of a painter who died by 1955;
+  the note has the firm's name as the record of the book gives it (`firm`),
+  the firm's line as each of two readers read it,
+  each doubted letter in square brackets,
+  and words of the record of the book,
+  each with its field,
+  one of which names the firm with a word for putting on stone and a word for colouring;
+  words of a text of the plate's own book may stand beside them;
+  the credit is given the firm's name,
+  and its sentence says that the print letters one line of a maker,
+  a firm,
+  which put it on stone and coloured it,
+  that it letters nobody who drew the bird,
+  that the credit says artist not named,
+  and that who drew the bird is not known.
+  It names nobody of the firm and does not say that the firm drew the bird.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a record whose credit names an artist,
+  on a ground that rests on who made the plate,
+  with a firm's name that the quoted record does not give or that the readings do not hold,
+  with two readings that differ beyond the letters they doubt,
+  with a line without its word for putting on stone or for colouring,
+  or with a word for drawing,
+  on a record that quotes a line of the print for who drew it,
+  on a record that gives a year of death for the firm,
+  beside another note on the maker's line,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FIRM_LETTERED_ALONE` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

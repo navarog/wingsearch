@@ -70,6 +70,7 @@ import {
   NOTE_SIGNATURE_IN_DOUBT,
   NOTE_NAME_TIE_BOOK_ENGLISH,
   NOTE_COPYRIGHT_LINE_IN_PRINT,
+  NOTE_FIRM_LETTERED_ALONE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2625,6 +2626,27 @@ describe('historical plates', () => {
           expect(groundFacts(noted(inPrint), words => words === NOTE_COPYRIGHT_LINE_IN_PRINT ? german : words)).toEqual([german])
         })
       })
+      // A firm that the print letters as its one maker, and nobody who drew the bird (answered on 17 December 2026).
+      describe('a firm that the print letters as its one maker', () => {
+        const firm: PlateNote = { kind: 'firm-lettered-alone', firm: 'Bowen & Co.' }
+        const told = 'The print letters one line of a maker: a firm, Bowen & Co., which put it on stone and coloured it. '
+          + 'It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.'
+
+        it('names the firm, says what it did, and says that who drew the bird is not known', () => {
+          expect(groundFacts(noted(firm), english)).toEqual([told])
+          expect(NOTE_FIRM_LETTERED_ALONE.match(/\{\w+\}/g)).toEqual(['{firm}'])
+          // It does not say that the firm drew the bird, and names nobody of the firm.
+          expect(told).not.toMatch(/drawn by|drew it|painted by|of the firm/)
+        })
+
+        it('puts the firm\'s name where a language\'s own sentence has its place, and is English where the place is lost', () => {
+          const german = 'Der Druck nennt nur eine Firma, {firm}; wer den Vogel zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(firm), words => words === NOTE_FIRM_LETTERED_ALONE ? german : words))
+            .toEqual(['Der Druck nennt nur eine Firma, Bowen & Co.; wer den Vogel zeichnete, ist nicht bekannt.'])
+          const lost = 'Der Druck nennt nur eine Firma; wer den Vogel zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(firm), words => words === NOTE_FIRM_LETTERED_ALONE ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -2890,7 +2912,7 @@ describe('historical plates', () => {
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
-          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print']
+          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
