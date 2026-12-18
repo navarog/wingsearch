@@ -1,0 +1,133 @@
+{
+ "bird": "Buteo jamaicensis",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "as a species its range covers the whole United States",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "The Western Red-tailed Hawk (Buteo borealis calurus) inhabits the country west of the Rocky Mountains, as well as portions of Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "one (Buteo borealis lucasanus) on the peninsula of Lower California",
+   "fact": "map3"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "lives",
+   "words": "one (Buteo borealis lucasanus) on the peninsula of Lower California",
+   "fact": "map3"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "the other (Buteo borealis costaricensis) in Central America",
+   "fact": "map5",
+   "why": "“Two other races occur in North America south of the Mexican frontier”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada and Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Canada and Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "breeds",
+   "words": "West Indies",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "inhabits eastern North America west to the Great Plains, north at least to latitude 60°, and south to eastern Mexico",
+   "why": "no fill rests on these words. The two lands that the east of the continent stands for on this map, Canada and the main part of the United States, are filled already: the United States for the book’s words on the range of the species as a whole, Canada for a sentence of Wikipedia’s. The limits that the words give, a stretch of plains, a line of latitude and, after “south to”, the east of a land, fill nothing",
+   "fact": "nd1"
+  },
+  {
+   "words": "the country west of the Rocky Mountains",
+   "why": "said of the western race: a stretch of country told only by a range of mountains (“west of …”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "found in the Great Plains from Minnesota to Texas, and extends east casually to Illinois",
+   "why": "said of Krider’s race: a stretch of plains with its two ends (“from … to …”), and a state that this race reaches only casually",
+   "fact": "nd3"
+  },
+  {
+   "words": "dwells in the lower Mississippi Valley and Gulf States, east to Georgia, and extends casually to Iowa, Illinois, and Pennsylvania",
+   "why": "said of Harlan’s race: the valley of a river, a group of states named for a gulf, a limit (“east to”), and three states that this race reaches only casually",
+   "fact": "nd4"
+  },
+  {
+   "words": "In winter a few hardy individuals may occasionally be found north of latitude 42°, but the great majority pass south and spread over the country even into Florida",
+   "why": "the far end of a spread in one season (“even into”): the book has most of the birds pass south in winter and spread over the country as far as this State, and words of that kind fill no land. The State is not marked for winter; it lies in the main part of the United States, which is filled for other words of the book",
+   "fact": "map4"
+  }
+ ]
+}

@@ -81,6 +81,21 @@ A line that rests on a row of a data set is kept in the same columns, and no col
   of the article cut to three. The notes of a spec (`why`, `candidates`, `doubts`, `status_read`) are held
   the same way (`build/tools/sections_scrub.py` cuts, the test refuses). A failing test names the place of
   a sentence and its first four words. (T; `build/tools/sections_handover.py` reads a whole folder for it.)
+- **A short sentence that another bird's article has too** (answered on 16 Dec 2026). A sentence of five, six
+  or seven words that also stands in ANOTHER bird's article is no finding where a second reader has read the
+  place and the record says that the line is a plain statement of fact in common words and rests on the
+  page's own ground. From eight words on, and for a sentence of the page's own bird's article, both measures
+  stay strict, word for word as they are. The record is `build/page/sections/plain/<Scientific name>.json`, a
+  file a page: for each line that was read, its place in the page's spec, the SHA-256 of its present words
+  and ground, the article and the sentence's place and count of words (never its words), and the readings.
+  A line is let through, and with it what the build itself made of the line under the same item (the line
+  as the record of the readings keeps it, a reader's note of that item, the rows and the elements a run
+  makes of it), where the last reading of its present words is "true"; a line that was changed after it was
+  read is a finding again. A place that cannot be tied to such a line stays a finding, and so does a line
+  that rests on a sentence under a footnote to the Cornell Lab, whatever a reading says. Each place let
+  through is printed and counted. No line is worded so as to meet this rule. (T;
+  `build/tools/sections_plain.py` holds the one function that the checker's test and
+  `build/tools/sections_handover.py` both ask.)
 - A **Wikidata statement without a reference** is never shown. (G)
 - A Wikidata statement **whose own reference is a work this site links and never copies** is not shown
   either (the Cornell Lab's sites, and the printed forerunner of one of them) (S6). (G)
@@ -251,7 +266,7 @@ counts. A close line is refused by the generator. (G, T) The writer then does on
    in a block marked CC BY-SA 4.0" for it. A block holds a part of one sentence, never the whole of
    one, and at most 40 words, and stays in English in every language (S7). (G, T) A part, because the record
    and the sheet for translation hold a block's words too, and no file but the pinned article holds a
-   sentence (S9).
+   sentence (S9; a short sentence that another bird's article has too is the one case apart, section 2).
 3. A figure that Wikipedia writes in words ("three or four, rarely five") stands in quotation marks like a
    book's, with the line **"Wikipedia's words."** right under it: the sources say that words in quotation
    marks are a book's unless the page marks them as Wikipedia's. (G, T)

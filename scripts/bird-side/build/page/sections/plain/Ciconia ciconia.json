@@ -1,0 +1,42 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py.",
+ "bird": "Ciconia ciconia",
+ "lines": [
+  {
+   "pointer": "/parts/3/tiles/2/more/say",
+   "kind": "statement",
+   "item": "nest1b",
+   "of": [
+    {
+     "article": "Abbott%27s_booby",
+     "place": "Ecology/p2/s5",
+     "words": 5
+    },
+    {
+     "article": "Common_yellowthroat",
+     "place": "Distribution_and_habitat/p1/s5",
+     "words": 5
+    },
+    {
+     "article": "Scissor-tailed_flycatcher",
+     "place": "Breeding/p1/s3",
+     "words": 5
+    }
+   ],
+   "readings": [
+    {
+     "round": "28001",
+     "verdict": "doubt",
+     "note": "On the second test (what the grounds say), the line holds: both parents feed […], and it squeezes moss so water drips into the chicks' mouths. On the first test (plain wording), the word \"even\" where the grounds have \"also\" adds a note of surprise of its own, so I cannot be sure the line is a plain statement.",
+     "key_sha256": "469018a87161852a6c58181624bbdddc93e7a5e78dc7eebc4a2e891e10ce504d"
+    },
+    {
+     "round": "29002",
+     "verdict": "true",
+     "note": "Both checks hold. The wording is plain and common, and both sentences restate the grounds: 'both feed the young' and 'noted for tool […]'. The source's own hedge 'noted' is kept and nothing is added.",
+     "key_sha256": "aca394c826025b097b3e9b54b92cac191f827b358bf2d52903ca3fcf1965fb69"
+    }
+   ]
+  }
+ ]
+}

@@ -16,6 +16,14 @@ Reads every text file under the folder (pages, records, specs, tools, reports) b
               goes on with a further word before any mark that ends a sentence. Each such place is printed
               (“BEGINS”) and counted. The same words followed by a full stop, or standing inside a line, are the
               sentence, whole, as before.
+              And since the eleventh build (answered on 16 Dec 2026): a sentence of five, six or seven words of ANOTHER
+              bird's article is no finding where it stands in a line of a page's own wording that a second reader has
+              read, and the page's record of plain sentences says "true" on the line's present words and ground
+              (tools/sections_plain.py, let_through: the one function that this check and the checker's test of the
+              record both ask; it says what a line is, how its key is made and which places follow a line). Each such
+              place is printed (“PLAIN”) and counted. From eight words on, for a sentence of the page's own bird's
+              article, and wherever no such reading stands, a sentence is named as before. A longer line that begins
+              with a short sentence is printed “BEGINS” as before, whatever the record says.
   rows        how many words of the file stand in rows of five words or more that a sentence has too, and the longest
               such row: a count, for the report (a figure as its sentence writes it, a row of lands' names, a title
               that a book or Wikidata shares with the article).
@@ -50,6 +58,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import overlap  # noqa: E402
+import sections_plain  # noqa: E402
 import wikipedia_read  # noqa: E402
 
 SHORT = overlap.IN_ORDER_FROM        # a sentence of fewer words is short: the measure under which the build holds a line to no order of words either
@@ -148,7 +157,7 @@ def main(top):
     more = os.environ.get('NOT_ON_A_PAGE')
     patterns = PATHS + ([l.strip() for l in open(more, encoding='utf-8') if l.strip() and not l.startswith('#')] if more else [])
     not_wanted = re.compile('|'.join(patterns), re.I)
-    files = whole = with_paths = layers = begins = 0
+    files = whole = with_paths = layers = begins = plain = 0
     per = []
     not_read = [x.strip() for x in os.environ.get('HANDOVER_NOT_READ', '').split(',') if x.strip()]
     for rel in not_read:
@@ -172,6 +181,7 @@ def main(top):
                 text = re.sub(r'base64,[A-Za-z0-9+/=]+', ' ', text)
             w = overlap.words(text)
             marked = [False] * len(w)
+            found = []                      # the sentences that stand whole in this file, in their order: (the first word, the article, the place, the words, does a longer line begin with them)
             for i in range(len(w) - FROM + 1):
                 key = tuple(w[i:i + FROM])
                 if key in rows_of:
@@ -179,12 +189,24 @@ def main(top):
                 for art, sid, sw in starts.get(key, ()):
                     if w[i:i + len(sw)] == sw and not any(' '.join(sw) in b for b in blocks):
                         if len(sw) < SHORT and begins_a_longer_line(text, i, len(sw)):
-                            begins += 1
-                            print('BEGINS    %s: a longer line begins with the %d words of a short sentence of “%s” (%s) and goes on: “%s …”' % (
-                                rel, len(sw), art, sid, ' '.join(w[i:i + len(sw) + 3])))
+                            found.append((i, art, sid, sw, True))
                             continue
-                        whole += 1
-                        print('SENTENCE  %s holds a sentence of “%s” whole (%s): “%s …”' % (rel, art, sid, ' '.join(sw[:4])))
+                        found.append((i, art, sid, sw, False))
+            asked = [f[:4] for f in found if not f[4]]
+            read = iter(sections_plain.let_through(top, path, text, asked) if asked else ())       # the rule on a short sentence of another bird's article
+            for i, art, sid, sw, goes_on in found:
+                if goes_on:
+                    begins += 1
+                    print('BEGINS    %s: a longer line begins with the %d words of a short sentence of “%s” (%s) and goes on: “%s …”' % (
+                        rel, len(sw), art, sid, ' '.join(w[i:i + len(sw) + 3])))
+                    continue
+                through = next(read)
+                if through is not None:
+                    plain += 1
+                    print(through.said(rel))
+                    continue
+                whole += 1
+                print('SENTENCE  %s holds a sentence of “%s” whole (%s): “%s …”' % (rel, art, sid, ' '.join(sw[:4])))
             longest = run = 0
             for m in marked + [False]:
                 run = run + 1 if m else 0
@@ -201,6 +223,8 @@ def main(top):
     print('sentences of Wikipedia’s standing whole outside a block: %d; paths of a machine or unwanted words: %d' % (whole, with_paths))
     if begins:
         print('longer lines that merely begin with the words of a short sentence (fewer than %d words), let through: %d' % (SHORT, begins))
+    if plain:
+        print('short sentences of another bird’s article (%d to %d words) in a line that a second reader has read “true”, let through: %d' % (FROM, SHORT - 1, plain))
     if archives:
         print('files of a pinned data set outside a folder “sources”: %d' % len(archives))
     print('files with words in rows of %d or more that a sentence of an article has too: %d (words, longest row, file):' % (FROM, len(per)))

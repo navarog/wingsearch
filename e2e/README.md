@@ -884,6 +884,8 @@ a test names the requests it expects to fail (`guard.mayFail`),
 which are the species links' list under an opened card,
 the file of the players' pictures and the list of the birds that have a map of recorded sightings,
 which a bird's page asks for when the first one of a visit opens,
+the files of the part about the bird,
+which the page of a bird that has that part asks for when it opens,
 the worker's own look for a new version,
 and the birds:
 in the first test the silhouettes of cards the visit did not show,
@@ -1529,7 +1531,8 @@ so each test takes the first bird of its kind by the files of the build,
 and is not run,
 saying which kind,
 where the build has none.
-A bird without the part whose name has an apostrophe and whose page has no plate,
+A bird without the part whose page has no plate,
+with an apostrophe in its name where the build has such a bird,
 one whose name has a letter outside the plain Latin ones and whose page has a plate,
 and a hummingbird must each have the block under the container of what the card says,
 first in the container "Bird" under its heading,
@@ -7071,8 +7074,14 @@ no times were laid on its cut,
 and no run of the workflow has timed it.
 With 738 birds,
 on the same day,
-it is about a four-hundred-and-twelfth longer again,
-over nine tenths of that tests of `bird-side.spec.ts`:
+it is about a four-hundred-and-forty-seventh longer again,
+all of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 741 birds,
+on 18 Dec 2026,
+it is about a seven-hundred-and-sixty-ninth longer again,
+all of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.

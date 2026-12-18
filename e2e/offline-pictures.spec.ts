@@ -142,6 +142,12 @@ const notShown = (shown: string[]) => {
 }
 /** A card's own picture of the two kinds a visitor who has chosen nothing is shown: the silhouette, or the plate of a bird that has one. */
 const CARD_PICTURE = /\/assets\/cards\/birds(?:-plates)?\/\d+\.webp$/
+/**
+ * The files of the part about the bird, which the page of a bird that has the part asks for when it opens: the
+ * bird's own file and the part's style sheet. The worker keeps them of the pages a visit has read, and asks the
+ * network for them first. Without them the page is the page without the part.
+ */
+const THE_PART = /\/assets\/(?:data\/)?bird-side\//
 
 /**
  * The id of each tile's card, in the list's order: a bird's tile names it in the address of its
@@ -166,6 +172,8 @@ async function expectWholeFirstScreen(page: Page, lost: string[]) {
   // The first bird of the list that has no historical plate. The page of a bird that has one asks
   // for the plate's credit and its picture as well, and what that page is without a connection
   // has tests of its own below; which bird the list begins with is not what this one stands on.
+  // Where that bird has the part about the bird, its page asks for the part's files as well: no visit
+  // has read that page, so the worker does not have them, and each test here lets them fail.
   // The list again: in a narrow window it is not drawn while the filters stand in its place.
   await showList(page)
   const plain = tiles(page).nth((await cardsOfTiles(page)).findIndex(id => id > 0 && !PLATES[id]))
@@ -222,6 +230,8 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   guard.mayFail.push(/\/assets\/data\/community-art\.json$/)
   // And so is the list of the birds that have a map of recorded sightings. Without it the page has no such map.
   guard.mayFail.push(/\/assets\/data\/bird-sightings\/index\.json$/)
+  // And so are the files of the part about the bird, where the bird of the opened card has that part.
+  guard.mayFail.push(THE_PART)
   // The birds of the cards the list makes ready below the screen, which no visit has shown.
   guard.mayFail.push(notShown(birds))
   // For a plate's picture the worker asks the network before it looks at what it keeps, and that
@@ -268,9 +278,11 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   // Nobody has seen a card yet, so no bird's own picture is kept, silhouette or plate. A card is then
   // drawn without its bird, and without a broken picture in its place: the bird is a background of the card.
   guard.mayFail.push(CARD_PICTURE, /\/assets\/data\/species\/en\.json$/)
-  // Nor has anybody opened a bird's page, which is what fetches the file of the players' pictures
-  // and the list of the birds that have a map of recorded sightings.
+  // Nor has anybody opened a bird's page, which is what fetches the file of the players' pictures,
+  // the list of the birds that have a map of recorded sightings and, for a bird that has the part
+  // about the bird, the files of that part.
   guard.mayFail.push(/\/assets\/data\/community-art\.json$/, /\/assets\/data\/bird-sightings\/index\.json$/)
+  guard.mayFail.push(THE_PART)
   const birds: string[] = []
   context.on('requestfailed', request => {
     if (CARD_PICTURE.test(request.url())) birds.push(path(request.url(), baseURL))

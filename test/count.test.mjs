@@ -509,9 +509,15 @@ const query = new Function(`return (${/export const defaultQuery = \(\): SearchQ
 const parts = fs.readdirSync(path.join(root, 'src/assets/data/bird-side')).filter(name => name.endsWith('.json') && name !== 'index.json')
   .map(name => json(`src/assets/data/bird-side/${name}`).part)
 const inOrder = found => [...new Set(found.flat())]
-const SECTIONS = inOrder(parts.map(part => [...part.matchAll(/<section[^>]*\bid="([^"]+)"/g)].map(([, id]) => id)))
-const JUMPS = inOrder(parts.map(part => [...(/<nav[^>]*class="[^"]*\bsx-jump\b[^"]*"[\s\S]*?<\/nav>/.exec(part)?.[0] ?? '').matchAll(/href="#([^"]+)"/g)]
-  .map(([, id]) => id)))
+const sectionsOf = part => [...part.matchAll(/<section[^>]*\bid="([^"]+)"/g)].map(([, id]) => id)
+const leadsOf = part => [...(/<nav[^>]*class="[^"]*\bsx-jump\b[^"]*"[\s\S]*?<\/nav>/.exec(part)?.[0] ?? '').matchAll(/href="#([^"]+)"/g)]
+  .map(([, id]) => id)
+const SECTIONS = inOrder(parts.map(sectionsOf))
+// A page's row of names has no name for a part that the page shows as not written, so no one page's row gives the
+// order: the places the rows lead to are taken together, in the order of the sections, and a place that is no
+// section comes after them. The test of the families holds each page's row to its own page's sections.
+const LED_TO = inOrder(parts.map(leadsOf))
+const JUMPS = [...SECTIONS.filter(section => LED_TO.includes(section)), ...LED_TO.filter(place => !SECTIONS.includes(place))]
 const ids = file => json(file).map(card => card.id)
 /** The pills under the fields of a typed range, each by its fixed label, as the table of typed-range.ts writes them. */
 const pillsOf = range => {
@@ -688,6 +694,12 @@ test('a family is a fixed name and the values the site\'s data has for it: the l
   // The lists that are written out in code, each against where the site keeps the thing.
   assert.deepEqual(written('PART_SECTIONS'), SECTIONS, 'the sections of a bird\'s part, against the ids the birds\' files give their sections')
   assert.deepEqual(SECTIONS.filter(section => section !== 'sources'), JUMPS, 'the row of names leads to every section but the sources')
+  // Each page's own row: it leads to sections of its page alone, in the page's order, and to each once.
+  for (const part of parts) {
+    const [sections, leads] = [sectionsOf(part), leadsOf(part)]
+    assert.deepEqual(leads, sections.filter(section => leads.includes(section)),
+      'a row of names that is not in the order of its page\'s sections, or that leads to a place twice or to a place that is no section of its page')
+  }
   assert.match(families, /export const JUMP_SECTIONS = PART_SECTIONS\.filter\(section => section !== 'sources'\)/)
   assert.deepEqual(written('MAP_VIEWS'), FAMILIES['bird-map-switched'][0], 'the views of a bird\'s two maps, against the frame\'s own type')
   assert.deepEqual(written('CARD_KINDS'), FAMILIES['filter-card-kinds'][0], 'the kinds of card a count chip switches, against the query\'s switches')

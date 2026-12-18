@@ -1,0 +1,951 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Papasula abbotti",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In all the world this seabird nests on one island only: Christmas Island, an Australian territory in the east of the Indian Ocean.",
+   "key_sha256": "61920c551f3e75341cfa472a4b9d1f12bc2aa753ae7e1375a7455f5292c7bfcd",
+   "note": "The grounds say it \"breeds only in […]\". Leaving out \"a few spots\" adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other booby is tied to one single place.",
+   "key_sha256": "a243c23c40dfb42087522ed59bd6c1bed28cc89844658bad99ab5b78ad22da1e",
+   "note": "The grounds say it is \"the only […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it was spread over much of two oceans, the Indian and the Pacific.",
+   "key_sha256": "d31336780f2e3019f4d3c1d11ab74df9fa7fcfc9ddc500cdff78285b208234b7",
+   "note": "The grounds say \"its former distribution […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No population in its family, the sulids, is smaller, and none is better recorded.",
+   "key_sha256": "2cd6d1ed84a187306bf22006f5c3c4423a117140f7e018c4da241ba00bea5609",
+   "note": "The grounds say it is \"the best […]\", and the sulids are its family.",
+   "rests_on": [
+    "wp:Population/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most thorough survey, of 1991, put the estimate at 2,500 breeding pairs, and at 6,000 mature birds in all.",
+   "key_sha256": "7b197180f6728c96999ed206c520b0ebf30df35aa991b42f3271023c2deb0634",
+   "note": "The grounds say \"The most comprehensive […]\".",
+   "rests_on": [
+    "wp:Population/p1/s4",
+    "wp:Population/p1/s5"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "pairs67",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs, 1967 estimate: 2,300 pairs",
+   "key_sha256": "8d3d6a6ec2a27693f0958fa9caf509f41b8c3547e12c3045e99653c4a5cb30fb",
+   "note": "The grounds say \"first assessed in […]\". The number, the unit and the word \"estimate\" all match.",
+   "rests_on": [
+    "wp:Population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "pairs83",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs by 1983: 1,900 pairs",
+   "key_sha256": "9a6d6a9c74f0c0def59d447f42548ef0632b18bb5766efb6ba23c51292534ac2",
+   "note": "The grounds say \"By 1983, the […]\".",
+   "rests_on": [
+    "wp:Population/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beak to tail, it can reach: 80 cm",
+   "key_sha256": "23dcb835425f0c760ba6a64fc0f05e4e8b51231cd79387afa67da5964a8a6f3e",
+   "note": "The grounds say \"Individuals can reach […]\". The line keeps both the \"can reach\" hedge and the measure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 1.5 kg",
+   "key_sha256": "823906300b2421c2b1c4fbd5c0c42c722825ececcf29b95852ac07b9f90c887f",
+   "note": "The grounds say \"weigh about 1.5 kg\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No kind of booby is bigger.",
+   "key_sha256": "e1acc61eef2ef46b15e1fdd77d3bba6225e1acaf11054f0c02a8e3a6e75c077f",
+   "note": "The grounds say it \"is the largest […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers are off-white. Against them stand black wings, a black tail, black patches at the eyes and black marks on the flanks.",
+   "key_sha256": "0acf483b472d6ef3f957245ededf453815e91ea3a9e382de350f85bbdd5c42c0",
+   "note": "The source says 'off-white plumage […]'. The line keeps all of it.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The webbed feet are blue. The bill is pale grey on a male and pink on a female, with a black tip.",
+   "key_sha256": "06f3bb4ba193af98560fcc5b81ce7151c432b302965b9ae8c7fe940f7d58ee96",
+   "note": "The source says 'feet are blue […]' and 'Males have pale […]'. Leaving out the feet's black ends is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A young bird looks much like a grown one. In other boobies that is not so.",
+   "key_sha256": "e92953657917cc6dee170c745f0c0cbe37800983331ff6b238af8c4fa50530ff",
+   "note": "The source says only 'plumage similar to adults'. 'Looks much like a grown one' can be read as more than the plumage, such as bill or feet, which the grounds do not cover.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish and squid are its food. It hunts them out at sea, away from the shore.",
+   "key_sha256": "44a8849b753960709607eb0580edb7d4797f73c206bd5ef528637c4ad9d17743",
+   "note": "'They forage in […].' 'Out at sea, away from the shore' is a plain wording of 'offshore'.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "range-km",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding range, out from Christmas Island: usually 40–100 km",
+   "key_sha256": "2c2ce0a9cabdd263e8740c2c98c3e93c16a4a8ecda91ac7523f7398092bc68e7",
+   "note": "'Its foraging range […] ... from Christmas Island'. The number, unit, span and the hedge 'usually' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows its feeding patterns. It is thought to feed at an upwelling in the ocean off Java, 300 km north-west of Christmas Island.",
+   "key_sha256": "7fe3dde2d7d5bf2f0cd5d914d32872c7cd4ca1482253f68f7a3590d83f4a3537",
+   "note": "'No feeding patterns […]'. The hedge 'thought to' is kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "4f2235229625e60c689255dcca1d0fee82956d69485f8f3984ea7b8eefe2aa19",
+   "note": "'only one egg […]'. That is a clutch of one egg.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: about 56 days",
+   "key_sha256": "1cf44dc497c5d4b30632f1fa72a8488315230889d9f35a40cb7a527cd36e9130",
+   "note": "'Eggs are incubated […]'. The figure and the hedge 'about' match.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests above the ground: 10–40 m",
+   "key_sha256": "1dd367a6801f6ec81322657ea0c6c685e6ed70ddce96565f15c344aae0b846a1",
+   "note": "'Nests are made ... 10–40 m […]'. The span and unit match, and the figure is the nest height.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest sits high in a rainforest tree, close to its top.",
+   "key_sha256": "6527ad2e044e83bd8fdc4287940e282f72cfb02f136a0d038fe6197f601b7f8a",
+   "note": "'Nests are made […] off the ground'. 'High ... close to its top' says no more than this.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg weighs 8% as much as the female. Both parents warm it under their webbed feet, in turns of two days at most.",
+   "key_sha256": "80ed800b40c106cd2b209e674c75396d1360a8c1379eba63bcebc19bffe9f383",
+   "note": "'equal to 8 […] ... warm' and 'both parents, which […]' carry every part of the line; 'at most' keeps 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time to fledge fully: 170 days",
+   "key_sha256": "df33708f7d1949160b7bd168fe297f52a151de199096b9e1856c38280772e979",
+   "note": "'They take 170 […]': the number, the unit and what the figure names all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "More time until independent: 200 days",
+   "key_sha256": "d4d0abf96fed54d403706bdcf564b101e62e33e81cb9669ebb3d17a926b2cf3e",
+   "note": "'an additional 200 […]': 'More time' keeps 'additional', so the figure is not read as the total.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So big a bird needs a wide open space to take off. That is why it nests near the treetops.",
+   "key_sha256": "7bae1bb0f39594346b9c86cb859d96fa5ae223398f6127e1469928d5d1429df2",
+   "note": "'Due to their […].' The reason and the place are both the source's.",
+   "rests_on": [
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds rarely fight, because they might fall.",
+   "key_sha256": "9ef4d27a622243a62b1756473aa862282c3ec5655087938b1d3ddd72fc326391",
+   "note": "'Adults rarely fight […]': 'rarely' is kept, and 'might fall' is a plain word for 'risk of falling'.",
+   "rests_on": [
+    "wp:Ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A loner and a long-distance traveller, it can roam thousands of kilometres away from Christmas Island.",
+   "key_sha256": "7264f3d0da82c3da82e649a6c6870365b156103a40273f7f0e9488bb6a307d70",
+   "note": "'solitary, long-distance […]': 'can' is kept and nothing is added.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls a lot, and in many different ways.",
+   "key_sha256": "077ff5c5d3ef929e86479cb7fc59a420fe337156abb93337b92f0bea285c7978",
+   "note": "'They are very […]': 'calls a lot, and in many different ways' says this in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mates stay together for life and keep one nest site all that time.",
+   "key_sha256": "f0ad98f0bd897990b3582e2774b2b31a5c51c8cd8419d00a16a7fce53fcb668a",
+   "note": "'Partners mate for […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "pair1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding round takes 15 to 18 months, and most pairs breed only once in three years.",
+   "key_sha256": "eb9a430e3ef5f94f1542fa174b06942f0ef08498517fcc4de2b50523ad9c7350",
+   "note": "'Breeding cycles last […]': the span and 'most' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "mature",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at maturity: about 8 years",
+   "key_sha256": "bc40453096fe644a2eb41faeacea7c79aa272c359b285653001339a66cb30dc5",
+   "note": "'reach maturity around […]': 'about 8 years' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How old it can get: up to 40 years",
+   "key_sha256": "c33b99a72e949df4ac4fedc39654e7645a79894a14dc840d0aae1be674810799",
+   "note": "The source says \"can live up […]\"; the line keeps \"up to 40 years\" with the hedge, the number and the unit unchanged.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Christmas Island is filled whole, though the bird breeds in just a few spots of it. Indonesia is filled whole too: its sentence names no part of the land.",
+   "key_sha256": "7e03ba836c21b58d4a2fdcf5562ce7cbd03cc6189ecc2a82c4eb59fd826f1668",
+   "note": "The source says \"breeds only in […] ... Christmas Island\" and \"individuals are often […]\". The line only describes what the map does, and correctly says the Indonesia sentence names no part of the land.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in tall trees. They stand in forest on the north coast’s upper terraces, and in the plateau forest of the island’s centre and west.",
+   "key_sha256": "c2d97e0560ee32dd6603f7dcbe00bb07e70fa25ab9e1a63deb760baccc7915f4",
+   "note": "The source says \"breeds in tall […]\"; the line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Individual birds often show up in Indonesia, and vagrants (strays) reach the Australian mainland.",
+   "key_sha256": "6558ba3da6f566b5d90627abd56ca7ea8222ece22cca6e1beba2be04c00e8022",
+   "note": "The source says \"individuals are often […]\"; the line keeps \"often\" and the meaning.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fossils indicate that it once lived in the South Pacific. On the Mascarene Islands, eyewitnesses reported it breeding in the past.",
+   "key_sha256": "6ef4eeed8838a6e25371ef87c5864f84060157983cb307a721f443725bb1fbf1",
+   "note": "The source says \"Fossil evidence indicates […]\"; the line is a faithful rewording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An Australian Act of 1999 classes it as endangered too.",
+   "key_sha256": "5fcd357055bc650c6a76f59dbf583b8156b5ff412c423df5c46af47f89b94f67",
+   "note": "The source says \"also classified as […]\"; the Act and the year match.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p8/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "trend1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Numbers held steady from 1991 to 2002; now they are falling. An estimate: down by more than 80% in the next 120 years.",
+   "key_sha256": "a7c020640210f9abd7a0b477639eb54a1404952c07613194c3f304a2fc55c135",
+   "note": "The sources say \"stable from 1991 […]\", \"The population is decreasing\" and \"estimated to decrease […]\"; the line keeps the estimate hedge.",
+   "rests_on": [
+    "wp:Population/p1/s7",
+    "wp:lead/p3/s1",
+    "wp:Population/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1965 and 1987, mining for phosphate destroyed a third of its nesting habitat.",
+   "key_sha256": "d992e8244ad9c9378cf85c8a8e8142e9f68c96e0f5a131429d8a241493b70e7d",
+   "note": "The source says \"During 1965–1987 […]\"; the line matches.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clearings left by logging make the wind in the treetops rougher. Chicks get dislodged, and adults are more likely to fall as they land. It touches 36% of today’s birds.",
+   "key_sha256": "8383629466aee3d305ded9ef95ca39ae2de3e23d16c599eabc28703909a1593b",
+   "note": "The sources say \"increased wind in […]\", \"chicks being dislodged\", \"increased risk of […]\" and \"affects 36% of […]\"; the line matches.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s4",
+    "wp:Threats_and_conservation/p1/s5",
+    "wp:Threats_and_conservation/p1/s6",
+    "wp:Threats_and_conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every known nest site lies inside Christmas Island National Park, founded in 1980, which now takes in 60% of the island.",
+   "key_sha256": "bf7b9ff8e14138c87e79fd8327e0ca03208de2e82c898848fa305113add3fb20",
+   "note": "The sources say \"includes all known […]\" and \"created in 1980 […]\". The line's \"now\" is a fair reading of the expansion having taken place.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p3/s1",
+    "wp:Threats_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yellow crazy ants are a lasting danger: the scale insects they farm damage the trees the boobies nest in.",
+   "key_sha256": "eef76b96ca1d123ee76925dcae9130f4295054328e4ed8b7440873a8aa2095b8",
+   "note": "The grounds say the ants pose a \"continued risk\" and \"farm scale […]\". \"Lasting danger\" is a plain rewording.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p4/s1",
+    "wp:Threats_and_conservation/p4/s6"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out in the Pacific, on Rota, a single Abbott’s booby has been seen on and off in a colony of red-footed boobies, from April 2007 until at least 2024.",
+   "key_sha256": "1dc6c31af40f6df10531a7254e930d2dad332cd45acb789e0258a9fd51c8bc28",
+   "note": "The grounds say: \"In April 2007 […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that falls to the forest’s floor must climb until the wind can lift it off again. If it cannot, it starves.",
+   "key_sha256": "59c4db29744b08c8ff807cb332b412c71a8fc91b31e2252c8766ac5af64cf326",
+   "note": "The grounds say: \"If an individual […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has to get its very first flight right. One that fails rarely survives.",
+   "key_sha256": "4851c13de58f63527a0672d8b972629043a6fbd6ca6ed2b19be7d7354ddd2e31",
+   "note": "The grounds say: \"Fledglings must succeed […].\" The hedge \"rarely\" is kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Louis Abbott, an American naturalist, collected the first specimen in 1892.",
+   "key_sha256": "99fa9e8acfaaf17ced2698459294e995a18201aa742ebe355afa89ccd37eceac",
+   "note": "The grounds say: \"collected … in 1892 by […]\". The line leaves out the place and the debate over it, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robert Ridgway described the bird in 1893. Since 1988 it has had a genus all to itself: Papasula holds no other species.",
+   "key_sha256": "ec1f628c2e50ce32e2fb501efe4a89d23da45858afcfddb52a6983fb9b9caf25",
+   "note": "The grounds say: \"described by Robert […]\", and \"its own monotypic genus\". Together these carry \"holds no other species\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Papasula likely parted from all the other gannets and boobies about 22 million years ago, by a 2011 study of many genes.",
+   "key_sha256": "8684ad3162b2c6e55c2e12c4d9c059251fe537f118ad0ff4f8d3939b276a0de9",
+   "note": "The grounds say \"A 2011 study […]\". The line's \"many genes\" can be read as more than \"multiple\"; the rest matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "false",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Abbott's booby”, the revision of 28 October 2026: no sentence gives one. Wikidata, item Q839854, revision 2569383395: no wingspan.",
+   "key_sha256": "5434c66e77b4adfb1bbf8669e96bd07352bf8001b4f2ff5d3d256927de99bcef",
+   "note": "No wingspan stands in any sentence, list, table or box of the article, and Wikidata has no P2050. But the line names Wikidata revision 2569383395, while the file read gives revision 2569283395, so the line misnames its source."
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Christmas Island is the breeding place. Indonesia is filled whole: birds are often seen there, and the sentence names no part of it. Not filled: mainland Australia, reached by vagrants; Rota, for a single bird; and the South Pacific and the Mascarene Islands, places of the bird’s past.",
+   "key_sha256": "b71f2c3152d0383cc78a814f32aaf69d3aa9fdb2ed991a39ef7dfa6c00e62697",
+   "note": "The note matches the map (\"Lives: Indonesia. Breeds: Christmas Island\") and the sentences: \"breeds only … on Christmas Island\", \"individuals are often […]\", the single individual on Rota, and the former presence in […] the Mascarene Islands.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Christmas Island” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Christmas Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dd4f4d4ce94f417648f7612018062f3fa0732378e42937352aae6d33bbf27b35",
+   "note": "The sentence says \"Abbott's booby breeds […]\", with no hedge. That it means only a few spots of the island is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0381f693cef368039acbba7059af6065f0015f009337180440f04d2feb407818",
+   "note": "The sentence says only that \"individuals are often […]\", in a sentence about foraging range. Being often seen there is a visit with a hedge (\"often\", \"individuals\"), and it is unclear that it carries \"Lives\" for the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "918601459ff3db6d72455bd204e7dac043208eb330076123ce201b93367523db",
+   "note": "The sentence says only \"an endangered seabird\". It names no other Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6818ecb5d4e1c85daa7852e952958bf71422742593a29005d75a7c0160209b35",
+   "note": "\"classified as endangered […]\" matches Wikidata's status and gives no newer year. CITES Appendix I is another list, not a Red List status.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p8/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The booby of one island",
+   "key_sha256": "309c4b9c225d0d671937f8dfe610c1369602c352b02163991b3e2cb17dd08fba",
+   "note": "\"breeds only in […] ... Christmas Island\" and \"the only booby […]\" carry \"The booby of one island\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Population/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Population/p1/s4",
+    "wp:Population/p1/s5",
+    "wp:Population/p1/s2",
+    "wp:Population/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure for a grown bird:",
+   "key_sha256": "ecc865d0958a8bbb3176d693355069bd7631ea2acd555ba673339db9b61c0b1d",
+   "note": "Wikidata marks the 1.482 kg mass with the role \"adult weight\", so \"for a grown bird\" is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "acebe43cae751739929b805c946c6bb1892c41fb14e18004dee2396f7be81f95",
+   "note": "What stands under the title is length, weight, \"largest of all […]\", plumage, feet and bill colours, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the egg",
+   "key_sha256": "9db153eace83e879038d682fb31c4db77e0bb7bbc18a7696b8ae34c6c3b9364d",
+   "note": "The row stands over \"Eggs are incubated […] a figure on the egg.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and life span",
+   "key_sha256": "14d5add0021383378bf27bb980d79559da145725f1facc3439dea7ffdacf5665",
+   "note": "Under the title stand behaviour (nesting, fighting, solitary travel, calls, mating) and \"can live […]\", which carries life span.",
+   "rests_on": [
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s4",
+    "wp:Ecology/p1/s6",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "08e2fa04e7dd3a30acca5aa1b794273a55a9e7b6168ec66561aafb6f269c8be0",
+   "note": "The part gives breeding sites on Christmas Island, sightings in Indonesia and former range, all on where the bird is found. The title claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A young bird wears plumage much like a grown one’s. In other boobies that is not so.",
+   "key_sha256": "ed59ea94214d6b2a62e34dc8dffe59225f83bd2a4b18f4e627c899c9d327f9df",
+   "note": "Matches \"Juvenile birds have […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nobody knows its feeding patterns. It is thought to feed at an upwelling in the ocean, 300 km north-west of Christmas Island.",
+   "key_sha256": "71cb609930edbd65568e5d5040945f25c68ffb1208c5be881b64bc6b2c0b2833",
+   "note": "\"No feeding patterns […] … 300 km … northwest of Christmas Island\". The hedge \"thought to\" is kept, and leaving out \"off Java\" is only an omission.",
+   "rests_on": [
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Christmas Island is filled whole, though the bird breeds in just a few spots of it.",
+   "key_sha256": "2962f837e27bc538ebd08aa4d782cce48ade0fb364de9432c7494dd64a72e361",
+   "note": "The map fills Christmas Island under Breeds, and the sentence says it \"breeds only in […] … Christmas Island\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Papasula likely parted from all the other gannets and boobies about 22 million years ago; a 2011 study that used multiple genes indicated it.",
+   "key_sha256": "7fc74b4ac197e5189c952b1618d82b7ef7264ee43bd27ec0e731f0dc3d2da4fd",
+   "note": "\"A 2011 study […]\". Both \"likely\" and \"around\" (as \"about\") are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Abbott's booby”, the revision of 28 October 2026: no sentence gives one. Wikidata, item Q839854, revision 2569283395: no wingspan.",
+   "key_sha256": "b68d76bc19e21175511775880b8f292f9893279305bea0d308e92f215a2f9938",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements read include no P2050 (wingspan)."
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s: Christmas Island, the one place where the bird breeds. Not filled, for the bird breeds in none of them: Indonesia, where individual birds often show up; mainland Australia, reached by vagrants; Rota, with its single bird; and the South Pacific and the Mascarene Islands, places of the bird’s past.",
+   "key_sha256": "af1eb0d116001f1645d05c5b2baa35c1c69c438d57261c7d9e1198abfebf55af",
+   "note": "\"breeds only … on Christmas Island\" carries the fill. Indonesia (\"individuals are often seen\"), mainland Australia (\"vagrants\"), Rota (\"an individual\"), and the South Pacific and Mascarenes (\"former presence\", \"formerly breeding\") are all fairly described as places where it does not breed now.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b2da1d3cb7fe79b52ed9182d73f17582c17f22446d1a7ca4f59246e55c1baf4b",
+   "note": "Everything under the title is size, weight and appearance: 80 cm, about 1.5 kg, 1.482 kg, largest booby, plumage, feet, bills and juvenile plumage.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Papasula abbotti",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0db6b4c1b556d87e8565aff8f9059032d22190ab419e4187f6692976ff36821c",
+   "note": "What stands under the title is the bird's range: breeding on Christmas Island, nest trees, birds seen in Indonesia, vagrants, and the former range. The page marks the past places as former.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}
