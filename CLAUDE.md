@@ -9072,6 +9072,8 @@ A visitor who does not read English finds the button in the open filters, as the
 - **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the filters it stands in can cut it off.
   From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
   The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
+  A row whose names and tag are longer than its column takes two lines, and `e2e/language-in-filters.spec.ts` names each such language with the screens it does so on (`TWO_LINES`).
+  The row of Chinese in simplified characters is such a row in a wide window, and one line on a phone.
   In a window narrower than 656px it is as wide as its two margins leave the window.
   It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
