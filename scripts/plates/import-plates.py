@@ -2500,7 +2500,17 @@ NO_KNOWN_RESTRICTIONS = 'no-known-restrictions'
 # sentence says where the signature stands, that two readings did not read it for certain, that it is not quoted,
 # and that the credit names nobody: never whose signature it is.
 SIGNATURE_IN_DOUBT = 'signature-in-doubt'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT)
+# What the print itself says of rights and of its publisher beside the record of its book (answered on 17 December
+# 2026). The record of the book at the Internet Archive has no field on rights, and the plate's record says so
+# ("pageSays.rights": "none"), on the ground of a publication in the United States before 1929. The text of the
+# scan, as a machine read it, has a copyright line of the volume's year in the print of the journal's number that
+# the plate is in, which is no field of the record; and the record's field for the publisher names one firm, while
+# the volume's own title page prints another, with a place in the United States. The note quotes the copyright line
+# and the title page's line from one text of the scan, and the record's fields for the year and for the publisher
+# as the record quotes them. It says no more: not who holds a right, not that the line is in force, and not that it
+# is not.
+COPYRIGHT_LINE_IN_PRINT = 'copyright-line-in-print'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -8385,6 +8395,97 @@ def signature_in_doubt_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "as", "where", "readings" and "quotes", and nothing else: no name, no letter and no '
                      f'sentence on whose signature it is is typed into a note')
     return found
+# The word by which a line of a print claims a copyright ("COPYRIGHT, 1920, BY …", "Copyright 1920"), in capitals or not.
+A_COPYRIGHT_LINE = re.compile(r'\bcopyright\b', re.I)
+# What a quote of the note for a copyright line in the print gives ("gives").
+PRINT_GIVES = ('line', 'title page', 'year', 'publisher')
+
+
+def copyright_line_in_print_problems(record, note, kinds):
+    """A note on what the print itself says of rights and of its publisher beside the record of its book
+    (COPYRIGHT_LINE_IN_PRINT, answered on 17 December 2026).
+
+    The note is for a leaf of a book at the Internet Archive on the ground of a publication in the United States
+    before 1929, whose book record states no rights ("pageSays.rights": "none"). A record of a book that holds a
+    copyright notice of its own has the base's form for it ("pageSays.copyrightNotice"), whose sentence says that the
+    source notes a copyright in its record of the book: a line of the print is no field of that record, and that form
+    does not take it.
+
+    "quotes" are four, and each says what it gives ("gives"): the copyright line ("line") and the title page's line
+    for its publisher ("title page"), both quoted from ONE text of the scan of the plate's own book ("in": its
+    address, a row of the fetch table); and the record's fields for the year ("year") and for the publisher
+    ("publisher"), each as the record quotes it ("read.date", "read.publishedIn", with its field). The copyright line
+    holds the word for a copyright and one year, which is the record's year. The title page's line names a place in
+    the United States and does not hold the firm of the record's field: the sentence says that the title page prints
+    another publisher. That the two lines stand in the text is held by the check of the fetched files, which reads it.
+
+    The credit is given the kind alone. Its sentence says that the record of the book states no rights, that the
+    number of the journal the plate is in carries a copyright line of the volume's year, as a machine read it, and
+    that the record names one publisher while the volume's own title page prints another, both with a place in the
+    United States. It does not say who holds a right, that the line is in force, or that it is not."""
+    kind, found = note['kind'], []
+    says, evidence = record.get('pageSays') or {}, record.get('evidence') or {}
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the Internet Archive, whose print carries a line that the '
+                     f'record of the book does not have')
+    if record.get('ground') != 'us-before-1929':
+        found.append(f'"notes" ({kind}): the note is for a record on the ground us-before-1929, a publication in the United States before '
+                     f'{US_PUBLISHED_BEFORE}, and this record\'s ground is {record.get("ground")}: the note is taken beside no other '
+                     f'ground')
+    if says.get('rights') != 'none' or says.get('copyrightNotice') is not None or says.get('licence') is not None:
+        found.append(f'"notes" ({kind}): the note is for a record whose book record states no rights ("pageSays.rights": "none"): a '
+                     f'record of a book that holds a copyright notice of its own, or a statement on rights, has that under "pageSays", '
+                     f'and its credit says what the record holds')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        gives = lambda what: [quote for quote in quotes if quote.get('gives') == what]
+        item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+        of_the_scan = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                           or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+        own = lambda quote: bool(text(quote.get('field'))) and 'in' not in quote
+        read = record.get('read') or {}
+        has = lambda name, quote: any(isinstance(entry, dict) and 'in' not in entry and entry.get('field') == quote.get('field')
+                                      and text(entry.get('words')) == quote['words'] for entry in read.get(name) or [])
+        if any(set(quote) - {'field', 'in', 'words', 'gives'} or quote.get('gives') not in PRINT_GIVES for quote in quotes):
+            found.append(f'"notes" ({kind}): a quote has its words, the address of the text of the scan ("in") or the field of the record '
+                         f'of the book ("field"), and what it gives ("gives": "line", "title page", "year" or "publisher"), and nothing else')
+        elif any(len(gives(what)) != 1 for what in PRINT_GIVES):
+            found.append(f'"notes" ({kind}): one quote gives the copyright line ("gives": "line"), one the title page\'s line for its '
+                         f'publisher ("title page"), one the record\'s field for the year ("year") and one its field for the publisher '
+                         f'("publisher"): four quotes, one of each')
+        else:
+            line, page, year, publisher = (gives(what)[0] for what in PRINT_GIVES)
+            in_figures = re.findall(r'(?<!\d)\d{4}(?!\d)', line['words'])
+            firm = lettered(publisher['words'].split(':')[-1])
+            if not of_the_scan(line) or not of_the_scan(page) or line.get('in') != page.get('in'):
+                found.append(f'"notes" ({kind}): the copyright line and the title page\'s line are quoted from ONE text of the scan of the '
+                             f'plate\'s own book ("in": its address, a file of {item.group(1) if item else "the book"} at the Internet '
+                             f'Archive and a row of the fetch table): a line that no fetched text holds is not said')
+            elif not A_COPYRIGHT_LINE.search(line['words']) or len(in_figures) != 1:
+                found.append(f'"notes" ({kind}): the line quoted ({line["words"]!r}) is a copyright line of the print: it has the word '
+                             f'for a copyright and one year in figures')
+            elif in_figures[0] != text(record.get('date')) or int(in_figures[0]) != evidence.get('latest'):
+                found.append(f'"notes" ({kind}): the copyright line gives {in_figures[0]}, and the record\'s year is {record.get("date")} '
+                             f'("date"; the year of its ground, "evidence.latest", is {evidence.get("latest")}): the sentence says that '
+                             f'the line is of the volume\'s year')
+            elif not re.search(PLACE_IN_THE_UNITED_STATES.pattern, page['words'], re.I):
+                found.append(f'"notes" ({kind}): the title page\'s line ({page["words"]!r}) names no place in the United States (New York, '
+                             f'Philadelphia, Washington or Boston; another city is added to the import first): the sentence says that '
+                             f'both publishers give one')
+            elif not own(year) or not own(publisher) or not has('date', year) or not has('publishedIn', publisher):
+                found.append(f'"notes" ({kind}): the record\'s fields for the year and for the publisher are quoted as the record quotes '
+                             f'them: the quote for the year is one the record has under "read.date" and the quote for the publisher one '
+                             f'it has under "read.publishedIn", each with its field')
+            elif not firm or firm in lettered(page['words']):
+                found.append(f'"notes" ({kind}): the title page\'s line holds the firm of the record\'s field for the publisher '
+                             f'({publisher["words"].split(":")[-1].strip()!r}): the note is for a title page that prints another '
+                             f'publisher than the record names')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no sentence on who holds a right, or on whether the line '
+                     f'is in force, is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -8769,6 +8870,9 @@ def notes_problems(record):
         elif kind == SIGNATURE_IN_DOUBT:
             # Where the signature or the word stands, how the two readings stand ("as"), what each reader made of it, and the words of the fetched page beside it.
             found += signature_in_doubt_problems(record, note, kinds)
+        elif kind == COPYRIGHT_LINE_IN_PRINT:
+            # The copyright line and the title page's line, quoted from one text of the scan, and the record's fields for the year and for the publisher.
+            found += copyright_line_in_print_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)

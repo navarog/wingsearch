@@ -69,6 +69,7 @@ import {
   NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND,
   NOTE_SIGNATURE_IN_DOUBT,
   NOTE_NAME_TIE_BOOK_ENGLISH,
+  NOTE_COPYRIGHT_LINE_IN_PRINT,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2604,6 +2605,26 @@ describe('historical plates', () => {
           expect(groundFacts(noted(signed), words => words === NOTE_SIGNATURE_IN_DOUBT ? lost : words)).toEqual([told])
         })
       })
+      // What the print itself says of rights and of its publisher beside the record of its book (answered on 17
+      // December 2026): a copyright line of the volume's year in the print, and another publisher on the title page.
+      describe('a copyright line that the print carries and the record of the book does not have', () => {
+        const inPrint: PlateNote = { kind: 'copyright-line-in-print' }
+        const told = 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in '
+          + 'carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, '
+          + 'and the volume\'s own title page prints another; both give a place in the United States.'
+
+        it('says what the record states, what the print carries and what the title page prints, and no more', () => {
+          expect(groundFacts(noted(inPrint), english)).toEqual([told])
+          expect(NOTE_COPYRIGHT_LINE_IN_PRINT).not.toMatch(/\{/)
+          // It does not say who holds a right, that the line is in force, or that it is not.
+          expect(told).not.toMatch(/holds|held by|in force|run out|expired|renewed|public domain/i)
+        })
+
+        it('is said in a language\'s own sentence of the copyright line, which has no place to lose', () => {
+          const german = 'Der Druck trägt eine Urheberrechtszeile des Jahres seines Bandes.'
+          expect(groundFacts(noted(inPrint), words => words === NOTE_COPYRIGHT_LINE_IN_PRINT ? german : words)).toEqual([german])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -2869,7 +2890,7 @@ describe('historical plates', () => {
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
-          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt']
+          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

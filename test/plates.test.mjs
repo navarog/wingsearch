@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -4943,6 +4943,7 @@ const NOTE_SENTENCES = {
     'maker-initial-unsure': ['NOTE_MAKER_INITIAL_UNSURE', 'The print\'s small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.'],
     'no-known-restrictions': ['NOTE_NO_KNOWN_RESTRICTIONS', 'The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929.'],
     'signature-in-doubt': ['NOTE_SIGNATURE_IN_DOUBT', 'The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.'],
+    'copyright-line-in-print': ['NOTE_COPYRIGHT_LINE_IN_PRINT', 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, and the volume\'s own title page prints another; both give a place in the United States.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5299,7 +5300,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5321,7 +5322,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and what the data inside a scan\'s file say of a provider and of terms of use, which is for a file whose record quotes the rows of its page\'s table: it has a test of its own'
             + ', and a maker\'s line of which one initial was not read for certain, for a leaf of a book whose record names its creator with both initials: it has a test of its own'
             + ', and a file whose page says of rights only that no copyright restrictions are known, for a file of Wikimedia Commons on the ground of a publication in the United States before 1929: it has a test of its own'
-            + ', and a signature on the picture that two readings do not give whole or alike, whose first form is for a credit that names nobody on a ground that rests on no maker: it has a test of its own')
+            + ', and a signature on the picture that two readings do not give whole or alike, whose first form is for a credit that names nobody on a ground that rests on no maker: it has a test of its own'
+            + ', and what the print itself says of rights and of its publisher beside the record of its book, for a leaf of a book on the ground of a publication in the United States whose book record states no rights: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -12233,6 +12235,126 @@ test('a note says where the picture bears a signature that two readings did not 
     assert.deepEqual(sentence.match(/\{\w+\}/g), ['{where}'])
     assert.match(sentence, /did not read it for certain, so it is not quoted, and the credit names nobody\.$/)
     assert.doesNotMatch(sentence, /signature of|signed by|'s signature|\[[A-Za-z]\]|\b[A-Z]\.(?: |$)[A-Z]/, 'the sentence says whose the signature is, or gives a letter of it')
+})
+// What the print itself says of rights and of its publisher beside the record of its book (answered on 17 December
+// 2026). The record of the book at the Internet Archive has no field on rights, and the plate's record says so, on the
+// ground of a publication in the United States before 1929. The text of the scan has a copyright line of the volume's
+// year in the print of the journal's number that the plate is in, which is no field of the record, so the base's form
+// for a copyright notice that the record of a book holds does not take it; and the volume's own title page prints
+// another publisher than the record's field names. The note quotes the two lines from one text of the scan and the
+// record's fields for the year and for the publisher as the record quotes them. The credit is given the kind alone:
+// its sentence does not say who holds a right, that the line is in force, or that it is not.
+test('a note says that the print of a journal\'s number carries a copyright line of the volume\'s year, and that the title page prints another publisher than the record of the book names', needsPython, async () => {
+    const KIND = 'copyright-line-in-print'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const ITEM = MADE_UP_FACTS_RECORD.source.page.split('/').pop()
+    const TEXT = `${MADE_UP_FACTS_RECORD.source.page.replace('/details/', '/stream/')}/${ITEM}_djvu.txt`
+    const noted = { kind: KIND, quotes: [
+        { in: TEXT, gives: 'line', words: 'COPYRIGHT, 1918, BY BEN EXAMPLE' },
+        { in: TEXT, gives: 'title page', words: 'A. PRINTER & COMPANY HARRISBURG, PA., AND NEW YORK CITY' },
+        { field: 'date', gives: 'year', words: '1918' },
+        { field: 'publisher', gives: 'publisher', words: 'Washington, D.C. : Example Society' }] }
+    const withIt = (change = () => {}) => plate => { plate.notes = [structuredClone(noted)]; change(plate.notes[0], plate) }
+    const quote = (note, what) => note.quotes.find(entry => entry.gives === what)
+    const two = 'the copyright line and the title page\'s line are quoted from ONE text of the scan of the plate\'s own book'
+    const asQuoted = 'the record\'s fields for the year and for the publisher are quoted as the record quotes them'
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, the credit has the kind alone, and the record says of its book's record what it said.
+        const taken = await tried(withIt())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND }])
+        assert.deepEqual(noteCredit(noted, MADE_UP_FACTS_RECORD), { kind: KIND })
+        assert.equal(taken.written.credits[MADE_UP_ID].rights, 'none', 'the credit no longer says that the record of the book states no rights')
+        // The base's form for a notice does not take a line of the print: without a field of the record it is refused.
+        const asANotice = await tried(plate => { plate.pageSays.rights = 'notice'; plate.pageSays.copyrightNotice = { words: 'COPYRIGHT, 1918, BY BEN EXAMPLE', year: 1918 } })
+        assert.notEqual(asANotice.code, 0, 'a line of the print was taken as a copyright notice of the record of the book')
+        assert.match(asANotice.stderr, /"pageSays\.copyrightNotice": the copyright notice the record of the book holds, as \{"field": \.\.\., "words": \.\.\., "year": \.\.\.\}/)
+        // And the rule can fail.
+        await refused([
+            // The copyright line: a line of the print, with the word and one year, which is the record's year.
+            ['a line that is no copyright line', withIt(note => { quote(note, 'line').words = 'PUBLISHED 1918 BY BEN EXAMPLE' }),
+                say('the line quoted \\(\'PUBLISHED 1918 BY BEN EXAMPLE\'\\) is a copyright line of the print: it has the word for a copyright and one year in figures')],
+            ['a copyright line without a year', withIt(note => { quote(note, 'line').words = 'COPYRIGHT BY BEN EXAMPLE' }), say('the line quoted \\(\'COPYRIGHT BY BEN EXAMPLE\'\\) is a copyright line of the print')],
+            ['a copyright line of two years', withIt(note => { quote(note, 'line').words = 'COPYRIGHT, 1917, 1918, BY BEN EXAMPLE' }), say('the line quoted \\(\'COPYRIGHT, 1917, 1918, BY BEN EXAMPLE\'\\) is a copyright line of the print')],
+            ['a line\'s year that is not the record\'s year', withIt(note => { quote(note, 'line').words = 'COPYRIGHT, 1917, BY BEN EXAMPLE' }),
+                say('the copyright line gives 1917, and the record\'s year is 1918 \\("date"; the year of its ground, "evidence\\.latest", is 1918\\): the sentence says that the line is of the volume\'s year')],
+            // Both lines are of one text of the scan of the plate's own book.
+            ['a copyright line quoted as a field of the record of the book', withIt(note => { delete quote(note, 'line').in; quote(note, 'line').field = 'description' }), say(two)],
+            ['a copyright line quoted from the text of another book', withIt(note => { quote(note, 'line').in = MADE_UP_OTHER_BOOK }), say(two)],
+            ['the two lines quoted from two texts', withIt(note => { quote(note, 'title page').in = TEXT.replace('_djvu.txt', '_part2_djvu.txt') }), say(two)],
+            // The title page's line names a place in the United States and another publisher than the record's field.
+            ['a title page\'s line that names no place', withIt(note => { quote(note, 'title page').words = 'A. PRINTER & COMPANY' }),
+                say('the title page\'s line \\(\'A\\. PRINTER & COMPANY\'\\) names no place in the United States')],
+            ['a title page\'s line with a place outside the United States', withIt(note => { quote(note, 'title page').words = 'A. PRINTER & COMPANY, LONDON' }),
+                say('the title page\'s line \\(\'A\\. PRINTER & COMPANY, LONDON\'\\) names no place in the United States')],
+            ['a title page that prints the publisher of the record\'s field', withIt(note => { quote(note, 'title page').words = 'THE EXAMPLE SOCIETY, WASHINGTON' }),
+                say('the title page\'s line holds the firm of the record\'s field for the publisher \\(\'Example Society\'\\): the note is for a title page that prints another publisher than the record names')],
+            // The record's fields for the year and for the publisher, as the record quotes them.
+            ['a year that the record does not quote', withIt(note => { quote(note, 'year').words = '1917' }), say(asQuoted)],
+            ['a year under another field than the record quotes it under', withIt(note => { quote(note, 'year').field = 'volume' }), say(asQuoted)],
+            ['a publisher that the record does not quote', withIt(note => { quote(note, 'publisher').words = 'New York : Example Society' }), say(asQuoted)],
+            ['a year quoted from the text of the scan', withIt(note => { delete quote(note, 'year').field; quote(note, 'year').in = TEXT }), say(asQuoted)],
+            // Four quotes, one of each.
+            ['three quotes', withIt(note => { note.quotes.pop() }), say('one quote gives the copyright line \\("gives": "line"\\), .*: four quotes, one of each')],
+            ['two copyright lines', withIt(note => { note.quotes.push({ in: TEXT, gives: 'line', words: 'COPYRIGHT, 1918, BY ANOTHER' }) }), say('one quote gives the copyright line \\("gives": "line"\\), .*: four quotes, one of each')],
+            ['a quote that does not say what it gives', withIt(note => { delete quote(note, 'line').gives }), say('a quote has its words, the address of the text of the scan \\("in"\\) or the field of the record of the book \\("field"\\), and what it gives')],
+            ['a quote that gives who holds the right', withIt(note => { note.quotes.push({ in: TEXT, gives: 'holder', words: 'BEN EXAMPLE' }) }), say('a quote has its words')],
+            ['nothing quoted', withIt(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The record: a leaf of a book whose book record states no rights, on the ground of a publication in the United States.
+            ['a record whose book record holds a notice of its own', withIt((note, plate) => { plate.pageSays.rights = 'notice'; plate.pageSays.copyrightNotice = { field: 'description', words: 'Copyright 1918 by Ben Example', year: 1918 } }),
+                say('the note is for a record whose book record states no rights \\("pageSays\\.rights": "none"\\)')],
+            ['a record whose book record states something of rights', withIt((note, plate) => { delete plate.pageSays.rights; plate.pageSays.licence = 'NOT_IN_COPYRIGHT'; plate.pageSays.licenceField = 'possible-copyright-status' }),
+                say('the note is for a record whose book record states no rights')],
+            ['a record of another ground', withIt((note, plate) => { plate.ground = 'died-by-1955' }),
+                say('the note is for a record on the ground us-before-1929, a publication in the United States before 1929, and this record\'s ground is died-by-1955')],
+            // A note is its quotes: no sentence is typed into it, and it stands once.
+            ['a sentence on who holds the right', withIt(note => { note.holder = 'Ben Example holds the copyright.' }), say('the kind and "quotes", and nothing else: no sentence on who holds a right, or on whether the line is in force, is typed into a note')],
+            ['a sentence that the line is not in force', withIt(note => { note.says = 'The copyright has run out.' }), say('the kind and "quotes", and nothing else')],
+            ['the note twice', withIt((note, plate) => { plate.notes.push(structuredClone(noted)) }), /"notes": one note of a kind/],
+        ])
+    }, MADE_UP_FACTS_RECORD)
+    // A file of Wikimedia Commons has no such note: the kind is for a leaf of a book.
+    const file = Object.keys(plates).find(key => everything[key].source.name === COMMONS && everything[key].ground === 'us-before-1929')
+    const onAFile = await runImport(changed(file, plate => { plate.notes = [...(plate.notes ?? []), structuredClone(noted)] }))
+    assert.notEqual(onAFile.code, 0, 'the note was taken on a file of Wikimedia Commons')
+    assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive'))
+    // The check of the fetched files, on a folder the test makes: the made-up leaf, the record of its book, which has no
+    // field on rights, and the text of the book's scan. A line that the text does not hold is refused.
+    const folder = mkdtempSync(join(tmpdir(), 'plates-print-line-'))
+    try {
+        mkdirSync(join(folder, 'files'))
+        const bookFile = Buffer.from(JSON.stringify({ metadata: {
+            title: 'A made-up book of marsh birds', creator: 'Example, Ben, 1874-1927', date: '1918',
+            contributor: 'Example Town Library', publisher: 'Washington, D.C. : Example Society',
+        } }))
+        const leaf = flatPicture(960, 1200)
+        const check = textLines => {
+            const plate = structuredClone(MADE_UP_FACTS_RECORD)
+            withIt()(plate)
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile],
+                ['-', 'book', TEXT, Buffer.from(`${textLines.join('\n\n')}\n`)]]
+            files.forEach(([, , , data], at) => writeFileSync(join(folder, `files/${at}`), data))
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                ...files.map(([card, what, address, data]) => [card, what, address, '2026-12-12T00:00:00Z', data.length, sha256(data)].join('\t')), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const [line, titlePage] = [noted.quotes[0].words, noted.quotes[1].words]
+        const held = check(['A MADE-UP BOOK OF MARSH BIRDS', titlePage, 'CONTENTS OF THE FIRST NUMBER', line])
+        assert.equal(held.status, 0, held.stderr)
+        const noLine = check(['A MADE-UP BOOK OF MARSH BIRDS', titlePage, 'CONTENTS OF THE FIRST NUMBER'])
+        assert.notEqual(noLine.status, 0, 'a copyright line that the text of the scan does not hold went unnoticed')
+        assert.match(noLine.stderr, /COPYRIGHT, 1918, BY BEN EXAMPLE/)
+        const noTitlePage = check(['A MADE-UP BOOK OF MARSH BIRDS', 'CONTENTS OF THE FIRST NUMBER', line])
+        assert.notEqual(noTitlePage.status, 0, 'a title page\'s line that the text of the scan does not hold went unnoticed')
+        assert.match(noTitlePage.stderr, /A\. PRINTER & COMPANY HARRISBURG, PA\., AND NEW YORK CITY/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
 })
 // What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
 // the file shows a table of the file's embedded data; rows of it name a library as the file's provider, its source and

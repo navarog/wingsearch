@@ -242,6 +242,7 @@ export type PlateNote =
   | { kind: 'maker-initial-unsure' }
   | { kind: 'no-known-restrictions' }
   | { kind: 'signature-in-doubt', where: string, as: string, pieces?: string, by?: string }
+  | { kind: 'copyright-line-in-print' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1157,6 +1158,17 @@ export const NOTE_SIGNATURE_IN_DOUBT = phrase('The picture bears a signature {wh
 export const NOTE_NAME_TIE_BOOK_ENGLISH = phrase('The plate letters this bird {name}. Its own book gives the plate\'s figures under this card\'s English name, {english}, and calls the bird by either name. The book\'s scientific name for the bird is under another genus, and neither the plate nor its book has this card\'s scientific name. The book is quoted as a machine read its scan.')
 
 /**
+ * What the print itself says of rights and of its publisher beside the record of its book (answered
+ * on 17 December 2026), for a plate from a journal on the ground of a publication in the United
+ * States before 1929 whose book record states no rights: the print of the journal's number that the
+ * plate is in carries a copyright line of the volume's year, as a machine read its scan, and the
+ * volume's own title page prints another publisher than the record names. The sentence has no
+ * place. It does not say who holds a right, that the line is in force, or that it is not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_COPYRIGHT_LINE_IN_PRINT = phrase('The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, and the volume\'s own title page prints another; both give a place in the United States.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1342,6 +1354,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'maker-initial-unsure': return { text: NOTE_MAKER_INITIAL_UNSURE }
     case 'no-known-restrictions': return { text: NOTE_NO_KNOWN_RESTRICTIONS }
     case 'signature-in-doubt': return { text: NOTE_SIGNATURE_IN_DOUBT, place: '{where}', fill: note.where }
+    case 'copyright-line-in-print': return { text: NOTE_COPYRIGHT_LINE_IN_PRINT }
     default: return null
   }
 }

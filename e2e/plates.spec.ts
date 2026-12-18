@@ -137,6 +137,9 @@ const NOTES_ON_RIGHTS: Record<string, string> = {
   'no-known-restrictions': 'The page of this scan says of rights only that no copyright restrictions are known: it does not say that the '
     + 'plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it '
     + 'is from gives its year and its place of publication, in the United States before 1929.',
+  'copyright-line-in-print': 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in '
+    + 'carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one '
+    + 'publisher, and the volume\'s own title page prints another; both give a place in the United States.',
 }
 // The sentences of that table, for the rows of the list of credits whose credit has such a note.
 const notesOnRights = (credits: { notes?: { kind: string }[] }[]) =>

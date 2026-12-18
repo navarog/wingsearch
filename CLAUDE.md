@@ -3841,6 +3841,33 @@ with nothing quoted,
 with a sentence that says whose signature it is or a name typed into it,
 and twice in a record;
 and it holds the kind's sentence to its one place and to saying neither a letter nor whose the signature is.
+It runs the import on the kind for what the print itself says of rights and of its publisher beside the record of its book,
+on the made-up plate that stands on its year and its place,
+whose book record states no rights:
+which passes with the kind alone in its credit and with the credit's own sentence that the source states no rights,
+and is refused in the form for a copyright notice of the record of a book,
+which a line of the print is not,
+with a line that is no copyright line,
+without a year or with two years,
+with a line's year that is not the record's year,
+with a line quoted as a field of the record of the book or from the text of another book,
+with the two lines quoted from two texts,
+with a title page's line that names no place or a place outside the United States,
+with a title page that prints the publisher of the record's field,
+with a year or a publisher that the record does not quote,
+with a year under another field or quoted from the text of the scan,
+with three quotes,
+with two copyright lines,
+with a quote that does not say what it gives or that gives who holds the right,
+with nothing quoted,
+on a record whose book record holds a notice of its own or states something of rights,
+on a record of another ground,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where the made-up text of the book's scan holds both lines,
+and is refused with a copyright line or a title page's line that the text does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -21962,6 +21989,45 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SIGNATURE_IN_DOUBT` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Mountain Chickadee's plate (card 171) carries a note of its first form since 18 December 2026, which came into the pack with it.
+  **One more kind of 17 December 2026 is for what the print itself says of rights and of its publisher beside the record of its book.**
+  `copyright-line-in-print`:
+  the record of a book at the Internet Archive has no field on rights,
+  and the plate's record says so (`pageSays.rights`: none),
+  on the ground of a publication in the United States before 1929;
+  the text of the scan,
+  as a machine read it,
+  has a copyright line of the volume's year in the print of the journal's number that the plate is in,
+  which is no field of the record,
+  so that the form for a copyright notice that the record of a book holds does not take it;
+  and the record's field for the publisher names one firm,
+  while the volume's own title page prints another;
+  the note has four quotes,
+  each with what it gives (`gives`):
+  the copyright line and the title page's line for its publisher,
+  both from one text of the scan of the plate's own book,
+  a row of the fetch table,
+  and the record's fields for the year and for the publisher,
+  each as the record quotes it (`read.date`, `read.publishedIn`);
+  the credit is given the kind alone,
+  and its sentence says that the record of the book states no rights,
+  that the print of the journal's number that the plate is in carries a copyright line of the volume's year,
+  as a machine read its scan,
+  and that the record names one publisher while the volume's own title page prints another,
+  both with a place in the United States.
+  It does not say who holds a right, that the line is in force, or that it is not.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a record of another ground,
+  on a record whose book record holds a copyright notice of its own or states anything of rights,
+  with a line that has no word for a copyright or not exactly one year,
+  with a line's year that is not the record's year,
+  with the two lines quoted from two texts or from a text that is not the plate's own book's,
+  with a title page's line that names no place in the United States or that holds the firm of the record's field,
+  with a year or a publisher that the record does not quote under that field,
+  with a quote that does not say what it gives,
+  and with a sentence typed into it.
+  `check-fetched.py` did not change for the kind: it finds the two lines in the fetched text of the scan as it finds every quote.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COPYRIGHT_LINE_IN_PRINT` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

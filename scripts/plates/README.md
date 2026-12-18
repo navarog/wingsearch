@@ -3311,6 +3311,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-initial-unsure` | a leaf of a book whose small line names its maker with two initials before the name and says that this one drew the plate and put it on stone; two readers read the name, the line's words and the first initial alike, and neither read the second initial for certain; the record of the book names its creator with both initials | the line as each of the two readers read it, the doubted initial in square brackets in both, and the words of the record of the book for its creator and of the person's page for the name and the years, as the record quotes them for the year of death; the doubted initial is given nowhere outside square brackets | "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials." |
 | `no-known-restrictions` | a file of Wikimedia Commons whose page states neither the public domain nor a licence: its box on rights is a notice that no known copyright restrictions exist; the record stands on the ground of a publication in the United States before 1929, and the record of the volume the plate is from, which the file's page names, gives the year and the place of publication | the words of the page's box on rights (`"gives": "rights"`), words of the page that name the volume, and the two fields of the volume's record that give the year (`"gives": "year"`) and the place (`"gives": "place"`), each as the record's file writes the field and each a quote that the record has under `read.date` and under `read.publishedIn` | "The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929." |
 | `signature-in-doubt` | the picture, or the border of its frame, bears a signature, or one word where such a print names its maker, that two readings of the scan do not give whole or alike; the kind has a form for each way the readings stand (`as`); in its first form, `not-read`, the signature was not read, the credit names nobody and the ground rests on no maker | where on the picture the signature stands, in plain words (`where`), the form (`as`), what each of two readers made of it (no letter that one of them doubts: no square bracket, no word that begins with a capital, and the letters a reading names by themselves are those the other names), and words of the plate's own page, each with its field | "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody." |
+| `copyright-line-in-print` | a leaf of a book on the ground of a publication in the United States before 1929 whose book record states no rights (`pageSays.rights`: none), where the print of the journal's number that the plate is in carries a copyright line of the volume's year, which is no field of the record, and the volume's own title page prints another publisher than the record's field names | four quotes, each with what it gives (`gives`): the copyright line (`line`) and the title page's line for its publisher (`title page`), both from one text of the scan of the plate's own book, a row of the fetch table, and the record's fields for the year (`year`) and for the publisher (`publisher`), each as the record quotes it; the line has the word for a copyright and one year, the record's; the title page's line names a place in the United States and does not hold the firm of the record's field | "The record of this plate's book states no rights. The print of the journal's number that the plate is in carries a copyright line of the volume's year, as a machine read its scan. The record of the book names one publisher, and the volume's own title page prints another; both give a place in the United States." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5115,6 +5116,39 @@ signature is**, also where a category of the page names a painter: a category is
 volunteers file a page under, and it does not say what the one it names did for this picture.
 No plate came in with the kind itself, and the form is shown on the made-up plate that stands
 on its year and its place.
+### A copyright line that the print carries and the record of the book does not have
+
+**`copyright-line-in-print`** (answered on 17 December 2026) is for a leaf of a journal on the
+ground of a publication in the United States before 1929. The record of the book at the Internet
+Archive has no field on rights, and the plate's record says so (`pageSays.rights`: none). The
+text of the scan, as a machine read it, has a copyright line of the volume's year in the print
+of the journal's number that the plate is in. That line is no field of the record: the form for
+a copyright notice that the record of a book holds (`pageSays.copyrightNotice`, with its field)
+does not take it, and its sentence, that the source notes a copyright in its record of the
+book, would not be true. And the record's field for the publisher names one firm, while the
+volume's own title page prints another.
+
+```json
+"notes": [{ "kind": "copyright-line-in-print",
+            "quotes": [{ "in": "<a text of the scan of the plate's own book>", "gives": "line", "words": "COPYRIGHT, 1918, BY BEN EXAMPLE" },
+                       { "in": "<the same text>", "gives": "title page", "words": "A. PRINTER & COMPANY HARRISBURG, PA., AND NEW YORK CITY" },
+                       { "field": "date", "gives": "year", "words": "1918" },
+                       { "field": "publisher", "gives": "publisher", "words": "Washington, D.C. : Example Society" }] }]
+```
+
+The four quotes each say what they give. The copyright line and the title page's line are of one
+text of the scan, a row of the fetch table, and `check-fetched.py` finds both in it. The line
+has the word for a copyright and one year in figures, which is the record's year. The title
+page's line names a place in the United States and does not hold the firm of the record's field
+for the publisher. The two fields of the record are quoted as the record quotes them, under
+`read.date` and `read.publishedIn`. The import refuses the note on a file of Wikimedia Commons,
+on another ground, and on a record whose book record holds a copyright notice of its own or
+states anything of rights. The credit is given the kind alone, and its sentence says: "The
+record of this plate's book states no rights. The print of the journal's number that the plate
+is in carries a copyright line of the volume's year, as a machine read its scan. The record of
+the book names one publisher, and the volume's own title page prints another; both give a place
+in the United States." **It says no more**: not who holds a right, not that the line is in
+force, and not that it is not. The plate's ground is held by its own rules, as without the note.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name
