@@ -1255,6 +1255,17 @@ export const NOTE_AUTHOR_NO_MAKER = phrase('The record of this plate\'s book nam
 export const NOTE_ENGLISH_NAME_TIES = phrase('The print letters this bird {name}, which is this card\'s English name, and that name is what ties the plate to its card. The text of the plate\'s own volume gives the bird of that name another scientific name than this card\'s, {latin}, and calls it one of two races of one species. This card\'s scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume\'s name is this card\'s bird.')
 
 /**
+ * The third wording of a signature that two readings do not give whole or alike (answered on 17
+ * December 2026), for the form in which the two readings differ. `{where}` says where on the
+ * picture the signature stands. The sentence gives no letter of the signature. It says on which
+ * words the credit's name rests: lines of the text of the plate's own book, as a machine read its
+ * scan, which name the credited one, while the record of that book does not. It does not say that
+ * the signature is the credited one's.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SIGNATURE_IN_DOUBT_DIFFER = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, do not give it alike, so no letter of it is quoted. The credit\'s name rests on lines of the text of the plate\'s own book, as a machine read its scan, which name that one; the record of that book does not.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1356,6 +1367,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_BOOK_INDEX, place: '{name}', fill: note.name }
   if (note.kind === 'signature-in-doubt' && note.as === 'pieces')
     return { text: NOTE_SIGNATURE_IN_DOUBT_PIECES, place: '{where}', fill: note.where }
+  if (note.kind === 'signature-in-doubt' && note.as === 'differ')
+    return { text: NOTE_SIGNATURE_IN_DOUBT_DIFFER, place: '{where}', fill: note.where }
   if (note.kind === 'maker-or-direction' && note.assistant)
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')

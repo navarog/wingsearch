@@ -5205,6 +5205,42 @@ letters, so it is not given whole. That the picture is by the one the credit nam
 text of the plate's own book, as a machine read its scan, and on the record of that book." It
 gives no letter, and it does not say that the signature is the credited one's. No line of the
 first form changed, and no plate came in with the form itself.
+**The third form, `"as": "differ"`, is for a signature that two readings do not give alike**
+(answered on 17 December 2026). The two readings of the scan, made apart, differ, so no letter
+of the signature is given, in the note either: each reading says in plain words what its
+reader made of the signature.
+
+```json
+"artist": "Ben Example",
+"read": { "artist": [{ "in": "<a text of the plate's own book>", "words": "Example, Ben, Colored plates by, facing 12, 45." }] },
+"pageSays": { "creator": "Marsh Society of Naturalists | Shore Field Club" },
+"notes": [{ "kind": "signature-in-doubt", "as": "differ", "where": "at its lower right corner",
+            "readings": ["one rising line in a running hand",
+                         "one rising line in a running hand, with no gap between its first two words"],
+            "quotes": [{ "in": "<the same text>", "words": "Example, Ben, Colored plates by, facing 12, 45." },
+                       { "field": "creator", "words": "Marsh Society of Naturalists" },
+                       { "field": "creator", "words": "Shore Field Club" }] }]
+```
+
+A reading of this form has no square bracket, no word that begins with a capital, no letter
+named by itself and no word of the credit's name, and the two readings say different things.
+The record quotes nothing as read on the plate under `read.artist`: **no letter of a signature
+that two readings do not give alike is quoted**, in the record or in the credit. **The credit
+of this form names somebody**, on a leaf of a book: the lines quoted are of ONE text of the
+scan of the plate's own book, each a quote that the record has under `read.artist`, and one of
+them holds every word of the credit's name, in whichever order the line has them. The
+creators' field of the record of the book is quoted value for value, and no value holds the
+last word of the credit's name: a record of the book that names the credited one is what
+another kind quotes. Where the ground rests on who made the plate, the record quotes that
+maker's year of death (`read.died`). The import refuses the form on a file of Wikimedia
+Commons, on a credit that names nobody, with a reading that gives a letter, with a credit's
+name that the quoted lines do not hold, beside another note on who made the picture, and with
+anything typed into it. The credit is given where the signature stands and the form, and its
+sentence says: "The picture bears a signature …. Two readings of the scan, made apart, do not
+give it alike, so no letter of it is quoted. The credit's name rests on lines of the text of
+the plate's own book, as a machine read its scan, which name that one; the record of that book
+does not." It gives no letter, and it does not say that the signature is the credited one's.
+No line of the first or of the second form changed, and no plate came in with the form itself.
 ### A copyright line that the print carries and the record of the book does not have
 
 **`copyright-line-in-print`** (answered on 17 December 2026) is for a leaf of a journal on the

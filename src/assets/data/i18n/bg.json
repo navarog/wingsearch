@@ -16434,6 +16434,9 @@
     },
     "The print letters this bird {name}, which is this card's English name, and that name is what ties the plate to its card. The text of the plate's own volume gives the bird of that name another scientific name than this card's, {latin}, and calls it one of two races of one species. This card's scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume's name is this card's bird.": {
       "Translated": null
+    },
+    "The picture bears a signature {where}. Two readings of the scan, made apart, do not give it alike, so no letter of it is quoted. The credit's name rests on lines of the text of the plate's own book, as a machine read its scan, which name that one; the record of that book does not.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -3903,6 +3903,34 @@ beside the note for a picture on which no maker's line was found,
 with a sentence that says that the signature is the credited one's or the pieces typed into it,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on that kind's third form,
+for a signature that two readings do not give alike,
+on the made-up leaf of a book that stands on its year and its place,
+whose record is made to name its painter by two lines of the book's text and whose book record names societies:
+which passes with where the signature stands and the form in its credit,
+with the credit it has without the note otherwise,
+and is refused with a reading that gives a letter in square brackets,
+with the bracketed readings of a signature,
+with a doubted letter outside square brackets,
+with a piece of a name or a word of the credit's name in a reading,
+with two readings that say the same,
+with one reading,
+with the signature quoted in the record as read on the plate,
+with a credit's name that the quoted lines do not hold,
+with a line that the record does not quote,
+without a line of the book's text,
+with lines of another book,
+with another field of the record of the book,
+with nothing quoted,
+with a record of the book that names the credited one,
+with a creator that is not quoted,
+on a credit that names nobody,
+without a place or with a place that gives a letter,
+beside the note for a picture on which no maker's line was found,
+with a sentence that says that the signature is the credited one's,
+twice in a record,
+on a ground that rests on a maker for whom the record quotes no year of death,
+and on a file of Wikimedia Commons.
 It runs the import on the kind for what the print itself says of rights and of its publisher beside the record of its book,
 on the made-up plate that stands on its year and its place,
 whose book record states no rights:
@@ -22368,6 +22396,54 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a letter or a sentence typed into it.
   No line of the first form changed, and no plate came in with the form itself.
   The Eastern Meadowlark's plate (card 584) carries a note of this form since 18 December 2026, which came into the pack with it.
+  **That kind has a third form,
+  `differ`,
+  for a signature that two readings do not give alike** (answered on 17 December 2026):
+  the note has what each of two readers made of the signature,
+  in plain words and with no letter of it:
+  a reading has no square bracket,
+  no word that begins with a capital,
+  no letter named by itself and no word of the credit's name,
+  and the two readings say different things;
+  the record quotes nothing as read on the plate for its artist,
+  so that no letter of the signature is given anywhere;
+  the credit names somebody,
+  on a leaf of a book:
+  the note quotes lines of ONE text of the scan of the plate's own book,
+  each as the record quotes it under `read.artist`,
+  one of which holds every word of the credit's name,
+  and the creators' field of the record of that book,
+  value for value,
+  of which no value holds the last word of the credit's name;
+  where the ground rests on who made the plate,
+  the record quotes that maker's year of death;
+  the credit is given where the signature stands and the form,
+  and its sentence,
+  the kind's third wording,
+  says that two readings of the scan do not give the signature alike,
+  that no letter of it is quoted,
+  and that the credit's name rests on lines of the text of the plate's own book,
+  as a machine read its scan,
+  which name that one,
+  while the record of that book does not (`NOTE_SIGNATURE_IN_DOUBT_DIFFER` in `plates.service.ts`, a row of the translators' sheets that no language has translated).
+  It gives no letter and does not say that the signature is the credited one's.
+  The import refuses the form on a file of Wikimedia Commons,
+  on a credit that names nobody,
+  with a reading that gives a letter,
+  in square brackets or by itself,
+  with a name or a piece of one in a reading,
+  with two readings that say the same,
+  with one reading,
+  on a record that quotes the signature as read on the plate,
+  with a credit's name that no quoted line of the book's text holds,
+  with a line that the record does not quote,
+  with lines of another book or of two texts,
+  with a record of the book that names the credited one or whose creators are not quoted value for value,
+  on a ground that rests on a maker for whom the record quotes no year of death,
+  beside another note on who made the picture,
+  and with a name,
+  a letter or a sentence typed into it.
+  No line of the first or of the second form changed, and no plate came in with the form itself.
   **One more kind of 17 December 2026 is for what the print itself says of rights and of its publisher beside the record of its book.**
   `copyright-line-in-print`:
   the record of a book at the Internet Archive has no field on rights,
