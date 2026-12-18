@@ -14704,6 +14704,9 @@
     },
     "The picture bears a signature {where}. Two readings of the scan, made apart, do not give it alike, so no letter of it is quoted. The credit's name rests on lines of the text of the plate's own book, as a machine read its scan, which name that one; the record of that book does not.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}, and no Latin name. A second book and a printed catalogue each enter this plate, by its work, its number and its caption, under this card's scientific name, {under}; both give another volume's number than the record of the scan. They are quoted as a machine read their scans, and no present-day authority was asked.": {
+      "Translated": null
     }
   },
   "parameters": {

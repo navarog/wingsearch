@@ -706,6 +706,12 @@ def main():
                 entered += 1
                 book = squash(page_words(by_address[address].read_bytes()))
                 heading, following = squash(str(note.get('heading', ''))), squash(str(note.get('next', '')))
+                said_next = note.get('next')
+                if isinstance(said_next, list):
+                    # the form for a second book and a printed catalogue (answered on 17 December 2026): each of the two
+                    # texts has a heading of its own after the heading of the one species
+                    said_next = next((str(entry.get('words', '')) for entry in said_next if isinstance(entry, dict) and entry.get('in') == address), '')
+                    following = squash(said_next)
                 wanted = [squash(str(entry.get('words', ''))) for entry in of_the_catalogue if entry['in'] == address]
                 starts = [at.start() for at in re.finditer(re.escape(heading), book)] if heading else []
                 between = [book[start:book.find(following, start + len(heading))] for start in starts
@@ -715,12 +721,12 @@ def main():
                                     f'{note.get("heading")!r} ({address})')
                 elif not between:
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the text of the catalogue\'s scan does not have the heading '
-                                    f'{note.get("next")!r} after the heading {note.get("heading")!r} ({address})')
+                                    f'{said_next!r} after the heading {note.get("heading")!r} ({address})')
                 elif not any(all(words in part for words in wanted) for part in between):
                     part = max(between, key=lambda part: sum(words in part for words in wanted))
                     stray = next(entry.get('words') for entry in of_the_catalogue if entry['in'] == address and squash(str(entry.get('words', ''))) not in part)
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): {stray!r} does not stand between the heading {note.get("heading")!r} '
-                                    f'and the heading {note.get("next")!r} in the text of the catalogue\'s scan: the note says that the catalogue '
+                                    f'and the heading {said_next!r} in the text of the catalogue\'s scan: the note says that the catalogue '
                                     f'enters the plate under the heading of one species, and every quoted word of it stands under that heading ({address})')
             picture = note['list'].get('in') if isinstance(note.get('list'), dict) else None
             if picture and not any(row['address'] == picture for row in table):

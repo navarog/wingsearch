@@ -78,6 +78,7 @@ import {
   NOTE_AUTHOR_NO_MAKER,
   NOTE_ENGLISH_NAME_TIES,
   NOTE_SIGNATURE_IN_DOUBT_DIFFER,
+  NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2394,6 +2395,39 @@ describe('historical plates', () => {
           const short = 'Die Tafel nennt den Vogel {name} ({card}).'
           const lost = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME ? short : words
           expect(groundFacts(noted(byVolume), lost)).toEqual([told])
+        })
+      })
+      // Its fourth wording (answered on 17 December 2026): the plate letters a name in another language and a number, and no
+      // Latin name, and a second book and a printed catalogue each enter it under the card's scientific name.
+      describe('a plate without a Latin name that a second book and a printed catalogue enter under the card\'s scientific name', () => {
+        const byBooks: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'l\'Onoré rayé, de Cayenne', under: 'Tigrisoma lineatum' }
+        const told = 'The plate letters this bird l\'Onoré rayé, de Cayenne, and no Latin name. A second book and a printed '
+          + 'catalogue each enter this plate, by its work, its number and its caption, under this card\'s scientific name, '
+          + 'Tigrisoma lineatum; both give another volume\'s number than the record of the scan. They are quoted as a machine '
+          + 'read their scans, and no present-day authority was asked.'
+
+        it('says which name the plate letters, how the two books enter it and that the volumes\' numbers differ', () => {
+          expect(groundFacts(noted(byBooks), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS.match(/\{\w+\}/g)).toEqual(['{name}', '{under}'])
+          // It does not say that the books' plate is this plate for certain, and it gives no number.
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS).not.toMatch(/for certain|is this plate|the same plate|Wikispecies|\d/)
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS).toMatch(/both give another volume's number than the record of the scan/)
+        })
+
+        it('keeps the kind\'s three other wordings for a note without the heading the books enter the plate under', () => {
+          const lettered: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'Falco aurantius', card: 'Falco rufigularis' }
+          expect(groundFacts(noted(lettered), english)[0]).toContain('its number is from its volume\'s list of plates')
+          expect(groundFacts(noted(byBooks), english)[0]).not.toContain('its number is from its volume\'s list of plates')
+        })
+
+        it('puts the lettered name and the card\'s name where a language has them, and is English where one is lost', () => {
+          const german = 'Unter {under} führen zwei Bücher die Tafel, die den Vogel {name} nennt.'
+          const said = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS ? german : words
+          expect(groundFacts(noted(byBooks), said))
+            .toEqual(['Unter Tigrisoma lineatum führen zwei Bücher die Tafel, die den Vogel l\'Onoré rayé, de Cayenne nennt.'])
+          const short = 'Zwei Bücher führen die Tafel unter {under}.'
+          const lost = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS ? short : words
+          expect(groundFacts(noted(byBooks), lost)).toEqual([told])
         })
       })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).

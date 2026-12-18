@@ -3582,6 +3582,44 @@ beside the note for a printed name that the scan cuts off,
 with a sentence typed into it,
 and on a file of Wikimedia Commons;
 and it holds the form for a plate that letters the name to asking its number where the note has no volume.
+It runs the import on that kind's fourth form,
+for a plate that letters no Latin name and that a second book and a printed catalogue enter under the card's scientific name,
+on the made-up leaf of a book:
+which passes with the lettered name and the card's scientific name in its credit,
+also beside the record's own name of the plate where that is the lettered name and without a pair where the machine read the line as it is printed,
+and is refused with a heading that is not the card's scientific name,
+without a quote of the heading from one of the books,
+with a plate's number in a quoted line that is not the number the plate letters,
+with a cited work that is not the record's work,
+with a caption whose words after the first are not the lettered caption's,
+with a line of the catalogue as the machine has it and no pair,
+with a pair that differs by two letters,
+with a pair for a word that the caption does not have,
+with a line that gives another volume than the note,
+with the volume of the record of the scan,
+on a record without its volume,
+with a volume in capitals,
+with a quoted line that is another heading,
+with the words of one book alone,
+without the heading that follows for one of the texts,
+with one heading that follows for both texts,
+with the text of the plate's own book,
+with a quote of Wikispecies,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+with a number that the record does not quote as read on the plate,
+with a Latin name as the lettered name,
+with a name in the record that is not the lettered name,
+beside the note for a printed name that the scan cuts off,
+with a sentence typed into it,
+and on a file of Wikimedia Commons;
+and it holds the sentence to saying that the volumes' numbers differ.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where every word quoted from a book stands between the heading and the heading that follows in the made-up text of that book's scan,
+and is refused with the catalogue's line under the heading that follows,
+with a second book whose text does not have its heading that follows,
+and with a second book's text that is no row of the fetch table.
 It runs the import on the kind for a printed name that the scan cuts off,
 on the made-up leaf of a book,
 whose record is made to quote no name as read on the plate:
@@ -21938,6 +21976,64 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a sentence typed into it.
   The two forms that are held by the plate's number stand as they were.
   Its third wording is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME` in `plates.service.ts`).
+  No plate came in with the form itself.
+  **That kind has a fourth form** (answered on 17 December 2026), for a leaf of a work of plates without text that letters a name in another language and a number, and no Latin name.
+  A second book and a printed catalogue each enter such a plate among the names of the species that they head with the card's scientific name:
+  by the plate's work,
+  in a short form,
+  its volume,
+  its number and its caption.
+  The note then says that two books give the tie (`by`: `books`) and has the name the plate letters,
+  as two readers read it,
+  alike,
+  and as the record quotes it from the plate,
+  the number the plate letters (`plate`),
+  which the record quotes as read on the plate as well,
+  the heading of the one species (`heading`),
+  which holds the card's scientific name,
+  the volume's number as both books give it (`cited`),
+  a Roman number in small letters,
+  and for each of the two texts the heading that follows there (`next`).
+  The words quoted are of the texts of the scans of two books, neither of them the plate's own: from each, words that begin with the heading, and the line that enters the plate.
+  That line cites the record's work in a short form,
+  two words that begin the first two words of the work's title,
+  each with one sign another at the most,
+  as a machine can read them,
+  then the volume and the plate's number,
+  and its caption's words after the first are the lettered caption's,
+  by their letters.
+  A word of a quoted line that a machine read with one letter another than the lettered caption has is named as a pair (`machine`), marks over letters aside.
+  The record of the scanned volume has another number of its volume than the two books give (`pageSays.volume`), and the form is for that case alone.
+  The record's own name of the plate (`printedName`) may stand beside this form where it is the lettered name.
+  The credit is given the lettered name and the card's scientific name,
+  and its sentence,
+  in a fourth wording,
+  says which name the plate letters and that it letters no Latin name,
+  that a second book and a printed catalogue each enter this plate,
+  by its work,
+  its number and its caption,
+  under this card's scientific name,
+  that both give another volume's number than the record of the scan,
+  that they are quoted as a machine read their scans,
+  and that no present-day authority was asked.
+  It does not say that the books' plate is this plate for certain: that stays a judgement of the words quoted.
+  The import refuses the form with a heading that is not the card's scientific name,
+  with a plate's number in a quoted line that is not the number the plate letters,
+  with a cited work that is not the record's work,
+  with a caption in a quoted line whose words after the first are not the lettered caption's,
+  with a line that gives another volume than the note,
+  with the volume of the record of the scan,
+  with a quoted line that is another heading,
+  with the words of one book alone,
+  with a text of the plate's own book or a quote of any other page,
+  with two readings that differ,
+  with a name or a number that the record does not quote as read on the plate,
+  with a Latin name as the lettered name,
+  beside another note on how a name is tied,
+  and with a sentence typed into it.
+  `check-fetched.py` finds every word quoted from a book between the heading and the heading that follows in that book's fetched text, text by text.
+  The three forms before stand as they were.
+  Its fourth wording is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS` in `plates.service.ts`).
   No plate came in with the form itself.
   `printed-name-cut-off`:
   a printed name that the scan cuts off;

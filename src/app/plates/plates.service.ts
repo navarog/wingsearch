@@ -231,7 +231,7 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
-  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string, volume?: string }
+  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string, volume?: string, under?: string }
   | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
   | { kind: 'maker-line-cut-off' }
   | { kind: 'stone-by-a-firm', firm: string }
@@ -1266,6 +1266,18 @@ export const NOTE_ENGLISH_NAME_TIES = phrase('The print letters this bird {name}
 export const NOTE_SIGNATURE_IN_DOUBT_DIFFER = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, do not give it alike, so no letter of it is quoted. The credit\'s name rests on lines of the text of the plate\'s own book, as a machine read its scan, which name that one; the record of that book does not.')
 
 /**
+ * The fourth wording of a name tied through a printed catalogue that enters the very plate (answered
+ * on 17 December 2026), for a leaf that letters a name in another language and a number, and no Latin
+ * name. `{name}` is the name the plate letters and `{under}` this card's scientific name, the heading
+ * under which a second book and a printed catalogue each enter the plate by its work, its number and
+ * its caption. The sentence says that both books give another volume's number than the record of the
+ * scan, that they are quoted as a machine read their scans, and that no present-day authority was
+ * asked. It does not say that the books' plate is this plate for certain.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS = phrase('The plate letters this bird {name}, and no Latin name. A second book and a printed catalogue each enter this plate, by its work, its number and its caption, under this card\'s scientific name, {under}; both give another volume\'s number than the record of the scan. They are quoted as a machine read their scans, and no present-day authority was asked.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1338,6 +1350,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-catalogue-plate' && note.under !== undefined)
+    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS, place: '{name}', fill: note.name, second: { place: '{under}', fill: note.under } }
   if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined && note.volume !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card }, third: { place: '{volume}', fill: note.volume } }
