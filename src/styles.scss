@@ -205,74 +205,87 @@ body {
 // 2.5 times the symbol's longer side with the symbol's place in its middle: the picture reaches
 // three quarters of the symbol's height past the symbol.
 //
-// `.icon-slot` is the symbol's own box in the line. An inline block that has no line height of
-// its own is exactly as large as the picture in it and stands on the text's line as the picture
-// alone does, so no word is at another place for it.
+// Nothing of this is a box of its own in the line, and the line holds what it held without a glow.
+// A browser rounds where it draws a run of text by the box that run lies in. With a box around the
+// symbol (an inline block), the text beside it lies in another box than without one, and its lines
+// are drawn a pixel higher or lower on many cards, though every word's place is the same. So the
+// symbol's picture stands in the line as it does alone, and the glow takes no room there at all.
+//
+// `.icon-slot` keeps the glow and its symbol on one line: two pictures side by side may be parted.
 .icon-slot {
-    display: inline-block;
-    position: relative;
-    line-height: 0;
+    white-space: nowrap;
 }
 
-// Two symbols stand on their glow in a square box, one em each way, with the picture in the
-// middle of it: the invertebrate and the fruit, whose pictures are no squares (IconizePipe says
-// why). The box holds nothing that is in the flow, so it stands on the text's line with its
-// lower edge, as a square picture does; the picture is laid into its middle, 0.1em lower like
-// every symbol.
-.icon-slot-square {
+// Two symbols stand on their glow in a square of one em, with the picture in the middle of it: the
+// invertebrate and the fruit, whose pictures are no squares (IconizePipe says why). The picture's
+// own box is that square, and the picture is drawn into its middle.
+.icon-slot-square .icon-image {
     width: 1em;
     height: 1em;
-
-    .icon-picture {
-        display: contents;
-    }
-
-    .icon-image {
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 0.1em;
-        bottom: -0.1em;
-        margin: auto;
-    }
+    object-fit: contain;
 }
 
-// The glow itself. A symbol's longer side is 1em (`.icon-image`), so the glow is 2.5em square, and
-// it is taken out of the flow: it takes no room in the line. Its middle is on the symbol's middle:
-// the middle of the slot, and 0.1em lower, which is how far `.icon-image` is moved down.
+// The glow itself. A symbol's longer side is 1em (`.icon-image`), so the glow is 2.5em square. It
+// stands in the line before its symbol and takes no room there: its left margin takes back its
+// width and its top margin its height, each by the very length it gives, so its margin box is
+// nothing, at the place where the symbol begins and on the text's line. From there it is moved onto
+// the symbol, which lays nothing out anew: half of itself and half of the symbol to the right, and
+// down until its middle is the symbol's, which stands on the line and 0.1em lower (`.icon-image`).
 // `z-index: -1` puts it under the letters, and `screen` lightens what is under it and leaves white
 // as it is, which is what the card's glow does to its band. Both go by the box that holds the text:
 // that box has to make a stacking order of its own, or the glow goes under the box's own ground,
 // and it has to cut what reaches out of it. A power's row on a card does both (bird-card.component.scss).
 .icon-glow {
-    position: absolute;
-    left: calc(50% - 1.25em);
-    top: calc(50% - 1.25em + 0.1em);
+    position: relative;
+    left: calc(1.25em + 0.5em);
+    top: calc(1.25em - 0.5em + 0.1em);
     width: 2.5em;
     height: 2.5em;
+    margin: -2.5em 0 0 -2.5em;
+    vertical-align: baseline;
     z-index: -1;
     mix-blend-mode: screen;
     pointer-events: none;
 }
 
+// Three symbols are narrower than they are high, and the glow's middle is half of the picture's own
+// width from where the picture begins: the picture's width and twice its height, in pixels.
+.icon-glow-nectar {
+    left: calc(1.25em + 60em / 126);
+}
+
+.icon-glow-egg {
+    left: calc(1.25em + 47em / 126);
+}
+
+.icon-glow-flocking {
+    left: calc(1.25em + 51em / 126);
+}
+
 // The two symbols whose glow and sign are one picture, the card and the predator mark: the same
-// square, with the sign in its middle. It is shown 2.5em wide and high, and margins take back what
-// that is more than the plain picture, so that its place in the line is the plain picture's: 1em
-// high and as wide as the plain picture is. It is under the letters like a glow, and is not blended.
+// square, with the sign in its middle. It is 2.5em wide and high, and its margin box is the plain
+// picture's, 1em high and as wide as the plain picture is: the left and the top margin take back
+// its width and its height by the very lengths they give, and the right and the lower margin are
+// the plain picture's own. So its line is as high and its words stand as with the plain picture.
+// From there it is moved until the sign in its middle lies where the plain picture is drawn. It is
+// under the letters like a glow, and is not blended.
 .icon-image.icon-on-glow {
     width: 2.5em;
     height: 2.5em;
     max-width: none;
     max-height: none;
-    margin: -0.75em;
+    margin: -2.5em 1em 1em -2.5em;
+    left: calc(1.25em + 0.5em);
+    top: calc(1.25em + 0.5em + 0.1em);
+    bottom: auto;
     z-index: -1;
     pointer-events: none;
 }
 
 // The plain picture of the card is 45 wide for 63 high.
 .icon-image.icon-on-glow-card {
-    margin-left: calc((45em / 63 - 2.5em) / 2);
-    margin-right: calc((45em / 63 - 2.5em) / 2);
+    margin-right: calc(45em / 63);
+    left: calc(1.25em + 45em / 126);
 }
 
 .nobr {

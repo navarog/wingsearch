@@ -620,6 +620,7 @@ each symbol that has a glow as a pair,
 the glow's picture first,
 kept from a screen reader,
 and the symbol's own picture named as it always was;
+the glow of a symbol that is narrower than it is high saying whose it is;
 the invertebrate and the fruit in their square box;
 the card and the predator as one picture with their glow,
 named as the sign;
@@ -1276,6 +1277,8 @@ a glow picture is a square;
 a symbol that stands on its glow in the square box is on a layer,
 its own picture is no square,
 and the stylesheet gives the box one em;
+the stylesheet lays a glow's middle on its symbol's whatever the symbol's width,
+with a rule for each symbol that is narrower than it is high and for no other;
 the stylesheet takes the card's sign on its glow for as wide as the plain picture is;
 and one place of the app asks the pipe for anything but plain symbols,
 the power's text of a bird's card,
@@ -4699,10 +4702,14 @@ that pixels of the row change with the glows and no pixel outside the row does,
 by two pictures of the row,
 one as it is and one with a clear picture in each glow's place,
 that in the list no letter over a glow is lighter than without it by more than 2 of 255 in its darkest pixel,
+that nothing in the text is a box of its own and a glow takes no room in its line,
+that every word is painted at the height it is painted at with plain symbols,
+by a picture of the row as it is and one of the same text put into the page anew with plain symbols,
 and that the words are as large and in as many lines as with every glow taken out and the text fitted anew;
 for the card and for the predator,
 the one picture in the sign's own room,
-named as the sign;
+named as the sign,
+and the words painted where they are with the plain sign;
 for a white power with the seed and for one with the rodent,
 no glow,
 the dark picture in the power's text,
@@ -4714,7 +4721,13 @@ no row that holds more across than it shows,
 and the words as without the glows;
 for the card of the brown powers whose glow reaches furthest past its row,
 no pixel outside the row that changes with its glows;
-the reading tried on rules the test adds to the page (a glow of the symbol's own size, one aside, one that does not lighten, one over the letters, a row that cuts nothing);
+the reading tried on rules the test adds to the page (a glow of the symbol's own size,
+one aside,
+one that takes room in its line,
+a symbol in a box of its own,
+a glow that does not lighten,
+one over the letters,
+a row that cuts nothing);
 and,
 with the service worker let in,
 every picture of such a row for a visitor whose worker has only what it fetched by itself,
@@ -15558,19 +15571,47 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   the wild food,
   the egg,
   the flocking sign and the bonus cards' sign.
-  The pipe writes the pair as one `span.icon-slot`, the glow first (`img.icon-glow`), and the slot is the symbol's own box in its line, so the words beside it stand where they stand without a glow.
+  The pipe writes the pair as one `span.icon-slot`, the glow first (`img.icon-glow`), and the span keeps the two on one line.
   The glow's picture is a square two and a half times the symbol's size (2.5em), around the symbol's middle (`.icon-glow` in `src/styles.scss`).
+  It stands in the line before its symbol and takes no room there:
+  its left margin takes back its width and its top margin its height,
+  and it is moved onto the symbol by relative positioning,
+  by half of itself and half of the symbol's width.
+  Three symbols are narrower than they are high,
+  the nectar,
+  the egg and the flocking sign (`GLOW_NARROW`),
+  and the stylesheet has a rule with the picture's own width for each (`.icon-glow-nectar`, `.icon-glow-egg`, `.icon-glow-flocking`).
   It lightens what is under it (`mix-blend-mode: screen`), and it lies under the row's letters and symbols (`z-index: -1`).
   Its `alt` is empty and it is kept from a screen reader, which is told the symbol by the symbol's own picture, as before.
 - **The card and the predator are one picture with their glow** (`GLOW_MAP`: `card-glow@2x`, `predator-glow@2x`).
-  Such a picture is drawn 2.5em wide and high, with margins that take back what it is larger than the sign (`.icon-on-glow`), so it takes the sign's room in its line and is named as the sign is.
+  Such a picture is drawn 2.5em wide and high (`.icon-on-glow`).
+  Its left and its top margin take back its width and its height,
+  its right and its lower margin are the plain sign's size,
+  and it is moved by relative positioning until the sign in its middle lies where the plain sign is drawn.
+  So it takes the sign's room in its line and is named as the sign is.
   The card's sign is narrower than it is high,
-  so its margins at the sides are reckoned from the plain picture's 45 by 63 pixels (`.icon-on-glow-card`),
+  so its right margin and its way onto the sign are reckoned from the plain picture's 45 by 63 pixels (`.icon-on-glow-card`),
   and `test/glow-pictures.test.mjs` holds the rule to that file.
   The two pictures have twice the pixels of the plain ones across (the `@2x` of their names): their frame is two and a half times the sign, and a card's page draws the sign up to 24px high.
 - **The invertebrate and the fruit stand on their glow in a square box of one em**, the picture in its middle (`GLOW_IN_A_SQUARE`, `.icon-slot-square`).
   Their plain pictures are not square (63 by 55 and 61 by 63 pixels), and the pictures that held each with its glow until December 2026 were.
   In the plain picture's own box the words beside them stood up to 1.7px elsewhere, on 83 cards of the list.
+  The square is the picture's own box: the stylesheet makes it one em each way and draws the picture into its middle (`object-fit: contain`).
+- **Nothing of a glow is a box of its own in the text, and a line is as high as without it.**
+  A browser rounds where it draws a run of text, to a whole pixel, by the top of the box that the run lies in.
+  With a box around the symbol (an inline block, tried on 18 Dec 2026) the text beside the symbol lay in another box than without one.
+  A browser then drew lines of the text one pixel higher or lower than before,
+  with every word's box where it was:
+  in the list on 148 of the 707 cards at 390x844 and on 72 at 1280x800,
+  and on 14 of 21 cards' pages at 390x844 and on 13 at 1280x800.
+  So did a picture of glow and sign whose margins took back what it was larger than the sign.
+  Its room in the line could be a sixty-fourth of a pixel off the plain picture's (on one card's page it was 21.3906px wide against 21.375px),
+  and lines were drawn a pixel off on 12 of the 112 cards of the list whose only glows are such pictures at 390x844,
+  and on 6 at 1280x800.
+  As it is, each such margin takes back the very length it gives.
+  No word of the list's 707 cards and of those 21 pages is drawn at another height than without the glows, at either size (measured the same day against the build before the glows).
+  **Whatever is added to a power's text is no box of its own there** (no inline block, flex or grid), and its room in the line is a sum of lengths that cancel.
+  `e2e/power-glow.spec.ts` fails on a box of its own, on a glow that takes room in its line and on a word that is drawn at another height than with plain symbols.
 - **In every power's text the seed and the rodent are the darker pictures** (`DARK_MAP`: `seed-dark`, `rodent-dark`), on a white power too.
   On a glow they are the darker ones whether those are asked for or not: the glow's picture is the darker picture's.
   Everywhere else the two are the light pictures: in a food cost, in the filters and in the power in words of a card's page.

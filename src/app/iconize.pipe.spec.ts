@@ -82,6 +82,8 @@ describe('IconizePipe, the symbols of a power\'s text as a card prints them', ()
     ['seed', 'seed-dark'], ['fruit', 'fruit'], ['fish', 'fish'], ['rodent', 'rodent-dark'], ['nectar', 'nectar'], ['wild', 'wild'],
     ['egg', 'egg'], ['flocking', 'flocking'], ['bonus_cards', 'bonus_cards']]
   const IN_A_SQUARE = ['invertebrate', 'fruit']
+  // The three whose picture is narrower than it is high: their glow says which symbol it is under.
+  const NARROW = ['nectar', 'egg', 'flocking']
   // The two whose glow and sign are one picture.
   const ONE_PICTURE = [['card', 'card-glow@2x'], ['predator', 'predator-glow@2x']]
   // Symbols that have no glow: the die, the five nests, a hummingbird's sign and a card sign of another kind.
@@ -94,11 +96,12 @@ describe('IconizePipe, the symbols of a power\'s text as a card prints them', ()
       expect(slot).not.toBeNull()
       // The invertebrate and the fruit stand in a square box: their pictures are no squares.
       expect(slot.className).toBe(IN_A_SQUARE.includes(name) ? 'icon-slot icon-slot-square' : 'icon-slot')
-      // The glow first, so that the symbol is drawn after it, and both inside the slot.
+      // The glow first, so that the symbol is drawn after it, and both inside the slot. The glow of a
+      // narrow symbol says whose it is, for the stylesheet, which lays its middle on the symbol's.
       expect(Array.from(slot.children).map(el => `${el.tagName.toLowerCase()}.${el.className}`))
-        .toEqual(['img.icon-glow', 'picture.icon-picture'])
+        .toEqual([NARROW.includes(name) ? `img.icon-glow icon-glow-${name}` : 'img.icon-glow', 'picture.icon-picture'])
       expect(sources(host)).toEqual([`${PNG}glow-layer/${file}.webp`, `${PNG}${file}.webp`])
-      // Nothing but the two pictures is in the slot: a space in it would be a part of the symbol's box.
+      // Nothing but the two pictures is in the slot: a space in it would take room in the line.
       expect(slot.textContent).toBe('')
       // The glow says nothing to a screen reader; the symbol says what the marker's name is.
       const glow = slot.querySelector('img.icon-glow')

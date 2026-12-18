@@ -71,15 +71,24 @@ export class IconizePipe implements PipeTransform {
    */
   private readonly GLOW_IN_A_SQUARE = ['invertebrate', 'fruit']
 
+  /**
+   * Three of them are narrower than they are high. A glow's middle is half of its symbol's width
+   * from where the symbol begins, and the stylesheet has that width for each of these three
+   * (`.icon-glow-nectar` and the two others in src/styles.scss); every other symbol is as wide in
+   * its line as it is high.
+   */
+  private readonly GLOW_NARROW = ['nectar', 'egg', 'flocking']
+
   /** The two symbols whose glow and sign are one picture, which is drawn in the symbol's place. */
   private readonly GLOW_MAP: Record<string, string> = {
     card: 'card-glow@2x',
     predator: 'predator-glow@2x'
   }
 
-  // The glow alone, under its symbol: `$1` is the symbol's file. It says nothing to a screen reader,
-  // which is told the symbol over it. How it is laid is in src/styles.scss (`.icon-slot`, `.icon-glow`).
-  private readonly GLOW_HTML_STRING = '<img class="icon-glow" src="assets/icons/png/glow-layer/$1.webp" alt="" aria-hidden="true">'
+  // The glow alone, under its symbol: `$1` is the symbol's file, and `$narrow` the class of a symbol
+  // that is narrower than it is high. It says nothing to a screen reader, which is told the symbol
+  // over it. How it is laid is in src/styles.scss (`.icon-slot`, `.icon-glow`).
+  private readonly GLOW_HTML_STRING = '<img class="icon-glow$narrow" src="assets/icons/png/glow-layer/$1.webp" alt="" aria-hidden="true">'
 
   // A symbol as `named` leaves it: what stands before its file's name, the name, and the rest.
   private static readonly PICTURE =
@@ -104,9 +113,9 @@ export class IconizePipe implements PipeTransform {
   /**
    * The symbols of a power's text as a card prints them. With `dark` the seed and the rodent are
    * their darker pictures. With `glow` a symbol that a card prints on a glow is drawn on one: as
-   * its picture over the glow's own picture, in a box that is the symbol's (`.icon-slot`; a square
-   * one for the two of `GLOW_IN_A_SQUARE`), or, for the two that have glow and sign in one picture,
-   * as that picture. On a glow the seed and the
+   * the glow's own picture and after it the symbol's, the two kept on one line (`.icon-slot`; the
+   * symbol in a square for the two of `GLOW_IN_A_SQUARE`), or, for the two that have glow and sign
+   * in one picture, as that picture. On a glow the seed and the
    * rodent are the darker ones, asked or not: a card has no light one there. Every other symbol
    * is left as it was written, and so is what a screen reader is told: the name and the label are
    * the marker's.
@@ -120,7 +129,7 @@ export class IconizePipe implements PipeTransform {
         return open + ['', 'icon-on-glow', `icon-on-glow-${name}`].join(' ') + source + one + rest + close
       if (glow && this.GLOW_LAYERS.includes(file))
         return (this.GLOW_IN_A_SQUARE.includes(file) ? '<span class="icon-slot icon-slot-square">' : '<span class="icon-slot">')
-          + this.GLOW_HTML_STRING.replace('$1', file)
+          + this.GLOW_HTML_STRING.replace('$narrow', this.GLOW_NARROW.includes(file) ? ` icon-glow-${file}` : '').replace('$1', file)
           + `<picture class="icon-picture"><img class="icon-image${source}${file}${rest}</picture></span>`
       return dark ? `${open}${source}${file}${rest}${close}` : picture
     })

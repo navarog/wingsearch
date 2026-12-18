@@ -2,8 +2,8 @@
 // the rodent darker, and on a coloured band every symbol that has one on a soft glow. The pipe that
 // writes a symbol (src/app/iconize.pipe.ts) names the pictures for both in its tables: the darker
 // pictures, the symbols whose glow is a picture of its own under the symbol (in the folder
-// glow-layer/), with the two of them that stand in a square box, and the two symbols whose glow
-// and sign are one picture.
+// glow-layer/), with the two of them that stand in a square box and the three that are narrower
+// than they are high, and the two symbols whose glow and sign are one picture.
 //
 // A name in a table that has no file is a broken picture on every card that has the symbol, and
 // only there, so nothing else would notice it. A glow picture in the folder that no table names is
@@ -41,6 +41,7 @@ const DARK = table('DARK_MAP');
 const ONE_PICTURE = table('GLOW_MAP');
 const ON_A_LAYER = list('GLOW_LAYERS');
 const IN_A_SQUARE = list('GLOW_IN_A_SQUARE');
+const NARROW = list('GLOW_NARROW');
 
 // ---- The size of a picture, from its own first bytes ----
 
@@ -101,20 +102,49 @@ test('a glow picture is a square, as the stylesheet lays it', () => {
 
 test('a symbol that stands on its glow in a square box is on a glow, and its picture is no square', () => {
   // The square box is for a picture of another shape: a square picture has it anyway, and an
-  // entry for one would say nothing. The stylesheet lays the picture into the middle of the box
-  // (`.icon-slot-square` in src/styles.scss).
+  // entry for one would say nothing. The stylesheet makes the picture's own box that square and
+  // draws the picture into its middle (`.icon-slot-square .icon-image` in src/styles.scss).
   assert.deepEqual(IN_A_SQUARE.filter(name => !ON_A_LAYER.includes(name)), [], 'in GLOW_IN_A_SQUARE and not in GLOW_LAYERS');
   for (const name of IN_A_SQUARE) {
     const [width, height] = webpSize(`${FOLDER}/${name}.webp`);
     assert.notEqual(width, height, `${FOLDER}/${name}.webp is a square: take ${name} out of GLOW_IN_A_SQUARE`);
   }
-  assert.match(read('src/styles.scss'), /\.icon-slot-square\s*\{\s*width: 1em;\s*height: 1em;/, 'src/styles.scss has no square box .icon-slot-square');
+  assert.match(read('src/styles.scss'), /\.icon-slot-square \.icon-image\s*\{\s*width: 1em;\s*height: 1em;\s*object-fit: contain;\s*\}/,
+    'src/styles.scss does not make the picture of .icon-slot-square a square of one em with the picture in its middle');
+});
+
+test('the stylesheet lays a glow\'s middle on the middle of its symbol, whatever the symbol\'s width', () => {
+  // A glow stands in the line before its symbol and is moved onto it: half of itself and half of the
+  // symbol to the right (`.icon-glow` in src/styles.scss). A symbol is 1em high in its line. One that
+  // is as wide as it is high, or stands in the square box, is 1em wide, which is the stylesheet's
+  // plain rule. One that is narrower than it is high is named in GLOW_NARROW, and the stylesheet has
+  // a rule with its picture's own width for it. A picture that is wider than it is high is lower
+  // than 1em in its line, which no rule here is written for.
+  const sheet = read('src/styles.scss');
+  assert.match(sheet, /\.icon-glow\s*\{[^}]*\bleft: calc\(1\.25em \+ 0\.5em\);/, 'src/styles.scss does not move .icon-glow by half of itself and half of a symbol of 1em');
+  assert.deepEqual(NARROW.filter(name => !ON_A_LAYER.includes(name)), [], 'in GLOW_NARROW and not in GLOW_LAYERS');
+  assert.deepEqual(NARROW.filter(name => IN_A_SQUARE.includes(name)), [], 'in GLOW_NARROW and in GLOW_IN_A_SQUARE');
+  for (const name of ON_A_LAYER.filter(name => !IN_A_SQUARE.includes(name))) {
+    const [width, height] = webpSize(`${FOLDER}/${name}.webp`);
+    const rule = new RegExp(`\\.icon-glow-${name}\\s*\\{([^}]*)\\}`).exec(sheet);
+    assert.ok(width <= height, `${FOLDER}/${name}.webp is ${width} by ${height}, wider than it is high: put ${name} into GLOW_IN_A_SQUARE`);
+    if (width === height) {
+      assert.ok(!NARROW.includes(name), `${FOLDER}/${name}.webp is a square: take ${name} out of GLOW_NARROW`);
+      assert.ok(!rule, `${FOLDER}/${name}.webp is a square, and src/styles.scss has a rule of its own for .icon-glow-${name}`);
+      continue;
+    }
+    assert.ok(NARROW.includes(name), `${FOLDER}/${name}.webp is ${width} by ${height}: ${name} is not in GLOW_NARROW, so its glow lies beside its middle`);
+    const left = `left: calc(1.25em + ${width}em / ${2 * height});`;
+    assert.ok(rule && rule[1].includes(left), `.icon-glow-${name} in src/styles.scss does not say ${left} (${FOLDER}/${name}.webp is ${width} by ${height})`);
+  }
 });
 
 test('the stylesheet takes the card sign on its glow for as wide as the plain card sign is', () => {
-  // A picture that holds glow and sign together is shown 2.5em wide, and margins take back what
-  // that is more than the plain picture. For a plain picture that is not a square the margins at
-  // its sides are written with the plain picture's own shape.
+  // A picture that holds glow and sign together is shown 2.5em wide and high, and its margin box is
+  // the plain picture's: the left and the top margin take back its width and its height, and the
+  // right and the lower margin are the plain picture's own, 1em each for a square. For a plain
+  // picture that is not a square the right margin and the way to the sign's middle are written with
+  // the plain picture's own shape.
   const sheet = read('src/styles.scss');
   for (const [name] of ONE_PICTURE) {
     const [width, height] = webpSize(`${FOLDER}/${name}.webp`);
@@ -125,12 +155,13 @@ test('the stylesheet takes the card sign on its glow for as wide as the plain ca
     }
     assert.ok(height > width, `${FOLDER}/${name}.webp is wider than it is high: src/styles.scss lays such a picture by its height`);
     assert.ok(rule, `${FOLDER}/${name}.webp is ${width} by ${height}, and src/styles.scss has no rule .icon-on-glow-${name} for its sides`);
-    const margin = `calc((${width}em / ${height} - 2.5em) / 2)`;
-    for (const side of ['margin-left', 'margin-right']) {
-      assert.ok(rule[1].includes(`${side}: ${margin};`), `.icon-on-glow-${name} in src/styles.scss does not say ${side}: ${margin} `
+    for (const line of [`margin-right: calc(${width}em / ${height});`, `left: calc(1.25em + ${width}em / ${2 * height});`]) {
+      assert.ok(rule[1].includes(line), `.icon-on-glow-${name} in src/styles.scss does not say ${line} `
         + `(${FOLDER}/${name}.webp is ${width} by ${height})`);
     }
   }
+  assert.match(sheet, /\.icon-image\.icon-on-glow\s*\{[^}]*\bmargin: -2\.5em 1em 1em -2\.5em;/,
+    'src/styles.scss does not give .icon-on-glow the margin box of a plain picture of 1em each way');
 });
 
 test('the card asks for the darker pictures in every power\'s text, and for a glow in a coloured one alone', () => {

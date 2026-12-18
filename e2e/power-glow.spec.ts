@@ -59,6 +59,8 @@ interface Picture {
   symbol: Box
   /** The box of the glow: of the layer under the symbol, or of the picture that holds both. */
   glow: Box | null
+  /** The room a layer takes in its line, across and down: its box with its margins. */
+  room: { wide: number, high: number } | null
   layer: { file: string, alt: string | null, hidden: string | null } | null
   one: boolean
   blend: string
@@ -83,6 +85,8 @@ interface Row {
   pictures: Picture[]
   /** The box of every letter of the row. Read only where a test asks for it. */
   letters: Box[]
+  /** What the power's text holds, beside its pictures, that is a box of its own in a line: each with its way of being one. */
+  boxes: string[]
 }
 
 /** The rows of the cards a locator finds. */
@@ -123,27 +127,42 @@ const rowsOf = (cards: Locator, letters = false): Promise<Row[]> => cards.evalua
     const one = img.classList.contains('icon-on-glow')
     let symbol = box(img)
     if (one) {
-      // Its margins take back what the glow is larger than the sign: the room it takes in its line is the sign's.
+      // The room it takes in its line is its box with its margins, laid where the page laid it before
+      // it was moved onto the sign: that room is the sign's, and a sign is drawn 0.1em under its room,
+      // as every symbol is.
       const style = getComputedStyle(img)
+      const [ml, mr, mt, mb, dx, dy] = [style.marginLeft, style.marginRight, style.marginTop, style.marginBottom, style.left, style.top]
+        .map(length => parseFloat(length) || 0)
+      const lower = 0.1 * parseFloat(style.fontSize)
       symbol = {
-        left: symbol.left - parseFloat(style.marginLeft), right: symbol.right + parseFloat(style.marginRight),
-        top: symbol.top - parseFloat(style.marginTop), bottom: symbol.bottom + parseFloat(style.marginBottom),
+        left: symbol.left - dx - ml, right: symbol.right - dx + mr,
+        top: symbol.top - dy - mt + lower, bottom: symbol.bottom - dy + mb + lower,
       }
     }
     const glow = layer ?? (one ? img : null)
     const style = glow && getComputedStyle(glow)
+    const layerBox = layer && layer.getBoundingClientRect()
     return {
       file: fileOf(img), symbol, glow: glow && box(glow), one,
+      room: layer && {
+        wide: layerBox.width + parseFloat(style.marginLeft) + parseFloat(style.marginRight),
+        high: layerBox.height + parseFloat(style.marginTop) + parseFloat(style.marginBottom),
+      },
       layer: layer && { file: fileOf(layer), alt: layer.getAttribute('alt'), hidden: layer.getAttribute('aria-hidden') },
       blend: style?.mixBlendMode ?? '', order: style?.zIndex ?? '',
       alt: img.getAttribute('alt'), label: img.getAttribute('aria-label'), arrived: here(img) && (!layer || here(layer)),
     }
   })
+  // A picture is a box in its line by its nature. Anything else in the text is to be none.
+  const boxes = [...(text ?? row).querySelectorAll('*')].filter(part => part.tagName !== 'IMG')
+    .map(part => ({ part, display: getComputedStyle(part).display }))
+    .filter(({ display }) => display !== 'inline' && display !== 'contents')
+    .map(({ part, display }) => `${part.tagName.toLowerCase()}.${part.className} (display: ${display})`)
   return {
     name: card.querySelector('.title')?.textContent.trim() ?? '',
     colour: ['brown', 'pink', 'teal', 'yellow', 'white'].find(colour => row.classList.contains(colour)) ?? '',
     fontSize, lines: middles.length, box: box(row), holds: row.scrollWidth, shows: row.clientWidth,
-    isolation: rowStyle.isolation, overflow: `${rowStyle.overflowX} ${rowStyle.overflowY}`, pictures, letters,
+    isolation: rowStyle.isolation, overflow: `${rowStyle.overflowX} ${rowStyle.overflowY}`, pictures, letters, boxes,
   }
 }), letters)
 
@@ -151,6 +170,8 @@ const rowsOf = (cards: Locator, letters = false): Promise<Row[]> => cards.evalua
 const SLACK = 0.5
 /** How many times the symbol's size the glow's frame is. */
 const FRAME = 2.5
+/** What a glow may take of room in its line: nothing, to a sixty-fourth of a pixel, which is what a browser lays boxes out in. */
+const ROOM = 1 / 64
 const px = (n: number) => `${Math.round(n * 100) / 100}px`
 
 /** What is wrong with a power's row, in sentences. Nothing for a row that is right. */
@@ -160,6 +181,8 @@ function faults(row: Row): string[] {
   if (row.holds > row.shows) found.push(`the row holds ${row.holds}px across and is ${row.shows}px wide`)
   if (coloured && row.isolation !== 'isolate') found.push(`the row makes no stacking order of its own (isolation: ${row.isolation})`)
   if (coloured && row.overflow !== 'clip clip') found.push(`the row does not cut what reaches out of it (overflow: ${row.overflow})`)
+  // Beside a box of its own a browser draws the words of a line a pixel higher or lower than without it.
+  for (const part of row.boxes) found.push(`${part} is a box of its own in the power's text`)
   for (const picture of row.pictures) {
     const { file, symbol, glow } = picture
     if (!picture.arrived) found.push(`the picture of the ${file} has not arrived`)
@@ -182,6 +205,8 @@ function faults(row: Row): string[] {
     if (Math.abs(aside[0]) > SLACK || Math.abs(aside[1]) > SLACK)
       found.push(`the middle of the glow of the ${file} is ${px(aside[0])} right of the symbol's and ${px(aside[1])} under it`)
     if (picture.order !== '-1') found.push(`the glow of the ${file} is not under the row's letters (z-index: ${picture.order})`)
+    if (picture.room && (Math.abs(picture.room.wide) > ROOM || Math.abs(picture.room.high) > ROOM))
+      found.push(`the glow of the ${file} takes ${px(picture.room.wide)} by ${px(picture.room.high)} of room in its line`)
     if (picture.layer) {
       if (picture.blend !== 'screen') found.push(`the glow of the ${file} does not lighten the band (mix-blend-mode: ${picture.blend})`)
       if (picture.layer.alt !== '' || picture.layer.hidden !== 'true') found.push(`the glow of the ${file} is not kept from a screen reader`)
@@ -218,7 +243,7 @@ async function withoutGlows(page: Page, cards: Locator): Promise<Row[]> {
       const [font, box] = [parseFloat(style.fontSize), one.getBoundingClientRect()]
       const wide = box.width + parseFloat(style.marginLeft) + parseFloat(style.marginRight)
       const high = box.height + parseFloat(style.marginTop) + parseFloat(style.marginBottom)
-      one.style.cssText = `width: ${wide / font}em; height: ${high / font}em; margin: 0; object-fit: cover`
+      one.style.cssText = `width: ${wide / font}em; height: ${high / font}em; margin: 0; left: 0; top: auto; bottom: -0.1em; object-fit: cover`
     })
     row.querySelector('img')?.dispatchEvent(new Event('load'))
   }))
@@ -337,6 +362,94 @@ async function withAndWithout(page: Page, card: Locator, gone: string): Promise<
   return { row, found: compare(asIs, without, clip, row, asIs.width / clip.width) }
 }
 
+interface Word extends Box { word: string }
+/** The words of a row's text, a box for each word on its line. */
+const wordsOf = (card: Locator): Promise<Word[]> => card.evaluate(element => {
+  const words: Word[] = []
+  const walker = document.createTreeWalker(element.querySelector('.power-row .power .text'), NodeFilter.SHOW_TEXT)
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    for (const found of node.nodeValue.matchAll(/\S+/g)) {
+      const range = document.createRange()
+      range.setStart(node, found.index)
+      range.setEnd(node, found.index + found[0].length)
+      for (const piece of range.getClientRects())
+        if (piece.width) words.push({ word: found[0], left: piece.left, right: piece.right, top: piece.top, bottom: piece.bottom })
+    }
+  }
+  return words
+})
+
+/** The ink of a word in a picture, row by row of its box: the pixels nearer to the box's darkest than to its lightest. */
+function inkRows(shot: PNG, clip: Clip, word: Box, scale: number): number[] {
+  const [x0, x1] = [Math.max(0, Math.round((word.left - clip.x) * scale)), Math.min(shot.width, Math.round((word.right - clip.x) * scale))]
+  const [y0, y1] = [Math.max(0, Math.round((word.top - clip.y) * scale)), Math.min(shot.height, Math.round((word.bottom - clip.y) * scale))]
+  const light = (x: number, y: number) => {
+    const i = (y * shot.width + x) * 4
+    return 0.299 * shot.data[i] + 0.587 * shot.data[i + 1] + 0.114 * shot.data[i + 2]
+  }
+  let [darkest, lightest] = [255, 0]
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) [darkest, lightest] = [Math.min(darkest, light(x, y)), Math.max(lightest, light(x, y))]
+  const rows: number[] = []
+  for (let y = y0; y < y1; y++) {
+    let ink = 0
+    for (let x = x0; x < x1; x++) if (light(x, y) < (darkest + lightest) / 2) ink++
+    rows.push(ink)
+  }
+  return rows
+}
+
+/**
+ * The words that a browser draws at another height with the glows than with plain symbols, each
+ * with how far. A browser rounds where it draws a run of text by the box the run lies in, so the
+ * same words in the same places can be drawn a pixel higher or lower when something beside them
+ * becomes a box of its own, or makes their line a sixty-fourth of a pixel higher. Layout does not
+ * show that; a picture does. The row is pictured as it is, then every part of its text is put
+ * into the page anew with its symbols as plain pictures, each in the box its symbol has on a glow,
+ * and the row is pictured again. A part that is put in anew is laid out from nothing: a browser
+ * keeps what it once decided of a part it has laid out, whatever is taken out of it afterwards.
+ * A word counts when its ink, row by row, fits the other picture better some pixels up or down
+ * than where it is, by a twentieth of the ink or more. This leaves the row without its glows.
+ */
+async function drawnElsewhere(page: Page, card: Locator): Promise<string[]> {
+  const [row] = await settledRows(page, card)
+  const clip = await around(page, row)
+  const words = await wordsOf(card)
+  const asIs = await picture(page, clip)
+  await card.evaluate(element => {
+    for (const part of [...element.querySelector('.power-row .power .text').children]) {
+      const anew = part.cloneNode(true) as HTMLElement
+      for (const slot of anew.querySelectorAll('.icon-slot')) {
+        const plain = slot.querySelector('picture')
+        if (slot.classList.contains('icon-slot-square')) plain.querySelector('img').style.cssText = 'width: 1em; height: 1em; object-fit: contain'
+        slot.replaceWith(plain)
+      }
+      for (const one of anew.querySelectorAll('img.icon-on-glow')) {
+        const sign = [...one.classList].find(name => name.startsWith('icon-on-glow-')).slice('icon-on-glow-'.length)
+        one.className = 'icon-image'
+        one.setAttribute('src', `assets/icons/png/${sign}.webp`)
+      }
+      part.replaceWith(anew)
+    }
+  })
+  await settledRows(page, card)
+  const plainWords = await wordsOf(card)
+  const plain = await picture(page, clip)
+  const scale = asIs.width / clip.width
+  const found: string[] = []
+  if (plainWords.length !== words.length) return [`the text has ${words.length} words on its lines with its glows and ${plainWords.length} with plain symbols`]
+  words.forEach((word, at) => {
+    const other = plainWords[at]
+    if (Math.abs(word.left - other.left) > 0.05 || Math.abs(word.top - other.top) > 0.05)
+      found.push(`"${word.word}" stands ${px(word.left - other.left)} right of and ${px(word.top - other.top)} under its place with plain symbols`)
+    const [here, there] = [inkRows(asIs, clip, word, scale), inkRows(plain, clip, word, scale)]
+    const fits = (shift: number) => here.reduce((sum, ink, y) => sum + Math.min(ink, there[y - shift] ?? 0), 0)
+    let moved = 0
+    for (let shift = -2 * scale; shift <= 2 * scale; shift++) if (fits(shift) > fits(0) * 1.05 && fits(shift) > fits(moved)) moved = shift
+    if (moved) found.push(`"${word.word}" is drawn ${px(moved / scale)} lower with the glows than with plain symbols`)
+  })
+  return found
+}
+
 /** A name as `birdTile` takes it: that helper reads its name as a pattern. */
 const asPattern = (name: string) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
@@ -373,6 +486,8 @@ for (const colour of COLOURS) {
         expect.soft(found.letters, `letters of ${where} that a glow's frame reaches`).toBeGreaterThan(0)
         if (place === 'in the list')
           expect.soft(found.lighter, `what the darkest pixel of a letter of ${where} is lighter by over a glow, of 255`).toBeLessThanOrEqual(LETTER_LIGHTER)
+        // The words are drawn where they are drawn with plain symbols, to the pixel.
+        expect.soft(await drawnElsewhere(page, card), `the words of ${where}, as a browser paints them`).toEqual([])
         // The words are as large and in as many lines as they are with every glow taken out.
         expect.soft(fittedAnother([row], await withoutGlows(page, card)), `the text of ${where}`).toEqual([])
       }
@@ -396,6 +511,7 @@ for (const sign of Object.keys(ONE)) {
         .toEqual(drawn.map(() => [sign, `${sign} icon`]))
       expect.soft(found.inside, `pixels of the row of ${where} that the picture paints`).toBeGreaterThan(0)
       expect.soft(found.outside, `pixels outside the row of ${where} that change with the picture`).toBe(0)
+      expect.soft(await drawnElsewhere(page, card), `the words of ${where}, as a browser paints them`).toEqual([])
       expect.soft(fittedAnother([row], await withoutGlows(page, card)), `the text of ${where}`).toEqual([])
     }
   })
@@ -474,7 +590,7 @@ test('a glow whose frame reaches past its row paints nothing outside the row', a
 })
 
 // The reading itself, on a card whose style the test changes in the page.
-test('the reading of a row names a glow at the symbol\'s own size, one aside, one that does not lighten, one over the letters and a row that cuts nothing', async ({ page }) => {
+test('the reading of a row names a glow at the symbol\'s own size, one aside, one that takes room in its line, a symbol in a box of its own, a glow that does not lighten, one over the letters and a row that cuts nothing', async ({ page }) => {
   const bird = firstWith('brown', onALayer)
   const card = await inTheList(page, bird)
   expect(faults((await settledRows(page, card))[0]), `the power's row of ${bird.name} as it is`).toEqual([])
@@ -487,10 +603,14 @@ test('the reading of a row names a glow at the symbol\'s own size, one aside, on
     await style.evaluate(sheet => sheet.remove())
     return faults(row).map(fault => row.pictures.reduce((said, drawn) => said.replaceAll(`the ${drawn.file}`, 'the symbol'), fault).replace(/-?[\d.]+px/g, 'N'))
   }
-  expect(await withRule('.icon-glow { width: 1em !important; height: 1em !important; left: calc(50% - 0.5em) !important; top: calc(50% - 0.4em) !important }'))
+  expect(await withRule('.icon-glow { width: 1em !important; height: 1em !important; margin: -1em 0 0 -1em !important; left: 1em !important; top: 0.1em !important }'))
     .toContain('the glow of the symbol is N by N around a symbol of N: 2.5 times that is N')
-  expect(await withRule('.icon-glow { left: calc(50% - 0.6em) !important }'))
+  expect(await withRule('.icon-glow { left: 2.5em !important }'))
     .toContain('the middle of the glow of the symbol is N right of the symbol\'s and N under it')
+  expect(await withRule('.icon-glow { margin: 0 !important }'))
+    .toContain('the glow of the symbol takes N by N of room in its line')
+  expect(await withRule('.icon-slot { display: inline-block !important }'))
+    .toContain('span.icon-slot (display: inline-block) is a box of its own in the power\'s text')
   expect(await withRule('.icon-glow { mix-blend-mode: normal !important }'))
     .toContain('the glow of the symbol does not lighten the band (mix-blend-mode: normal)')
   expect(await withRule('.icon-glow { z-index: 1 !important }'))

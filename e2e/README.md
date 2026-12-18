@@ -2298,6 +2298,15 @@ What the glow paints is read from two pictures of the row and the room around it
 The bird's own picture is painted right above the row, and a card of the list asks for it only when the card comes near the window, so the test waits for that picture before the first of the two.
 The glow is not hidden for the second picture: with a glow hidden the browser puts the row together another way and paints other things of the page anew, a few pixels another shade.
 A letter over a glow is held to its own darkness in the list alone: a card of a page draws its words in an ink that lets the band show through, so a letter over a glow is a little lighter there.
+**Where the words are painted is read from pictures as well, because layout does not show it.**
+A browser rounds where it draws a run of text by the box the run lies in,
+so the same words in the same boxes can be painted a pixel higher or lower when something beside them becomes a box of its own.
+The test takes a picture of the row as it is.
+Then it puts every part of the row's text into the page anew, with each symbol as a plain picture in the box the symbol has on its glow, and takes a second picture.
+A part that is put in anew is laid out from nothing: a browser keeps what it once decided of a part it has laid out, whatever is taken out of that part afterwards.
+A word counts as painted elsewhere when its ink, row by row of its box, fits the other picture better a pixel or more up or down than where it is.
+That look leaves the row without its glows, so it comes after everything that reads them.
+The reading of a row also names anything in the text that is a box of its own (an inline block, flex or grid) and a glow that takes room in its line.
 The tests of every card of a colour open the list of that colour by its address (`?power=brown`) and scroll it to its end.
 The brown one, and the test of the glow that reaches furthest past its row, which reads the same list, are the longest of the file.
 A build whose row does not cut what reaches out of it fails by what the row's style says:
@@ -2305,6 +2314,7 @@ a glow's frame reaches a few pixels past a row at the most,
 and what shows of a glow ends before its frame does.
 Its last test lets the service worker register, as [offline-pictures.spec.ts](offline-pictures.spec.ts) does, in a `describe` of its own.
 A build whose glow has the symbol's own size, does not lighten or lies over the letters fails it on both screens, and so does one that draws a white power's seed light.
+So does a build whose symbol stands in a box of its own on its glow.
 
 [swift-marker.spec.ts](swift-marker.spec.ts) holds the Swift Start marker of a bird's card to its card's lower left corner.
 The marker is the small picture that a card whose data has `Swift Start` draws there.
