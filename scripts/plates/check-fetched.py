@@ -357,6 +357,9 @@ EMBEDDED_FIELD = 'embedded data'
 # which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
 FILE_DATA_SOFTWARE = 'file-data-software'
 HISTORY_FIELD = 'file history'
+# The note that says what the record of a book says its statement of rights rests on, as the import has it
+# (RECORD_RIGHTS_FIELDS there).
+RECORD_RIGHTS_FIELDS = 'record-rights-fields'
 # The row of that table that holds the keywords of the file's data, as the import has it (KEYWORD_ROWS there). Its
 # cell is a list, and a note quotes one keyword of it.
 KEYWORDS_ROW = 'Keywords'
@@ -477,6 +480,14 @@ def quotes(records, decisions):
                 # Words of the file itself, which a note on a file's data quotes with the address of the record's scan
                 # (answered on 16 December 2026), are no words of a page: they are looked for in the fetched file below.
                 if note.get('kind') == FILE_DATA_SOFTWARE and 'in' in entry and entry['in'] == record['fetched']['rendition']['address']:
+                    continue
+                # A field that a note on what the record of a book says its statement of rights rests on quotes (answered on
+                # 17 December 2026) is an entry of the record's place for such fields, "pageSays.alsoOnRights", by its name
+                # and its words. The place is held to the fetched record below, where the words can be a field's value
+                # less its first words: such a quote is held there. A quote that is no entry of the place is held here.
+                if note.get('kind') == RECORD_RIGHTS_FIELDS and 'in' not in entry and any(
+                        isinstance(also, dict) and (also.get('field'), also.get('words')) == (entry.get('field'), entry.get('words'))
+                        for also in (record.get('pageSays') or {}).get('alsoOnRights') or []):
                     continue
                 of_record = page.startswith(ARCHIVE_RECORD) and 'in' not in entry
                 yield f'{key} notes ({note.get("kind")})', entry.get('in', page), entry.get('words', ''), entry.get('field', '') if of_record else None

@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -272,7 +272,7 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder', 'licence-version-described': 'stated', 'maker-lines-in-doubt': 'did', 'maker-by-page-lines-unread': 'did', 'one-figure-of-several': 'figure',
     'author-not-credited': 'author', 'which-figure': 'figure',
     'maker-or-direction': 'maker', 'other-kind-left-out': 'title',
-    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name' }
+    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name', 'record-rights-fields': 'date' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -384,6 +384,11 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'one-figure-of-several' ? { figures: String(note.readings[0].length) } : {}),
     // how the two readings of a signature stand: the form of the note, by which the site chooses its sentence
     ...(note.kind === 'signature-in-doubt' ? { as: note.as } : {}),
+    // the stated date of the notice that was seen and the region, as the two quoted fields of the record of the book give them
+    ...(note.kind === 'record-rights-fields' ? {
+        date: note.quotes.map(quote => /stated date is (\d{4})/.exec(quote.words)).find(Boolean)[1],
+        region: note.quotes.find(quote => /(?:^|-)region$/.test(quote.field)).words,
+    } : {}),
     // and, in that kind's second form, what the plate's legend calls the picture's figure
     ...(note.kind === 'one-figure-of-several' && note.legend !== undefined ? { legend: note.legend } : {}),
     // that the letters both readers are sure of in the print's line fit none of the credit's names (the kind's second form)
@@ -4952,6 +4957,7 @@ const NOTE_SENTENCES = {
     'copyright-line-in-print': ['NOTE_COPYRIGHT_LINE_IN_PRINT', 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, and the volume\'s own title page prints another; both give a place in the United States.'],
     'firm-lettered-alone': ['NOTE_FIRM_LETTERED_ALONE', 'The print letters one line of a maker: a firm, {firm}, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.'],
     'sex-by-book-entry': ['NOTE_SEX_BY_BOOK_ENTRY', 'The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, {name}, as a female. The entry is taken for this plate\'s by the lettered name and not by the plate\'s number, and the book is quoted as a machine read its scan.'],
+    'record-rights-fields': ['NOTE_RECORD_RIGHTS_FIELDS', 'The record of this plate\'s book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4997,7 +5003,7 @@ const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\'
     'maker-years-by-name': ['did', 'note.did'],
     'name-tie-catalogue': ['first', 'note.first'], 'year-in-a-span': ['to', 'note.to'],
     'licence-version-described': ['described', 'note.described'], 'one-figure-of-several': ['figures', 'note.figures'],
-    'author-not-credited': ['called', 'note.called'], 'other-kind-left-out': ['other', 'note.other'], 'file-data-terms-of-use': ['under', 'note.under'], 'name-tie-figure-number': ['number', 'note.number'], 'printed-name-cut-off': ['says', 'note.says'], 'name-tie-catalogue-plate': ['first', 'note.first'] }
+    'author-not-credited': ['called', 'note.called'], 'other-kind-left-out': ['other', 'note.other'], 'file-data-terms-of-use': ['under', 'note.under'], 'name-tie-figure-number': ['number', 'note.number'], 'printed-name-cut-off': ['says', 'note.says'], 'name-tie-catalogue-plate': ['first', 'note.first'], 'record-rights-fields': ['region', 'note.region'] }
 // The kinds whose first wording has a third place: a name that a printed catalogue's list ties, for the other
 // species that the page of the scan names for the print; and a year that the page gives only as a span, for the one
 // whose year of death the credit shows.
@@ -5308,7 +5314,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5333,7 +5339,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a signature on the picture that two readings do not give whole or alike, whose first form is for a credit that names nobody on a ground that rests on no maker: it has a test of its own'
             + ', and what the print itself says of rights and of its publisher beside the record of its book, for a leaf of a book on the ground of a publication in the United States whose book record states no rights: it has a test of its own'
             + ', and a firm that the print letters as its one maker, for a leaf of a book whose credit names no artist on a ground that rests on no maker: it has a test of its own'
-            + ', and the sex of the bird by the entry of the book\'s own explanation of the plates, for a leaf of a book whose record says what the plate shows: it has a test of its own')
+            + ', and the sex of the bird by the entry of the book\'s own explanation of the plates, for a leaf of a book whose record says what the plate shows: it has a test of its own'
+            + ', and what the record of a book says its statement of rights rests on, for a leaf of a book whose record quotes the further fields of its book\'s record: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -12911,6 +12918,111 @@ test('a note says that two readings give pieces of a signature alike and doubt o
     assert.match(onAFile.stderr, say('the form "pieces" is for a leaf of a book at the Internet Archive, whose own book and its record name the one the credit names'))
 })
 
+// What the record of a book says its statement of rights rests on (answered on 17 December 2026). The record of the
+// book states in one field that the book is not in copyright, which the plate's record quotes. Further fields say what
+// that rests on: a notice of copyright that was seen, with its stated date, the region, and who entered that and when.
+// The record quotes them in its place for what the record of a book says of rights beside its statement, where a
+// field that holds an account or an address is named and not quoted. The note quotes two fields of that place, each
+// by its name: what was seen, with its stated date, and the region. Shown on the made-up leaf of a book.
+test('a note says what the record of a book says its statement of rights rests on, in fields that the record quotes beside that statement', needsPython, async () => {
+    const KIND = 'record-rights-fields'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const SEEN = 'for item madeuphistoryofshorebirds on December 11, 2006: visible notice of copyright; stated date is 1862.'
+    const PLACE = [{ field: 'copyright-evidence-operator' }, { field: 'copyright-region', words: 'US' },
+        { field: 'copyright-evidence', words: SEEN, firstWordsLeftOut: true }, { field: 'copyright-evidence-date', words: '20061211161302' }]
+    const restsOn = { kind: KIND, quotes: [{ field: 'copyright-evidence', words: SEEN }, { field: 'copyright-region', words: 'US' }] }
+    assert.equal(MADE_UP_RECORD.pageSays.licence, 'NOT_IN_COPYRIGHT', 'the made-up leaf\'s book record does not state that the book is not in copyright')
+    const placed = plate => { plate.pageSays.alsoOnRights = structuredClone(PLACE) }
+    const withIt = (change = () => {}) => plate => { placed(plate); plate.notes = [structuredClone(restsOn)]; change(plate.notes[0], plate) }
+    const sign = String.fromCharCode(64)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes; the credit is given the stated date and the region, and nothing of who entered the fields.
+        const [taken, bare] = await Promise.all([tried(withIt()), tried(placed)])
+        assert.equal(bare.code, 0, bare.stderr)
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, date: '1862', region: 'US' }])
+        assert.deepEqual(noteCredit(restsOn, MADE_UP_RECORD), taken.written.credits[MADE_UP_ID].notes[0])
+        // The ground and everything else of the credit are what they are without the note.
+        assert.deepEqual({ ...taken.written.credits[MADE_UP_ID], notes: undefined }, { ...bare.written.credits[MADE_UP_ID], notes: undefined })
+        // And the rule can fail.
+        await refused([
+            // A quote is a field that the record quotes in its place, in the place's words.
+            ['a field that the record does not quote under that place', withIt((note, plate) => { plate.pageSays.alsoOnRights = PLACE.filter(entry => entry.field !== 'copyright-region') }),
+                say('the record does not quote the field \'copyright-region\' in these words beside its statement of rights \\("pageSays\\.alsoOnRights"\\): the note quotes a field as the record quotes it there')],
+            ['a field in other words than the record quotes', withIt(note => { note.quotes[0].words = 'visible notice of copyright; stated date is 1862.' }),
+                say('the record does not quote the field \'copyright-evidence\' in these words beside its statement of rights')],
+            ['a field that the record names and does not quote', withIt(note => { note.quotes.push({ field: 'copyright-evidence-operator', words: 'somebody' }) }),
+                say('the record names the field \'copyright-evidence-operator\' without its words \\("pageSays\\.alsoOnRights"\\), because it holds an address or an account: a note quotes no such field')],
+            ['a field that holds the sign of an address', withIt(note => { note.quotes[0].words = `entered by somebody${sign}example.org ${SEEN}` }),
+                say('a quote holds the sign of an address: a field that holds an address or the account of a person is named in the record\'s place and quoted nowhere')],
+            ['the day on which the fields were entered', withIt(note => { note.quotes.push({ field: 'copyright-evidence-date', words: '20061211161302' }) }),
+                say('two quotes: the field that says that a notice of copyright was seen, with its stated date, and the field that gives the region; the day on which the fields were entered and who entered them are in no note')],
+            ['no field for the region', withIt(note => { note.quotes.pop() }), say('two quotes: the field that says that a notice of copyright was seen, with its stated date, and the field that gives the region')],
+            ['no field that says what was seen', withIt(note => { note.quotes.shift() }), say('two quotes: the field that says that a notice of copyright was seen')],
+            ['words of the text of the book', withIt(note => { note.quotes[0] = { in: MADE_UP_BOOK_TEXT, words: 'Copyright, 1862, by the Example Society.' } }),
+                say('each quote is a field of the record of the plate\'s own book, by its name \\("field"\\), and of no other page')],
+            ['nothing quoted', withIt(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The record: its book record states that the book is not in copyright, and has such fields.
+            ['a record whose book record has no such field', plate => { plate.notes = [structuredClone(restsOn)] },
+                say('the record quotes no further field of the record of its book on rights \\("pageSays\\.alsoOnRights"\\): the note quotes fields that the record quotes in that place, and a record whose book record has no such field has no such note')],
+            ['a book record that does not state that the book is not in copyright', withIt((note, plate) => { plate.pageSays.licence = 'The contributing library believes that this item is free of known restrictions.' }),
+                /"notes" \(record-rights-fields\): the record of the book does not state that the book is not in copyright \("pageSays\.licence"\): the note says what that statement rests on/],
+            // A note is its fields: no sentence on who entered them.
+            ['a sentence that names the one who entered the fields', withIt(note => { note.says = 'The fields were entered by a scanning operator.' }),
+                say('the kind and "quotes", and nothing else: no sentence on who entered the fields, or on whether the statement is right, is typed into a note')],
+            ['the stated date typed into it', withIt(note => { note.date = '1862' }), say('the kind and "quotes", and nothing else')],
+            ['the note twice', withIt((note, plate) => { plate.notes.push(structuredClone(restsOn)) }), /"notes": one note of a kind/],
+        ])
+    })
+    // A file of Wikimedia Commons has no such note.
+    const file = Object.keys(plates).find(key => everything[key].source.name === COMMONS && !(everything[key].notes ?? []).length)
+    const onAFile = await runImport(changed(file, plate => { plate.notes = [structuredClone(restsOn)] }))
+    assert.notEqual(onAFile.code, 0, 'the note was taken on a file of Wikimedia Commons')
+    assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive, whose record says in further fields what its statement of rights rests on'))
+
+    // The check of the fetched files holds a field that the note quotes through the record's place: the place's entry is
+    // held to the fetched record, whole or less its first words. Tried on a folder with the record of a made-up book
+    // whose field on what was seen begins with the account name of the one who entered it.
+    const folder = mkdtempSync(join(tmpdir(), 'plates-record-rights-fields-'))
+    try {
+        mkdirSync(join(folder, 'files'))
+        const fields = {
+            title: 'A made-up history of shore birds', creator: 'Example, Ann, 1815-1890', date: '1862', contributor: 'Example Town Library',
+            'possible-copyright-status': 'NOT_IN_COPYRIGHT', 'copyright-evidence-operator': 'anaccount', 'copyright-region': 'US',
+            'copyright-evidence': `Evidence reported by anaccount ${SEEN}`, 'copyright-evidence-date': '20061211161302',
+        }
+        const leaf = flatPicture(960, 1200)
+        const check = (note, place = PLACE) => {
+            const bookFile = Buffer.from(JSON.stringify({ metadata: fields }))
+            const plate = structuredClone(MADE_UP_RECORD)
+            if (place) plate.pageSays.alsoOnRights = structuredClone(place)
+            plate.notes = [structuredClone(note)]
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile]]
+            files.forEach(([, , , data], at) => writeFileSync(join(folder, `files/${at}`), data))
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                ...files.map(([card, what, address, data]) => [card, what, address, '2026-12-12T00:00:00Z', data.length, sha256(data)].join('\t')), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const refusedBy = (run, message, what) => { assert.notEqual(run.status, 0, `${what} went unnoticed`); assert.match(run.stderr, message, what) }
+        // The note's two fields are entries of the place, one of them less its first words: it passes.
+        const held = check(restsOn)
+        assert.equal(held.status, 0, held.stderr)
+        // A quote that is no entry of the place is held as every quote of a field is, to a value of the field, whole.
+        const short = 'visible notice of copyright; stated date is 1862.'
+        refusedBy(check({ ...restsOn, quotes: [{ field: 'copyright-evidence', words: short }, restsOn.quotes[1]] }),
+            new RegExp(`^${MADE_UP_ID} notes \\(${KIND}\\): the record has no 'copyright-evidence' that is '${short.replace('.', '\\.')}'`, 'm'), 'a field of the note that is no entry of the place')
+        // And where the place's entry is not the fetched record's, the place is refused, with the note that quotes it.
+        refusedBy(check(restsOn, PLACE.map(entry => entry.field === 'copyright-region' ? { ...entry, words: 'UK' } : entry)),
+            new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no 'copyright-region' that is 'UK' `, 'm'), 'a place whose entry is not the fetched record\'s')
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
 // What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
 // the file shows a table of the file's embedded data; rows of it name a library as the file's provider, its source and
 // its author, and two rows hold addresses on that library's site, under words that speak of a copyright statement and
@@ -13866,7 +13978,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

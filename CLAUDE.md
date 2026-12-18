@@ -4012,6 +4012,30 @@ and on a file of Wikimedia Commons.
 It runs `check-fetched.py` on a folder it makes with such a note:
 which passes where the made-up text of the book's scan holds one entry with the lettered name,
 and is refused with a second entry that has the name and with a text that does not hold the entry.
+It runs the import on the kind for what the record of a book says its statement of rights rests on,
+on the made-up leaf of a book,
+whose record is made to quote four further fields of its book's record beside its statement,
+one of them named and not quoted:
+which passes with the stated date and the region in its credit,
+and with the credit it has without the note otherwise,
+and is refused with a field that the record does not quote under that place,
+with a field in other words than the record quotes,
+with a field that the record names and does not quote,
+with a field that holds the sign of an address,
+with the day on which the fields were entered,
+without the field for the region or without the field that says what was seen,
+with words of the text of the book,
+with nothing quoted,
+on a record whose book record has no such field,
+on a record whose book record does not state that the book is not in copyright,
+with a sentence that names the one who entered the fields or the stated date typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where the note's fields are entries of the place,
+one of them less its first words,
+and is refused with a field of the note that is no entry of the place and no whole value of the fetched record's field,
+and with a place whose entry is not the fetched record's.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22396,6 +22420,47 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SEX_BY_BOOK_ENTRY` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Clark's Grebe's plate (card 74) carries the note since 18 December 2026, which came into the pack with it.
+  **One more kind of 17 December 2026 is for what the record of a book says its statement of rights rests on.**
+  `record-rights-fields`:
+  the record of the book of a leaf states in one field that the book is not in copyright,
+  which the plate's record quotes,
+  and says in further fields what that rests on:
+  a notice of copyright that was seen,
+  with its stated date,
+  the region,
+  and who entered that and on which day;
+  the plate's record quotes those fields in its place for what the record of a book says of rights beside its statement (`pageSays.alsoOnRights`),
+  where a field that holds an account or an address is named and not quoted;
+  the note quotes two fields of that place,
+  each by its name and in the words the record quotes there:
+  the field that says that a notice of copyright was seen,
+  with its stated date,
+  and the field that gives the region;
+  the credit is given the stated date and the region,
+  and its sentence says that the record of the book states that the book is not in copyright,
+  that it says in further fields that this rests on a notice of copyright that was seen,
+  with its stated date,
+  and for which region it is said,
+  and that the plate itself is shown on the ground its credit names.
+  It says no more: not who entered the fields, not that the statement is right, and not that it is not.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a record whose book record does not state that the book is not in copyright,
+  on a record that quotes no such field in that place,
+  with a field that the record does not quote there or quotes in other words,
+  with a field that the place names without its words,
+  with a quote that holds the sign of an address,
+  with a third quote,
+  the day on which the fields were entered among them,
+  and with a sentence typed into it.
+  `check-fetched.py` holds a field that the note quotes through the place:
+  a quote that is an entry of the place is held as the place holds it,
+  whole or less its first words,
+  and any other quote as every quote of a field is,
+  to a value of the field,
+  whole.
+  The note gives the plate no ground: the record's ground is held by its own rules, as without the note.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RECORD_RIGHTS_FIELDS` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

@@ -245,6 +245,7 @@ export type PlateNote =
   | { kind: 'copyright-line-in-print' }
   | { kind: 'firm-lettered-alone', firm: string }
   | { kind: 'sex-by-book-entry', name: string }
+  | { kind: 'record-rights-fields', date: string, region: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1216,6 +1217,17 @@ export const NOTE_NAME_TIE_BOOK_INDEX = phrase('The plate letters this bird {nam
 export const NOTE_SIGNATURE_IN_DOUBT_PIECES = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, give pieces of it alike, letter for letter, and each doubts other letters, so it is not given whole. That the picture is by the one the credit names rests on the text of the plate\'s own book, as a machine read its scan, and on the record of that book.')
 
 /**
+ * What the record of a book says its statement of rights rests on (answered on 17 December 2026):
+ * the record of the plate's book states that the book is not in copyright, and says in further
+ * fields that this rests on a notice of copyright that was seen, with its stated date, and for
+ * which region it is said. `{date}` is the stated date and `{region}` the region, each as the
+ * record's field has it. The sentence says that the plate itself is shown on the ground its credit
+ * names. It does not say who entered the fields, that the statement is right, or that it is not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RECORD_RIGHTS_FIELDS = phrase('The record of this plate\'s book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1408,6 +1420,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'copyright-line-in-print': return { text: NOTE_COPYRIGHT_LINE_IN_PRINT }
     case 'firm-lettered-alone': return { text: NOTE_FIRM_LETTERED_ALONE, place: '{firm}', fill: note.firm }
     case 'sex-by-book-entry': return { text: NOTE_SEX_BY_BOOK_ENTRY, place: '{name}', fill: note.name }
+    // eslint-disable-next-line max-len
+    case 'record-rights-fields': return { text: NOTE_RECORD_RIGHTS_FIELDS, place: '{date}', fill: note.date, second: { place: '{region}', fill: note.region } }
     default: return null
   }
 }

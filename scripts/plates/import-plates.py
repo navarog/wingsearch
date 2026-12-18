@@ -2570,7 +2570,15 @@ FIRM_LETTERED_ALONE = 'firm-lettered-alone'
 # (SEX_NOT_TOLD, by the book) says that nothing tells which bird is which, and the kind for a female that was told
 # by her plumage (SEX_FROM_PLUMAGE) stands in the place of words that say it: neither takes such an entry.
 SEX_BY_BOOK_ENTRY = 'sex-by-book-entry'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY)
+# What the record of a book says its statement of rights rests on (answered on 17 December 2026). The record of the
+# book states in one field that the book is not in copyright, which the plate's record quotes ("pageSays.licence").
+# Further fields of that record say what the statement rests on: a notice of copyright that was seen, with its
+# stated date, and the region it is said for. The plate's record quotes those fields in its place for what the
+# record of a book says of rights beside its statement ("pageSays.alsoOnRights"), and the note quotes two of them
+# from there, each by its name. A field that holds an account or an address is named in that place and not quoted,
+# and a note quotes no such field: the credit does not say who entered the fields.
+RECORD_RIGHTS_FIELDS = 'record-rights-fields'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -8976,6 +8984,84 @@ def sex_by_book_entry_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else: no sentence on the specimen, and '
                      f'no number of the plate, is typed into a note')
     return found
+# The words by which a field of a book's record says that a notice of copyright was seen, with its stated date.
+A_NOTICE_SEEN = re.compile(r'\bnotice of copyright\b.*?\bstated date is (\d{4})\b', re.I | re.S)
+# The words by which the record of a book states that the book is not in copyright.
+STATES_NOT_IN_COPYRIGHT = re.compile(r'\bnot[ _]in[ _]copyright\b', re.I)
+# The name of a field of a book's record that gives the region for which its statement of rights is said.
+A_REGION_FIELD = re.compile(r'(?:^|-)region$')
+
+
+def rights_fields_given(note):
+    """The stated date of the notice of copyright that was seen, and the region, as the quotes of a note on what the
+    record of a book says its statement of rights rests on give them (RECORD_RIGHTS_FIELDS); None for either that no
+    quote gives."""
+    quotes = [quote for quote in note.get('quotes') or [] if isinstance(quote, dict)]
+    seen = [A_NOTICE_SEEN.search(text(quote.get('words'))) for quote in quotes]
+    region = [text(quote.get('words')) for quote in quotes if A_REGION_FIELD.search(text(quote.get('field')))]
+    return next((found.group(1) for found in seen if found), None), next((words for words in region if words), None)
+
+
+def record_rights_fields_problems(record, note, kinds):
+    """A note on what the record of a book says its statement of rights rests on (RECORD_RIGHTS_FIELDS, answered on 17
+    December 2026).
+
+    The note is for a leaf of a book at the Internet Archive whose book record states that the book is not in
+    copyright ("pageSays.licence") and says in further fields what that rests on. The plate's record quotes those
+    fields in its place for what the record of a book says of rights beside its statement ("pageSays.alsoOnRights");
+    a field that holds an account or an address is named there and not quoted. "quotes" are two, each a field of
+    that place by its name ("field") and in the words the record quotes there: the field that says that a notice of
+    copyright was seen, with its stated date, and the field that gives the region. A note quotes no field that the
+    place names without words, no words that hold the sign of an address, and nothing else: not the day on which the
+    fields were entered, and not who entered them.
+
+    The credit is given the stated date and the region. Its sentence says that the record of the book states that
+    the book is not in copyright, that it says in further fields that this rests on a notice of copyright that was
+    seen, with its stated date, and for which region it is said, and that the plate itself is shown on the ground
+    its credit names. It says no more: not who entered the fields, not that the statement is right, and not that it
+    is not. That each field is the fetched record's is held by the check of the fetched files, through the place."""
+    kind, found = note['kind'], []
+    says = record.get('pageSays') or {}
+    place = [entry for entry in says.get('alsoOnRights') or [] if isinstance(entry, dict)]
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose record says in further fields what '
+                     f'its statement of rights rests on')
+    if not STATES_NOT_IN_COPYRIGHT.search(text(says.get('licence'))):
+        found.append(f'"notes" ({kind}): the record of the book does not state that the book is not in copyright '
+                     f'("pageSays.licence"): the note says what that statement rests on')
+    if not place:
+        found.append(f'"notes" ({kind}): the record quotes no further field of the record of its book on rights '
+                     f'("pageSays.alsoOnRights"): the note quotes fields that the record quotes in that place, and a record '
+                     f'whose book record has no such field has no such note')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and place:
+        quotes = note_quotes(note)
+        named_alone = {text(entry.get('field')) for entry in place if 'words' not in entry}
+        quoted = [(text(entry.get('field')), text(entry.get('words'))) for entry in place if text(entry.get('words'))]
+        date, region = rights_fields_given(note)
+        if not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): each quote is a field of the record of the plate\'s own book, by its name ("field"), '
+                         f'and of no other page')
+        elif any(chr(64) in quote['words'] for quote in quotes):
+            found.append(f'"notes" ({kind}): a quote holds the sign of an address: a field that holds an address or the account of '
+                         f'a person is named in the record\'s place and quoted nowhere')
+        elif any(quote['field'] in named_alone for quote in quotes):
+            field = next(quote['field'] for quote in quotes if quote['field'] in named_alone)
+            found.append(f'"notes" ({kind}): the record names the field {field!r} without its words ("pageSays.alsoOnRights"), '
+                         f'because it holds an address or an account: a note quotes no such field')
+        elif not all((quote['field'], text(quote['words'])) in quoted for quote in quotes):
+            stray = next(quote for quote in quotes if (quote['field'], text(quote['words'])) not in quoted)
+            found.append(f'"notes" ({kind}): the record does not quote the field {stray["field"]!r} in these words beside its '
+                         f'statement of rights ("pageSays.alsoOnRights"): the note quotes a field as the record quotes it there')
+        elif len(quotes) != 2 or date is None or region is None:
+            found.append(f'"notes" ({kind}): two quotes: the field that says that a notice of copyright was seen, with its stated '
+                         f'date, and the field that gives the region; the day on which the fields were entered and who entered '
+                         f'them are in no note')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no sentence on who entered the fields, or on '
+                     f'whether the statement is right, is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -9369,6 +9455,9 @@ def notes_problems(record):
         elif kind == SEX_BY_BOOK_ENTRY:
             # The lettered name, as two readers read it, and the entry and the footnote of the explanation of the plates, quoted from one text of the volume's scan.
             found += sex_by_book_entry_problems(record, note, kinds)
+        elif kind == RECORD_RIGHTS_FIELDS:
+            # The field that says that a notice of copyright was seen, with its stated date, and the field that gives the region, each as the record quotes it beside its statement of rights.
+            found += record_rights_fields_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -9577,6 +9666,8 @@ def notes_credit(record):
               **({'line': note['readings'][0].strip(), 'did': note['did']} if note['kind'] == MAKER_LETTERED_NOT_NAMED else {}),
               # the list's spelling of the lettered name, where the list has it with a last "i" against "ii"
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
+              # the stated date of the notice of copyright that was seen and the region, as the fields of the record of the book give them
+              **({'date': rights_fields_given(note)[0], 'region': rights_fields_given(note)[1]} if note['kind'] == RECORD_RIGHTS_FIELDS else {}),
               # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
               **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
               # the words by which the file's own data name the program, where the note quotes the file itself (its page shows no table of them)

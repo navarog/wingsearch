@@ -74,6 +74,7 @@ import {
   NOTE_SEX_BY_BOOK_ENTRY,
   NOTE_NAME_TIE_BOOK_INDEX,
   NOTE_SIGNATURE_IN_DOUBT_PIECES,
+  NOTE_RECORD_RIGHTS_FIELDS,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2737,6 +2738,28 @@ describe('historical plates', () => {
         })
       })
 
+      // What the record of a book says its statement of rights rests on (answered on 17 December 2026).
+      describe('what the record of a book says its statement of rights rests on', () => {
+        const restsOn: PlateNote = { kind: 'record-rights-fields', date: '1919', region: 'US' }
+        const told = 'The record of this plate\'s book states that the book is not in copyright. It says in further fields that this '
+          + 'rests on a notice of copyright that was seen, with the stated date 1919, and that it is said for the region US. The '
+          + 'plate itself is shown on the ground its credit names.'
+
+        it('says what the record states, what that rests on, and that the plate is shown on the ground its credit names', () => {
+          expect(groundFacts(noted(restsOn), english)).toEqual([told])
+          expect(NOTE_RECORD_RIGHTS_FIELDS.match(/\{\w+\}/g)).toEqual(['{date}', '{region}'])
+          // It does not say who entered the fields, and not whether the statement is right.
+          expect(NOTE_RECORD_RIGHTS_FIELDS).not.toMatch(/entered|operator|is right|is wrong|is in the public domain/)
+        })
+
+        it('puts the date and the region where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Der Datensatz des Buches nennt einen Vermerk mit dem Jahr {date} für die Region {region}.'
+          expect(groundFacts(noted(restsOn), words => words === NOTE_RECORD_RIGHTS_FIELDS ? german : words))
+            .toEqual(['Der Datensatz des Buches nennt einen Vermerk mit dem Jahr 1919 für die Region US.'])
+          const lost = 'Der Datensatz des Buches nennt einen Vermerk mit dem Jahr {date}.'
+          expect(groundFacts(noted(restsOn), words => words === NOTE_RECORD_RIGHTS_FIELDS ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -3003,7 +3026,7 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry']
+          'sex-by-book-entry', 'record-rights-fields']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

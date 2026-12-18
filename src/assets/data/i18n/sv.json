@@ -17341,6 +17341,9 @@
     },
     "The picture bears a signature {where}. Two readings of the scan, made apart, give pieces of it alike, letter for letter, and each doubts other letters, so it is not given whole. That the picture is by the one the credit names rests on the text of the plate's own book, as a machine read its scan, and on the record of that book.": {
       "Translated": null
+    },
+    "The record of this plate's book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -3350,6 +3350,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `copyright-line-in-print` | a leaf of a book on the ground of a publication in the United States before 1929 whose book record states no rights (`pageSays.rights`: none), where the print of the journal's number that the plate is in carries a copyright line of the volume's year, which is no field of the record, and the volume's own title page prints another publisher than the record's field names | four quotes, each with what it gives (`gives`): the copyright line (`line`) and the title page's line for its publisher (`title page`), both from one text of the scan of the plate's own book, a row of the fetch table, and the record's fields for the year (`year`) and for the publisher (`publisher`), each as the record quotes it; the line has the word for a copyright and one year, the record's; the title page's line names a place in the United States and does not hold the firm of the record's field | "The record of this plate's book states no rights. The print of the journal's number that the plate is in carries a copyright line of the volume's year, as a machine read its scan. The record of the book names one publisher, and the volume's own title page prints another; both give a place in the United States." |
 | `firm-lettered-alone` | a leaf of a book whose print letters one line of a maker, a firm, with what the firm did, and nobody who drew the bird; the credit says "artist not named" and the ground rests on no maker | the firm's name as the record of the book gives it (`firm`); the firm's line as each of two readers read it, each doubted letter in square brackets (alike beyond those, with the firm's name, a word for putting on stone and a word for colouring, and no word for drawing); words of the record of the book, each with its field, one of which names the firm with what it did, and beside them words of a text of the plate's own book where the note has them | "The print letters one line of a maker: a firm, …, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known." |
 | `sex-by-book-entry` | a leaf of a book whose print letters no word of a sex, where the record says which sex the plate shows because the explanation of the plates in the plate's own volume gives the specimen figured under the lettered name with its sex | the name the plate letters (`name`); the plate's lettering of it as each of two readers read it, with no word for a sex; two quotes of ONE text of the scan of the plate's own book: the one entry of the explanation of the plates that begins with the lettered name (`"entry": true`), which gives the sex the record says and no other and which the record quotes for what its plate shows, and the footnote that says that the entries are of the specimens figured (`"footnote": true`); the check of the fetched files holds the text to one entry with that name | "The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, …, as a female. The entry is taken for this plate's by the lettered name and not by the plate's number, and the book is quoted as a machine read its scan." |
+| `record-rights-fields` | a leaf of a book whose book record states that the book is not in copyright and says in further fields what that rests on, which the plate's record quotes beside the statement (`pageSays.alsoOnRights`) | two quotes, each a field of that place by its name and in the words the record quotes there: the field that says that a notice of copyright was seen, with its stated date, and the field that gives the region; no field that the place names without words (one that holds an account or an address), and nothing else | "The record of this plate's book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date …, and that it is said for the region …. The plate itself is shown on the ground its credit names." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5300,6 +5301,44 @@ as a female. The entry is taken for this plate's by the lettered name and not by
 number, and the book is quoted as a machine read its scan." It stands beside the credit's
 sentence that the plate shows the female, and does not say that the specimen was alive, or
 who shot it.
+### What the record of a book says its statement of rights rests on
+
+**`record-rights-fields`** (answered on 17 December 2026) is for a leaf of a book whose book
+record states in one field that the book is not in copyright, which the plate's record quotes
+(`pageSays.licence`), and says in further fields what that rests on: a notice of copyright that
+was seen, with its stated date; the region; and who entered that, and on which day. The plate's
+record quotes those fields in its place for what the record of a book says of rights beside
+its statement (`pageSays.alsoOnRights`, above), where a field that holds an account or an
+address is named and not quoted. The note quotes two fields of that place:
+
+```json
+"pageSays": { "licence": "NOT_IN_COPYRIGHT", "licenceField": "possible-copyright-status",
+              "alsoOnRights": [{ "field": "copyright-evidence-operator" },
+                               { "field": "copyright-region", "words": "US" },
+                               { "field": "copyright-evidence", "firstWordsLeftOut": true,
+                                 "words": "for item amadeupbook on December 11, 2006: visible notice of copyright; stated date is 1862." },
+                               { "field": "copyright-evidence-date", "words": "20061211161302" }] },
+"notes": [{ "kind": "record-rights-fields",
+            "quotes": [{ "field": "copyright-evidence", "words": "for item amadeupbook on December 11, 2006: visible notice of copyright; stated date is 1862." },
+                       { "field": "copyright-region", "words": "US" }] }]
+```
+
+Each quote is a field of the place by its name and in the words the record quotes there. One
+says that a notice of copyright was seen, with its stated date; the other gives the region.
+The import refuses a field that the record does not quote in that place or quotes in other
+words, a field that the place names without words, a quote that holds the sign of an address,
+a third quote (the day on which the fields were entered is in no note), the note on a record
+whose book record does not state that the book is not in copyright or that quotes no such
+field, the note on a file of Wikimedia Commons, and anything typed into it. That each field is
+the fetched record's is held by `check-fetched.py`, through the place: a quote that is an entry
+of the place is held as the place holds it, whole or less its first words, and any other quote
+as every quote of a field is, to a value of the field, whole. The credit is given the
+stated date and the region, and its sentence says: "The record of this plate's book states
+that the book is not in copyright. It says in further fields that this rests on a notice of
+copyright that was seen, with the stated date …, and that it is said for the region …. The
+plate itself is shown on the ground its credit names." It says no more: not who entered the
+fields, not that the statement is right, and not that it is not. The note gives the plate no
+ground: the record's ground is held by its own rules, as without the note.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name
