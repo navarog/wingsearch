@@ -552,5 +552,47 @@
     font-weight: 400;
     font-display: swap;
     src: url('assets/fonts/site-language-names.woff2') format('woff2');
-    unicode-range: U+65E5, U+672C, U+8A9E;
+    unicode-range: U+65E5, U+672C, U+8A9E, U+ACC4, U+ACF5, U+AD6D, U+AE30, U+B294, U+B2C8, U+B2E4, U+B3C4, U+B429, U+B85C, U+BC88, U+C0AC, U+C5B4, U+C5ED, U+C73C, U+C774, U+C81C, U+D2B8, U+D55C;
+}
+
+// Korean: Noto Sans KR, cut to the characters of the site's Korean texts and the letters a syllable is typed from.
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans KR'), url('assets/fonts/noto-sans-kr-ko-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans KR';
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans KR'), url('assets/fonts/noto-sans-kr-ko-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans KR Bold';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans KR Bold'), url('assets/fonts/noto-sans-kr-ko-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans KR Bold';
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans KR Bold'), url('assets/fonts/noto-sans-kr-ko-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF;
+}
+
+:lang(ko) {
+    --script-face: 'Noto Sans KR';
+    --script-name-face: 'Noto Sans KR Bold';
 }

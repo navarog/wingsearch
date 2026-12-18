@@ -11,6 +11,17 @@
       "cut": true,
       "range": "U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF",
       "typed": "U+3041-3096, U+30A1-30FA, U+30FC"
+    },
+    {
+      "family": "Noto Sans KR",
+      "languages": ["ko"],
+      "file": "noto-sans-kr-ko-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-kr",
+      "version": "5.3.1",
+      "from": "noto-sans-kr-*-wght-normal.woff2",
+      "cut": true,
+      "range": "U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF",
+      "typed": "U+3131-3163"
     }
   ],
   "names": {

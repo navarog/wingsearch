@@ -54,7 +54,8 @@ address, and the font file carries the credit and the address.
 | `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
 | `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
 | `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts and every kana | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `86d893222db77cd766bb40482fb67f7f665bc4ea1cf56f4e71a4670e4d7e8c7e` |
-| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP at weight 400 | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the names' characters put together | `b058a3afe3f001a3ef8a9c6487bef3e3f8067b2e87f1636840506af34f91f384` |
+| `noto-sans-kr-ko-wght.woff2` | Noto Sans KR, weights 400 to 700, the characters of the site's Korean texts and the letters a Hangul syllable is typed from | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansKR-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-kr` 5.3.1 | `files/noto-sans-kr-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `54724448bd4c406444f24b266e0af7b65e3d29753fafd17a32f5f00297480d2e` |
+| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP and Noto Sans KR at weight 400 | Adobe, by the files' own copyright notices; the packages name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1 | the files each family's own file is made from, the glyphs of the names' characters put together | `97351ad14550ed787800ce288ab9b0fe1eac1077ab2e761c11f476c8efc0a513` |
 
 What each one is used for:
 
@@ -81,6 +82,8 @@ What each one is used for:
 - **Noto Sans JP**: the Japanese text of a page that is in Japanese, at the weight of the text
   around it, and a Japanese name where a Latin one stands in Cardenio Modern, at weight 700. Only
   a page in Japanese asks for the file. See "The fonts of other scripts" below.
+- **Noto Sans KR**: the Korean text of a page that is in Korean, in the same two ways. Only a page
+  in Korean asks for the file.
 - **Site Language Names**: a language's own name in the language picker and in the line that
   offers a language, where the name is written in a script that has a font here. See the same
   section.
@@ -256,11 +259,12 @@ Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek lette
 other script used to be left to whatever font the visitor's device has, which is another font on
 every device and on some devices none. A language in such a script has a family of its own here,
 taken from an npm package like the fonts above, and a page asks for the family's file only when
-the page is in that language. Japanese is the first, with Noto Sans JP.
+the page is in that language. Japanese is the first, with Noto Sans JP. Korean has Noto Sans KR.
 
 | Package | Version | Licence file in the package | SHA-256 of the package tarball |
 |---|---|---|---|
 | `@fontsource-variable/noto-sans-jp` | 5.3.2 | `LICENSE` (OFL-1.1), here `NotoSansJP-OFL.txt` | `6086940bc1064b0359e8ffaa9d5d4dac0391c04597a4dd1a43bb90f935d7046a` |
+| `@fontsource-variable/noto-sans-kr` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansKR-OFL.txt` | `9bbb1134818e567b21024f0bf842b53a9419de67608febbf18b23072385c8bfa` |
 
 **The record** is `scripts/fonts/script-faces.json`, one entry a family. The two scripts that make
 the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
@@ -273,7 +277,7 @@ the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the fil
 | `package`, `version` | the npm package the glyphs come from |
 | `from` | which files of the package's folder `files` are read |
 | `cut` | `true`: the file holds the characters of its languages' own texts and the letters that are typed, and no others. `false`: the file is the package's one file for the script, with every letter and its layout tables |
-| `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel) |
+| `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel; Korean: the 51 letters a syllable is put together from) |
 | `range` | the `unicode-range` of the family's rules: the part of Unicode this family draws on the site |
 | `names` | the font of the languages' names: its family, its file and its licence text |
 
@@ -293,6 +297,15 @@ alone the file had 52 of the 86 hiragana and 76 of the 90 katakana: one typed wo
 by two fonts, the family's and the device's. A typed kanji that no text of the site has is still
 drawn by the device's font. On 11 December 2026 the file was 458 characters, 410 of the texts
 and 48 more that are typed, in 106,336 bytes.
+
+Korean goes the same way. The package serves Noto Sans KR in 124 files as well, and the
+characters of the site's file touch 42 of them, 997,172 bytes. A Korean syllable is one character
+that a keyboard puts together from two or three letters, and until the syllable is whole the text
+box shows the letters themselves. So `typed` is the 51 letters of today's Korean (U+3131 to
+U+3163), which no text of the site has, and not the 11,172 syllables they make, which would be
+a file of about a megabyte: a typed syllable that no text of the site has is drawn by the
+device's font, as a typed kanji is. On 18 December 2026 the file was 957 characters, 906 of the
+texts and 51 that are typed, in 107,412 bytes.
 
 `scripts/fonts/script-subset.py` makes the file. It draws nothing: every outline, every width and
 how both vary with the weight are the package's, and the script compares each glyph it wrote with
@@ -319,7 +332,11 @@ record is of that kind yet.
 # in an empty folder, with the fontTools and brotli that scripts/requirements.txt pins
 mkdir pkg && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-jp@5.3.2)" -C pkg
 scripts/fonts/script-subset.py ja pkg/package/files        # writes the file and its SHA-256 into the table above
-scripts/fonts/language-names.py pkg/package/files          # the font of the languages' names, below
+# the same for each family, each package in a folder of its own:
+mkdir kr && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-kr@5.3.1)" -C kr
+scripts/fonts/script-subset.py ko kr/package/files
+# the font of the languages' names, below: the folder of every family that gives it a character
+scripts/fonts/language-names.py pkg/package/files kr/package/files
 ```
 
 Run again, each gives the same file byte for byte, and with `--check` each writes nothing and
@@ -355,7 +372,8 @@ and a first visit can be offered a language in a sentence of that language. Both
 that is in another language, and must not make that page fetch a script's font. So
 `site-language-names.woff2` holds the characters of every `name` and every `offer` of
 `i18n/languages.json` that lie in the range of the language's family, each glyph that family's at
-weight 400, and nothing else: today the three characters of 日本語, in 1,128 bytes.
+weight 400, and nothing else: today the three characters of 日本語 and the 19 of Korean's name and
+of the sentence that offers Korean, in 2,576 bytes.
 `scripts/fonts/language-names.py` makes it, writes `SiteLanguageNames-OFL.txt`, which names every
 family a glyph came from with its copyright notice, as the font's own name table does, and prints
 the `unicode-range` its rule has to have. The picker's rows, its button and the line that offers a

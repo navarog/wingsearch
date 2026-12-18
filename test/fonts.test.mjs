@@ -958,6 +958,10 @@ const TYPED = {
   // before it is anything else. A kanji that no text has is still the device's: nobody can list the
   // kanji a visitor will type.
   'Noto Sans JP': [...range(0x3041, 0x3096), ...range(0x30A1, 0x30FA), 0x30FC],
+  // Korean: the 51 letters of today's Korean, as a keyboard shows them while a syllable is put
+  // together from two or three of them. A syllable is one character once it is whole, and there
+  // are 11,172 of them: one that no text of the site has is the device's, as a typed kanji is.
+  'Noto Sans KR': range(0x3131, 0x3163),
 };
 test('a family that is cut holds every letter that a visitor types in it, whether a text has it or not', () => {
   const record = scriptRecord();
