@@ -2213,6 +2213,8 @@ once,
 and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
+a record whose year is not known and that carries the note for it quotes nothing for its date,
+which it tries on planted records,
 a record that claims no ground stands on its licence alone and is read there as the import reads it,
 with no evidence and no year of death asked of it and its licence held to the words it quotes,
 a record with neither a ground nor a licence and a record with a ground and no evidence are refused there in words,
@@ -20282,6 +20284,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the credit says "year not known" where the year stands,
   the note names what was read,
   and the plate stands on a ground that does not rest on its year (`artist` or `cc0`) or on a licence alone.
+  **The test of what a credit shows has ONE more case for such a record** (answered on 17 December 2026).
+  It holds every year of a record's date to the words the record quotes for the date, and a date without figures to standing in those words whole.
+  A record whose date is the import's own words for a year that is not known, and that carries the note, quotes nothing under `read.date`, and its date is not sought in quoted words.
+  Those words without the note, the note beside another date and every other date without figures are held as they were, and the test tries each on a planted record.
   **A credit says how a name is tied** (answered on 12 December 2026).
   Where a plate letters another name than its card's,
   a note of the record can say what ties that name to the card's bird,

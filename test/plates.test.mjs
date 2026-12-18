@@ -1904,6 +1904,27 @@ const plain = text => text.toLowerCase().replaceAll('æ', 'ae').replace(/['"“�
 const wordsOf = (plate, name) => (plate.read[name] ?? []).map(entry => entry.words)
 const WORDED_BY_THE_REVIEW = ['358', '367', '369']
 
+// What is wrong with a record's date, in one sentence, or nothing. Every year of the date stands in the words the
+// record quotes for it ("before 1851" is the artist's death, quoted with the date; the end of a span may be written
+// short on the page, "1849-87"), and a date without figures stands there whole ("18th century").
+// ONE more case (answered on 17 December 2026): a record whose date is the import's own words for a year that is not
+// known, and that carries the note "year-not-known", quotes nothing under "read.date", and its date is not sought in
+// quoted words: that no page and no lettering gives a year is what the note says. The words without the note, the
+// note beside another date, and every other date without figures are held as they were.
+const YEAR_IS_NOT_KNOWN = 'year not known'
+const dateFault = (id, plate) => {
+    const quoted = plate.read?.date ?? []
+    const dateWords = quoted.map(entry => entry.words).join(' | ')
+    if (plate.date === YEAR_IS_NOT_KNOWN && noteOf(plate, 'year-not-known'))
+        return quoted.length ? `${id}: a record whose year is not known, with the note "year-not-known", quotes nothing under "read.date"` : undefined
+    const years = plate.date.match(/\d{4}/g) ?? []
+    const short = year => new RegExp(`${years[0]}\\D{1,3}${year.slice(2)}(?!\\d)`).test(dateWords)
+    return (years.length ? years.every((year, i) => dateWords.includes(year) || (i > 0 && short(year))) : dateWords.includes(plate.date))
+        ? undefined : `${id}: "${plate.date}" is not in "${dateWords}"`
+}
+// A planted record whose year is not known, as the one more case takes it.
+const YEAR_NOT_KNOWN_RECORD = { date: 'year not known', notes: [{ kind: 'year-not-known', read: ["the page's Date field"] }], read: {} }
+
 test('what a credit shows is in the words its record quotes', () => {
     for (const [id, plate] of Object.entries(everything)) {
         for (const entry of Object.values(plate.read).flat()) {
@@ -1952,13 +1973,9 @@ test('what a credit shows is in the words its record quotes', () => {
             if (!entry.wording) assert.ok(plain(entry.words).includes(plain(plate.work)), `${id}: "${plate.work}" is not in "${entry.words}"`)
         }
 
-        // Every year of the printed date; "before 1851" is the artist's death, quoted with the date.
-        const dateWords = wordsOf(plate, 'date').join(' | ')
-        // The end of a span may be written short on the page ("1849-87").
-        const years = plate.date.match(/\d{4}/g) ?? []
-        const short = year => new RegExp(`${years[0]}\\D{1,3}${year.slice(2)}(?!\\d)`).test(dateWords)
-        assert.ok(years.length ? years.every((year, i) => dateWords.includes(year) || (i > 0 && short(year))) : dateWords.includes(plate.date),
-            `${id}: "${plate.date}" is not in "${dateWords}"`)
+        // Every year of the printed date, or the date whole where it has no figures; and nothing quoted for a year that
+        // is not known, with its note (dateFault, above).
+        assert.equal(dateFault(id, plate), undefined)
 
         if (DIED_BY_A_YEAR.includes(plate.ground)) {
             const last = plate.read.died.filter(entry => entry.who === plate.evidence.last)
@@ -2022,6 +2039,35 @@ test('what a credit shows is in the words its record quotes', () => {
             assert.deepEqual([plate.read.licence, plate.read.licenceAuthor], [undefined, undefined], `${id}: words for a licence the record does not have`)
         }
     }
+
+    // The one more case, tried on planted records. A record whose year is not known, with its note and nothing quoted
+    // for the date, is taken; the import's own words are the ones this test knows.
+    assert.equal(read(script).match(/^YEAR_NOT_KNOWN = '([^']+)'$/m)?.[1], YEAR_IS_NOT_KNOWN)
+    assert.equal(dateFault('planted', YEAR_NOT_KNOWN_RECORD), undefined)
+    const plantedDate = change => { const plate = structuredClone(YEAR_NOT_KNOWN_RECORD); change(plate); return dateFault('planted', plate) ?? 'taken' }
+    for (const [what, change, said] of [
+        ['those words for its date and no note', plate => { delete plate.notes }, /^planted: "year not known" is not in ""$/],
+        ['those words and a note of another kind', plate => { plate.notes = [{ kind: 'year-of-the-work' }] }, /^planted: "year not known" is not in ""$/],
+        ['the note and a quote under "read.date"', plate => { plate.read.date = [{ field: 'Date', words: '[187-]' }] },
+            /^planted: a record whose year is not known, with the note "year-not-known", quotes nothing under "read\.date"$/],
+        ['the note and those very words quoted under "read.date"', plate => { plate.read.date = [{ field: 'Date', words: 'year not known' }] },
+            /quotes nothing under "read\.date"$/],
+        ['another date without figures that its quoted words do not hold', plate => { plate.date = '19th century'; delete plate.notes; plate.read.date = [{ field: 'Date', words: '18th century' }] },
+            /^planted: "19th century" is not in "18th century"$/],
+        ['another date without figures beside the note, with nothing quoted', plate => { plate.date = '19th century' }, /^planted: "19th century" is not in ""$/],
+        ['a decade in brackets beside the note, with nothing quoted', plate => { plate.date = '[187-]' }, /^planted: "\[187-\]" is not in ""$/],
+        ['a year beside the note, with nothing quoted', plate => { plate.date = '1875' }, /^planted: "1875" is not in ""$/],
+        ['a year that its quoted words do not hold', plate => { plate.date = '1875'; delete plate.notes; plate.read.date = [{ field: 'Date', words: '1857' }] },
+            /^planted: "1875" is not in "1857"$/],
+    ])
+        assert.match(plantedDate(change), said, what)
+    // And what was taken before is taken: a date without figures in its quoted words, a year, a span written short.
+    for (const [what, change] of [
+        ['a date without figures in its quoted words', plate => { plate.date = '18th century'; delete plate.notes; plate.read.date = [{ field: 'Date', words: '18th century' }] }],
+        ['a year in its quoted words', plate => { plate.date = '1875'; delete plate.notes; plate.read.date = [{ field: 'Date', words: 'published 1875' }] }],
+        ['a span whose end the page writes short', plate => { plate.date = '1849–1887'; delete plate.notes; plate.read.date = [{ field: 'Date', words: '1849-87' }] }],
+    ])
+        assert.equal(plantedDate(change), 'taken', what)
 })
 
 // The line about the artist ground names the one who drew the plate. It named the author of the Southern

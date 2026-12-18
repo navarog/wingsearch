@@ -4791,6 +4791,16 @@ refuses the note beside any other ground, beside a year, and a record that says 
 without it. A record with no word at all where the year stands is refused as before. No plate of
 the pack has the note, and the rule is shown on a made-up record.
 
+**The test of what a credit shows has ONE more case for such a record** (answered on 17 December
+2026). That test (`test/plates.test.mjs`, "what a credit shows is in the words its record quotes")
+holds every year of a record's date to the words the record quotes for the date, and a date
+without figures to standing in those words whole. A record whose year is not known quotes none,
+so the test refused the first record that the kind was built for. A record whose date is the
+import's own words, "year not known", and that carries this note, quotes nothing under
+`read.date`, and its date is not sought in quoted words. Those words without the note, the note
+beside another date and every other date without figures are held as they were, and the test
+tries each on a planted record.
+
 **`maker-not-a-person`: the artist's line is the page's name for whoever drew an album's unsigned
 sheets, and no known person's** (answered on 16 December 2026). The author field of a file's page
 can hold, in brackets, a name that a library gave to whoever drew the sheets of an album, where
