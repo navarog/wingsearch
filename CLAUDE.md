@@ -9616,6 +9616,7 @@ The other languages, in the order of the list:
   Purple Sunbird (card 468),
   Canada Jay (card 475) and Qupanuaq (card 491) are cut at the lower edge of the card's tile,
   on a phone and in a wide window,
+  and on the card's own page,
   and the name of Emu (card 286) stands in the scientific name under it in the list on a phone.
   Its letters are drawn by Noto Sans Thai, a family of its own that is not cut.
   The lines of its cards' fitted texts are taller than an English card's.
@@ -11617,20 +11618,19 @@ On the English site nothing is different: the part's files are the same byte for
   so that the list is put right.
   **A language whose alphabet is not on the list is not ready for a pages memory.**
   **Japanese is not on the list, though the site has a family of its own for it** (see "A script that the text families do not hold has a font of its own").
-  A list of families draws a script's letters in that family only where the list names the script's property,
-  and the part's two lists,
-  `--text` and `--head`,
-  do not:
-  they are among the lists that `test/fonts.test.mjs` leaves as they are.
-  The family's file is cut to the characters of the language's file, of its species links and of its name, and nothing reads a pages memory for it.
-  So a Japanese text of a part would be drawn by a font of the device.
-  A Japanese pages memory needs the two lists to name the property, the family's file to hold the memory's characters, and Japanese letters in the test of the letters.
-  **The mark's box does name the property**:
+  A list of families draws a script's letters in that family only where the list names the script's property.
+  The part's two lists, `--text` and `--head`, name it, in the frame's own stylesheet.
+  The part's fixed words are shown in the page's language where the language has them, so in a script that has a family of its own they are that family's.
+  The file of a family that is cut holds the characters of the language's file, of its species links, of its rulings file and of its name, and nothing reads a pages memory for it.
+  So of a Japanese text of a part the family would draw the characters its file has, and a font of the device every other.
+  A Japanese pages memory needs the family's file to hold the memory's characters, and Japanese letters in the test of the letters.
+  **The mark's box names the property as well**:
   its words are the site's own,
   in the site's language,
   and its list is `Jost, var(--script-face, sans-serif), sans-serif`,
   as the lists of the site's two other notes are.
-  `test/fonts.test.mjs` leaves the part's folder but for the note's files, and holds the note's stylesheet to that list.
+  `test/fonts.test.mjs` leaves the part's folder but for the note's files and the frame's stylesheet.
+  It holds the note's stylesheet to that list and the frame's two lists to ending in the script's property and a generic family.
 - **In the frame that a bird's two maps share** a translated text of the range map is shown whichever comes last,
   the frame or the language's texts:
   the frame moves the part's own element,
@@ -16582,9 +16582,11 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   Left as they are:
   a list of generic families alone,
   which asks for a font of the device on purpose (`system-ui, sans-serif`, for the sign of a page that waits),
-  and the part about the bird,
-  which says that it is English and whose style sheet is taken in (`STACKS_LEFT` in the test).
+  and the part about the bird's own style sheet,
+  which is taken in and never changed (`STACKS_LEFT` in the test).
   Not left: the mark of a part whose texts are shown in a language, whose box holds the site's own words and names the property as the site's two other notes do (see "The part's texts in a language").
+  Not left either: the stylesheet of the part's frame, which hands the part its two lists of families.
+  A fixed word of the part is shown in the page's language where the language has it, and in a script that has a family of its own such a word is that family's.
   **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
   The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
   the icon font's class,
@@ -16714,7 +16716,14 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   The letters of a Hindi word are joined and put in order by the family's layout tables, which is what the glyphs beyond its characters are for.
   Its range is the Devanagari block and the blocks of its Vedic and extended signs, the joiners and the space of no width, the dotted circle, and the rupee's sign.
   **No Hindi text of the site has a joiner** (U+200C, U+200D).
-  One that is typed is in the family's range and in its file, so the family draws it, as nothing, and the letters around it are shaped by the family as well.
+  A word with one was drawn in the two lists of families a page sets a text in and by the family alone (18 December 2026, in the tests' browser):
+  each time it is the word the family alone draws,
+  as wide to the pixel.
+  With U+200D every glyph of the word is the family's.
+  With U+200C the browser counts one glyph for the list's first text family beside the family's,
+  though no file of that family has the character:
+  a joiner draws nothing,
+  and the letters around it are shaped as the family alone shapes them.
 - **The lines of a script that stacks marks.**
   A card sets its texts in lines as tall as their letters and one pixel.
   That is right for Latin letters and too tight for a script whose marks stand over and under its letters: a mark under a letter of one line then stands in a mark over a letter of the next.
@@ -16735,7 +16744,7 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   With the lines as they were, a tone mark of one line of a power text stood in a vowel under the line above it on 18 cards of a wide window's list, 2 px deep at the most.
   No two lines of a text of an English card share ink more than 0.75 px deep.
   With the taller line no fitted text of a Thai card of the list does.
-  On a card's own page, where the letters are larger, two lines of a power text still share ink on five cards, 3.25 px deep at the most.
+  On a card's own page, where the letters are larger, no fitted text does either.
   A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
   Two lines of a flavour text share ink on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
   **Hindi's is 0.16em.**
@@ -16746,7 +16755,7 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   and so did two lines of a power text,
   1.25 px deep.
   With the taller line no fitted text of a Hindi card of the list does.
-  On a card's own page two lines of a fitted text still share ink on four cards, 2.25 px deep at the most.
+  On a card's own page no fitted text does either.
   A Hindi flavour text keeps its line as well: two lines of one share ink on the own pages of 45 cards, 2.25 px deep at the most, and on no card of the list.
 - **Two tight boxes let a mark reach out of them, in a language whose marks reach further than a Latin letter's** (`src/styles.scss`).
   The floating label of a field of the filters and the card's name in the bar of a card's page are each one tight line.
