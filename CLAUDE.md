@@ -9073,7 +9073,7 @@ A visitor who does not read English finds the button in the open filters, as the
   From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
   The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
   A row whose names and tag are longer than its column takes two lines, and `e2e/language-in-filters.spec.ts` names each such language with the screens it does so on (`TWO_LINES`).
-  The row of Chinese in simplified characters is such a row in a wide window, and one line on a phone.
+  The rows of both kinds of Chinese are such rows in a wide window, and one line on a phone.
   In a window narrower than 656px it is as wide as its two margins leave the window.
   It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
@@ -13924,7 +13924,7 @@ and the words of a step were broken on 37 cards.
   **A step ends at a semicolon, the one a keyboard of Latin letters types or the one a Chinese sentence writes** (`；`, U+FF1B; `STEP_END` in `src/app/bonus-card/step-end.ts`).
   The card cuts its scoring line by the same rule (`getPointConditions()` in `bonus-card.component.ts`), so a card shows every step its row shows.
   Until the rule knew the second semicolon, a Chinese line was one step: the card drew it up to its first number and nothing after it, and the row drew it as one step that was wider than the list.
-  The scoring lines of Chinese in simplified characters write that semicolon, and no other language's file has one.
+  The scoring lines of both kinds of Chinese write that semicolon, and no other language's file has one.
   A colon and a comma of either kind end no step.
   The browser tests' measure of a row reads a card's steps by the same rule, which it takes from that file.
   A step is one block: its words and then its number with the feather, on one line, in the card's own faces.

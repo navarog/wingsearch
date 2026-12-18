@@ -32,6 +32,7 @@ const TWO_LINES: { [code: string]: Screen[] } = {
   nb: ['desktop'],
   'pt-PT': ['desktop', 'phone'],
   'zh-Hans': ['desktop'],
+  'zh-Hant': ['desktop'],
 }
 const EDGE = 8
 // The room between the picker's panel and its button (language-picker.component.ts).
