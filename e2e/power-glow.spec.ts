@@ -310,6 +310,16 @@ const CLEAR = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcS
  */
 async function withAndWithout(page: Page, card: Locator, gone: string): Promise<{ row: Row, found: Compared }> {
   await card.locator('.power-row').evaluate(row => row.scrollIntoView({ block: 'center' }))
+  // The bird's own picture is painted right above the row, and a card of the list asks for it only
+  // when the card comes near the window: it has to be there before the first of the two pictures.
+  await card.evaluate(async element => {
+    const frame = () => new Promise(done => requestAnimationFrame(done))
+    const art = element.querySelector('.content-wrapper')
+    const since = performance.now()
+    while (!/\/cards\//.test(getComputedStyle(art).backgroundImage) && performance.now() - since < 5000) await frame()
+    const files = [...getComputedStyle(art).backgroundImage.matchAll(/url\("([^"]+)"\)/g)].map(found => found[1])
+    await Promise.all(files.map(file => Object.assign(new Image(), { src: file }).decode().catch(() => undefined)))
+  })
   const [row] = await settledRows(page, card, true)
   const clip = await around(page, row)
   const asIs = await picture(page, clip)
@@ -438,28 +448,27 @@ for (const colour of COLOURS) {
   })
 }
 
-// A glow reaches three quarters of a symbol's size past the symbol, which is further than the row's
-// edge is from a symbol in the first or the last line of a text that fills the row.
-test('a glow that reaches past its row is cut where the row ends', async ({ page }) => {
-  // The birds whose power is brown are the most: the first of them in the list whose glow reaches past its row.
+// A glow's frame reaches three quarters of a symbol's size past the symbol, which is further than the
+// row's edge is from a symbol in the first or the last line of a text that fills the row. What
+// shows of a glow ends before its frame does, so little of it would be painted past the row.
+test('a glow whose frame reaches past its row paints nothing outside the row', async ({ page }) => {
+  // The birds whose power is brown are the most: of all of them, the card whose glow reaches furthest past its row.
+  const birds = BIRDS.filter(bird => bird.colour === 'brown')
   await page.goto('./?power=brown')
-  const cards = page.locator('.card-grid .card-tile app-bird-card')
-  await expect.poll(() => cards.count(), 'bird cards in the list of brown powers').toBeGreaterThan(0)
-  const past = (row: Row) => row.pictures.some(({ glow }) => glow
-    && (glow.top < row.box.top - 1 || glow.bottom > row.box.bottom + 1 || glow.left < row.box.left - 1 || glow.right > row.box.right + 1))
-  let at = -1
-  for (let turn = 0; turn < 12 && at < 0; turn++) {
-    at = (await settledRows(page, cards)).findIndex(past)
-    if (at >= 0) break
-    // None among the cards the list has drawn: the list takes its next cards when the page is scrolled to its end.
-    const had = await cards.count()
+  await expect.poll(() => tiles(page).count(), 'cards of the list of brown powers').toBeGreaterThan(0)
+  for (let had = 0, turn = 0; turn < 60 && (had = await tiles(page).count()) < birds.length; turn++) {
     await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight))
-    await expect.poll(() => cards.count(), `bird cards in the list of brown powers after scroll ${turn + 1}`).toBeGreaterThan(had)
+    await expect.poll(() => tiles(page).count(), `cards of the list of brown powers after scroll ${turn + 1}`).toBeGreaterThan(had)
   }
-  expect(at, 'the place in the list of a brown power with a glow whose frame reaches past its row').toBeGreaterThanOrEqual(0)
+  const cards = page.locator('.card-grid .card-tile app-bird-card')
+  const past = (row: Row) => Math.max(0, ...row.pictures.filter(drawn => drawn.glow).map(({ glow }) =>
+    Math.max(row.box.top - glow.top, glow.bottom - row.box.bottom, row.box.left - glow.left, glow.right - row.box.right)))
+  const reaches = (await settledRows(page, cards)).map(past)
+  const furthest = Math.max(...reaches)
+  expect(furthest, 'how far the frame of a glow reaches past its row among the brown powers of the list, in px').toBeGreaterThanOrEqual(1)
 
-  const { row, found } = await withAndWithout(page, cards.nth(at), 'img.icon-glow, img.icon-on-glow')
-  expect(past(row), `a glow of ${row.name} reaches past the row`).toBe(true)
+  const { row, found } = await withAndWithout(page, cards.nth(reaches.indexOf(furthest)), 'img.icon-glow, img.icon-on-glow')
+  expect(past(row), `how far a glow of ${row.name} reaches past the row, in px`).toBeGreaterThanOrEqual(1)
   expect(found.inside, `pixels of the row of ${row.name} that its glows paint`).toBeGreaterThan(0)
   expect(found.outside, `pixels outside the row of ${row.name} that change with its glows`).toBe(0)
 })
@@ -495,7 +504,13 @@ test.describe('without a connection', () => {
   test.use({ serviceWorkers: 'allow' })
 
   test('a visitor whose worker has only what it fetched by itself has every picture of a coloured power\'s row', async ({ page, context, guard, baseURL }) => {
+    test.setTimeout(120_000)
     const pictures = [...LAYERS.map(file => `glow-layer/${file}`), ...Object.values(ONE), ...Object.values(DARK)].map(file => `assets/icons/png/${file}.webp`)
+    // What the build's worker manifest has the worker fetch by itself: the pictures of a glow are among it.
+    const groups: { installMode: string, urls: string[] }[] = JSON.parse(readFileSync(`${SITE}/ngsw.json`, 'utf8')).assetGroups
+    const folder = new URL(baseURL).pathname
+    const upFront = groups.filter(group => group.installMode === 'prefetch').flatMap(group => group.urls).map(file => file.slice(folder.length))
+    expect(pictures.filter(file => !upFront.includes(file)), 'pictures of a glow that the worker does not fetch by itself').toEqual([])
     const kept = () => page.evaluate(async base => {
       const files: string[] = []
       for (const name of await caches.keys()) for (const request of await (await caches.open(name)).keys()) files.push(request.url.slice(base.length))
@@ -504,9 +519,8 @@ test.describe('without a connection', () => {
     // A document of the site that does not start the app, so that what the worker's store holds was fetched by the worker.
     await page.goto('robots.txt')
     await page.evaluate(() => navigator.serviceWorker.register('ngsw-worker.js'))
-    await expect.poll(async () => { const files = await kept(); return pictures.filter(file => !files.includes(file)) },
-      { message: 'pictures of a glow that the worker has not fetched by itself', timeout: 90_000 }).toEqual([])
-    await expect.poll(async () => (await kept()).includes('index.html'), { message: 'the worker has the page', timeout: 90_000 }).toBe(true)
+    await expect.poll(async () => { const files = await kept(); return upFront.filter(file => !files.includes(file)).length },
+      { message: 'files that the worker has not fetched by itself yet', timeout: 90_000 }).toBe(0)
 
     guard.mayFail.push(/\/robots\.txt\?without-a-connection$/, /\/ngsw\.json\?ngsw-cache-bust=/)
     await context.setOffline(true)
