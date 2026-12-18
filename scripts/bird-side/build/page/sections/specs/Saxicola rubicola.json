@@ -1,0 +1,806 @@
+{
+ "bird": "Saxicola rubicola",
+ "slug": "european-stonechat",
+ "name": "European Stonechat",
+ "sources": {
+  "wikipedia": "European_stonechat",
+  "wikidata": "Q838665"
+ },
+ "why": [
+  "The lead is the call: the article has male and female clicking like stones and takes the English name from that sound, and the 1899 book writes the male’s scolding note out in letters. A child can listen for it on a heath.",
+  "Where the sources give numbers they are drawn: the days from the egg to the last feeding stand on one ruler. The article has no word on food, so Food is the 1899 book’s; it has none on a status or a threat either, so Conservation holds the note that Wikidata gives no status and what the article tells of the range growing north. The map is the 1899 book’s, with two places from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf143",
+  "alt": "An old black-and-white engraving of a small bird, seen from the side and facing left, standing on a rough lump of rock or earth. Its face and throat are dark, with a pale patch on the side of the neck and another on the wing; a sprig of a bushy plant shows behind it.",
+  "credit": "From Saunders, 1899, p. 29, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The stone-clicking call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Male and female both call with a click, like one stone knocked on another. The bird’s English name comes from that call.",
+      "on": [
+       "wp:Description/p4/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book calls the male’s scolding note the most familiar sign that the bird is there.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The male, it adds, is easy to pick out by his black head, white neck and ruddy breast.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.5–13",
+        "unit": "cm",
+        "as": "11.5–13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "13–17",
+        "unit": "g",
+        "as": "13–17 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In summer the male is black on the head and above. His throat and breast are orange and his belly is white. A white half-collar marks the sides of his neck.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is brown on the head and above, and has no white patches on the neck. The one white mark she has is a wing patch, which is often buff-white.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is a little smaller than a European robin. Male and female alike have short wings, shorter than a whinchat’s or a Siberian stonechat’s; those two birds migrate more.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on heaths, on dunes by the coast and in rough grassland, where heather, tussocks, open gorse, bramble or small shrubs stand here and there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book places the male on “some furze-covered moor”, darting from spray to spray.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The picture under “beetles” is a stand-in: a scarab with its wings spread. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book names grubs, worms and beetles as its main food, with a few seeds added.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its insect prey, small moths and butterflies among it, is often caught on the wing, the same book says.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "typically 4–6 eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "5 or 6 eggs",
+         "to": "5 or 6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13–14 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "fig": "2–3",
+        "unit": "broods",
+        "as": "two or three broods",
+        "on": [
+         "wp:Breeding/p1/s12"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest all by herself, in thick plants near the ground. It is a loose cup of dry grass, not woven, with hair and feathers for a lining.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book finds it hidden among the herbage on broken ground, or at the foot of a thick furze or other bush, and built very early in April.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: between pale blue and greenish blue. Red-brown freckles lie thickest at the larger end.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "Hatching to fledging",
+        "stat": {
+         "id": "fledge",
+         "fig": "12–16",
+         "unit": "days",
+         "as": "12–16 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Both parents still feed",
+        "stat": {
+         "id": "fed-both",
+         "fig": "4–5",
+         "unit": "days",
+         "as": "4–5 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       },
+       {
+        "label": "Then the male feeds",
+        "other": true,
+        "stat": {
+         "id": "fed-male",
+         "fig": "5–10",
+         "unit": "days",
+         "as": "5–10 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       }
+      ],
+      "note": "When the 4–5 days are over, the female starts on a nest for the next brood, and the male goes on feeding the young."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male sings a high song, a twitter that sounds like a dunnock’s.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls the song short and rather pleasing; it starts early in spring and goes on to the later part of June.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Stonechats breed for the first time at one year old. A pair keeps together for the breeding season, but not for life.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Sitting on the eggs is the female’s work, and so is brooding the chicks. Father and mother both feed the chicks and look after them.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9",
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IRL",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "In Ireland it is common and resident",
+       "to": "In Ireland it is common and resident"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "breeding in Spain",
+       "to": "below Seville"
+      }
+     },
+     {
+      "area": "su-NIR",
+      "kind": "all-year",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "Ireland",
+       "to": "Ireland"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "range4",
+       "from": "it is common and resident",
+       "to": "it is common and resident"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "a resident in the greater part of our islands",
+       "to": "a resident in the greater part of our islands"
+      },
+      "why": "“our islands” is no name of a land; no area of the map’s set has it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "It breeds sparingly in the Orkneys",
+       "to": "I observed it on St. Kilda in August 1886"
+      },
+      "why": "the Orkneys, the Shetlands, the Outer Hebrides and St. Kilda are islands for which the map’s set has no area; in the Shetlands the book has the bird only as a visitor"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "The northern range of the Stonechat in Europe",
+       "to": "irregular distribution"
+      },
+      "why": "limits: the book says how far north the range goes in Europe, that it scarcely reaches the south of Sweden, and that in the north of Germany the bird is uncommon beyond one river and unknown beyond another"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "In Central Europe it is unaccountably local",
+       "to": "in the south it is common"
+      },
+      "why": "parts of a continent, told by their place in it: no area of the map’s set is called Central Europe, and “the south” is a direction"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "the shores and islands of the Mediterranean, North Africa",
+       "to": "the shores and islands of the Mediterranean, North Africa"
+      },
+      "why": "the Mediterranean is a sea; “North Africa” is a part of a continent told by a direction, and the map’s area Northern Africa holds lands that the book’s words may not cover"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "habitat1",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the Palestine of an 1899 book is an old name of a region that may be a wider land than the area “State of Palestine” of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "examples have been obtained to the south of Senegal",
+       "to": "examples have been obtained to the south of Senegal"
+      },
+      "why": "the book says only that examples have been obtained there, and tells the place by a direction from a land (“to the south of”)"
+     },
+     {
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "Asia Minor",
+       "to": "Asia Minor"
+      },
+      "why": "the end of a journey in one season (“go down in winter to”): the book names this region among the places that migrants from the north go down to in winter, and such words fill no land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s Ireland is the whole island: it is filled as the map’s two areas there, Ireland and Northern Ireland. Spain, where the book has the bird breeding, is filled as its main part. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range4",
+     "nest1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "POL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Poland"
+     }
+    },
+    {
+     "area": "su-UKR",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Ukraine"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for Poland and Ukraine, which sentences of Wikipedia’s add. The first line below has the bird across Europe; the map fills only lands that a source names one by one, and so shows less. Northern Ireland is filled with Ireland: a book of 1899 means the whole island by that name. Great Britain stays plain: the book’s “our islands” is no name the map can fill. North Africa is not filled, though the first line below has the bird in parts of it and the second has part of the birds wintering there: neither line names a land of North Africa by itself. The South Caucasus, Asia Minor and Palestine are not drawn, nor is the far place of the book’s words “examples have been obtained to the south of Senegal”.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "map3",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "nd5",
+     "nd7",
+     "nd6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range covers Europe and reaches east to the South Caucasus and Ukraine. Parts of North Africa have the bird as well.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Some stonechats do not migrate, and the others travel only a short way. Part of them, above all birds from the north-east of the range, where winter is colder, move south for the winter: some to more southern parts of Europe, and more widely to North Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book on British birds calls it a resident in the greater part of “our islands”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In recent decades the bird has spread farther north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Take Poland: in the middle of the 1900s stonechats lived only in its south (in spring and summer). By the first years of the 2000s they were all over the country, as far as the Baltic coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A stonechat lays one egg a day, early in the morning.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "For a long time it was counted among the thrushes. Its genes have put it, with its relatives, in the family of the Old World flycatchers.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A study of stonechats in Spain found that the white patch on the wing changes in size through a bird’s life. The patch could tell something about a bird’s long-term quality and its present state.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Saxicola, the first part of its scientific name, means “rock-dweller” in Latin. The second part, rubicola, joins the Latin words for brambles and for dwelling in.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, described the bird in 1766 and called it Motacilla rubicola.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Stonechat” and uses the scientific name Pratincola rubicola.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In the past it was generally counted as one species with the Siberian and the African stonechat; together they were called the common stonechat.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Stonechats of the damp Atlantic side are a darker brown and show less white; those of drier lands are paler, with bigger white patches.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "needs “subspecies” and a rule of colour explained; not for a child of ten, and the look has three lines already"
+  },
+  {
+   "say": "Very pale birds from the driest places of the south (the Algarve, Sicily) can look much like Siberian stonechats.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a detail for telling two species apart; the page ran long"
+  },
+  {
+   "say": "A study of 2002 that compared their DNA strongly supported counting the three stonechats as separate species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "the page ran long; Its names tells that the three were once counted as one"
+  },
+  {
+   "say": "Its genus of today, Saxicola, was set up in 1802 by Johann Matthäus Bechstein.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the meaning of the name and who described the bird"
+  },
+  {
+   "say": "For a while S. torquatus was wrongly used as this bird’s name.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ],
+   "why": "a matter of the rules of naming; hard for a child of ten"
+  },
+  {
+   "say": "The subspecies name hibernans points to Ireland.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "needs “subspecies” explained"
+  },
+  {
+   "say": "The European and the Asian stonechats parted roughly 1.5–2.5 million years ago.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ],
+   "why": "about the bird’s kin and deep time; hard for a child of ten"
+  },
+  {
+   "say": "An egg measures 18.7 by 14.4 mm on average and weighs 2.0 g.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long; Nesting has its figures and a ruler already"
+  },
+  {
+   "say": "An 1899 book: two broods in the season.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the article’s figure of the broods takes the book’s two in; told in the doubts"
+  },
+  {
+   "say": "An 1899 book: the eggs are bluish-green, greener than the Whinchat’s, spotted and zoned with pale reddish-brown.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line on the egg colour says much the same, and Nesting is full"
+  },
+  {
+   "say": "The writer of the 1899 book saw one on St. Kilda in August 1886.",
+   "on": [
+    "range3"
+   ],
+   "why": "one man’s sighting on one island; the page ran long"
+  },
+  {
+   "say": "An 1899 book: in winter some move from colder places to more sheltered ones.",
+   "on": [
+    "range1"
+   ],
+   "why": "the article’s line on migration tells the like of today; the page ran long"
+  },
+  {
+   "say": "An 1899 book: its northern range in Europe scarcely reaches the south of Sweden.",
+   "on": [
+    "range5"
+   ],
+   "why": "the page ran long; the words stand in the list of what the map does not draw, and Conservation tells how the range has grown north since"
+  },
+  {
+   "say": "An 1899 book: “unaccountably local” in Central Europe, but common in the south.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the words stand in the list of what the map does not draw"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “European stonechat”, the revision of 23 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Saunders, 1899, pp. 29–30: the length only. Wikidata, item Q838665, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 11.5–13 cm, the 1899 book 5 inches, which is 12.7 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The clutch: Wikipedia has typically 4–6, the 1899 book “5 or 6”; both are shown. Wikidata’s “litter size” of 5 (its source: the British Trust for Ornithology) lies inside both and is not shown: a third figure for one thing.",
+  "Days on the eggs: Wikipedia has 13–14, Wikidata 15 (its source: the British Trust for Ornithology). The two disagree; Wikipedia’s stands on the face and Wikidata’s right under it, named as Wikidata’s.",
+  "The broods: Wikipedia has two or three in a season, the 1899 book two. Wikipedia’s is shown as the figure; the book’s lies inside it and stands among the candidates.",
+  "Wikidata’s item says “endemic to: Buxa Tiger Reserve”, with a reference URL. That is at odds with every other source of the page, which have the bird in Europe and North Africa; the page does not show it.",
+  "Food: the article has no sentence on what the bird eats. The whole part is the 1899 book’s, and says so. No picture stands for grubs, worms, moths or butterflies: the build has none that a reader has held against those words.",
+  "Conservation: Wikidata gives no status with a reference, and the generator found no sentence of the article that speaks of a status; I found none either, so status_read is empty. The article names no threat and gives no count of birds. The part holds the fixed note and what the article tells of the range growing north.",
+  "The lead: the stone-like call is taken as what the bird is known for; the male’s black, white and orange stands under Size and look.",
+  "The book’s names: the heading prints the scientific name with marks of stress over two vowels; the page writes Pratincola rubicola without them.",
+  "The map, Ireland: the book’s Ireland of 1899 is the whole island, which holds two areas of the set (Ireland and Northern Ireland). Both were filled at first, by the ruling of 6 Dec 2026 on a name that holds two areas; a second reader, who is not given that ruling for a book’s place, doubted Northern Ireland (round 3201), so the area Ireland alone was filled, and the line under the map gave the book’s “our islands” as why Northern Ireland stayed plain. Northern Ireland is filled again, as a place of its own for the book’s word “Ireland”, with the rest of that sentence as the fill’s ground in the legend (answered on 16 December 2026: a land that the bird’s own book says in words may be filled). “Resident” gives the legend’s word All year.",
+  "The map, Great Britain: the book calls the bird a resident in the greater part of “our islands” and names there only island groups that the set does not have (the Orkneys, the Shetlands, the Outer Hebrides, St. Kilda). No name, no fill: Great Britain stays plain, and the line under the map says so. England and France were tried as Lives for a sentence of Wikipedia’s on where the two subspecies meet; a second reader took the lands for named in passing (round 3201), and both fills went.",
+  "The map, Spain: filled as its main part (map question 1 of 7 Dec 2026: a land of Europe as its main part), as Breeds, for the book’s words on breeding there.",
+  "The map, Germany: the book has the bird uncommon past one river of the north of Germany, unknown past another, and irregular. It was filled at first as Lives, read with the table’s row on a land the book calls rare (rare is not a straggler). A second reader, who is not given the table, took the words for limits only (round 3201); the fill went, and the words stand in the list of what is not drawn.",
+  "The map, Sweden: the book says the range scarcely reaches its south. Read as a limit with a hedge, not as a land the book calls scarce for the bird: not drawn, as the guide says of a limit. I was not sure the words are of the kind of the table’s row on a rare land.",
+  "The map, “in the south it is common”: the set has an area Southern Europe, but the book’s words are a direction and not that name; not drawn. Central Europe is no area of the set.",
+  "The map, Asia Minor: a land the book gives the bird for the winter. It was read at first with the table’s row on a land given for one season: Turkey was filled, with Winters as the legend’s word, Asia Minor taken as an older name of Turkey. That fill is taken out (answered on 16 December 2026: a land that a source names only as the end of a journey or of a spread in a season is not filled for those words): the book names Asia Minor among the places that migrants from the north go down to in winter. Its words stand in the map’s box as not drawn, with that reason.",
+  "The map, North Africa: the book’s “North Africa” was filled at first as the set’s area Northern Africa (earlier writers drew these words both ways; the table has no row for them). A second reader doubted it: the area holds Sudan and Western Sahara, which an 1899 book’s words may not cover (round 3201). The book’s words are listed as not drawn. I then filled the same area as Winters for the article’s sentence on where the birds winter, and its reader passed the place (round 3202). The one who called me had that fill taken out again: a reader’s doubt is not argued with by resting the same area on another sentence. North Africa is now not filled for either source, and the line under the map says so. The reason I was asked to give there (the set has that name only for an area that holds more lands than the words cover) was doubted by the reader of that line, whose grounds do not show the set (round 3205); the line now gives the reason its grounds carry, that neither Range line names a land of North Africa by itself. The reason of the set stands in “About this map”, beside the book’s words, where it was read true (round 3202).",
+  "The map, Palestine: not drawn, by the table’s row of 7 Dec 2026. The Mediterranean is a sea.",
+  "The map, Senegal: the book tells of examples got to the south of it. A far land that only the old book names (map question 2 of 7 Dec 2026), and a direction besides: not filled; the book’s words stand in the line under the map.",
+  "The map, Europe as a whole: the article’s opening has the bird across Europe. A fill of the whole continent for that sentence was tried once: the generator refuses it, since it would paint over the book’s fills of Ireland and Spain. The book’s fills stand, and the line under the map says that the map shows less than the first Range line.",
+  "The map, places from Wikipedia: Poland (clause “named”: the sentence on the range growing north) and Ukraine (as its main part, clause “end”: it joins Poland on the map). The South Caucasus is no area of the set.",
+  "Length: 60 statements and 1,125 words on the face by the generator’s count (59 and 1,115 before Northern Ireland was filled), above the guide’s aim; the Range takes about 330 of them (a legend of five places, two lines under the map, three lines). The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

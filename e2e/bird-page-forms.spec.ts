@@ -38,9 +38,13 @@ const bird = (row: Row) => row.CardType === 'Bird'
 // A bird with the part, on the page of which the site has a plate, and one whose page has none.
 const WITH_PART = first(row => bird(row) && hasPart(row) && row.id in PLATES)
 const WITH_PART_ALONE = first(row => bird(row) && hasPart(row) && !(row.id in PLATES))
-// Birds without the part: a name with an apostrophe on a page without a plate, a name with a letter
-// outside the plain Latin ones on a page with a plate; and a hummingbird.
-const APOSTROPHE = first(row => bird(row) && !hasPart(row) && nameOf(row).includes('\'') && !(row.id in PLATES))
+// Birds without the part: a page without a plate, a name with a letter outside the plain Latin ones on a
+// page with a plate; and a hummingbird. The page without a plate is that of a bird whose name has an
+// apostrophe, which the address has to escape, where the build has such a bird without the part, and
+// that of the first bird without the part and without a plate where it has none: what the tests of that
+// page hold of the block, of its words and of its link is so of either.
+const noPlate = (row: Row) => bird(row) && !hasPart(row) && !(row.id in PLATES)
+const NO_PLATE = first(row => noPlate(row) && nameOf(row).includes('\'')) ?? first(noPlate)
 const OTHER_LETTER = first(row => bird(row) && !hasPart(row) && /[^\x20-\x7e]/.test(nameOf(row)) && row.id in PLATES)
 const HUMMINGBIRD = first(row => row.CardType === 'Hummingbird' && !hasPart(row))
 const none = (what: string) => `the build has no ${what}`
@@ -130,7 +134,7 @@ const places = (page: Page) => page.evaluate(() => {
 // ---- a bird without the part ----
 
 const WITHOUT: [string, Card | null][] = [
-  ['a name with an apostrophe, no plate', APOSTROPHE],
+  ['no plate, and an apostrophe in its name where a bird has both', NO_PLATE],
   ['a letter outside the plain Latin ones, a plate', OTHER_LETTER],
   ['a hummingbird', HUMMINGBIRD],
 ]
@@ -333,7 +337,7 @@ async function openInGerman(page: Page, card: Card, part = false) {
 test('in another language the words are English, and say so, until the language has them; the addresses are the same', async ({
   page, context, baseURL,
 }) => {
-  test.skip(!APOSTROPHE || !WITH_PART, none('bird of each kind'))
+  test.skip(!NO_PLATE || !WITH_PART, none('bird of each kind'))
   // No language has these rows today. They are emptied by name all the same, and two are given a
   // text, so that the test is the same on the day a translator fills one.
   await germanWith(context, {
@@ -342,7 +346,7 @@ test('in another language the words are English, and say so, until the language 
   })
   await returning(context, baseURL, { language: 'de' })
 
-  await openInGerman(page, APOSTROPHE)
+  await openInGerman(page, NO_PLATE)
   const said = block(page).locator('.propose > *')
   await expect(said).toHaveText(['The bird', 'Über diesen Vogel gibt es noch keine Seite.', PROPOSE, NOTE])
   // The rows the language lacks are English and say so; the one it has says nothing.
@@ -351,8 +355,8 @@ test('in another language the words are English, and say so, until the language 
   await expect.poll(() => says(block(page).getByRole('link'))).toBe('en ltr')
   await expect.poll(() => says(block(page).locator('.propose-note'))).toBe('en ltr')
   // The address names the card as the English card prints it, and nothing of the visitor's language.
-  await expect(block(page).getByRole('link')).toHaveAttribute('href', proposes(APOSTROPHE))
-  expect(proposes(APOSTROPHE)).not.toMatch(/lang|=de\b/)
+  await expect(block(page).getByRole('link')).toHaveAttribute('href', proposes(NO_PLATE))
+  expect(proposes(NO_PLATE)).not.toMatch(/lang|=de\b/)
 
   await openInGerman(page, WITH_PART, true)
   // The part says that it is English, so the text the language lacks says nothing more, and the one
@@ -414,11 +418,11 @@ const keepHere = (page: Page, selector: string) => page.evaluate(selector => {
 const presses = (page: Page) => page.evaluate(() => (window as unknown as { formPresses: number }).formPresses)
 
 test('the keyboard reaches each link after what stands before it, and Enter presses it', async ({ page, context, baseURL }) => {
-  test.skip(!APOSTROPHE || !WITH_PART, none('bird of each kind'))
+  test.skip(!NO_PLATE || !WITH_PART, none('bird of each kind'))
   await returning(context, baseURL)
 
   // A bird without the part: the link that proposes a page is the stop before the first of the fan art.
-  await open(page, APOSTROPHE)
+  await open(page, NO_PLATE)
   await keepHere(page, 'app-propose-page a')
   const propose = block(page).getByRole('link')
   const next = page.locator('.card-page app-fan-art a[href]').first()
@@ -458,10 +462,10 @@ test('the keyboard reaches each link after what stands before it, and Enter pres
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit at ${width}x${height} each link takes its own presses`, async ({ page, isMobile }) => {
     test.skip(isMobile !== (width === 390), 'this size is the other project\'s')
-    test.skip(!APOSTROPHE || !OTHER_LETTER || !WITH_PART, none('bird of each kind'))
+    test.skip(!NO_PLATE || !OTHER_LETTER || !WITH_PART, none('bird of each kind'))
     await page.setViewportSize({ width, height })
 
-    for (const card of [APOSTROPHE, OTHER_LETTER]) {
+    for (const card of [NO_PLATE, OTHER_LETTER]) {
       await open(page, card)
       const { tried, missed } = await pressesMissed(page, '.card-page app-propose-page a')
       expect(missed, card.name).toEqual([])
@@ -490,10 +494,10 @@ async function withoutScripts(browser: Browser, baseURL: string) {
 test('a browser that runs no script is told the same by the address of a card without the part, and nothing by any other', async ({
   browser, baseURL,
 }) => {
-  test.skip(!APOSTROPHE || !HUMMINGBIRD || !WITH_PART, none('card of each kind'))
+  test.skip(!NO_PLATE || !HUMMINGBIRD || !WITH_PART, none('card of each kind'))
   const { context, plain, summary } = await withoutScripts(browser, baseURL)
 
-  for (const card of [APOSTROPHE, HUMMINGBIRD]) {
+  for (const card of [NO_PLATE, HUMMINGBIRD]) {
     expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
     const text = (await summary.innerText()).replace(/\s+/g, ' ')
     // The sentence, the link and the line under it, before the fan art.

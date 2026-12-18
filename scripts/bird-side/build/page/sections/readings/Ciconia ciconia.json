@@ -225,7 +225,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "Both parents feed the young. The stork has even been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
+   "line": "Both parents feed […]. The stork has even been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
    "key_sha256": "469018a87161852a6c58181624bbdddc93e7a5e78dc7eebc4a2e891e10ce504d",
    "note": "'both feed the young' and 'noted for tool […]'.",
    "rests_on": [
@@ -807,7 +807,7 @@
    "kind": "map",
    "round": "601",
    "verdict": "true",
-   "line": "On the map the areas “Belarus” and “Lithuania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus, 13,000 pairs in Lithuania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "line": "On the map the areas “Belarus” and “Lithuania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus, 13,000 pairs […] page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
    "key_sha256": "1fd492fc35d8438f70ed5c958dfcb158158ffa1e1a976b044743b00578852c58",
    "note": "The census counts breeding \"pairs\": \"20,000 pairs in […]\".",
    "rests_on": [
@@ -1211,6 +1211,20 @@
    "note": "'in Estonia there […]'. The hedge 'estimated' bears on the count, not on breeding there, so the sentence carries the Breeds fill.",
    "rests_on": [
     "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "29001",
+   "verdict": "true",
+   "line": "Both parents feed the young. The stork has been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
+   "key_sha256": "aca394c826025b097b3e9b54b92cac191f827b358bf2d52903ca3fcf1965fb69",
+   "note": "Grounds say 'both feed the young' and 'noted for tool […]'; the line restates both and adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Behaviour/p2/s4"
    ]
   }
  ]

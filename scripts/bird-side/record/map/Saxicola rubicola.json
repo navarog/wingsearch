@@ -1,0 +1,81 @@
+{
+ "bird": "Saxicola rubicola",
+ "fills": [
+  {
+   "area": "IRL",
+   "kind": "all-year",
+   "words": "In Ireland it is common and resident",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "breeding in Spain even in the hot plains below Seville",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "all-year",
+   "words": "Ireland",
+   "fact": "map4",
+   "why": "“it is common and resident”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "Poland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-UKR",
+   "kind": "lives",
+   "words": "Ukraine",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a resident in the greater part of our islands",
+   "why": "“our islands” is no name of a land; no area of the map’s set has it",
+   "fact": "nd1"
+  },
+  {
+   "words": "It breeds sparingly in the Orkneys, and is only a visitor to the Shetlands, but it is found to the extreme western limits of the Outer Hebrides, for I observed it on St. Kilda in August 1886",
+   "why": "the Orkneys, the Shetlands, the Outer Hebrides and St. Kilda are islands for which the map’s set has no area; in the Shetlands the book has the bird only as a visitor",
+   "fact": "nd2"
+  },
+  {
+   "words": "The northern range of the Stonechat in Europe is not nearly so extensive as that of the Whinchat, and scarcely reaches to the south of Sweden; while in the north of Germany the bird is uncommon beyond the Elbe and unknown beyond the Weser, as well as of irregular distribution",
+   "why": "limits: the book says how far north the range goes in Europe, that it scarcely reaches the south of Sweden, and that in the north of Germany the bird is uncommon beyond one river and unknown beyond another",
+   "fact": "nd3"
+  },
+  {
+   "words": "In Central Europe it is unaccountably local; but in the south it is common",
+   "why": "parts of a continent, told by their place in it: no area of the map’s set is called Central Europe, and “the south” is a direction",
+   "fact": "nd4"
+  },
+  {
+   "words": "the shores and islands of the Mediterranean, North Africa",
+   "why": "the Mediterranean is a sea; “North Africa” is a part of a continent told by a direction, and the map’s area Northern Africa holds lands that the book’s words may not cover",
+   "fact": "nd5"
+  },
+  {
+   "words": "Palestine",
+   "why": "the Palestine of an 1899 book is an old name of a region that may be a wider land than the area “State of Palestine” of the map’s set",
+   "fact": "nd7"
+  },
+  {
+   "words": "examples have been obtained to the south of Senegal",
+   "why": "the book says only that examples have been obtained there, and tells the place by a direction from a land (“to the south of”)",
+   "fact": "nd6"
+  },
+  {
+   "words": "Asia Minor",
+   "why": "the end of a journey in one season (“go down in winter to”): the book names this region among the places that migrants from the north go down to in winter, and such words fill no land",
+   "fact": "map3"
+  }
+ ]
+}

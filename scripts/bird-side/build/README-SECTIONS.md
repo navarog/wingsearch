@@ -32,7 +32,8 @@ a request to another host: the pages rest on files that were fetched once and ar
 | `tools/overlap.py` | The measure of how close a line is to a sentence: the longest run of words they share, the share of the line's words inside shared runs of three words or more, and the share of its words that stand in the sentence in the same order. |
 | `tools/sections_readings.py` | `hand-out <round> [slug…]` writes what a second reader is given (only what is not yet read true on its present words; for a “not found” note the whole article, lists and tables too); `merge <round> [slug…]` takes the answers back; `keep [file…]` writes a record of readings in the form that keeps no grounds. |
 | `tools/sections_scrub.py` | Says which rows of five words of a bird's article stand in the notes of its spec, and writes nothing; with `--write` it cuts them out. |
-| `tools/sections_handover.py <folder>` | Reads every text file of a folder that is to be handed over, but the pinned articles: no sentence of Wikipedia's whole (outside a marked block of a page), no path of a machine. `HANDOVER_NOT_READ` names files of the folder that are another's (a reviewer's notes) and are left out; the record says so. |
+| `tools/sections_handover.py <folder>` | Reads every text file of a folder that is to be handed over, but the pinned articles: no sentence of Wikipedia's whole (outside a marked block of a page, and but for a short sentence of another bird's article in a line that a second reader has read: `tools/sections_plain.py`), no path of a machine. `HANDOVER_NOT_READ` names files of the folder that are another's (a reviewer's notes) and are left out; the record says so. |
+| `tools/sections_plain.py` | The record of plain sentences (`page/sections/plain/<Scientific name>.json`): `hand-out <round> <slug…>` writes, for the pages named, every line that holds a sentence of five to seven words of another bird's article and has no reading on its present words; `merge <round> [slug…]` takes the answers into the record (a key is read once: a second answer is refused); `check` holds every file of the record against the lines as they stand today. It holds the one function that the checker and `tools/sections_handover.py` ask before they name such a sentence. |
 | `tools/sections_texts.py` | The texts of the pages for the translation line, their word counts beside the first layout's, and what each page shows of Wikipedia's own words. |
 | `tools/sections_status_count.py` | For a report: how many sentences of the pinned articles speak of a status by the generator's pattern, how many a spec names, which stand beside the status. Places and counts only. |
 | `tools/sections_fonts.py` | Writes `page/sections/fonts/fonts.json` from the font files' own character maps; `--check` holds the list on the disk against the files. Needs fontTools, with brotli; it is run when a font file is added, not to build a page. |
@@ -164,7 +165,8 @@ on the disk must be what the generator makes today. On top of that:
   names, and the sentence there must have the SHA-256 the record keeps; a figure must stand in its sentence
   with its unit and its hedge;
 - no file of the record holds a sentence of Wikipedia's: not `FACTS.tsv`, not the readings, not a spec's
-  notes;
+  notes (a sentence of five to seven words of another bird's article is let through in a line that a second
+  reader has read "true" for it, and is printed: `RULES-SECTIONS.md`, section 2);
 - a value of Wikidata's must stand in the pinned item with a reference of its own; a statement without one
   is never shown, nor one whose own source is a work this site links and never copies;
 - the status is Wikidata's with its year; every sentence of the article that speaks of a status is shown
