@@ -199,6 +199,59 @@ body {
     max-width: 1em;
 }
 
+// A symbol on its glow, in the text of a coloured power on a card (IconizePipe writes it so).
+// A card prints a soft glow under such a symbol: it reaches three quarters of the symbol's height
+// past the symbol on every side, lies under the letters beside it and lightens the band. The glow
+// is a picture of its own, a square 2.5 times the symbol's longer side with the symbol's place in
+// its middle.
+//
+// `.icon-slot` is the symbol's own box in the line. An inline block that has no line height of
+// its own is exactly as large as the picture in it and stands on the text's line as the picture
+// alone does, so no word is at another place for it.
+.icon-slot {
+    display: inline-block;
+    position: relative;
+    line-height: 0;
+}
+
+// The glow itself. A symbol's longer side is 1em (`.icon-image`), so the glow is 2.5em square, and
+// it is taken out of the flow: it takes no room in the line. Its middle is on the symbol's middle:
+// the middle of the slot, and 0.1em lower, which is how far `.icon-image` is moved down.
+// `z-index: -1` puts it under the letters, and `screen` lightens what is under it and leaves white
+// as it is, which is what the card's glow does to its band. Both go by the box that holds the text:
+// that box has to make a stacking order of its own, or the glow goes under the box's own ground,
+// and it has to cut what reaches out of it. A power's row on a card does both (bird-card.component.scss).
+.icon-glow {
+    position: absolute;
+    left: calc(50% - 1.25em);
+    top: calc(50% - 1.25em + 0.1em);
+    width: 2.5em;
+    height: 2.5em;
+    z-index: -1;
+    mix-blend-mode: screen;
+    pointer-events: none;
+}
+
+// The two symbols whose glow and sign are one picture, the card and the predator mark: the same
+// square, with the sign in its middle. It is shown 2.5em wide and high, and margins take back what
+// that is more than the plain picture, so that its place in the line is the plain picture's: 1em
+// high and as wide as the plain picture is. It is under the letters like a glow, and is not blended.
+.icon-image.icon-on-glow {
+    width: 2.5em;
+    height: 2.5em;
+    max-width: none;
+    max-height: none;
+    margin: -0.75em;
+    z-index: -1;
+    pointer-events: none;
+}
+
+// The plain picture of the card is 45 wide for 63 high.
+.icon-image.icon-on-glow-card {
+    margin-left: calc((45em / 63 - 2.5em) / 2);
+    margin-right: calc((45em / 63 - 2.5em) / 2);
+}
+
 .nobr {
   white-space: nowrap;
 }
