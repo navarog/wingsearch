@@ -81,7 +81,9 @@ and one pass a frame.
 the two sizes a condition starts from,
 every text with the card as its column,
 the order in which they give way,
-and the least sizes.
+the least sizes,
+and a scoring line for every step of the card's scoring,
+at the semicolon of a Chinese sentence as at the one of a Latin keyboard.
 `src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row of the bonus cards field's open list says (see "The suggestions of the bonus cards field"):
 for every bonus card its name,
 its condition,
@@ -95,7 +97,8 @@ the number first,
 words alone,
 two numbers in a step,
 a run of letters without a space,
-a picture's mark never parted);
+a picture's mark never parted,
+a step that ends at the semicolon of a Chinese sentence);
 and each text saying whether it is English.
 `src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
 as plain sums,
@@ -13897,6 +13900,12 @@ and the words of a step were broken on 37 cards.
   which two Automa cards have,
   is drawn as the table.
 - **The scoring is every step of `VP`, in the data's order, side by side** (`scoringSteps()` in the component cuts the line at its semicolons).
+  **A step ends at a semicolon, the one a keyboard of Latin letters types or the one a Chinese sentence writes** (`；`, U+FF1B; `STEP_END` in `src/app/bonus-card/step-end.ts`).
+  The card cuts its scoring line by the same rule (`getPointConditions()` in `bonus-card.component.ts`), so a card shows every step its row shows.
+  Until the rule knew the second semicolon, a Chinese line was one step: the card drew it up to its first number and nothing after it, and the row drew it as one step that was wider than the list.
+  The scoring lines of Chinese in simplified characters write that semicolon, and no other language's file has one.
+  A colon and a comma of either kind end no step.
+  The browser tests' measure of a row reads a card's steps by the same rule, which it takes from that file.
   A step is one block: its words and then its number with the feather, on one line, in the card's own faces.
   A block that has no room on a line goes to the next line whole.
   **A number never stands on a line alone**: it is kept on the line of the word next to it (`.keep`), the last word before it or, where the number comes first, the first word after it.

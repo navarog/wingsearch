@@ -60,6 +60,23 @@ describe('BonusCardComponent', () => {
       .toEqual([1050, 1051, 1054])
   })
 
+  it('draws a scoring line for every step, at the semicolon of a Chinese sentence as at the one of a Latin keyboard', () => {
+    const lines = (vp: string) => {
+      const card = render({ ...forestRanger(), VP: vp }).nativeElement as HTMLElement
+      // Each line as its parts say it, a number marked with #.
+      return [...card.querySelectorAll('.points > .condition')].map(line =>
+        [...line.querySelectorAll('.part')].map(part => (part.classList.contains('point') ? '#' : '') + part.textContent.trim()))
+    }
+    // The English line of the card, as it is.
+    expect(lines(forestRanger().VP).length).toBe(3)
+    // The same three steps as a Chinese line writes them, with the full-width semicolon and colon:
+    // each step is a line of its own, with its words and then its number.
+    expect(lines('3只连续的鸟：3[point]；4只连续的鸟：5[point]；5只连续的鸟：8[point]'))
+      .toEqual([['3只连续的鸟：', '#3'], ['4只连续的鸟：', '#5'], ['5只连续的鸟：', '#8']])
+    // The two semicolons in one line.
+    expect(lines('a: 1[point]；b: 2[point]; c: 3[point]').map(line => line[1])).toEqual(['#1', '#2', '#3'])
+  })
+
   it('has every text of the card fitted, and all of them with the card as their column', () => {
     const { wrapper, texts } = fits(forestRanger())
     expect(texts.map(text => text.of)).toEqual(['title', 'description', 'condition', 'condition', 'condition', 'explanation', 'percentage'])
