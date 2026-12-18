@@ -24,5 +24,6 @@
   { "code": "nb", "name": "norsk bokmål", "english": "Norwegian Bokmål", "dir": "ltr", "state": "listed" },
   { "code": "ro", "name": "română", "english": "Romanian", "dir": "ltr", "state": "listed" },
   { "code": "bg", "name": "български", "english": "Bulgarian", "dir": "ltr", "state": "listed" },
-  { "code": "el", "name": "Ελληνικά", "english": "Greek", "dir": "ltr", "state": "listed" }
+  { "code": "el", "name": "Ελληνικά", "english": "Greek", "dir": "ltr", "state": "listed" },
+  { "code": "ko", "name": "한국어", "english": "Korean", "dir": "ltr", "state": "listed", "offer": "이 사이트는 기계 번역으로 한국어로도 제공됩니다." }
 ]
