@@ -3102,6 +3102,7 @@ a plate whose painted scene was left out,
 a plate with a second species,
 hummingbirds,
 a bird whose map stands alone under its plate,
+where the build has such a bird,
 and five spread over the cards that have both.
 The gap is measured from the lower edge of the credit's last drawn line to the top of what follows the plate, and from 860px from the lower of the two columns' ends, the fan art's and the plate's.
 The ordinary distance is the same measure with no room held, which the test takes by setting the room to nothing on the open page and reading again.
@@ -3129,6 +3130,7 @@ With files that never answer the first page must be held for its limit and the n
 The next card opened from a page must have its credit when it is shown.
 A file that cannot be fetched must give the plate's place up before the page is shown.
 The credit of every plate that has a map alone under it must be no taller than the room of a late page, thirty cards a test, because no other test opens those pages for it.
+While every card with a plate has the part about the bird, no page has a map alone under its plate, and no test of such a page is made.
 And a page that ends with its plate must hold the room of the plate's column from 860px and none below it.
 [credit-room.ts](credit-room.ts) is what a test reads the room of a late credit with:
 it marks the open page as one that was shown before its credit came,
@@ -7088,6 +7090,14 @@ With 744 birds,
 on the same day,
 it is about a hundred-and-sixty-third longer again,
 nearly all of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 746 birds,
+on the same day,
+it is about a twenty-seven-hundred-and-nineteenth longer again:
+twelve tests more of `bird-side.spec.ts`,
+and four fewer each of `credits-gap.spec.ts` and of `sightings-maps.spec.ts`,
+which were tests of a bird whose page ended with its map of recorded sightings alone;
 no times were laid on its cut,
 and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
