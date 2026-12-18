@@ -24,7 +24,7 @@ describe('IconizePipe', () => {
   }
   const read = (host: HTMLElement) => host.textContent.replace(/\s+/g, '')
 
-  for (const mark of ['.', ',', ';', '-', '_', ')', '、', '。', '，', '：', '；', '！', '？', '）', '」', '』']) {
+  for (const mark of ['.', ',', ';', '-', '_', ')', '、', '。', '，', '：', '；', '！', '？', '）', '」', '』', '”']) {
     it(`keeps ${mark} on the line of the symbol before it`, () => {
       const host = drawn(`を得る[egg]${mark}次に`)
       const tied = host.querySelectorAll('span.nobr')
@@ -36,7 +36,8 @@ describe('IconizePipe', () => {
     })
   }
 
-  const NO_MARKS = [['a letter', 'を'], ['a space', ' '], ['a bracket that opens', '「'], ['a parenthesis that opens', '（'], ['a digit', '１']]
+  const NO_MARKS = [['a letter', 'を'], ['a space', ' '], ['a bracket that opens', '「'], ['a parenthesis that opens', '（'], ['a digit', '１'],
+    ['a quotation mark that opens', '“']]
   for (const [what, next] of NO_MARKS) {
     it(`ties a symbol to nothing before ${what}`, () => {
       const host = drawn(`[egg]${next}２個`)

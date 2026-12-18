@@ -300,6 +300,11 @@ describe('the language a visitor is shown', () => {
             ['nb-NO', 'nb'],
             ['no', 'nb'],
             ['ko-KR', 'ko'],
+            ['zh', 'zh-Hans'],
+            ['zh-CN', 'zh-Hans'],
+            ['zh-SG', 'zh-Hans'],
+            ['zh-Hans', 'zh-Hans'],
+            ['zh-Hans-CN', 'zh-Hans'],
         ]
 
         it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {
