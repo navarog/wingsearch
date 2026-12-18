@@ -138,6 +138,8 @@ function scriptOf(face: Face, code: string) {
     ofScript,
     card,
     cardName: card ? file.birds[card]['Common name'] as string : undefined,
+    /** Every bird's name that the language's file has. */
+    names: Object.entries(file.birds).map(([id, entry]) => ({ id, name: String(entry['Common name'] ?? '') })).filter(one => ofScript(one.name) >= 2),
     bonus,
     bonusName: (file.bonuses[bonus]?.Name ?? ENGLISH_BONUSES.find(one => String(one.id) === bonus)['Bonus card']) as string,
     typed,
@@ -876,6 +878,83 @@ test.describe('the lines of a card in a script that stacks marks', () => {
       // The line is the letters' own size at the most they can be, a pixel, and the record's share of the size they are fitted to.
       expect(text.line - text.size - 1, 'what the line has over its letters and a pixel').toBeGreaterThanOrEqual(parseFloat(face.line) * text.size - 0.05)
       expect(text.past, 'the text ends inside its row').toBeLessThanOrEqual(1)
+    })
+  }
+})
+
+// TWO TIGHT BOXES. The floating label of a field of the filters and the card's name in the bar of a
+// card's page are each one tight line that cuts off what leaves it, for the ellipsis of a text that
+// is too long. A mark that stands higher over its letter or hangs lower under it than a Latin
+// letter reaches was cut there. The ink is read, not the box: where the browser sets the text's
+// line, and how far the text's ink reaches up and down from its baseline in the element's own
+// list of families (a canvas's measureText), against the box and what it lets past (its
+// `overflow-clip-margin`, where it clips).
+test.describe('a mark that reaches out of a tight box', () => {
+  /** For each element: how far the ink of its text reaches past what the element shows, above and below. */
+  const inkPast = (page: Page, selector: string, text?: string) => page.evaluate(([selector, text]) => {
+    const read = [] as { text: string, over: number, under: number, tall: number }[]
+    for (const box of document.querySelectorAll<HTMLElement>(selector)) {
+      const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT)
+      let node = walker.nextNode()
+      while (node && !node.textContent.trim()) node = walker.nextNode()
+      if (!node) continue
+      if (text !== null) node.textContent = text
+      const range = document.createRange()
+      range.selectNodeContents(node)
+      const line = [...range.getClientRects()].find(rect => rect.width > 0.01 && rect.height > 0.01)
+      if (!line) continue
+      const style = getComputedStyle(node.parentElement)
+      const pen = document.createElement('canvas').getContext('2d')
+      pen.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`
+      const [ink, first] = [pen.measureText(node.textContent.trim()), pen.measureText(' ')]
+      // The line's box is the first family's: its baseline lies that family's ascent under the box's top.
+      const baseline = line.top + first.fontBoundingBoxAscent
+      const shown = box.getBoundingClientRect()
+      const cuts = getComputedStyle(box)
+      const past = /clip/.test(cuts.overflowY) ? parseFloat(/([\d.]+)px/.exec(cuts.getPropertyValue('overflow-clip-margin'))?.[1] ?? '0') : 0
+      read.push({
+        text: node.textContent.trim(),
+        over: Math.round(((shown.top - past) - (baseline - ink.actualBoundingBoxAscent)) * 100) / 100,
+        under: Math.round(((baseline + ink.actualBoundingBoxDescent) - (shown.bottom + past)) * 100) / 100,
+        tall: ink.actualBoundingBoxAscent + ink.actualBoundingBoxDescent,
+      })
+    }
+    return read
+  }, [selector, text ?? null] as const)
+
+  for (const script of SCRIPTS.filter(script => script.face.line)) {
+    const { code, english } = script
+
+    test(`in ${english} no mark of a field's label in the open filters is cut by the label's box`, async ({ page }) => {
+      await page.goto(`./?lang=${code}`)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      await openFilters(page)
+      await settled(page)
+      const labels = await inkPast(page, 'app-search .mat-mdc-form-field .mdc-floating-label')
+      expect(labels.length, 'the labels of the fields').toBeGreaterThan(0)
+      expect(labels.every(label => label.tall > 2), 'each label has ink').toBe(true)
+      expect(labels.filter(label => label.over > 0.5 || label.under > 0.5), 'the labels of which a mark is cut').toEqual([])
+    })
+
+    test(`in ${english} no mark of a card's name is cut in the bar of the card's page`, async ({ page }) => {
+      // The bar has the name from 560px of window.
+      test.skip(page.viewportSize().width < 560, 'a narrow window\'s bar has no name')
+      await page.goto(`card/${script.card}?lang=${code}`)
+      await expect(page.locator('.card-page h1')).toHaveText(script.cardName)
+      await settled(page)
+      // Every name of the language in the bar's own place, one after the other: the name's place is
+      // laid out whether it is shown or not, and a name that is put there is set as the page sets it.
+      const cut = [] as { name: string, over: number, under: number }[]
+      let deepest = 0
+      for (const { name } of script.names) {
+        const [bar] = await inkPast(page, 'app-card-page-bar .bar-name', name)
+        expect(bar, `the bar's name, "${name}"`).toBeTruthy()
+        deepest = Math.max(deepest, bar.under, bar.over)
+        if (bar.over > 0.5 || bar.under > 0.5) cut.push({ name, over: bar.over, under: bar.under })
+      }
+      expect(script.names.length, 'the names tried').toBeGreaterThan(50)
+      expect(cut, 'the names of which a mark is cut in the bar').toEqual([])
     })
   }
 })

@@ -6627,6 +6627,9 @@ set by the test before a card is drawn,
 with the text fitted anew and inside its row,
 and carries no such property on the English site;
 in a language whose family's record says `line` a line of a power text is taller by that share of its letters' size;
+in such a language no mark of a field's label in the open filters is cut by the label's box,
+and no mark of any bird's name of the language in the bar of a card's page,
+by the ink of the text and not by its box;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
@@ -16696,6 +16699,12 @@ Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under
   On a card's own page, where the letters are larger, two lines of a power text still share ink on five cards, 3.25 px deep at the most.
   A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
   Two lines of a flavour text share ink on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
+- **Two tight boxes let a mark reach out of them, in a language whose marks reach further than a Latin letter's** (`src/styles.scss`).
+  The floating label of a field of the filters and the card's name in the bar of a card's page are each one tight line.
+  Each cuts off what leaves its box, for the ellipsis of a text that is too long.
+  The top of a Thai tone mark that stands over a vowel sign was cut there, in the bar's name of 157 birds: 1.25 px of it, by the pixels of the page.
+  In Thai each box cuts 0.3em further out, and no size and no place changes.
+  The rule names its languages, and a language whose family is not cut is looked at for it in the change that brings it.
 
 ### What the service worker keeps for a visit without a connection
 

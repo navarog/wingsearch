@@ -439,6 +439,18 @@ mat-form-field.mat-mdc-form-field {
     }
 }
 
+// A script whose marks stand over and under its letters further than a Latin letter reaches. Two
+// boxes of the site are one tight line and cut off what leaves them, each for the ellipsis of a
+// text that is too long: the floating label of a field (MDC's `overflow: hidden`) and the card's
+// name in the bar of a card's page. A Thai tone mark that stands over a vowel sign lost its top in
+// the bar. In such a language each box cuts as far from itself as a mark reaches, and no nearer;
+// no size and no place changes.
+:lang(th) .mat-mdc-form-field .mdc-floating-label,
+:lang(th) app-card-page-bar .bar-name {
+    overflow: clip;
+    overflow-clip-margin: 0.3em;
+}
+
 // v9's hint was the theme's secondary text colour. MDC leaves it at body colour, which read as an
 // instruction rather than a hint.
 .mat-mdc-form-field-hint {
