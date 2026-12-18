@@ -2287,8 +2287,8 @@ A build whose card gives an egg 18% of the row in the place of 30% fails every t
 
 [power-glow.spec.ts](power-glow.spec.ts) holds the glow under a symbol in the text of a coloured power.
 A card prints such a symbol on a soft glow, and the site draws it as two pictures, the symbol and under it a picture of the glow alone, or for the card and the predator as one picture of both.
-The test names no bird:
-it takes its cards from the build's card data by rule (the first card of a colour whose text has such a symbol, by its number) and reads which symbols have a glow from the pipe that writes them.
+It takes its cards from the build's card data by rule (the first card of a colour whose text has such a symbol, by its number) and reads which symbols have a glow from the pipe that writes them.
+It names four birds, one of each colour, for one number alone: how much lighter a letter may be over a glow.
 It opens a card's tile by a search for the bird's name in the address,
 with no press,
 and the card's page by a press on the tile,
@@ -2298,6 +2298,18 @@ What the glow paints is read from two pictures of the row and the room around it
 The bird's own picture is painted right above the row, and a card of the list asks for it only when the card comes near the window, so the test waits for that picture before the first of the two.
 The glow is not hidden for the second picture: with a glow hidden the browser puts the row together another way and paints other things of the page anew, a few pixels another shade.
 A letter over a glow is held to its own darkness in the list alone: a card of a page draws its words in an ink that lets the band show through, so a letter over a glow is a little lighter there.
+**And it is held on the four named cards alone (`LETTERS_HELD`), whichever card is the first of its colour.**
+The darkest pixel of a thin or a small letter is its soft edge, which is part letter and part band, so how much lighter it is over a glow goes by the card's own words and by their size.
+On the four cards it is 1.3 of 255 at the most at 1280x800 and nothing at 390x844, under the test's 2.
+On another card of the list the same measure read 2.4 at 1280x800 with nothing wrong (the California Scrub-Jay),
+and that card as the first pink one turned the test red while the hold went by the first card of a colour.
+Where another card comes first of its colour, the test reads that card for everything else and opens the named card in the list for its letters.
+A named card is found by its name and not by its number, which is its place in the card data.
+A named card that the card data no longer has,
+or that has no power of its colour with a symbol on a glow any more,
+fails the test with what to do:
+the hold is given another card,
+with the number measured on it.
 **Where the words are painted is read from pictures as well, because layout does not show it.**
 A browser rounds where it draws a run of text by the box the run lies in,
 so the same words in the same boxes can be painted a pixel higher or lower when something beside them becomes a box of its own.

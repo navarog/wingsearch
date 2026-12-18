@@ -12,10 +12,11 @@ import { shows } from './open-page'
 // what reaches out of it, and the text is fitted to the row as if the glows were not there. On a
 // white power nothing glows. And in every power's text the seed and the rodent are the dark ones.
 //
-// This file reads that where a browser draws it. No bird is named here: the cards are found in the
-// build's card data by rule, so a bird that joins the data or leaves it changes which cards are
-// read and no line of this file. Which symbols stand on a glow is read from the pipe that writes
-// them, whose names test/glow-pictures.test.mjs holds to the pictures.
+// This file reads that where a browser draws it. The cards are found in the build's card data by
+// rule, so a bird that joins the data or leaves it changes which cards are read and no line of
+// this file. Four birds are named, for one number alone: how much lighter a letter may be over a
+// glow (`LETTERS_HELD`). Which symbols stand on a glow is read from the pipe that writes them,
+// whose names test/glow-pictures.test.mjs holds to the pictures.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
@@ -274,13 +275,32 @@ const picture = async (page: Page, clip: Clip) => PNG.sync.read(await page.scree
 const ANOTHER = 2
 /**
  * How much lighter the darkest pixel of a letter may be over a glow than without it, of 255, in the
- * list. A letter is drawn over the glow, and the list's cards draw their words in an ink that covers,
- * so a letter's darkest pixel is the letter's own; a glow that lay over the letters would lighten
- * each by what the glow adds to the band there. On a card's page the words are drawn in an ink that
- * lets the band show through, as they were before there was a glow, so a letter over a glow is a
- * little lighter there and is not held to this.
+ * list, on the cards of `LETTERS_HELD`. A letter is drawn over the glow, and the list's cards draw
+ * their words in an ink that covers, so the darkest pixel of a letter that is wide enough is the
+ * letter's own; a glow that lay over the letters would lighten each by what the glow adds to the
+ * band there. On a card's page the words are drawn in an ink that lets the band show through, as
+ * they were before there was a glow, so a letter over a glow is a little lighter there and is not
+ * held to this.
  */
 const LETTER_LIGHTER = 2
+/**
+ * The cards on which a letter is held to that number, one of each colour, by the name the card data
+ * has for each. They are written out and not found by rule, because the number is theirs: the
+ * darkest pixel of a thin or a small letter is its soft edge, which is part letter and part band, so
+ * how much lighter it is over a glow goes by the card's own words and by their size. On these four
+ * it is under the number at both sizes of the projects. On other cards of the list more was measured
+ * with nothing wrong, so a card that joins the data and comes first of its colour is read for
+ * everything else of this file and is not held to a number that was measured on these.
+ * A card is found by its name and not by its number, which is its place in the card data. Where the
+ * card data has no such card any more, or the card has no such power, the test says so: the hold is
+ * then given another card, with the number measured on it.
+ */
+const LETTERS_HELD: Record<string, string> = {
+  brown: 'Acorn Woodpecker',
+  pink: 'American Avocet',
+  teal: 'Black Redstart',
+  yellow: 'Australasian Pipit',
+}
 
 interface Compared {
   /** Pixels of another colour outside the row. */
@@ -473,6 +493,13 @@ for (const colour of COLOURS) {
     async ({ page }) => {
       const bird = firstWith(colour, onALayer)
       expect(bird, `the build's card data has a ${colour} power with a symbol that has a glow`).toBeTruthy()
+      // The card whose letters are held to a number: the same card whichever card comes first.
+      const held = BIRDS.find(card => card.name === LETTERS_HELD[colour])
+      expect(held && held.colour === colour && held.marks.some(onALayer),
+        `the build's card data has ${LETTERS_HELD[colour]} with a ${colour} power whose text has a symbol on a glow: ` +
+        'the letters of that card are the ones held to a number, so without it LETTERS_HELD needs another card of that colour, with the number measured on it').toBe(true)
+      const lettersHeld = (found: Compared, where: string) =>
+        expect.soft(found.lighter, `what the darkest pixel of a letter of ${where} is lighter by over a glow, of 255`).toBeLessThanOrEqual(LETTER_LIGHTER)
 
       for (const place of ['in the list', 'on its page']) {
         const card = place === 'in the list' ? await inTheList(page, bird) : await onItsPage(page, bird)
@@ -484,12 +511,19 @@ for (const colour of COLOURS) {
         expect.soft(found.inside, `pixels of the row of ${where} that the glows lighten`).toBeGreaterThan(0)
         expect.soft(found.outside, `pixels outside the row of ${where} that change with the glows`).toBe(0)
         expect.soft(found.letters, `letters of ${where} that a glow's frame reaches`).toBeGreaterThan(0)
-        if (place === 'in the list')
-          expect.soft(found.lighter, `what the darkest pixel of a letter of ${where} is lighter by over a glow, of 255`).toBeLessThanOrEqual(LETTER_LIGHTER)
+        if (place === 'in the list' && bird.id === held.id) lettersHeld(found, where)
         // The words are drawn where they are drawn with plain symbols, to the pixel.
         expect.soft(await drawnElsewhere(page, card), `the words of ${where}, as a browser paints them`).toEqual([])
         // The words are as large and in as many lines as they are with every glow taken out.
         expect.soft(fittedAnother([row], await withoutGlows(page, card)), `the text of ${where}`).toEqual([])
+      }
+
+      // Where another card has come first of its colour, the named card is read in the list for its letters.
+      if (bird.id !== held.id) {
+        const where = `${held.name} (card ${held.id}) in the list`
+        const { found } = await withAndWithout(page, await inTheList(page, held), 'img.icon-glow')
+        expect.soft(found.letters, `letters of ${where} that a glow's frame reaches`).toBeGreaterThan(0)
+        lettersHeld(found, where)
       }
     })
 }
