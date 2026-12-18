@@ -10194,7 +10194,9 @@ The other languages, in the order of the list:
   Canada Jay (card 475) and Qupanuaq (card 491) are cut at the lower edge of the card's tile,
   on a phone and in a wide window,
   and on the card's own page,
-  and the name of Emu (card 286) stands in the scientific name under it in the list on a phone.
+  and the names of Common Cuckoo (card 81),
+  European Robin (card 121) and Emu (card 286) stand in the scientific name under them in the list on a phone,
+  a pixel deep or more by the page's own pixels.
   Its letters are drawn by Noto Sans Thai, a family of its own that is not cut.
   The lines of its cards' fitted texts are taller than an English card's.
 - Hindi (`hi`):
@@ -10208,7 +10210,14 @@ The other languages, in the order of the list:
   It is held back as well:
   the flavour text of Northern Saw-Whet Owl (card 487) is cut at the lower edge of the card's tile on a phone,
   and on the card's own page,
-  and the names of Whooping Crane (card 250) and Whooper Swan (card 571) stand in the scientific name under them.
+  and the names of Barn Owl (card 22),
+  Eurasian Collared-Dove (card 108),
+  Mute Swan (card 173),
+  Whooping Crane (card 250) and Whooper Swan (card 571) stand in the scientific name under them,
+  a pixel deep or more by the page's own pixels:
+  the first four in the list on a phone,
+  Whooping Crane in a wide window's list and on its own page as well,
+  and Whooper Swan on its own page on a phone.
   Its letters are drawn by Noto Sans Devanagari, a family of its own that is not cut.
   The lines of its cards' fitted texts are taller than an English card's.
 
@@ -17328,6 +17337,7 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   `:lang()` sets the property for a language whose family's record says `line`, in em of the text's own size, beside the two properties of its faces in `src/_fonts.scss`.
   The fit then makes such a text smaller where its box does not hold the taller lines (see "Cards size their own typography with container queries").
   **The fit writes the line of a text that it makes smaller, and it writes the script's share into that line** (`lineOf()` in `fittext.directive.ts`).
+  It reads the property once for a fit, and not at every size the fit tries.
   It wrote such a line as the letters and a pixel alone at first, so exactly the texts that the taller line had made smaller had lines as tight as before.
   Where no language sets the property the fit writes a line as it always did.
   **Where no language sets the property a line is what it was**: `0px` is what is added, and every use of the property says so.
@@ -17336,15 +17346,28 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   by the ink of its letters and not by their boxes:
   a line's box says nothing of a mark that stands higher than the box or hangs under it.
   The record's `line` is what that measure came to.
-  **Thai's is 0.18em**, the least that leaves no two lines of a fitted text sharing ink on a card of the list.
+  **The ink was measured in two ways, and the two do not count alike.**
+  The first takes each letter with its marks, asks the browser how far its ink reaches, and counts two letters of two lines whose ink shares a quarter of a square pixel or more.
+  The second reads the page's own pixels: it paints a card's lines by turns and counts every pixel that two neighbouring lines both put ink into.
+  It counts a single pixel in which two marks touch, so it finds more than the first.
+  By the second no two lines of an English card share a pixel, in the list or on a card's page, at either size.
+  **Thai's is 0.18em**, the least that leaves no two lines of a fitted text sharing ink on a card of the list by the first measure.
   It was measured on 18 December 2026 on every card, in the list and on its own page, at both sizes, in the tests' browser.
   With the lines as they were, a tone mark of one line of a power text stood in a vowel under the line above it on 18 cards of a wide window's list, 2 px deep at the most.
   No two lines of a text of an English card share ink more than 0.75 px deep.
   With the taller line no fitted text of a Thai card of the list does.
   On a card's own page, where the letters are larger, no fitted text does either.
-  It reads the property once for a fit, and not at every size the fit tries.
+  By the page's pixels two lines of a Thai power text still touch on two cards of a wide window's list,
+  in one pixel each,
+  and on the own pages of three cards,
+  in six pixels at the most and never deeper than one pixel.
   A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
-  Two lines of a flavour text share ink on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
+  So two lines of a Thai flavour text share ink on some cards.
+  By the first measure they do on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
+  By the page's pixels they do on 20 cards of a phone's list and on 33 of a wide window's,
+  2 px deep at the most,
+  and on the own pages of 35 cards on a phone and of 19 in a wide window,
+  3 px deep at the most.
   **Hindi's is 0.16em.**
   It was measured the same day, the same way.
   With the lines as they were,
@@ -17354,7 +17377,13 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   1.25 px deep.
   With the taller line no fitted text of a Hindi card of the list does.
   On a card's own page no fitted text does either.
-  A Hindi flavour text keeps its line as well: two lines of one share ink on the own pages of 45 cards, 2.25 px deep at the most, and on no card of the list.
+  By the page's pixels two lines of a Hindi power text touch on one card of a phone's list, in two pixels.
+  A Hindi flavour text keeps its line as well.
+  By the first measure two lines of one share ink on the own pages of 45 cards, 2.25 px deep at the most, and on no card of the list.
+  By the page's pixels they do on 88 cards of a phone's list and on 74 of a wide window's,
+  2 px deep at the most,
+  and on the own pages of 161 cards on a phone and of 119 in a wide window,
+  2 px deep at the most.
 - **Two tight boxes let a mark reach out of them, in a language whose marks reach further than a Latin letter's** (`src/styles.scss`).
   The floating label of a field of the filters and the card's name in the bar of a card's page are each one tight line.
   Each cuts off what leaves its box, for the ellipsis of a text that is too long.
