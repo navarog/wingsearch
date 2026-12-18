@@ -10351,7 +10351,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (567 of the 704; see "The larger picture" under "The historical plates"):
+    where the plate has one (568 of the 705; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -17844,15 +17844,15 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-704 public-domain plates from old bird books (664 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+705 public-domain plates from old bird books (665 birds, 40 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 18.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 704 of the 747 bird and hummingbird cards (94.2%).
-567 of the 704 plates have a larger picture for a card's page as well,
+a plate for 705 of the 747 bird and hummingbird cards (94.4%).
+568 of the 705 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
 39.9 MB,
 which no list names and only that page asks for ("The larger picture" below).
-556 are files of Wikimedia Commons and 148 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+556 are files of Wikimedia Commons and 149 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 49 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 6 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
@@ -17921,7 +17921,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (268 kB, 27 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (51 of the 704 show no work,
+  artist · work · year (51 of the 705 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -17957,7 +17957,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 424 of the 704),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 425 of the 705),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -18031,7 +18031,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     (`last` and `died` beside a ground that rests on a year:
     the plate is in the public domain because it was published in the United States before 1929,
     and the credit does not leave out that its painter died less than 100 years ago).
-    Six plates of the pack have the first:
+    Seven plates of the pack have the first:
     the Orange-Breasted Bunting's (card 656),
     from the *Magasin de Zoologie*,
     the Ash-Throated Flycatcher's (card 16),
@@ -18042,13 +18042,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     from *Illustrations of Ornithology*,
     the Correndera Pipit's (card 622),
     from Portlock's *A Voyage Round the World*,
-    and the Chihuahuan Raven's (card 71),
+    the Chihuahuan Raven's (card 71),
+    from *Bird-Lore*,
+    and the Bronzed Cowbird's (card 52),
     from *Bird-Lore*;
     the record of each at the Internet Archive has no field that speaks of rights.
     Such a plate is allowed where the year of its ground was read and quoted,
     in one of two ways (the second answered on 13 December 2026):
     on the plate itself,
-    as the first of the six prints its year,
+    as the first of the seven prints its year,
     1841,
     and the fifth its own,
     1789;
@@ -18057,14 +18059,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     where no line read on the plate holds a later year,
     as the second,
     the third,
-    the fourth and the sixth quote theirs:
+    the fourth,
+    the sixth and the seventh quote theirs:
     the Ash-Throated Flycatcher's 1909 from the record's field "volume",
     where the print bears "- 1908 -" under the painter's signature,
     the Verdin's 1857 from the record's field "date",
     where the plate prints no year,
     the Spotted Towhee's 1826 from the record's field "date",
     where the plate prints no year,
-    and the Chihuahuan Raven's 1919 from the record's field "volume",
+    the Chihuahuan Raven's 1919 from the record's field "volume",
+    where the plate prints no year,
+    and the Bronzed Cowbird's 1920 from the record's field "volume",
     where the plate prints no year.
     A year quoted from another text carries no such plate, and neither does one that somebody typed; `test/plates.test.mjs` holds each such plate to that.
     No plate of the pack has the third today:
@@ -18549,9 +18554,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (82 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (83 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 59 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 60 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
   the volume's own lists of the birds collected and of its plates for card 700,
   and a second book for twenty-five cards).
@@ -19001,7 +19006,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  567 of the 704 plates have a larger picture: 567 from the scan's own pixels and none enlarged by an upscaler.
+  568 of the 705 plates have a larger picture: 568 from the scan's own pixels and none enlarged by an upscaler.
   137 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -19046,9 +19051,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    210 of the 331 plates that were edited after the cut have the larger picture of their edit.
+    211 of the 332 plates that were edited after the cut have the larger picture of their edit.
     17 have a scan that gives none worth its file.
-    **Each of the other 314 was looked at before it came in**,
+    **Each of the other 315 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -19691,11 +19696,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the leaf of the Bat Falcon's plate and the text of the scan of the book that the Bat Falcon's plate is from),
   one on the 14th (the leaf of the Mountain Bluebird's plate),
   and one on the 15th (the leaf of the Western House Martin's plate),
-  and the last eight on the 16th (the leaf of the Chihuahuan Raven's plate,
+  eight on the 16th (the leaf of the Chihuahuan Raven's plate,
   the record of the book that the Chihuahuan Raven's plate is from and the text of the scan of the book that the Chihuahuan Raven's plate is from,
   and the text of the scan of the book that the Australian Ibis's plate is from and the leaf with that book's list of plates,
   and the leaf with the list of plates of the book that the Bat Falcon's plate is from,
   and the record and the text of a scan of the book that the Common Pauraque's file is a page of),
+  and the last three on the 17th (the leaf of the Bronzed Cowbird's plate,
+  the record of the book that the Bronzed Cowbird's plate is from and the text of the scan of the book that the Bronzed Cowbird's plate is from),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -19905,6 +19912,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with quotes of two texts,
   and with anything else in it.
   No plate came in with the form itself.
+  The Bronzed Cowbird's plate (card 52) carries a note of that form since 18 December 2026, which came into the pack with it.
   `name-tie-unlettered`:
   the leaf of a book letters no name;
   the note has the name its own book gives the bird,
@@ -21206,6 +21214,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   No plate came in with the kind itself.
   The Mountain Quail's plate (card 588) carries the note since 15 December 2026, which came into the pack with it.
   The Chihuahuan Raven's plate (card 71) carries it since 17 December 2026 as well, which came into the pack with it.
+  The Bronzed Cowbird's plate (card 52) carries it since 18 December 2026 as well, which came into the pack with it.
   **One kind of 15 December 2026 is for a year from the page, whose part of the work the page does not name.**
   `part-of-work-not-named`:
   the year in the credit is the one the plate's own page gives in its date field,
@@ -22028,6 +22037,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `check-fetched.py` did not change for the kind: it finds the two lines in the fetched text of the scan as it finds every quote.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COPYRIGHT_LINE_IN_PRINT` in `plates.service.ts`).
   No plate came in with the kind itself.
+  The Bronzed Cowbird's plate (card 52) carries the note since 18 December 2026, which came into the pack with it.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
