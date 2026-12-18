@@ -65,6 +65,7 @@ import {
   NOTE_YEAR_BY_THE_WORKS_CATEGORY,
   NOTE_FILE_DATA_TERMS_OF_USE,
   NOTE_MAKER_INITIAL_UNSURE,
+  NOTE_NO_KNOWN_RESTRICTIONS,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2494,6 +2495,26 @@ describe('historical plates', () => {
           expect(groundFacts(noted(terms), lost)).toEqual([told])
         })
       })
+      // A file whose page says of rights only that no copyright restrictions are known (answered on 15 December 2026).
+      describe('a file whose page says of rights only that no copyright restrictions are known', () => {
+        const notice: PlateNote = { kind: 'no-known-restrictions' }
+        const told = 'The page of this scan says of rights only that no copyright restrictions are known: '
+          + 'it does not say that the plate is in the public domain, and it names no licence. '
+          + 'The plate is shown because the record of the volume it is from gives its year and its place of publication, '
+          + 'in the United States before 1929.'
+
+        it('says what the page says of rights and what it does not, and why the plate is shown', () => {
+          expect(groundFacts(noted(notice), english)).toEqual([told])
+          // It has no place, names nobody, and does not say that the plate is free of rights.
+          expect(NOTE_NO_KNOWN_RESTRICTIONS).not.toMatch(/\{\w+\}|free of|holder|holds/)
+        })
+
+        it('is said in a language\'s own sentence of the notice, which has no place to lose', () => {
+          const german = 'Die Seite des Scans sagt zu den Rechten nur, dass keine Einschränkungen bekannt sind.'
+          const said = (words: string) => words === NOTE_NO_KNOWN_RESTRICTIONS ? german : words
+          expect(groundFacts(noted(notice), said)).toEqual([german])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -2759,7 +2780,7 @@ describe('historical plates', () => {
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
-          'maker-initial-unsure']
+          'maker-initial-unsure', 'no-known-restrictions']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -543,7 +543,9 @@ LICENCE_BESIDES = ('of', 'holder', 'confirmed', 'title', 'notice', 'offered', 'f
 
 # What a source's own statement has to say, in the words sources use. Commons says it with a tag
 # (PD-old-100, PD-old-70); a library says it in a sentence, or in the status field of its record
-# ("Not in copyright", "NOT_IN_COPYRIGHT"). "No known copyright restrictions" alone is not it.
+# ("Not in copyright", "NOT_IN_COPYRIGHT"). "No known copyright restrictions" alone is not it: a record whose page
+# says only that comes on one ground, a publication in the United States before 1929, and only with the note that
+# quotes the year and the place of publication from the record of the volume (NO_KNOWN_RESTRICTIONS).
 PUBLIC_DOMAIN = re.compile(r'PD|[Pp]ublic domain|[Nn]ot in copyright|NOT_IN_COPYRIGHT')
 # The same statement where it speaks against a licence: beside a person's own picture or an account's own
 # work it is read however the page writes its capitals ("Public Domain Dedication", "PUBLIC DOMAIN").
@@ -2477,7 +2479,16 @@ FILE_DATA_TERMS_OF_USE = 'file-data-terms-of-use'
 # readings do not give alike is for initials away from the maker's line, and the kinds for a maker's line that was
 # not read for certain refuse a record that quotes the line's words as read on the plate.
 MAKER_INITIAL_UNSURE = 'maker-initial-unsure'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE)
+# A file whose page says of rights only that no copyright restrictions are known (answered on 15 December 2026). The
+# page states neither the public domain nor a licence: its box on rights is a notice, which says that the organization
+# that put the picture there may have reasons for determining that no known copyright restrictions exist. Such a plate
+# comes on the ground of a publication in the United States before 1929 only where a fetched page gives the year and
+# the place of publication in words: the record of the volume the plate is from, which the file's page names. The note
+# quotes the words of the page's box, the page's words that name the volume, and the two fields of the volume's record
+# that give the year and the place. It says what the page says of rights and what it does not, and why the plate is
+# shown: not that the plate is free of rights everywhere, and not who holds any.
+NO_KNOWN_RESTRICTIONS = 'no-known-restrictions'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -8084,6 +8095,119 @@ def initial_unsure_problems(record, note, kinds):
                      f'is given nowhere outside square brackets, not in a field of its own, not in a sentence and not as a letter '
                      f'that it may be')
     return found
+# The words of a notice that no copyright restrictions are known, as a page's box on rights and a record's
+# "pageSays.licence" have them; the words of a term that forbids the use; and a field of the record of a volume at the
+# Internet Archive as that record's file writes it ("volume":"v. 18 (1916)"), which is how a record of the pack quotes
+# such a field from a page that is not its own, so that the check of the fetched files finds it letter for letter.
+NO_RESTRICTIONS_KNOWN = re.compile(r'no known copyright restrictions', re.I)
+FORBIDS_THE_USE = re.compile(r'all rights reserved|non-?commercial|no derivative|may not be|not be (?:used|reproduced|copied)'
+                             r'|permission (?:is |was |must be )?(?:required|needed|obtained)|©', re.I)
+FIELD_AS_WRITTEN = re.compile(r'"([\w-]+)":"(.*)"')
+
+
+def no_known_restrictions_problems(record, note, kinds):
+    """A note on a file whose page says of rights only that no copyright restrictions are known (NO_KNOWN_RESTRICTIONS,
+    answered on 15 December 2026).
+
+    The record stands on the ground of a publication in the United States before 1929, is of a file of Wikimedia
+    Commons, has no licence, and its "pageSays.licence" is the notice and nothing else. The note quotes ("quotes"):
+    the words of the page's box on rights ("gives": "rights", with the field of the plate's own page), which hold the
+    notice; words of the plate's own page that name the volume, by the item of its record at the Internet Archive; the
+    year of publication ("gives": "year") and the place of publication ("gives": "place"), each a field of that
+    volume's record as the record's file writes it ("in": the record's address), and each a quote that the record
+    itself has under "read.date" and under "read.publishedIn". The year is one year, the year of the ground
+    ("evidence.latest"), earlier than 1929; the place is a place in the United States.
+
+    What each refusal reads. A licence: "licence", and the words of "pageSays.licence", of "read.licence", of
+    "read.rights" and of the note's quotes. A term that forbids the use: the same words. The year: the note's quote
+    and "evidence.latest". The place: the note's quote. That the quoted words stand on their pages, and that each
+    page is a row of the fetch table, is held by the check of the fetched files, which reads them."""
+    kind, found = note['kind'], []
+    says = record.get('pageSays') or {}
+    statement = text(says.get('licence'))
+    if record.get('ground') != 'us-before-1929':
+        found.append(f'"notes" ({kind}): the note is for a record on the ground us-before-1929, a publication in the United States before '
+                     f'{US_PUBLISHED_BEFORE}, and this record\'s ground is {record.get("ground")}: no other ground takes a page that states '
+                     f'neither the public domain nor a licence')
+    if from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page has a box on rights; what the record of a book '
+                     f'holds of rights stands under "pageSays.rights" or "pageSays.licence"')
+    if not NO_RESTRICTIONS_KNOWN.fullmatch(statement):
+        found.append(f'"pageSays.licence": {statement!r} is not the page\'s notice that no copyright restrictions are known ("no known '
+                     f'copyright restrictions", and nothing else): the note says that the page says of rights only that')
+    if record.get('licence') is not None:
+        found.append(f'"notes" ({kind}): the record has a licence ("licence"): the note is for a page that states no licence')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        gives = lambda what: [quote for quote in quotes if quote.get('gives') == what]
+        rights, years, places = gives('rights'), gives('year'), gives('place')
+        spoken = [statement] + [quote['words'] for quote in quotes] + quoted(record, 'licence') + quoted(record, 'rights')
+        stated = licences_in(' | '.join(spoken))
+        forbids = [words for words in spoken if FORBIDS_THE_USE.search(words)]
+        own = lambda quote: text(quote.get('field')) and 'in' not in quote
+        read = record.get('read') or {}
+        has = lambda name, quote: any(isinstance(entry, dict) and entry.get('in') == quote.get('in') and text(entry.get('words')) == quote['words']
+                                      for entry in read.get(name) or [])
+        if any(set(quote) - {'field', 'in', 'words', 'gives'} or quote.get('gives') not in (None, 'rights', 'year', 'place') for quote in quotes):
+            found.append(f'"notes" ({kind}): a quote has its words, the field of the plate\'s own page ("field") or the address of the other '
+                         f'page ("in"), and what it gives where it gives one of the three ("gives": "rights", "year" or "place"), and nothing else')
+        elif stated:
+            found.append(f'"notes" ({kind}): the words quoted for what the page says of rights state a licence ({", ".join(map(title, stated))}): '
+                         f'the note is for a page that states no licence; a plate under a licence has it in its record ("licence")')
+        elif forbids:
+            found.append(f'"notes" ({kind}): the words quoted for what the page says of rights hold a term that forbids the use '
+                         f'({forbids[0]!r}): such a plate is not shown')
+        elif not rights or not all(own(quote) for quote in rights):
+            found.append(f'"notes" ({kind}): the words of the page\'s box on rights are quoted from the plate\'s own page, with their field '
+                         f'("field", and "gives": "rights"), and from no other page: words on rights that are not the page\'s say nothing of it')
+        elif not any(NO_RESTRICTIONS_KNOWN.search(quote['words']) for quote in rights):
+            found.append(f'"notes" ({kind}): the words quoted from the page\'s box on rights do not say that no known copyright restrictions '
+                         f'exist: the note quotes the notice itself')
+        elif len(years) != 1 or len(places) != 1:
+            found.append(f'"notes" ({kind}): one quote gives the year of publication ("gives": "year") and one the place ("gives": "place"): '
+                         f'the plate comes on this ground only where a fetched page gives both in words')
+        else:
+            year, place = years[0], places[0]
+            written = [FIELD_AS_WRITTEN.fullmatch(quote['words']) for quote in (year, place)]
+            volume = re.fullmatch(re.escape(RECORD_OF_A_SCAN) + r'([\w.-]+)', text(year.get('in')))
+            in_figures = re.findall(r'(?<!\d)\d{4}(?!\d)', written[0].group(2)) if written[0] else []
+            if not volume or place.get('in') != year.get('in') or not all(written):
+                found.append(f'"notes" ({kind}): the year and the place are each a field of the record of the volume at the Internet Archive '
+                             f'("in": {RECORD_OF_A_SCAN}<item>), of one record, as the record\'s file writes the field ("volume":"v. 18 '
+                             f'(1916)"): a year or a place that no fetched page gives in words carries no plate')
+            elif len(in_figures) != 1:
+                found.append(f'"notes" ({kind}): the field quoted for the year ({year["words"]!r}) holds {len(in_figures)} years in figures: '
+                             f'it gives one year, the year of publication')
+            elif int(in_figures[0]) >= US_PUBLISHED_BEFORE:
+                found.append(f'"notes" ({kind}): the field quoted for the year gives {in_figures[0]}, which is not before {US_PUBLISHED_BEFORE}')
+            elif int(in_figures[0]) != (record.get('evidence') or {}).get('latest'):
+                found.append(f'"notes" ({kind}): the field quoted for the year gives {in_figures[0]}, and the year of the record\'s ground '
+                             f'("evidence.latest") is {(record.get("evidence") or {}).get("latest")}')
+            elif not PLACE_IN_THE_UNITED_STATES.search(written[1].group(2)):
+                found.append(f'"notes" ({kind}): the field quoted for the place ({place["words"]!r}) names no place in the United States '
+                             f'(New York, Philadelphia, Washington or Boston; another city is added to the import first)')
+            elif not has('date', year) or not has('publishedIn', place):
+                found.append(f'"notes" ({kind}): the quote for the year is one the record has under "read.date", and the quote for the '
+                             f'place one it has under "read.publishedIn": the note rests on what the record itself quotes for its ground')
+            elif not any(own(quote) and volume.group(1) in quote['words'] for quote in quotes):
+                found.append(f'"notes" ({kind}): no words quoted from the plate\'s own page name the volume whose record is quoted '
+                             f'({volume.group(1)}): the record of the volume is the one the file\'s page names')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no sentence on who holds a right, or on whether the plate '
+                     f'is free of rights, is typed into a note')
+    return found
+
+
+def published_on_a_notice(record):
+    """Whether the record is the ONE more case of the ground of a publication in the United States before 1929
+    (answered on 15 December 2026): the page of the file says of rights only that no copyright restrictions are
+    known, and the record carries the note for that (NO_KNOWN_RESTRICTIONS) in its form, with the year and the place
+    of publication quoted from the record of the volume. A record without the note, or with a note that does not
+    hold, is refused as every record whose source does not state the public domain."""
+    note = note_of(record, NO_KNOWN_RESTRICTIONS)
+    return note is not None and not no_known_restrictions_problems(record, note, [other.get('kind') for other in notes_of(record)])
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -8462,6 +8586,9 @@ def notes_problems(record):
         elif kind == MAKER_INITIAL_UNSURE:
             # The line as each of two readers read it, the doubted initial in square brackets in both, the words of the record of the book for its creator and the words of the person's page for the name and the years.
             found += initial_unsure_problems(record, note, kinds)
+        elif kind == NO_KNOWN_RESTRICTIONS:
+            # The words of the page's box on rights, the page's words that name the volume, and the two fields of the volume's record that give the year and the place of publication.
+            found += no_known_restrictions_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -8815,7 +8942,11 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
                          f'public domain, and no ground rests on it: the ground {record["ground"]} rests on what the source says')
     elif (not PUBLIC_DOMAIN.search(statement) and record.get('ground') != CC0
           and (record.get('ground') is not None or record.get('licence') is None)
-          and not account_on_years_read(record) and not confirmed_on_years_read(record)):
+          and not account_on_years_read(record) and not confirmed_on_years_read(record)
+          # ONE more case (answered on 15 December 2026): the page of a file says of rights only that no copyright
+          # restrictions are known, the record stands on a publication in the United States before 1929, and its note
+          # for that holds: the year and the place are quoted from the record of the volume (published_on_a_notice()).
+          and not published_on_a_notice(record)):
         found.append('"pageSays.licence": the source\'s own statement that the plate is in the public domain '
                      '(or "pageSays.rights": "none" where its record states no rights at all, "notice" where it holds a '
                      'copyright notice and nothing else about rights)')

@@ -3743,6 +3743,37 @@ beside the note for a maker's line that was not read for certain,
 twice in a record,
 and on a file of Wikimedia Commons;
 and it holds the kind's sentence to giving no initial.
+It runs the import on the ONE more case of the ground of a publication in the United States before 1929,
+for a file whose page says of rights only that no copyright restrictions are known,
+on a file of the pack on that ground,
+changed:
+which passes with the kind alone in its credit and the ground it had,
+also with more words of the page quoted,
+and is refused without the note,
+in the import's words for a source that does not state the public domain,
+as a record of the pack whose statement is taken away is,
+on another ground,
+with a statement of the page that is more than the notice,
+with a licence in the record,
+in the words quoted under `read.licence`,
+under `read.rights` or in the note's own quotes,
+with a term that forbids the use in the note's quotes or under `read.rights`,
+with words on rights of another page or with none,
+with words of the box that do not say it,
+without the year or without the place,
+with a year that only the plate's own page gives,
+with a year and a place of two records,
+with a year typed without its field,
+with a field that holds two years,
+with a year that is not before 1929 or is not the year of the ground,
+with a place that is not in the United States,
+with a year that the record does not quote under `read.date` or a place that it does not quote under `read.publishedIn`,
+with a page that names another volume,
+with a sentence typed into it,
+with a quote that gives something else,
+with nothing quoted,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -21723,6 +21754,46 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The import takes such a record without the note as well: the note is written because a visitor is told what was not read for certain.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_INITIAL_UNSURE` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **One kind of note that was answered on 15 December 2026 is the ONE more case of the ground of a publication in the United States before 1929.**
+  `no-known-restrictions`:
+  the page of a file of Wikimedia Commons states neither the public domain nor a licence;
+  its box on rights is a notice that the organization that put the picture there may have reasons for determining that no known copyright restrictions exist;
+  the import refuses every other record whose source does not state the public domain,
+  and takes such a record on the ground `us-before-1929`,
+  and on no other,
+  where it carries this note;
+  the note quotes the words of the page's box on rights,
+  words of the page that name the volume the plate is from,
+  and the two fields of that volume's record at the Internet Archive that give the year and the place of publication,
+  each as the record's file writes the field and each a quote that the record has under `read.date` and under `read.publishedIn`;
+  the credit is given the kind alone,
+  and its sentence says that the page says of rights only that no copyright restrictions are known,
+  that it does not say that the plate is in the public domain and names no licence,
+  and that the plate is shown because the record of the volume gives its year and its place of publication,
+  in the United States before 1929.
+  It does not say that the plate is free of rights everywhere, or who holds any.
+  **A licence and a term that forbids the use are looked for wherever a record keeps what its page says of rights**:
+  `licence`,
+  `pageSays.licence`,
+  `read.licence`,
+  `read.rights` and the note's own quotes.
+  The import refuses the note on another ground,
+  on a leaf of a book,
+  where `pageSays.licence` is more than the notice,
+  where any of those words state a licence or hold a term that forbids the use,
+  where the words on rights are of another page than the plate's own or do not hold the notice,
+  without the year or the place,
+  with a year or a place that is no field of one record of a volume,
+  with a field that holds two years,
+  a year of 1929 or later or another year than the ground's,
+  with a place that is not in the United States,
+  where the year or the place is not a quote of the record,
+  where no words of the plate's own page name the volume,
+  and with anything typed into it.
+  **A record without the note, or with a note that does not hold, is refused as before**: a note is never a way round the rule.
+  `check-fetched.py` did not change for the kind: it finds the quoted fields in the fetched record of the volume as it finds every quote.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NO_KNOWN_RESTRICTIONS` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
@@ -22229,7 +22300,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or 70,
   years ago (a `PD-old-100` or `PD-old` tag on Commons, a sentence elsewhere);
   `us-before-1929` needs the year and `publishedIn`,
-  and for a book the record's publisher field quoted for the place;
+  and for a book the record's publisher field quoted for the place,
+  and for a file whose page says of rights only that no copyright restrictions are known the note `no-known-restrictions`,
+  which quotes the year and the place from the record of the volume the file's page names;
   `printed-by-1849` needs one year,
   1849 or earlier,
   quoted from the volume or,

@@ -341,7 +341,7 @@ The ground says what must be true. The record says where that was read.
 |---|---|---|---|
 | `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 528 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | 54 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
+| `us-before-1929` | the plate was published in the United States before 1929 | 54 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first). ONE more case (answered on 15 December 2026): a file of Wikimedia Commons whose page says of rights only that no copyright restrictions are known, with the note `no-known-restrictions`, which quotes the year and the place from the record of the volume the file's page names (below) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 58 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 24 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
@@ -3142,6 +3142,15 @@ the line's words as read on the plate, without the initials, and the record of t
 its creator with both initials. The credit names that maker and says that the second initial was
 not read for certain (`maker-initial-unsure`); the doubted initial is given nowhere outside the
 square brackets of the note's two readings.
+*A file whose page says of rights only that no copyright restrictions are known* (answered on 15
+December 2026). The page of a file of Wikimedia Commons states neither the public domain nor a
+licence: its box on rights is a notice, which says that the organization that put the picture
+there may have reasons for determining that no known copyright restrictions exist. Such a plate
+comes on one ground, a publication in the United States before 1929, and only where the record
+of the volume it is from, which the file's page names, gives the year and the place of
+publication in words. The credit says what the page says of rights and what it does not, and why
+the plate is shown (`no-known-restrictions`); it does not say that the plate is in the public
+domain by its page's word.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3288,6 +3297,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `year-by-the-works-category` | a file whose page gives no date and stands in a category for files whose date is missing, on a ground that does not rest on its year; the page of the category of its work at Wikimedia Commons gives the book's publication date, and the record of a scan of a copy of the book at the Internet Archive gives the same year as its date | the words of the file's own page that show that it gives no date, with their field; the words of the page of the work's category, as the record quotes them for its date; and the date and the title of the record of one scan, whose title is the category's name | "The page of this scan gives no date. The year in the credit is the one that the page of the book's category at Wikimedia Commons and the record of a scan of a copy of the book at the Internet Archive give for the book; which printing of the book the scan shows was not read." |
 | `file-data-terms-of-use` | a file whose page shows a table of the file's embedded data, of which rows name a library as the file's provider, its source and its author and two rows hold addresses on that library's site, under words that speak of a copyright statement and of terms of use; the plate stands on a ground of its own, and the credit names the library | the library's name as the credit has it, and the three rows that name it and the two that hold an address, each by its name and its value, each a row the record quotes under `pageSays.embedded` | "The data inside the scan's file name … as the file's provider, its source and its author, and hold two addresses on that library's site, under the words …. The plate is shown on the ground its credit names." |
 | `maker-initial-unsure` | a leaf of a book whose small line names its maker with two initials before the name and says that this one drew the plate and put it on stone; two readers read the name, the line's words and the first initial alike, and neither read the second initial for certain; the record of the book names its creator with both initials | the line as each of the two readers read it, the doubted initial in square brackets in both, and the words of the record of the book for its creator and of the person's page for the name and the years, as the record quotes them for the year of death; the doubted initial is given nowhere outside square brackets | "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials." |
+| `no-known-restrictions` | a file of Wikimedia Commons whose page states neither the public domain nor a licence: its box on rights is a notice that no known copyright restrictions exist; the record stands on the ground of a publication in the United States before 1929, and the record of the volume the plate is from, which the file's page names, gives the year and the place of publication | the words of the page's box on rights (`"gives": "rights"`), words of the page that name the volume, and the two fields of the volume's record that give the year (`"gives": "year"`) and the place (`"gives": "place"`), each as the record's file writes the field and each a quote that the record has under `read.date` and under `read.publishedIn` | "The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -4972,6 +4982,53 @@ for certain stand as they were: they refuse a record that quotes the line's word
 the plate, and the kind for small initials that two readings do not give alike is for initials
 away from the maker's line. No plate came in with the kind itself, and the rule is shown on the
 made-up leaf of a book.
+### A file whose page says of rights only that no copyright restrictions are known
+
+**`no-known-restrictions`** (answered on 15 December 2026) is the ONE more case of the ground
+`us-before-1929`. Every other record of a file of Wikimedia Commons quotes its page's own
+statement that the plate is in the public domain (`pageSays.licence`), and the import refuses a
+record without one. A page can say less: its box on rights is a notice that the organization
+that put the picture there may have reasons for determining that no known copyright restrictions
+exist, and it states no licence. Such a record is taken on the ground of a publication in the
+United States before 1929, and on no other, where it carries this note:
+
+```json
+"pageSays": { "licence": "no known copyright restrictions" },
+"read": { "date": [{ "field": "Date", "words": "1916" },
+                   { "in": "https://archive.org/metadata/amadeupvolume05exam", "words": "\"volume\":\"v. 5 (1916)\"" }],
+          "publishedIn": [{ "in": "https://archive.org/metadata/amadeupvolume05exam", "words": "\"publisher\":\"New York City : Example Co.\"" }] },
+"notes": [{ "kind": "no-known-restrictions",
+            "quotes": [{ "field": "Licensing", "gives": "rights", "words": "The uploading organization may have various reasons for determining that no known copyright restrictions exist" },
+                       { "field": "Description", "words": "Identifier: amadeupvolume05exam" },
+                       { "in": "https://archive.org/metadata/amadeupvolume05exam", "gives": "year", "words": "\"volume\":\"v. 5 (1916)\"" },
+                       { "in": "https://archive.org/metadata/amadeupvolume05exam", "gives": "place", "words": "\"publisher\":\"New York City : Example Co.\"" }] }]
+```
+
+The year and the place are each a field of the record of the volume at the Internet Archive,
+quoted as the record's file writes the field, its name with its value, so that
+`check-fetched.py` finds the words in the fetched file as it finds every quote; the record of
+the volume is a row of the fetch table. Each is a quote that the record itself has for its
+ground, under `read.date` and under `read.publishedIn`. The year is one year, the year of the
+ground (`evidence.latest`), earlier than 1929, and the place is one of the import's places in
+the United States. Words of the file's own page name the volume, by the item of its record.
+
+**What each refusal reads.** A licence is looked for wherever a record keeps what its page says
+of rights: in `licence`, in the words of `pageSays.licence`, of `read.licence` and of
+`read.rights`, and in the note's own quotes. A term that forbids the use is looked for in the
+same words. The import refuses the note on another ground; on a leaf of a book, whose record
+says what it holds of rights in its own fields; where `pageSays.licence` is more than the
+notice; where any of those words state a licence or hold a term that forbids the use; where the
+words on rights are of another page than the plate's own or do not hold the notice; without the
+year or without the place; with a year or a place that is no field of one record of a volume;
+with a field that holds two years, a year of 1929 or later or another year than the ground's;
+with a place that is not in the United States; where the year or the place is not a quote of
+the record; where no words of the plate's own page name the volume; and with anything typed
+into it. **A record without the note is refused as before**, in the import's words for a source
+that does not state the public domain, and so is one whose note does not hold: a note is never
+a way round the rule. The sentence says what the page says of rights and what it does not, and
+why the plate is shown; it does not say that the plate is free of rights everywhere, or who
+holds any. No plate came in with the kind itself, and the rule is shown on a file of the pack
+on that ground, changed.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

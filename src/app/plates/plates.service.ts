@@ -240,6 +240,7 @@ export type PlateNote =
   | { kind: 'year-by-the-works-category' }
   | { kind: 'file-data-terms-of-use', library: string, under: string }
   | { kind: 'maker-initial-unsure' }
+  | { kind: 'no-known-restrictions' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1107,6 +1108,17 @@ export const NOTE_FILE_DATA_TERMS_OF_USE = phrase('The data inside the scan\'s f
 export const NOTE_MAKER_INITIAL_UNSURE = phrase('The print\'s small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.')
 
 /**
+ * A file whose page says of rights only that no copyright restrictions are known (answered on 15
+ * December 2026): the page states neither the public domain nor a licence, and the plate is shown on
+ * the ground of a publication in the United States before 1929 because the record of the volume it
+ * is from gives its year and its place of publication. The sentence has no place. It says what the
+ * page says of rights and what it does not, and why the plate is shown: not that the plate is free
+ * of rights everywhere, and not who holds any.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NO_KNOWN_RESTRICTIONS = phrase('The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1284,6 +1296,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'file-data-terms-of-use': return { text: NOTE_FILE_DATA_TERMS_OF_USE, place: '{library}', fill: note.library, second: { place: '{under}', fill: note.under } }
     case 'maker-initial-unsure': return { text: NOTE_MAKER_INITIAL_UNSURE }
+    case 'no-known-restrictions': return { text: NOTE_NO_KNOWN_RESTRICTIONS }
     default: return null
   }
 }
