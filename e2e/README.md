@@ -629,6 +629,19 @@ a language that is written in no Latin,
 Cyrillic or Greek letters has a family of its own,
 which only a page in that language asks for,
 and Japanese is the first (Noto Sans JP, cut to the characters of the site's Japanese texts and the kana a visitor types).
+**The tests of a language are made from the record.**
+`scripts/fonts/script-faces.json` names the families and their languages,
+and the spec makes its tests of loading,
+of drawing and of a visit without a connection once for each language of it:
+a language that joins the record has them by its entry and copies no test.
+What a test needs of a language it reads from the language's own files:
+its name and the sentence that offers it from the list,
+the first bird whose name and power text are written in the script,
+that has a plate and whose name finds no other card,
+the first bonus card with a name in the script,
+and for a family that is cut the letters that the record says are typed and that no text has.
+Its first test fails on a language of the record that has no such bird.
+What follows tells the tests by Japanese.
 Loading comes first.
 An English visit must ask for exactly the font files it asked for before there was such a font,
 on the list and on a card's page:
@@ -647,7 +660,7 @@ may add one file,
 the font of those names,
 and files of Jost;
 it must add no script's font,
-and the Japanese name in its row must be drawn by the font of the names.
+and the name of each language of the record must be drawn whole by the font of the names in its row.
 The picker's button stands among the filters, so the test shows them before it reads the fonts the page has: what is added after that is the picker's alone.
 A line that offers Japanese on an English page,
 which the test brings about with a list of languages of its own ([made-up-languages.ts](made-up-languages.ts)) and a browser that asks for Japanese,
@@ -661,6 +674,7 @@ and requires the name to be drawn by the font of the names with no script's font
 then it lets the file go and requires the same of the name on the Japanese page.
 (The test of the open picker does not see the button's list of families: on an English page the button says "English".)
 A page in Japanese must ask for the script's file once, on the list and then on a card's page, which sets Japanese at two weights and in italics through four rules that name the one file.
+It must ask for no other script's file.
 And a visitor who has read the site in Japanese must have the font when they come back without a connection:
 the test lets the service worker register,
 waits until the worker has what it fetches by itself and what the page handed it,
@@ -693,7 +707,9 @@ With a file of the texts' characters alone the test fails and names the font of 
 It types no kanji: a kanji that no text of the site has is the device's.
 No text of the three views may end sideways past what cuts it off.
 That is a coarse look: the fit of a text to its line of a card is held by the cards' own specs.
-One test draws a line of Japanese on a canvas and counts its ink:
+One test draws the language's own name twice on a canvas,
+which is letters that the family's file holds whatever the texts are,
+and counts its ink:
 weight 300 is drawn as 400 and weight 900 as 700,
 the family's second name is weight 700 whatever is asked for,
 and italics are the same picture as upright.

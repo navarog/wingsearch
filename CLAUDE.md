@@ -1204,15 +1204,16 @@ one that the translation adds,
 one that is kept in one row and added in another,
 and one that also stands in a card's text,
 in the species links or in the language's name);
-the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
+the gate is tried on made-up languages in a folder of temporary files,
+which borrow each family of the record that is cut in its turn (a letter that the script's file lacks,
 a letter outside its family's range,
 a language whose script has no family,
 a letter that the record says is typed and the file lacks,
-a name with a character more),
+and for each language of the record a name with a character more),
 and has to name the character,
 the file its text is in and what to run;
-the Japanese family holds every kana,
-which a visitor types,
+a family that is cut holds every letter that the test says a visitor types in it,
+which for Japanese is every kana,
 whether a text of the site has it or not;
 `src/_fonts.scss` declares every family of `scripts/fonts/script-faces.json` as the record says and ties it to its languages;
 every list of families of a stylesheet that ends in a generic family names the script's property before it,
@@ -6542,27 +6543,32 @@ and that no other language downloads the two files that see to it,
 in each family a card sets a text in and in each weight and style the site asks for,
 that no text of a bird's page and of a bonus card's dialog is left to a font of the device,
 and that a page in English asks for no Greek file,
-`e2e/script-fonts.spec.ts` checks the fonts of other scripts (an English visit asks for the font files it asked for before there was one,
+`e2e/script-fonts.spec.ts` checks the fonts of other scripts,
+with its tests of a language made once for each language of `scripts/fonts/script-faces.json`,
+from that language's own files (an English visit asks for the font files it asked for before there was one,
 on the list and on a card's page;
 the open picker,
-and a line that offers Japanese on an English page,
+and a line that offers such a language on an English page,
 add the font of the languages' names and no script's font;
-the picker's button that names Japanese on a page that is still English,
+the picker's button that names such a language on a page that is still English,
 its language's file held back,
 is drawn by the font of the names and asks for no script's font;
-a page in Japanese asks for its script's file once,
-and a visitor who has read the site in Japanese has the font when they come back without a connection;
-in Japanese no character of a tile,
+a page in the language asks for its script's file once,
+and for no other script's,
+and a visitor who has read the site in the language has the font when they come back without a connection;
+in the language no character of a tile,
 of a card's page with its fold open,
 or of the open filter panel is left to a font of the device,
-which the look is held to on a tile whose lists of families leave Japanese to the device,
+which the look is held to on a tile whose lists of families leave the script to the device,
 and no text reaches sideways out of its box;
-a word typed in kana that no Japanese text of the site has is drawn by the script's family alone,
+a word of the letters that the record says are typed and that no text of the language has,
+which for Japanese are kana,
+is drawn by the script's family alone,
 in the search field,
 where the page says the search back and,
 while the site has the rules question page,
 in the rules question box;
-a Japanese name in a title face is drawn at weight 700 and a text in italics upright;
+a name in the language in a title face is drawn at weight 700 and a text in italics upright;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
