@@ -443,10 +443,13 @@ mat-form-field.mat-mdc-form-field {
 // boxes of the site are one tight line and cut off what leaves them, each for the ellipsis of a
 // text that is too long: the floating label of a field (MDC's `overflow: hidden`) and the card's
 // name in the bar of a card's page. A Thai tone mark that stands over a vowel sign lost its top in
-// the bar. In such a language each box cuts as far from itself as a mark reaches, and no nearer;
-// no size and no place changes.
+// the bar; in Hindi the top of a vowel sign over a label was cut, and a vowel sign under a letter
+// of a name in the bar. In such a language each box cuts as far from itself as a mark reaches,
+// and no nearer; no size and no place changes.
 :lang(th) .mat-mdc-form-field .mdc-floating-label,
-:lang(th) app-card-page-bar .bar-name {
+:lang(th) app-card-page-bar .bar-name,
+:lang(hi) .mat-mdc-form-field .mdc-floating-label,
+:lang(hi) app-card-page-bar .bar-name {
     overflow: clip;
     overflow-clip-margin: 0.3em;
 }

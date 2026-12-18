@@ -57,8 +57,9 @@ address, and the font file carries the credit and the address.
 | `noto-sans-kr-ko-wght.woff2` | Noto Sans KR, weights 400 to 700, the characters of the site's Korean texts and the letters a Hangul syllable is typed from | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansKR-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-kr` 5.3.1 | `files/noto-sans-kr-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `87092e5f6184c668246c9b44a385d85556f118974bcd56d696f00ea7ec0873d1` |
 | `noto-sans-sc-zh-hans-wght.woff2` | Noto Sans SC, weights 400 to 700, the characters of the site's texts in simplified Chinese | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansSC-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-sc` 5.3.1 | `files/noto-sans-sc-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `514924a13c0e12e268b66fecf763ec2a4b2abe4d4c4630e1e8d3c31c9d5f7cf6` |
 | `noto-sans-tc-zh-hant-wght.woff2` | Noto Sans TC, weights 400 to 700, the characters of the site's texts in traditional Chinese and the letters of Zhuyin | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansTC-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-tc` 5.3.1 | `files/noto-sans-tc-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `4540c5a5eb3c0645f7424ed3ac9cc20874cb991ec53d8e4ee08448831ccbc4d0` |
+| `noto-sans-devanagari-hi-wght.woff2` | Noto Sans Devanagari, weights 400 to 700, every Devanagari letter and mark with the family's layout tables | The Noto Project Authors, by the file's own copyright notice | OFL-1.1 | `NotoSansDevanagari-OFL.txt` | https://github.com/notofonts/devanagari | `@fontsource-variable/noto-sans-devanagari` 5.3.0 | `files/noto-sans-devanagari-devanagari-wght-normal.woff2`, the weight axis limited | `4f18d2a40541bd76401ea7bf3e69b63e50c005377279a273a583d0f8f7afb56a` |
 | `noto-sans-thai-th-wght.woff2` | Noto Sans Thai, weights 400 to 700, every Thai letter and mark with the family's layout tables | The Noto Project Authors, by the file's own copyright notice | OFL-1.1 | `NotoSansThai-OFL.txt` | https://github.com/notofonts/thai | `@fontsource-variable/noto-sans-thai` 5.3.0 | `files/noto-sans-thai-thai-wght-normal.woff2`, the weight axis limited | `0bb1005adb19d2c126542c886edd75f4f63d3013c213199e8f13e7263cb5f596` |
-| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP, Noto Sans KR, Noto Sans SC, Noto Sans TC and Noto Sans Thai at weight 400 | Adobe and, for Noto Sans Thai, The Noto Project Authors, by the files' own copyright notices; the packages of the first four name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts, https://github.com/notofonts/thai | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1, `@fontsource-variable/noto-sans-sc` 5.3.1, `@fontsource-variable/noto-sans-tc` 5.3.1, `@fontsource-variable/noto-sans-thai` 5.3.0 | the files each family's own file is made from, the glyphs of the names' characters put together, with the layout tables of a family that is not cut | `326aa63abbc85edb357a2dc90ee2b29efb4f417241792d36a79c498b42eacecd` |
+| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP, Noto Sans KR, Noto Sans SC, Noto Sans TC, Noto Sans Thai and Noto Sans Devanagari at weight 400 | Adobe and, for Noto Sans Thai and Noto Sans Devanagari, The Noto Project Authors, by the files' own copyright notices; the packages of the first four name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts, https://github.com/notofonts/thai, https://github.com/notofonts/devanagari | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1, `@fontsource-variable/noto-sans-sc` 5.3.1, `@fontsource-variable/noto-sans-tc` 5.3.1, `@fontsource-variable/noto-sans-thai` 5.3.0, `@fontsource-variable/noto-sans-devanagari` 5.3.0 | the files each family's own file is made from, the glyphs of the names' characters put together, with the layout tables of a family that is not cut | `27280bfd61ad88c434429a7b38a4989c2ad8ee6cbb407ab035a50a6ef6012a90` |
 
 What each one is used for:
 
@@ -268,7 +269,7 @@ every device and on some devices none. A language in such a script has a family 
 taken from an npm package like the fonts above, and a page asks for the family's file only when
 the page is in that language. Japanese is the first, with Noto Sans JP. Korean has Noto Sans KR,
 Chinese in simplified characters Noto Sans SC and Chinese in traditional characters Noto Sans TC.
-Thai has Noto Sans Thai.
+Thai has Noto Sans Thai and Hindi Noto Sans Devanagari.
 
 | Package | Version | Licence file in the package | SHA-256 of the package tarball |
 |---|---|---|---|
@@ -277,6 +278,7 @@ Thai has Noto Sans Thai.
 | `@fontsource-variable/noto-sans-sc` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansSC-OFL.txt` | `95a11c5bbacd9995d94fc8cf964ee687307aacf20957ca6a4a16077519388163` |
 | `@fontsource-variable/noto-sans-tc` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansTC-OFL.txt` | `8b71fb2cedb863e26379ee441c9d3ee56bbbbb4b4d2d508df23f54ab164dbf6d` |
 | `@fontsource-variable/noto-sans-thai` | 5.3.0 | `LICENSE` (OFL-1.1), here `NotoSansThai-OFL.txt` | `9b3fb4ac74ddc4ec1064a606735dba08bc639450869e08a08a0115bfba964705` |
+| `@fontsource-variable/noto-sans-devanagari` | 5.3.0 | `LICENSE` (OFL-1.1), here `NotoSansDevanagari-OFL.txt` | `b5e77b55d96a5918e559193773490a7a5dd0e512e6354c93103a058ff8996ac0` |
 
 **The record** is `scripts/fonts/script-faces.json`, one entry a family. The two scripts that make
 the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
@@ -376,6 +378,13 @@ and 130 glyphs in 15,636 bytes. Its `range` is the Thai block, the joiners and t
 width, the dotted circle that a mark without a letter stands on, and the three signs that the
 package's own stylesheet gives the file beside them. Its `line` is `0.18em`.
 
+Hindi's family is Noto Sans Devanagari, made the same way from
+`noto-sans-devanagari-devanagari-wght-normal.woff2`: 231 characters and 769 glyphs in 85,292
+bytes. The glyphs beyond the characters are the joined and reordered forms that the layout tables
+put in a letter's place. Its `range` is the Devanagari block and the blocks of its Vedic and
+extended signs, the joiners and the space of no width, the dotted circle and the rupee's sign.
+Its `line` is `0.16em`.
+
 ```sh
 # in an empty folder, with the fontTools and brotli that scripts/requirements.txt pins
 mkdir pkg && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-jp@5.3.2)" -C pkg
@@ -389,8 +398,10 @@ mkdir tc && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-tc@5.3.
 scripts/fonts/script-subset.py zh-Hant tc/package/files
 mkdir thai && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-thai@5.3.0)" -C thai
 scripts/fonts/script-subset.py th thai/package/files
+mkdir deva && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-devanagari@5.3.0)" -C deva
+scripts/fonts/script-subset.py hi deva/package/files
 # the font of the languages' names, below: the folder of every family that gives it a character
-scripts/fonts/language-names.py pkg/package/files kr/package/files sc/package/files tc/package/files thai/package/files
+scripts/fonts/language-names.py pkg/package/files kr/package/files sc/package/files tc/package/files thai/package/files deva/package/files
 ```
 
 Run again, each gives the same file byte for byte, and with `--check` each writes nothing and
@@ -438,8 +449,8 @@ that is in another language, and must not make that page fetch a script's font. 
 `i18n/languages.json` that lie in the range of the language's family, each glyph that family's at
 weight 400, and nothing else: today the three characters of 日本語, the 19 of Korean's name and of
 the sentence that offers Korean, 16 of the name of Chinese in simplified characters and of its
-sentence, 6 of the name of Chinese in traditional characters and of its sentence, and the 31 of
-Thai's name and of its sentence, in 9,968 bytes. The characters of a family that is not cut come with that family's layout tables for them
+sentence, 6 of the name of Chinese in traditional characters and of its sentence, the 31 of
+Thai's name and of its sentence and the 29 of Hindi's, in 23,992 bytes. The characters of a family that is not cut come with that family's layout tables for them
 and with the glyphs those tables put in a character's place, or the name of a language that joins
 its letters would be another word there. The font keeps the lines of its first family: fonts that
 are put together take the highest ascent and the lowest descent of them all, and a family with

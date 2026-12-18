@@ -54,6 +54,17 @@
       "cut": false,
       "range": "U+02D7, U+0303, U+0331, U+0E00-0E7F, U+200B-200D, U+25CC",
       "line": "0.18em"
+    },
+    {
+      "family": "Noto Sans Devanagari",
+      "languages": ["hi"],
+      "file": "noto-sans-devanagari-hi-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-devanagari",
+      "version": "5.3.0",
+      "from": "noto-sans-devanagari-devanagari-wght-normal.woff2",
+      "cut": false,
+      "range": "U+0900-097F, U+1CD0-1CFF, U+200B-200D, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09",
+      "line": "0.16em"
     }
   ],
   "names": {

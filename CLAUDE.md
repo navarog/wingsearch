@@ -16433,6 +16433,7 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
 Chinese in simplified characters has Noto Sans SC, from `@fontsource-variable/noto-sans-sc` 5.3.1, under the same licence.
 Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/noto-sans-tc` 5.3.1, under the same licence.
 Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under the same licence.
+Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari` 5.3.0, under the same licence.
 [src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
 
 - **The record is `scripts/fonts/script-faces.json`**,
@@ -16586,9 +16587,12 @@ Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under
   the 19 of Korean's name and of the sentence that offers Korean,
   16 of the name of Chinese in simplified characters and of the sentence that offers it,
   6 of the name of Chinese in traditional characters and of its sentence,
-  and the 31 of Thai's name and of its sentence,
-  with Noto Sans Thai's layout tables for them,
-  in 9,968 bytes.
+  the 31 of Thai's name and of its sentence,
+  and the 29 of Hindi's,
+  each with its family's layout tables for them,
+  in 23,992 bytes.
+  **हिन्दी is three letters, a sign that joins two of them, and a vowel sign that is drawn before the letter it follows.**
+  Without Noto Sans Devanagari's layout tables the font drew another word.
   **A character that two languages share has one glyph there, that of the family the first of them in the list's order took it from.**
   本 stands in 日本語 and in the sentence that offers Chinese in simplified characters, so that sentence has it in Noto Sans JP's shape; the script says so for each such character.
   The two kinds of Chinese share 中 and 文 of their names and nine more characters of their sentences, each in Noto Sans SC's shape, which is the earlier of the two in the list.
@@ -16617,6 +16621,7 @@ Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under
   So does a page in Chinese in simplified characters: the script's, 469,984 bytes, and the font of the names.
   And a page in Chinese in traditional characters: the script's, 540,620 bytes, and the font of the names.
   A page in Thai asks for the script's file, 15,636 bytes, and the font of the names.
+  A page in Hindi asks for the script's file, 85,292 bytes, and the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
@@ -16679,6 +16684,12 @@ Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under
   Its range is the Thai block, the joiners and the space of no width, the dotted circle that a mark without a letter stands on, and three signs that the package's stylesheet gives the file.
   Thai is written without spaces between its words, and a browser breaks its lines at the words it knows.
   No Thai text of a card left its box sideways when every card was measured.
+  **Hindi's family is Noto Sans Devanagari.**
+  It is the package's file `noto-sans-devanagari-devanagari-wght-normal.woff2` with its weights limited: 231 characters and 769 glyphs in 85,292 bytes.
+  The letters of a Hindi word are joined and put in order by the family's layout tables, which is what the glyphs beyond its characters are for.
+  Its range is the Devanagari block and the blocks of its Vedic and extended signs, the joiners and the space of no width, the dotted circle, and the rupee's sign.
+  **No Hindi text of the site has a joiner** (U+200C, U+200D).
+  One that is typed is in the family's range and in its file, so the family draws it, as nothing, and the letters around it are shaped by the family as well.
 - **The lines of a script that stacks marks.**
   A card sets its texts in lines as tall as their letters and one pixel.
   That is right for Latin letters and too tight for a script whose marks stand over and under its letters: a mark under a letter of one line then stands in a mark over a letter of the next.
@@ -16699,11 +16710,23 @@ Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under
   On a card's own page, where the letters are larger, two lines of a power text still share ink on five cards, 3.25 px deep at the most.
   A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
   Two lines of a flavour text share ink on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
+  **Hindi's is 0.16em.**
+  It was measured the same day, the same way.
+  With the lines as they were,
+  a vowel sign over one line of a bonus card's condition stood in a sign under the line above it,
+  1.75 px deep at the most,
+  and so did two lines of a power text,
+  1.25 px deep.
+  With the taller line no fitted text of a Hindi card of the list does.
+  On a card's own page two lines of a fitted text still share ink on four cards, 2.25 px deep at the most.
+  A Hindi flavour text keeps its line as well: two lines of one share ink on the own pages of 45 cards, 2.25 px deep at the most, and on no card of the list.
 - **Two tight boxes let a mark reach out of them, in a language whose marks reach further than a Latin letter's** (`src/styles.scss`).
   The floating label of a field of the filters and the card's name in the bar of a card's page are each one tight line.
   Each cuts off what leaves its box, for the ellipsis of a text that is too long.
   The top of a Thai tone mark that stands over a vowel sign was cut there, in the bar's name of 157 birds: 1.25 px of it, by the pixels of the page.
   In Thai each box cuts 0.3em further out, and no size and no place changes.
+  In Hindi the top of a vowel sign over a label of the filters was cut, 2 px of it, and so was a vowel sign under a letter of a name in the bar.
+  In Hindi each box cuts 0.3em further out as well.
   The rule names its languages, and a language whose family is not cut is looked at for it in the change that brings it.
 
 ### What the service worker keeps for a visit without a connection

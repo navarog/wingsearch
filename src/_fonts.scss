@@ -552,7 +552,7 @@
     font-weight: 400;
     font-display: swap;
     src: url('assets/fonts/site-language-names.woff2') format('woff2');
-    unicode-range: U+0E01, U+0E04, U+0E07, U+0E0B, U+0E14-0E15, U+0E17, U+0E19-0E1B, U+0E20-0E23, U+0E25, U+0E27, U+0E29, U+0E2D, U+0E32, U+0E35, U+0E37, U+0E39, U+0E40-0E44, U+0E47-0E49, U+0E4C, U+3002, U+4E2D, U+4E3A, U+4E5F, U+4F53, U+4F9B, U+5668, U+63D0, U+6587, U+65E5, U+672C, U+673A, U+6A5F, U+70BA, U+7248, U+7AD9, U+7B80, U+7DB2, U+7E41, U+7FFB, U+8A9E, U+8B6F, U+8BD1, U+9AD4, U+ACC4, U+ACF5, U+AD6D, U+AE30, U+B294, U+B2C8, U+B2E4, U+B3C4, U+B429, U+B85C, U+BC88, U+C0AC, U+C5B4, U+C5ED, U+C73C, U+C774, U+C81C, U+D2B8, U+D55C, U+FF0C;;
+    unicode-range: U+0902, U+0905, U+0907, U+0909, U+0915, U+091F, U+0926-0928, U+092A, U+092C-0930, U+0932, U+0935-0936, U+0938-0939, U+093E-0942, U+0947-0948, U+094D, U+0964, U+0E01, U+0E04, U+0E07, U+0E0B, U+0E14-0E15, U+0E17, U+0E19-0E1B, U+0E20-0E23, U+0E25, U+0E27, U+0E29, U+0E2D, U+0E32, U+0E35, U+0E37, U+0E39, U+0E40-0E44, U+0E47-0E49, U+0E4C, U+3002, U+4E2D, U+4E3A, U+4E5F, U+4F53, U+4F9B, U+5668, U+63D0, U+6587, U+65E5, U+672C, U+673A, U+6A5F, U+70BA, U+7248, U+7AD9, U+7B80, U+7DB2, U+7E41, U+7FFB, U+8A9E, U+8B6F, U+8BD1, U+9AD4, U+ACC4, U+ACF5, U+AD6D, U+AE30, U+B294, U+B2C8, U+B2E4, U+B3C4, U+B429, U+B85C, U+BC88, U+C0AC, U+C5B4, U+C5ED, U+C73C, U+C774, U+C81C, U+D2B8, U+D55C, U+FF0C;;
 }
 
 // Korean: Noto Sans KR, cut to the characters of the site's Korean texts and the letters a syllable is typed from.
@@ -725,4 +725,47 @@
     --script-face: 'Noto Sans Thai';
     --script-name-face: 'Noto Sans Thai Bold';
     --script-line: 0.18em;
+}
+
+// Hindi: Noto Sans Devanagari, whole, with its layout tables. A script that joins its letters is not cut.
+@font-face {
+    font-family: 'Noto Sans Devanagari';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans Devanagari'), url('assets/fonts/noto-sans-devanagari-hi-wght.woff2') format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CFF, U+200B-200D, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Noto Sans Devanagari';
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans Devanagari'), url('assets/fonts/noto-sans-devanagari-hi-wght.woff2') format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CFF, U+200B-200D, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Noto Sans Devanagari Bold';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans Devanagari Bold'), url('assets/fonts/noto-sans-devanagari-hi-wght.woff2') format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CFF, U+200B-200D, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+    font-family: 'Noto Sans Devanagari Bold';
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans Devanagari Bold'), url('assets/fonts/noto-sans-devanagari-hi-wght.woff2') format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CFF, U+200B-200D, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+:lang(hi) {
+    --script-face: 'Noto Sans Devanagari';
+    --script-name-face: 'Noto Sans Devanagari Bold';
+    --script-line: 0.16em;
 }
