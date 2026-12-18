@@ -1,0 +1,740 @@
+{
+ "bird": "Geothlypis trichas",
+ "slug": "common-yellowthroat",
+ "name": "Common Yellowthroat",
+ "sources": {
+  "wikipedia": "Common_yellowthroat",
+  "wikidata": "Q281555"
+ },
+ "why": [
+  "The lead is the male’s black mask: the article describes it and says that females seem to choose by it, and a 1903 book names the bird for it. The bird has no picture: the packet names no figure of its book that the build can cut, so the page opens with its lead.",
+  "The article gives the bird’s measures only in a list, which a page does not cite, so the size is one line in the 1903 book’s own figures. The article is fullest on migration: the one number it gives there, how far ahead of the females the males reach one island, is drawn as a bar under Voice and travel, and the rest stands under the map and among the fun facts. The map is the 1903 book’s for the United States, and Wikipedia’s for Canada, Mexico, the West Indies and Central America."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The black mask",
+   "tiles": [
+    {
+     "line": {
+      "id": "mask1",
+      "say": "A grown male wears a black mask. It runs from the sides of his neck over his eyes and forehead, and above it has an edge of white or grey.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "mask2",
+      "say": "The female looks much the same, but she has no black mask and is paler underneath.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "mask2b",
+      "say": "A male in his first year has a faint black mask. By spring it has turned fully dark.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mask3",
+      "say": "It seems that females like males with bigger masks better.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mask4",
+      "say": "A 1903 book describes a broad black mask on the front and sides of the male’s head, and gives “Black-masked Warbler” as one of the bird’s names.",
+      "on": [
+       "look1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "len-book",
+      "say": "A 1903 book gives the bird’s length as 4.75 to 5.00 and its “extent” as 6.50 to 6.90. It names no unit there.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a small songbird, one of the New World warblers. Back, wings and tail are olive, throat and chest are yellow, and the belly is white.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Young birds look much like a grown female.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A 1903 book on the male in summer: the upper parts are rich olive, turning greyish on the head and brightest on the rump; chin, throat and breast are rich yellow.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "subsp",
+      "say": "Thirteen subspecies are recognised. They differ mainly in the pattern on the males’ faces and in how bright the yellow underside is. The south-western ones are yellowest underneath, and brightest.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in marshes and in other wet places where the plants grow low and thick.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may also turn up in other places with thick shrubs. Dry places have it less often.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book calls it an abundant and familiar bird of shrubbery and underbrush.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually catches its insects among thick plants, and sometimes in the air.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3–5 eggs",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 4–6",
+         "to": "eggs 4–6"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a cup and sits among low plants.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the nest is on the ground or near it, usually carefully hidden, large, and built of any rubbish.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, says a 1903 book, are white, rather thinly sprinkled with several shades of brown, mostly at the large end. Their markings, size and shape vary a great deal.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Father and mother both bring food to the young.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "cow1",
+      "say": "The brown-headed cowbird commonly makes its nests the target of brood parasitism.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and travel",
+   "tiles": [
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p3/s1",
+      "from": "a loud twichety twichety twichety twich"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "It also calls with a soft “jip”.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "voice-book",
+      "say": "A 1903 book tells of its sprightly presence and hearty song all through the summer months.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "app1",
+      "say": "On Appledore Island in Maine, the males tend to turn up each year five days ahead of the females, on average. On arrival they weigh more than the females.",
+      "on": [
+       "wp:Migration/p3/s1",
+       "wp:Migration/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "app1b",
+      "say": "One possible reason: a male that is early can claim a territory before any female arrives.",
+      "on": [
+       "wp:Migration/p3/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males ahead of females on the island, on average",
+        "stat": {
+         "id": "ahead",
+         "fig": "5",
+         "unit": "days",
+         "as": "an average of five days",
+         "on": [
+          "wp:Migration/p3/s5"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range2",
+       "from": "breeds throughout most of this range",
+       "to": "breeds throughout most of this range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      },
+      "why": "an old name for a group of provinces; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "N. to Labrador, W. in the Mississippi Valley",
+       "to": "N. to Labrador, W. in the Mississippi Valley"
+      },
+      "why": "a limit (“N. to”) and a direction with a river valley (“W. in”): the book says how far north and west the bird goes; a river valley is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "from the S. Atlantic and Gulf States",
+       "to": "from the S. Atlantic and Gulf States"
+      },
+      "why": "a limit (“from … southward”): the book says where the winter range begins in the north; these are two groups of states, and no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "southward to the West Indies, Eastern Mexico, and Central America",
+       "to": "southward to the West Indies, Eastern Mexico, and Central America"
+      },
+      "why": "a limit (“southward to”): the book says how far south the winter range runs, and names after such words are ends of the range, which these words by themselves do not fill"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "occasionally found at this season N. to Massachusetts",
+       "to": "occasionally found at this season N. to Massachusetts"
+      },
+      "why": "a hedge and a limit (“occasionally”, “N. to”): the book has the bird that far north in winter only now and then"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern” and “W. in the Mississippi Valley”. Canada, Mexico, the West Indies and Central America are filled for words of Wikipedia’s, and not for the book’s “British Provinces” or for the lands the book names as the southern ends of the winter range. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "central Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "the West Indies"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, without Alaska and Hawaii, is filled whole from a 1903 book, though the book’s words are “Eastern U. S.”. Canada, Mexico, the West Indies and Central America are filled from sentences of Wikipedia’s. Canada and Mexico are each filled whole, though the first line below names only the south of Canada and the middle of Mexico. The map marks no winter land inside the breeding range, where the second line below has birds in winter too. Western Europe, where the bird is a very rare stray, is not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in North America, from the south of Canada down to the middle of Mexico, and it is abundant there.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds of the northern parts migrate. For winter they go to the south of the breeding range, to Central America and to the West Indies. Southern birds largely stay where they are.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "mig1",
+      "say": "The northern subspecies migrate by night.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it winter from the South Atlantic and Gulf States southward, and says that in winter it is occasionally found as far north as Massachusetts.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Very rarely, one strays to western Europe.",
+      "on": [
+       "wp:Migration/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have gone down, because places of the kind it likes best have been lost. All the same, it is still very common.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff2",
+      "say": "“Yellow bandit” is one of the names it used to go by.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "stop1",
+      "say": "On the way, in autumn and in spring alike, many birds stop to rest. Some stay several weeks, or months, at such a stopover; others only a few days.",
+      "on": [
+       "wp:Migration/p2/s6",
+       "wp:Migration/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "mig2",
+      "say": "On the autumn journey, from August to October, grown birds and young ones tend to reach the places they are heading for at about the same time. In spring the males generally get there before the females.",
+      "on": [
+       "wp:Migration/p2/s2",
+       "wp:Migration/p2/s3",
+       "wp:Migration/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Birds that are returning more than a second time reach Appledore Island earlier than birds making the trip for the first time.",
+      "on": [
+       "wp:Migration/p3/s1",
+       "wp:Migration/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In older days people also called it the yellow-breasted warbler or the Maryland yellow-throat.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book heads its account with three English names: Yellow-throated Ground Warbler, Maryland Yellow-throat and Black-masked Warbler.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described the bird for science in 1766 and named it Turdus trichas. He worked from an account of “The Maryland yellow-throat”, which George Edwards had described and drawn in 1758.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The second word of its scientific name, trichas, comes from an Ancient Greek word for a kind of thrush.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book calls it the Greek name of some bird in Aristotle.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Geothlypis, the name of its genus, is built from two Ancient Greek parts: one means “earth” or “ground”, and the other, thlupis, was a small bird that is unknown.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata calls it active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is named only by an item number, and the article has the northern birds travel at night; nothing gained"
+  },
+  {
+   "say": "A 1903 book: the wing measures 1.90 to 2.10, the tail hardly more, the tarsus 0.75.",
+   "on": [
+    "size3"
+   ],
+   "why": "measures of a skin without a unit; the line on the size keeps to the length and the extent"
+  },
+  {
+   "say": "A 1903 book: wings and tail are brown, edged with the colour of the back; the mask is bordered behind by hoary ash.",
+   "on": [
+    "look1"
+   ],
+   "why": "the look has four tiles already; the article’s line on the mask stands in the lead"
+  },
+  {
+   "say": "In Florida it is met more often on the southern peninsula than in the northern panhandle.",
+   "on": [
+    "wp:Migration/p4/s2"
+   ],
+   "why": "one state’s detail; Range keeps three lines under the map"
+  },
+  {
+   "say": "In Florida the autumn passage peaks from September’s last week into October’s second week.",
+   "on": [
+    "wp:Migration/p4/s3"
+   ],
+   "why": "one state’s detail; the page ran long"
+  },
+  {
+   "say": "In autumn the birds of Canada, of the west, the east and the middle of the United States, and of other lands each take routes of their own.",
+   "on": [
+    "wp:Migration/p2/s2"
+   ],
+   "why": "says that routes differ and not how; nothing a child could picture"
+  },
+  {
+   "say": "The spring journey falls between early February and late May.",
+   "on": [
+    "wp:Migration/p2/s4"
+   ],
+   "why": "the page ran long; the line on the two journeys keeps the autumn months and who comes first in spring"
+  },
+  {
+   "say": "Coming early could give a male better access to what he needs and a better chance of finding a mate.",
+   "on": [
+    "wp:Migration/p3/s7"
+   ],
+   "why": "follows from the reason already given under the first fun fact"
+  },
+  {
+   "say": "In 1931 the American Ornithologists’ Union narrowed the place the species was described from to Maryland.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a matter of naming rules; not for a child of ten"
+  },
+  {
+   "say": "Male or female, a bird rests there for about a week and then leaves.",
+   "on": [
+    "wp:Migration/p3/s8"
+   ],
+   "why": "the page passed 60 statements; the third fun fact keeps to who arrives first"
+  },
+  {
+   "say": "The genus now holds 15 species, this bird among them. Jean Cabanis, an ornithologist from Germany, introduced it in 1847.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the page passed 60 statements; Its names keeps what the two words of the scientific name mean"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Common yellowthroat”, the revision of 23 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 337: none. Wikidata, item Q281555, as it stood on 26 November 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "the wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Common yellowthroat”, the revision of 23 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 337: “extent 6.50–6.90”, without a unit; the page shows that in a line. Wikidata, item Q281555, as it stood on 26 November 2026: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book that the build can cut, so the page has no hero and opens with its lead.",
+  "Length, wingspan and weight: the article gives all three only in a list of measurements, which a page does not cite; Wikidata has none. The 1903 book gives “Length 4.75–5.00; extent 6.50–6.90” without a unit (its measures are inches, which the passages in hand do not say). They stand in one line, in the book’s figures, and the line says that no unit is named there. The card prints a wingspan of 18 cm; it is not shown.",
+  "The bar: the checker wants a bar on a page that shows a figure, and the clutch alone gave the page a figure and no bar. The males’ lead of five days on Appledore Island is drawn as a ruler of one row; the sentence gives it as an average and with “tend to”, which the row’s name and the line above it keep.",
+  "The clutch: the article has 3 to 5 eggs, the 1903 book 4 to 6. Both are shown: the article’s as the figure, the book’s words under it.",
+  "The nest: the article has a cup-shaped nest in low vegetation; the 1903 book has it on the ground or near it, large and built of any rubbish; the card says bowl. All three are shown, each as its source’s.",
+  "The mask’s edge: the article gives the mask a white or grey border above; the 1903 book has it bordered behind by hoary ash. The lead keeps the article’s; the book’s border is among the candidates.",
+  "The word trichas: the article makes it an Ancient Greek word for a kind of thrush; the 1903 book calls it the name of some bird in Aristotle. Both are shown.",
+  "The article’s part on distribution and habitat also holds its sentences on the mask, the nest and the feeding of the young; the page puts each where it belongs.",
+  "Brood parasitism: the article’s sentence names it and does not explain it. A first wording added, in brackets, what a brood parasite does; a second reader in round 601 would not pass the gloss, since the sentence does not state it. The line keeps the article’s term, which the page cannot explain from its sources.",
+  "The article speaks of subspecies and of forms; the page keeps “subspecies” where the article has it and says “southern birds” for its southern forms.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status; only its box does.",
+  "The map, the United States: the book’s “Eastern U. S.” fills the main part of the United States whole, as “Breeds” for the book’s words that it breeds throughout most of this range. Two grounds agree on it: the rule of names (the words hold the land’s name; the main part, since the book names neither Alaska nor Hawaii) and the row of 7 Dec 2026 for “Western U. S.”, a region of North America named as a whole, of which “Eastern U. S.” is taken to be the same kind. The book takes the range west in the Mississippi Valley; the article has the bird across North America.",
+  "The map, Canada: the book’s “British Provinces” is put among the places not drawn, as on the Red-shouldered Hawk’s and the Rose-breasted Grosbeak’s pages (no area of the set has that name), though it is an old way of naming what is Canada today. Whether “Eastern U. S. and British Provinces” is of the kind of the row “Eastern N. Am.” (Canada and the United States) was not sure; a fill of Canada for such words was read false on other pages of this half, so Canada is filled as “Breeds” for the article’s sentence, which names its south (clause “part”; the set has no area for the south of Canada, and the line under the map says which part is named).",
+  "The map, Mexico: filled as “Breeds” for the article’s sentence, which names central Mexico as the southern end of the breeding range (clause “part”; the land joins the United States). The book has the bird in Eastern Mexico in winter, after “southward to”: an end of the winter range, not drawn for the book’s words.",
+  "The map, the West Indies and Central America: the book names both after “southward to”, as ends of the winter range, so they are not filled for the book’s words. The article names both outright as winter lands (clause “named”). Central America is drawn as the seven lands from Belize to Panama, since the set’s area of that name takes in Mexico; the West Indies as the set’s area “Caribbean”, as on the Bobolink’s page.",
+  "The map, not filled: Labrador (a limit, “N. to”), the Mississippi Valley (a river valley), the South Atlantic and Gulf States (groups of states that no area of the set is named for), Massachusetts (occasional in winter, and a limit), western Europe (a very rare vagrant). Maryland, Maine and Florida, which the article names for the type locality and for two studies of migration, lie inside the filled United States and are not marked by themselves.",
+  "The map shows no winter land inside the breeding range, though the article has northern birds winter in its southern parts and the book in the South Atlantic and Gulf States: no source in hand names a land of the set for that. The line under the map says so.",
+  "The second readers: 65 items in three rounds. Round 601 doubted the gloss on brood parasitism and the line under the map (it did not say that the United States is filled whole for “Eastern U. S.”); both were worded anew and read true in round 602. Round 603 read the ruler’s row and the title over the part it stands in.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s). “Diel cycle: diurnality” is among the candidates."
+ ]
+}

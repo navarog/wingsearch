@@ -548,6 +548,7 @@ A male that feeds his mate: this is called courtship feeding, and it plays an im
 A male weighs
 A male weighs, on average
 A male with a full train
+A male, at his longest
 A male, bill to tail (average)
 A male, by Wikidata
 A male, on average
@@ -1531,6 +1532,7 @@ Days old at first flight
 Days old at leaving the nest
 Days old when it looks much like its parents
 Days old when ready to fledge
+Days old when the young fledge
 Days old when young fly well
 Days on the egg
 Days on the eggs
@@ -2089,6 +2091,7 @@ Found nesting on Grinell Land, at
 Found on the way to mass
 Four is the most common number.
 Four lands of South America are filled from a book of 1888–89; the book’s wider words, “a wide range in South America”, are not drawn. Central America and Texas (Wikipedia names only its south) are filled for a sentence of Wikipedia’s. The rest of the United States is plain, and so are Chile, Bermuda, Tobago, Trinidad and Venezuela, which lines of this page name.
+Four states are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. The three continents of the first line below, and the United States, are not filled whole: only the legend’s lands and states are. “Scandinavia” is drawn as Norway’s main part and Sweden, “western European” as the map’s area Western Europe. Not drawn: “Eastern North America”, the Pacific coast, and Ireland, where the bird is very rare.
 Four states are filled from a book of 1840–44; Canada, Mexico and the South of the United States for sentences of Wikipedia’s. Canada is filled whole, though its sentence names only the south. Of the USA, which the first line below names as a whole, only the four states and, as a winter land, the South are filled. Mexico, a winter land too, is drawn as “Lives”. South America and the Caribbean stay plain: the many subspecies once counted there are now considered separate species. Nor is North America filled as a whole, though another line of this page has the bird across most of it.
 Four-note themes
 French Guiana, Guyana and Pará are filled from a book of 1882; the other six lands for one sentence of Wikipedia’s. Of Brazil only Pará is filled, though the lines below place the bird in more of Brazil: north of the Amazon River, in the west, and beyond the Tapajós River in the east. Colombia, Ecuador, Peru and Bolivia are filled whole, though the lines on the subspecies name only parts of them: the east and south-east of Colombia, the east of Ecuador, the north-east of Peru and of Bolivia.
@@ -3091,6 +3094,7 @@ Male, on average
 Male, total length
 Male, weight
 Males
+Males ahead of females on the island, on average
 Males are a little larger than females.
 Males are known as cobs. No heavier flying bird than the Polish one has ever been verified, though some doubt it could still take off.
 Males are larger on average, but the two spans overlap, and male and female look the same. The last row is a single figure of Wikidata’s.
@@ -3651,6 +3655,7 @@ Regularly found down to
 Reported
 Reported as low as
 Reported in captivity
+Reported of many birds
 Reporting rate in 2000
 Reporting rate in 2019
 Reports from higher up and from lower down are unconfirmed.
@@ -3975,6 +3980,7 @@ The United States are filled from a 1903 book, Canada for a word of Wikipedia’
 The United States is filled from a book of 1840–44, which says only that the bird is found within its limits; British Columbia and Baja California from a sentence of Wikipedia’s. The lines below name much less: of the United States only California, Oregon, Washington, Arizona, the far south of Nevada, south-eastern Utah and western Texas; of Canada only its south, where British Columbia alone is filled.
 The United States is filled from a book of 1903; Alberta and Saskatchewan, as breeding lands, and Mexico, as a winter land, for sentences of Wikipedia’s. Inside the United States the map does not show where the bird breeds and where it winters: the lines below say that. Cuba, Jamaica and Guatemala, where the book ends the winter range, are not drawn.
 The United States is filled in its parts only: six states from a book of 1840–44, and the Midwest and Northeast, where Wikipedia has it nesting in much of the land. The book’s “our Southern States” are not drawn, nor is the country’s southern half as a whole, most of which Wikipedia gives the bird. Mexico is filled whole, though Wikipedia names its north.
+The United States is filled whole, without Alaska and Hawaii, from a book of 1825, in which the bird’s range seems limited to that land’s south-western frontier. The breeding states and Mexico are marked for sentences of Wikipedia’s, each state whole: of Missouri, Arkansas and Louisiana the article names the western portions, and of Tennessee the west. Mexico is filled whole as a winter land, though the lines below name its south for the winter, its north-east for breeding and its east for the journey. New Mexico, named only for its far east, is not marked as a breeding land. Panama, where the winter range ends, is left plain, and so are Canada and the West Indies, which only strays reach; New York, Georgia and Florida, reached only by strays too, are filled with the rest of the United States.
 The United States without Alaska and Hawaii is filled from a book of 1903, and so is Cuba. Canada and Mexico are filled, each whole, for a sentence of Wikipedia’s that names only parts of them. Of the United States the first line below names the east and the west coast; the map fills more than those.
 The United States without Alaska and Hawaii is filled whole from a book of 1903; the lines below name only its north-east and, for the winter, its east. Alaska is marked for words of Wikipedia’s and filled whole, though the first line below names only its east. Sentences of Wikipedia’s also add Canada and the north-east of the United States as breeding lands, and the Caribbean and Central America as winter lands.
 The United States without Alaska and Hawaii, and Mexico, are filled from a book of 1903, each whole. Three provinces of Canada are filled for a sentence of Wikipedia’s. By Wikipedia’s article, in a line below, the bird belongs to the west of the United States and the north of Mexico; the map fills more land than that.
@@ -3985,6 +3991,7 @@ The United States, without Alaska and Hawaii, are filled from a 1903 book, whole
 The United States, without Alaska and Hawaii, are filled from a book of 1840–44, which has the bird breeding in almost every part of “the Union”. Canada, Mexico and Saint-Pierre and Miquelon are filled for one sentence of Wikipedia’s, each whole, though that sentence names only the north of Mexico and the article has no crows on the tundra. North America as a whole is not filled: the article says “much of” it. Bermuda, where the first line below says only that the bird has been recorded, is not filled either. The winter gatherings of the last line have no fill of their own.
 The United States, without Alaska and Hawaii, is filled as a winter land from a 1903 book. Canada and Alaska are marked “Breeds” for a sentence of Wikipedia’s. So are the six states of New England, which the same sentence names as a whole: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island and Connecticut. The sentence also names parts of Michigan and New York as breeding places; those two states are not marked as breeding lands. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.
 The United States, without Alaska and Hawaii, is filled from a book of 1903 that says “Eastern U. S.”. A sentence of Wikipedia’s adds eastern Canada, naming its southern reaches, and South America, the winter land; Peru lies inside it. Central America, the book’s southern end in winter, is not filled; nor is Western Europe, where a storm carried some swifts.
+The United States, without Alaska and Hawaii, is filled whole from a 1903 book, though the book’s words are “Eastern U. S.”. Canada, Mexico, the West Indies and Central America are filled from sentences of Wikipedia’s. Canada and Mexico are each filled whole, though the first line below names only the south of Canada and the middle of Mexico. The map marks no winter land inside the breeding range, where the second line below has birds in winter too. Western Europe, where the bird is a very rare stray, is not filled.
 The United States, without Alaska and Hawaii, is filled whole from a book of 1903; the first line below, from Wikipedia, gives only California’s coasts, the inland west and the Gulf of Mexico. The Caribbean, Central America and, as a winter land, Mexico are filled for sentences of Wikipedia’s; Mexico is filled whole, though its sentence names only southern Mexico. Peru, Brazil and the Galápagos Islands, named in that first line as the far ends of the range, are not drawn; nor is Hawaii, whose birds are cut off from the rest. The book’s winter words fill nothing.
 The V in the sky
 The Waikato is filled from a book of 1873, the South Island for a sentence of Wikipedia’s. The first line below has the bird all through the North Island too, and on the Auckland Islands: the map fills the North Island only in the Waikato, and does not draw the Auckland Islands.
@@ -4342,6 +4349,7 @@ The first row is Wikipedia’s weight for the bird. The second is Wikidata’s �
 The first two are an 1899 book’s measures of a grown male; the third is Wikidata’s figure.
 The first two rows are Wikipedia’s figures; the third is Wikidata’s.
 The first two rows are Wikipedia’s: a large sample of birds weighed in winter in Pennsylvania, where males averaged 60 g and females 58.7 g. The last row is Wikidata’s “adult weight”.
+The first two rows are nearly alike: a male at his longest measures about what the article gives as the wingspan.
 The fishing bird
 The fishing dive
 The five-syllable coo
@@ -4891,8 +4899,10 @@ The same book, for a female:
 The same male, over land
 The same rise, by the decade
 The saw bill
+The sawbill
 The scaly breast
 The scan
+The scissor tail
 The sea swallow
 The sealing-wax tips
 The second bar is said of macaws that people keep with good food, exercise and a vet’s care; the source says 60 years or more.
@@ -5316,6 +5326,7 @@ Voice and display
 Voice and flight
 Voice and hearing
 Voice and life span
+Voice and travel
 Voice and ways
 Voles, roughly, in that study
 Vulnerable: the Red List’s name for a species at high risk of dying out in the wild.

@@ -1,0 +1,857 @@
+{
+ "bird": "Mergus merganser",
+ "slug": "common-merganser",
+ "name": "Common Merganser",
+ "sources": {
+  "wikipedia": "Common_merganser",
+  "wikidata": "Q180991"
+ },
+ "why": [
+  "The lead is the saw-edged bill and the fishing: Wikipedia has the bird often known as a sawbill and living mainly on fish, and the book of 1840–44 is at its liveliest on how much fish it eats.",
+  "The nest has two tellings and the page gives both, each as its source’s: the card and Wikipedia have a hole in a tree, the old book’s writer found his nests on islands and never in a tree. The map is filled in parts only: four states from the book, lands of Europe and Russia from sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sawbill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck eats mainly fish. The edges of its bill are toothed like a saw and help it grip its catch, so it is often called a “sawbill”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Often a group fishes together: in a half circle the birds herd the fish into the shallows, where catching them is easier.",
+      "on": [
+       "wp:Habits/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1840–44 tells of birds its writer kept: they ate more than two dozen fishes, each about four inches long, four times a day, and always seemed to want more.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "58–72",
+        "unit": "cm",
+        "as": "58–72 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "78–97",
+        "unit": "cm",
+        "as": "78–97 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "number3"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.9–2.1",
+        "unit": "kg",
+        "as": "0.9–2.1 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A grown male’s weight",
+       "stat": {
+        "id": "mass-m",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "A grown female’s weight",
+       "stat": {
+        "id": "mass-f",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male in breeding plumage has a white body, more or less tinged with salmon-pink, a black head with a green shine, and a grey rump and tail.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female is mostly grey; her head is reddish-brown, her chin white. From July to October, when not in breeding plumage, the male has these colours too.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives on lakes and rivers where forests grow. It is as much at home on salt water as on fresh.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Habits/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A book of 1840–44, of the Mississippi and the Ohio: when ice covers the larger streams, the birds move to smaller creeks with very rapid currents or cascades.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Besides fish it takes many other water animals, such as worms, molluscs, crustaceans, amphibians and the larvae of insects; more rarely it may take small mammals or birds.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The males’ salmon-pink probably comes from their food: from pigments in some fish and crustaceans.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A book of 1840–44 names its food: chiefly fish, but also bivalve shells, snails, leeches, water lizards, “crays” and frogs.",
+      "on": [
+       "food6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s3",
+        "from": "6–17 (most often 8–12)"
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size6",
+         "from": "seldom more than seven or eight eggs",
+         "to": "seldom more than seven or eight eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days old when the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "60–70",
+        "unit": "days",
+        "as": "60–70 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually nests in a hole in a tree, so it needs full-grown forest for breeding. It also readily uses large nest boxes where there are any.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "anage-incubation",
+      "ds": "incubation"
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A book of 1840–44 has it breeding on islands, mostly small ones, the nest very large and at times raised seven or eight inches on a bed of dead weeds.",
+      "on": [
+       "size5"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "Many writers, the book says, have the bird breeding in hollow trees; of the nests its own writer found, not one was in such a place.",
+      "on": [
+       "nest16"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white to yellowish; the book of 1840–44 calls them a dull cream colour all over.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "size6"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1840–44 says it can sink backwards, as grebes do, and dives expertly, at times staying under for several minutes.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To get into the air it flaps along the top of the water. Once up, it flies strong and fast.",
+      "on": [
+       "wp:Habits/p1/s5",
+       "wp:Habits/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its normal voice is a croak, harsh and low; in breeding time males and young birds also give a soft, plaintive whistle.",
+      "on": [
+       "wp:Habits/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-NY",
+       "US-MA",
+       "US-ME"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "breed in the interior of the states of New York, Massachusetts, and Maine",
+       "to": "breed in the interior of the states of New York, Massachusetts, and Maine"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "in Texas I procured some in April, 1837",
+       "to": "in Texas I procured some in April, 1837"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "When I first resided in Kentucky",
+       "to": "none pass the summer in that country"
+      },
+      "why": "the book tells of a time gone by: some bred there once, and it says that none stays the summer there now"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "they are found in all parts of the Union",
+       "to": "they are found in all parts of the Union"
+      },
+      "why": "the whole country, named as one; the book names single states of it as well (New York, Massachusetts, Maine), and by the page’s rule a land is then filled in the named parts only"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food1",
+       "from": "On the Mississippi, the Ohio, and their tributaries",
+       "to": "On the Mississippi, the Ohio, and their tributaries"
+      },
+      "why": "rivers: the book speaks of the waters, not of the states that bear those names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "food1",
+       "from": "parts of our southern coast, where they are exceedingly rare",
+       "to": "during my rambles there"
+      },
+      "why": "the book calls the bird exceedingly rare on these coasts and tells that its writer’s friend never saw one in South Carolina and that he himself met none in the Floridas: as good as missing there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "it now and then breeds in Nova Scotia",
+       "to": "in the Fur Countries"
+      },
+      "why": "Nova Scotia comes with a hedge (“now and then”) and on another man’s word; in Labrador and Newfoundland the writer found none; and no area of the map’s set is called the Fur Countries"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New York, Massachusetts and Maine are filled whole for their interior, Texas for birds got there in April 1837; “all parts of the Union” fills no further state. The book’s words for Kentucky, Nova Scotia, South Carolina, the Floridas, Labrador and Newfoundland fill nothing.",
+    "on": [
+     "range1",
+     "food1",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Status_and_conservation/p2/s1",
+      "from": "Scandinavia"
+     }
+    },
+    {
+     "area": [
+      "su-SCT",
+      "su-ENG"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status_and_conservation/p2/s1",
+      "from": "Scotland",
+      "to": "England"
+     }
+    },
+    {
+     "area": "RUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Movements/p1/s3",
+      "from": "Russian"
+     }
+    },
+    {
+     "area": "sub-western-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Movements/p1/s3",
+      "from": "western European"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Four states are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. The three continents of the first line below, and the United States, are not filled whole: only the legend’s lands and states are. “Scandinavia” is drawn as Norway’s main part and Sweden, “western European” as the map’s area Western Europe. Not drawn: “Eastern North America”, the Pacific coast, and Ireland, where the bird is very rare.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw4",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "con2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Europe, in Asia and in North America. Where rivers and big lakes freeze in winter the birds move away; where the water stays open they stay.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Movements/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds of eastern North America fly south in small groups, into the United States, to wherever lakes and rivers have no ice. On the Pacific coast, which is milder, they stay all year.",
+      "on": [
+       "wp:Movements/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In certain regions unlawful persecution by people with an interest in game fishing is a problem.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Since about 1850 its breeding range has pushed south from Scandinavia: it took in Scotland in 1871 and England in 1941.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In Ireland it is very rare: only a few pairs breed there regularly, in County Wicklow.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Right after hatching, the ducklings ride on their mother’s back to a river or a lake.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A book of 1840–44 has the young led to the water a few hours after hatching.",
+      "on": [
+       "nest7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "This duck is known to form crèches: lone females have been seen with more than 70 ducklings at a time.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On land it is clumsy: it runs only when it must, very upright like a penguin, often stumbling and falling.",
+      "on": [
+       "wp:Habits/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Common merganser” is the name used in North America; in Eurasia the bird is called the “goosander”.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1840–44 heads its account “Buff-breasted Merganser, or Goosander”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, first described it formally in 1758 and gave it the scientific name it still has, Mergus merganser.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1840–44 has many breeding in the interior of New York, Massachusetts and Maine, and has the bird in all parts of the Union from late autumn to early spring.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long; the map’s legend and the line under it give these words of the book"
+  },
+  {
+   "say": "The book of 1840–44: a whole flock starts together and runs, as it were, on the water for twenty or thirty yards.",
+   "on": [
+    "size4"
+   ],
+   "why": "the page ran long; Wikipedia’s line on how it rises from the water stands"
+  },
+  {
+   "say": "A bird that is not diving for food is usually seen swimming on top of the water, resting on a rock out in the river, or hidden among the plants of the bank; in winter also at the rim of floating ice.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the kind of water and the book’s winter creeks"
+  },
+  {
+   "say": "A book of 1840–44: its writer found fishes seven inches long in the bird’s stomach, and of smaller kinds so many that they weighed more than half a pound.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; the lead has the book’s birds that ate two dozen fishes four times a day"
+  },
+  {
+   "say": "Where no trees grow it takes a hole in a cliff or in a steep, high bank, sometimes a long way from the water.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the tree hole and the old book’s island nests"
+  },
+  {
+   "say": "The female raises one brood in a season.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A book of 1840–44 calls its notes hoarse croaks, seldom uttered unless the bird is suddenly startled or is courting; the females, it says, are usually silent.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the page ran long; Wikipedia’s line on the voice agrees and stands on the face"
+  },
+  {
+   "say": "One bird or more stays on guard and warns the flock when danger comes near.",
+   "on": [
+    "wp:Habits/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Birds of Scandinavia and Russia go south as well, while those of western Europe mostly stay where they are.",
+   "on": [
+    "wp:Movements/p1/s3"
+   ],
+   "why": "the page ran long; the map’s legend marks the lands this sentence names"
+  },
+  {
+   "say": "Roman writers used the Latin word “mergus” for some waterbird. “Merganser” is made of it and of “anser”, which is Latin for “goose”.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the English names and the first description"
+  },
+  {
+   "say": "A book of 1840–44: the female is much smaller than the male, and her crest much longer.",
+   "on": [
+    "size11"
+   ],
+   "why": "Wikipedia has males only slightly larger on average; the page shows Wikidata’s two weights, and the doubts tell the difference"
+  },
+  {
+   "say": "Most males of western Europe fly north to river mouths in Finnmark, in the north of Norway, to moult there, and the females are left to mind the ducklings.",
+   "on": [
+    "wp:Movements/p1/s4",
+    "wp:Movements/p1/s5"
+   ],
+   "why": "the page ran long, and “moult” would need a line of its own to explain"
+  },
+  {
+   "say": "On bigger rivers it lets the current carry it some miles down, then flies back or, more commonly, fishes its way up again.",
+   "on": [
+    "wp:Habits/p1/s2"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "It often sits on a rock in mid-water with wings half spread to the sun, as cormorants do.",
+   "on": [
+    "wp:Habits/p1/s4"
+   ],
+   "why": "the page ran long; Habitat already has it resting on rocks"
+  },
+  {
+   "say": "A bird that is disturbed will often bring up its food before it moves off.",
+   "on": [
+    "wp:Habits/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A nest box for it needs an entrance 15 cm across.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a figure for people who build boxes, not about the bird"
+  },
+  {
+   "say": "An egg is 6–7.2 cm long and 4.3–5 cm wide; the book of 1840–44 gives two inches and seven-eighths by two inches.",
+   "on": [
+    "wp:Breeding/p1/s4",
+    "size6"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "The young can breed when two years old.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "a plain figure; Nesting is full"
+  },
+  {
+   "say": "A book of 1840–44: the young dive very well and run fast on the water, but cannot fly for nearly two months.",
+   "on": [
+    "nest7"
+   ],
+   "why": "Wikipedia’s figure of the days to fledging says as much and stands on the face"
+  },
+  {
+   "say": "The longer feathers of its head make a crest, but one that usually lies smooth and round at the back of the head.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "Legs and bill are red or brownish-red; grown males have the brightest.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "A young bird of either sex looks like a grown female, but has a short white stripe, edged with black, from eye to bill.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "In the Alps its numbers have grown strongly.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1"
+   ],
+   "why": "mountains, which the map cannot draw; the line on the spread from Scandinavia keeps to lands"
+  },
+  {
+   "say": "An agreement to conserve the migratory waterbirds of Africa and Eurasia covers this bird.",
+   "on": [
+    "wp:Status_and_conservation/p3/s1"
+   ],
+   "why": "a treaty’s name says little to a child of ten"
+  },
+  {
+   "say": "A sighting in New York’s Central Park in February 2020: the bird’s beak was stuck in a bit of rubbish.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "one bird on one day, not a fact about the species"
+  },
+  {
+   "say": "A book of 1840–44: it usually swims and dives against the current and close to the shore, and gets clear of floating ice by passing under it.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; the dive itself is shown"
+  },
+  {
+   "say": "A book of 1840–44: another man found it in abundance in the Fur Countries; the book’s own writer found none in Labrador or Newfoundland.",
+   "on": [
+    "range4"
+   ],
+   "why": "the Fur Countries are no land of today’s maps and would need explaining; the box “About this map” gives these words"
+  },
+  {
+   "say": "A book of 1840–44: the nest proper is neatly made of fibrous roots and lined round the edges with the bird’s own down.",
+   "on": [
+    "size5"
+   ],
+   "why": "the page ran long; the bed of weeds is the more telling part"
+  },
+  {
+   "say": "A few birds in Japan stay all year.",
+   "on": [
+    "wp:Movements/p1/s3"
+   ],
+   "why": "a few birds of one land; the line on who migrates keeps to Scandinavia, Russia and western Europe"
+  },
+  {
+   "say": "It has three subspecies, which differ only in small things.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the article lists them outside its sentences, and the difference is one for specialists"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The nest: the card prints “cavity” and Wikipedia has the bird nesting usually in a hole of a tree. The book of 1840–44 has it breeding on small islands, the nest on a bed of dead weeds, and its writer says that of the nests he found not one was in a hollow tree, though many writers said so. The page gives both, each as its source’s, and makes neither a fact against the other.",
+  "The clutch: Wikipedia gives a span from 6 to 17 and says that 8 to 12 is the commonest; the book says seldom more than seven or eight. Wikipedia’s words stand as the figure (the sentence writes two spans, which no single figure holds), the book’s right under them.",
+  "Male and female: the book calls the female much smaller; Wikipedia has males slightly larger on average, with some overlap; Wikidata gives 1.709 kg for a grown male and 1.232 kg for a grown female. The page shows Wikidata’s two weights beside Wikipedia’s span of 0.9–2.1 kg; the book’s sentence is among the candidates.",
+  "Length and wings: the book’s grown male (27 inches to the end of the tail, 36 inches across the wings) lies inside Wikipedia’s spans; the book’s two numbers stand behind the “i” of the two figures, as the build shows a book’s number.",
+  "The wingspan: Wikidata’s 0.93 m lies inside Wikipedia’s 78–97 cm and is not shown; the card prints 86.",
+  "The young: Wikipedia has the mother carry the ducklings on her back to the water at once after hatching; the book has the young led to the water a few hours after hatching. Both are shown, among the fun facts.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the bird is not threatened overall and names no category and no year.",
+  "The map, the United States: the book names single states and also “all parts of the Union” for the colder months; a sentence of Wikipedia’s has birds flying south into the United States. By the rule of 6 Dec 2026 the land is filled in the named states only (New York, Massachusetts, Maine as “Breeds”; Texas as “Lives”, for birds got in April 1837 and a flock seen in May), and the lines under the map say so.",
+  "The map, Kentucky: the book says some bred there when its writer first lived there and that none stays the summer now. Not filled: a time gone by.",
+  "The map, South Carolina and the Floridas: the book calls the bird exceedingly rare there and adds that a friend never saw one in South Carolina and that its writer met none in the Floridas. A ruling of 7 Dec 2026 fills a land that a book calls rare; these words say more than rare, and the writer of this page was not sure they are of that kind. They are not filled: read as a place where the bird is as good as missing.",
+  "The map, Nova Scotia, Labrador, Newfoundland, the Fur Countries: Nova Scotia comes with “now and then” and on another man’s word (a hedge); in Labrador and Newfoundland the book’s writer found none; no area of the map’s set is called the Fur Countries.",
+  "The map, Europe: “Scandinavia” is drawn as Norway’s main part and Sweden (a ruling of 7 Dec 2026), Scotland and England for the years the breeding range reached them, Russia for the article’s “Russian birds”. The United Kingdom is filled in the two named parts only.",
+  "The map, regions named as a whole: “western European” is drawn as the map’s area Western Europe (Austria, Belgium, Germany, Liechtenstein, Luxembourg, Monaco, Switzerland and the main parts of France and the Netherlands); the second reader passed it. That area does not hold Britain or Scandinavia, which the article counts to western Europe elsewhere. “Eastern North America” was tried once as Canada, as a ruling of 7 Dec 2026 draws such a region, and read false (the words do not name Canada, and speak of birds that leave); it is not drawn, and the line under the map says so.",
+  "The map, Ireland: the article calls the bird very rare there, with regular breeding of a few pairs in one county. Filled once, since rare is no hedge by a ruling of 7 Dec 2026; the second reader doubted it (a strong hedge and a small, restricted population). Not filled; the line under the map says so, and the fact stands under Conservation.",
+  "The map, Japan: the article has a few birds in Japan that mostly stay all year. Read as a land named for a few birds, a small flock; not filled, and no line of the page names it.",
+  "The map, the continents: the article gives the bird to three continents (North America, Europe, Asia). None is filled whole: the sources name parts of each that the map’s set has.",
+  "“Crays” is the book’s word (crayfish are meant, as far as this writer can tell); the page keeps the word in quotation marks and does not explain it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "says in plain words that the bird is not threatened overall, which agrees with Wikidata’s Least Concern; it names no category of the Red List and no year"
+  }
+ ]
+}

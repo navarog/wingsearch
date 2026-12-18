@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its forked tail is extremely long, black above and white below. It is the bird’s own mark, and cannot be mistaken.",
+   "key_sha256": "5e73626b868119d123fba6e4650b40ff2581368c88c1883c7146c632d5439c5e",
+   "note": "The grounds say \"extremely long, forked […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, forficatus, goes back to forfex, Latin for a pair of scissors.",
+   "key_sha256": "8b93c440b5a1c13b7248d38343540559ef469cdb9ef127c1669e119fe989d269",
+   "note": "The grounds say \"The specific epithet […]'\", and the name is given as Tyrannus forficatus.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, at his longest: 38 cm",
+   "key_sha256": "74507012390038ed0b2785095941af96e4a24d0cc7d8d3db921972c1c96d6842",
+   "note": "The grounds say \"the male may […]\". \"At his longest\" keeps the \"up to\" as an upper limit, and the figure is said of the male, as in the source.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 38.1 cm",
+   "key_sha256": "33303f0369cb1fdd4d17541664e0c4f7e1d96b0d65767debce15381c7022d661",
+   "note": "The grounds say \"The wingspan is […]\". \"Its wings, spread\" names the wingspan, and the number and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reported of many birds: over 40 cm",
+   "key_sha256": "d3a8aed65953112e14904753abfda7478da555e082ed3dba096eb6a78021c5e5",
+   "note": "The grounds say \"A lot of […]\". The line keeps \"reported\", \"many\" and \"more than\", and like the source it does not say what was measured.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book calls this bird the Swallow-tailed Flycatcher. In full plumage, it says, the bird is eleven inches long.",
+   "key_sha256": "112443451a1ad8871f34d8bf18d49b6f066b240da87618c5876e4c00f98ffc8f",
+   "note": "The grounds are Bonaparte, American Ornithology, vol. I, 1825: \"SWALLOW-TAILED FLYCATCHER\" and \"when in full plumage, is eleven inches long\". The kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book measures a row of its feathers: the outermost is five inches and a half long, and they get shorter down to the sixth, which is little more than two inches.",
+   "key_sha256": "c36cff105bbfc41fd9dc4dfe6041ead791b93c9aec7af0c03e70147e8bcd4356",
+   "note": "The grounds say \"The external one is five inches and a half long ... a gradual decrease to the sixth, which is little more than two inches long\". The line leaves out the uneven drop at the fourth feather but adds nothing; the grounds do not name the feathers, and neither does the line.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: up to 43 g",
+   "key_sha256": "32a1a678509c4528370cc247c7d963af5fdbadeb4e89452552d1c4f6d206fa29",
+   "note": "The grounds say \"the weight is […]\". The hedge \"up to\", the number and the unit are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is pale grey on its head and upper side, and light underneath. Its sides are salmon-pink, and its wings dark grey.",
+   "key_sha256": "e97d6259b7690b787167e1a0b2096b96672a030347814871343193c1b76b9480",
+   "note": "The grounds say \"pale gray heads […]\". The line leaves out the undertail coverts and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the wing it shows a patch of red.",
+   "key_sha256": "29186606941ad54ad92eb9c5ffd99471e06f6ccec31c223680975318859260db",
+   "note": "The grounds say \"Axillars and patch […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "tailf",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail of a female is shorter than a male’s, by as much as 30%.",
+   "key_sha256": "1f2a0c3b93f6a2c30b2a300484c2fb6250fb9745544bad0da4ce2a16fc7e8b51",
+   "note": "\"the female's tail […]\": \"by as much as 30%\" keeps the \"up to\" hedge. The comparison with the male is implied by the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is duller in colour, and its tail is shorter too.",
+   "key_sha256": "2e0eecb014132842a4f69d18dcdccaac4ac9f292df76d0ac7a0b2082a9eb20f6",
+   "note": "\"Immature birds are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open country with shrubs and scattered trees.",
+   "key_sha256": "78d8874c5823b342d60e12087121e987da8f7f18c817ea71835b981bda65f972",
+   "note": "\"Their breeding habitat […]\". Leaving out the places is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book says it keeps most of all to the scanty forests that run, with many gaps, along three rivers: the “Arkansaw”, the Canadian and the Platte.",
+   "key_sha256": "8fa7cc8e55f59845a1332db4e4678c6d157b32fd6da8f1b0f5a23b2528507ce7",
+   "note": "\"more especially frequenting the scanty forests, which, with many partial, and often total interruptions, extend along the Arkansaw, Canadian, and Platte rivers\". The source is an 1825 book (Bonaparte), so the year and kind are right.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some districts there, the book says, it does not seem to be very uncommon.",
+   "key_sha256": "f98b42fac351a651e30e2ba3a56189cef11c901dd8e186c2b03a3c3ec6189c69",
+   "note": "\"where, in some districts, they do not seem to be very uncommon\". The hedges \"some\" and \"seem\" are kept.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer its food is mainly insects, such as dragonflies, grasshoppers and robber flies.",
+   "key_sha256": "6f2e45d419069824b82ea8dab21f90cd3864bffd8cd3ba22f23a8f54e9dee30f",
+   "note": "\"In the summer ... feed mainly on […])\". The \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may sit waiting on a perch, then dart out and take an insect on the wing.",
+   "key_sha256": "5b2b2d9c9429c9c2c98e682a4c49475696ccef239fea63f774ff2db9f4a1610f",
+   "note": "\"which they may […]\". The \"may\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it adds some berries to its food.",
+   "key_sha256": "faed3663cc117f36f12eef3e042faf5d54e2f1b37ad440c4fa21b2745a77d96e",
+   "note": "\"For additional food […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "fa511d97f6928f47789f2827978aafe619b827038f91f4558e3618644d6f92f0",
+   "note": "\"Clutches contain three […].\" The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its nest is a cup, built in a tree or shrub that stands alone.",
+   "key_sha256": "bbb4fcba75fd8e072fe671ff9c189ed5cc6b6160c10f80515bf96e02b0846f9d",
+   "note": "\"They build a […]\". Without that rider, the line can be read to say the nest is always in a lone tree or shrub.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it builds on something people made, such as a telephone pole near a town.",
+   "key_sha256": "581c60c04fa053c88a8200c8669c3ab12c321691a5a253ce1362e2bd5dc1abaf",
+   "note": "Matches \"sometimes using artificial […]\"; the singular example adds nothing new.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is three eggs at the fewest and six at the most.",
+   "key_sha256": "dc76378061a322874f9fec8f6b47f8521770c6bbf70662729bde8094b71746b4",
+   "note": "\"Clutches contain three […]\" gives the same span.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both bring food to the young.",
+   "key_sha256": "78a56ff2fc388c39852ace363bac0162ac542a2a8f79cff5df09482b5d8331c1",
+   "note": "\"Both parents feed […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When he courts, the male puts on a spectacular show in the air, and the long forks of his tail stream out behind him.",
+   "key_sha256": "0769128985e62ecd387affb5470655503dcbe8c574d6cb1f0197c00b1cc738ec",
+   "note": "This closely restates \"performs a spectacular […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the other kingbirds, it is very fierce when it defends its nest.",
+   "key_sha256": "d2feb0f7a68221e90e90c62e5a3acbd1f18116b0427287f905d5c8f833b717bc",
+   "note": "\"Like other kingbirds […]\"; \"fierce\" is a plainer word for \"aggressive\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book calls it as bold as the Kingbird: it attacks without wavering, and turns even the most powerful birds from their flight.",
+   "key_sha256": "a412d80d552b81056c0b6aa19bdc6fc18458ff948b8ae2ac362d0de817674c21",
+   "note": "Bonaparte's 1825 American Ornithology says \"as audacious as the Kingbird, attacking with unhesitating intrepidity, and turning the flight of the most powerful of the feathered tribe\". The kind of source and the year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book writes its note as a chirping that sounds like “tsch, tsch”.",
+   "key_sha256": "b16f7cf376a00f065475d3a8a1cfef1aa9fc0abca428df7d711909fb2ce2a418",
+   "note": "The 1825 book says \"Its note consists of a chirping, sounding like tsch, tsch\". Leaving out the Prairie Dog comparison is no fault.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata calls it active by day.",
+   "key_sha256": "a5c5e788e73a120bf8e37263deffd4a9dce13d238475eada7ddbe0ae42ca758a",
+   "note": "Wikidata states \"diel cycle: diurnality\", which means active by day.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book means only the lands beyond the Mississippi on its south-western frontier. The rivers the book names are not drawn.",
+   "key_sha256": "3be7459acaeddcc6f283974181db0533b7c595facab43a570661a582b7ae01ea",
+   "note": "The map's rule gives \"Lives: United States (main part)\", and the book's words \"trans-Mississippian territories, lying on the southwestern frontier\" are rightly called a part of it. The rivers are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat4",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Kansas, Oklahoma and Texas, in the west of Missouri, Arkansas and Louisiana, and westward to the far east of New Mexico and the north-east of Mexico.",
+   "key_sha256": "a6d2bd082aa1fb58942d90fc17dbdfe2cd0d7d4c5dff7f9f4f662df0bd8d14fc",
+   "note": "This matches \"Texas, Oklahoma, Kansas […]\". Leaving out the habitat is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east of Arkansas and the west of Tennessee it shares the land with the western kingbird. There the two kinds interbreed, and it is possible that they compete for one and the same place in nature.",
+   "key_sha256": "42d42476ca6168ad17dcb96eee3ddd6d3e1239d8291f1970bed6e7bc4575347e",
+   "note": "\"a hybrid breeding […]\". The line keeps the hedge as \"it is possible\".",
+   "rests_on": [
+    "wp:Hybridization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it migrates, by way of Texas and the east of Mexico, to a range that runs from the south of Mexico as far as Panama.",
+   "key_sha256": "3f78ff08ac29a7fb02e96ec09c9c86362f3de535ff401fc14968e0e82f83cd55",
+   "note": "\"They migrate through […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a stray is reported far away: in upstate New York or the south of Canada, in Georgia or Florida, or in the West Indies.",
+   "key_sha256": "6a99b1568aad39dfb26d569544ed241068f5ef5f485be47e2122901a886b139c",
+   "note": "\"occasional stray visitors […]\". \"Now and then\" keeps \"occasional\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book says its range seems to be limited to the lands beyond the Mississippi, on the south-western frontier of the United States.",
+   "key_sha256": "9494e3431722755fffa57595fd710e0ff238e4bf67d824c196b127bc683ba0f4",
+   "note": "Bonaparte, American Ornithology, vol. I, 1825: \"appears to be limited to the trans-Mississippian territories, lying on the southwestern frontier of the United States\". The source kind and year match.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer had one bird before him, a fine grown male. Mr. Titian Peale had shot it on 24 August, on the Canadian fork of the “Arkansaw” river.",
+   "key_sha256": "c4202bfcf6c28e17c335351ca5a66a2bb9eb88ea7eae2f28a9eabdeebea9da50",
+   "note": "\"The specimen before us, which is a fine adult male, was shot by Mr. Titian Peale, on the twenty-fourth of August, on the Canadian fork of the Arkansaw river.\"",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a breeding bird it has spread eastward in the last 50 years.",
+   "key_sha256": "3dd3d28a546876aaa0ce64ce8f783a2b9ef69b91ab6b8953307ffc4c1d77e851",
+   "note": "\"Both these species […].\"",
+   "rests_on": [
+    "wp:Hybridization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So has the western kingbird, in the same years.",
+   "key_sha256": "073d55a7334d82aeaaae17fe04873ca2acf1324d67042d9fdb61d9704b69e69e",
+   "note": "\"Both these species […]\". \"Simultaneously\" carries \"in the same years\".",
+   "rests_on": [
+    "wp:Hybridization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book says its chirping is much like a prairie dog’s. It fooled the members of Long’s party, who believed they were coming to a prairie-dog village.",
+   "key_sha256": "06a31e03bec1853d6b59d8f0db8686c3cfad7b4337f69d32ee335978b8c51ee6",
+   "note": "1825 book: \"a chirping ... much resembling that of the Prairie Dog ... by which it deceived the members of Long's party into a belief that they were approaching one of the villages of this animal\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is Oklahoma’s state bird.",
+   "key_sha256": "40061aa4a5d7206555d590ef404fd827c6dbfbc3d4ceeda58860c5ae1005cc46",
+   "note": "\"is the state […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before migration the birds roost together. Such a roost, or a flock on its way south, may hold up to a thousand birds.",
+   "key_sha256": "87ef11879d9de26d0254e2c8f5433675af7989899dd92147af086e503fce1363",
+   "note": "\"Pre-migratory roosts […].\" The line keeps both \"may\" and \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, described it for science in 1789. He put it with the flycatchers and named it Muscicapa forficata.",
+   "key_sha256": "919a7fec491e31952c32e722c343e7cb76a216ad21ced5aa6574a72877cbfec3",
+   "note": "Grounds: \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He went by a French account of 1778, by the Comte de Buffon, of a specimen from Mexico.",
+   "key_sha256": "b7fcaa529bf32f823797dd0f0841127d40455d27e4b7b24007bb21e4818d0b6a",
+   "note": "Grounds: Gmelin based his […] Buffon's \"Le moucherolle à […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1825 book heads its account with that same name, Muscicapa forficata.",
+   "key_sha256": "74a6fbf03c9e1bafafd2e0acbf0cffe4c784f95dc4d8d592b5c994142e561094",
+   "note": "Bonaparte's American Ornithology, vol. I, 1825, p. 15 is headed \"SWALLOW-TAILED FLYCATCHER. MUSCICAPA FORFICATA.\" The kind of source (a book) and the year match.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in Tyrannus, the genus of the kingbirds, as one of 13 species.",
+   "key_sha256": "f78a6878623b0cb41ae188f931fe762c5d160569b7e844c6d1d3dc83afc32019",
+   "note": "Grounds: \"now one of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of them, the western kingbird is its closest relative.",
+   "key_sha256": "315e52bdf5047c1ef7422ae8c336e7d09c8a1380df13102596513c179ae1fd79",
+   "note": "Grounds: \"Within the genus […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the swallow-tailed flycatcher or the scissorstail.",
+   "key_sha256": "817af61e87b0795b1a303b9a9260f1ad26829f8158e03cd99000e1d46c1d3f4e",
+   "note": "Grounds: \"known as swallow […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists split it into no subspecies.",
+   "key_sha256": "160d055e0927e9ae7f70b7e161be979e3d0d98113aedec3bfd1cf1b8a0c7d223",
+   "note": "Grounds: \"The species is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Scissor-tailed flycatcher”, the revision of 15 November 2026: no sentence speaks of either; one says that its breeding range has grown eastward, which the page tells. Wikidata, item Q1189983, as it stood on 6 October 2026: the status alone. Bonaparte, 1825, vol. 1, pp. 15–17: nothing on either.",
+   "key_sha256": "e7f55d80f8010725a7bc1df6098d12dbcb9d3d5708522622eb2bd8920b543bc6",
+   "note": "No sentence, list, caption or box row names a threat or a population trend. \"Possibly compete for […]\" is not stated as a threat, and the box's \"Least Concern\" is a status, not a trend. The range-expansion sentence (\"expanded their breeding […]\") is correctly described, and the Bonaparte passages hold nothing on either."
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "At his longest, a male is about as long as the spread wings are wide.",
+   "key_sha256": "a8cc109d1394b823e8c629f28c705c19b08c978375227e67fc051a81ee376e8f",
+   "note": "\"The male may […]\" versus \"The wingspan is […]\", which names no sex. The line can be read as giving the male's own wingspan, which the grounds do not say.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "0e66668096075104bd6438d0c6c24e6ad1909010c6addeeadaaf2a5ab0266962",
+   "note": "The picture is a beetle and the reader's verdict is \"stand-in\" for \"insects\". The note says only that it stands for insects, which claims no beetles in the diet (the grounds name grasshoppers, robber-flies […]).",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Arkansaw, Canadian, and Platte rivers”, and the map does not draw it: three rivers, and a river is not filled; the state of Arkansas is not what the book names here.",
+   "key_sha256": "f2ecfc4ce2378bd332970b0bdfcbafe7a04a2eb0a91181c1b1702e1f998d4338",
+   "note": "The book says \"extend along the Arkansaw, Canadian, and Platte rivers\". These are three rivers, and \"Arkansaw\" here names the river, not the state.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Canadian fork of the Arkansaw river”, and the map does not draw it: a branch of a river, where the writer’s one specimen was shot; a river is not filled.",
+   "key_sha256": "101c6ef0d11d1209dbe3ad35641b81896eeacc76d3a1f9aa3081e5815237ed37",
+   "note": "The book says \"The specimen before us … was shot by Mr. Titian Peale … on the Canadian fork of the Arkansaw river\". \"The writer's one specimen\" can be read as saying it was his only one, which the grounds do not say; they also say Peale shot it, not the writer.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, from a book of 1825, in which the bird’s range seems limited to that land’s south-western frontier. The breeding states and Mexico are marked for sentences of Wikipedia’s, each state whole: of Missouri, Arkansas and Louisiana the article names the western portions, and of Tennessee the west. Mexico is filled whole as a winter land, though the lines below name its south for the winter, its north-east for breeding and its east for the passage. New Mexico, named only for its far east, is not marked as a breeding land. Panama, where the winter range ends, is left plain, and so are Canada and the West Indies, which only strays reach; New York, Georgia and Florida, reached only by strays too, are filled with the rest of the United States.",
+   "key_sha256": "9d09a845c9f99f04091640ce431e1c153035f4b0d16504509778a49583e10599",
+   "note": "Every claim matches the map statement and the sentences quoted: \"western portions of […]\", \"western Tennessee\", \"far eastern New Mexico\" (not among Breeds), \"from southern Mexico […]\" (Panama not filled), and the strays in \"southern Canada and […]\".",
+   "rests_on": [
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Hybridization/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Hybridization/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the trans-Mississippian territories, lying on the southwestern frontier of the United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ef0ebabb511fb241a29787d6c4861d250ef49512e5082a9a3bc3206b5225ed7a",
+   "note": "The book says the range is \"limited to the trans-Mississippian territories, lying on the southwestern frontier of the United States\", which names the United States as where the bird is found. It means only a part of it, which the rule allows.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Texas”, “Oklahoma” and “Kansas” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Texas, Oklahoma, Kansas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "890847cf725090b5cd1be0578e5f44d09cfca91ae9e9615767a9bd5214f37387",
+   "note": "The sentence says \"Their breeding habitat is … in the south […]\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Louisiana”, “Arkansas” and “Missouri” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Louisiana, Arkansas, and Missouri”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "53eda181657ec8e3247c3e2b4b0d1fc52a705a31e60793bb8ef00cf6a2c085d0",
+   "note": "The sentence says the breeding habitat takes in the \"western portions of […]\". This is a part of each state, which the rule lets fill the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tennessee” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Tennessee”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "88d6d467d3b7c375eca050d11e0744b23c1011bd5aad4ca0635cc88bfff43046",
+   "note": "The sentence says \"western Tennessee, there […]\". This is a part of the land where the bird breeds.",
+   "rests_on": [
+    "wp:Hybridization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "af73a1a5420fda74d7eeb3a67684c115d5990604bde72584474319403151ac74",
+   "note": "The sentence gives \"their winter non […]\". This is a part of Mexico named for the winter.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scissor tail",
+   "key_sha256": "a618bda607609e8b4bbd357e8be9ec5a731f3db08d0050a6a3bc94bf55b2ae16",
+   "note": "The grounds call the tails \"extremely long, forked … characteristic and unmistakable\", and say the epithet is from \"forfex … a pair of scissors\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "H:s",
+    "size1",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, for a grown bird:",
+   "key_sha256": "c250809ad623f4a41708f03d745db43bc1915dd4e05e47685a980bc32ef4acbb",
+   "note": "Wikidata gives \"mass: 39 gram\" with the role \"adult weight\", so \"for a grown bird\" fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "35f666dbcb9bda69c69cdfca7da7f96c54c266b9b0e333d3ba5baed56eda65f9",
+   "note": "The title stands over weights ('up to 43 g', Wikidata's 39 g adult weight), plumage colours ('pale gray heads […]… salmon-pink flanks') and tail lengths ('female's tail is […]'). All of these are size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The words introduce what the card prints, 'nest: bowl', and claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its nest is a cup, built in a tree or shrub that stands alone, or sometimes on something people made, such as a telephone pole near a town.",
+   "key_sha256": "39c3d0776ef5dbe57c8d839ed316bbd7c618e697cf502df146f02db25dabcbbd",
+   "note": "The ground says \"a cup nest […]\". The line keeps \"sometimes\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The first two rows are nearly alike: a male at his longest measures about what the article gives as the wingspan.",
+   "key_sha256": "6751d9cb41203f2ab83c5ed59f725d778d732c70da9afcaac88513ead8d011fd",
+   "note": "The male's \"may be up […]\" against \"The wingspan is […]\": these are nearly alike. \"At his longest\" keeps the \"up to\", and \"about\" is fair for the comparison.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Canadian fork of the Arkansaw river”, and the map does not draw it: a branch of a river, where the specimen the writer had before him was shot; a river is not filled.",
+   "key_sha256": "756af4f7afe365e82f7f130f2032b4a3ef193ce7c0bd3edcf6a576406b673423",
+   "note": "The book says the specimen \"before us\" \"was shot ... on the Canadian fork of the Arkansaw river\". It is a branch of a river where the specimen was shot, and a river is not a fillable area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "To win a mate, the male puts on a spectacular show in the air, and the long forks of his tail stream out behind him.",
+   "key_sha256": "da98fed956d36ff809487c4e058f5bbcd9e9c495218b46f148731b59c7cb99c8",
+   "note": "The line matches \"performs a spectacular […]\". \"To win a mate\" is a plain wording of \"during courtship\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In the east of Arkansas and the west of Tennessee it shares the land with the western kingbird. There the two kinds breed with each other, and it is possible that they compete for one and the same place in nature.",
+   "key_sha256": "529876077affaa9fb8f23a8854a084d000208ac12b492ef22f60fa2fc8ea5bb3",
+   "note": "\"Hybrid breeding zone\" carries that the two breed with each other, and \"sympatric\" carries that they share the land. \"Possibly compete for […]\" keeps its hedge as \"it is possible\".",
+   "rests_on": [
+    "wp:Hybridization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Today it is counted among the kingbirds: a group of 13 species, which scientists name Tyrannus.",
+   "key_sha256": "27e67076e2d3593140b271584d8fa4890127bb0c83f98e5f8b298b5306edbf0a",
+   "note": "This matches \"now one of […]\". The line leaves out the 1799 Lacépède detail, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus forficatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, from a book of 1825, in which the bird’s range seems limited to that land’s south-western frontier. The breeding states and Mexico are marked for sentences of Wikipedia’s, each state whole: of Missouri, Arkansas and Louisiana the article names the western portions, and of Tennessee the west. Mexico is filled whole as a winter land, though the lines below name its south for the winter, its north-east for breeding and its east for the journey. New Mexico, named only for its far east, is not marked as a breeding land. Panama, where the winter range ends, is left plain, and so are Canada and the West Indies, which only strays reach; New York, Georgia and Florida, reached only by strays too, are filled with the rest of the United States.",
+   "key_sha256": "0abc049fdca1c9601a777463b827aa49d5dfb7ff1801205ad922f62879029f0a",
+   "note": "The note matches the map: Lives is the main United States from the 1825 book (\"appears to be limited to the trans-Mississippian territories... southwestern frontier\"), and Breeds is the listed states, with the article naming only the western portions of […], western Tennessee and far eastern New Mexico. Mexico is Winters although the winter range is \"from southern Mexico […]\", and Panama, Canada and the West Indies are unfilled; the \"occasional stray visitors\" in New York, Georgia and Florida fall inside the filled United States, as the note says.",
+   "rests_on": [
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Hybridization/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Hybridization/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "habitat4"
+   ]
+  }
+ ]
+}
