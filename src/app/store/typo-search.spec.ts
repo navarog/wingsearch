@@ -159,6 +159,25 @@ describe('name suggestions', () => {
         it('honours the limit', () => {
             expect(suggester.suggest('heorn', 1).map(suggestion => suggestion.id)).toEqual([2])
         })
+
+        it('keeps a mark that is part of its letter: a word under another vowel sign or tone mark is another name', () => {
+            // The made-up words of cards-search.spec.ts, in Thai and in Devanagari. A name of three
+            // characters is found as a whole word alone, so each finds itself and not its neighbour.
+            const marked = nameSuggester([
+                { id: 1, names: ['ไข่'] }, { id: 2, names: ['ไข้'] }, { id: 3, names: ['बया'] }, { id: 4, names: ['बयी'] },
+                { id: 5, names: ['बया पक्षी'] },
+            ])
+            const found = (query: string) => marked.suggest(query, 6).map(suggestion => suggestion.id)
+
+            expect(found('ไข่')).toEqual([1])
+            expect(found('ไข้')).toEqual([2])
+            expect(found('बया')).toEqual([3, 5])
+            expect(found('बयी')).toEqual([4])
+            // A word with the sign that joins two consonants and a vowel sign is found whole, and its
+            // letters without their signs are no word of the name.
+            expect(found('पक्षी')).toEqual([5])
+            expect(found('पकष')).toEqual([])
+        })
     })
 
     describe('in the search', () => {

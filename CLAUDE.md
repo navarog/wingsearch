@@ -605,6 +605,7 @@ and a bird to being found by the scientific name its card has today,
 also where the schedule knows it by an older one.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
+among them a word of Thai and of Devanagari that keeps the marks that are part of its letters,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
 including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
@@ -7467,7 +7468,13 @@ The table has the pair `о̄` (U+043E U+0304) now, which is how one card's Frenc
 - **Not done.**
   `œ` is a letter and is not `oe`, so `oeuf` does not find `œuf`.
   Hiragana and katakana are not read as each other, and neither are the forms of the Arabic alef.
-  The sentence reader (`sentence-search.ts`) still leaves out every mark of every script, which makes another word of a Thai or a Hindi word; no language of the site is written in such a script.
+  The sentence reader (`sentence-search.ts`) keeps the marks the index keeps and leaves out the ones the index leaves out (`OPTIONAL_MARK`),
+  and a joiner takes no place in a word,
+  as in the index (`FORMAT`).
+  It left out every mark of every script while no language of the site had marks that are part of its letters: a word of Thai or of Hindi was read as another word, and cut in two at a mark.
+  The name suggestions and the daily puzzle's guess box never left such a mark out:
+  they fold the Latin accents alone,
+  and `typo-search.spec.ts` and `daily-names.spec.ts` pin a name of Thai and of Devanagari to its own letters.
   The name suggestions and the daily puzzle's guess box fold a name with `removeDiacritics` alone, as before.
 
 ### Reading a search as a sentence

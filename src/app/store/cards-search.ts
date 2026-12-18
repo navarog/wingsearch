@@ -124,9 +124,9 @@ const stripMarkup = (text: string): string => (text || '')
 // and Arabic. Kept: the marks of every other script, among them the vowel signs and tone marks of Thai,
 // Devanagari and Bengali, without which a word is another word. Greek loses its accents with the Latin
 // letters, and its final sigma is the sigma: a word in capitals has neither.
-const OPTIONAL_MARK = /(?=\p{M})[\p{Script=Inherited}\p{Script=Hebrew}\p{Script=Arabic}]/gu
+export const OPTIONAL_MARK = /(?=\p{M})[\p{Script=Inherited}\p{Script=Hebrew}\p{Script=Arabic}]/gu
 // What takes no place in a word: the joiners, the soft hyphen, the marks of direction.
-const FORMAT = /\p{Cf}/gu
+export const FORMAT = /\p{Cf}/gu
 // A gap is whatever is neither a letter, a mark nor a digit, and the apostrophe that Unicode has as a
 // letter (U+02BC): the cards write the apostrophe inside a word as ' or \u2019, which are gaps, and a
 // word that is typed with the letter has to find them.
