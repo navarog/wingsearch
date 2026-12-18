@@ -9590,6 +9590,22 @@ The other languages, in the order of the list:
   in the names of five birds,
   in three flavour texts and in seven rulings.
   A browser that asks for Chinese in the traditional script, or with the region of Taiwan, Hong Kong or Macao, is read as asking for this language.
+- Thai (`th`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well:
+  the flavour texts of Bali Starling (card 448),
+  Purple Sunbird (card 468),
+  Canada Jay (card 475) and Qupanuaq (card 491) are cut at the lower edge of the card's tile,
+  on a phone and in a wide window,
+  and the name of Emu (card 286) stands in the scientific name under it in the list on a phone.
+  Its letters are drawn by Noto Sans Thai, a family of its own that is not cut.
+  The lines of its cards' fitted texts are taller than an English card's.
 
 ### The note on a card's texts that are not printed
 
@@ -15236,7 +15252,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `card-page-jump-<container>` | 2: `card`, `bird` | `PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts` | `card-page-jump` |
 | `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
 | `bird-display-<display>` | 3: `silhouette`, `robbie`, `plates` | `SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build's list has | `bird-display` |
-| `language-picked-<code>` | 29, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
+| `language-picked-<code>` | 30, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
 | `first-visit-way-<button>` | 3: `english`, `kept`, `taken` | `FIRST_VISIT_WAYS` in `src/app/count-families.ts`, a word for each button of the line | `first-visit-way` |
 | `rulings-asked-<outcome>` | 2: `found`, `nothing` | `QUESTION_OUTCOMES` in `src/app/count-families.ts` | `rulings-asked` |
 | `bird-page-form-<form>` | 2: `propose`, `correct` | `PAGE_FORMS` in `src/app/count-families.ts`, a word for each of the two forms | `bird-page-form` |
@@ -15248,7 +15264,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
 | `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
 | `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
-| `language-shown-<code>` | 29, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
+| `language-shown-<code>` | 30, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
 | `first-visit-line-<kind>` | 2: `shown`, `offered` | The two kinds of `FirstVisit` in `src/app/store/language-choice.ts` | none (its members are sent alone: no page load sends both) |
 | `view-bird-maps-<maps>` | 4: `both`, `range`, `sightings`, `none` | `PAGE_MAPS` in `src/app/count-families.ts` | none (its members are sent alone: `view-card-bird` and `view-card-hummingbird` are the pages that say one) |
 | `error-file-<kind>` | 8: `language`, `bird-part`, `sightings`, `plates`, `fan-art`, `species`, `rulings`, `birdle` | `FILE_KINDS` in `src/app/count-families.ts` | none (its members are sent alone) |

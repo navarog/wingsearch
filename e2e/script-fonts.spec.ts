@@ -765,7 +765,9 @@ test.describe('a family that is not cut', () => {
     test(`the name of ${english} and the sentence that offers it are drawn by the font of the names as the script's own file draws them`, async ({ page }) => {
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(firstPage(page))
-      const texts = [script.name, ...(script.offer ? [script.offer] : [])]
+      // Word by word: a space is no character of the font of the names (its range has the script's
+      // letters alone), so a page draws it from another face, and a canvas with one face would not.
+      const texts = [script.name, ...(script.offer ? [script.offer] : [])].flatMap(text => text.split(/\s+/)).filter(Boolean)
       for (const text of texts) {
         const drawnAlike = await page.evaluate(async ([names, own, text]) => {
           const load = async (family: string, file: string) => {
@@ -791,7 +793,7 @@ test.describe('a family that is not cut', () => {
           }
           return { inked, apart }
         }, [NAMES.file, face.file, text])
-        expect(drawnAlike.inked, `"${text}" is drawn`).toBeGreaterThan(500)
+        expect(drawnAlike.inked, `"${text}" is drawn`).toBeGreaterThan(100)
         // The same glyphs in the same places: a pixel here and there at an edge, and no letter or mark elsewhere.
         expect(drawnAlike.apart / drawnAlike.inked, `"${text}": the pixels that differ, of those that are drawn (${JSON.stringify(drawnAlike)})`).toBeLessThan(0.01)
       }
@@ -868,7 +870,9 @@ test.describe('the lines of a card in a script that stacks marks', () => {
       await settled(page)
       const text = await powerText(page)
       expect(text, 'a power text of two lines or more among the first cards').toBeTruthy()
-      expect(text.set, `:lang(${code}) { --script-line }`).toBe(face.line)
+      // The build writes the number its own way (".18em" for "0.18em"): the same length.
+      expect(text.set, `:lang(${code}) { --script-line }`).toMatch(/^0?\.\d+em$/)
+      expect(parseFloat(text.set), `:lang(${code}) { --script-line }`).toBe(parseFloat(face.line))
       // The line is the letters' own size at the most they can be, a pixel, and the record's share of the size they are fitted to.
       expect(text.line - text.size - 1, 'what the line has over its letters and a pixel').toBeGreaterThanOrEqual(parseFloat(face.line) * text.size - 0.05)
       expect(text.past, 'the text ends inside its row').toBeLessThanOrEqual(1)
