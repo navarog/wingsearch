@@ -1761,6 +1761,18 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     for (const [id, line] of Object.entries(decisions.species))
         if (/rests on Wikispecies/.test(line.why ?? ''))
             assert.ok(everything[id].read.name.some(entry => WIKISPECIES_PAGE.test(entry.in ?? '')), `${id}: the line rests on Wikispecies, and the record quotes no page of it`)
+    // The picture of a leaf on which a note read a line (a list of plates, a leaf of text, the leaf of an index) is a
+    // row of the table, and the hand review's line of that card does not say of a picture that it is none.
+    let readOnALeaf = 0
+    for (const [id, plate] of Object.entries(everything))
+        for (const note of notesOf(plate))
+            for (const read of ['list', 'leaf', 'index'].map(name => note[name]).filter(place => typeof place?.in === 'string')) {
+                readOnALeaf++
+                assert.ok(table.some(row => row.what === 'book' && row.address === read.in), `${id}: the picture on which the note ${note.kind} read a line (${read.in}) is no row of a book in the table`)
+                assert.doesNotMatch(decisions.species[id]?.why ?? '', /picture[^.]*\bis (?:not a|no) row of the fetch table/,
+                    `${id}: the line under "species" says of a picture that it is no row of the fetch table, and the picture its note read a line on is a row`)
+            }
+    assert.ok(readOnALeaf > 0, 'no note of the pack reads a line on the picture of a leaf')
 })
 
 test('a fetch table that breaks the rule is told apart', () => {

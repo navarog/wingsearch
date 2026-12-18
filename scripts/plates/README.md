@@ -6778,7 +6778,9 @@ which a note read a line twice (the volume's list of plates, under `list`) is a 
 card, of the kind `book`, with the query that a leaf's picture has in its address;
 `test/plates.test.mjs` takes such a row only where a note of a plate from the same book reads a
 line on it, and where nothing quotes it: no script reads a picture, and the readings are the
-note's.
+note's. The test holds the other way round as well: the picture on which a note read a line
+(`list`, `leaf`, `index`) is a row of a book, and the line of that card under `species` in
+`decisions.json` does not say of a picture that it is no row of the fetch table.
 
 The credit is given the name and the first name, and its sentence says under which name the
 catalogue enters the plate and that its own book gives it that name, that the same list has the

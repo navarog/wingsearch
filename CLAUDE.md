@@ -2210,6 +2210,8 @@ only the picture of a leaf may have a query in its address,
 the picture of a leaf of a plate's own book is a row of a book only where a note read a line on it twice or,
 marked so,
 once,
+the picture on which a note read a line is such a row,
+and the hand review's line of that card does not say of a picture that it is none,
 and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
@@ -22278,6 +22280,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with the query that a leaf's picture has in its address:
   `test/plates.test.mjs` takes such a row only where a note of a plate from the same book reads a line on it (`list`),
   and nothing quotes it.
+  It holds the other way round as well:
+  the picture on which a note read a line (`list`, `leaf`, `index`) is a row of a book,
+  and the line under `species` of that card's hand review does not say of a picture that it is no row.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_CATALOGUE_PLATE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Australian Ibis's plate (card 266) carries the note since 17 December 2026, which came into the pack with it.
