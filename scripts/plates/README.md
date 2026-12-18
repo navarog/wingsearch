@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 713 plates: 673 birds and 40 hummingbirds; 558 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive. The scans of 50 of them are under a licence that asks for credit, 46 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, and 4 held to be looked at again. 433 credits name who the scan comes from.
+The pack holds 714 plates: 674 birds and 40 hummingbirds; 559 are files of Wikimedia Commons and 155 are leaves of books at the Internet Archive. The scans of 50 of them are under a licence that asks for credit, 46 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 4 more have a record and are held back: 1 whose file was changed after the scan was made, and 3 held to be looked at again. 435 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -185,8 +185,9 @@ institution the record left out. One kind of file is held by its name: a scan of
 Heritage Library stands at Wikimedia Commons under a file name that ends in that library's number
 of the page ("… BHL7583686.jpg"), and `test/plates.test.mjs` holds every record of such a file to
 naming that library, with the page's words under `read.scanBy`, or to being held back with a line
-that says so. The Common Pauraque's record (card 621) is of such a file and names none, so its
-plate is held back to be looked at again.
+that says so. The Common Pauraque's record (card 621) is of such a file: it named none until
+18 December 2026, and its plate was held back until then. It names that library now, with the page's
+words for it, a category of the page and the page's Credit field.
 
 Two things follow from taking the page's own words. Most of the fifteen names are libraries and
 museums, and three plates name something else: a website about birds (two plates) and an auction
@@ -372,7 +373,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 529 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 530 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 58 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first). ONE more case (answered on 15 December 2026): a file of Wikimedia Commons whose page says of rights only that no copyright restrictions are known, with the note `no-known-restrictions`, which quotes the year and the place from the record of the volume the file's page names (below) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 59 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -613,10 +614,13 @@ at.
 record on this ground where anyone under `read.died` died after 1925, counted in the line or not:
 nothing comes onto the ground by being left out of the line. No record has such a year today.
 Whether a plate may stand on this ground when only the author of its book died less than 100
-years ago is the site owner's to rule on, and it has come up with the Common Pauraque's plate
-(card 621): the page of its file names the writer of its book before the one the credit names, and
-the record has no year for the writer, so the import has nothing to refuse. The plate is held back
-to be looked at again, and `test/plates.test.mjs` holds it there, by name ("One figure of a page of a field key, tied to its bird by its printed number, whose record is held back: card 621", below).
+years ago came up with the Common Pauraque's plate (card 621): the page of its file names the
+writer of its book before the one the credit names, and the record has no year for the writer, so
+the import has nothing to refuse. The plate was held back for it, by name, until 18 December 2026.
+It was answered on 17 December 2026 that this plate may stand on the ground with the one whom the
+book's title names for its drawings ("One figure of a page of a field key, tied to its bird by its printed number, in the pack since 18 December 2026: card 621", below). The test that held the plate back by name left
+`test/plates.test.mjs` with that answer and nothing took its place; no word of the ground's rule
+changed, and for another plate the question stays the site owner's to rule on.
 
 **Every name the source gives has to be accounted for,** not only the artist the credit prints.
 What a record accounts for by itself is the page's Artist field. A page can name
@@ -1323,7 +1327,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 195 plates of that kind have had their scene taken away since (the
+  any plate was edited. 196 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1583,6 +1587,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was cut by
   16 December 2026 ("The print in black lines from an encyclopaedia that became the Spotted Owl's plate: card 226", below), a row of that table too:
   the Spotted Owl (226);
+  it had no painted scene either and is counted for its credit's words: what
+  was taken away there is told in its row of the table;
+  and one more file of Wikimedia Commons, whose picture was made by
+  17 December 2026 ("One figure of a page of a field key, tied to its bird by its printed number, in the pack since 18 December 2026: card 621", below), a row of that table too:
+  the Common Pauraque (621);
   it had no painted scene either and is counted for its credit's words: what
   was taken away there is told in its row of the table;
   and one more file of Wikimedia Commons, whose picture was made by
@@ -2436,18 +2445,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-576 of the 713 plates have a larger picture: 576 from the scan's own pixels and none
+577 of the 714 plates have a larger picture: 577 from the scan's own pixels and none
 enlarged by an upscaler. 137 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 121 that were edited after the cut and have no larger picture of their edit
-(219 of the 340 plates that were edited after the cut have the larger picture of their edit: "An
+(220 of the 341 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 40.4 MB (the card's pictures are 18.8 MB); the mean is 70 kB and
+Together the larger pictures are 40.5 MB (the card's pictures are 18.8 MB); the mean is 70 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2489,9 +2498,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 340 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+Of the 341 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 323 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 324 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2534,8 +2543,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, two hundred and nineteen edited plates
-have the larger picture of their edit, and the pack has 576). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred and twenty edited plates
+have the larger picture of their edit, and the pack has 577). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2565,13 +2574,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and nineteen larger
-pictures of edited plates, the pack's larger pictures are 40.4 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and twenty larger
+pictures of edited plates, the pack's larger pictures are 40.5 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty-six more.
+**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty-four more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -7659,6 +7668,9 @@ One more file of Wikimedia Commons had its picture cut by 16 December 2026, went
 after the cut and is told below ("The print in black lines from an encyclopaedia that became the Spotted Owl's plate: card 226"):
 the Spotted Owl's (card 226).
 One more file of Wikimedia Commons had its picture made by 17 December 2026, went through an edit
+after the cut and is told below ("One figure of a page of a field key, tied to its bird by its printed number, in the pack since 18 December 2026: card 621"):
+the Common Pauraque's (card 621).
+One more file of Wikimedia Commons had its picture made by 17 December 2026, went through an edit
 after the cut and is told below ("A file whose data name a library and hold two addresses on its site, in the pack since 17 December 2026: card 66"):
 the Cassin's Sparrow's (card 66).
 One more file of Wikimedia Commons had its picture made by 12 December 2026, went through an edit
@@ -9978,19 +9990,19 @@ One plate came into the pack on 17 December 2026: the Bat Falcon's (card 608). I
 
 - the Bat Falcon (608): two small rests of the scan's paper stay in closed gaps between the lower bird's tail, the leaves and the trunk, about 5 by 7 and 5 by 9 pixels of the card's picture, which show only on a dark ground or enlarged; and the outline has a step of under 2 pixels of the scan where the region's lower side crosses the upper bird's breast
 
-### One figure of a page of a field key, tied to its bird by its printed number, whose record is held back: card 621
+### One figure of a page of a field key, tied to its bird by its printed number, in the pack since 18 December 2026: card 621
 
-One plate has its record since 17 December 2026 and is held back to be looked at again: the Common Pauraque's (card 621). The site has not shown it ("The credit and the ground", below, says why and how it comes in). It is the picture of a bird that has none: the uppermost of the three figures on page 157 of Frank M. Chapman's *Color Key to North American Birds*, with drawings by Chester A. Reed, a pen drawing with buff tints, from a scan of the whole page at Wikimedia Commons. The card stands on the list of the cards that carry the sign that asks for hand-made art, and stays on it while its plate is held back.
+One plate has its record since 17 December 2026, was held back with it, and came into the pack on 18 December 2026: the Common Pauraque's (card 621) ("The credit and the ground", below, says what held it back and what was answered). It is the picture of a bird that had none: the uppermost of the three figures on page 157 of Frank M. Chapman's *Color Key to North American Birds*, with drawings by Chester A. Reed, a pen drawing with buff tints, from a scan of the whole page at Wikimedia Commons. The card stood on the list of the cards that carry the sign that asks for hand-made art, and left it with this plate.
 
 **The name.** The page of the scan names no bird: its fields give the book and the page's number, 157. Beside the figure the print letters the number 419. alone, and the text of number 419 on the same page begins, as two readings of the scan, made apart, give it, "419. Merrill Parauque (Nyctidromus albicollis mer-" and goes on in the next line with "rilli)". The book's own table of its birds, as a machine read the scan of another copy of the book at the Internet Archive, gives *Nyctidromus albicollis merrilli* with page 157, and the page Wikispecies has for the card's species lists that race. The record carries all of it in one note of the kind `name-tie-figure-number` ("How a name is tied", above), and has no line under `species`: the note ties the name. **The name is the name of a race of the card's species**: the credit names the card's bird and does not say the race, and nothing that was read says that the bird drawn is of that race. That the figure beside a number is the bird of the text of that number is how the page is laid out, three figures in a column with a number beside each and the texts of the numbers beside them, and is said nowhere in words that were read. The scan whose text is quoted is of another copy of the book than the file is of; that the two are of one printing was not checked.
 
-**The credit and the ground.** The figure bears no signature. The credit names Chester A. Reed, whom the book's title, as the Description of the file's page gives it, names for the book's drawings ("with upward of 800 drawings by Chester A. Reed, B. S."); the page's author field names Frank M. Chapman, who wrote the book, before Reed. The lowest figure of the same page, number 421, is signed, in small capitals that two readings give with a doubt at two of the letters: a fact of the page, and no proof for this figure. The record carries that in a note of the kind `maker-by-title-words` ("A maker whom the words of the book's title name", above). The plate stands on the ground of a maker who died more than 100 years ago (`artist`): the page of the category of Chester Albert Reed at Wikimedia Commons gives 16 December 1912 as the day of death. That every drawing of the book is Reed's is what the title says of the book's drawings, and no page that was read says it of this figure alone. **So the plate is held back**, by its line under `held` in `decisions.json`, for two things. The page of the file says in its Credit field that the file comes from the Biodiversity Heritage Library, and the record names no library the scan comes from, so that its credit would say "Source: Wikimedia Commons" where the page of the scan names a library; the pack's other records of that library's scans name it (`scan.by`, with the page's words under `read.scanBy`; "Who the scan comes from", above), and `test/plates.test.mjs` holds every such file, by its name, to that or to being held back. And the page's author field names the writer of the book before the one the credit names: the record of a scan of the book at the Internet Archive gives Frank M. Chapman's years as 1864-1945, the plate's record has no year for him, and whether a plate may stand on the ground `artist` where only the writer of its book died less than 100 years ago is the site owner's to rule on; the same test file holds the plate there, by name, for as long as its record stands on that ground without his year. A change of the pack's rules writes no value of a credit, so the record is as it came. The plate comes in when its record names the library and that question is answered: the line under `held` is taken out, the import is run with the folder that holds the picture the record pins, and the card leaves the sign's list by that list's own command.
+**The credit and the ground.** The figure bears no signature. The credit names Chester A. Reed, whom the book's title, as the Description of the file's page gives it, names for the book's drawings ("with upward of 800 drawings by Chester A. Reed, B. S."); the page's author field names Frank M. Chapman, who wrote the book, before Reed. The lowest figure of the same page, number 421, is signed, in small capitals that two readings give with a doubt at two of the letters: a fact of the page, and no proof for this figure. The record carries that in a note of the kind `maker-by-title-words` ("A maker whom the words of the book's title name", above). The plate stands on the ground of a maker who died more than 100 years ago (`artist`): the page of the category of Chester Albert Reed at Wikimedia Commons gives 16 December 1912 as the day of death. That every drawing of the book is Reed's is what the title says of the book's drawings, and no page that was read says it of this figure alone. **The plate was held back until 18 December 2026**, by a line under `held` in `decisions.json`, for two things. The page of the file says in its Credit field that the file comes from the Biodiversity Heritage Library, and the record named no library the scan comes from, so that its credit would have said "Source: Wikimedia Commons" where the page of the scan names a library; the pack's other records of that library's scans name it (`scan.by`, with the page's words under `read.scanBy`; "Who the scan comes from", above), and `test/plates.test.mjs` holds every such file, by its name, to that or to being held back. The record names the library since that day, with the page's own words under `read.scanBy`: the category "Files from the Biodiversity Heritage Library", under which the page is filed, and the Credit field's "This file comes from the Biodiversity Heritage Library". Its credit says "Scan: Biodiversity Heritage Library, via Wikimedia Commons". And the page's author field names the writer of the book before the one the credit names: the record of a scan of the book at the Internet Archive gives Frank M. Chapman's years as 1864-1945, the plate's record has no year for him, and whether a plate may stand on the ground `artist` where only the writer of its book died less than 100 years ago was the site owner's to rule on; a test of the same file held the plate there, by name. It was answered on 17 December 2026 that this plate may stand on that ground with the one whom the book's title names for its drawings: Reed died in 1912 and the book is of 1903, so the two years of the ground of a painter who died by 1955 and a plate published before 1929 hold as well, whichever of the two names is counted. The test that held the plate back by name left `test/plates.test.mjs` with that answer, and nothing took its place: no word of the ground's rule changed, and the import holds the record as it holds every record on that ground. The line under `held` was taken out, the import was run with the folder that holds the two pictures the record pins, and the card left the sign's list by that list's own command.
 
 **The year.** The page of the scan has an empty date field and stands in a category for files whose date is missing. The year in the credit, 1903, is the book's: the page of the book's category at Wikimedia Commons gives it as the publication date, and the record of a scan of a copy of the book at the Internet Archive gives it as its date. Which printing of the book the scan shows was not read. The record carries that in a note of the kind `year-by-the-works-category` ("A year that the page of the scan does not give", above), and its ground does not rest on the year.
 
 **The picture.** The plain cut ended in a flat line through the tail's tip and the log and took the pale head, throat, neck, flank and tail feathers of the pen drawing for paper. The picture is cut again in a taller box, so that the bird is whole and its log is kept but for some thin loose strokes that stand apart, which the cutter drops; the pale parts of the bird are whole again by the cutter's own numbers and, at head and neck up to the drawn line of the throat and the bill's base, by the bird's own outline; and the head of the page's next figure, which the taller box holds, is cleared (its row of the table of edited plates). The page's two other figures, numbered 420. and 421., are birds of other kinds and are outside the picture. The larger picture, 610 by 906, is made of the scan's own pixels. The file's history lists one version, and its page shows no table of embedded data and says nothing of a change.
 
-**One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer, and its picture is as that look passed it. Its row of the table of edited plates ("The edit", above) says what was done, and the fresh look names each:
+**One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer and is shown as it is. Its row of the table of edited plates ("The edit", above) says what was done, and the fresh look names each:
 
 - the Common Pauraque (621): a pale ink dot of three pixels by three of the card's picture stays beside the tail's outer edge, which the card's size does not show, and a speck of nine pixels of the scan in the neck is half see-through at its lowest, which no view at the picture's own size shows; and of the log some thin loose strokes that stand apart from the rest are not shown
 
