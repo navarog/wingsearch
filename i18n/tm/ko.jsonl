@@ -1832,13 +1832,11 @@
 {"kind":"ui","en":"About this map","t":"이 지도에 대하여","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"이 텍스트에 대하여","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"이 번역에 대하여","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"동의","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"{author}의 스캔을 {licence}에 따라 수정함(카드 크기로 자름).","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"Additional Asian Avians","t":"추가 아시아 조류","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"추가 관련 공식 해석","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Africa","t":"아프리카","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"All About Birds","t":"All About Birds","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"All cards","t":"모든 카드","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"All it eats in a year","t":"1년 동안 먹는 모든 것","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"All languages","t":"모든 언어","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"All year","t":"연중","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
@@ -1890,7 +1888,6 @@
 {"kind":"ui","en":"Conservation","t":"보전 상태","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"대륙 표시","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"자신의 언어 번역에 참여하기","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"Cookie settings","t":"쿠키 설정","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"복사했습니다. 원하는 곳에 붙여넣으세요.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"복사하지 못했습니다. 아래 텍스트를 선택해 직접 복사하세요.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"모든 새 포함","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
@@ -1898,7 +1895,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"모든 벌새 포함","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"🖤를 담아 {name} 제작","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"심각한 위기: 적색 목록에서 야생에서 멸종할 위험이 극히 높은 종에 붙는 이름입니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"거부","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Robbie 그림, {name} 도움","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"각 막대는 책에서 가져온 길이이며, 하나의 눈금자에 맞춰 놓았습니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"각 추측마다 오늘의 새와 비교하는 타일 일곱 개가 나옵니다: 서식지, 먹이, 둥지, 날개 길이, 점수, 알, 능력 색.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
@@ -1910,7 +1906,6 @@
 {"kind":"ui","en":"English original","t":"영어 원문","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Europe","t":"유럽","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"European expansion","t":"유럽 확장","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Every game is counted without cookies at its start and its end, with the puzzle's number alone.","t":"모든 게임은 쿠키 없이 시작과 끝에 집계되며, 퍼즐 번호만 함께 기록됩니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Every place in the list beside the map is filled for a sentence of Wikipedia’s that names it, and is marked “Wikipedia”; no place is filled for an old book’s words.","t":"지도 옆 목록의 모든 장소는 그 장소를 명시한 위키백과 문장에 근거해 채워지며, “Wikipedia”로 표시됩니다. 오래된 책의 글로는 어떤 장소도 채워지지 않습니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-03","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"Every visit is counted without cookies by GoatCounter: the site you came from and your country.","t":"모든 방문은 쿠키 없이 GoatCounter가 집계합니다: 방문 전 사이트와 국가.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Everyone gets the same bird, and a new one arrives at your midnight. It is from the base game or an expansion: promo-pack birds can be guessed but are never the answer.","t":"모두에게 같은 새가 주어지고, 자신의 자정이 되면 새로운 새가 나옵니다. 기본 게임 또는 확장의 새이며, 프로모 팩의 새도 추측할 수 있지만 정답이 되는 일은 없습니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"changed"}
@@ -1962,12 +1957,9 @@
 {"kind":"ui","en":"How the map is made","t":"지도 제작 방법","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"게임 방법","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"{name} 게임 방법","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"동의하면 Google Analytics가 방문 수와 사용되는 기능을 집계합니다. 어떤 선택을 하든 언어와 확장 설정은 이 기기의 쿠키에 저장됩니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"쿠키에 동의하면 Google Analytics는 오늘의 퍼즐을 연 것, 각 추측이 몇 번째인지, 그리고 맞혔는지, 포기했는지, 공유했는지를 집계합니다. 새의 이름이나 입력한 내용은 절대 전송되지 않습니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"쉬운 말로 영어로 적으세요. 카드에 관한 질문이라면 카드 이름을 적으세요.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"책의 원문","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"게임에서","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"It also counts the kind of page you open and each {name} game started and finished.","t":"또한 열어 본 페이지의 종류와 각 {name} 게임의 시작과 종료도 집계합니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"It is shown here in a machine translation, which may be wrong.","t":"여기서는 기계 번역으로 표시되며 틀릴 수 있습니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"It is shown here in a translation by players ({name}).","t":"여기서는 플레이어({name})의 번역으로 표시됩니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"It is shown here in translation.","t":"여기서는 번역본으로 표시됩니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
@@ -1998,8 +1990,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"찾아봤지만 없음:","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"가장 적은 먹이 비용","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"미리 감사드립니다!","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit too?","t":"Google Analytics도 방문을 집계해도 될까요?","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"방문을 집계해도 될까요?","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"언어 지원에 대해 더 보기","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"가장 많은 알","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"가장 많은 점","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
@@ -2212,7 +2202,6 @@
 {"kind":"ui","en":"Yes, clear","t":"예, 지우기","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Yes, show it","t":"예, 보여 주세요","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You can ask for a hint after {n} guesses.","t":"{n}번 추측한 뒤 힌트를 요청할 수 있습니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"You just selected a hidden asset pack! 🥚","t":"방금 숨겨진 그림 팩을 선택했습니다! 🥚","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"You need a GitHub account. The picture must be your own work and not made with AI.","t":"GitHub 계정이 필요합니다. 그림은 반드시 본인의 작품이어야 하며, AI로 만들어서는 안 됩니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"Your guesses","t":"내 추측","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your languages","t":"내 언어","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
@@ -2220,7 +2209,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"질문에서 언급한 {card} 페이지에는 공식 해석이 하나 있습니다:","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"질문에서 언급한 {card} 페이지에는 공식 해석이 {count}개 있습니다:","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"내 결과","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"결과와 연속 기록은 쿠키에 대해 어떻게 답하셨든 이 브라우저에 저장됩니다.","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"매일 하는 Wingspan 퍼즐","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"도토리","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"카드에 맞게 조정됨","from":"machine","by":"haiku","run":"2026-12-09-ko-02","glossary":1,"mcheck":"ok"}

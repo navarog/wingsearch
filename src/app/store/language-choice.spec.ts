@@ -299,6 +299,7 @@ describe('the language a visitor is shown', () => {
             ['sr-Latn-RS', 'sr'],
             ['nb-NO', 'nb'],
             ['no', 'nb'],
+            ['ko-KR', 'ko'],
         ]
 
         it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {

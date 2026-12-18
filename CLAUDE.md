@@ -9477,6 +9477,15 @@ The other languages, in the order of the list:
   More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
   It is held back as well: the flavour text of Tree Pipit (card 521) is cut at the lower edge of the card's tile on a phone.
   Its letters in Jost, Pangolin and Cardenio Modern are drawn by Open Sans' Greek files (see "Fonts are files of the site").
+- Korean (`ko`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  Its letters are drawn by Noto Sans KR, a family of its own (see "A script that the text families do not hold has a font of its own").
 
 ### The note on a card's texts that are not printed
 
@@ -15116,7 +15125,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `card-page-jump-<container>` | 2: `card`, `bird` | `PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts` | `card-page-jump` |
 | `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
 | `bird-display-<display>` | 3: `silhouette`, `robbie`, `plates` | `SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build's list has | `bird-display` |
-| `language-picked-<code>` | 26, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
+| `language-picked-<code>` | 27, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
 | `first-visit-way-<button>` | 3: `english`, `kept`, `taken` | `FIRST_VISIT_WAYS` in `src/app/count-families.ts`, a word for each button of the line | `first-visit-way` |
 | `rulings-asked-<outcome>` | 2: `found`, `nothing` | `QUESTION_OUTCOMES` in `src/app/count-families.ts` | `rulings-asked` |
 | `bird-page-form-<form>` | 2: `propose`, `correct` | `PAGE_FORMS` in `src/app/count-families.ts`, a word for each of the two forms | `bird-page-form` |
@@ -15128,7 +15137,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
 | `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
 | `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
-| `language-shown-<code>` | 26, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
+| `language-shown-<code>` | 27, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
 | `first-visit-line-<kind>` | 2: `shown`, `offered` | The two kinds of `FirstVisit` in `src/app/store/language-choice.ts` | none (its members are sent alone: no page load sends both) |
 | `view-bird-maps-<maps>` | 4: `both`, `range`, `sightings`, `none` | `PAGE_MAPS` in `src/app/count-families.ts` | none (its members are sent alone: `view-card-bird` and `view-card-hummingbird` are the pages that say one) |
 | `error-file-<kind>` | 8: `language`, `bird-part`, `sightings`, `plates`, `fan-art`, `species`, `rulings`, `birdle` | `FILE_KINDS` in `src/app/count-families.ts` | none (its members are sent alone) |
@@ -16290,6 +16299,7 @@ Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek lette
 Text in any other script was left to whatever font the visitor's device has: another font on every device, and on some none.
 A language in such a script has a family of its own, taken from an npm package like the other fonts, **and a page asks for the family's file only when the page is in that language**.
 Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.3.2, under the Open Font License.
+Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under the same licence.
 [src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
 
 - **The record is `scripts/fonts/script-faces.json`**,
@@ -16320,6 +16330,11 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   the family's for the letters the texts have and the device's for the others.
   **A typed kanji that no text of the site has is still the device's**, beside letters of the family: nobody can list the kanji a visitor will type.
   On 11 December 2026 the file was 458 characters, 410 of the texts and 48 more that are typed, in 106,336 bytes.
+  **For Korean the typed letters are the 51 letters a syllable is put together from** (U+3131 to U+3163), which no text of the site has.
+  A Korean syllable is one character, which a keyboard puts together from two or three letters, and until it is whole the text box shows the letters themselves.
+  The 11,172 syllables those letters make are not in the file, which with all of them would be about a megabyte: **a typed syllable that no text of the site has is the device's**, as a typed kanji is.
+  Noto Sans KR comes in 124 files as well, of which the characters of the site's file touch 42, 997,172 bytes.
+  On 18 December 2026 the Korean file was 957 characters, 906 of the texts and the 51 that are typed, in 107,412 bytes.
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -16395,8 +16410,8 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   The picker lists every language by its own name, and a first visit can be offered a language in a sentence of that language, both on a page in another language.
   The font holds the characters of every `name` and every `offer` of `i18n/languages.json` that lie in the range of the language's family,
   each glyph that family's at weight 400:
-  today the three characters of 日本語,
-  in 1,128 bytes.
+  today the three characters of 日本語 and the 19 of Korean's name and of the sentence that offers Korean,
+  in 2,576 bytes.
   Its rule has a `unicode-range` of exactly those characters,
   so no page asks for it but one that shows such a name:
   the open picker,
@@ -16409,6 +16424,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
   A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
+  A page in Korean asks for its own two in the same way: the script's, 107,412 bytes, and the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
