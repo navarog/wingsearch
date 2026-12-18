@@ -12,6 +12,7 @@ import KoJson from '../../assets/data/i18n/ko.json'
 import ZhHansJson from '../../assets/data/i18n/zh-Hans.json'
 import ZhHantJson from '../../assets/data/i18n/zh-Hant.json'
 import ThJson from '../../assets/data/i18n/th.json'
+import HiJson from '../../assets/data/i18n/hi.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
@@ -58,6 +59,7 @@ const payloads: { [language: string]: unknown } = {
     'zh-Hans': ZhHansJson,
     'zh-Hant': ZhHantJson,
     th: ThJson,
+    hi: HiJson,
 }
 
 // One translated state per language, built once: setLanguage builds the card arrays and the indexes.
@@ -359,6 +361,7 @@ describe('the text search in every script', () => {
         ['zh-Hans', /\p{scx=Han}/u],
         ['zh-Hant', /\p{scx=Han}/u],
         ['th', /\p{scx=Thai}/u],
+        ['hi', /\p{scx=Devanagari}/u],
     ]
     OWN_SCRIPT.forEach(([language, script]) => describe(
         `in a language whose script has a font of its own (${language}), with the site's own file`, () => {

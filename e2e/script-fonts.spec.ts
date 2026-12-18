@@ -1024,7 +1024,15 @@ for (const script of SCRIPTS) {
       expect(leftToTheDevice(pieces, script)).toEqual([])
       if (!device.names) {
         const name = pieces.find(piece => piece.text.trim() === script.cardName)
-        expect(name.fonts).toEqual([{ family: face.family, own: true, glyphs: glyphsOf(face, [...script.cardName].length) }])
+        // A family that is cut draws a glyph a character, and a name of its script has no space. A
+        // family that is not cut joins its letters, and a name of its language can have a space or a
+        // hyphen, which the title's own face draws: the script's family draws there, and no font of the device.
+        if (face.cut) expect(name.fonts).toEqual([{ family: face.family, own: true, glyphs: [...script.cardName].length }])
+        else {
+          expect(name.fonts.filter(font => font.family === face.family), `the script's family in "${script.cardName}"`)
+            .toEqual([{ family: face.family, own: true, glyphs: expect.any(Number) }])
+          expect(name.fonts.filter(font => !font.own), `a font of the device in "${script.cardName}"`).toEqual([])
+        }
       }
     })
   })

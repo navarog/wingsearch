@@ -312,6 +312,7 @@ describe('the language a visitor is shown', () => {
             ['zh-Hant-TW', 'zh-Hant'],
             ['zh-Hant-CN', 'zh-Hant'],
             ['th-TH', 'th'],
+            ['hi-IN', 'hi'],
         ]
 
         it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {
