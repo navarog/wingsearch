@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eutoxeres aquila",
+ "common": "White-Tipped Sicklebill",
+ "card": {
+  "id": 2039,
+  "common": "White-Tipped Sicklebill",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eutoxeres aquila.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 14,
+  "lines_to_read": 35,
+  "read_by_a_person": "Every line the look names was read on its leaf; no account of this bird stands on any of them. The species word stands after other genera: the frigatebird under Fregata, Tachypetes, Atagen, Attagen or Pelecanus (headings and index lines in Gould 1865, Buller 1873 and 1888, Legge 1880, McGregor 1909, Gray's Genera, volume 26 of the British Museum's catalogue and the Biologia's volume of water birds), and the eagles' genus Aquila and its subfamily (Gould 1837, 1865 and 1873, Blanford 1895, McGregor 1909). The old genus Trochilus heads other hummingbirds (Coues 1903, Audubon 1840, Cassin 1856, the Pacific railroad reports, the Biologia) and is the species word of the Willow Warbler (Gould 1837, Gray's Genera). In Godman's Biologia Centrali-Americana, which the list of held books marks as a catalogue, the bird's own genus is a heading (leaves 323 and 324); the one entry under it is headed with another species name, for the sicklebill of Costa Rica and western Panama, and this bird's name stands only in that entry's list of older names, as a name once used for that bird and marked as not the first author's. The entry is a catalogue's (older names, a Latin description, measures, places, a collector's note): no account."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

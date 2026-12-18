@@ -702,13 +702,6 @@
    "why": "the line under the map’s legend names them; Range has its three lines"
   },
   {
-   "say": "An 1848 book says the sexes “are alike in plumage and differ but little in size”.",
-   "on": [
-    "sexes1"
-   ],
-   "why": "the article’s line just above says the same of today’s bird"
-  },
-  {
    "say": "An 1848 book gives its food as “minute marine mollusca and insects”.",
    "on": [
     "size1"

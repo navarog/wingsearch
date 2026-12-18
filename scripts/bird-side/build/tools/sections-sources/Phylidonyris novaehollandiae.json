@@ -1,0 +1,26 @@
+{
+ "bird": "Phylidonyris novaehollandiae",
+ "files": {
+  "sections/wikipedia/New_Holland_honeyeater.html": {
+   "url": "https://en.wikipedia.org/wiki/New_Holland_honeyeater",
+   "fetched": "2026-12-07T15:15:26Z",
+   "bytes": 149824,
+   "sha256": "4569e10fc108ad5c121c68ba6d4569bfee743eff36af53705d783dc9089eb617",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q380225.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q380225.json",
+   "fetched": "2026-12-05T00:43:18Z",
+   "bytes": 117744,
+   "sha256": "fe33481dfb630dc64a01874d3470dc34d9939976a2dc9bab47a07f58339c426a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q380225.html": {
+   "url": "https://www.wikidata.org/wiki/Q380225",
+   "fetched": "2026-12-07T15:15:36Z",
+   "bytes": 425462,
+   "sha256": "7c360d1170e89f1c7dc7f7b8ea182fdc3db4e8f6189b61e448aacde758b15620",
+   "licence": "CC0 1.0"
+  }
+ }
+}

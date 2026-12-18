@@ -1,0 +1,26 @@
+{
+ "bird": "Eutoxeres aquila",
+ "files": {
+  "sections/wikipedia/White-tipped_sicklebill.html": {
+   "url": "https://en.wikipedia.org/wiki/White-tipped_sicklebill",
+   "fetched": "2026-12-07T14:00:28Z",
+   "bytes": 142188,
+   "sha256": "60e3bc224cb5e5686cca57ecf5bd62b19535191b3ea5ded1cce8b50762dc9481",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q358469.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q358469.json",
+   "fetched": "2026-12-05T05:41:28Z",
+   "bytes": 122943,
+   "sha256": "32fc0e4048236a081eb3b0d7892b801509042d09423fde2affb1e6237ec8590d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q358469.html": {
+   "url": "https://www.wikidata.org/wiki/Q358469",
+   "fetched": "2026-12-07T14:00:34Z",
+   "bytes": 435048,
+   "sha256": "c0f6f055291e7658f8b0750be0717b2df36df14f16f18e42950a675fa0de3076",
+   "licence": "CC0 1.0"
+  }
+ }
+}

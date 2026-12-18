@@ -1,0 +1,717 @@
+{
+ "bird": "Phylidonyris novaehollandiae",
+ "slug": "new-holland-honeyeater",
+ "name": "New Holland Honeyeater",
+ "sources": {
+  "wikipedia": "New_Holland_honeyeater",
+  "wikidata": "Q380225"
+ },
+ "why": [
+  "The lead is nectar and the plants it is taken from: the article has the bird live mainly on nectar and calls it a key pollinator, and the 1848 book ties it to the banksias so closely that it calls the one a sure companion of the other.",
+  "The article is short (28 sentences), so the old book carries much of the page: the nest, the eggs, the voice, the flight and where the bird was found in 1848. The only numbers are a length (the article’s) and two weights (Wikidata’s), which stand on one ruler. The map is the book’s three lands and one more from the article, which the book expressly leaves out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Nectar and banksias",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It lives mainly on nectar, which it takes from flowers.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Because of that it is a key pollinator of many kinds of flowering plant, among them Acacia, Banksia, Hakea and Xanthorrhoea. Many of the plants it pollinates are found only in Australia.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1848 says the belts of banksias that grow on barren, sandy soil are never without this bird: where the one is, the other is sure to be. Of its food, the writer believed:",
+      "on": [
+       "food2",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "food1",
+      "from": "it feeds less upon insects",
+      "to": "than any other of the family."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18",
+        "unit": "cm",
+        "as": "around 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown female’s weight",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both are Wikidata’s figures; the male’s is the larger."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is mainly black. The iris of its eye is white, it has white tufts on its face, and the feathers of its wings and tail are edged with yellow.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1848 book adds a white stripe over the eye, white bristle-like feathers on the throat, and white under parts broadly striped with black. Bill and feet are black.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look much the same, but females are a little smaller on average.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Woodland is a common place to find it.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1848 book says it clearly prefers shrubs and low trees to taller ones. So people notice it easily, as it flits from bush to bush.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The book has it visit all the settlers’ gardens, and breed every year among their shrubs and flowering plants.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "The book adds that the districts by the sea coast suit its favourite tree best: there the bird is most numerous, while in the interior of the country it is seldom to be seen.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar from flowers gives it most of the carbohydrates it needs.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Nectar alone is not enough: it holds too little protein. So the bird has to eat invertebrates as well, protein-rich insects among them.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food3",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "The two words are an 1848 book’s, which says the bird also feeds on these. A beetle stands for “insects”, a cherry for “fruits”. Nectar, its main food, has no picture here."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It may also eat honeydew, a sugary substance that members of the Psyllidae family give off.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1848 book has it gather the pollen and juices of flowers while it clings and creeps among them, in every kind of position.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size1",
+        "from": "usually lays two",
+        "to": "occasionally three eggs"
+       },
+       "whose": "An 1848 book’s words."
+      },
+      {
+       "kicker": "Broods in a season",
+       "stat": {
+        "id": "broods",
+        "word": "nest1",
+        "from": "usually rears two or three broods",
+        "to": "usually rears two or three broods"
+       },
+       "whose": "The same book’s words, of a season that lasts from August to January."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1848 book calls the nest very easy to find: in the forest it sits in any low open bush, in gardens among the shrubs and flowers.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "nest1q",
+      "quote": "size1",
+      "from": "It is usually placed",
+      "to": "from the ground"
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The book’s nest is a rather compact build of small wiry sticks, coarse grasses and strips of bark, broad and narrow. Its lining is the soft, woolly part of the blossoms of small ground plants.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "In the book the eggs are pale buff, thinly spotted and freckled with deep chestnut-brown, above all at the larger end.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "In Australia’s south and east it commonly breeds in autumn and in spring. Some coastal populations may breed in any season if conditions suit them, which includes enough food and no bad weather.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "season1b",
+      "say": "In Western Australia it has been seen to breed once a year, between July and November, a time of plentiful nectar.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is very active. An 1848 book tells of its “quick, devious and jumping flight” from shrub to shrub, and of the beautiful look of its golden-edged wings as it passes.",
+      "on": [
+       "wp:Description/p1/s2",
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "voice1",
+      "say": "The book gives it “a loud, shrill, liquid, although monotonous note”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When danger comes near, a bird of prey for example, these honeyeaters gather into a group and sound a warning call.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "They usually gather in groups, though sometimes a bird feeds alone.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In a breeding territory, the male gives much of his time to defending the nest and the food. The female gives much of hers to the work of breeding: building the nest, sitting on the eggs, and most of the care of the nestlings.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "The two do not keep strictly to these roles. Females commonly use food that is near the nest; males go further out, towards the edge of the territory.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It does not migrate, an 1848 book says, but now and then it leaves a district for another whose flowering plants offer more food.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-NSW",
+       "AU-TAS",
+       "AU-SA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "inhabiting the colonies of New South Wales",
+       "to": "and South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the south-eastern portions of Australia",
+       "to": "the south-eastern portions of Australia"
+      },
+      "why": "a part of the land told by a direction, which no area of the map’s set names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "At the Swan, and the other parts of the western coast",
+       "to": "it certainly is never found"
+      },
+      "why": "the book says the bird is never found there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "all the islands in Bass’s Straits",
+       "to": "all the islands in Bass’s Straits"
+      },
+      "why": "islands named only by the strait they lie in; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales, Tasmania and South Australia are each filled whole. Tasmania is drawn for the 1848 book’s “Van Diemen’s Land”, where the book finds many more of the birds in the north of the island than in the south; of South Australia it names the sandy districts. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habits1",
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-WA",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s2",
+      "from": "Western Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales, Tasmania and South Australia are filled from a book of 1848. Western Australia is marked for a sentence of Wikipedia’s that has the bird breeding there, though the book says it is never found on the western coast. Of Australia only these four lands are filled, though the first line below has the bird all through southern Australia. Victoria and Queensland, which no line below names, are left plain. The islands in Bass’s Straits, which the book names too, have no fill of their own.",
+    "of": [
+     "map1",
+     "mapw1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found all through southern Australia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "To an 1848 book its range appears to be confined to the south-east of Australia. West of South Australia’s sandy districts the writer had not traced it, and on the western coast, he says, it certainly is never found.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Wikipedia’s article tells of it breeding in Western Australia.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The same book found it most abundantly spread over all the islands in Bass’s Straits, and calls New South Wales the great stronghold of the species. In Van Diemen’s Land it was much more numerous in the north of the island than in the south.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of 1848 called it one of the most abundant and familiar birds of New South Wales, Van Diemen’s Land and South Australia.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One nest in the collection of the 1848 book’s writer was taken from a row of peas, in the kitchen garden of Government House at Sydney.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young bird, less than a year old, has grey eyes. A grown bird’s are white.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Among the birds that science has described in Australia, this was one of the first.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The “New Holland” in its name is what Europeans used to call the mainland of Australia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Latham, an English ornithologist, formally described it in 1790. He put it in the genus Certhia, with the treecreepers, and named it Certhia novaehollandiae.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "His account rested on a “New Holland Creeper” that John White, an Irish surgeon, had described and pictured in the journal of his voyage.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "“White Bearded honeyeater” is a name it sometimes had in other books.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1848 book calls it Meliphaga Novæ-Hollandiæ, the New Holland Honey-eater.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "René Lesson introduced the genus Phylidonyris in 1830. Today it holds three species, and this bird is one of them.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Five subspecies of this bird are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It seems to breed as pairs of one male and one female; nobody is known to have watched other birds help at a nest.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence uses two terms of science that no source in hand explains; a plain wording would add to what it says"
+  },
+  {
+   "say": "A bird under a year old also has yellow at the gape, and ‘whiskers’ by its nostrils.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the grey eye of the young is the fun fact; the sentence’s words for the mouth and the nostrils would need explaining"
+  },
+  {
+   "say": "An 1848 book measures the eggs at nine lines and a half long and nearly seven lines broad, and says the spots at the larger end often form a zone.",
+   "on": [
+    "size1"
+   ],
+   "why": "a “line” as a measure would need explaining, and no source in hand explains it; the eggs’ colour is shown"
+  },
+  {
+   "say": "An 1848 book calls it a conspicuous and pleasing sight, with strikingly contrasted markings.",
+   "on": [
+    "habits2"
+   ],
+   "why": "a judgement of taste; the flight and the golden-edged wings from the same passage are shown"
+  },
+  {
+   "say": "An 1848 book says the name of its genus fits this bird above all others, and that it is the oldest known.",
+   "on": [
+    "food1"
+   ],
+   "why": "the passage begins in the middle of a thought: it does not say which distinction it means, nor of what the bird is the oldest known"
+  },
+  {
+   "say": "It is not a pure nectar feeder and may eat insects.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the small line under the first Food line says the same with its reason"
+  },
+  {
+   "say": "An 1848 book has it equally common over every part of the colony of New South Wales.",
+   "on": [
+    "range2"
+   ],
+   "why": "the same passage goes on to say that it is seldom seen in the interior; the page keeps the stronghold and the coast"
+  },
+  {
+   "say": "An 1848 book says the sexes are alike in colour.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line says as much and adds the smaller female; the page ran long"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 2.4.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, which the item does not say; the generator refuses it as a count, and the clutch stands in the 1848 book’s words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “New Holland honeyeater”, the revision of 5 December 2026: no sentence, list, caption or box gives one. Wikidata, item Q380225, as it stood on 14 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the species, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “New Holland honeyeater”, the revision of 5 December 2026: one sentence tells what the birds do when a bird of prey comes near, which this page tells under Behaviour; no sentence names a threat to the species or says how its numbers change. Wikidata, item Q380225, as it stood on 14 November 2026: the status alone. Gould, 1848, vol. 4, the passages of the bird’s account: the bird was abundant then; nothing on a threat or on a change of its numbers."
+  }
+ ],
+ "doubts": [
+  "The west: the 1848 book says the bird is certainly never found on the western coast, and that its writer had not traced it west of South Australia; the article has it all through southern Australia and tells of breeding in Western Australia. Both are on the page, each named, in Range and under the map. The article’s list of subspecies, which is no running text and cannot be cited, gives the south-west of Western Australia to a subspecies that bears Gould’s own name and the year 1846: so the book’s bird is, it seems, narrower than the card’s, and no line of the book’s stands for the western birds.",
+  "The season: the 1848 book has two or three broods in a season from August to January; the article has breeding in autumn and spring in the south and east, at any time for some coastal populations, and once a year from July to November in Western Australia. Each is shown as its source’s.",
+  "The clutch: only the 1848 book has one (two, occasionally three). It stands under “Eggs in a clutch” in the book’s words. Wikidata’s “litter size” of 2.4 is no whole number and is not shown.",
+  "The weights are Wikidata’s alone (19 g for a grown female, 22 g for a grown male; their source is a handbook of Australian, New Zealand and Antarctic birds); the article gives no weight. They agree with the article’s line that females are a little smaller on average.",
+  "Days on the eggs: Wikidata’s 14 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown, and no other source in hand gives the figure.",
+  "Food: the article names nectar, honeydew and invertebrates; the 1848 book the pollen and juices of flowers, with fruits and insects besides. The pictures carry the book’s two words “insects” and “fruits” (pairs a reader of pictures has held already, both as stand-ins). Nectar, the main food, has no picture in the build and is said in lines; the picture of pollen was read as not fitting for another bird and is not used.",
+  "The 1848 book’s “nectarine juices” is quoted as it stands in the lead; the page’s own lines say nectar, as the article does.",
+  "Van Diemen’s Land: the page names the land as the book does and does not tell a child that it is Tasmania, because no source in hand says so (a second reader doubted such a gloss on the Red Wattlebird’s page). The map draws Tasmania for the name, under the rule of names (an older name of the same land), and the line under the legend says that it does.",
+  "The map, the book’s fills: New South Wales, Tasmania and South Australia from one passage that has the bird inhabiting the three colonies; each is filled whole, as “Lives”. The colony of New South Wales was larger in 1848 than the state is today; no source in hand says how far it reached, and the map fills the area that bears the name now. The book’s wider words (the south-eastern portions of Australia) name no area and are not drawn; the western coast, where the book says the bird is never found, and the islands of a strait are listed as not drawn.",
+  "The map, Wikipedia’s fill: Western Australia, as “Breeds”, by the clause “named”, for the sentence on breeding there. It is the one place where the article’s map goes against the book’s words; the line under the map says so.",
+  "The map, Australia as a whole: the article’s opening has the bird all through southern Australia, and one sentence on breeding speaks of the south and east. Australia is not filled whole: the sources name states, and by the guide a land is then filled in its parts only. Victoria and Queensland stay plain; no sentence and no passage names them. The article’s list of subspecies names the south-east of Queensland as one end of a subspecies’ range, Kangaroo Island and the islands of Bass Strait; a list cannot be cited, and none of the three is an area the map fills for this page.",
+  "The lead: nectar and the banksias are taken as what the bird is known for; the card’s own line speaks of honeyeaters as pollinators.",
+  "“New Holland”: the article’s sentence says the bird is named after the old European name for the mainland and does not print the name itself; the page takes it from the bird’s name in the opening sentence.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status (its box gives the same status, without a year), so nothing is added to the status tile and nothing is listed as read for it.",
+  "No sentence of the article is set in quotation marks as a quotation of a work of the Cornell Lab; none was left unused for that.",
+  "The habitat: the card prints grassland, the article woodlands, the book shrubs, low trees, gardens and belts of banksias. Only the nest is shown from the card.",
+  "A wingspan was looked for and not found; the card prints 20 cm, which is the game’s."
+ ],
+ "status_read": []
+}

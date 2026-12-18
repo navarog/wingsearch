@@ -1,0 +1,1006 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly on nectar, which it takes from flowers.",
+   "key_sha256": "8a9d0393df43791be6444ec1482f3b3ed30ef4bab43e30ee811f27b3fa9f65da",
+   "note": "\"mainly relies on […]\" carries the line, and the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because of that it is a key pollinator of many kinds of flowering plant, among them Acacia, Banksia, Hakea and Xanthorrhoea. Many of the plants it pollinates are found only in Australia.",
+   "key_sha256": "29f6d33b9ae634fdac32ccf3072d29a1dc83be5e3b255263588854a0c445a9ef",
+   "note": "\"Consequently, they are […]\" carries both sentences, and \"many\" is kept for the endemic plants.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 says the belts of banksias that grow on barren, sandy soil are never without this bird: where the one is, the other is sure to be. Of its food, the writer believed:",
+   "key_sha256": "674b091fdc68e21c48e4820ecd3f8e1438edab854d982fb99f1ee98bf0fa1102",
+   "note": "Gould 1848: \"the belts of Banksias, growing on sterile, sandy soils … are never deserted by it, or that the one is a certain accompaniment of the other\". \"The writer believed\" fits \"I conceive\" in the food passage.",
+   "rests_on": [
+    "food2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 18 cm",
+   "key_sha256": "827b1f7021e4a38712d9f4d0f575fbcb7650f3cce38a56fd747af4d97e8fc5e6",
+   "note": "\"around 18 cm […]\": the number, unit, hedge and measure all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly black. The iris of its eye is white, it has white tufts on its face, and the feathers of its wings and tail are edged with yellow.",
+   "key_sha256": "4ace8f9641fec3d5aad1982ab3530db42a0e1548f7471bdecab97c3a20eff148",
+   "note": "\"mainly black, with […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book adds a white stripe over the eye, white bristle-like feathers on the throat, and white under parts broadly striped with black. Bill and feet are black.",
+   "key_sha256": "10be8347499057d911f67904061cb0f24aa624ed401b4ecc2670d684e9fbad0d",
+   "note": "Gould 1848 has \"a superciliary stripe … white\", \"feathers on the throat white and bristle-like\", \"under surface white, broadly striped longitudinally with black\" and \"bill and feet black\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much the same, but females are a little smaller on average.",
+   "key_sha256": "47ba5f09d2baa9efe788073f0608a21eab7c5cbd1e0b533b6fb4a354c9fa16db",
+   "note": "\"Sexes are similar […]\": the hedge \"on average\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woodland is a common place to find it.",
+   "key_sha256": "681e679aa47e325c67d48973615f1f53969db61bced5dc389339cddf647bd156",
+   "note": "\"It is commonly […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says it clearly prefers shrubs and low trees to taller ones. So people notice it easily, as it flits from bush to bush.",
+   "key_sha256": "5ac1544c00711e1dd1de14b1dc2cedf0bfcc3efc761505a49773bb9537efa2c1",
+   "note": "Gould 1848: \"a more decided preference for shrubs and low trees than for those of a larger growth; consequently … particularly subject to the notice of man while it flits from bush to bush\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book has it visit all the settlers’ gardens, and breed every year among their shrubs and flowering plants.",
+   "key_sha256": "0a5a436ce7c1d55c071e61d526559dd64d34d7b218ccdc5289d5b3cb7387693d",
+   "note": "Gould 1848: \"all the gardens of the settlers are visited by it, and among their shrubs and flowering plants it annually breeds\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that the districts by the sea coast suit its favourite tree best: there the bird is most numerous, while in the interior of the country it is seldom to be seen.",
+   "key_sha256": "fa5e56ba10a2c0248642b67bb8b721ba9fb06dcd36a28bdd2b399573350f6500",
+   "note": "Matches 'the districts bordering the sea-coast are most favourable to the growth of its favourite tree; hence while it is there most numerous, in the interior of the country it is seldom to be seen.'",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar from flowers gives it most of the carbohydrates it needs.",
+   "key_sha256": "54cc162ee10bddf6bbf466016566e4294777af42dbb3eb46fe9b0a1b2a6363b9",
+   "note": "Matches 'obtain most of […]'; the hedge 'most' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar alone is not enough: it holds too little protein. So the bird has to eat invertebrates as well, protein-rich insects among them.",
+   "key_sha256": "a293184b0573499a5bcfa10343d6b6670e418b59d18cac5a46d46e259e57a3d2",
+   "note": "Matches 'Nectar does not […]'. Leaving out Diptera is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may also eat honeydew, a sugary substance that members of the Psyllidae family give off.",
+   "key_sha256": "b07e1f5dd80b785716fd740876dbff30acbba389b17ec520f56a88a0300a1682",
+   "note": "Matches 'may also consume […]'; the hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has it gather the pollen and juices of flowers while it clings and creeps among them, in every kind of position.",
+   "key_sha256": "337d4b496ca47b49e3615f87c68e2f7c8184085408736bbd74a3d9c27c6fa54d",
+   "note": "Matches 'the pollen and juices of flowers, is procured while clinging and creeping among them in every variety of position'. Gould's 1848 book is named rightly, and leaving out fruits and insects is no fault.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls the nest very easy to find: in the forest it sits in any low open bush, in gardens among the shrubs and flowers.",
+   "key_sha256": "65deb358b0662c99d68d21739021ae76a051b7359c0c2374d868daaedd180fc9",
+   "note": "Matches 'the nest is very easily found, being placed, in the forest, in any low open bush, and in the gardens among the shrubs and flowers' (1848 book).",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s nest is a rather compact build of small wiry sticks, coarse grasses and strips of bark, broad and narrow. Its lining is the soft, woolly part of the blossoms of small ground plants.",
+   "key_sha256": "fc2f9462d2844263889fda1cfce787b673fbe6ccbb73efcc0eb97853830ca9c5",
+   "note": "Matches 'a somewhat compact structure, composed of small wiry sticks, coarse grasses, and broad and narrow strips of bark; the inside is lined with the soft woolly portion of the blossoms of small ground plants'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the book the eggs are pale buff, thinly spotted and freckled with deep chestnut-brown, above all at the larger end.",
+   "key_sha256": "f898374fc7c45e7937bc61ff5fe167436f1ae7c32032af269b5052dfb52acccc",
+   "note": "Matches 'of a pale buff, thinly spotted and freckled with deep chestnut-brown, particularly at the larger end'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Australia’s south and east it commonly breeds in autumn and in spring. Some coastal populations may breed in any season, when conditions are right: enough food, and no bad weather.",
+   "key_sha256": "2aaf7a0881b9356170542a839ea641590d08c731c607f666f7968dc8a01a34ce",
+   "note": "The source says 'given suitable conditions […]'. The line's 'when conditions are right: enough food, and no bad weather' can be read as giving the whole list of conditions, which loses 'including'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Western Australia it has been seen to breed once a year, between July and November, a time of plentiful nectar. The 1848 book has the season last from August to January.",
+   "key_sha256": "e01320d3e44db322d286ba224550c9d29e1cccb494e2c258684695142308f732",
+   "note": "The WA part matches 'observed to breed […]', and the book does say 'the season, which lasts from August to January'. But set after the WA sentence, the line can be read as a book date for Western Australia, while the book speaks of Sydney and says that on the western coast 'it certainly is never found'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very active. An 1848 book tells of its “quick, devious and jumping flight” from shrub to shrub, and of the beautiful look of its golden-edged wings as it passes.",
+   "key_sha256": "dd14d1d95fb4187e3a6c4f161d3527f68cb7dbda2ac220adaab4f82f04de71cb",
+   "note": "\"It is a […]\" carries the first sentence. The 1848 book (Gould, vol. 4) speaks of \"the beautiful appearance of its golden-edged wings, when passing with its quick, devious and jumping flight from shrub to shrub\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives it “a loud, shrill, liquid, although monotonous note”.",
+   "key_sha256": "f29ce6d2b2671fad1a969b38fc7a4a51baf1f476a28d9e74540aa8e8c46e4551",
+   "note": "The quote matches Gould 1848 word for word: \"It has a loud, shrill, liquid, although monotonous note\". \"The book\" refers back to the 1848 book named in the line before.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When danger comes near, a bird of prey for example, these honeyeaters gather into a group and sound a warning call.",
+   "key_sha256": "39c5a8b4bdb08a0eec7772871f7adae2d27952bcd14c7635e4ff0cd01fe4c4af",
+   "note": "The source says \"When danger approaches ... such as a […]\", and the line restates it faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They usually gather in groups, though sometimes a bird feeds alone.",
+   "key_sha256": "875d951ab3a35d82bde80869f7fd646771562c92beec0e7f2b627e976ffd3bdf",
+   "note": "The source says \"They sometimes feed […]\". Both hedges, \"sometimes\" and \"usually\", are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a breeding territory, the male gives much of his time to defending the nest and the food. The female gives much of hers to the work of breeding: building the nest, sitting on the eggs, and most of the care of the nestlings.",
+   "key_sha256": "825077e3534f1efdb3d169f8540bdc46c625d4aafa127684d347345a5063eee7",
+   "note": "\"males spend a […]\" and the females' \"nest construction, incubation […]\" are kept, hedges included.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two do not keep strictly to these roles. Females commonly use food that is near the nest; males go further out, towards the edge of the territory.",
+   "key_sha256": "4472f8f241d15be40f3bcceb784861a2db39e3bd91511fa4a7145d3ca424f7c7",
+   "note": "\"these roles are […]\" and \"It is also […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate, an 1848 book says, but now and then it leaves a district for another whose flowering plants offer more food.",
+   "key_sha256": "55f317591e16db4090d07c0dccb8432e99088d39dc8ed887367096bedc2d3194",
+   "note": "Gould 1848 says \"It is not a migratory species, but occasionally deserts some districts for others whose flowering plants ... furnish it with a more abundant supply of food\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales, Tasmania and South Australia are each filled whole. Tasmania is drawn for the 1848 book’s “Van Diemen’s Land”; of South Australia the book names the sandy districts, and of the island it says that the north holds many more of the birds than the south. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "944fb979e5c2be17d87c4d2979ad18c2dee32133c0675db749bfa2a7fb90f8a0",
+   "note": "The legend fills New South Wales, Tasmania and South Australia under Lives for \"New South Wales, Van Diemen's Land, and South Australia\". The book names \"the sandy districts of South Australia\" and says \"much more numerous on the northern than on the southern portion of the island\", and the \"Named in the book, not drawn\" list exists.",
+   "rests_on": [
+    "habits1",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found all through southern Australia.",
+   "key_sha256": "1ac568c68624354945caaa356c2752a9c71f863a429b7e0379f1390f66b3062a",
+   "note": "The source says \"found throughout Southern Australia\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To an 1848 book its range appears to be confined to the south-east of Australia. West of South Australia’s sandy districts the writer had not traced it, and on the western coast, he says, it certainly is never found.",
+   "key_sha256": "984b32e54d28730dd490f581bedf115c1667d944bdeb903b3a226dce70b51572",
+   "note": "Gould 1848 says \"appears to be confined to the south-eastern portions of Australia\" and \"to the westward of this part of the country I have not traced it\". It also says \"At the Swan, and the other parts of the western coast, it certainly is never found\". \"This part\" fairly reads as South Australia's sandy districts.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article tells of it breeding in Western Australia.",
+   "key_sha256": "3d38f9d5194f157653a157ec8945f56314f45f32ff74c93589217eef9646e601",
+   "note": "The ground says \"In Western Australia […]\". The line claims only that the article tells of breeding there.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book found it most abundantly spread over all the islands in Bass’s Straits, and calls New South Wales the great stronghold of the species. In Van Diemen’s Land it was much more numerous in the north of the island than in the south.",
+   "key_sha256": "1be8458d1e2b513c9b0b7a639ba116ba3cc472984f9f7151fa463c1a84ccbcc4",
+   "note": "Gould 1848 has \"most abundantly dispersed over all the islands in Bass's Straits\", \"the great stronghold of the species\" for New South Wales, and \"much more numerous on the northern than on the southern portion\" of Van Diemen's Land. 'The same book' is the 1848 Gould volume, as far as the grounds show.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1848 called it one of the most abundant and familiar birds of New South Wales, Van Diemen’s Land and South Australia.",
+   "key_sha256": "721ffda98f745cf8658ad9175940e682cb58d1aa53bb3fc37405d70dc313ccc6",
+   "note": "Gould 1848 has \"one of the most abundant and familiar birds inhabiting the colonies of New South Wales, Van Diemen's Land, and South Australia\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest in the collection of the 1848 book’s writer was taken from a row of peas, in the kitchen garden of Government House at Sydney.",
+   "key_sha256": "4ba19d770f172c03cb38cf7282fa7358fde4322acdaabe7ddb6d38fc8227ac21",
+   "note": "Gould 1848 has \"one of the nests in my collection was taken from a row of peas in the kitchen-garden of the Government House at Sydney\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird, less than a year old, has grey eyes. A grown bird’s are white.",
+   "key_sha256": "a8aa2ef0a5add0061a5351efa571b7448bf0e71ef67e04ee6dc2b6ea087ad974",
+   "note": "The grounds have \"Young New Holland […] grey eyes\" and, for the bird, \"a white iris\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the birds that science has described in Australia, this was one of the first.",
+   "key_sha256": "d348c6b4d03633936403669ae3a48f328e04b3117a522414839f3e9ea1836202",
+   "note": "The ground says \"among the first […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “New Holland” in its name is what Europeans used to call the mainland of Australia.",
+   "key_sha256": "7858d0faa0cf14a743436630849a2d4bec347724e5762b083cd2d5deef751334",
+   "note": "The ground says \"named after the historical […]\"; 'what Europeans used to call' is a plainer wording of that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, formally described it in 1790. He put it in the genus Certhia, with the treecreepers, and named it Certhia novaehollandiae.",
+   "key_sha256": "31f3852be9e4500ba54871db87cb6ef4d50ee64bb4ab6fbc876a0d844416825f",
+   "note": "The grounds have \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His account rested on a “New Holland Creeper” that John White, an Irish surgeon, had described and pictured in the journal of his voyage.",
+   "key_sha256": "eeda7115f2b5be751dff4445044e56e3760fa9580b4e0ca7c82819502551ecf3",
+   "note": "The ground says \"based his account […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“White Bearded honeyeater” is a name it sometimes had in other books.",
+   "key_sha256": "e4da5a01e07f4fa04c2b279176cfc6ad64e0946b3b67bb543d89b7238865294e",
+   "note": "The ground says \"Other books sometimes […]\", and the line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls it Meliphaga Novæ-Hollandiæ, the New Holland Honey-eater.",
+   "key_sha256": "52a97197796b9062a46ddc879c7807abb21ea4a7de340bcbc88a6170b058eb59",
+   "note": "Gould's 1848 vol. 4 heads the account \"MELIPHAGA NOVÆ-HOLLANDIÆ, Vig. and Horsf. New Holland Honey-eater.\" The line gives the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "René Lesson introduced the genus Phylidonyris in 1830. Today it holds three species, and this bird is one of them.",
+   "key_sha256": "1d4f0d76196df51aba94878a6cd634b14d9a8ee5c642dd037625b08725764917",
+   "note": "The sentence says the bird is \"now one […]\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five subspecies of this bird are recognised.",
+   "key_sha256": "2ab0e4aa137c9830f0ccef0a72a66bbfd273ab9ebf50a71a9572236da109db4d",
+   "note": "\"Five subspecies are recognised:\". The list under Taxonomy then gives five.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “New Holland honeyeater”, the revision of 5 December 2026: no sentence, list, caption or box gives one. Wikidata, item Q380225, as it stood on 14 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none.",
+   "key_sha256": "04221d82b9d50beb9aee200837af0afeacd68a642fe4ca669be4900ed5b5cb7a",
+   "note": "No sentence, list, caption or box of the article gives a wingspan; the only size is the length \"around 18 cm\". Wikidata has no P2050 statement, and the book passages give only egg and nest measures."
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the species, or whether its numbers rise or fall. Read for it: Wikipedia, “New Holland honeyeater”, the revision of 5 December 2026: one sentence tells what the birds do when a bird of prey comes near, which this page tells under Behaviour; no sentence names a threat to the species or says how its numbers change. Wikidata, item Q380225, as it stood on 14 November 2026: the status alone. Gould, 1848, vol. 4, the passages of the bird’s account: the bird was abundant then; nothing on a threat or on a change of its numbers.",
+   "key_sha256": "32233abfae17648f93d2feba7067cc45e8f9309cba6a183f6de31b8f06457d87",
+   "note": "The article's only danger sentence is the bird-of-prey warning call (Description/p1/s3), and nothing on threats or population trend; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata has only P141, and Gould says the bird is \"abundant\" and \"one of the most abundant\", with no threat or trend."
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are Wikidata’s figures; the male’s is the larger.",
+   "key_sha256": "bdfc0694bdd8654106a80d7f8178360a83f0c05157aa51daa82dd54fab4c057d",
+   "note": "Both weights are Wikidata P2067 statements (female 19 g, male 22 g, adult weight), so the male's figure is the larger.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two words are an 1848 book’s, which says the bird also feeds on these. A beetle stands for “insects”, a cherry for “fruits”. The build holds no picture of nectar, its main food.",
+   "key_sha256": "7b5deb3d570fe9d765bb16eea37a0286b7661e4d3496c41a4d7bd2c2dbd7d7c5",
+   "note": "Gould: \"Its food, which consists of the pollen and juices of flowers ... it also feeds on fruits and insects\". The beetle and the cherry are marked as stand-ins, and flower juices as the main food is carried by the same sentence.",
+   "rests_on": [
+    "food3",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the south-eastern portions of Australia”, and the map does not draw it: a part of the land told by a direction, which no area of the map’s set names; the three lands that the book names are drawn.",
+   "key_sha256": "2d5fa72ffdbc094ba69a0f138384fe93152b30f65d68610e2f51d1d87c0533c6",
+   "note": "\"confined to the south-eastern portions of Australia\" is a part of the land given by direction, so leaving it undrawn is right. But the claim that \"the three lands that the book names are drawn\" rests on words (New South Wales, Van Diemen's Land, South Australia in habits1) that are not among this item's grounds, and the grounds do not show what the map draws.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “At the Swan, and the other parts of the western coast, it certainly is never found”, and the map does not draw it: the book says the bird is never found there.",
+   "key_sha256": "ac69561be609f4ea5225417b7e90f429476144b8ffbe6a21c938c6e4446f4b71",
+   "note": "\"At the Swan, and the other parts of the western coast, it certainly is never found\": the book says the bird is absent there, so leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “all the islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "30918a48384f001a323ed81e00ab7469998db336bbf154ef918e90b8363d7acf",
+   "note": "\"all the islands in Bass's Straits\" is a group of islands named only by its strait, which by the rules carries no fill. The map's set is not among the grounds, but nothing given contradicts the note.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New South Wales, Tasmania and South Australia are filled from a book of 1848. Western Australia is marked for a sentence of Wikipedia’s that has the bird breeding there, though the book says it is never found on the western coast. Of Australia only these four lands are filled, each of them whole, though the first line below has the bird all through southern Australia. Victoria and Queensland, which no line below names, are left plain. The islands in Bass’s Straits, named in the third line below, have no fill of their own.",
+   "key_sha256": "8cda09f0ca9c6718ee3a090cf814524903d4007a2223492a6f96aa409fe97347",
+   "note": "Most of the note holds. The map lists NSW, Tasmania and South Australia under Lives and Western Australia under Breeds, and the book says \"At the Swan, and the other parts of the western coast, it certainly is never found\". But the map's own words do not say Western Australia is filled whole. Also, counting the page's lines, the Bass's Straits line comes fourth, not \"third\", so the line references are unclear.",
+   "rests_on": [
+    "habits1",
+    "wp:Breeding/p1/s2",
+    "range2",
+    "range2",
+    "wp:lead/p1/s1",
+    "range1",
+    "range2",
+    "wp:Breeding/p1/s2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0e0ce918218fa3dbc9db1416470ab934bae0a0a6c0e5b568cee92aa6f7c05e5",
+   "note": "The book says \"inhabiting the colonies of New South Wales\", which places the bird there as a resident and so carries Lives. The 1848 colony was larger than the present state, but this is no fault under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9747f77f2469022cb5c29ace58865b32e56db67fb5bc19cdab4629f175ece76c",
+   "note": "\"Van Diemen's Land\" is the older name of Tasmania, and the book has the bird \"inhabiting\" it, which carries Lives.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabiting the colonies of New South Wales, Van Diemen’s Land, and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "840e12ceb8f16d8293b7266d5390d5b20a901713a903eb11f1949c762084bca7",
+   "note": "The book names \"South Australia\" among the colonies the bird is \"inhabiting\", which carries Lives.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Western Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "321bbd31351b9bb466e6c5f2f2c733812a65efa45c41c2201cd81fa43f0568fe",
+   "note": "The sentence says \"In Western Australia […]\". It names the land as a breeding place with no hedge of the population.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar and banksias",
+   "key_sha256": "e4966106b6107b56850b5cdf227acf5a3baf592a075ac13d3d0317d60c34facf",
+   "note": "The part says it \"mainly relies on […]\", that it is a key pollinator of Banksia, and quotes the 1848 book on the \"belts of Banksias\" never being deserted by it. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "food2",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "25cb21f3f48451e3a5ec325fd40077ae14920abb474d313d576faa24818d2a07",
+   "note": "Wikidata gives \"mass: 19 gram; sex or gender: female organism; role: adult weight\", which matches a grown female's weight.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "85b6ffe0d8fa868ea5a4a5026b76c765c960d5fedca8bbc14c83b3bf5b3deeaf",
+   "note": "Wikidata gives \"mass: 22 gram; sex or gender: male organism; role: adult weight\", which matches a grown male's weight.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e6704def9e96351799b4edccea8cbf4a9c758e913bb71306d0e441224691d425",
+   "note": "Everything under the title is length, weight, plumage or the likeness of the sexes, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "36b9d7d36c185c2777a8aadf65b6ddb19349c82cd40a60b61c8f845b5f98357d",
+   "note": "The figure is \"usually lays two, but occasionally three eggs\", which is a clutch size; the name claims no more.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book’s words.",
+   "key_sha256": "0eb9c1e14c6a2b71a0db03084cb2b1f4c50a901a17dacc9915445040196c21a4",
+   "note": "The quoted words 'usually lays two, but occasionally three eggs' come from John Gould, The Birds of Australia, vol. 4, 1848. That is a book of 1848.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a season",
+   "key_sha256": "9e44909967b2c87cf85bc5aa13134f186ec66b5b7b7a0535871eeb2c7449a9fb",
+   "note": "The figure shows 'usually rears two or three broods during the course of the season', so the name 'Broods in a season' fits what stands under it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book’s words.",
+   "key_sha256": "8f5224773cac27861a55f3995a8bb21ec3fe7f910273dabd055fae8b9444ef61",
+   "note": "The words come from Gould, The Birds of Australia, vol. 4, 1848, the same 1848 book as the item before.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a5de24cf0d1df3943d9ff71834d238750658595808060b42f96fe67f59eab390",
+   "note": "Under the title stand the bird's activity, flight, its 'loud, shrill, liquid' note, its warning call, grouping, breeding roles and local movements. All are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "habits2",
+    "voice1",
+    "wp:Description/p1/s3",
+    "wp:Diet/p1/s6",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "season1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Australia’s south and east it commonly breeds in autumn and in spring. Some coastal populations may breed in any season if conditions suit them, which includes enough food and no bad weather.",
+   "key_sha256": "b9274b1c50c6262e46bdc85803b1b4257080b431c561dd44017dd234a12e5a86",
+   "note": "The grounds say \"breeding commonly occurs […]\" and that \"certain coastal populations […]\". The line keeps \"commonly\" and \"may\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Western Australia it has been seen to breed once a year, between July and November, a time of plentiful nectar.",
+   "key_sha256": "bfd56eb8adb1cc27367d9765440ac64d26c8def43fff05fb545ca81cdffe61f3",
+   "note": "The grounds say the birds \"have been observed […]\". The line matches this, keeping \"observed\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the south-eastern portions of Australia”, and the map does not draw it: a part of the land told by a direction, which no area of the map’s set names.",
+   "key_sha256": "dcf190de510d23f172b6d92ccbbd807365825f878871af9665c271da3e7a24c9",
+   "note": "The book's words \"confined to the south-eastern portions of Australia\" name a part of the land by direction. The map grounds list it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales, Tasmania and South Australia are filled from a book of 1848. Western Australia is marked for a sentence of Wikipedia’s that has the bird breeding there, though the book says it is never found on the western coast. Of Australia only these four lands are filled, though the first line below has the bird all through southern Australia. Victoria and Queensland, which no line below names, are left plain. The islands in Bass’s Straits, which the book names too, have no fill of their own.",
+   "key_sha256": "6c62c1dfc9fcba9ef969d358975a0bbe146b3397a7263fe0fec0ac7001c614a7",
+   "note": "The map fills New South Wales, Tasmania (Van Diemen's Land) and South Australia as Lives from Gould 1848, and Western Australia as Breeds from the Wikipedia sentence. Gould's \"At the Swan, and the other parts of the western coast, it certainly is never found\" is correctly set against the Western Australia fill; Victoria and Queensland are named in no line, and the Bass's Straits islands stand under \"not drawn\".",
+   "rests_on": [
+    "habits1",
+    "wp:Breeding/p1/s2",
+    "range2",
+    "range2",
+    "wp:lead/p1/s1",
+    "range1",
+    "range2",
+    "wp:Breeding/p1/s2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book’s words, of a season that lasts from August to January.",
+   "key_sha256": "5aa7b6cd0bd92637d3b78b5b1ff2df75d963a2f34787acf5507d630ecf01a05e",
+   "note": "The label's season matches Gould 1848: \"It usually rears two or three broods during the course of the season, which lasts from August to January\". It claims nothing beyond these words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "New South Wales, Tasmania and South Australia are each filled whole. Tasmania is drawn for the 1848 book’s “Van Diemen’s Land”, where the book finds many more of the birds in the north of the island than in the south; of South Australia it names the sandy districts. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "1f31aff7d6e1ecb84dbdb6f5a1f7eb7eda31fdc583b8019fd861345da4b046df",
+   "note": "The book places the bird in “the colonies of New South Wales, Van Diemen’s Land, and South Australia”, and the map’s rule fills each of these as Lives. The book also says “much more numerous on the northern than on the southern portion of the island” and “abundant on the sandy districts of South Australia”, and the map lists its other names as “Named in the book, not drawn”.",
+   "rests_on": [
+    "habits1",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The two words are an 1848 book’s, which says the bird also feeds on these. A beetle stands for “insects”, a cherry for “fruits”. Nectar, its main food, has no picture here.",
+   "key_sha256": "520ab76c3d4ed762e798dd410249da5842b95501624afc2d8c4ad37b80c33ca1",
+   "note": "The book says “it also feeds on fruits and insects”, and the two pictures are recorded as stand-ins: a beetle for “insects”, cherries for “fruits”. Calling nectar its main food rests on “Its food, which consists of the pollen and juices of flowers”.",
+   "rests_on": [
+    "food3",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Phylidonyris novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Nectar and banksias",
+   "key_sha256": "f0fa54aa3ec26040be481446b923e9132552138ace396ddbe2d0702ebc728123",
+   "note": "The title fits what stands under it: “mainly relies on […]”, Banksia among the plants it pollinates, and the 1848 book’s words that the belts of Banksias “are never deserted by it”.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "food2",
+    "food1",
+    "food1"
+   ]
+  }
+ ]
+}
