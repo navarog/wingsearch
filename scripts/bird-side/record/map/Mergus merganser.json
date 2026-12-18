@@ -1,0 +1,98 @@
+{
+ "bird": "Mergus merganser",
+ "fills": [
+  {
+   "area": "US-NY",
+   "kind": "breeds",
+   "words": "breed in the interior of the states of New York, Massachusetts, and Maine",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MA",
+   "kind": "breeds",
+   "words": "breed in the interior of the states of New York, Massachusetts, and Maine",
+   "fact": "map1"
+  },
+  {
+   "area": "US-ME",
+   "kind": "breeds",
+   "words": "breed in the interior of the states of New York, Massachusetts, and Maine",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "in Texas I procured some in April, 1837",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "Scotland in 1871, England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "Scotland in 1871, England",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "Russian",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-europe",
+   "kind": "lives",
+   "words": "western European",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "When I first resided in Kentucky, some bred there also, although at the present day none pass the summer in that country",
+   "why": "the book tells of a time gone by: some bred there once, and it says that none stays the summer there now",
+   "fact": "nd1"
+  },
+  {
+   "words": "they are found in all parts of the Union",
+   "why": "the whole country, named as one; the book names single states of it as well (New York, Massachusetts, Maine), and by the page’s rule a land is then filled in the named parts only",
+   "fact": "nd2"
+  },
+  {
+   "words": "On the Mississippi, the Ohio, and their tributaries",
+   "why": "rivers: the book speaks of the waters, not of the states that bear those names",
+   "fact": "nd3"
+  },
+  {
+   "words": "parts of our southern coast, where they are exceedingly rare, such as South Carolina, where my friend Dr. Bachman has never seen one, and the Floridas, in which none occurred to me during my rambles there",
+   "why": "the book calls the bird exceedingly rare on these coasts and tells that its writer’s friend never saw one in South Carolina and that he himself met none in the Floridas: as good as missing there",
+   "fact": "nd4"
+  },
+  {
+   "words": "it now and then breeds in Nova Scotia. Yet I found none in Labrador or Newfoundland, where the Red-breasted species was breeding in great numbers. Dr. Richardson found it in abundance in the Fur Countries",
+   "why": "Nova Scotia comes with a hedge (“now and then”) and on another man’s word; in Labrador and Newfoundland the writer found none; and no area of the map’s set is called the Fur Countries",
+   "fact": "nd5"
+  }
+ ]
+}

@@ -10,8 +10,10 @@
 //
 // 1. Every book a served page quotes is in the front README's list. An item of the list (they are
 //    divided by semicolons) has the writer as the pages give him, and the title in italics: whole,
-//    or up to a comma or a colon of it (the list says "Argentine Ornithology" for a title that goes
-//    on after a colon). The bracket that follows a title is that title's own town and years, as the
+//    or up to a comma, a colon or a semicolon of it (the list says "Argentine Ornithology" for a
+//    title that goes on after a colon, and "American Ornithology" for one that goes on after a
+//    semicolon: the items are divided by semicolons, so a title's own semicolon cannot stand in the
+//    list). The bracket that follows a title is that title's own town and years, as the
 //    pages give them: an item that names two books holds each to its own, so that the years of one
 //    do not pass for the other's. A later edition is named after its title, by its words and its
 //    years ("and its second edition (1888)"), and is the book whose title goes on with those words.
@@ -208,8 +210,8 @@ function listOf(readme) {
   return rest.slice(0, end + 1).split('; ').map(text => ({ text, ...placesOf(text) }))
 }
 
-/** Whether a title of the list is a book's title: whole, or up to a comma or a colon of it. */
-const names = (listed, title) => title === listed || title.startsWith(`${listed},`) || title.startsWith(`${listed}:`)
+/** Whether a title of the list is a book's title: whole, or up to a comma, a colon or a semicolon of it. */
+const names = (listed, title) => title === listed || [',', ':', ';'].some(mark => title.startsWith(`${listed}${mark}`))
 
 /**
  * Whether a place of an item names a book: the item has the book's writer, and the place the book's
@@ -488,6 +490,14 @@ test('the reading finds a book that is left out of the list, a book too many, tw
   assert.equal(names('The Birds of Australia', 'Handbook to the Birds of Australia'), false)
   assert.equal(names('The Birds', 'The Birds of Australia'), false)
   assert.equal(names('Argentine Ornithology', 'Argentine Ornithology: a descriptive catalogue'), true)
+  // A title that goes on after a semicolon is named up to it, and a title that goes on with a word is not.
+  assert.equal(names('A Book of No Bird', 'A Book of No Bird; or, the Birds of Nowhere, vol. I'), true)
+  assert.equal(names('A Book of No Bird', 'A Book of No Birds; or, the Birds of Nowhere'), false)
+  const long = { key: 'nobody1801', writer: 'Nobody Atall', title: 'A Book of No Bird; or, the Birds of Nowhere, vol. I', town: 'Nowhere', years: '1801', pages: ['made-up.json'] }
+  const short = `Words before the list, ${LEAD}Any Body, *Another Book* (Elsewhere, 1790); Nobody Atall, *A Book of No Bird* (Nowhere, 1801). Words after it.`
+  assert.deepEqual(faults([long], short).filter(line => line.includes('does not list')), [])
+  assert.deepEqual(faults([long], short.replace('*A Book of No Bird*', '*A Book of No*')).filter(line => line.includes('does not list')),
+    [`${FRONT} does not list Nobody Atall, "A Book of No Bird; or, the Birds of Nowhere, vol. I" (Nowhere, 1801), which 1 of the pages quote (nobody1801; the first is made-up.json)`])
   // A page's line of Sources: a book's, one of the others, and one that is neither.
   const page = lines => `<section id="sources"><ul>${lines.map(line => `<li>${line}</li>`).join('')}</ul></section>`
   const read = booksOf(page([

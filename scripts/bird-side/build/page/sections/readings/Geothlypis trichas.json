@@ -1,0 +1,898 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mask1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male wears a black mask. It runs from the sides of his neck over his eyes and forehead, and above it has an edge of white or grey.",
+   "key_sha256": "45e5c0c1a210badcc0167f647ffe272fb6a32198eda32d1a50552dc7a4c3376b",
+   "note": "Matches 'black face masks […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mask2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks much the same, but she has no black mask and is paler underneath.",
+   "key_sha256": "5bfcc051257e0bb7a60a036858d541579810c43562d1ffa46f3f382b0e5e7150",
+   "note": "Matches 'Females are similar […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mask2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in his first year has a faint black mask. By spring it has turned fully dark.",
+   "key_sha256": "6a6d5b67632f6a4e469fe8f5825916844082ac51e0575a13fc4a1de7ed945ed6",
+   "note": "Matches 'First-year males […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mask3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems that females like males with bigger masks better.",
+   "key_sha256": "85f28965c6335d05bb2e9552ea205cdec7aaeb247630d94dcca38bdd6504a75d",
+   "note": "'It seems' keeps the hedge of 'Females appear to […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mask4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a broad black mask on the front and sides of the male’s head, and gives “Black-masked Warbler” as one of the bird’s names.",
+   "key_sha256": "e8e3cc41dc0127aa5d418c8c9924cbe9e5abb6fc9f07cd5be1c1aac2f368abdb",
+   "note": "The book (Coues, 1903) has 'A broad black mask on front and sides of head' for the male in summer, and lists 'Black-masked Warbler' among the names.",
+   "rests_on": [
+    "look1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "len-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the bird’s length as 4.75 to 5.00 and its “extent” as 6.50 to 6.90. It names no unit there.",
+   "key_sha256": "be8d4c3b3771d61c71af16b55bc64888583364c8e12ff8b18b425de26532065b",
+   "note": "The book (Coues, 1903) gives 'Length 4.75–5.00; extent 6.50–6.90' and names no unit.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small songbird, one of the New World warblers. Back, wings and tail are olive, throat and chest are yellow, and the belly is white.",
+   "key_sha256": "bb47a0bab15e3f1fe44298920558d80d35e1e1069213635500c9379304653768",
+   "note": "Matches 'is a New […]' and 'small songbirds that […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look much like a grown female.",
+   "key_sha256": "9cc2836c1c567a8350d68d1bf7ffac2750b30dc857ced7f917aab930c5cce4fe",
+   "note": "Matches 'Immature birds are […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the male in summer: the upper parts are rich olive, turning greyish on the head and brightest on the rump; chin, throat and breast are rich yellow.",
+   "key_sha256": "458c596f11f4b208452fde04c52f0c12a6b6d2daee999e2585acbd5d5b5839da",
+   "note": "Matches the book's (Coues, 1903) 'Upper parts rich olive, inclining to grayish on head, brightest on rump' and 'Chin, throat, and breast ... rich yellow.'",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "subsp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen subspecies are recognised. They differ mainly in the pattern on the males’ faces and in how bright the yellow underside is. The south-western ones are yellowest underneath, and brightest.",
+   "key_sha256": "c166acd131e23686c867191b77a15b61da7231c6af2a0a160f0e78aaf30de52e",
+   "note": "Matches 'Thirteen subspecies are recognised', 'mainly differ in […]' and 'southwestern subspecies ... are the brightest […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in marshes and in other wet places where the plants grow low and thick.",
+   "key_sha256": "4235bd84407d6f215b049822162b49fc949dedd81296e03141e9707cedc52d93",
+   "note": "Grounds: 'breed in marshes […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may also turn up in other places with thick shrubs. Dry places have it less often.",
+   "key_sha256": "90a9b2c1fd0315eb6d4fa43f96fdfe5e64dd41ae4435cdd6457ce13766f467e1",
+   "note": "Grounds: 'may also be […]'. The line keeps both the 'may' and the 'less commonly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it an abundant and familiar bird of shrubbery and underbrush.",
+   "key_sha256": "bde71aefbbf007533af5b0dfbfc9688b7bd960ace26f3c9d9f9c4fc59942e4c2",
+   "note": "The ground is Coues, Key to North American Birds, 1903: 'An abundant and familiar inhabitant of shrubbery and underbrush'. The kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually catches its insects among thick plants, and sometimes in the air.",
+   "key_sha256": "1e5c3215be42f61e47c6da5879d9b5c07922dbeb696ac42bbfbb081047f64453",
+   "note": "Grounds: 'usually captured in […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "af46285fe7b492a9d69627fb2c9e5c51381ed3fbdf116a6699e8565720055175",
+   "note": "Grounds: 'laying 3–5 eggs'. The span matches, and the line names it as a clutch, which fits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is shaped like a cup and sits among low plants.",
+   "key_sha256": "f18114b6a9ed74be6a0943e19120cb98cb111152c005f6a447f019974bbe0dd1",
+   "note": "Grounds: 'nest in low vegetation … in a cup […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is on the ground or near it, usually carefully hidden, large, and built of any rubbish.",
+   "key_sha256": "717b457c3693677f60afe862c1d3834f8da45e91bddcbdfb85be360d5e7fcaf7",
+   "note": "The 1903 book says 'Nest on the ground or near it, usually carefully concealed, of large size and built of any rubbish'. The 'usually' is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, says a 1903 book, are white, rather thinly sprinkled with several shades of brown, mostly at the large end. Their markings, size and shape vary a great deal.",
+   "key_sha256": "c665d0daf4668d744cb6235545af25b7a002e0a0b2accec67c856aa0f1933674",
+   "note": "The 1903 book says 'white, rather sparingly sprinkled, and mostly at the large end, with several shades of brown … the markings, like the size and shape of the eggs, are very variable'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both bring food to the young.",
+   "key_sha256": "78a56ff2fc388c39852ace363bac0162ac542a2a8f79cff5df09482b5d8331c1",
+   "note": "Grounds: 'Both parents feed […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "cow1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The brown-headed cowbird commonly makes its nests the target of brood parasitism. (A brood parasite lays its eggs in the nests of other birds.)",
+   "key_sha256": "c449c68784512ce1609daa6b66519577092e3ce8e7fbaae946b265d558ee2e7f",
+   "note": "The first sentence matches 'commonly subject to […]'. The gloss in brackets ('lays its eggs in the nests of other birds') is not stated in the grounds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also calls with a soft “jip”.",
+   "key_sha256": "ef5d62f52241b2cc7d2bd338de6222f0c0be71fe79f4739e9288601485aaa4de",
+   "note": "The ground says \"Its call is […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of its sprightly presence and hearty song all through the summer months.",
+   "key_sha256": "5edfb6f264374e389e8bd1c60237bf7f6cd05336fcaead3831125fadce18604f",
+   "note": "Coues, Key to North American Birds, 1903, speaks of \"its sprightly presence and hearty song throughout the summer months\". The year and the kind of source match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern subspecies migrate by night.",
+   "key_sha256": "bd44d79e0d4d11616f6a5e8aab8c9f768c501dd3893c8d43e17e85a7954d55d1",
+   "note": "\"Northern subspecies are […]\" carries \"migrate by night\".",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mig1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the way, in autumn and in spring alike, many birds stop to rest. Some stay several weeks, or months, at such a stopover; others only a few days.",
+   "key_sha256": "edae0f80668550b52e5944edb95ae6928cde371ee4d74004e71b8868bc80ed2b",
+   "note": "\"During both fall […]\" and \"Some individuals stay ... several weeks or […]\" are both kept, with their hedges.",
+   "rests_on": [
+    "wp:Migration/p2/s6",
+    "wp:Migration/p2/s7"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "mig2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the autumn journey, from August to October, grown birds and young ones tend to reach the places they are heading for at about the same time. In spring the males generally get there before the females.",
+   "key_sha256": "076ec5504e8749dac0b66fda544cc16c5da88c5a9eecd21731ba05726f385ad4",
+   "note": "\"From August to October\" stands in the fall-migration sentence. \"Tend to arrive ... around the same time\" and \"males generally arrive ... before the females […]\" keep their hedges.",
+   "rests_on": [
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern” and “W. in the Mississippi Valley”. Canada, Mexico, the West Indies and Central America are filled for words of Wikipedia’s, and not for the book’s “British Provinces” or for the lands the book names as the southern ends of the winter range. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "f2dbfedc385f6fde7dd815d6a9ba14d8e1d58427b23235eaa9da6c5c3ce04f07",
+   "note": "The legend shows Breeds: \"Eastern U. S.\" on the map as \"United States (main part)\", and Canada, Mexico, Central America and the Caribbean filled for Wikipedia's words. \"Named in the book, not drawn\" lists the British Provinces and the southern ends of the winter range. The grounds do not show the heading \"About this map\" itself, though they show such a list.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in North America, from the south of Canada down to the middle of Mexico, and it is abundant there.",
+   "key_sha256": "918e603d5a0b81d4b05a6e8d64cf082879745f8239d84654af786631cc48d6f4",
+   "note": "\"It is an […]\" carries the whole line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the northern parts migrate. For winter they go to the south of the breeding range, to Central America and to the West Indies. Southern birds largely stay where they are.",
+   "key_sha256": "4d5f38f05bf863c22481b49317ab58a93eeb4c5c8a47785de6394c4b92970ada",
+   "note": "\"In the northern […]\" and \"Southern forms are […]\" carry the line, and \"largely\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it winter from the South Atlantic and Gulf States southward, and says that in winter it is occasionally found as far north as Massachusetts.",
+   "key_sha256": "4873309e9e2059227d8cb09c4a918950f5859aa67d20dda5bd567769bcf4f341",
+   "note": "Coues 1903 says it \"winters from the S. Atlantic and Gulf States southward\" and \"is occasionally found at this season N. to Massachusetts\". The hedge \"occasionally\" is kept.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very rarely, one strays to western Europe.",
+   "key_sha256": "34447e3e72b6a46287adfd910529c63588b58a78bedd6d8482f5116bd8db4ccb",
+   "note": "\"A very rare […]\" carries \"Very rarely, one strays to western Europe\".",
+   "rests_on": [
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have gone down, because places of the kind it likes best have been lost. All the same, it is still very common.",
+   "key_sha256": "5f740c98416909fea6a36622577cc27d2ec2328daa4b469b3c23f7cc045985e1",
+   "note": "Grounds: \"Despite a decline […].\" The line keeps the cause and the \"still very common\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Appledore Island in Maine, the males tend to turn up each year five days ahead of the females, on average. On arrival they weigh more than the females.",
+   "key_sha256": "e23dbf9a5bc6997aa771658bfaffe3b3f3209cfbb3a3e3c0e687502713cb3153",
+   "note": "Grounds: \"Every year, males […].\" The source's grammar is garbled, but it plainly means the males weigh more; \"tend\" and \"average\" are kept.",
+   "rests_on": [
+    "wp:Migration/p3/s1",
+    "wp:Migration/p3/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One possible reason: a male that is early can claim a territory before any female arrives.",
+   "key_sha256": "412636c204f67129c94f393f9230312b781c92fd670b251f943fff2301651972",
+   "note": "Grounds: \"One possible explanation ... the ability of […].\" The hedge \"possible\" is kept.",
+   "rests_on": [
+    "wp:Migration/p3/s6"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Yellow bandit” is one of the names it used to go by.",
+   "key_sha256": "6e1da7694a2daf40d4542513f97beefc2bb6ae32d7a951b3f91cb563d71b8f61",
+   "note": "Grounds: \"Historically, it has […]\\\"\". \"Used to go by\" matches \"Historically\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that are returning more than a second time reach Appledore Island earlier than birds making the trip for the first time.",
+   "key_sha256": "11210f52c694a2aa48dd460ffd5478989ad483abb8954699da43d5ebe4c1185b",
+   "note": "Grounds: \"Birds returning for […].\" The island is Appledore, as the first ground says.",
+   "rests_on": [
+    "wp:Migration/p3/s1",
+    "wp:Migration/p3/s4"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In older days people also called it the yellow-breasted warbler or the Maryland yellow-throat.",
+   "key_sha256": "aa82ef6b0f98034cbf76d2ff2d033240853fc06789c33f4fb8603db53ca2503f",
+   "note": "Grounds: \"Historically, it has […].\"",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with three English names: Yellow-throated Ground Warbler, Maryland Yellow-throat and Black-masked Warbler.",
+   "key_sha256": "32505cbb00ddc1864192ed49855af64012c2ff4def33b88ad16d52bc80982c09",
+   "note": "Coues, Key to North American Birds, 1903, p. 337 lists \"Yellow-throated Ground Warbler. Maryland Yellow-throat. Black-masked Warbler.\" right after the species name. The book and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird for science in 1766 and named it Turdus trichas. He worked from an account of “The Maryland yellow-throat”, which George Edwards had described and drawn in 1758.",
+   "key_sha256": "ead151b144694866b6d7cc1dfe6ede49d6a3502d051c9eacc8e3599173ab223a",
+   "note": "Grounds: \"formally described in […] ... Carl Linnaeus ... Turdus trichas\" and \"based his account […] ... George Edwards\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, trichas, comes from an Ancient Greek word for a kind of thrush.",
+   "key_sha256": "997a6ddc2dd1535498e2a843cb94be42a976e16822bc94074a6b0cbe175158f8",
+   "note": "Grounds: \"The specific epithet […] ... a type of thrush.\" The epithet trichas is the second word of the binomial.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Greek name of some bird in Aristotle.",
+   "key_sha256": "c984fd7502af9ddd7cd6ae13aa6d4c53c913ae23ac9b8698b9dc85df4a1e123e",
+   "note": "Coues 1903: \"G. trich'as. (Gr. τριχάς, name of some bird in Aristotle.)\" The book and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Geothlypis, the name of its genus, is built from two Ancient Greek parts: one means “earth” or “ground”, and the other, thlupis, was a small bird that is unknown.",
+   "key_sha256": "cd57b478ae575f0ba7a3db07362d15dcff4015bc9ac119329b036d395d0a7005",
+   "note": "The ground says γεω-/geō- means \"ground-\" or \"earth-\" and θλυπις/thlupis is \"an unknown small bird\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Common yellowthroat”, the revision of 23 November 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 337: none. Wikidata, item Q281555, as it stood on 26 November 2026: no mass.",
+   "key_sha256": "a22212b62a6b0084c5ca1700cb35b59b9549b7e069bc0894b9721d12b7ebb58d",
+   "note": "The weight (7.6–15.5 g) stands only in the Description list of measurements, not in any sentence. The Coues passages give no weight, and Wikidata has no P2067."
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Common yellowthroat”, the revision of 23 November 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 337: “extent 6.50–6.90”, without a unit; the page shows that in a line. Wikidata, item Q281555, as it stood on 26 November 2026: no wingspan.",
+   "key_sha256": "c49b1ea271948035da48c7f809e480adc6cb17ff25fe1af5c61a851c51e46300",
+   "note": "The wingspan (15–19 cm) stands only in the Description list, not in a sentence. Coues size3 has \"extent 6.50–6.90\" with no unit, and Wikidata has no P2050."
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word.",
+   "key_sha256": "0cd25fa8c373fb69cd1c7a8e4ea5aaf7632f30c75c47701c728d46e3b300543d",
+   "note": "Wikipedia's word is \"insects\" (\"These birds feed […]\"). The picture is a scarab beetle, judged a stand-in.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: an old name for a group of provinces; no area of the map’s set has that name.",
+   "key_sha256": "e58e918e6bd27335844f32add0670e8d1c04343bc05b9e62076662900bb76714",
+   "note": "\"British Provinces\" names a group of provinces and no area of the map's set has that name. Canada is filled from Wikipedia's sentence, not from these words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Labrador, W. in the Mississippi Valley”, and the map does not draw it: a limit (“N. to”) and a direction with a river valley (“W. in”): the book says how far north and west the bird goes; a river valley is no area of the map’s set.",
+   "key_sha256": "edc673ff44d0d0ce9d405932306e6df969924ac1ae2a62d260c3c9f6e4efb897",
+   "note": "\"N. to Labrador\" is a northern limit and \"W. in the Mississippi Valley\" is a direction with a river valley. Neither is an area of the set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the S. Atlantic and Gulf States”, and the map does not draw it: a limit (“from … southward”): the book says where the winter range begins in the north; these are two groups of states, and no area of the map’s set has either name.",
+   "key_sha256": "7137061cb0f8247c3351b74fe9237a52fc83febc60de1c5c156f1103076820d1",
+   "note": "\"winters from the S. Atlantic and Gulf States southward\" gives the northern start of the winter range. Both names are groups of states, not areas of the set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “southward to the West Indies, Eastern Mexico, and Central America”, and the map does not draw it: a limit (“southward to”): the book says how far south the winter range runs, and names after such words are ends of the range, which these words by themselves do not fill.",
+   "key_sha256": "c442640ef24890619f15119a491552b34066898eaa360939e4b2a0c86ab9caa3",
+   "note": "\"southward to the West Indies, Eastern Mexico, and Central America\" is a southern limit of the winter range. The map's Central America and Caribbean fills come from Wikipedia's sentence instead.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally found at this season N. to Massachusetts”, and the map does not draw it: a hedge and a limit (“occasionally”, “N. to”): the book has the bird that far north in winter only now and then.",
+   "key_sha256": "ea207ba1fdcd8f29215310566bf538c82aa4aafddfc22348a3e9c83f01e94066",
+   "note": "\"occasionally found at this season N. to Massachusetts\" carries both a hedge and a limit. The note keeps both.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States, without Alaska and Hawaii, is filled from a 1903 book. Canada, Mexico, the West Indies and Central America are filled from sentences of Wikipedia’s. Canada and Mexico are each filled whole, though the first line below names only the south of Canada and the middle of Mexico. The map marks no winter land inside the breeding range, where the second line below has birds in winter too. Western Europe, where the bird is a very rare stray, is not filled.",
+   "key_sha256": "21d5bfa2b91bb6277dbd83e38b3acfc875e18283b7303e86b93a2ec01428848a",
+   "note": "The note says the main United States is filled from the 1903 book, but the book names only \"Eastern U. S.\" and \"breeds throughout most of this range\". The note marks the partial cover for Canada and Mexico but not for the US, so it can be read as the book covering the whole country. Its other claims (Wikipedia's winter lands, no winter fill inside the breeding range, western Europe unfilled as a \"very rare vagrant\") match the grounds.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeds throughout most of this range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6191f9540bf73f535d8f578137e96efa09639ba4341177704c991351df11dfbd",
+   "note": "The book's range opens with \"Eastern U. S.\" and says it \"breeds throughout most of this range\", so Breeds holds. The book means only the eastern part of the United States, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "848a5dab9f68211e59b1f3ec8aaa2c677b852b7614d2655593c247a8ce59a5de",
+   "note": "\"It is an […]\" says the bird breeds in southern Canada. Southern Canada is part of the land, and a part fills it whole under the page's clause.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “central Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f47f699fd74f09579f389e7858e992d4d55c879c59264f873a67a2b8da3332c9",
+   "note": "\"abundant breeder ... ranging from southern […]\" puts the breeding range into central Mexico. That part fills Mexico under the clause.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bc149cdbf84b1671617dd6972b003e05743876b6fea5ad5160ecc3fea565053d",
+   "note": "\"wintering in ... Central America\" names Central America without a hedge as a wintering place. The seven listed countries make up that land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "89425ed62bd17fc43770a92b962c8d829c7cb39d48bbea6913545c091c03bc7e",
+   "note": "\"wintering in ... the West Indies\" names the West Indies without a hedge as a wintering place. That is the map's Caribbean area.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black mask",
+   "key_sha256": "2a4d25475a27e4dc51453a1a556b7b34ed40100877cdea1b022c40ae905ce798",
+   "note": "Everything under the title is about the black mask: the male's mask, the female lacking it, first-year males, females' preference for larger masks, and the 1903 \"Black-masked Warbler\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "look1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e50211c9285e7f3615261c841c9b45c0125e211fa8c7dcc0e32beb300c93ae66",
+   "note": "What stands under it is size (1903 length and extent, \"small songbirds\") and look (plumage, immatures, subspecies brightness). The title claims nothing more.",
+   "rests_on": [
+    "size3",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "look1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "7b0d93e21cefeb21817fcbd9ea45db290aae0758e835bc4571d5ea71866563db",
+   "note": "The grounds cite Elliott Coues, Key to North American Birds, 1903, p. 337, so \"A 1903 book\" is the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "fd3366ed2bc3428e84d299382222407a737c4c9c116c6fb19a86f3d23d84abff",
+   "note": "The words below are Wikipedia's own: \"The song is […].\"",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and travel",
+   "key_sha256": "3fd4c7783368b4b332bcd769eed2393e7f962fc7eb18bfd7a641823d899aba61",
+   "note": "The title fits what stands under it: the song 'loud twichety…' and the call 'soft jip' are voice, the 1903 book's 'hearty song' line is voice, and the nocturnal migration, stopovers and arrival times are travel. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "voice1",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p2/s6",
+    "wp:Migration/p2/s7",
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "cow1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The brown-headed cowbird commonly makes its nests the target of brood parasitism.",
+   "key_sha256": "97a2fd1eb9cde8c073950e2f91be69d3434724ff7c49d5a9d2991f0ff57e034f",
+   "note": "The grounds say the nests \"are commonly […]\". The line keeps \"commonly\" and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled whole from a 1903 book, though the book’s words are “Eastern U. S.”. Canada, Mexico, the West Indies and Central America are filled from sentences of Wikipedia’s. Canada and Mexico are each filled whole, though the first line below names only the south of Canada and the middle of Mexico. The map marks no winter land inside the breeding range, where the second line below has birds in winter too. Western Europe, where the bird is a very rare stray, is not filled.",
+   "key_sha256": "442365a690b0378a76604b967d5e12d512e078556cb04071113fff4edfe5d6bb",
+   "note": "The map lists the main part of the United States as breeding and says the book's other place names are not drawn, which fits the book's \"Eastern U. S.\" being filled whole, as the note admits. Canada and Mexico are filled whole as breeding and Central America and the Caribbean as winter, while the note rightly points out that the line names only \"southern Canada\" and \"central Mexico\" and that the map shows no winter land in the breeding range; western Europe, a \"very rare vagrant\" land, is not filled.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "ahead",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "Males ahead of females on the island, on average: 5 days",
+   "key_sha256": "ec2e52a8e401a83c686aa52ce5b09fceab6e0db13d414c4c3c0c715d1d19f06c",
+   "note": "The source says males \"tend to […]\". The figure keeps the number, the unit and \"on average\", and \"ahead\" stands for the earlier arrival. The lost \"tend to\" adds nothing beyond the average.",
+   "rests_on": [
+    "wp:Migration/p3/s5"
+   ]
+  },
+  {
+   "bird": "Geothlypis trichas",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Voice and travel",
+   "key_sha256": "0cd59a31afc6cdba1e6922ca5c16461fb033a5558be8a5c1f8266eb1a52d807c",
+   "note": "\"Voice\" is carried by the song (\"twichety\"), the call (\"jip\") and the 1903 book on its \"hearty song\". \"Travel\" is carried by the lines on migration at Appledore Island, Maine. The title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "voice1",
+    "wp:Migration/p3/s1",
+    "wp:Migration/p3/s5",
+    "wp:Migration/p3/s6",
+    "wp:Migration/p3/s5"
+   ]
+  }
+ ]
+}
