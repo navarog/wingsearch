@@ -188,7 +188,7 @@ export type PlateNote =
   | { kind: 'name-tie-list', name: string, listed?: string }
   | { kind: 'name-tie-page', name: string }
   | { kind: 'name-tie-category', name: string, title?: string }
-  | { kind: 'name-tie-book', name: string, under?: string }
+  | { kind: 'name-tie-book', name: string, under?: string, english?: string, index?: boolean }
   | { kind: 'name-tie-unlettered', name: string }
   | { kind: 'name-tie-older', older: string, another?: string }
   | { kind: 'maker-not-lettered', role?: string }
@@ -198,15 +198,15 @@ export type PlateNote =
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
-  | { kind: 'race-not-told', name: string, older?: string }
+  | { kind: 'race-not-told', name: string, older?: string, lettered?: string }
   | { kind: 'name-tie-book-other-file', book: string, older?: string } & ({ name: string } | { number: string })
   | { kind: 'age-from-plumage', age: 'young' }
-  | { kind: 'name-word-unsure', word: string }
+  | { kind: 'name-word-unsure', word: string, which?: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
   | { kind: 'name-tie-book-list', name: string, earlier: string, listed?: string }
-  | { kind: 'maker-years-by-name', name: string, did: string }
+  | { kind: 'maker-years-by-name', name: string, did?: string, by?: string, called?: string }
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
   | { kind: 'name-tie-inferred', name: string, another?: string }
   | { kind: 'initials-not-read', where: string }
@@ -221,7 +221,7 @@ export type PlateNote =
   | { kind: 'maker-lines-in-doubt', did: string }
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'year-plate-or-volume' }
-  | { kind: 'one-figure-of-several', figure: string, figures: string }
+  | { kind: 'one-figure-of-several', figure: string, figures: string, legend?: string }
   | { kind: 'author-not-credited', author: string, called: string }
   | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
   | { kind: 'maker-or-direction', maker: string, assistant?: true }
@@ -231,7 +231,7 @@ export type PlateNote =
   | { kind: 'volume-margins-cropped', says: string }
   | { kind: 'maker-not-a-person' }
   | { kind: 'date-of-the-album' }
-  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string, volume?: string }
+  | { kind: 'name-tie-catalogue-plate', name: string, first?: string, card?: string, volume?: string, under?: string }
   | { kind: 'printed-name-cut-off', heading: string, says: string, plate: string }
   | { kind: 'maker-line-cut-off' }
   | { kind: 'stone-by-a-firm', firm: string }
@@ -240,6 +240,15 @@ export type PlateNote =
   | { kind: 'year-by-the-works-category' }
   | { kind: 'file-data-terms-of-use', library: string, under: string }
   | { kind: 'maker-initial-unsure' }
+  | { kind: 'no-known-restrictions' }
+  | { kind: 'signature-in-doubt', where: string, as: string, pieces?: string, by?: string }
+  | { kind: 'copyright-line-in-print' }
+  | { kind: 'firm-lettered-alone', firm: string }
+  | { kind: 'sex-by-book-entry', name: string }
+  | { kind: 'record-rights-fields', date: string, region: string }
+  | { kind: 'author-no-maker', years: string, after: string }
+  | { kind: 'english-name-ties', name: string, latin: string }
+  | { kind: 'colourist-not-told' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1107,6 +1116,230 @@ export const NOTE_FILE_DATA_TERMS_OF_USE = phrase('The data inside the scan\'s f
 export const NOTE_MAKER_INITIAL_UNSURE = phrase('The print\'s small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.')
 
 /**
+ * A file whose page says of rights only that no copyright restrictions are known (answered on 15
+ * December 2026): the page states neither the public domain nor a licence, and the plate is shown on
+ * the ground of a publication in the United States before 1929 because the record of the volume it
+ * is from gives its year and its place of publication. The sentence has no place. It says what the
+ * page says of rights and what it does not, and why the plate is shown: not that the plate is free
+ * of rights everywhere, and not who holds any.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NO_KNOWN_RESTRICTIONS = phrase('The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929.')
+
+/**
+ * The second wording of the kind for one numbered figure of a sheet of several (answered on 17
+ * December 2026): for a note that has what the plate's legend calls the picture's figure (`legend`),
+ * as two readings give that line alike. `{figures}` is how many figures the legend numbers,
+ * `{figure}` the printed number of the figure that was cut out, and `{legend}` the words of the
+ * legend's line for that number, as they are lettered. The sentence says how many figures the plate
+ * shows, by which printed number the card's bird is the one that was cut, and what the legend calls
+ * it. It says nothing of the other figures: the names of the plate's other birds stand in the
+ * credit's own line where the record has them.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND = phrase('The plate shows {figures} numbered figures of birds. This card\'s bird is the one the print numbers {figure}, the figure that was cut out for this picture; the plate\'s legend calls it “{legend}”.')
+
+/**
+ * A signature, or a maker's word, on the picture that two readings do not give whole or alike
+ * (answered on 17 December 2026), in its first form, for a signature that was not read (`as`:
+ * `not-read`). `{where}` is where on the picture the signature stands, in the note's plain words.
+ * The sentence says where the signature stands, that two readings of the scan did not read it for
+ * certain, that it is not quoted, and that the credit names nobody. It gives no letter of the
+ * signature and never says whose it is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SIGNATURE_IN_DOUBT = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.')
+
+/**
+ * The third wording of a name that the plate's own book ties (answered on 17 December 2026), for a
+ * plate that letters an English name of its time and no scientific name, where the text of its own
+ * volume gives the plate's figures under the card's English name and calls the bird by either
+ * English name. `{name}` is the name the plate letters and `{english}` the card's English name, as
+ * the site's card bears it. The sentence says that the book's scientific name for the bird is under
+ * another genus and that neither the plate nor its book has this card's scientific name: it gives
+ * no scientific name and does not say that the book's scientific name is the card's bird. It says
+ * that the book is quoted as a machine read its scan.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_ENGLISH = phrase('The plate letters this bird {name}. Its own book gives the plate\'s figures under this card\'s English name, {english}, and calls the bird by either name. The book\'s scientific name for the bird is under another genus, and neither the plate nor its book has this card\'s scientific name. The book is quoted as a machine read its scan.')
+
+/**
+ * What the print itself says of rights and of its publisher beside the record of its book (answered
+ * on 17 December 2026), for a plate from a journal on the ground of a publication in the United
+ * States before 1929 whose book record states no rights: the print of the journal's number that the
+ * plate is in carries a copyright line of the volume's year, as a machine read its scan, and the
+ * volume's own title page prints another publisher than the record names. The sentence has no
+ * place. It does not say who holds a right, that the line is in force, or that it is not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_COPYRIGHT_LINE_IN_PRINT = phrase('The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, and the volume\'s own title page prints another; both give a place in the United States.')
+
+/**
+ * A firm that the print letters as its one maker, and nobody who drew the bird (answered on 17
+ * December 2026): the print letters one line of a maker, a firm, with what the firm did to the
+ * print, and no line names who drew the bird. `{firm}` is the firm's name as the record of the
+ * plate's book gives it. The sentence says that the credit says artist not named and that who drew
+ * the bird is not known: not who of the firm worked on the print, and not that the firm drew the
+ * bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FIRM_LETTERED_ALONE = phrase('The print letters one line of a maker: a firm, {firm}, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.')
+
+/**
+ * The sex of the bird by the entry of the book's own explanation of the plates (answered on 17
+ * December 2026): the print letters no word of a sex, and the record says that the plate shows the
+ * female because the explanation of the plates in the plate's own volume gives the specimen figured
+ * under the lettered name as a female. `{name}` is the name the plate letters. The sentence says
+ * that the entry is taken for this plate's by the lettered name and not by the plate's number, and
+ * that the book is quoted as a machine read its scan.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_BY_BOOK_ENTRY = phrase('The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, {name}, as a female. The entry is taken for this plate\'s by the lettered name and not by the plate\'s number, and the book is quoted as a machine read its scan.')
+
+/**
+ * The fourth wording of a name that the plate's own book ties (answered on 17 December 2026), for a
+ * plate that letters a story's name for its bird and no scientific name, where the index of its own
+ * book sets that name beside one scientific name. `{name}` is the name the plate letters. The
+ * sentence says that the text of the scan, as a machine read it, has that scientific name with a
+ * slip in the genus, that the picture of the index's leaf prints it as this card's scientific name,
+ * and that this printed line was read once: no script reads a picture, and the one reading is the
+ * note's.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_INDEX = phrase('The plate letters this bird {name} and no scientific name. The index of its own book sets that name beside one scientific name, which the text of the scan, as a machine read it, has with a slip in the genus. The picture of the index\'s leaf prints it as this card\'s scientific name; that printed line was read once.')
+
+/**
+ * The second wording of a signature that two readings do not give whole or alike (answered on 17
+ * December 2026), for the form in which both readings give pieces of the signature letter for
+ * letter and each doubts other letters. `{where}` says where on the picture the signature stands.
+ * The sentence gives no letter of the signature. It says on which words the credit's name rests:
+ * the text of the plate's own book, as a machine read its scan, and the record of that book. It
+ * does not say that the signature is the credited one's.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SIGNATURE_IN_DOUBT_PIECES = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, give pieces of it alike, letter for letter, and each doubts other letters, so it is not given whole. That the picture is by the one the credit names rests on the text of the plate\'s own book, as a machine read its scan, and on the record of that book.')
+
+/**
+ * What the record of a book says its statement of rights rests on (answered on 17 December 2026):
+ * the record of the plate's book states that the book is not in copyright, and says in further
+ * fields that this rests on a notice of copyright that was seen, with its stated date, and for
+ * which region it is said. `{date}` is the stated date and `{region}` the region, each as the
+ * record's field has it. The sentence says that the plate itself is shown on the ground its credit
+ * names. It does not say who entered the fields, that the statement is right, or that it is not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RECORD_RIGHTS_FIELDS = phrase('The record of this plate\'s book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.')
+
+/**
+ * An author of the book who died later than the ground counts, and who is no maker of the plate
+ * (answered on 17 December 2026): the record of the plate's book names the book's author beside the
+ * painter, with the author's years. `{years}` is those years, as the record's field has them, and
+ * `{after}` the last year of death that the plate's ground takes for those who made it. The
+ * sentence says that by the book's title page the author wrote the book and its illustrations in
+ * colour are the painter's, that nothing that was read says that the author drew or painted for the
+ * book, and that the ground counts those who painted or drew the plate. It does not say that the
+ * author had no hand in the pictures for certain.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AUTHOR_NO_MAKER = phrase('The record of this plate\'s book names the book\'s author beside the painter, with the author\'s years, {years}: the author died later than {after}. By the book\'s title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter\'s. Nothing that was read says that the author drew or painted for the book, and the plate\'s ground counts those who painted or drew the plate.')
+
+/**
+ * A plate tied to its card by the card's English name, whose own volume gives the bird of that name
+ * another scientific name (answered on 17 December 2026). `{name}` is the name the print letters, which
+ * is the card's English name, and `{latin}` the scientific name that the text of the plate's own
+ * volume gives the bird of that name. The sentence says that the name ties the plate to its card,
+ * that the volume calls the bird one of two races of one species, that the card's scientific name
+ * stands nowhere in the volume and that no page that was read says that the volume's name is the
+ * card's bird. It does not say that the volume's name is the card's bird, or an older name of it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ENGLISH_NAME_TIES = phrase('The print letters this bird {name}, which is this card\'s English name, and that name is what ties the plate to its card. The text of the plate\'s own volume gives the bird of that name another scientific name than this card\'s, {latin}, and calls it one of two races of one species. This card\'s scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume\'s name is this card\'s bird.')
+
+/**
+ * The third wording of a signature that two readings do not give whole or alike (answered on 17
+ * December 2026), for the form in which the two readings differ. `{where}` says where on the
+ * picture the signature stands. The sentence gives no letter of the signature. It says on which
+ * words the credit's name rests: lines of the text of the plate's own book, as a machine read its
+ * scan, which name the credited one, while the record of that book does not. It does not say that
+ * the signature is the credited one's.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SIGNATURE_IN_DOUBT_DIFFER = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, do not give it alike, so no letter of it is quoted. The credit\'s name rests on lines of the text of the plate\'s own book, as a machine read its scan, which name that one; the record of that book does not.')
+
+/**
+ * The fourth wording of a name tied through a printed catalogue that enters the very plate (answered
+ * on 17 December 2026), for a leaf that letters a name in another language and a number, and no Latin
+ * name. `{name}` is the name the plate letters and `{under}` this card's scientific name, the heading
+ * under which a second book and a printed catalogue each enter the plate by its work, its number and
+ * its caption. The sentence says that both books give another volume's number than the record of the
+ * scan, that they are quoted as a machine read their scans, and that no present-day authority was
+ * asked. It does not say that the books' plate is this plate for certain.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS = phrase('The plate letters this bird {name}, and no Latin name. A second book and a printed catalogue each enter this plate, by its work, its number and its caption, under this card\'s scientific name, {under}; both give another volume\'s number than the record of the scan. They are quoted as a machine read their scans, and no present-day authority was asked.')
+
+/**
+ * The fourth wording of a signature, or a maker's word, that two readings do not give whole or
+ * alike (answered on 17 December 2026), for one small word where such a print names its maker.
+ * `{where}` says where on the print the word stands. One of two readings gives the word for
+ * certain and the other doubts one letter of it, so the sentence does not quote it. It says on
+ * which page's words the credit's name rests: the record of the plate's book, which names that one
+ * as the maker of its plates. It does not say that the word is the credited one's name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SIGNATURE_IN_DOUBT_WORD = phrase('The print bears one small word {where}, where such a print names its maker. One of two readings of the scan, made apart, gives it for certain and the other doubts one letter of it, so the word is not quoted. The credit names the one whom the record of the plate\'s book names as the maker of its plates.')
+
+/**
+ * One more wording of a date that is a volume's, an edition's or a whole work's (answered on 17
+ * December 2026), for a year of which the record does not say what it is the year of: the record of
+ * the scanned volume gives one year for a work that was issued in parts and does not say whether it
+ * is the year of this volume or of the beginning of the work. The sentence has no place. It says
+ * that the year in which the plate itself was printed was read nowhere, and that the plate's ground
+ * holds under every year that was read.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_OF_THE_WORK_NOT_SAID = phrase('The year in the credit is the one the record of the scanned volume gives. The record does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the plate itself was printed was read nowhere. The plate\'s ground holds under every year that was read.')
+
+/**
+ * The second wording of a lettered name of which one word was not read for certain (answered on 17
+ * December 2026), for a second name of two words that the plate letters under its title. `{word}` is
+ * its second word, which is the second word of this card's scientific name. The first word was not
+ * read for certain, is not the first word of this card's scientific name, and is given nowhere. The
+ * second name ties nothing: another note of the record says what ties the plate to its card.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_WORD_UNSURE_SECOND = phrase('Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card\'s scientific name; its first word could not be read for certain, is not the first word of this card\'s scientific name, and is not given.')
+
+/**
+ * The second wording of a maker's years that rest on a name (answered on 17 December 2026), for a
+ * picture that is signed with a name alone. `{name}` is the signature as two readings vouch for it,
+ * and `{called}` the name by which the Introduction of the plate's own book names the author of its
+ * plates, as a machine read its scan. The name and the years in the credit are those of one person's
+ * page at Wikimedia Commons. It never says that the one who signed is the one the credit names.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_YEARS_BY_SIGNATURE = phrase('The picture is signed {name}, and the Introduction of its book, as a machine read its scan, names {called} as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate\'s book says that the two are one person.')
+
+/**
+ * The third wording of a race that was not told (answered on 17 December 2026), for the card of a
+ * species whose plate letters the card's scientific name and, after it, the name of a race. `{name}`
+ * is the name as the plate letters it. The page of today's list of the species' races does not have
+ * the lettered race, so the sentence says that which race of today the plate's bird is was read
+ * nowhere. It never says which race it is and never calls the race the card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RACE_NOT_TOLD_LETTERED = phrase('The plate letters this bird {name}: this card\'s scientific name and, after it, the name of a race. Which race of today the plate\'s bird is was read nowhere.')
+
+/**
+ * A colourist who is not told (answered on 17 December 2026): the plate's own book says that its
+ * plates were printed as lithographs and coloured by one of two colourists, and does not say which
+ * of the two coloured this plate; neither is lettered on it. The sentence names nobody, and never
+ * says which of the two coloured this plate.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_COLOURIST_NOT_TOLD = phrase('The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1164,6 +1397,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_INFERRED_ALSO, place: '{name}', fill: note.name, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'drawer-not-lettered' && note.coloured)
     return { text: NOTE_DRAWER_NOT_LETTERED_COLOURED, place: '{did}', fill: note.did }
+  if (note.kind === 'year-of-the-work' && note.of === 'volume or work')
+    return { text: NOTE_YEAR_OF_THE_WORK_NOT_SAID }
   if (note.kind === 'year-of-the-work' && note.lettered)
     return { text: NOTE_YEAR_OF_THE_WORK_LETTERED, place: '{of}', fill: note.of }
   if (note.kind === 'year-of-the-work' && note.rests)
@@ -1179,11 +1414,17 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
   if (note.kind === 'name-tie-book-list' && note.listed !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier }, third: { place: '{listed}', fill: note.listed } }
+  if (note.kind === 'name-tie-catalogue-plate' && note.under !== undefined)
+    return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS, place: '{name}', fill: note.name, second: { place: '{under}', fill: note.under } }
   if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined && note.volume !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card }, third: { place: '{volume}', fill: note.volume } }
   if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined)
     return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card } }
+  if (note.kind === 'one-figure-of-several' && note.legend !== undefined) {
+    // eslint-disable-next-line max-len
+    return { text: NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND, place: '{figure}', fill: note.figure, second: { place: '{figures}', fill: note.figures }, third: { place: '{legend}', fill: note.legend } }
+  }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
     const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
     return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }
@@ -1198,6 +1439,22 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_SEX_NOT_TOLD_BOOK }
   if (note.kind === 'name-tie-book' && note.under !== undefined)
     return { text: NOTE_NAME_TIE_BOOK_UNDER, place: '{name}', fill: note.name, second: { place: '{under}', fill: note.under } }
+  if (note.kind === 'name-tie-book' && note.english !== undefined)
+    return { text: NOTE_NAME_TIE_BOOK_ENGLISH, place: '{name}', fill: note.name, second: { place: '{english}', fill: note.english } }
+  if (note.kind === 'name-tie-book' && note.index)
+    return { text: NOTE_NAME_TIE_BOOK_INDEX, place: '{name}', fill: note.name }
+  if (note.kind === 'signature-in-doubt' && note.as === 'pieces')
+    return { text: NOTE_SIGNATURE_IN_DOUBT_PIECES, place: '{where}', fill: note.where }
+  if (note.kind === 'signature-in-doubt' && note.as === 'differ')
+    return { text: NOTE_SIGNATURE_IN_DOUBT_DIFFER, place: '{where}', fill: note.where }
+  if (note.kind === 'signature-in-doubt' && note.as === 'word')
+    return { text: NOTE_SIGNATURE_IN_DOUBT_WORD, place: '{where}', fill: note.where }
+  if (note.kind === 'name-word-unsure' && note.which === 'second')
+    return { text: NOTE_NAME_WORD_UNSURE_SECOND, place: '{word}', fill: note.word }
+  if (note.kind === 'maker-years-by-name' && note.by === 'signature')
+    return { text: NOTE_MAKER_YEARS_BY_SIGNATURE, place: '{name}', fill: note.name, second: { place: '{called}', fill: note.called } }
+  if (note.kind === 'race-not-told' && note.lettered === 'race')
+    return { text: NOTE_RACE_NOT_TOLD_LETTERED, place: '{name}', fill: note.name }
   if (note.kind === 'maker-or-direction' && note.assistant)
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')
@@ -1284,6 +1541,18 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'file-data-terms-of-use': return { text: NOTE_FILE_DATA_TERMS_OF_USE, place: '{library}', fill: note.library, second: { place: '{under}', fill: note.under } }
     case 'maker-initial-unsure': return { text: NOTE_MAKER_INITIAL_UNSURE }
+    case 'no-known-restrictions': return { text: NOTE_NO_KNOWN_RESTRICTIONS }
+    case 'signature-in-doubt': return { text: NOTE_SIGNATURE_IN_DOUBT, place: '{where}', fill: note.where }
+    case 'copyright-line-in-print': return { text: NOTE_COPYRIGHT_LINE_IN_PRINT }
+    case 'firm-lettered-alone': return { text: NOTE_FIRM_LETTERED_ALONE, place: '{firm}', fill: note.firm }
+    case 'sex-by-book-entry': return { text: NOTE_SEX_BY_BOOK_ENTRY, place: '{name}', fill: note.name }
+    // eslint-disable-next-line max-len
+    case 'record-rights-fields': return { text: NOTE_RECORD_RIGHTS_FIELDS, place: '{date}', fill: note.date, second: { place: '{region}', fill: note.region } }
+    // eslint-disable-next-line max-len
+    case 'author-no-maker': return { text: NOTE_AUTHOR_NO_MAKER, place: '{years}', fill: note.years, second: { place: '{after}', fill: note.after } }
+    // eslint-disable-next-line max-len
+    case 'english-name-ties': return { text: NOTE_ENGLISH_NAME_TIES, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
+    case 'colourist-not-told': return { text: NOTE_COLOURIST_NOT_TOLD }
     default: return null
   }
 }

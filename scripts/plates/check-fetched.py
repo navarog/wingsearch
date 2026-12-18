@@ -35,6 +35,13 @@ round: every field of the fetched record whose name or whose value speaks of rig
 licence, the public domain) has to be one of those two quotes. So a record that says the source
 states no rights ("pageSays.rights": "none") is refused if the fetched record says anything about
 rights anywhere, and one that quotes a notice is refused if the record says more than that notice.
+A record of a book can speak of rights beside its statement: in a remark of the scanning, or in fields
+that say what the statement rests on. A plate's record quotes those under "pageSays.alsoOnRights",
+each with its field: the words are a value of that field, whole; or, where the record says that the
+field's first words are left out, the end of one of its values; and a field that holds the account
+name of a person or an address is named there alone, without words: a field of the check's typed
+list (ACCOUNT_FIELDS), or one whose value holds an at-sign, and no other. Each entry is held to the
+fetched record, and a field that an entry quotes or names counts as quoted.
 The first form of this check read the names of the fields and not their values, and passed
 "Copyright 1855 by John Cassin", which stands in a description. A quote with an address under "in"
 is looked for in that file, which for such a book is the text of a scan (a title page, the heading
@@ -351,6 +358,9 @@ EMBEDDED_FIELD = 'embedded data'
 # which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
 FILE_DATA_SOFTWARE = 'file-data-software'
 HISTORY_FIELD = 'file history'
+# The note that says what the record of a book says its statement of rights rests on, as the import has it
+# (RECORD_RIGHTS_FIELDS there).
+RECORD_RIGHTS_FIELDS = 'record-rights-fields'
 # The row of that table that holds the keywords of the file's data, as the import has it (KEYWORD_ROWS there). Its
 # cell is a list, and a note quotes one keyword of it.
 KEYWORDS_ROW = 'Keywords'
@@ -472,6 +482,14 @@ def quotes(records, decisions):
                 # (answered on 16 December 2026), are no words of a page: they are looked for in the fetched file below.
                 if note.get('kind') == FILE_DATA_SOFTWARE and 'in' in entry and entry['in'] == record['fetched']['rendition']['address']:
                     continue
+                # A field that a note on what the record of a book says its statement of rights rests on quotes (answered on
+                # 17 December 2026) is an entry of the record's place for such fields, "pageSays.alsoOnRights", by its name
+                # and its words. The place is held to the fetched record below, where the words can be a field's value
+                # less its first words: such a quote is held there. A quote that is no entry of the place is held here.
+                if note.get('kind') == RECORD_RIGHTS_FIELDS and 'in' not in entry and any(
+                        isinstance(also, dict) and (also.get('field'), also.get('words')) == (entry.get('field'), entry.get('words'))
+                        for also in (record.get('pageSays') or {}).get('alsoOnRights') or []):
+                    continue
                 of_record = page.startswith(ARCHIVE_RECORD) and 'in' not in entry
                 yield f'{key} notes ({note.get("kind")})', entry.get('in', page), entry.get('words', ''), entry.get('field', '') if of_record else None
         says = record.get('pageSays') or {}
@@ -493,9 +511,40 @@ def on_the_plates(records):
     return sum(1 for record in records.values() for entries in (record.get('read') or {}).values() for entry in entries if 'on' in entry)
 
 
+# The fields of the record of a book at the Internet Archive that hold the account name of a person: a plate's record
+# names such a field alone, without its words (answered on 17 December 2026). The list is typed, because a value of
+# one word is no sign of an account: a status of the record is one word too ("IN_COPYRIGHT"), and is quoted.
+ACCOUNT_FIELDS = ('copyright-evidence-operator',)
+
+
 def about_rights(fields):
     """Every (field, value) of a book's record that speaks of rights, by the field's name or by the value's words."""
     return [(name, value) for name, values in fields.items() for value in values if ABOUT_RIGHTS.search(name) or ABOUT_RIGHTS.search(value)]
+
+
+def also_on_rights(record):
+    """The entries of "pageSays.alsoOnRights": what the plate's record quotes of the fields of the book's record that
+    speak of rights beside its statement (a remark of the scanning, what the statement rests on)."""
+    entries = (record.get('pageSays') or {}).get('alsoOnRights')
+    return [entry for entry in entries if isinstance(entry, dict)] if isinstance(entries, list) else []
+
+
+def accounts_for(entry, name, value):
+    """Whether an entry of "pageSays.alsoOnRights" accounts for one value of a field of the fetched record: the field
+    named alone, which is for a field that holds the account name of a person (ACCOUNT_FIELDS, by the field's name) or
+    for a value that is an address (it holds an at-sign); the value quoted whole; or, where the entry says that the
+    field's first words are left out, the words after them, from the beginning of a word on. A value of one word is
+    not taken for an account: every other field is quoted."""
+    if entry.get('field') != name:
+        return False
+    words = entry.get('words')
+    if words is None:
+        return name in ACCOUNT_FIELDS or chr(64) in value    # chr(64): the sign of an address
+    if not isinstance(words, str):
+        return False
+    if entry.get('firstWordsLeftOut') is True:
+        return value.endswith(' ' + words) and len(value) > len(words) + 1
+    return value == words
 
 
 def stated(record):
@@ -665,6 +714,12 @@ def main():
                 entered += 1
                 book = squash(page_words(by_address[address].read_bytes()))
                 heading, following = squash(str(note.get('heading', ''))), squash(str(note.get('next', '')))
+                said_next = note.get('next')
+                if isinstance(said_next, list):
+                    # the form for a second book and a printed catalogue (answered on 17 December 2026): each of the two
+                    # texts has a heading of its own after the heading of the one species
+                    said_next = next((str(entry.get('words', '')) for entry in said_next if isinstance(entry, dict) and entry.get('in') == address), '')
+                    following = squash(said_next)
                 wanted = [squash(str(entry.get('words', ''))) for entry in of_the_catalogue if entry['in'] == address]
                 starts = [at.start() for at in re.finditer(re.escape(heading), book)] if heading else []
                 between = [book[start:book.find(following, start + len(heading))] for start in starts
@@ -674,17 +729,28 @@ def main():
                                     f'{note.get("heading")!r} ({address})')
                 elif not between:
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the text of the catalogue\'s scan does not have the heading '
-                                    f'{note.get("next")!r} after the heading {note.get("heading")!r} ({address})')
+                                    f'{said_next!r} after the heading {note.get("heading")!r} ({address})')
                 elif not any(all(words in part for words in wanted) for part in between):
                     part = max(between, key=lambda part: sum(words in part for words in wanted))
                     stray = next(entry.get('words') for entry in of_the_catalogue if entry['in'] == address and squash(str(entry.get('words', ''))) not in part)
                     problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): {stray!r} does not stand between the heading {note.get("heading")!r} '
-                                    f'and the heading {note.get("next")!r} in the text of the catalogue\'s scan: the note says that the catalogue '
+                                    f'and the heading {said_next!r} in the text of the catalogue\'s scan: the note says that the catalogue '
                                     f'enters the plate under the heading of one species, and every quoted word of it stands under that heading ({address})')
             picture = note['list'].get('in') if isinstance(note.get('list'), dict) else None
             if picture and not any(row['address'] == picture for row in table):
                 problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the picture of the leaf on which the list of plates was read is '
                                 f'no row of fetched.tsv ({picture})')
+    # A note on a name that the index of the plate's own book ties where the machine's text has a slip ("name-tie-book"
+    # with "index", answered on 17 December 2026) reads the printed line once, on the picture of the index's leaf: that
+    # picture is a row of the table. No script reads a picture, and the one reading is the note's.
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-book' or not isinstance(note.get('index'), dict):
+                continue
+            picture = note['index'].get('in')
+            if picture and not any(row['address'] == picture for row in table):
+                problems.append(f'{key} notes (name-tie-book): the picture of the index\'s leaf, on which the printed line was read '
+                                f'once, is no row of fetched.tsv ({picture})')
     # A note on a maker whom the drawing's own signature names where the page names nobody ("maker-by-signature",
     # answered on 14 December 2026) quotes the page of one person at Wikimedia Commons as the page of the one the
     # credit names: the fetched page has that name.
@@ -885,6 +951,45 @@ def main():
                                     f'{heading.get("words")!r} opens, up to the next such heading: a list of names quoted from another '
                                     f'account than the lettered bird\'s ties nothing ({heading["in"]})')
 
+    # A note that says the sex of the bird by the entry of the book's own explanation of the plates ("sex-by-book-entry",
+    # answered on 17 December 2026) ties the entry to the plate by the lettered name, not by the plate's number. So the
+    # text it quotes holds that name once: where a second entry has the name, the name does not say which is the plate's.
+    one_entry = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'sex-by-book-entry':
+                continue
+            entry = next((quote for quote in note.get('quotes') or [] if isinstance(quote, dict) and quote.get('entry') is True), None)
+            if entry is None or by_address.get(entry.get('in')) is None:
+                continue    # the import names a note without its entry, and the missing file is named above
+            name = squash(str(note.get('name', ''))).lower()
+            times = squash(page_words(by_address[entry['in']].read_bytes())).lower().count(name) if name else 0
+            one_entry += 1
+            if times != 1:
+                problems.append(f'{key} notes (sex-by-book-entry): the text of the scan has {note.get("name")!r} {times} times, not once: '
+                                f'the entry is taken for this plate\'s by the lettered name, which ties it only where the text has '
+                                f'one entry with that name ({entry["in"]})')
+
+    # A note on a plate tied to its card by the card's English name, whose own volume gives the bird of that name
+    # another scientific name ("english-name-ties", answered on 17 December 2026), says that the card's scientific
+    # name stands nowhere in the volume. So the text of the scan that it quotes does not hold that name.
+    nowhere = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'english-name-ties':
+                continue
+            texts = sorted({quote.get('in') for quote in note.get('quotes') or [] if isinstance(quote, dict) and 'archive.org' in str(quote.get('in'))})
+            scientific = squash(str(record.get('scientific', ''))).lower()
+            for address in texts:
+                if by_address.get(address) is None or not scientific:
+                    continue    # the missing file is named above
+                times = squash(page_words(by_address[address].read_bytes())).lower().count(scientific)
+                nowhere += 1
+                if times:
+                    problems.append(f'{key} notes (english-name-ties): the text of the scan has {record.get("scientific")!r} {times} times: '
+                                    f'the note says that the card\'s scientific name stands nowhere in the volume, and a volume '
+                                    f'that has it ties the plate by its own words ({address})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -906,6 +1011,7 @@ def main():
     # What the record of a book says about rights, in the name of a field or in its words, is what the
     # plate's record quotes of it, all of it: nothing where the plate's record says the source states
     # no rights, the notice and nothing else where it quotes a notice, the statement where it quotes one.
+    beside = 0
     for key, record in records.items():
         address = record['fetched']['page']['address']
         rights = (record.get('pageSays') or {}).get('rights')
@@ -919,10 +1025,29 @@ def main():
             fields_of[address] = record_fields(by_address[address].read_bytes())
         checked += 1
         quoted = stated(record)
-        for name, value in about_rights(fields_of[address]):
-            if (name, value) not in quoted:
+        about, also = about_rights(fields_of[address]), also_on_rights(record)
+        for name, value in about:
+            if (name, value) not in quoted and not any(accounts_for(entry, name, value) for entry in also):
                 problems.append(f'{key} pageSays: the record of the book speaks of rights in words the plate\'s record does not quote, '
                                 f'under {name!r}: {value!r} ({address})')
+        # What the plate's record quotes of the record's fields on rights beside its statement ("pageSays.alsoOnRights"):
+        # each entry is held to the fetched record, as every quote is, and is of a field that speaks of rights.
+        for entry in also:
+            name, words = entry.get('field'), entry.get('words')
+            values = fields_of[address].get(name)
+            how = 'ends with' if entry.get('firstWordsLeftOut') is True else 'is'
+            if values is None:
+                problems.append(f'{key} pageSays.alsoOnRights: the record of the book has no field {name!r} ({address})')
+            elif not any(accounts_for(entry, name, value) for value in values):
+                problems.append(f'{key} pageSays.alsoOnRights: the record of the book has no {name!r} that {how} {words!r} ({address})' if words is not None else
+                                f'{key} pageSays.alsoOnRights: {name!r} is named without its words, which is for a field that holds the account '
+                                f'name of a person ({", ".join(map(repr, ACCOUNT_FIELDS))}) or whose value is an address; the record of the book has '
+                                f'other words there, and they are quoted ({address})')
+            elif not any(accounts_for(entry, about_name, value) for about_name, value in about):
+                problems.append(f'{key} pageSays.alsoOnRights: {name!r} does not speak of rights, by its name or by its words: the place is for '
+                                f'the fields of the record of the book that do ({address})')
+            else:
+                beside += 1
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
@@ -1098,6 +1223,7 @@ def main():
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
           + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
+          + (f' {beside} fields of the records of books that speak of rights beside their statement are quoted or named by the plates\' records.' if beside else '')
           + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
@@ -1109,7 +1235,9 @@ def main():
           + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else '')
           + (f' {of_passages} passages that notes quote from the page of another file for a name\'s tie stand among that page\'s own words.' if of_passages else '')
           + (f' {in_the_author_field} passages that notes quote from the author field of a file\'s page stand in that field.' if in_the_author_field else '')
-          + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else ''))
+          + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else '')
+          + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else '')
+          + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else ''))
 
 
 if __name__ == '__main__':
