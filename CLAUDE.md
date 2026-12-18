@@ -10537,7 +10537,7 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column, 707px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
+  The room of the plate's credit is held in that column, 799px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
   A page that goes on under its plate,
   with the part about the bird or with the bird's map alone,
   holds that room,
@@ -10933,29 +10933,49 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
     From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
     `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
-    The room is the height of the longest credit in any language, where a plate is narrowest: 707px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
+    The room is the height of the longest credit in any language, where a plate is narrowest: 799px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
     270px wide in a window of 1200 to 1423px and 320px in a wider one,
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
-    The longest of a bird's page is the credit of the Australasian Pipit's plate (card 264),
-    649.8px in the column,
+    The longest of a bird's page is the credit of the Eastern Meadowlark's plate (card 584),
+    742.1px in the column,
     in Bulgarian,
     German,
     Japanese,
     Lithuanian,
     Polish,
     Brazilian Portuguese and Ukrainian,
-    measured in a window 860px wide and in one 1424px wide (15 Dec 2026).
+    measured in a window 860px wide and in one 1424px wide (18 Dec 2026).
     Below 860px it is taller where the plate is narrowest:
-    706.4px on a phone 320px wide,
+    798.6px on a phone 320px wide,
     where the plate is 288px wide,
-    in Bulgarian,
-    Greek and Japanese,
-    593.3px on a phone 390px wide and 517.9px in a window 859px wide,
+    in sixteen languages,
+    German,
+    Japanese and Polish among them,
+    666.7px on a phone 390px wide and 572.5px in a window 859px wide,
     where the plate is 400px wide.
     A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 57px more than the longest credit takes there.
+    The Meadowlark's plate is a leaf of a book on the ground of the two years,
+    whose line says both years,
+    it was edited after the cut,
+    and after its ground the credit has four notes,
+    each of three sentences:
+    how the index of its book ties the name the plate letters,
+    that two readings give its signature only in pieces,
+    what the record of its book says its statement of rights rests on,
+    and that the record of the book names the book's author beside the painter.
+    The credit of the Rufescent Tiger-Heron's plate (card 669) was measured with it and is the second longest,
+    687.5px in the column,
+    in Japanese,
+    and 762.9px on a phone 320px wide,
+    in Polish and Ukrainian:
+    it says which name the plate prints and that the source states no rights,
+    and has three notes after them.
+    Until those two plates came the longest was the credit of the Australasian Pipit's plate (card 264),
+    649.8px in the column and 706.4px on a phone 320px wide (15 Dec 2026, and the same when it was measured again on 18 Dec 2026),
+    and the room was 707px.
     The Pipit's plate is a leaf of a book whose sheet shows two kinds of bird,
     so its credit names the other kind,
     and after its ground the credit has four notes,
@@ -10964,7 +10984,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     how the name the plate letters is tied,
     that its book says its stones were drawn by the lettered maker or under that maker's direction,
     and that the date is its volume's.
-    Until that plate came the longest was the credit of the Great Argus's plate (card 458), 591.3px in the column and 610.2px on a phone 320px wide (15 Dec 2026), and the room was 611px.
+    Until the Pipit's plate came the longest was the credit of the Great Argus's plate (card 458), 591.3px in the column and 610.2px on a phone 320px wide (15 Dec 2026), and the room was 611px.
     The Great Argus's scan is under a licence that asks for credit,
     whose line names the licence,
     whom it asks to be named and what this site changed,

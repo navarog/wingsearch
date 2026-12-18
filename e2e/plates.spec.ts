@@ -94,17 +94,26 @@ const BARBET = 376
 // The two after it say what is not known of their plates, a sentence a note: a hummingbird's with three notes,
 // the longest credit of a hummingbird's page, and a bird's whose scan is under a ShareAlike licence, whose
 // line also names the licence its picture is offered under, with four notes: it was the longest credit of a
-// bird's page until the last but one of this list came.
+// bird's page until a later one of this list came.
 // The next rests on its licence alone, so its credit has no line of a ground: its first line names three
 // people, its licence's line also says what was done after the cut, the sheet's other birds have a line of
-// their own, and it has four notes: the longest credit of a bird's page but for the last two of this list.
-// The last but one has notes of more than one sentence: a bird's whose scan is under a licence that asks for
+// their own, and it has four notes.
+// The one after it has notes of more than one sentence: a bird's whose scan is under a licence that asks for
 // credit, with four notes, one of them of three sentences: it was the longest credit of a bird's page until
-// the last of this list came.
-// The very last is a leaf of a book whose sheet shows two kinds of bird: its credit names the other kind
+// the one after it in this list came.
+// That one is a leaf of a book whose sheet shows two kinds of bird: its credit names the other kind
 // and has four notes after its ground, on which figure is taken for the card's bird, on how its name is
-// tied, on who drew its stone and on its year: the longest credit of a bird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640, 445, 458, 264]
+// tied, on who drew its stone and on its year: it was the longest credit of a bird's page until the last
+// two of this list came.
+// The last two are leaves of books whose notes are longer. The last but one letters no Latin name: its
+// credit says which name the plate prints and that the source states no rights, and has three notes, on
+// how two books tie the name, on the small word where such a print names its maker and on its year. The
+// very last stands on the ground of the two years and has four notes of three sentences each, on how the
+// index of its book ties the name, on its signature, on what the record of its book says its statement of
+// rights rests on and on the book's author: the longest credit of a bird's page.
+const LONGEST = [
+  497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640, 445, 458, 264, 669, 584,
+]
 // The languages that have words of their own for the credit: English, and every language of the
 // list whose file in the build under test has the pack's name. `m` on that row says that a machine
 // translated it.
