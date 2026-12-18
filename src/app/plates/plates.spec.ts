@@ -75,6 +75,7 @@ import {
   NOTE_NAME_TIE_BOOK_INDEX,
   NOTE_SIGNATURE_IN_DOUBT_PIECES,
   NOTE_RECORD_RIGHTS_FIELDS,
+  NOTE_AUTHOR_NO_MAKER,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2760,6 +2761,30 @@ describe('historical plates', () => {
           expect(groundFacts(noted(restsOn), words => words === NOTE_RECORD_RIGHTS_FIELDS ? lost : words)).toEqual([told])
         })
       })
+      // An author of the book who died later than the ground counts, and who is no maker of the plate (answered on 17
+      // December 2026).
+      describe('an author of the book who died later than the ground counts and is no maker of the plate', () => {
+        const noMaker: PlateNote = { kind: 'author-no-maker', years: '1874-1965', after: '1955' }
+        const told = 'The record of this plate\'s book names the book\'s author beside the painter, with the author\'s years, '
+          + '1874-1965: the author died later than 1955. By the book\'s title page, as a machine read it, the author wrote the '
+          + 'book and its illustrations in colour are the painter\'s. Nothing that was read says that the author drew or painted '
+          + 'for the book, and the plate\'s ground counts those who painted or drew the plate.'
+
+        it('says whom the record names beside the painter, what the title page says, and whom the ground counts', () => {
+          expect(groundFacts(noted(noMaker), english)).toEqual([told])
+          expect(NOTE_AUTHOR_NO_MAKER.match(/\{\w+\}/g)).toEqual(['{years}', '{after}'])
+          // It names nobody, and it does not say for certain that the author had no hand in the pictures.
+          expect(NOTE_AUTHOR_NO_MAKER).not.toMatch(/Burgess|had no hand|did not draw|never drew/)
+        })
+
+        it('puts the author\'s years and the ground\'s year where a language has their places, and is English where one is lost', () => {
+          const german = 'Der Datensatz des Buches nennt den Autor mit den Jahren {years}; er starb nach {after}.'
+          expect(groundFacts(noted(noMaker), words => words === NOTE_AUTHOR_NO_MAKER ? german : words))
+            .toEqual(['Der Datensatz des Buches nennt den Autor mit den Jahren 1874-1965; er starb nach 1955.'])
+          const lost = 'Der Datensatz des Buches nennt den Autor mit den Jahren {years}.'
+          expect(groundFacts(noted(noMaker), words => words === NOTE_AUTHOR_NO_MAKER ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -3026,7 +3051,7 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry', 'record-rights-fields']
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

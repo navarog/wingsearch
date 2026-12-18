@@ -2578,7 +2578,16 @@ SEX_BY_BOOK_ENTRY = 'sex-by-book-entry'
 # from there, each by its name. A field that holds an account or an address is named in that place and not quoted,
 # and a note quotes no such field: the credit does not say who entered the fields.
 RECORD_RIGHTS_FIELDS = 'record-rights-fields'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS)
+# An author of the book who died later than the ground counts, and who is no maker of the plate (answered on 17
+# December 2026). The plate stands on a ground that rests on those who painted or drew it, with the painter's year
+# of death as its record quotes it. The record of the book names, in its field for the creators, the book's author
+# beside the painter, with the author's years, and the author died later than the ground takes. By the title page,
+# as a machine read it, the author wrote the book and its illustrations in colour are the painter's; nothing that
+# was read says that the author drew or painted for it. The kind for an author whom the credit does not name
+# (AUTHOR_NOT_CREDITED) is for a credit that names nobody, on a ground that rests on no maker: it does not take
+# such a record. A note is no way round a ground: the record's ground is held by its own rules.
+AUTHOR_NO_MAKER = 'author-no-maker'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -9062,6 +9071,116 @@ def record_rights_fields_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no sentence on who entered the fields, or on '
                      f'whether the statement is right, is typed into a note')
     return found
+# The words by which a title page says whose a book's pictures are ("WITH ILLUSTRATIONS IN COLOR BY …").
+PICTURES_IN_COLOUR = re.compile(r'\billustrations\s+in\s+colou?r\b', re.I)
+# The years of a life in a field of a book's record ("1874-1965").
+YEARS_OF_A_LIFE = re.compile(r'\b(\d{4})-(\d{4})\b')
+
+
+def author_beside_the_painter(record, note):
+    """The author's value of the creators' field that a note on an author who is no maker quotes (AUTHOR_NO_MAKER),
+    with the author's years: (the value, its years as the field has them, the year of death), or None. The values of
+    the field stand side by side in the record's "pageSays.creator", with " | " between them. The note quotes one of
+    them, whole: the author's, which does not hold the credit's artist and whose years end later than the ground
+    takes."""
+    words_of = lambda words: re.findall(r'[^\W\d_]+', plain(words).lower())
+    value = next((text(quote.get('words')) for quote in note.get('quotes') or [] if isinstance(quote, dict) and quote.get('field') == 'creator'), '')
+    artist = words_of(text(record.get('artist')))
+    latest = DIED_BY.get(record.get('ground'))
+    years = YEARS_OF_A_LIFE.search(value)
+    if not years or latest is None or int(years.group(2)) <= latest or (artist and all(word in words_of(value) for word in artist)):
+        return None
+    return value, years.group(0), int(years.group(2))
+
+
+def author_no_maker_problems(record, note, kinds):
+    """A note on an author of the book who died later than the ground counts, and who is no maker of the plate
+    (AUTHOR_NO_MAKER, answered on 17 December 2026).
+
+    The note is for a leaf of a book at the Internet Archive on a ground that rests on those who painted or drew the
+    plate (GROUNDS_ON_THE_MAKERS). "quotes" are the author's value of the creators' field of the record of the book
+    ("field": "creator"), whole, which is one of the values of the record's "pageSays.creator", and one line of the
+    book's title page, from a text of the scan of the plate's own book ("in"). Another value of that field names the
+    credit's artist; the quoted value has years that end later than the ground takes: the author's. The title page's line names the author
+    for the book, before its words for the pictures ("illustrations in colour"), and the credit's artist for the
+    pictures, after them; a machine may have one letter of a word of the artist's name wrong. A line whose words
+    for the pictures are followed by the author's name says that the author had a hand in the pictures, and is
+    refused: a note is no way round a ground. The record gives no year of death for the author where a record keeps
+    one ("read.died", "pageSays.people", "evidence.last"): the ground counts the makers, and an author for whom the
+    record keeps a year would be counted.
+
+    The credit is given the author's years and the last year of death that the ground takes. Its sentence says that
+    the record of the book names its author beside the painter, with the author's years, that the author died later
+    than the ground takes, that by the title page the author wrote the book and its illustrations in colour are the
+    painter's, that nothing that was read says that the author drew or painted for the book, and that the ground
+    counts those who painted or drew the plate."""
+    kind, found = note['kind'], []
+    says, read, evidence = record.get('pageSays') or {}, record.get('read') or {}, record.get('evidence') or {}
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    artist = text(record.get('artist'))
+    words_of = lambda words: re.findall(r'[^\W\d_]+', plain(words).lower())
+    signs_of = lambda words: re.findall(r'[^\W_]+', plain(words).lower())
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose record names the book\'s author '
+                     f'beside the one who painted its pictures')
+    if record.get('ground') not in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the ground "{record.get("ground")}" rests on no maker: the note says that the ground counts '
+                     f'those who painted or drew the plate, and a ground that counts nobody has no such note')
+    if artist == ARTIST_NOT_NAMED or not artist:
+        found.append(f'"notes" ({kind}): the credit names nobody: the note is for a credit that names the one whose pictures the '
+                     f'title page says they are')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and artist and artist != ARTIST_NOT_NAMED and record.get('ground') in GROUNDS_ON_THE_MAKERS:
+        quotes = note_quotes(note)
+        fields = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote]
+        lines = [quote for quote in quotes if 'field' not in quote and bool(item)
+                 and (f'/items/{item.group(1)}/' in text(quote.get('in')) or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))]
+        author = author_beside_the_painter(record, note)
+        if len(fields) != 1 or len(lines) != 1 or len(quotes) != 2 or fields[0]['field'] != 'creator':
+            found.append(f'"notes" ({kind}): two quotes: the creators\' field of the record of the book ("field": "creator") and one '
+                         f'line of the title page, from a text of the scan of the plate\'s own book ("in": its address)')
+        elif text(fields[0]['words']) not in [value.strip() for value in text(says.get('creator')).split(' | ')]:
+            found.append(f'"notes" ({kind}): the author\'s value of the creators\' field is quoted whole, as one of the values of '
+                         f'the record\'s "pageSays.creator", which stand there with " | " between them')
+        elif not any(all(word in words_of(value) for word in words_of(artist)) for value in text(says.get('creator')).split(' | ')
+                     if value.strip() != text(fields[0]['words'])):
+            found.append(f'"notes" ({kind}): the creators\' field does not name the credit\'s artist, {artist}, in another of its '
+                         f'values: the note says that the record names the book\'s author beside the painter')
+        elif author is None:
+            found.append(f'"notes" ({kind}): the quoted value of the creators\' field has no years that end later than '
+                         f'{DIED_BY[record["ground"]]}: the note is for an author who died later than the ground takes; without one '
+                         f'there is nothing to say')
+        else:
+            last_name = (words_of(author[0]) or [''])[0]
+            title = lines[0]['words']
+            pictures = PICTURES_IN_COLOUR.search(title)
+            before, after = (title[:pictures.start()], title[pictures.end():]) if pictures else (title, '')
+            names = lambda word, signs: any(sign == word or letters_apart(sign, word) == 1 for sign in signs)
+            if not pictures:
+                found.append(f'"notes" ({kind}): the title page\'s line has no word for whose the pictures are ("illustrations in '
+                             f'colour"): the sentence says that by the title page the illustrations in colour are the painter\'s')
+            elif last_name in words_of(after):
+                found.append(f'"notes" ({kind}): the title page\'s line names {last_name.capitalize()} after its words for the pictures: a '
+                             f'quoted word says that the author drew, painted or illustrated, and a note is no way round a ground')
+            elif not re.search(rf'\bby\b.*\b{re.escape(last_name)}\b', plain(before).lower()):
+                found.append(f'"notes" ({kind}): the title page\'s line does not name the author for the book (a "by" with '
+                             f'{last_name.capitalize()} before its words for the pictures)')
+            elif not all(names(word, signs_of(after)) for word in words_of(artist)):
+                found.append(f'"notes" ({kind}): the title page\'s line does not name the credit\'s artist, {artist}, for the pictures: '
+                             f'each word of the name stands after the words for the pictures, with one letter of it wrong at the most')
+            else:
+                kept = [text(entry.get('who')) for entry in read.get('died') or [] if isinstance(entry, dict)] \
+                    + [text(person[0]) for person in says.get('people') or [] if isinstance(person, (list, tuple)) and person] \
+                    + [text(evidence.get('last')), text(evidence.get('painter'))]
+                if any(last_name in words_of(who) for who in kept if who):
+                    found.append(f'"notes" ({kind}): the record gives a year of death for the author ("read.died", "pageSays.people" '
+                                 f'or "evidence"): the ground counts those for whom the record keeps one, and the note is for an '
+                                 f'author who is no maker of the plate')
+    if set(note) - {'kind', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else: no sentence on what the author did or did not do '
+                     f'for the pictures is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -9458,6 +9577,9 @@ def notes_problems(record):
         elif kind == RECORD_RIGHTS_FIELDS:
             # The field that says that a notice of copyright was seen, with its stated date, and the field that gives the region, each as the record quotes it beside its statement of rights.
             found += record_rights_fields_problems(record, note, kinds)
+        elif kind == AUTHOR_NO_MAKER:
+            # The creators' field of the book's record, whole, and the title page's line from the text of the scan, which names the author for the book and the credit's artist for its pictures.
+            found += author_no_maker_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -9668,6 +9790,8 @@ def notes_credit(record):
               **({'listed': note['listed'].strip()} if note['kind'] == NAME_TIE_LIST and text(note.get('listed')) else {}),
               # the stated date of the notice of copyright that was seen and the region, as the fields of the record of the book give them
               **({'date': rights_fields_given(note)[0], 'region': rights_fields_given(note)[1]} if note['kind'] == RECORD_RIGHTS_FIELDS else {}),
+              # the years of the book's author, as the creators' field of the book's record has them, and the last year of death the ground takes
+              **({'years': author_beside_the_painter(record, note)[1], 'after': str(DIED_BY[record['ground']])} if note['kind'] == AUTHOR_NO_MAKER else {}),
               # the rows of the file's embedded data that the note quotes, each by its name and its value as the page shows them
               **({'rows': rows_given(note)} if note['kind'] == FILE_DATA_SOFTWARE else {}),
               # the words by which the file's own data name the program, where the note quotes the file itself (its page shows no table of them)

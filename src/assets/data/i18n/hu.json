@@ -17190,6 +17190,9 @@
     },
     "The record of this plate's book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.": {
       "Translated": null
+    },
+    "The record of this plate's book names the book's author beside the painter, with the author's years, {years}: the author died later than {after}. By the book's title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter's. Nothing that was read says that the author drew or painted for the book, and the plate's ground counts those who painted or drew the plate.": {
+      "Translated": null
     }
   },
   "parameters": {

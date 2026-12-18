@@ -246,6 +246,7 @@ export type PlateNote =
   | { kind: 'firm-lettered-alone', firm: string }
   | { kind: 'sex-by-book-entry', name: string }
   | { kind: 'record-rights-fields', date: string, region: string }
+  | { kind: 'author-no-maker', years: string, after: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1228,6 +1229,19 @@ export const NOTE_SIGNATURE_IN_DOUBT_PIECES = phrase('The picture bears a signat
 export const NOTE_RECORD_RIGHTS_FIELDS = phrase('The record of this plate\'s book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.')
 
 /**
+ * An author of the book who died later than the ground counts, and who is no maker of the plate
+ * (answered on 17 December 2026): the record of the plate's book names the book's author beside the
+ * painter, with the author's years. `{years}` is those years, as the record's field has them, and
+ * `{after}` the last year of death that the plate's ground takes for those who made it. The
+ * sentence says that by the book's title page the author wrote the book and its illustrations in
+ * colour are the painter's, that nothing that was read says that the author drew or painted for the
+ * book, and that the ground counts those who painted or drew the plate. It does not say that the
+ * author had no hand in the pictures for certain.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AUTHOR_NO_MAKER = phrase('The record of this plate\'s book names the book\'s author beside the painter, with the author\'s years, {years}: the author died later than {after}. By the book\'s title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter\'s. Nothing that was read says that the author drew or painted for the book, and the plate\'s ground counts those who painted or drew the plate.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1422,6 +1436,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'sex-by-book-entry': return { text: NOTE_SEX_BY_BOOK_ENTRY, place: '{name}', fill: note.name }
     // eslint-disable-next-line max-len
     case 'record-rights-fields': return { text: NOTE_RECORD_RIGHTS_FIELDS, place: '{date}', fill: note.date, second: { place: '{region}', fill: note.region } }
+    // eslint-disable-next-line max-len
+    case 'author-no-maker': return { text: NOTE_AUTHOR_NO_MAKER, place: '{years}', fill: note.years, second: { place: '{after}', fill: note.after } }
     default: return null
   }
 }

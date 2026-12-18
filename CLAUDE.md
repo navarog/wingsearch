@@ -4036,6 +4036,29 @@ which passes where the note's fields are entries of the place,
 one of them less its first words,
 and is refused with a field of the note that is no entry of the place and no whole value of the fetched record's field,
 and with a place whose entry is not the fetched record's.
+It runs the import on the kind for an author of the book who died later than the ground counts and who is no maker of the plate,
+on the made-up leaf of a book,
+whose book record is made to name an author beside the painter:
+which passes with the author's years and the last year the ground takes in its credit,
+with the credit it has without the note otherwise,
+also where the title page's line has one letter of the painter's name wrong,
+and is refused with a title page's line that does not name the credit's artist for the pictures,
+with two letters of a word of the name wrong,
+with a line that names the author after its words for the pictures,
+with a line without words for the pictures or without the author for the book,
+with both values of the creators' field in one quote or a part of the author's value,
+with an author who did not die later than the ground takes,
+with the painter's value in the author's place,
+with a creators' field that does not name the credit's artist,
+on a record that gives a year of death for the author,
+on a ground that rests on no maker,
+with a second line of the book,
+with a title page of another book,
+with another field than the creators',
+with nothing quoted,
+with a sentence that says that the author had no hand in the pictures or the author's name typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22460,6 +22483,53 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   whole.
   The note gives the plate no ground: the record's ground is held by its own rules, as without the note.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RECORD_RIGHTS_FIELDS` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 17 December 2026 is for an author of the book who died later than the ground counts and who is no maker of the plate.**
+  `author-no-maker`:
+  a leaf of a book stands on a ground that rests on those who painted or drew the plate,
+  and the record of the book names,
+  in its field for the creators,
+  the book's author beside the painter,
+  with years of the author that end later than the ground takes;
+  the record keeps a year of death for the painter alone,
+  so the import has nothing to refuse,
+  and the credit says what was read;
+  the note quotes the author's value of the creators' field of the record of the book,
+  whole,
+  which is one of the values of the record's `pageSays.creator`,
+  and one line of the title page,
+  from a text of the scan of the plate's own book,
+  which names the author for the book,
+  before its words for the pictures,
+  and the credit's artist for the pictures,
+  after them;
+  the credit is given the author's years and the last year of death that the ground takes,
+  and its sentence says that the record of the book names the book's author beside the painter,
+  with the author's years,
+  that the author died later than the ground takes,
+  that by the title page,
+  as a machine read it,
+  the author wrote the book and its illustrations in colour are the painter's,
+  that nothing that was read says that the author drew or painted for the book,
+  and that the plate's ground counts those who painted or drew the plate.
+  It names nobody, and it does not say for certain that the author had no hand in the pictures.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a ground that rests on no maker,
+  on a credit that names nobody,
+  with a quoted value that is not one value of the creators' field,
+  whole,
+  with a quoted value whose years do not end later than the ground takes,
+  where no other value of that field names the credit's artist,
+  with a title page's line that has no words for the pictures,
+  that does not name the author for the book,
+  that does not name the credit's artist for the pictures,
+  with more than one letter of a word of the name wrong,
+  or that names the author after its words for the pictures,
+  on a record that keeps a year of death for the author,
+  with a third quote or a line of another book,
+  and with a sentence typed into it.
+  **The note is no way round a ground**: the record's ground is held by its own rules, as without the note.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_AUTHOR_NO_MAKER` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

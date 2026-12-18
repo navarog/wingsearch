@@ -3351,6 +3351,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `firm-lettered-alone` | a leaf of a book whose print letters one line of a maker, a firm, with what the firm did, and nobody who drew the bird; the credit says "artist not named" and the ground rests on no maker | the firm's name as the record of the book gives it (`firm`); the firm's line as each of two readers read it, each doubted letter in square brackets (alike beyond those, with the firm's name, a word for putting on stone and a word for colouring, and no word for drawing); words of the record of the book, each with its field, one of which names the firm with what it did, and beside them words of a text of the plate's own book where the note has them | "The print letters one line of a maker: a firm, …, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known." |
 | `sex-by-book-entry` | a leaf of a book whose print letters no word of a sex, where the record says which sex the plate shows because the explanation of the plates in the plate's own volume gives the specimen figured under the lettered name with its sex | the name the plate letters (`name`); the plate's lettering of it as each of two readers read it, with no word for a sex; two quotes of ONE text of the scan of the plate's own book: the one entry of the explanation of the plates that begins with the lettered name (`"entry": true`), which gives the sex the record says and no other and which the record quotes for what its plate shows, and the footnote that says that the entries are of the specimens figured (`"footnote": true`); the check of the fetched files holds the text to one entry with that name | "The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, …, as a female. The entry is taken for this plate's by the lettered name and not by the plate's number, and the book is quoted as a machine read its scan." |
 | `record-rights-fields` | a leaf of a book whose book record states that the book is not in copyright and says in further fields what that rests on, which the plate's record quotes beside the statement (`pageSays.alsoOnRights`) | two quotes, each a field of that place by its name and in the words the record quotes there: the field that says that a notice of copyright was seen, with its stated date, and the field that gives the region; no field that the place names without words (one that holds an account or an address), and nothing else | "The record of this plate's book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date …, and that it is said for the region …. The plate itself is shown on the ground its credit names." |
+| `author-no-maker` | a leaf of a book on a ground that rests on those who painted or drew the plate, whose book record names the book's author beside the painter, with years of the author that end later than the ground takes | two quotes: the author's value of the creators' field of the record of the book, whole, and one line of the title page, from a text of the scan of the plate's own book, which names the author for the book and the credit's artist for its pictures; nothing else | "The record of this plate's book names the book's author beside the painter, with the author's years, …: the author died later than …. By the book's title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter's. Nothing that was read says that the author drew or painted for the book, and the plate's ground counts those who painted or drew the plate." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5339,6 +5340,45 @@ copyright that was seen, with the stated date …, and that it is said for the r
 plate itself is shown on the ground its credit names." It says no more: not who entered the
 fields, not that the statement is right, and not that it is not. The note gives the plate no
 ground: the record's ground is held by its own rules, as without the note.
+### An author of the book who died later than the ground counts
+
+**`author-no-maker`** (answered on 17 December 2026) is for a leaf of a book that stands on a
+ground which rests on those who painted or drew the plate (`artist`, `died-by-1955`), where the
+record of the book names, in its field for the creators, the book's author beside the painter,
+and the author's years end later than the ground takes. The ground counts the makers of the
+plate. The record keeps a year of death for the painter and none for the author, so the import
+has nothing to refuse, and a visitor who reads the record of the book finds a year that is too
+late for the ground. The note says what was read:
+
+```json
+"pageSays": { "creator": "Sample, Ben (Benjamin), 1830-1931 | Example, Ann, 1815-1890" },
+"notes": [{ "kind": "author-no-maker",
+            "quotes": [{ "field": "creator", "words": "Sample, Ben (Benjamin), 1830-1931" },
+                       { "in": "https://archive.org/stream/amadeupbook/amadeupbook_djvu.txt",
+                         "words": "A MADE-UP BOOK BY BEN SAMPLE WITH ILLUSTRATIONS IN COLOUR BY ANN EXAMPLE" }] }]
+```
+
+The first quote is the author's value of the creators' field, whole: one of the values that
+stand in the record's `pageSays.creator` with " | " between them. Another value of that field
+names the credit's artist. The second quote is one line of the title page, from a text of the
+scan of the plate's own book: it names the author for the book, before its words for the
+pictures ("illustrations in colour"), and the credit's artist for the pictures, after them,
+where a machine may have one letter of a word of the name wrong. The import refuses a line
+that names the author after its words for the pictures, because such a line says that the
+author had a hand in them; a line that does not name the credit's artist for the pictures; a
+quoted value whose years do not end later than the ground takes; a record that keeps a year
+of death for the author where a record keeps one (`read.died`, `pageSays.people`,
+`evidence`); the note on a ground that rests on no maker, on a credit that names nobody and
+on a file of Wikimedia Commons; and anything typed into it. The credit is given the author's
+years and the last year of death that the ground takes, and its sentence says: "The record of
+this plate's book names the book's author beside the painter, with the author's years, …: the
+author died later than …. By the book's title page, as a machine read it, the author wrote
+the book and its illustrations in colour are the painter's. Nothing that was read says that
+the author drew or painted for the book, and the plate's ground counts those who painted or
+drew the plate." It names nobody, and it does not say that the author had no hand in the
+pictures for certain. **The note is no way round a ground**: the record's ground is held by
+its own rules, as without the note, and where a reading of the fetched pages finds a word
+that the author had a hand in the pictures, the plate does not come in by this note.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name
