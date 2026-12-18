@@ -1,7 +1,6 @@
 {
   "about": "The cards for which no free painted plate was found: their ids, and each card's English name by its id. A card of this list that has no historical plate carries the sign that asks for hand-made art. Written by scripts/art-wanted/art-wanted.mjs: do not edit it by hand.",
   "ids": [
-    74,
     156,
     263,
     278,
@@ -34,7 +33,6 @@
     704
   ],
   "birds": {
-    "74": "Clark's Grebe",
     "156": "Juniper Titmouse",
     "263": "Abbott's Booby",
     "278": "Brown Falcon",

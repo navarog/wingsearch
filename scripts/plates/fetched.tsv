@@ -1450,3 +1450,8 @@ card_id	what	address	log_time_utc	bytes	sha256
 52	rendition	https://ia600508.us.archive.org/BookReader/BookReaderImages.php?id=birdlore221920nati&itemPath=%2F32%2Fitems%2Fbirdlore221920nati&server=ia600508.us.archive.org&page=n383_w960.jpg	2026-12-17T04:54:41Z	253553	c14525af48d29cf7c21232227bbaaf377a71116e507c1017bace3a5891a1e41f
 -	book	https://archive.org/metadata/birdlore221920nati	2026-12-17T04:54:26Z	93832	97f7c3026c4163c22c9dd5ffb0ef1cbca2e4c138e7729b840c72ee6449a9e023
 -	book	https://ia600508.us.archive.org/32/items/birdlore221920nati/birdlore221920nati_hocr_searchtext.txt.gz	2026-12-17T04:54:45Z	521799	31304a25935b43aac13d802d4fc814567641d6a80ebdf89acfff526912162509
+74	rendition	https://ia601909.us.archive.org/BookReader/BookReaderImages.php?id=birdsofnorthamer1860bair&itemPath=%2F21%2Fitems%2Fbirdsofnorthamer1860bair&server=ia601909.us.archive.org&page=n422_w960.jpg	2026-12-17T05:20:37Z	271760	6f2ed76e4629bf10c8be4021b2ac9f8e819fe2b012686eda7da56d62f360cd3d
+-	book	https://archive.org/metadata/birdsofnorthamer1860bair	2026-12-16T22:00:52Z	86819	8d367fb4c9df63e4fb80d7ba19996900cfd6a2d5cf0f3e1cbd57a869f84ba716
+-	book	https://ia601909.us.archive.org/21/items/birdsofnorthamer1860bair/birdsofnorthamer1860bair_hocr_searchtext.txt.gz	2026-12-16T22:01:25Z	24339	179b4a2879b3ee27e41fa2eea42bc7d890438b9f2ba4e9317023868327d83d0d
+-	species	https://species.wikimedia.org/wiki/Aechmophorus_clarkii	2026-12-11T23:22:58Z	88531	23822b2e3b26e871f733f5ce18f46b69ceac5e29898e965efa1687764fb54770
+-	book	https://ia601909.us.archive.org/21/items/birdsofnorthamer1860bair/birdsofnorthamer1860bair_djvu.txt	2026-12-16T22:10:39Z	57845	63bdedfd7c49fcd666a3bcd13f731b78b57f509b7312baf438aa31e532794e4f
