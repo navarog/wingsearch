@@ -354,7 +354,8 @@ describe('the text search in every script', () => {
         ['ko', /\p{scx=Hangul}/u],
         ['zh-Hans', /\p{scx=Han}/u],
     ]
-    OWN_SCRIPT.forEach(([language, script]) => describe(`in a language whose script has a font of its own (${language}), with the site's own file`, () => {
+    OWN_SCRIPT.forEach(([language, script]) => describe(
+        `in a language whose script has a font of its own (${language}), with the site's own file`, () => {
         const ofScript = (text: unknown) => Array.from(String(text || '')).filter(letter => script.test(letter))
         const birds = () => (stateIn(language).birdCards as unknown as Card[])
         const bird = () => birds().find(card => {
@@ -376,7 +377,8 @@ describe('the text search in every script', () => {
                 expect(found.suggestionsFor).withContext(query).toBeNull()
                 // Every card that is found has the letters in a name or in a text.
                 shown(found).filter(card => !isRuling(card)).forEach(card =>
-                    expect([...NAMES, ...TEXTS].some(field => read(card[field]).includes(read(query)))).withContext(`${query}: ${nameOf(card)}`).toBe(true))
+                    expect([...NAMES, ...TEXTS].some(field => read(card[field]).includes(read(query))))
+                        .withContext(`${query}: ${nameOf(card)}`).toBe(true))
             })
         })
 
