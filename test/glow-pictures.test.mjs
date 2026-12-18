@@ -68,7 +68,7 @@ test('the pipe has its tables, and a symbol is in one of the two for a glow at t
   assert.equal(new Set(ON_A_LAYER).size, ON_A_LAYER.length, 'a name stands twice in GLOW_LAYERS');
 });
 
-test('every picture the pipe can write for a power\'s text is a file, with the file it was made from', () => {
+test('every picture the pipe can write for a power\'s text is a file, with its .png beside it', () => {
   // The folder keeps a .png beside every .webp: the build ships the .webp alone.
   const wanted = [
     ...DARK.flatMap(([name, dark]) => [[`${FOLDER}/${name}`, `the symbol [${name}]`], [`${FOLDER}/${dark}`, `the darker picture of [${name}]`]]),
