@@ -2243,6 +2243,8 @@ this file names each plate of the pack whose file a bot turned,
 and no other,
 the folder's README names every such file that came into the pack later with an edit,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
+a plate of a book whose record states no rights stands on the ground of a painter who died by 1955 only where its record quotes both years of that ground from fetched pages,
+which it tries on a planted leaf,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
 a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
 a plate that is held back has a reason and no picture,
@@ -19205,6 +19207,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The import reads one record and cannot tell which ground would also carry it: that is for whoever writes the record.
   The credit says both years, under the plate and in the list.
   The import takes it only with the two years quoted, and `test/plates.test.mjs` runs it on a made-up plate with each fault.
+  **Beside a book whose record states no rights, both years of the ground are quoted from fetched pages** (answered on 17 December 2026).
+  A plate of a book whose record gives no statement of rights may stand on this ground where its record quotes the year of death of the one the credit names from a fetched page that is a row of the fetch table,
+  and the year of the book from a field of the record of the book,
+  and in no other case.
+  A copyright notice in the record of the book keeps such a plate off this ground, and so do words on rights that forbid the use.
+  Both bounds are the ground's own, which the import holds as before: the case asks that the two years are quoted, adds no bound and takes none away, and no word of the import changed.
+  The test of what a credit says of rights holds the case, and the test of the pack's numbers takes such a plate among those whose source states no rights.
+  No plate of the pack stood so when the case came.
   **The ground of a drawing or a painting.**
   The eighth ground,
   `made-by-1849`,

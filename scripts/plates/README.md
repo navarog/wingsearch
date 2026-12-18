@@ -451,6 +451,19 @@ page (`in`, its address: the painter's page or category at Wikimedia Commons, th
 book at the Internet Archive), or the plate itself (`"on": "plate"`). The source's own word is
 asked for as on the other grounds that rest on years.
 
+**Beside a book whose record states no rights, both years of the ground are quoted from fetched
+pages** (answered on 17 December 2026). A plate of a book whose record gives no statement of
+rights (`pageSays.rights`: "none") may stand on this ground where its record quotes (1) the year
+of death of the one the credit names, from a fetched page that is a row of the fetch table (a
+field of the record of the book, or another page, by its address), and (2) the year of the book,
+from a field of the record of the book; and in no other case. A copyright notice in the record
+of the book keeps such a plate off this ground, and so do words on rights that forbid the use.
+Both bounds are the ground's own, which the import holds as before: the case asks that the two
+years are quoted, adds no bound and takes none away, and no word of the import changed. The test
+of what a credit says of rights (`test/plates.test.mjs`) holds the case, the test of the pack's
+numbers takes such a plate among those whose source states no rights, and both try it on a
+planted leaf. No plate of the pack stood so when the case came.
+
 **The ground is for plates that none of the older grounds carries.** A plate of the pack keeps
 the ground it has, and a new plate that an older ground carries is written on that one: a painter
 who died in 1925 or earlier is the `artist` ground's. One kind of plate is the new ground's all
