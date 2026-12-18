@@ -1,8 +1,9 @@
 // In the text of a power a card prints some symbols another way than anywhere else: the seed and
 // the rodent darker, and on a coloured band every symbol that has one on a soft glow. The pipe that
-// writes a symbol (src/app/iconize.pipe.ts) names the pictures for both in three tables: the darker
+// writes a symbol (src/app/iconize.pipe.ts) names the pictures for both in its tables: the darker
 // pictures, the symbols whose glow is a picture of its own under the symbol (in the folder
-// glow-layer/), and the two symbols whose glow and sign are one picture.
+// glow-layer/), with the two of them that stand in a square box, and the two symbols whose glow
+// and sign are one picture.
 //
 // A name in a table that has no file is a broken picture on every card that has the symbol, and
 // only there, so nothing else would notice it. A glow picture in the folder that no table names is
@@ -21,7 +22,7 @@ const FOLDER = 'src/assets/icons/png';
 const LAYERS = `${FOLDER}/glow-layer`;
 const has = file => fs.existsSync(path.join(root, file));
 
-// ---- The pipe's three tables, as they are written ----
+// ---- The pipe's tables, as they are written ----
 
 const pipe = read('src/app/iconize.pipe.ts');
 /** The entries of a table of the pipe that is written as `NAME = { key: 'value', ... }`. */
@@ -39,6 +40,7 @@ function list(name) {
 const DARK = table('DARK_MAP');
 const ONE_PICTURE = table('GLOW_MAP');
 const ON_A_LAYER = list('GLOW_LAYERS');
+const IN_A_SQUARE = list('GLOW_IN_A_SQUARE');
 
 // ---- The size of a picture, from its own first bytes ----
 
@@ -57,7 +59,7 @@ function webpSize(file) {
   return [bytes.readUInt16LE(26) & 0x3fff, bytes.readUInt16LE(28) & 0x3fff];
 }
 
-test('the pipe has its three tables, and a symbol is in one of the two for a glow at the most', () => {
+test('the pipe has its tables, and a symbol is in one of the two for a glow at the most', () => {
   assert.ok(DARK.length > 0 && ONE_PICTURE.length > 0 && ON_A_LAYER.length > 0, 'a table of the pipe was read as empty');
   // A darker picture is what stands on the glow, so a symbol with a darker picture is on a layer by that picture's name.
   const drawn = name => Object.fromEntries(DARK)[name] ?? name;
@@ -95,6 +97,18 @@ test('a glow picture is a square, as the stylesheet lays it', () => {
     const [width, height] = webpSize(file);
     assert.ok(width > 0 && width === height, `${file} is ${width} by ${height}`);
   }
+});
+
+test('a symbol that stands on its glow in a square box is on a glow, and its picture is no square', () => {
+  // The square box is for a picture of another shape: a square picture has it anyway, and an
+  // entry for one would say nothing. The stylesheet lays the picture into the middle of the box
+  // (`.icon-slot-square` in src/styles.scss).
+  assert.deepEqual(IN_A_SQUARE.filter(name => !ON_A_LAYER.includes(name)), [], 'in GLOW_IN_A_SQUARE and not in GLOW_LAYERS');
+  for (const name of IN_A_SQUARE) {
+    const [width, height] = webpSize(`${FOLDER}/${name}.webp`);
+    assert.notEqual(width, height, `${FOLDER}/${name}.webp is a square: take ${name} out of GLOW_IN_A_SQUARE`);
+  }
+  assert.match(read('src/styles.scss'), /\.icon-slot-square\s*\{\s*width: 1em;\s*height: 1em;/, 'src/styles.scss has no square box .icon-slot-square');
 });
 
 test('the stylesheet takes the card sign on its glow for as wide as the plain card sign is', () => {

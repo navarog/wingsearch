@@ -214,6 +214,29 @@ body {
     line-height: 0;
 }
 
+// Two symbols stand on their glow in a square box, one em each way, with the picture in the
+// middle of it: the invertebrate and the fruit, whose pictures are no squares (IconizePipe says
+// why). The box holds nothing that is in the flow, so it stands on the text's line with its
+// lower edge, as a square picture does; the picture is laid into its middle, 0.1em lower like
+// every symbol.
+.icon-slot-square {
+    width: 1em;
+    height: 1em;
+
+    .icon-picture {
+        display: contents;
+    }
+
+    .icon-image {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0.1em;
+        bottom: -0.1em;
+        margin: auto;
+    }
+}
+
 // The glow itself. A symbol's longer side is 1em (`.icon-image`), so the glow is 2.5em square, and
 // it is taken out of the flow: it takes no room in the line. Its middle is on the symbol's middle:
 // the middle of the slot, and 0.1em lower, which is how far `.icon-image` is moved down.

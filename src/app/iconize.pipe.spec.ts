@@ -81,6 +81,7 @@ describe('IconizePipe, the symbols of a power\'s text as a card prints them', ()
   const PAIRS = [['forest', 'forest'], ['grassland', 'grassland'], ['wetland', 'wetland'], ['invertebrate', 'invertebrate'],
     ['seed', 'seed-dark'], ['fruit', 'fruit'], ['fish', 'fish'], ['rodent', 'rodent-dark'], ['nectar', 'nectar'], ['wild', 'wild'],
     ['egg', 'egg'], ['flocking', 'flocking'], ['bonus_cards', 'bonus_cards']]
+  const IN_A_SQUARE = ['invertebrate', 'fruit']
   // The two whose glow and sign are one picture.
   const ONE_PICTURE = [['card', 'card-glow@2x'], ['predator', 'predator-glow@2x']]
   // Symbols that have no glow: the die, the five nests, a hummingbird's sign and a card sign of another kind.
@@ -91,6 +92,8 @@ describe('IconizePipe, the symbols of a power\'s text as a card prints them', ()
       const host = drawn(`Gain 1 [${name}] from the supply.`, true, true)
       const slot = host.querySelector('span.icon-slot')
       expect(slot).not.toBeNull()
+      // The invertebrate and the fruit stand in a square box: their pictures are no squares.
+      expect(slot.className).toBe(IN_A_SQUARE.includes(name) ? 'icon-slot icon-slot-square' : 'icon-slot')
       // The glow first, so that the symbol is drawn after it, and both inside the slot.
       expect(Array.from(slot.children).map(el => `${el.tagName.toLowerCase()}.${el.className}`))
         .toEqual(['img.icon-glow', 'picture.icon-picture'])

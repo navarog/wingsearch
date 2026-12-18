@@ -62,6 +62,15 @@ export class IconizePipe implements PipeTransform {
     'nectar', 'wild', 'egg', 'flocking', 'bonus_cards'
   ]
 
+  /**
+   * Two of them stand on their glow in a square box, the picture in its middle, though the picture
+   * is no square: the invertebrate's is lower than it is wide and the fruit's narrower than it is
+   * high. On a glow these two always were a square picture, and the lines of a text are laid out
+   * with the box of each symbol: in a box of the picture's own shape the words of every coloured
+   * power that has one of the two would stand at another place than they did.
+   */
+  private readonly GLOW_IN_A_SQUARE = ['invertebrate', 'fruit']
+
   /** The two symbols whose glow and sign are one picture, which is drawn in the symbol's place. */
   private readonly GLOW_MAP: Record<string, string> = {
     card: 'card-glow@2x',
@@ -95,8 +104,9 @@ export class IconizePipe implements PipeTransform {
   /**
    * The symbols of a power's text as a card prints them. With `dark` the seed and the rodent are
    * their darker pictures. With `glow` a symbol that a card prints on a glow is drawn on one: as
-   * its picture over the glow's own picture, in a box that is the symbol's (`.icon-slot`), or, for
-   * the two that have glow and sign in one picture, as that picture. On a glow the seed and the
+   * its picture over the glow's own picture, in a box that is the symbol's (`.icon-slot`; a square
+   * one for the two of `GLOW_IN_A_SQUARE`), or, for the two that have glow and sign in one picture,
+   * as that picture. On a glow the seed and the
    * rodent are the darker ones, asked or not: a card has no light one there. Every other symbol
    * is left as it was written, and so is what a screen reader is told: the name and the label are
    * the marker's.
@@ -109,7 +119,8 @@ export class IconizePipe implements PipeTransform {
       if (glow && one)
         return open + ['', 'icon-on-glow', `icon-on-glow-${name}`].join(' ') + source + one + rest + close
       if (glow && this.GLOW_LAYERS.includes(file))
-        return `<span class="icon-slot">${this.GLOW_HTML_STRING.replace('$1', file)}`
+        return (this.GLOW_IN_A_SQUARE.includes(file) ? '<span class="icon-slot icon-slot-square">' : '<span class="icon-slot">')
+          + this.GLOW_HTML_STRING.replace('$1', file)
           + `<picture class="icon-picture"><img class="icon-image${source}${file}${rest}</picture></span>`
       return dark ? `${open}${source}${file}${rest}${close}` : picture
     })
