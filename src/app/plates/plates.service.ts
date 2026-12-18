@@ -241,6 +241,7 @@ export type PlateNote =
   | { kind: 'file-data-terms-of-use', library: string, under: string }
   | { kind: 'maker-initial-unsure' }
   | { kind: 'no-known-restrictions' }
+  | { kind: 'signature-in-doubt', where: string, as: string, pieces?: string, by?: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1132,6 +1133,17 @@ export const NOTE_NO_KNOWN_RESTRICTIONS = phrase('The page of this scan says of 
 export const NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND = phrase('The plate shows {figures} numbered figures of birds. This card\'s bird is the one the print numbers {figure}, the figure that was cut out for this picture; the plate\'s legend calls it “{legend}”.')
 
 /**
+ * A signature, or a maker's word, on the picture that two readings do not give whole or alike
+ * (answered on 17 December 2026), in its first form, for a signature that was not read (`as`:
+ * `not-read`). `{where}` is where on the picture the signature stands, in the note's plain words.
+ * The sentence says where the signature stands, that two readings of the scan did not read it for
+ * certain, that it is not quoted, and that the credit names nobody. It gives no letter of the
+ * signature and never says whose it is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SIGNATURE_IN_DOUBT = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1314,6 +1326,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'file-data-terms-of-use': return { text: NOTE_FILE_DATA_TERMS_OF_USE, place: '{library}', fill: note.library, second: { place: '{under}', fill: note.under } }
     case 'maker-initial-unsure': return { text: NOTE_MAKER_INITIAL_UNSURE }
     case 'no-known-restrictions': return { text: NOTE_NO_KNOWN_RESTRICTIONS }
+    case 'signature-in-doubt': return { text: NOTE_SIGNATURE_IN_DOUBT, place: '{where}', fill: note.where }
     default: return null
   }
 }

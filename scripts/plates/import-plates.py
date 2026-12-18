@@ -2491,7 +2491,16 @@ MAKER_INITIAL_UNSURE = 'maker-initial-unsure'
 # that give the year and the place. It says what the page says of rights and what it does not, and why the plate is
 # shown: not that the plate is free of rights everywhere, and not who holds any.
 NO_KNOWN_RESTRICTIONS = 'no-known-restrictions'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS)
+# A signature, or a maker's word, on the picture that two readings do not give whole or alike (answered on 17 December
+# 2026). The picture, or the border of its frame, bears a signature or one word where such a print names its maker.
+# Two readings of the scan, made apart, do not give it whole, or do not give it alike, and no letter that one of them
+# doubts is given. ONE kind says it, in forms ("as"), one for each way the readings stand. The first form is for a
+# signature that was not read ("as": "not-read"): the note says where the signature stands, in plain words, and what
+# each reader made of it; the credit names nobody, and the record stands on a ground that rests on no maker. The
+# sentence says where the signature stands, that two readings did not read it for certain, that it is not quoted,
+# and that the credit names nobody: never whose signature it is.
+SIGNATURE_IN_DOUBT = 'signature-in-doubt'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -8229,6 +8238,99 @@ def published_on_a_notice(record):
     hold, is refused as every record whose source does not state the public domain."""
     note = note_of(record, NO_KNOWN_RESTRICTIONS)
     return note is not None and not no_known_restrictions_problems(record, note, [other.get('kind') for other in notes_of(record)])
+# The forms of a note on a signature, or a maker's word, that two readings do not give whole or alike ("as"): one for
+# each way the readings stand. A form that comes later is added here with its own rule, and no line of a form that
+# stands changes.
+SIGNATURE_NOT_READ = 'not-read'
+SIGNATURE_FORMS = (SIGNATURE_NOT_READ,)
+# A word of a reading that begins with a capital and goes on with a letter: a name, or a piece of one.
+A_NAME_OR_A_PIECE = re.compile(r"(?<![^\W\d_])[A-ZÀ-ÖØ-Þ][^\W\d_]")
+# A letter that a reading names by itself ("the F", "a crossed t"): a letter that stands alone as a word, but for the
+# words "a" and "I".
+A_LETTER_NAMED = re.compile(r"(?<![\w'’-])(?![aI](?![\w'’-]))[^\W\d_](?![\w'’-])")
+# The kinds that say what was not read, or not found, of who made the picture: one note says it.
+ON_WHO_MADE_THE_PICTURE = (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_BY_SIGNATURE, MAKER_BY_PAGE_LINES_UNREAD,
+                           MAKER_LINES_IN_DOUBT, INITIALS_NOT_READ, MAKER_INITIAL_UNSURE)
+
+
+def signature_in_doubt_problems(record, note, kinds):
+    """A note on a signature, or a maker's word, on the picture that two readings do not give whole or alike
+    (SIGNATURE_IN_DOUBT, answered on 17 December 2026).
+
+    "where" says where on the picture the signature or the word stands, in at most twelve plain words, small letters,
+    which the credit sets into its sentence. "as" is the form, how the two readings stand (SIGNATURE_FORMS).
+    "readings" are what each of two readers, apart, made of it. "quotes" are words of the plate's own page or of the
+    record of its own book, each with its field.
+
+    The first form ("as": "not-read") is for a signature that was not read. Its readings say in plain words what
+    each reader made of the signature. No letter that one of the two doubts is given: a reading has no square
+    bracket (a letter in brackets is a piece that was read, and belongs to another form), no word that begins with
+    a capital and goes on (a name, or a piece of one), and the letters that it names by themselves ("the F") are
+    the letters that the other reading names, in the same order. The credit of that form names nobody ("artist not
+    named"), and its ground rests on no maker: where a ground counts a maker, the record quotes that maker's year of
+    death ("evidence.last" and "evidence.died", "read.died", "pageSays.people"), and a signature that was not read
+    gives nobody whose year could be counted. The record quotes no maker's line as read on the plate, and has no
+    other note on who made the picture.
+
+    What the refusals read. That the credit names nobody: "artist". That the ground rests on no maker: "ground"
+    (GROUNDS_ON_THE_MAKERS). A year of death that the record keeps for anybody although the credit names nobody:
+    "evidence.died", "evidence.painter", "read.died" and "pageSays.people". A maker's line that was read:
+    "read.artist", "on": "plate" (lettered_makers())."""
+    kind, found = note['kind'], []
+    form, where, readings = note.get('as'), text(note.get('where')), note.get('readings')
+    if form not in SIGNATURE_FORMS:
+        found.append(f'"notes" ({kind}): "as", how the two readings stand, one of: {", ".join(SIGNATURE_FORMS)}')
+        return found
+    if not where:
+        found.append(f'"notes" ({kind}): "where", where on the picture the signature or the word stands, in plain words')
+    elif not PART_OF_A_BIRD.fullmatch(where) or A_LETTER_ALONE.search(where):
+        found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: a place on the picture in at most twelve plain words, small '
+                     f'letters, with no full stop, figure or bracket and no letter that stands alone')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers, apart, made of the signature or the word: two readings')
+    elif form == SIGNATURE_NOT_READ:
+        named = [A_LETTER_NAMED.findall(reading) for reading in readings]
+        bracketed = [reading for reading in readings if DOUBT_MARK.search(reading)]
+        pieces = [reading for reading in readings if A_NAME_OR_A_PIECE.search(reading)]
+        if bracketed:
+            found.append(f'"notes" ({kind}): {bracketed[0]!r} marks a letter or a word as in doubt: a letter in square brackets is a '
+                         f'piece of a signature that was read, which this form does not hold; a reading of a signature that was not '
+                         f'read says in plain words what its reader made of it')
+        elif pieces:
+            found.append(f'"notes" ({kind}): {pieces[0]!r} has a word that begins with a capital ({A_NAME_OR_A_PIECE.search(pieces[0]).group(0)}…): '
+                         f'a name, or a piece of one, is not given by a note on a signature that was not read')
+        elif named[0] != named[1]:
+            found.append(f'"notes" ({kind}): the letters that the two readings name by themselves differ ({" ".join(named[0]) or "none"} '
+                         f'and {" ".join(named[1]) or "none"}): no letter that one of the two readers doubts is given, in a reading either')
+    if form == SIGNATURE_NOT_READ:
+        evidence, says = record.get('evidence') or {}, record.get('pageSays') or {}
+        if text(record.get('artist')) != ARTIST_NOT_NAMED:
+            found.append(f'"notes" ({kind}): the credit names {text(record.get("artist"))}: the form for a signature that was not read '
+                         f'is for a credit that says "{ARTIST_NOT_NAMED}"; a credit\'s name that no quoted words hold rests on nothing')
+        if record.get('ground') in GROUNDS_ON_THE_MAKERS:
+            found.append(f'"notes" ({kind}): the ground "{record.get("ground")}" rests on who made the plate and on when they died, '
+                         f'and the record quotes no year of death for a maker whose signature was not read: such a plate stands on '
+                         f'another ground')
+        elif (evidence.get('died') is not None or evidence.get('painter') is not None or (record.get('read') or {}).get('died')
+              or says.get('people')):
+            found.append(f'"notes" ({kind}): the record keeps a year of death ("evidence.died", "evidence.painter", "read.died" or '
+                         f'"pageSays.people"), and its credit names nobody: a signature that was not read gives nobody whose year '
+                         f'could be counted')
+        if lettered_makers(record):
+            found.append(f'"notes" ({kind}): the record quotes a maker\'s line as read on the plate ({lettered_makers(record)[0]!r}): '
+                         f'the note is for a picture whose signature was not read')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and not all(text(quote.get('field')) and 'in' not in quote for quote in note_quotes(note)):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page or of the record of its own book, each with its '
+                     f'field ("field"), and of no other page')
+    beside = [other for other in ON_WHO_MADE_THE_PICTURE if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note says what was not read of who made the picture')
+    if set(note) - {'kind', 'as', 'where', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "as", "where", "readings" and "quotes", and nothing else: no name, no letter and no '
+                     f'sentence on whose signature it is is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -8610,6 +8712,9 @@ def notes_problems(record):
         elif kind == NO_KNOWN_RESTRICTIONS:
             # The words of the page's box on rights, the page's words that name the volume, and the two fields of the volume's record that give the year and the place of publication.
             found += no_known_restrictions_problems(record, note, kinds)
+        elif kind == SIGNATURE_IN_DOUBT:
+            # Where the signature or the word stands, how the two readings stand ("as"), what each reader made of it, and the words of the fetched page beside it.
+            found += signature_in_doubt_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -8774,7 +8879,8 @@ def notes_credit(record):
              WHICH_FIGURE: 'figure', MAKER_OR_DIRECTION: 'maker', OTHER_KIND_LEFT_OUT: 'title',
              NAME_TIE_CATALOGUE_PLATE: 'name',
              STONE_BY_A_FIRM: 'firm',
-             FILE_DATA_TERMS_OF_USE: 'library'}
+             FILE_DATA_TERMS_OF_USE: 'library',
+             SIGNATURE_IN_DOUBT: 'where'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
@@ -8793,6 +8899,8 @@ def notes_credit(record):
               # the words under which the file's data hold their two addresses: the names of the two rows, in the note's order
               **({'under': ' and '.join('“' + text(quote.get('row')) + '”' for quote in note_quotes(note) if AN_ADDRESS.fullmatch(quote['words'].strip()))}
                  if note['kind'] == FILE_DATA_TERMS_OF_USE else {}),
+              # how the two readings of a signature stand: the form of the note, which the site chooses its sentence by
+              **({'as': note['as']} if note['kind'] == SIGNATURE_IN_DOUBT else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page

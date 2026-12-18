@@ -3151,6 +3151,12 @@ of the volume it is from, which the file's page names, gives the year and the pl
 publication in words. The credit says what the page says of rights and what it does not, and why
 the plate is shown (`no-known-restrictions`); it does not say that the plate is in the public
 domain by its page's word.
+*A signature on the picture that two readings do not give whole or alike* (answered on 17
+December 2026). The picture, or the border of its frame, bears a signature, or one word where
+such a print names its maker, and two readings of the scan, made apart, do not give it whole or
+do not give it alike. No letter that one of them doubts is given. One kind says it, in forms
+(`signature-in-doubt`); in its first form the signature was not read, and the credit names
+nobody and says so.
 *A year that the page gives with the day and the hour of the file's own data.* A file whose page
 gives one year in its date field together with a day and an hour, where that day and hour are
 those of the data stored in the file, which the page shows in its table of the file's embedded
@@ -3298,6 +3304,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `file-data-terms-of-use` | a file whose page shows a table of the file's embedded data, of which rows name a library as the file's provider, its source and its author and two rows hold addresses on that library's site, under words that speak of a copyright statement and of terms of use; the plate stands on a ground of its own, and the credit names the library | the library's name as the credit has it, and the three rows that name it and the two that hold an address, each by its name and its value, each a row the record quotes under `pageSays.embedded` | "The data inside the scan's file name … as the file's provider, its source and its author, and hold two addresses on that library's site, under the words …. The plate is shown on the ground its credit names." |
 | `maker-initial-unsure` | a leaf of a book whose small line names its maker with two initials before the name and says that this one drew the plate and put it on stone; two readers read the name, the line's words and the first initial alike, and neither read the second initial for certain; the record of the book names its creator with both initials | the line as each of the two readers read it, the doubted initial in square brackets in both, and the words of the record of the book for its creator and of the person's page for the name and the years, as the record quotes them for the year of death; the doubted initial is given nowhere outside square brackets | "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials." |
 | `no-known-restrictions` | a file of Wikimedia Commons whose page states neither the public domain nor a licence: its box on rights is a notice that no known copyright restrictions exist; the record stands on the ground of a publication in the United States before 1929, and the record of the volume the plate is from, which the file's page names, gives the year and the place of publication | the words of the page's box on rights (`"gives": "rights"`), words of the page that name the volume, and the two fields of the volume's record that give the year (`"gives": "year"`) and the place (`"gives": "place"`), each as the record's file writes the field and each a quote that the record has under `read.date` and under `read.publishedIn` | "The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929." |
+| `signature-in-doubt` | the picture, or the border of its frame, bears a signature, or one word where such a print names its maker, that two readings of the scan do not give whole or alike; the kind has a form for each way the readings stand (`as`); in its first form, `not-read`, the signature was not read, the credit names nobody and the ground rests on no maker | where on the picture the signature stands, in plain words (`where`), the form (`as`), what each of two readers made of it (no letter that one of them doubts: no square bracket, no word that begins with a capital, and the letters a reading names by themselves are those the other names), and words of the plate's own page, each with its field | "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5060,6 +5067,48 @@ a way round the rule. The sentence says what the page says of rights and what it
 why the plate is shown; it does not say that the plate is free of rights everywhere, or who
 holds any. No plate came in with the kind itself, and the rule is shown on a file of the pack
 on that ground, changed.
+### A signature, or a maker's word, that two readings do not give whole or alike
+
+**`signature-in-doubt`** (answered on 17 December 2026) is ONE kind in forms: the picture, or
+the border of its frame, bears a signature, or one word where such a print names its maker, and
+two readings of the scan, made apart, do not give it whole, or do not give it alike. `as` says
+how the two readings stand, and each form has its own rule and its own sentence. A form that
+comes later is added to the kind, and no line of a form that stands changes.
+
+**The first form, `"as": "not-read"`, is for a signature that was not read**:
+
+```json
+"artist": "artist not named",
+"notes": [{ "kind": "signature-in-doubt", "as": "not-read", "where": "in its lower right corner",
+            "readings": ["a signature by hand of two initials and a surname; neither initial sure; of the surname the E and the last two letters clear",
+                         "a signature by hand of two initials, each a loose stroke, and a surname; of the surname the E and the last two letters clear"],
+            "quotes": [{ "field": "Author", "words": "<the words of the page's author field>" }] }]
+```
+
+`where` says where on the picture the signature stands, in at most twelve plain words, small
+letters, which the credit sets into its sentence. `readings` are what each of two readers,
+apart, made of the signature, in plain words. **No letter that one of the two doubts is
+given**: a reading has no square bracket (a letter in brackets is a piece that was read, and
+belongs to another form) and no word that begins with a capital (a name, or a piece of one),
+and the letters that a reading names by themselves ("the E") are the letters the other reading
+names, in the same order. `quotes` are words of the plate's own page, or of the record of its
+own book, each with its field.
+
+**The credit of this form names nobody** (`artist not named`), and the record stands on a
+ground that rests on no maker. Where a ground counts a maker, the record quotes that maker's
+year of death; a signature that was not read gives nobody whose year could be counted. So the
+import refuses the form on the grounds `artist` and `died-by-1955`, and on a record that keeps
+a year of death wherever a record keeps one: `evidence.died`, `evidence.painter`, `read.died`
+and `pageSays.people`. It refuses it too on a record that quotes a maker's line as read on the
+plate, beside another note on who made the picture, with words of another page, with one
+reading, with a place that gives a letter or a name, with a form the kind does not have, and
+with anything typed into it. The credit is given where the signature stands and the form
+(`where`, `as`), and its sentence says that two readings did not read the signature for
+certain, that it is not quoted, and that the credit names nobody. **It never says whose the
+signature is**, also where a category of the page names a painter: a category is a heading that
+volunteers file a page under, and it does not say what the one it names did for this picture.
+No plate came in with the kind itself, and the form is shown on the made-up plate that stands
+on its year and its place.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name

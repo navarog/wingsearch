@@ -15145,6 +15145,9 @@
     },
     "The plate shows {figures} numbered figures of birds. This card's bird is the one the print numbers {figure}, the figure that was cut out for this picture; the plate's legend calls it \u201c{legend}\u201d.": {
       "Translated": null
+    },
+    "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.": {
+      "Translated": null
     }
   },
   "parameters": {

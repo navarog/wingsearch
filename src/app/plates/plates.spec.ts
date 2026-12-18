@@ -67,6 +67,7 @@ import {
   NOTE_MAKER_INITIAL_UNSURE,
   NOTE_NO_KNOWN_RESTRICTIONS,
   NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND,
+  NOTE_SIGNATURE_IN_DOUBT,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2547,6 +2548,31 @@ describe('historical plates', () => {
           expect(groundFacts(noted(notice), said)).toEqual([german])
         })
       })
+      // A signature on the picture that two readings did not read for certain (answered on 17 December 2026): the
+      // first form of the kind for a signature, or a maker's word, that two readings do not give whole or alike.
+      describe('a signature on the picture that was not read', () => {
+        const signed: PlateNote = { kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'not-read' }
+        const told = 'The picture bears a signature in its lower right corner. Two readings of the scan, made apart, '
+          + 'did not read it for certain, so it is not quoted, and the credit names nobody.'
+
+        it('says where the signature stands, that it was not read for certain, and that the credit names nobody', () => {
+          expect(groundFacts(noted(signed), english)).toEqual([told])
+          expect(NOTE_SIGNATURE_IN_DOUBT.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the signature and does not say whose it is.
+          expect(told).not.toMatch(/signature of|signed by|\[[A-Za-z]\]|Fuertes/)
+        })
+
+        it('puts where the signature stands where a language\'s own sentence has that place', () => {
+          const german = 'Das Bild trägt eine Signatur {where}, die nicht sicher gelesen wurde.'
+          expect(groundFacts(noted(signed), words => words === NOTE_SIGNATURE_IN_DOUBT ? german : words))
+            .toEqual(['Das Bild trägt eine Signatur in its lower right corner, die nicht sicher gelesen wurde.'])
+        })
+
+        it('is the English sentence where a translation has lost its one place', () => {
+          const lost = 'Das Bild trägt eine Signatur, die nicht sicher gelesen wurde.'
+          expect(groundFacts(noted(signed), words => words === NOTE_SIGNATURE_IN_DOUBT ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -2812,7 +2838,7 @@ describe('historical plates', () => {
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
-          'maker-initial-unsure', 'no-known-restrictions']
+          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

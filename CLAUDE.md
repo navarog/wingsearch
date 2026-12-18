@@ -3794,6 +3794,33 @@ with a quote that gives something else,
 with nothing quoted,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a signature on the picture that two readings do not give whole or alike,
+in its first form,
+for a signature that was not read,
+on the made-up plate that stands on its year and its place,
+whose credit is made to name nobody:
+which passes with where the signature stands and the form in its credit,
+also with readings that name no letter and with more words of the page quoted,
+and is refused with a letter that one reading alone names,
+with two readings that name two different letters,
+with a doubted letter in square brackets,
+with a name in a reading or a piece of a name in both,
+with one reading,
+without a place,
+with a place that gives a letter or a name,
+without a form or with a form that the kind does not have,
+on a credit that names somebody,
+on the ground of the artist and on the ground of the two years,
+with a year of death under `read.died`,
+under `evidence.painter`,
+under `evidence.died` or under `pageSays.people`,
+on a record that quotes a maker's line read on the plate,
+beside the note for a picture on which no maker's line was found,
+with words of another page,
+with nothing quoted,
+with a sentence that says whose signature it is or a name typed into it,
+and twice in a record;
+and it holds the kind's sentence to its one place and to saying neither a letter nor whose the signature is.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -21836,6 +21863,53 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **A record without the note, or with a note that does not hold, is refused as before**: a note is never a way round the rule.
   `check-fetched.py` did not change for the kind: it finds the quoted fields in the fetched record of the volume as it finds every quote.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NO_KNOWN_RESTRICTIONS` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One kind of 17 December 2026 is for a signature, or a maker's word, on the picture that two readings do not give whole or alike.**
+  `signature-in-doubt`:
+  the picture,
+  or the border of its frame,
+  bears a signature or one word where such a print names its maker;
+  two readings of the scan,
+  made apart,
+  do not give it whole or do not give it alike,
+  and no letter that one of them doubts is given;
+  ONE kind says it,
+  in forms (`as`),
+  one for each way the readings stand,
+  each with its own rule and its own sentence:
+  a form that comes later is added to the kind,
+  and no line of a form that stands changes.
+  **Its first form,
+  `not-read`,
+  is for a signature that was not read**:
+  the note says where on the picture the signature stands,
+  in plain words (`where`),
+  and what each of two readers made of it,
+  and quotes words of the plate's own page,
+  each with its field;
+  a reading has no square bracket and no word that begins with a capital,
+  and the letters that a reading names by themselves are the letters the other reading names,
+  in the same order;
+  the credit names nobody,
+  and the record stands on a ground that rests on no maker;
+  the credit is given where the signature stands and the form,
+  and its sentence says that two readings did not read the signature for certain,
+  that it is not quoted and that the credit names nobody.
+  It never says whose the signature is.
+  The import refuses the form on a credit that names somebody,
+  on the grounds `artist` and `died-by-1955`,
+  on a record that keeps a year of death wherever a record keeps one (`evidence.died`, `evidence.painter`, `read.died`, `pageSays.people`),
+  on a record that quotes a maker's line as read on the plate,
+  with a letter that one reading alone names,
+  with a letter in square brackets,
+  with a name or a piece of one in a reading,
+  with one reading,
+  with a place that gives a letter or a name,
+  with a form the kind does not have,
+  with words of another page,
+  beside another note on who made the picture,
+  and with a name or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SIGNATURE_IN_DOUBT` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
