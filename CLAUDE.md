@@ -2433,6 +2433,34 @@ where the two quotes hold the same year,
 where no quoted words hold the other year and without the words of the date field.
 It holds a file of Wikimedia Commons on the ground `printed-by-1849` to quoting its year from the date field of its page or to the first of those two notes,
 on the pack's own file of that ground with its year quoted from another field.
+It runs the import on one more form of the first of those two kinds,
+for a year of which the record does not say what it is the year of,
+on the made-up leaf of a book,
+which is made to stand on the ground of a print by 1849 with its year quoted from the date field of the record of its volume:
+which passes with the form in its credit and the credit told that the ground rests on the year,
+with the credit it has without the note otherwise,
+and is refused with a quoted year later than 1849,
+with a credit's year that is not the record's date,
+with a year that the record does not quote from its date field,
+with a volume's field that holds the year,
+with a description that holds the year,
+with a date field that says more than a year,
+on another ground,
+without words that say that the work was issued in parts,
+without a quote of the volume or with another volume than the record's,
+without a line of a catalogue or with one that gives no year,
+with a line of the plate's own book,
+with nothing quoted,
+beside the note for a page's two years,
+with a year of the plate's own printing typed into it,
+and on a file of Wikimedia Commons.
+It holds every plate of a book on the ground `printed-by-1849` to carrying no note on a date that is a volume's,
+an edition's or a whole work's,
+but in that form,
+where every year the note quotes is 1849 or earlier,
+and tries that rule on a plate of the pack with the form,
+with a quoted year later than 1849,
+with the note in an older form and with the form without a quoted year.
 It runs the import on the two kinds of that day that say that one other page ties a name,
 on a file of the pack that was found by the bird's name,
 changed:
@@ -20535,6 +20563,46 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with one reading or a reading without one year of four figures,
   on a ground that rests on the year,
   and with the lettered year in a field of its own.
+  The kind has one more form,
+  for a year of which the record does not say what it is the year of (answered on 17 December 2026):
+  on the ground of a print by 1849 the record of the scanned volume of a book gives one year for a work that its own description says was issued in parts,
+  and does not say whether the year is that of this volume or of the beginning of the work.
+  The note then says `volume or work` in the place of one of the three (`of`) and quotes fields of the record of the plate's own book:
+  the date field,
+  whose words are one year,
+  the record's date,
+  as the record quotes it under `read.date`;
+  the field for the volume,
+  as the record has it,
+  which holds no year;
+  and words of another field that say that the work was issued in parts,
+  none of which holds the record's year.
+  It also quotes one line of the text of the scan of another book, a printed catalogue's, which dates a part of the work with a year in round brackets.
+  Every year the note quotes is 1849 or earlier.
+  The credit is told the form and that the ground rests on the year,
+  and its sentence,
+  in a wording of its own,
+  says that the year in the credit is the one the record of the scanned volume gives,
+  that the record does not say whether it is the year of this volume or of the beginning of the work,
+  which was issued in parts,
+  that the year in which the plate itself was printed was read nowhere,
+  and that the plate's ground holds under every year that was read.
+  It gives no year.
+  The import refuses the form with a quoted year later than 1849,
+  where the credit's year is not the record's date,
+  on a record whose page says of what its year is the year,
+  on another ground,
+  on a file of Wikimedia Commons,
+  without the words on the parts,
+  the volume or the catalogue's line,
+  beside another note on a year,
+  and with anything typed into it.
+  **The test's rule for a plate of a book on the ground `printed-by-1849` has ONE more case with the form**:
+  such a plate may carry the note in this form where every year the note quotes is 1849 or earlier,
+  and in no other case.
+  In an older form of the note the test still refuses such a plate.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_YEAR_OF_THE_WORK_NOT_SAID` in `plates.service.ts`).
+  No plate came in with the form itself.
   `two-years-on-page`:
   the page gives two years,
   one in its date field,

@@ -1289,6 +1289,17 @@ export const NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS = phrase('The plate letters thi
 export const NOTE_SIGNATURE_IN_DOUBT_WORD = phrase('The print bears one small word {where}, where such a print names its maker. One of two readings of the scan, made apart, gives it for certain and the other doubts one letter of it, so the word is not quoted. The credit names the one whom the record of the plate\'s book names as the maker of its plates.')
 
 /**
+ * One more wording of a date that is a volume's, an edition's or a whole work's (answered on 17
+ * December 2026), for a year of which the record does not say what it is the year of: the record of
+ * the scanned volume gives one year for a work that was issued in parts and does not say whether it
+ * is the year of this volume or of the beginning of the work. The sentence has no place. It says
+ * that the year in which the plate itself was printed was read nowhere, and that the plate's ground
+ * holds under every year that was read.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_OF_THE_WORK_NOT_SAID = phrase('The year in the credit is the one the record of the scanned volume gives. The record does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the plate itself was printed was read nowhere. The plate\'s ground holds under every year that was read.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1346,6 +1357,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_INFERRED_ALSO, place: '{name}', fill: note.name, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'drawer-not-lettered' && note.coloured)
     return { text: NOTE_DRAWER_NOT_LETTERED_COLOURED, place: '{did}', fill: note.did }
+  if (note.kind === 'year-of-the-work' && note.of === 'volume or work')
+    return { text: NOTE_YEAR_OF_THE_WORK_NOT_SAID }
   if (note.kind === 'year-of-the-work' && note.lettered)
     return { text: NOTE_YEAR_OF_THE_WORK_LETTERED, place: '{of}', fill: note.of }
   if (note.kind === 'year-of-the-work' && note.rests)

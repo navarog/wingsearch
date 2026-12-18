@@ -80,6 +80,7 @@ import {
   NOTE_SIGNATURE_IN_DOUBT_DIFFER,
   NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS,
   NOTE_SIGNATURE_IN_DOUBT_WORD,
+  NOTE_YEAR_OF_THE_WORK_NOT_SAID,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -977,6 +978,32 @@ describe('historical plates', () => {
         })
       })
 
+      // One more wording of that kind (answered on 17 December 2026): a year of which the record of the scanned volume
+      // does not say whether it is the volume's or that of the beginning of the work.
+      describe('a year of which the record does not say what it is the year of', () => {
+        const notSaid: PlateNote = { kind: 'year-of-the-work', of: 'volume or work', rests: true }
+        const told = 'The year in the credit is the one the record of the scanned volume gives. The record does not say whether '
+          + 'it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the '
+          + 'plate itself was printed was read nowhere. The plate\'s ground holds under every year that was read.'
+
+        it('says whose year the credit shows, what the record does not say of it, and that the ground holds under every year', () => {
+          expect(groundFacts(noted(notSaid), english)).toEqual([told])
+          expect(NOTE_YEAR_OF_THE_WORK_NOT_SAID.match(/\{\w+\}/g)).toBeNull()
+          // It gives no year, and does not say when the plate itself was printed.
+          expect(NOTE_YEAR_OF_THE_WORK_NOT_SAID).not.toMatch(/\d|was printed in/)
+        })
+
+        it('keeps the kind\'s other wordings for a date of which the page says what it is the date of', () => {
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'volume', rests: true }), english)[0])
+            .toContain('the plate\'s public-domain ground rests on it')
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'whole work' }), english)[0]).toContain('whole work')
+        })
+
+        it('is said in a language\'s own words for a year of which the record does not say what it is the year of', () => {
+          const german = 'Das Jahr ist das des Bandes oder das des Beginns des Werks; der Katalogeintrag sagt es nicht.'
+          expect(groundFacts(noted(notSaid), words => words === NOTE_YEAR_OF_THE_WORK_NOT_SAID ? german : words)).toEqual([german])
+        })
+      })
       // Two more kinds of 14 December 2026: a name that one other page ties.
       describe('a name that the plate\'s page gives and one other page ties, and a name by hand that another file\'s page ties', () => {
         const listed: PlateNote = { kind: 'name-tie-page-name', name: 'Spilopelia chinensis', by: 'wikispecies' }

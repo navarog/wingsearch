@@ -2652,6 +2652,13 @@ PHOTOGRAPH = re.compile(r'\b(?:(?:ph|f)ot[oó](?:s|gra(?:ph|f)\w*)?|фото\w*)
 SOURCE_FIELD = 'Source'
 # What the date of a credit can be the date of, where it is not shown to be the plate's own, in the credit's words.
 YEAR_OF = ('volume', 'edition', 'whole work')
+# One more form of the note on such a date (answered on 17 December 2026): the record of the scanned volume does not say
+# whether its year is the year of that volume or of the beginning of the work, which was issued in parts.
+YEAR_OF_WHAT_NOT_SAID = 'volume or work'
+# The words in which the record of a book says that its work came out in parts.
+ISSUED_IN_PARTS = re.compile(r'\bissued in (?:\w+ ){0,2}(?:parts|cahiers|numbers|livraisons|fascicles|instal?lments)\b', re.IGNORECASE)
+# A year as a text quotes one: four figures that begin 15 to 20.
+A_QUOTED_YEAR = re.compile(r'(?<!\d)(?:1[5-9]|20)\d\d(?!\d)')
 # The field of a page that gives the date: "Date" on a file's page, "date" in the record of a book.
 DATE_FIELD = 'date'
 
@@ -2670,6 +2677,88 @@ def rests_on_the_year(record):
 def years_of(date):
     """The years a date names, as four figures each."""
     return re.findall(r'\d{4}', text(date))
+
+
+def year_not_said_problems(record, note, kinds):
+    """One more form of the note on a date that is a volume's, an edition's or a whole work's (YEAR_OF_THE_WORK,
+    "of": "volume or work", answered on 17 December 2026): a year of which the record does not say what it is the
+    year of. On the ground of a print by 1849 the record of the scanned volume of a book gives one year for a work
+    that its own description says was issued in parts; it does not say whether the year is that of this volume or of
+    the beginning of the work; and the year in which the plate itself was printed was read nowhere.
+
+    "quotes" are of two places. Fields of the record of the plate's own book ("field", no address): its date field,
+    whose words are one year, the record's date, as the record quotes it under "read.date"; its field for the
+    volume, as "pageSays.volume" has it, which holds no year; and words of another field that say that the work was
+    issued in parts (ISSUED_IN_PARTS), none of which holds the record's year. And ONE line of the text of the scan of
+    another book ("in": its address), a printed catalogue's, which dates a part of the work with a year in round
+    brackets. Every year that the quoted words hold (A_QUOTED_YEAR) is PRINTED_BY or earlier: the sentence says that
+    the plate's ground holds under every year that was read.
+
+    The form is for a leaf of a book on the ground printed-by-1849 and for no other record. A record whose page says
+    of what its year is the year (a volume's field that holds a year, a description that holds the record's year, a
+    year quoted from the volume's field) has the kind's form for that ("of": one of YEAR_OF)."""
+    kind, found = YEAR_OF_THE_WORK, []
+    says, read = record.get('pageSays') or {}, record.get('read') or {}
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    date = text(record.get('date'))
+    if not from_a_book(record) or not item or record.get('ground') != 'printed-by-1849':
+        found.append(f'"notes" ({kind}): the form "{YEAR_OF_WHAT_NOT_SAID}" is for a leaf of a book at the {ARCHIVE} on the ground '
+                     f'printed-by-1849, whose sentence says that the ground holds under every year that was read; on another ground '
+                     f'and on a file of {COMMONS} the note has one of its other forms ({", ".join(YEAR_OF)})')
+    if YEAR_NOT_KNOWN_NOTE in kinds or date == YEAR_NOT_KNOWN:
+        found.append(f'"notes" ({kind}): the record says that no year is known ("{YEAR_NOT_KNOWN_NOTE}"), and this note says what the '
+                     f'date in the credit is the date of: one or the other')
+    beside = [other for other in NOTES_ON_A_YEAR if other != kind and other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note says what is not known of the plate\'s year')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        fields = [quote for quote in quotes if text(quote.get('field')) and 'in' not in quote]
+        dated = [quote for quote in fields if text(quote['field']).lower() == DATE_FIELD]
+        volumes = [quote for quote in fields if text(quote['field']).lower() == 'volume']
+        others = [quote for quote in fields if text(quote['field']).lower() not in (DATE_FIELD, 'volume')]
+        lines = [quote for quote in quotes if 'field' not in quote and SCAN_TEXT.fullmatch(text(quote.get('in')))
+                 and item and SCAN_TEXT.fullmatch(text(quote.get('in'))).group(1) != item.group(1)]
+        as_the_record = lambda quote: any(isinstance(entry, dict) and 'in' not in entry and text(entry.get('field')).lower() == DATE_FIELD
+                                          and text(entry.get('words')) == text(quote.get('words')) for entry in read.get('date') or [])
+        years = sorted({int(year) for quote in quotes for year in A_QUOTED_YEAR.findall(quote['words'])})
+        if len(fields) + len(lines) != len(quotes):
+            found.append(f'"notes" ({kind}): the words quoted are fields of the record of the plate\'s own book ("field": its name, and '
+                         f'no address) and ONE line of the text of the scan of another book ("in": its address), and of no other page')
+        elif len(dated) != 1 or not re.fullmatch(r'\d{4}', text(dated[0]['words'])):
+            found.append(f'"notes" ({kind}): the date field of the record of the book is quoted once ("field": "date"), and its words '
+                         f'are one year: a date field that says more says of what its year is the year')
+        elif text(dated[0]['words']) != date or str((record.get('evidence') or {}).get('latest')) != date:
+            found.append(f'"notes" ({kind}): the date field quoted is {dated[0]["words"]!r}, and the date in the credit is {date or "none"} '
+                         f'("date", with "evidence.latest"): the credit\'s year is the record\'s date')
+        elif not as_the_record(dated[0]):
+            found.append(f'"notes" ({kind}): the date field is quoted as the record quotes it: "read.date" has the same words under the '
+                         f'field "date"; a year that the record quotes from another field is a year of which the page says what it is')
+        elif len(volumes) != 1 or text(volumes[0]['words']) != text(says.get('volume')):
+            found.append(f'"notes" ({kind}): the field for the volume is quoted once ("field": "volume"), as the record has it '
+                         f'("pageSays.volume"): the sentence speaks of this volume')
+        elif re.search(r'\d{4}', text(volumes[0]['words'])):
+            found.append(f'"notes" ({kind}): the field for the volume holds a year ({volumes[0]["words"]!r}): the record says of what '
+                         f'its year is the year, and the note has its form for a date of the volume ("of": "volume")')
+        elif not any(ISSUED_IN_PARTS.search(quote['words']) for quote in others):
+            found.append(f'"notes" ({kind}): no words quoted from another field of the record say that the work was issued in parts: '
+                         f'the sentence says that the record does not say whether the year is that of this volume or of the '
+                         f'beginning of the work, which was issued in parts')
+        elif any(date in quote['words'] for quote in others):
+            found.append(f'"notes" ({kind}): words quoted from another field of the record hold the year {date}: the record says of '
+                         f'what its year is the year, and the note has one of its other forms ({", ".join(YEAR_OF)})')
+        elif len(lines) != 1 or not re.search(r'\((?:1[5-9]|20)\d\d\)', lines[0]['words']):
+            found.append(f'"notes" ({kind}): ONE line of the text of the scan of another book is quoted ("in": its address), with the '
+                         f'year it gives a part of the work in round brackets: the sentence speaks of every year that was read')
+        elif years[-1] > PRINTED_BY:
+            found.append(f'"notes" ({kind}): a quoted year, {years[-1]}, is later than {PRINTED_BY}: the sentence says that the plate\'s '
+                         f'ground holds under every year that was read, and under that year it does not')
+    if set(note) - {'kind', 'of', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "of" and "quotes", and nothing else: no year of the plate\'s own printing and no '
+                     f'sentence is typed into the note')
+    return found
 
 
 def notes_of(record):
@@ -9957,6 +10046,9 @@ def notes_problems(record):
                              f'for a painted picture alone, and a photograph is no plate, whatever a note says')
             if set(note) - {'kind', 'quotes'}:
                 found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else')
+        elif kind == YEAR_OF_THE_WORK and note.get('of') == YEAR_OF_WHAT_NOT_SAID:
+            # One more form: a year of which the record of the scanned volume does not say whether it is the volume's or the work's.
+            found += year_not_said_problems(record, note, kinds)
         elif kind == YEAR_OF_THE_WORK:
             # Which of the three the credit's date is the date of, and the page's words for it. Where the ground rests on
             # the year, the words hold the year the ground counts.

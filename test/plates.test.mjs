@@ -9816,9 +9816,20 @@ test('a credit says that its date is the volume\'s, the edition\'s or the whole 
     assert.notEqual(moved.code, 0, 'a file of Wikimedia Commons on the ground printed-by-1849 whose year is quoted from another field than the date field, without the note: the import took it')
     assert.match(moved.stderr, /"read\.date": on the ground printed-by-1849 a file of Wikimedia Commons quotes its year from the date field of its page \("field": "Date"\), or says in a note \("year-of-the-work"\) that the year is that of the volume or the edition the plate is of, with the page's words for it/)
     assert.equal(withTheNote.code, 0, withTheNote.stderr)
-    // No plate of a book is asked for it: a book's year is quoted from its volume or from the plate.
+    // No plate of a book is asked for it: a book's year is quoted from its volume or from the plate. ONE more case
+    // (answered on 17 December 2026): a plate of a book on this ground may carry the note in its form for a year of
+    // which the record does not say what it is the year of, where every year the note quotes is 1849 or earlier; and
+    // in no other case.
     const books = Object.entries(plates).filter(([, plate]) => plate.ground === 'printed-by-1849' && plate.source.name !== 'Wikimedia Commons')
-    assert.ok(books.length > 0 && books.every(([, plate]) => noteOf(plate, 'year-of-the-work') === undefined))
+    assert.ok(books.length > 0)
+    assert.deepEqual(bookYearNotes(plates), [], 'a plate of a book on the ground printed-by-1849 carries the note on a date outside the one case')
+    // And the rule can fail: a quoted year later than 1849, the note in an older form, and the form without a quoted year.
+    const [book] = books.find(([, plate]) => noteOf(plate, 'year-of-the-work') === undefined)
+    const withTheForm = note => ({ ...plates, [book]: { ...plates[book], notes: [...plates[book].notes ?? [], note] } })
+    assert.deepEqual(bookYearNotes(withTheForm(YEAR_NOT_SAID_NOTE)), [])
+    assert.deepEqual(bookYearNotes(withTheForm({ ...YEAR_NOT_SAID_NOTE, quotes: YEAR_NOT_SAID_NOTE.quotes.map(quote => ({ ...quote, words: quote.words.replace('(1783)', '(1851)') })) })), [book])
+    assert.deepEqual(bookYearNotes(withTheForm({ kind: 'year-of-the-work', of: 'volume', quotes: [{ field: 'date', words: '1765' }] })), [book])
+    assert.deepEqual(bookYearNotes(withTheForm({ ...YEAR_NOT_SAID_NOTE, quotes: [] })), [book])
 })
 
 // A year that the page gives with the day and the hour of the file's own data (answered on 14 December 2026). The date
@@ -11623,6 +11634,113 @@ test('the words a note quotes from two books that enter the plate stand under th
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }
+})
+// A year of which the record does not say what it is the year of (answered on 17 December 2026): one more form of the
+// note on a date that is a volume's, an edition's or a whole work's. On the ground of a print by 1849 the record of
+// the scanned volume gives one year for a work that its own description says was issued in parts, and does not say
+// whether the year is that of this volume or of the beginning of the work; a printed catalogue dates a part of the
+// work with another year. The note quotes the record's date, its volume and its description, each with its field, and
+// the catalogue's line; every year it quotes is 1849 or earlier, so the ground holds under each.
+const NOTE_YEAR_OF_THE_WORK_NOT_SAID = 'The year in the credit is the one the record of the scanned volume gives. The record does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the plate itself was printed was read nowhere. The plate\'s ground holds under every year that was read.'
+const YEAR_NOT_SAID_NOTE = { kind: 'year-of-the-work', of: 'volume or work',
+    quotes: [{ field: 'date', words: '1765' }, { field: 'volume', words: 't.9' },
+        { field: 'description', words: 'Originally issued in 42 parts of 24 hand-colored plates each, with no accompanying text or titles' },
+        { field: 'description', words: 'Title and imprint information taken from a later list of bird books, 76' },
+        { in: MADE_UP_CATALOGUE, words: 'Ardea minor, Bodd. Tabl. Made-up Hist. p. 52 (1783)' }] }
+const [YEAR_DATE, YEAR_VOLUME, YEAR_PARTS, YEAR_TABLE] = [0, 1, 2, 4]
+// The test's rule for a note on a date on a plate of a book that stands on the ground of a print by 1849: none, but
+// in the form for a year of which the record does not say what it is the year of, where every year the note quotes
+// is 1849 or earlier. It gives the plates that carry the note outside that one case.
+const bookYearNotes = records => Object.entries(records)
+    .filter(([, plate]) => plate.ground === 'printed-by-1849' && plate.source.name !== 'Wikimedia Commons')
+    .flatMap(([key, plate]) => {
+        const note = noteOf(plate, 'year-of-the-work')
+        if (note === undefined) return []
+        const years = (note.quotes ?? []).flatMap(quote => String(quote.words).match(/(?<!\d)(?:1[5-9]|20)\d\d(?!\d)/g) ?? []).map(Number)
+        return note.of === 'volume or work' && years.length > 0 && years.every(year => year <= 1849) ? [] : [key]
+    })
+// The made-up leaf of a book on the ground of a print by 1849, whose record quotes its year from the date field of the
+// record of its scanned volume, with that note.
+const yearNotSaid = (change = () => {}) => plate => {
+    plate.date = '1765'
+    plate.ground = 'printed-by-1849'
+    plate.evidence = { latest: 1765, read: 'the year is the date field of the record of the scanned volume, and the ground rests on it' }
+    plate.read.date = [{ field: 'date', words: '1765' }]
+    delete plate.read.died
+    plate.pageSays = { creator: 'Example, Ann, 1815-1890', date: '1765', volume: 't.9', licence: 'NOT_IN_COPYRIGHT', licenceField: 'possible-copyright-status' }
+    plate.notes = [structuredClone(YEAR_NOT_SAID_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says that the record does not say whether its year is the volume\'s or the work\'s, and that the ground holds under every year that was read', needsPython, async () => {
+    const KIND = 'year-of-the-work'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes; the credit is given the form, and that the ground rests on the year.
+        const [taken, bare] = await Promise.all([tried(yearNotSaid()), tried(yearNotSaid((note, plate) => { delete plate.notes }))])
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.equal(bare.code, 0, bare.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, of: 'volume or work', rests: true }])
+        // The note changes nothing else of the credit: its year is the record's date.
+        assert.deepEqual({ ...taken.written.credits[MADE_UP_ID], notes: undefined }, { ...bare.written.credits[MADE_UP_ID], notes: undefined })
+        assert.equal(taken.written.credits[MADE_UP_ID].year, '1765')
+        // The older forms are as they were: the import takes a date of the volume on such a record, and the test's rule
+        // for a book on this ground (bookYearNotes) is what refuses it.
+        assert.equal((await tried(yearNotSaid(note => { note.of = 'volume'; note.quotes = [{ field: 'date', words: '1765' }] }))).code, 0)
+        // And the rule can fail.
+        await refused([
+            // Every year the note quotes is 1849 or earlier.
+            ['a quoted year later than 1849', yearNotSaid(note => { note.quotes[YEAR_TABLE].words = 'Ardea minor, Bodd. Tabl. Made-up Hist. p. 52 (1851)' }),
+                say('a quoted year, 1851, is later than 1849: the sentence says that the plate\'s ground holds under every year that was read, and under that year it does not')],
+            // The credit's year is the record's date.
+            ['a credit\'s year that is not the record\'s date', yearNotSaid((note, plate) => { plate.date = '1770'; plate.evidence.latest = 1770 }),
+                say('the date field quoted is \'1765\', and the date in the credit is 1770 \\("date", with "evidence\\.latest"\\): the credit\'s year is the record\'s date')],
+            ['a year that the record does not quote from its date field', yearNotSaid((note, plate) => { plate.read.date = [{ field: 'volume', words: 't.9 (1765)' }] }),
+                say('the date field is quoted as the record quotes it: "read\\.date" has the same words under the field "date"')],
+            // A record whose page says of what its year is the year has another form.
+            ['a volume\'s field that holds the year', yearNotSaid((note, plate) => { note.quotes[YEAR_VOLUME].words = 't.9 (1765)'; plate.pageSays.volume = 't.9 (1765)' }),
+                say('the field for the volume holds a year \\(\'t\\.9 \\(1765\\)\'\\): the record says of what its year is the year, and the note has its form for a date of the volume')],
+            ['a description that holds the year', yearNotSaid(note => { note.quotes[YEAR_PARTS].words = 'Originally issued in 42 parts, the first of them in 1765' }),
+                say('words quoted from another field of the record hold the year 1765: the record says of what its year is the year')],
+            ['a date field that says more than a year', yearNotSaid((note, plate) => { note.quotes[YEAR_DATE].words = '1765 (v.9)'; plate.read.date[0].words = '1765 (v.9)' }),
+                say('the date field of the record of the book is quoted once \\("field": "date"\\), and its words are one year')],
+            // The form is for a leaf of a book on the ground of a print by 1849.
+            ['the form on another ground', yearNotSaid((note, plate) => { plate.ground = 'before-1870' }),
+                say('the form "volume or work" is for a leaf of a book at the Internet Archive on the ground printed-by-1849')],
+            // What the note quotes.
+            ['no words that say that the work was issued in parts', yearNotSaid(note => { note.quotes.splice(YEAR_PARTS, 1) }),
+                say('no words quoted from another field of the record say that the work was issued in parts')],
+            ['no quote of the volume', yearNotSaid(note => { note.quotes.splice(YEAR_VOLUME, 1) }), say('the field for the volume is quoted once \\("field": "volume"\\), as the record has it')],
+            ['another volume than the record\'s', yearNotSaid(note => { note.quotes[YEAR_VOLUME].words = 't.8' }), say('the field for the volume is quoted once \\("field": "volume"\\), as the record has it')],
+            ['no line of a catalogue', yearNotSaid(note => { note.quotes.pop() }), say('ONE line of the text of the scan of another book is quoted')],
+            ['a catalogue\'s line without a year', yearNotSaid(note => { note.quotes[YEAR_TABLE].words = 'Ardea minor, Bodd. Tabl. Made-up Hist. p. 52' }), say('ONE line of the text of the scan of another book is quoted')],
+            ['a line of the plate\'s own book', yearNotSaid(note => { note.quotes[YEAR_TABLE].in = MADE_UP_BOOK_TEXT }), say('the words quoted are fields of the record of the plate\'s own book')],
+            ['nothing quoted', yearNotSaid(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // Beside another note on a year, and with a sentence typed into it.
+            ['beside the note for a page\'s two years', yearNotSaid((note, plate) => { plate.notes.push({ kind: 'two-years-on-page', other: '1783', quotes: [{ field: 'date', words: '1765' }, { field: 'description', words: 'issued 1783' }] }) }),
+                say('the record also has the note "two-years-on-page": one note says what is not known of the plate\'s year')],
+            ['a year of the plate\'s own printing typed into it', yearNotSaid(note => { note.printed = '1783' }),
+                say('the kind, "of" and "quotes", and nothing else: no year of the plate\'s own printing and no sentence is typed into the note')],
+        ])
+    })
+    // On a file of Wikimedia Commons on that ground the form is refused.
+    const onAFile = changed(PLAIN_COMMONS_BY_1849, plate => { plate.notes = [structuredClone(YEAR_NOT_SAID_NOTE)] })
+    const file = await runImport(onAFile, { mode: [] })
+    assert.notEqual(file.code, 0, 'the form on a file of Wikimedia Commons: the import took it')
+    assert.match(file.stderr, say('the form "volume or work" is for a leaf of a book at the Internet Archive on the ground printed-by-1849'))
+    // The site says the form in a wording of its own, which is a string of the pack.
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const service = read('src/app/plates/plates.service.ts')
+    assert.ok(strings.includes(NOTE_YEAR_OF_THE_WORK_NOT_SAID), 'the wording for a year of which the record does not say what it is the year of is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_YEAR_OF_THE_WORK_NOT_SAID = phrase('${NOTE_YEAR_OF_THE_WORK_NOT_SAID.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_YEAR_OF_THE_WORK_NOT_SAID is not that sentence')
+    assert.ok(service.includes('  if (note.kind === \'year-of-the-work\' && note.of === \'volume or work\')\n    return { text: NOTE_YEAR_OF_THE_WORK_NOT_SAID }\n'
+        + '  if (note.kind === \'year-of-the-work\' && note.lettered)\n'), 'the site does not choose the wording, before the kind\'s others, where the note of the credit says "volume or work"')
+    assert.equal(NOTE_YEAR_OF_THE_WORK_NOT_SAID.match(/\{\w+\}/g), null)
+    // It says each thing, and gives no year: not the record's, and none of the plate's own printing.
+    assert.match(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /^The year in the credit is the one the record of the scanned volume gives\./)
+    assert.match(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts/)
+    assert.match(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /the year in which the plate itself was printed was read nowhere/)
+    assert.match(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /The plate's ground holds under every year that was read\.$/)
+    assert.doesNotMatch(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /\d|was printed in/)
 })
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed
