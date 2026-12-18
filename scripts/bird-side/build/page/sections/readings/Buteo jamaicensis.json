@@ -1,0 +1,866 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Among the commonest hawks of North America. Its name comes from its tail: brick-red all over on top, light buff-orange underneath.",
+   "key_sha256": "e0d14ec15167f746cfc6cd11d5ab40748add06e54c8f01cc6a8b062cce740fe2",
+   "note": "'one of the […]' supports 'among the commonest'; 'uniformly brick-red […]' matches the tail description.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length, typically: 45–65 cm",
+   "key_sha256": "694128df2bd94769bb48dc813244367724e8fe4e82f9cea051becfe933a7f012",
+   "note": "'typically … measuring 45–65 […]' matches the number, the unit, the span and the hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings spread, typically: 110–145 cm",
+   "key_sha256": "067cb433880fa3b6f6741ecdbcddb0f57c455a4929c12b5cc525e37443a47ff4",
+   "note": "'with a wingspan […]' falls in the same 'typically' sentence, and the figure is named as the wingspan.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "tail",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A grown bird’s red tail ends in one black band; a young bird’s tail has about six darker bars.",
+   "key_sha256": "efd30ae9462dfa242585d030233a7df32e69b455457d05ed6abbb41ed6c58bd2",
+   "note": "'red tails that […]' (adults) and 'patterned with about […]' (immature birds) are kept, with the 'about'. The 'usually' qualifies how easy adults are to identify, not the band.",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A male may weigh: 690–1,300 g",
+   "key_sha256": "f3f087060e07ce8fa6094567dbc78ed3749f60a47d22ef80c48191470134195a",
+   "note": "'male red-tailed […]' matches the figure, and the hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A female may weigh: 900–2,000 g",
+   "key_sha256": "244dd0335cda1491c57c1aacb8ae37f2bae14172a28bccb2c2824f8ed759374f",
+   "note": "'females from 900 […]', under the same 'may weigh', matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its body is stocky, its wings broad. Most colour forms have a whitish belly crossed by a band of dark brown.",
+   "key_sha256": "9baef1e14e939747a829fa32927ba5e65711f0fe87c7e1516de8f9016160e31e",
+   "note": "'stocky body with […]' support the line.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives in many kinds of country and at many heights: deserts, grasslands, forests, farm fields, towns and cities.",
+   "key_sha256": "f66b468745a227eb5c03e3565aab17abdb7e62bf4a3a408c24ae349e2b3a4ffd",
+   "note": "'wide range of […]'. The line only uses plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is missing where forest is unbroken, and from the high Arctic.",
+   "key_sha256": "0447d77ad78d11594b17c708576e952a9eb60ebc530ed828bd82d754adb0075b",
+   "note": "'absent in areas […]' matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "share",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Rodents in its diet: up to 85%",
+   "key_sha256": "72b3d3ff65e0889045b5b13e51c754b40155c66242336ae72ddcc67cbe8749d7",
+   "note": "'rodents, comprising up […]' gives the figure with its 'up to'. The line claims no more than the source.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It preys on small mammals and, when the chance comes, on fish, birds, amphibians and reptiles too.",
+   "key_sha256": "c78d49cd037a6dccdad377031eda5419a3d430eea8e00f634e4695bfd3410894",
+   "note": "The grounds say it 'preys on small […]'. 'When the chance comes' renders 'opportunistically'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says meadow mice seem to be its staple food.",
+   "key_sha256": "5c0641c93433b5c544b9fc486afaa2de48d9a4b4e5ee6d3ac94249e5c3743fdf",
+   "note": "Fisher 1893 says 'Meadow mice seem to form the staple article of its food'. The hedge 'seem' is kept, and the source and year match the grounds.",
+   "rests_on": [
+    "food10"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book’s writer examined 562 stomachs: 278 held mice, 131 other mammals and 54 poultry or game birds; 89 were empty.",
+   "key_sha256": "a7fa488c4e4254636901eeb93d8676b53ce804fc606595565fa3848246cab366",
+   "note": "The grounds read 'Of 562 stomachs examined by the author, 54 contained poultry or game birds … 278, mice; 131, other mammals … and 89 were empty'. All the line's figures match.",
+   "rests_on": [
+    "food30"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–5 eggs",
+   "key_sha256": "b71e3c63bde51ddc99f616edd50d9699f5f3e48682c27e7af94993e8728501fd",
+   "note": "The grounds say 'A clutch of […]'.",
+   "rests_on": [
+    "wp:Reproduction/p5/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "clutch-lead",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch Also given:: 1–3 eggs",
+   "key_sha256": "eaa235653887502603693eb6e729d1c13775e871c532190ff2ae383f4265b64d",
+   "note": "The grounds say 'a clutch of […]'. The figure and its name match, though the label's 'Also given::' is oddly punctuated.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days till young start leaving: 42–46 days",
+   "key_sha256": "f4998f8824fbc8fb1c075b4e749c2d58c54fd02e3167756fa3755390441161d7",
+   "note": "The grounds say 'After 42 to […]'.",
+   "rests_on": [
+    "wp:Reproduction/p5/s6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest, across: usually 71–97 cm",
+   "key_sha256": "6259e5e27c179e52cab49957699323da2c95b228c79e6bcb2f7240160dfa5559",
+   "note": "The grounds say 'The nest is […]'. 'Usually' keeps the hedge 'generally', and 'across' means the diameter.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The pair builds a nest of sticks in a big tree or on the ledge of a cliff, and may also use things people have built.",
+   "key_sha256": "d3d9cab50780ce958cbc97480829789cce55ddba21b65fccba6cb97bc4219cdd",
+   "note": "The grounds say 'constructs a stick […]'. The line leaves out the heights, and the hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are laid in spring, roughly one every second day. Both parents sit on them.",
+   "key_sha256": "dd9050030fbddb20d072ce439158befa6ca8f6e429ae14d52a900adce39f00a8",
+   "note": "The grounds say 'laid in spring […]' and 'They are incubated […]'.",
+   "rests_on": [
+    "wp:Reproduction/p5/s1",
+    "wp:Reproduction/p5/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Soaring or flapping: usually 32–64 km/h",
+   "key_sha256": "6d3f84f58bf19d375ad4ead9682d31f4fd2f4e44abe640fce15356bbb0a2298e",
+   "note": "The grounds say 'When soaring or […]'. 'Usually' keeps 'typically', and the metric span matches; the source's '(40 mph)' does not bear on the line.",
+   "rests_on": [
+    "wp:Flight/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In a dive it may exceed: 190 […]",
+   "key_sha256": "7df879a5c43e07a2713eee7aa7aee25cdf45b9f5b37febc4e6023dedfbe6ed1d",
+   "note": "The source says \"when diving, may […]\". The line keeps the hedge \"may\" and the figure.",
+   "rests_on": [
+    "wp:Flight/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "call",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its cry is a hoarse, rasping scream of two to three seconds that starts high and slides down: kree-eee-ar.",
+   "key_sha256": "07b778627ee2687962c347df1c83062b7724a86383170a0d80e70e91812de13e",
+   "note": "The source has \"two- to three […]\". The line follows it in plainer words.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "pair",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A pair stays together for life: only when one bird dies does the other take a new mate.",
+   "key_sha256": "7c203972115367182d134eed4eccc2e44fe228891a54c38e5ce77cc062d33dfb",
+   "note": "The source has \"Pairs stay together […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the book’s words are “portions of Mexico”. Eastern North America, the Great Plains, the country west of the Rocky Mountains, the Gulf States and Central America, which the book also names, are not drawn for the book.",
+   "key_sha256": "c9a687c15af7b932a0cd536a1b3405c5a48a58e519bc2c7c6e7eb0cdced24c37",
+   "note": "The legend fills Mexico for \"portions of Mexico\", and under T13 the line under the map may say that the land was filled whole. The map's own list has eastern North America, the Great Plains, west of the Rocky Mountains, the Gulf States and Central America as named in the book and not drawn, and the book does name all of them. The line only reports this. T1 means it is not at fault because T2 or T3 (T3 is not the owner's ruling; I judged by it all the same) could have drawn them otherwise.",
+   "rests_on": [
+    "habitat6",
+    "habitat5",
+    "habitat7",
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its breeding range runs from central Alaska and the Yukon east to Canada’s Maritime Provinces, and south to Florida, Central America and the West Indies.",
+   "key_sha256": "31c962f49b874f5f6592324aa326dbb282a9dfd31cff5289777de802db5e6072",
+   "note": "The source has \"breeds from central […]\". The line leaves some of this out but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In winter it is found from southern Canada southward, through the rest of its breeding range.",
+   "key_sha256": "00ec82ad3b2bb871cf7a77aa7e887ed3fd673769197087103fc0c187cc7f49bc",
+   "note": "The source has \"winter range stretches […]\", which the line restates.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "con-pop",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The United States is estimated to hold about one million of these hawks.",
+   "key_sha256": "9139d3b3fbe31d404c1096f782d16286d02d06dfa8b7f598b85d27af64590e0b",
+   "note": "The source has \"estimated to be […] line keeps both \"estimated\" and \"about\".",
+   "rests_on": [
+    "wp:Use_in_falconry/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "TV shows and other media frequently use its fierce scream for any bird of prey, even one that is no red-tail.",
+   "key_sha256": "f05d4e5170c6b05e2050cf51fb0f1689f3ef1b8b07b55b13ac51347bfa7f629d",
+   "note": "The source has \"frequently used as […]\". \"For any bird of prey\" is a plain rendering of \"generic raptor sound effect\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A famous red-tail of the city, known as Pale Male, bred in crowded Manhattan: the first known to do so in decades.",
+   "key_sha256": "a2adfe84f804d84b85505bc9b7644e88b69e98874ce6c343a6001ba32783228d",
+   "note": "The source has \"the first known […]\". \"Bred\" stands for this.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book says that when others are near it hides its food: it spreads its tail, drops its wings and feeds under that canopy.",
+   "key_sha256": "567ad6791d62babd913392e348ce310f23469cfaba417684e47d2d2209570785",
+   "note": "Fisher's 1893 book, p. 51, says \"When other individuals are near ... covering its food from sight by spreading its tail and dropping the wings ... reaches well back under the canopy\". The year and the kind of source are right.",
+   "rests_on": [
+    "food21"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, named it Falco jamaicensis in 1788; his description goes back to a specimen from Jamaica.",
+   "key_sha256": "e67ffde5e38f8a6dff2a87fcef1d25dae57e910c0741c76bb0c8077630d3d6fe",
+   "note": "Gmelin, German naturalist, 1788, Falco jamaicensis. His description rests on Latham's \"cream-coloured buzzard\", which was 'based on a […]', so the line's 'goes back to' holds.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "People in the United States loosely call three kinds of bird “chickenhawk”, this one among them; yet grown chickens are rarely its prey.",
+   "key_sha256": "3e19cc40ffa9c777cae66504083fb1f582aeaeddb46f0890cdbba919b8bc8013",
+   "note": "'one of three […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1893 book names it Buteo borealis and says it is commonly termed the “Hen Hawk”.",
+   "key_sha256": "3b5c78ee35d61de8edb8a9ff161393e4ff8688b1601560bda1b160665056cb0c",
+   "note": "The 1893 book (Fisher) heads it 'Buteo borealis' and writes \"'Hen Hawk,' as it is commonly termed\".",
+   "rests_on": [
+    "H:s",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "At least 14 subspecies are recognized. One, Harlan’s hawk, is sometimes counted as a species of its own.",
+   "key_sha256": "7c483f2b9ce8a1deb34502fae9be43867137a7175013374765cdbd98d197622d",
+   "note": "'at least 14 […]' and Harlan's hawk 'is sometimes considered […]' are kept with their hedges.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”, a snake for “reptiles” and a frog for “amphibians”.",
+   "key_sha256": "18034265b3d155a90a86806e9917b60d2ba11e80f8d3ace0c18beb8057d35f39",
+   "note": "The pictures are a rat under 'rodents', a snake under 'reptiles' and a frog under 'amphibians'. Each is held as a stand-in for its word, which is what the line says.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "food3",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "false",
+   "line": "The book names “inhabits eastern North America west to the Great Plains, north at least to latitude 60°, and south to eastern Mexico”, and the map does not draw it: the east of a continent, named by the continent, with its limits: a stretch of plains, a line of latitude and, after “south to”, a land; the words name no single land as a place of the bird.",
+   "key_sha256": "a21d418223dea86d08b5761aabef5e6842555c994137b3b9394baf0b90d36a1c",
+   "note": "The book says the bird 'inhabits eastern North America', which gives it as a place of the bird. Entry T2, ruled by the owner, draws 'Eastern N. Am.' as Canada and the United States (main part). The line's claim that the map does not draw these words, and that they name no land as a place, goes against T2.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “the country west of the Rocky Mountains”, and the map does not draw it: said of the western race: a stretch of country told only by a range of mountains (“west of …”).",
+   "key_sha256": "be2629d4cb1e7a105cdb07196c8922410c9999ee46446fd9672acc3ad5d291d7",
+   "note": "'inhabits the country west of the Rocky Mountains' is said of the western race and names only a stretch of country bounded by a mountain range. No land of the set is named in these words.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “found in the Great Plains from Minnesota to Texas, and extends east casually to Illinois”, and the map does not draw it: said of Krider’s race: a stretch of plains with its two ends (“from … to …”), and a state that this race reaches only casually.",
+   "key_sha256": "61c4fecaee7dccc0b5b0297b97051698c3c52424cd7c33f87da6eb0542bd4420",
+   "note": "'found in the Great Plains from Minnesota to Texas, and extends east casually to Illinois' is said of Krider's race. The line describes it rightly: a plains region with its two ends, and a state reached only casually.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “dwells in the lower Mississippi Valley and Gulf States, east to Georgia, and extends casually to Iowa, Illinois, and Pennsylvania”, and the map does not draw it: said of Harlan’s race: the valley of a river, a group of states named for a gulf, a limit (“east to”), and three states that this race reaches only casually.",
+   "key_sha256": "6a2605dd7bd9aaf5d22230171fb6e337aeee1e8424153e8b6af04884022e8aac",
+   "note": "'dwells in the lower Mississippi Valley and Gulf States, east to Georgia, and extends casually to Iowa, Illinois, and Pennsylvania' is said of Harlan's race. The line's account of a valley, a group of states, a limit and casual states matches the words.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "false",
+   "line": "The book names “the other (Buteo borealis costaricensis) in Central America”, and the map does not draw it: said of one race (costaricensis); the words name a whole region of several lands, not a single land.",
+   "key_sha256": "a69e0b8b814d77b76cb0401963c2c7b7754498e117176b048ac1cebc73ad009e",
+   "note": "The book says the race costaricensis occurs 'in Central America', which gives it as a place. Entry T16 draws 'Central America' as the seven lands from Belize to Panama. The line's reason, that the words name a whole region and not a single land, so they are not drawn, goes against T16. T16 is not the owner's ruling, but I judged by it as instructed.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "The main part of the United States, Mexico (whole, though the book names only “portions of Mexico”) and Lower California (as Baja California and Baja California Sur) are filled from an 1893 book; Florida is marked for winter, for the book’s sentence on winter, though the first line below has the bird breed south to Florida. Canada and Alaska and the Caribbean are filled as breeding lands, for two sentences of Wikipedia’s; the second line below has the bird in southern Canada in winter too. The book’s “eastern North America” is not drawn by itself: the words name no single land. Central America is not filled: the first line below names it as a southern end of the breeding range, and the book as the region of one race (costaricensis).",
+   "key_sha256": "cccf0a8ca9e905908776509c5a91538ae5bdfca394888a06851e7eadbb757905",
+   "note": "Most of the note matches the map. Two points are doubtful. It says the book's \"eastern North America\" is not drawn because the words \"name no single land\", yet the owner's entry T2 rules those words drawn as Canada and United States (main part). It also leaves Central America unfilled although the book gives it as costaricensis's region, against the reading in T3, which the owner has not ruled and which I judged by all the same.",
+   "rests_on": [
+    "habitat6",
+    "habitat6",
+    "range7",
+    "range4",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_ecology/p1/s2",
+    "habitat5",
+    "range7",
+    "wp:Distribution_and_ecology/p1/s2",
+    "wp:Distribution_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “as a species its range covers the whole United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "18fee8196ac63eca0cb032a822aa67f0e095b6de8c95662d4f5251993842570b",
+   "note": "\"as a species its range covers the whole United States\" names the land as the bird's range. Filling only the main part claims less than the words, and T14 leaves Alaska and Hawaii as areas of their own.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Western Red-tailed Hawk (Buteo borealis calurus) inhabits the country west of the Rocky Mountains, as well as portions of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "326155db4e6f7e482e2f136f72890f0e3c68c726d5e9d2baf42c01bd849eacc7",
+   "note": "\"inhabits ... as well as portions of Mexico\" says the bird is found in Mexico. The book means only a part of Mexico, but the rule and T6/T7 fill the named land whole.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “one (Buteo borealis lucasanus) on the peninsula of Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7a19240f6ecc3966068645704f06e08a45f2a0e6394204f321c4bb567e5caeec",
+   "note": "\"one (Buteo borealis lucasanus) on the peninsula of Lower California\" (a race that occurs there) names the older name of the peninsula. That peninsula holds the state Baja California, and the book says the bird is found there.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “one (Buteo borealis lucasanus) on the peninsula of Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "101949beee20972a5177ba6a108ec9c0cfc5f310871dcbb408561b5e64f96431",
+   "note": "Same words: the peninsula of Lower California also holds Baja California Sur. A race of the bird occurs there, which carries \"Lives\".",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter a few hardy individuals may occasionally be found north of latitude 42°, but the great majority pass south and spread over the country even into Florida”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "33d8515d7fe1be880ecebdea1bf56e3283a0dbdf8de3f2ca1f9f7b47cc230641",
+   "note": "\"the great majority pass south and spread over the country even into Florida\" does put wintering birds in Florida. But \"even into Florida\" reads much like a limit of the winter spread (\"as far as\"), which the rule does not fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “Alaska” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada and Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0c12649fd8245cfd27fb07df3b07c76ceaf7ae6cada8e7b50d818774046987ff",
+   "note": "\"in most of […]\" places the bird's breeding grounds in Canada and Alaska, so \"Breeds\" is carried for both lands.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "false",
+   "line": "On the map the area “Caribbean” is filled and listed under “Breeds”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4e124ac7cd30e9e578b54d32a200755dfea4dcb59922e9080d5efe5118d7a4a3",
+   "note": "\"breeds ... south to Florida […]\" gives the West Indies only as a limit of the range (\"south to\"). Such words are not drawn, so the Caribbean fill under \"Breeds\" is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The brick-red tail",
+   "key_sha256": "45f2ba6f2bb43d946d3f014b55b6be4e64d085567f447d8208e7ed5eab364e8f",
+   "note": "The part says \"Its name comes from its tail: brick-red all over on top\" and describes the tail bands. The ground \"uniformly brick-red above\" carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p4/s5",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e78f9b2449f146690a4f2f4e6a1b3ca253a0e546b37fd4d38482d43d45b10d14",
+   "note": "Under the title stand the male and female weights (690–1,300 g, 900–2,000 g) and the look (stocky body, broad wings, whitish belly with a dark band). Both are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s3",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label \"On the game card, the nest is:\" stands over \"platform\"; it claims nothing more than the card says.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "27002",
+   "verdict": "true",
+   "line": "Mexico is filled whole, though the book’s words are “portions of Mexico”. Central America is filled as its seven lands, from Belize to Panama, for the book’s words on one race. Eastern North America, the Great Plains, the country west of the Rocky Mountains and the Gulf States, which the book also names, get no fill of their own; the lands of eastern North America, Canada and the main part of the United States, are filled for other words.",
+   "key_sha256": "e5987c75e7a3bd6ba1421a416f2aebfcefe3bcc126c06757752a05e8889dff1c",
+   "note": "The book says \"portions of Mexico\" and \"costaricensis\" \"in Central America\". The map fills Mexico whole and the seven lands by the Central America entry (T3, judged by it although it is not the owner's ruling). The other named regions are listed as not drawn, and Canada and the US main part are filled for other words, as the T2 entry for Eastern N. Am. would fill them.",
+   "rests_on": [
+    "habitat6",
+    "habitat5",
+    "habitat7",
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "27002",
+   "verdict": "true",
+   "line": "The book names “inhabits eastern North America west to the Great Plains, north at least to latitude 60°, and south to eastern Mexico”, and the map does not draw it: no fill rests on these words. The two lands that the east of the continent stands for on this map, Canada and the main part of the United States, are filled already: the United States for the book’s words on the range of the species as a whole, Canada for a sentence of Wikipedia’s. The limits that the words give, a stretch of plains, a line of latitude and, after “south to”, the east of a land, fill nothing.",
+   "key_sha256": "81d19a52f2ae879ca08b2fef71229acc85d3f793ff50d7b995dd419fcdb803c1",
+   "note": "The legend fills the United States (main part) for \"as a species its range covers the whole United States\" and Canada for Wikipedia's \"Canada and Alaska\". The Great Plains, latitude 60° and \"south to eastern Mexico\" are only limits, which fill nothing (T2, T14).",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "27002",
+   "verdict": "true",
+   "line": "The book names “In winter a few hardy individuals may occasionally be found north of latitude 42°, but the great majority pass south and spread over the country even into Florida”, and the map does not draw it: the far end of a spread in one season (“even into”): the book has most of the birds pass south in winter and spread over the country as far as this State, and words of that kind fill no land. The State is not marked for winter; it lies in the main part of the United States, which is filled for other words of the book.",
+   "key_sha256": "c719f9bd0ebc2befb041a67960a8da839a175b03c72412dec3e8387ac6e9eb9e",
+   "note": "\"spread over the country even into Florida\" gives the far end of a spread in winter, which is a limit and is not drawn (T14). Florida lies in the United States (main part), which is filled under Lives for the book's species range.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "27002",
+   "verdict": "true",
+   "line": "The main part of the United States, Mexico (whole, though the book names only “portions of Mexico”), Lower California (as Baja California and Baja California Sur) and Central America (as seven lands, from Belize to Panama, for the book’s words on the race costaricensis) are filled from an 1893 book. Canada and Alaska and the Caribbean are filled as breeding lands, for two sentences of Wikipedia’s; the second line below has the bird in southern Canada in winter too. The book’s “eastern North America” adds no fill of its own: its lands, Canada and the main part of the United States, are filled for other words. Florida carries no mark for winter: the book’s sentence on winter names it only as how far the birds spread, and the first line below has the bird breed south to Florida.",
+   "key_sha256": "a0bc99c24c79858835dd3fcd4345466c0740164f76eaf60c23b651b76d704917",
+   "note": "Each claim matches the legend and its grounds. Canada and Alaska are filled for \"most of their […] … breeding grounds\" and the Caribbean for \"south to … the West Indies\". \"Winter range stretches […]\" stands below, and \"even into Florida\" is only how far the birds spread.",
+   "rests_on": [
+    "habitat6",
+    "habitat6",
+    "range7",
+    "range7",
+    "range4",
+    "wp:Migration/p1/s1",
+    "wp:Distribution_and_ecology/p1/s2",
+    "habitat5",
+    "wp:Distribution_and_ecology/p1/s2",
+    "wp:Distribution_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "7752c77082403da99f55a954231f72771f2b603e8a5d6bc1a13e1c1eeed5d083",
+   "note": "\"the other (Buteo borealis costaricensis) in Central America\" says the race is found there, which carries Lives. Belize is one of the seven lands of the T3 entry; I judged by the entry although it is not the owner's ruling.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "6f4e5a7b84d4efab7e5c8fdda68e8b4008f90c82bfe1896233bd2f0b67b19f47",
+   "note": "\"costaricensis\" is \"in Central America\", and Guatemala is filled under Lives as one of the seven lands of the T3 entry. I judged by the entry, which the owner has not ruled.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "681c7739ea6b63d94aff10805b445a2e4a7e708250ff1fc68caa6a9d433a98cf",
+   "note": "\"costaricensis\" is \"in Central America\", and El Salvador is filled under Lives as one of the seven lands of the T3 entry. I judged by the entry, which the owner has not ruled.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "e8931b54b1ee75b817eb670796bb77026bc35caa467431409e25d588ade14f83",
+   "note": "\"costaricensis\" is \"in Central America\", and Honduras is filled under Lives as one of the seven lands of the T3 entry. I judged by the entry, which the owner has not ruled.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "bd2f268d9b98313ee6fc3e6375fa85507f04e1426eb5506ba35b46fb22251b56",
+   "note": "\"costaricensis\" is \"in Central America\", and Nicaragua is filled under Lives as one of the seven lands of the T3 entry. I judged by the entry, which the owner has not ruled.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "82be2bf481e525c59e5ab24744dcf8a0e3b5975a3ecc12bf1b75da4cdc4c125e",
+   "note": "\"costaricensis\" is \"in Central America\", and Costa Rica is filled under Lives as one of the seven lands of the T3 entry. I judged by the entry, which the owner has not ruled.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the other (Buteo borealis costaricensis) in Central America”. The legend’s word rests on: “Two other races occur in North America south of the Mexican frontier”. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "cc7564b04d08a219b5bad3312456d4095497eb4b0f9ea9873f91dd0cb4b52e0f",
+   "note": "The 1893 book says the race costaricensis \"occur[s] ... in Central America\". That gives the bird as found there, not as a limit, so \"Lives\" is right. Panama is one of the seven lands that the entry (T2) fills for \"Central America\". I judged by that entry although it is a reading by the writers and not the owner's ruling.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo jamaicensis",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "27002",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Breeds”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4e124ac7cd30e9e578b54d32a200755dfea4dcb59922e9080d5efe5118d7a4a3",
+   "note": "\"It breeds ... south to Florida […]\" names the West Indies as an end of the breeding range. Under T12 such an end is filled under \"Breeds\" where it joins the other fills, and the line says it does. That part of T12 is a reading answered on 16 Dec, not the owner's ruling, and I judged by it.",
+   "rests_on": [
+    "wp:Distribution_and_ecology/p1/s2"
+   ]
+  }
+ ]
+}

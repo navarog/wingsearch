@@ -1,0 +1,26 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py.",
+ "bird": "Mergellus albellus",
+ "lines": [
+  {
+   "pointer": "/parts/4/tiles/1/line/say",
+   "kind": "statement",
+   "item": "nest1",
+   "of": [
+    {
+     "article": "Common_merganser",
+     "place": "lead/p1/s3",
+     "words": 6
+    }
+   ],
+   "readings": [
+    {
+     "round": "28002",
+     "verdict": "true",
+     "note": "Judged by both tests of T1. The line uses plain common words with no turn of phrase in either sentence. It says only what the grounds say: 'nests in tree […]' and 'Ducklings leave the […]'; leaving out the 10 weeks is no fault.",
+     "key_sha256": "63d9ba59db0f78a761c09735237d00d669380fd5ec6335572cae4cb33c21e6c4"
+    }
+   ]
+  }
+ ]
+}

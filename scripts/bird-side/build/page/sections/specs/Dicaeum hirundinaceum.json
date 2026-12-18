@@ -339,7 +339,7 @@
     {
      "line": {
       "id": "care1",
-      "say": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed the young, mainly the female.",
+      "say": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed the fledglings, mainly the female.",
       "on": [
        "wp:Breeding/p1/s9",
        "wp:Breeding/p1/s13"

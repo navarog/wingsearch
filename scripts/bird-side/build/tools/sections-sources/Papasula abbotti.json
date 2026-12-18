@@ -1,0 +1,26 @@
+{
+ "bird": "Papasula abbotti",
+ "files": {
+  "sections/wikipedia/Abbott%27s_booby.html": {
+   "url": "https://en.wikipedia.org/wiki/Abbott%27s_booby",
+   "fetched": "2026-12-07T14:18:56Z",
+   "bytes": 261961,
+   "sha256": "ec6cca4618b0601846c41f368c6e7f424859d4126ffe3c52cd63594760cfeca2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q839854.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839854.json",
+   "fetched": "2026-12-05T02:58:39Z",
+   "bytes": 142832,
+   "sha256": "3d7963028516a87d26dd3334de54ead77d087a9b979feb3a43d0b109a868750d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q839854.html": {
+   "url": "https://www.wikidata.org/wiki/Q839854",
+   "fetched": "2026-12-07T14:19:01Z",
+   "bytes": 510600,
+   "sha256": "613f8152abb1efa8fe5e735bf5c8d9278f85c8d0f05b4cae67827388fb4f2963",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py.",
+ "bird": "Hirundo neoxena",
+ "lines": [
+  {
+   "pointer": "/candidates/15/say",
+   "kind": "candidate",
+   "item": null,
+   "of": [
+    {
+     "article": "Abbott%27s_booby",
+     "place": "Ecology/p2/s5",
+     "words": 5
+    },
+    {
+     "article": "Common_yellowthroat",
+     "place": "Distribution_and_habitat/p1/s5",
+     "words": 5
+    },
+    {
+     "article": "Scissor-tailed_flycatcher",
+     "place": "Breeding/p1/s3",
+     "words": 5
+    }
+   ],
+   "readings": [
+    {
+     "round": "28001",
+     "verdict": "doubt",
+     "note": "Judged by both tests. The wording is plain, and 'fed by both […]' are carried. But the grounds say only 'after a further […]' without saying further from what, so the line's 'after hatching' may add a time point the grounds do not name.",
+     "key_sha256": "892d3a276b3405b814e27a5c6959a3c4f6a50f338f65d89fe36309086ee63b38"
+    },
+    {
+     "round": "29002",
+     "verdict": "true",
+     "note": "Both tests hold. The wording is plain, and the line matches the grounds: 'fed by both parents', 'leave the nest […]' and 'stay in the […]'. Dropping 'the nest' and the 35-day independence is a permitted omission.",
+     "key_sha256": "3a5049168d091358c23aa9a50a47f67abbb413eb8d377a9c4214413e3877501b"
+    }
+   ]
+  }
+ ]
+}

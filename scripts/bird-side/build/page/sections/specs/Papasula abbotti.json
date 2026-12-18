@@ -1,0 +1,851 @@
+{
+ "bird": "Papasula abbotti",
+ "slug": "abbotts-booby",
+ "name": "Abbott's Booby",
+ "sources": {
+  "wikipedia": "Abbott%27s_booby",
+  "wikidata": "Q839854"
+ },
+ "why": [
+  "What the article tells first of this bird’s home is that it breeds on one island and nowhere else, and that no other booby is so confined. So the lead is the one island, and under it stand the two early estimates of its breeding pairs on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status, weight and clutch, and on the card’s nest. Where the article gives numbers the page draws them (the days from the egg to a chick that needs no parent, the years of a life). Habitat was one sentence and stands with Range under one title; the map is filled for one sentence alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The booby of one island",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In all the world this seabird nests on one island only: Christmas Island, an Australian territory in the east of the Indian Ocean.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other booby is tied to one single place.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In the past it was spread over much of two oceans, the Indian and the Pacific.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "No population in its family, the sulids, is smaller, and none is better recorded.",
+      "on": [
+       "wp:Population/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The most thorough survey, of 1991, put the estimate at 2,500 breeding pairs, and at 6,000 mature birds in all.",
+      "on": [
+       "wp:Population/p1/s4",
+       "wp:Population/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Breeding pairs, 1967 estimate",
+        "stat": {
+         "id": "pairs67",
+         "fig": "2,300",
+         "unit": "pairs",
+         "as": "2,300 breeding pairs",
+         "on": [
+          "wp:Population/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Breeding pairs by 1983",
+        "other": true,
+        "stat": {
+         "id": "pairs83",
+         "fig": "1,900",
+         "unit": "pairs",
+         "as": "breeding pairs had declined to 1,900",
+         "on": [
+          "wp:Population/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Beak to tail, it can reach",
+       "stat": {
+        "id": "len",
+        "fig": "80",
+        "unit": "cm",
+        "as": "80 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.5",
+        "unit": "kg",
+        "as": "about 1.5 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata’s figure for a grown bird:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "No kind of booby is bigger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The feathers are off-white. Against them stand black wings, a black tail, black patches at the eyes and black marks on the flanks.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The webbed feet are blue. The bill is pale grey on a male and pink on a female, with a black tip.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird wears plumage much like a grown one’s. In other boobies that is not so.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish and squid are its food. It hunts them out at sea, away from the shore.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Feeding range, out from Christmas Island",
+       "stat": {
+        "id": "range-km",
+        "fig": "40–100",
+        "unit": "km",
+        "as": "usually reaches 40–100 km",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Nobody knows its feeding patterns. It is thought to feed at an upwelling in the ocean, 300 km north-west of Christmas Island.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "only one egg",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "56",
+        "unit": "days",
+        "as": "about 56 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Nests above the ground",
+       "stat": {
+        "id": "nest-h",
+        "fig": "10–40",
+        "unit": "m",
+        "as": "10–40 m",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest sits high in a rainforest tree, close to its top.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg weighs 8% as much as the female. Both parents warm it under their webbed feet, in turns of two days at most.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the egg"
+       },
+       {
+        "label": "Time to fledge fully",
+        "stat": {
+         "id": "fledge",
+         "fig": "170",
+         "unit": "days",
+         "as": "170 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ]
+        }
+       },
+       {
+        "label": "More time until independent",
+        "other": true,
+        "stat": {
+         "id": "indep",
+         "fig": "200",
+         "unit": "days",
+         "as": "200 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and life span",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "So big a bird needs a wide open space to take off. That is why it nests near the treetops.",
+      "on": [
+       "wp:Ecology/p1/s3",
+       "wp:Ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Grown birds rarely fight, because they might fall.",
+      "on": [
+       "wp:Ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A loner and a long-distance traveller, it can roam thousands of kilometres away from Christmas Island.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It calls a lot, and in many different ways.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "Mates stay together for life and keep one nest site all that time.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "pair1b",
+      "say": "A breeding round takes 15 to 18 months, and most pairs breed only once in three years.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Age at maturity",
+        "stat": {
+         "id": "mature",
+         "fig": "8",
+         "unit": "years",
+         "as": "around eight years",
+         "on": [
+          "wp:Breeding/p2/s9"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "How old it can get",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "40",
+         "unit": "years",
+         "as": "up to 40 years",
+         "on": [
+          "wp:Breeding/p2/s9"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "su-CXR",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Christmas Island"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Christmas Island is filled whole, though the bird breeds in just a few spots of it.",
+    "on": [
+     "wp:lead/p2/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s: Christmas Island, the one place where the bird breeds. Not filled, for the bird breeds in none of them: Indonesia, where individual birds often show up; mainland Australia, reached by vagrants; Rota, with its single bird; and the South Pacific and the Mascarene Islands, places of the bird’s past.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests in tall trees. They stand in forest on the north coast’s upper terraces, and in the plateau forest of the island’s centre and west.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Individual birds often show up in Indonesia, and vagrants (strays) reach the Australian mainland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Fossils indicate that it once lived in the South Pacific. On the Mascarene Islands, eyewitnesses reported it breeding in the past.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "An Australian Act of 1999 classes it as endangered too.",
+      "on": [
+       "wp:Threats_and_conservation/p8/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "trend1",
+      "say": "Numbers held steady from 1991 to 2002; now they are falling. An estimate: down by more than 80% in the next 120 years.",
+      "on": [
+       "wp:Population/p1/s7",
+       "wp:lead/p3/s1",
+       "wp:Population/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Between 1965 and 1987, mining for phosphate destroyed a third of its nesting habitat.",
+      "on": [
+       "wp:Threats_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Clearings left by logging make the wind in the treetops rougher. Chicks get dislodged, and adults are more likely to fall as they land. It touches 36% of today’s birds.",
+      "on": [
+       "wp:Threats_and_conservation/p1/s4",
+       "wp:Threats_and_conservation/p1/s5",
+       "wp:Threats_and_conservation/p1/s6",
+       "wp:Threats_and_conservation/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Every known nest site lies inside Christmas Island National Park, founded in 1980, which now takes in 60% of the island.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s1",
+       "wp:Threats_and_conservation/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Yellow crazy ants are a lasting danger: the scale insects they farm damage the trees the boobies nest in.",
+      "on": [
+       "wp:Threats_and_conservation/p4/s1",
+       "wp:Threats_and_conservation/p4/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Out in the Pacific, on Rota, a single Abbott’s booby has been seen on and off in a colony of red-footed boobies, from April 2007 until at least 2024.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A bird that falls to the forest’s floor must climb until the wind can lift it off again. If it cannot, it starves.",
+      "on": [
+       "wp:Ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A young bird has to get its very first flight right. One that fails rarely survives.",
+      "on": [
+       "wp:Ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "William Louis Abbott, an American naturalist, collected the first specimen in 1892.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Robert Ridgway described the bird in 1893. Since 1988 it has had a genus all to itself: Papasula holds no other species.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3",
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Papasula likely parted from all the other gannets and boobies about 22 million years ago; a 2011 study that used multiple genes indicated it.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The chick is downy white, with black feathers on the shoulders like a cape.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "Size and look has its four tiles; the grown bird’s colours come first"
+  },
+  {
+   "say": "Of the birds around, only the masked booby resembles it in shape and colours; that one is white all over the body, with black just on the wings.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a line about telling two birds apart at sea; left out for length"
+  },
+  {
+   "say": "Its body is made for flying far.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "left out for length; Behaviour says how far a bird can roam"
+  },
+  {
+   "say": "The feet are black at their outer ends.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length; the line keeps the blue of the feet"
+  },
+  {
+   "say": "The nests are spread in patches that follow the shape of the land, most of them in trees on uneven ground.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "left out for length; Habitat was thin and stands with Range"
+  },
+  {
+   "say": "From April to November, when the trade winds blow, a tree is favoured if the birds can come to it from the north-west.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "left out for length, and the sentence’s words for the wind’s direction can be read two ways"
+  },
+  {
+   "say": "The usual nest trees are Planchonella nitida and Syzygium nervosum; a Tristiropsis acutangula that stands above the canopy is used now and then.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "three Latin names of trees are not for a child of ten"
+  },
+  {
+   "say": "Nesting places are usually at an elevation of 150 m or more.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the sentence does not say what the height is measured from; the height of the nest above the ground is shown as a figure"
+  },
+  {
+   "say": "Its best feeding is in cold water, and that water comes with upwellings rich in nutrients; warmer seas mean fewer young.",
+   "on": [
+    "wp:Threats_and_conservation/p7/s3",
+    "wp:lead/p2/s3"
+   ],
+   "why": "left out for length; Food keeps the one upwelling the article names"
+  },
+  {
+   "say": "From October to April the grown birds are away feeding at sea; one whose chick still depends on it comes back. Father and mother both feed the chick.",
+   "on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A chick is fed by regurgitation, complete during its first fortnight and incomplete later.",
+   "on": [
+    "wp:Ecology/p2/s4"
+   ],
+   "why": "hard words for a child of ten, and the article does not explain them"
+  },
+  {
+   "say": "Mating is usually in April and laying runs from April to July. Hatching falls between June and November, and most chicks first take to the air in December or January.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "a calendar of months; left out for length"
+  },
+  {
+   "say": "Among the other sulids, the time on the egg is 30 days shorter.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "left out for length; the ruler shows the days themselves"
+  },
+  {
+   "say": "Courting birds display to each other face to face. Pairs that succeed are able to nest in every second year, yet many rest a year or more between tries.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "left out for length; the line keeps what most pairs do"
+  },
+  {
+   "say": "A helicopter count of 2002 found 1,500 nest sites.",
+   "on": [
+    "wp:Population/p1/s6"
+   ],
+   "why": "nest sites are not pairs: the figure cannot stand on the ruler of pairs, and the line on 1991 to 2002 says that the numbers held"
+  },
+  {
+   "say": "The fall of today is put down to few young joining the breeders and to the harm that rough wind does to nesting birds.",
+   "on": [
+    "wp:Population/p2/s2"
+   ],
+   "why": "the wind is told under Conservation with its figure"
+  },
+  {
+   "say": "The rough air reaches as far as 300 m downwind of a clearing.",
+   "on": [
+    "wp:Threats_and_conservation/p1/s4"
+   ],
+   "why": "left out for length; the line says what the wind does to the birds"
+  },
+  {
+   "say": "The cyclone of 1988 cost the bird one nest in three, and as many of its fledglings.",
+   "on": [
+    "wp:Threats_and_conservation/p7/s1"
+   ],
+   "why": "Conservation has its four tiles; mining, wind, the park and the ants come first"
+  },
+  {
+   "say": "On about 30% of the old mining land people have tried to bring the forest back, first of all beside old forest, where young trees could break the wind.",
+   "on": [
+    "wp:Threats_and_conservation/p3/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In the 1990s the ants spread over 28% of the forest on the island and killed red crabs. After 2000 they were removed from forest covering 2,800 ha, and their range shrank by 95%; by 2005 it was 300 ha.",
+   "on": [
+    "wp:Threats_and_conservation/p4/s2",
+    "wp:Threats_and_conservation/p4/s3",
+    "wp:Threats_and_conservation/p4/s4",
+    "wp:Threats_and_conservation/p4/s6"
+   ],
+   "why": "a story of the ants more than of the bird; the line on the ants keeps what they do to the nest trees"
+  },
+  {
+   "say": "Fishing boats of Indonesia and Taiwan may catch it by accident or hunt it; nothing of the kind is documented.",
+   "on": [
+    "wp:Threats_and_conservation/p5/s2",
+    "wp:Threats_and_conservation/p5/s3"
+   ],
+   "why": "a risk that the article itself calls undocumented"
+  },
+  {
+   "say": "Records in the Banda Sea point to a range that is larger still, or to breeding colonies nobody knows.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "left out for length; Range keeps Indonesia, the strays and the bird’s past"
+  },
+  {
+   "say": "The first specimen is said to come from Assumption Island; whether it was really an island close by is debated.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length, and one more island that the line under the map would have to explain"
+  },
+  {
+   "say": "Two subspecies are known from old bones alone: one of Mauritius and Rodrigues, named in 2023, and one of Hiva Oa in the Marquesas.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "needs “subspecies” and “subfossil” explained; Range says in plain words that the bird once lived far more widely"
+  },
+  {
+   "say": "The 2011 study found Papasula to be the sister group of all the other gannets and boobies; a study of one gene in 1997 had made it the sister of the gannets instead.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "“sister group” is no word for a child of ten, and the article itself explains the older result away"
+  },
+  {
+   "say": "It stands in Appendix I of CITES.",
+   "on": [
+    "wp:Threats_and_conservation/p8/s1"
+   ],
+   "why": "a list on trade that the article does not explain"
+  },
+  {
+   "say": "Wikidata gives a weight at birth of 112.17 g.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the item does not say whether it is the egg or the hatched chick; the egg’s share of the female’s weight stands in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Abbott's booby”, the revision of 28 October 2026: no sentence gives one. Wikidata, item Q839854, revision 2569283395: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the article does not say in so many words that the bird is named for William Louis Abbott; the page says who collected the first specimen and leaves the rest to the reader.",
+  "Where the first specimen came from: the article gives Assumption Island and adds that a neighbouring island is argued for. The page names neither; the place is among the candidates.",
+  "The weight: the article has about 1.5 kg; Wikidata has 1.482 kg, marked as an adult’s weight, from a paper on body sizes. Both are shown, Wikipedia’s on the face. Wikidata’s second mass, 112.17 g marked birth weight, is not shown.",
+  "The clutch: the article and Wikidata agree on one egg. The article’s figure stands on the face, Wikidata’s behind its “i”.",
+  "The days on the egg: two sentences give 56 days, one with “about”, one with “around”. The figure rests on the first.",
+  "The length: the sentence says the bird can reach 80 cm; that hedge is none the generator knows, so it stands in the name over the figure.",
+  "The counts: 2,300 pairs (1967), 1,900 (1983), 2,500 (1991, with sites not known before), 1,500 nest sites (2002, from a helicopter), and a sentence that the numbers held from 1991 to 2002. They were not all made the same way, and the page does not set the later ones on the ruler. The figure of 1991 could not be a figure of the page in any case: the words before it in its sentence read like a hedge to the generator, and it stands in a line.",
+  "The article calls the bird a large booby in one place and the largest of them all in another; the page says the second.",
+  "Not used: a sentence on a request to mine, whose figure of an area is garbled in the pinned revision.",
+  "The bird on Rota: one sentence tells of one individual photographed in 2007 and seen until 2024 at least, another of a single female seen there recently. The fun fact rests on the first.",
+  "The bird’s relatives: the study of 2011 (many genes) and that of 1997 (one gene) disagree; the page shows the first, as the article does.",
+  "The status: Wikidata’s endangered is of the Red List’s edition 2021.3; the article says the same in two sentences and names no year. The article adds a listing under an Australian Act, which stands beside the status. A sentence that calls the risk of dying out high if the habitat is disturbed further is no listing and is not shown.",
+  "The map rests on one sentence. Filled: Christmas Island (breeds, named). Indonesia was first filled whole as “Lives” (named: one sentence says that individuals are seen there often); in round 601 a second reader doubted that birds seen often carry a fill of the whole land, so the fill was taken out, and the line under the map says that Indonesia is not filled.",
+  "Not filled: mainland Australia (strays only), the Northern Mariana Islands for Rota (one bird, and the set has no area of that name), Guam and Madagascar (named only to say where another island lies), the Seychelles for Assumption Island (a specimen of 1892; no area of that name), Mauritius, Rodrigues and Hiva Oa (subspecies known from old bones), Taiwan (named for its fishing fleet), the Banda Sea and the oceans (no land). Java is named for a stretch of sea off it where the bird is thought to feed; the line on that feeding place leaves the name out, so that the line under the map need not explain one more land.",
+  "Food pictures: the build holds no picture of a fish or of a squid, so the food is said in a line and the part has no picture.",
+  "The card prints a wingspan of 190 cm, the habitat wetland and the continent Oceania; the page shows the card’s nest alone."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Threats_and_conservation/p8/s1",
+   "why": "the same Red List status as Wikidata’s (endangered) and no year; its other half is a list on trade, not the Red List"
+  }
+ ]
+}

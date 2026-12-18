@@ -196,7 +196,9 @@
      }
     }
    ],
-   "with": ["habitat"],
+   "with": [
+    "habitat"
+   ],
    "title": "Food and feeding grounds"
   },
   {
@@ -261,7 +263,7 @@
      },
      "more": {
       "id": "nest1b",
-      "say": "Both parents feed the young. The stork has even been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
+      "say": "Both parents feed the young. The stork has been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
       "on": [
        "wp:lead/p2/s5",
        "wp:Behaviour/p2/s4"

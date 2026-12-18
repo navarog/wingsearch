@@ -1,0 +1,36 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py.",
+ "bird": "Aramus guarauna",
+ "lines": [
+  {
+   "pointer": "/parts/4/tiles/3/ruler/note",
+   "kind": "small line",
+   "item": "note-3",
+   "of": [
+    {
+     "article": "Abbott%27s_booby",
+     "place": "Ecology/p2/s5",
+     "words": 5
+    },
+    {
+     "article": "Common_yellowthroat",
+     "place": "Distribution_and_habitat/p1/s5",
+     "words": 5
+    },
+    {
+     "article": "Scissor-tailed_flycatcher",
+     "place": "Breeding/p1/s3",
+     "words": 5
+    }
+   ],
+   "readings": [
+    {
+     "round": "28001",
+     "verdict": "true",
+     "note": "Both conditions hold: the line is a plain statement in common words, and it matches the ground \"They are fed […]\" without adding anything.",
+     "key_sha256": "07c36ca82dcbd6bf84e863d3fc607200a6590ef79460a6e92dc065b90c92f76f"
+    }
+   ]
+  }
+ ]
+}

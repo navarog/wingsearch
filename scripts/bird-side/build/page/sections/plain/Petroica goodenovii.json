@@ -1,0 +1,56 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py.",
+ "bird": "Petroica goodenovii",
+ "lines": [
+  {
+   "pointer": "/candidates/18/say",
+   "kind": "candidate",
+   "item": null,
+   "of": [
+    {
+     "article": "New_Holland_honeyeater",
+     "place": "Description/p1/s2",
+     "words": 6
+    }
+   ],
+   "readings": [
+    {
+     "round": "28002",
+     "verdict": "true",
+     "note": "Both checks hold. The wording is plain, with no turn of phrase. The content matches the grounds: 'very active', 'reported as being […]' for the female, and 'more wary of […]' for the male. The plural restates the source's generic 'the female' and keeps its 'reported' hedge.",
+     "key_sha256": "f501be7e63f2247591038b0d3a118eddded8b1e96c33104286da3ffade846ca8"
+    }
+   ]
+  },
+  {
+   "pointer": "/parts/4/tiles/2/more/say",
+   "kind": "statement",
+   "item": "eggs1b",
+   "of": [
+    {
+     "article": "Abbott%27s_booby",
+     "place": "Ecology/p2/s5",
+     "words": 5
+    },
+    {
+     "article": "Common_yellowthroat",
+     "place": "Distribution_and_habitat/p1/s5",
+     "words": 5
+    },
+    {
+     "article": "Scissor-tailed_flycatcher",
+     "place": "Breeding/p1/s3",
+     "words": 5
+    }
+   ],
+   "readings": [
+    {
+     "round": "28001",
+     "verdict": "true",
+     "note": "Both tests hold. The line is plain wording with no turn of phrase, and it rests on the grounds: 'Females alone… incubate' backs the female sitting on the eggs, and 'both sexes feed […]' backs the second part. Leaving out the brood patches is not a fault.",
+     "key_sha256": "a4c8695a570c40fe98fc1b3cba8d9493622bcd2ea476b25ab90aaf051492f625"
+    }
+   ]
+  }
+ ]
+}

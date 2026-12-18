@@ -341,7 +341,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed the young, mainly the female.",
+   "line": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed […], mainly the female.",
    "key_sha256": "e2d46f5e06e57afebaad47e42b19c9e7e0d77fc47bc1f5f775705595723a035a",
    "note": "\"built by the […]\" and \"fed by both […]\" match the line.",
    "rests_on": [
@@ -847,6 +847,20 @@
    "rests_on": [
     "voice2",
     "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dicaeum hirundinaceum",
+   "fact": "care1",
+   "kind": "say",
+   "round": "29001",
+   "verdict": "true",
+   "line": "The female builds the nest; the male goes with her but helps only very occasionally. Both parents feed the fledglings, mainly the female.",
+   "key_sha256": "97888a99b930544a3fe7571e221fbbab0a74a8316b639c025e5e0acc64442eaf",
+   "note": "The grounds say 'The nest is […]' and 'fed by both […]'. 'Helps only very occasionally' adds no claim beyond 'assists very occasionally'.",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s13"
    ]
   }
  ]

@@ -1271,15 +1271,32 @@ class TheRecord(unittest.TestCase):
         the record and of the build's own lists (FACTS.tsv, PAGE-TEXTS.tsv, the measures, the specs, the readings, the
         lists of labels): no sentence of %d words or more of any pinned article stands whole in one, word after word.
         Let through: the words of a block the page shows as Wikipedia's own (one sentence or less, marked CC BY-SA 4.0),
-        where the record says what the page shows.""" % A_SENTENCE_FROM
+        where the record says what the page shows. And since the eleventh build (answered on 16 Dec 2026): a sentence
+        of five, six or seven words of ANOTHER bird's article, where it stands in a line of a page's own wording that a
+        second reader has read and the page's record of plain sentences says "true" on the line's present words and
+        ground (tools/sections_plain.py, let_through: the one function that this test and the hand-over's check both
+        ask). Each such place is printed and counted. From eight words on, for a sentence of the page's own bird's
+        article, and wherever no such reading stands, a sentence is named as before.""" % A_SENTENCE_FROM
+        import sections_plain
         show = Shown(self)
         blocks = [overlap.words(f['shown']) for b, _ in built() for f in b.facts if f['kind'] == 'wpq']
         in_a_block = lambda sw: any(' '.join(sw) in ' '.join(bw) for bw in blocks)
+        article_of = {b.slug: os.path.basename(b.wp_file)[:-len('.html')] for b, _ in built()}
         files = record_files()
         self.assertGreater(len(files), 10)
+        plain = 0
         for path in files:
-            for slug, sid, sw in sentences_whole_in(slurp(path)):
+            text = slurp(path)
+            found = sentences_whole_in(text)
+            read = sections_plain.let_through(OUT, path, text, [(None, article_of[slug], sid, sw) for slug, sid, sw in found], build=WS, sources=SRC) if found else []
+            for (slug, sid, sw), through in zip(found, read):
+                if through is not None and not in_a_block(sw):
+                    plain += 1
+                    print(through.said(os.path.relpath(path, WS)))
+                    continue
                 show(in_a_block(sw), '%s holds a sentence of Wikipedia’s whole (%s %s): “%s …”' % (os.path.relpath(path, WS), slug, sid, ' '.join(sw[:4])))
+        if plain:
+            print('short sentences of another bird’s article (%d to %d words) in a line that a second reader has read “true”, let through: %d' % (A_SENTENCE_FROM, overlap.IN_ORDER_FROM - 1, plain))
         show.done()
 
     def test_every_passage_of_a_book_was_read_a_second_time_against_its_picture(self):

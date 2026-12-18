@@ -1,0 +1,56 @@
+{
+ "about": "The record of plain sentences of this bird’s page. A line of the page’s own wording that holds, word for word, a sentence of five, six or seven words of another bird’s article is named by the pointer of the line in the page’s spec; “of” names each such sentence by its article, its place and its count of words, never by its words. A second reader was given the line and its ground and was asked whether it is a plain statement of fact in common words that says only what its ground says; “key_sha256” holds the reading to the very words read and the ground they rest on (tools/sections_plain.py says how it is made), and a key is read once. Written by tools/sections_plain.py.",
+ "bird": "Poecile gambeli",
+ "lines": [
+  {
+   "pointer": "/parts/0/tiles/2/line/say",
+   "kind": "statement",
+   "item": "lead3",
+   "of": [
+    {
+     "article": "New_Holland_honeyeater",
+     "place": "Description/p1/s2",
+     "words": 6
+    }
+   ],
+   "readings": [
+    {
+     "round": "28002",
+     "verdict": "true",
+     "note": "Judged by both tests of T1: the line is a plain statement in common words, and it keeps the source's claims, including 'very active', grasping small twigs and the hedge 'often' on hanging upside down. Dropping 'can be found' adds nothing the grounds do not say.",
+     "key_sha256": "36ac5dc1e2bd5a1c661bbe27bb55297fbe510ca86baca25a100e23380125c3d9"
+    }
+   ]
+  },
+  {
+   "pointer": "/parts/4/tiles/2/more/say",
+   "kind": "statement",
+   "item": "eggs1b",
+   "of": [
+    {
+     "article": "Abbott%27s_booby",
+     "place": "Ecology/p2/s5",
+     "words": 5
+    },
+    {
+     "article": "Common_yellowthroat",
+     "place": "Distribution_and_habitat/p1/s5",
+     "words": 5
+    },
+    {
+     "article": "Scissor-tailed_flycatcher",
+     "place": "Breeding/p1/s3",
+     "words": 5
+    }
+   ],
+   "readings": [
+    {
+     "round": "28001",
+     "verdict": "true",
+     "note": "Both tests hold. The facts match the grounds: 'monogamously, producing 1 […]', 'Incubation by the female' and 'stay in […]… fed by both parents'. Each sentence is a plain statement in common words, with no turn of phrase of its own.",
+     "key_sha256": "17a4e933a4508fce3edcc96f100df08c6cc7aeef79dca0a3fa8d4fd408206e6a"
+    }
+   ]
+  }
+ ]
+}

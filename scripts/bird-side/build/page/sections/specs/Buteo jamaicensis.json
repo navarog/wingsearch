@@ -1,0 +1,951 @@
+{
+ "bird": "Buteo jamaicensis",
+ "slug": "red-tailed-hawk",
+ "name": "Red-Tailed Hawk",
+ "sources": {
+  "wikipedia": "Red-tailed_hawk",
+  "wikidata": "Q457471"
+ },
+ "why": [
+  "The article names the bird for its tail and calls it one of the commonest hawks of its continent, so the lead is the red tail, with the bird’s length set against its spread wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is long (155 sentences), so the page is a choice: rulers and figures where it gives numbers (weights, the share of rodents, the clutch, the nest, the speeds), and the report of 1893 beside it where its writer knew a thing at first hand (562 stomachs, the bird that hides its food, the name “Hen Hawk”). The map takes the United States, Mexico, Lower California and Central America from the book’s words, and Canada, Alaska and the Caribbean from two sentences of the article; Florida, which the book’s sentence on winter names, has no mark of its own."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The brick-red tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among the commonest hawks of North America. Its name comes from its tail: brick-red all over on top, light buff-orange underneath.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p4/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, typically",
+        "stat": {
+         "id": "len",
+         "fig": "45–65",
+         "unit": "cm",
+         "as": "measuring 45–65 cm",
+         "on": [
+          "wp:lead/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings spread, typically",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "110–145",
+         "unit": "cm",
+         "as": "wingspan from 110–145 cm",
+         "on": [
+          "wp:lead/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail",
+      "say": "A grown bird’s red tail ends in one black band; a young bird’s tail has about six darker bars.",
+      "on": [
+       "wp:Description/p5/s1",
+       "wp:Description/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male may weigh",
+        "stat": {
+         "id": "w-m",
+         "fig": "690–1,300",
+         "unit": "g",
+         "as": "may weigh from 690 to 1,300 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female may weigh",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "900–2,000",
+         "unit": "g",
+         "as": "females from 900 to 2,000 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is stocky, its wings broad. Most colour forms have a whitish belly crossed by a band of dark brown.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of country and at many heights: deserts, grasslands, forests, farm fields, towns and cities.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is missing where forest is unbroken, and from the high Arctic.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s4",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "reptiles",
+        "to": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "amphibians"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”, a snake for “reptiles” and a frog for “amphibians”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Rodents in its diet",
+       "stat": {
+        "id": "share",
+        "fig": "85",
+        "unit": "%",
+        "as": "up to 85%",
+        "on": [
+         "wp:Diet/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It preys on small mammals and, when the chance comes, on fish, birds, amphibians and reptiles too.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1893 book says meadow mice seem to be its staple food.",
+      "on": [
+       "food10"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "The book’s writer examined 562 stomachs: 278 held mice, 131 other mammals and 54 poultry or game birds; 89 were empty.",
+      "on": [
+       "food30"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–5",
+        "unit": "eggs",
+        "as": "one to five eggs",
+        "on": [
+         "wp:Reproduction/p5/s1"
+        ]
+       },
+       "also": {
+        "label": "Also given:",
+        "stat": {
+         "id": "clutch-lead",
+         "fig": "1–3",
+         "unit": "eggs",
+         "as": "one to three eggs",
+         "on": [
+          "wp:lead/p2/s6"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Days till young start leaving",
+       "stat": {
+        "id": "leave",
+        "fig": "42–46",
+        "unit": "days",
+        "as": "42 to 46 days",
+        "on": [
+         "wp:Reproduction/p5/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "The nest, across",
+       "stat": {
+        "id": "nest-w",
+        "fig": "71–97",
+        "unit": "cm",
+        "as": "generally 71 to 97 cm",
+        "on": [
+         "wp:Reproduction/p3/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The pair builds a nest of sticks in a big tree or on the ledge of a cliff, and may also use things people have built.",
+      "on": [
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid in spring, roughly one every second day. Both parents sit on them.",
+      "on": [
+       "wp:Reproduction/p5/s1",
+       "wp:Reproduction/p5/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Soaring or flapping",
+        "stat": {
+         "id": "speed",
+         "fig": "32–64",
+         "unit": "km/h",
+         "as": "typically travels from 32 to 64 km/h",
+         "on": [
+          "wp:Flight/p1/s4"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "In a dive it may exceed",
+        "other": true,
+        "stat": {
+         "id": "dive",
+         "fig": "190",
+         "unit": "km/h",
+         "as": "may exceed 190 km/h",
+         "on": [
+          "wp:Flight/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "Its cry is a hoarse, rasping scream of two to three seconds that starts high and slides down: kree-eee-ar.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair",
+      "say": "A pair stays together for life: only when one bird dies does the other take a new mate.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat6",
+       "from": "as a species its range covers the whole United States",
+       "to": "as a species its range covers the whole United States"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat6",
+       "from": "The Western Red-tailed Hawk",
+       "to": "as well as portions of Mexico"
+      }
+     },
+     {
+      "area": [
+       "MX-BCN",
+       "MX-BCS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range7",
+       "from": "one (Buteo borealis lucasanus) on the peninsula of Lower California",
+       "to": "one (Buteo borealis lucasanus) on the peninsula of Lower California"
+      }
+     },
+     {
+      "area": [
+       "BLZ",
+       "GTM",
+       "SLV",
+       "HND",
+       "NIC",
+       "CRI",
+       "PAN"
+      ],
+      "kind": "lives",
+      "ruled": "Central America",
+      "word": {
+       "id": "map5",
+       "word": "range7",
+       "from": "the other (Buteo borealis costaricensis) in Central America",
+       "to": "the other (Buteo borealis costaricensis) in Central America"
+      },
+      "why": {
+       "id": "map5w",
+       "quote": "range7",
+       "from": "Two other races occur in North America south of the Mexican frontier",
+       "to": "Two other races occur in North America south of the Mexican frontier"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat5",
+       "from": "inhabits eastern North America",
+       "to": "south to eastern Mexico"
+      },
+      "why": "no fill rests on these words. The two lands that the east of the continent stands for on this map, Canada and the main part of the United States, are filled already: the United States for the book’s words on the range of the species as a whole, Canada for a sentence of Wikipedia’s. The limits that the words give, a stretch of plains, a line of latitude and, after “south to”, the east of a land, fill nothing"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat6",
+       "from": "the country west of the Rocky Mountains",
+       "to": "the country west of the Rocky Mountains"
+      },
+      "why": "said of the western race: a stretch of country told only by a range of mountains (“west of …”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat7",
+       "from": "found in the Great Plains",
+       "to": "casually to Illinois"
+      },
+      "why": "said of Krider’s race: a stretch of plains with its two ends (“from … to …”), and a state that this race reaches only casually"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range6",
+       "from": "dwells in the lower Mississippi Valley",
+       "to": "Pennsylvania"
+      },
+      "why": "said of Harlan’s race: the valley of a river, a group of states named for a gulf, a limit (“east to”), and three states that this race reaches only casually"
+     },
+     {
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "In winter a few hardy individuals",
+       "to": "even into Florida"
+      },
+      "why": "the far end of a spread in one season (“even into”): the book has most of the birds pass south in winter and spread over the country as far as this State, and words of that kind fill no land. The State is not marked for winter; it lies in the main part of the United States, which is filled for other words of the book"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though the book’s words are “portions of Mexico”. Central America is filled as its seven lands, from Belize to Panama, for the book’s words on one race. Eastern North America, the Great Plains, the country west of the Rocky Mountains and the Gulf States, which the book also names, get no fill of their own; the lands of eastern North America, Canada and the main part of the United States, are filled for other words.",
+    "on": [
+     "habitat6",
+     "habitat5",
+     "habitat7",
+     "range6",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "su-USK"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Migration/p1/s1",
+      "from": "Canada",
+      "to": "Alaska"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_ecology/p1/s2",
+      "from": "West Indies"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States, Mexico (whole, though the book names only “portions of Mexico”), Lower California (as Baja California and Baja California Sur) and Central America (as seven lands, from Belize to Panama, for the book’s words on the race costaricensis) are filled from an 1893 book. Canada and Alaska and the Caribbean are filled as breeding lands, for two sentences of Wikipedia’s; the second line below has the bird in southern Canada in winter too. The book’s “eastern North America” adds no fill of its own: its lands, Canada and the main part of the United States, are filled for other words. Florida carries no mark for winter: the book’s sentence on winter names it only as how far the birds spread, and the first line below has the bird breed south to Florida.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map5",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "nd1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range runs from central Alaska and the Yukon east to Canada’s Maritime Provinces, and south to Florida, Central America and the West Indies.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter it is found from southern Canada southward, through the rest of its breeding range.",
+      "on": [
+       "wp:Distribution_and_ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con-pop",
+      "say": "The United States is estimated to hold about one million of these hawks.",
+      "on": [
+       "wp:Use_in_falconry/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "TV shows and other media frequently use its fierce scream for any bird of prey, even one that is no red-tail.",
+      "on": [
+       "wp:Vocalization/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A famous red-tail of the city, known as Pale Male, bred in crowded Manhattan: the first known to do so in decades.",
+      "on": [
+       "wp:Distribution_and_ecology/p3/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1893 book says that when others are near it hides its food: it spreads its tail, drops its wings and feeds under that canopy.",
+      "on": [
+       "food21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, named it Falco jamaicensis in 1788; his description goes back to a specimen from Jamaica.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "People in the United States loosely call three kinds of bird “chickenhawk”, this one among them; yet grown chickens are rarely its prey.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1893 book names it Buteo borealis and says it is commonly termed the “Hen Hawk”.",
+      "on": [
+       "H:s",
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "At least 14 subspecies are recognized. One, Harlan’s hawk, is sometimes counted as a species of its own.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Often it watches from a high perch, then swoops down to seize its prey.",
+   "on": [
+    "wp:Diet/p3/s2"
+   ],
+   "why": "read true in the first round; taken out afterwards to keep the page near 900 words, when the map’s two lines grew"
+  },
+  {
+   "say": "In cities, poisoned bait and rat traps put out against rodents are a threat to hawks.",
+   "on": [
+    "wp:Distribution_and_ecology/p4/s2"
+   ],
+   "why": "read true in the first round; taken out afterwards to keep the page near 900 words"
+  },
+  {
+   "say": "An 1893 book gives its length as 19 to 25 inches and its “extent” as 49 to 58 inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s spans stand on the lead’s ruler; the book stands on the page with its stomachs, the hidden meal and the name; left out to keep the page near 900 words"
+  },
+  {
+   "say": "Forest cleared in the Northeast gave it hunting grounds, and woodlots that were kept gave it places to nest.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s3"
+   ],
+   "why": "left out to keep the page near 900 words; Conservation keeps its numbers and the threat in cities"
+  },
+  {
+   "say": "It also looks out for prey as it flies, and may take a bird on the wing or chase prey over the ground.",
+   "on": [
+    "wp:Diet/p3/s3"
+   ],
+   "why": "the second way of hunting; cut for length"
+  },
+  {
+   "say": "Even a lot of human bustle seems not to trouble it: it can nest and live close to great numbers of people.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s6"
+   ],
+   "why": "the fun fact on the hawk of Manhattan shows it; left out to keep the page near 900 words"
+  },
+  {
+   "say": "Red-tails have been seen hunting in pairs. That may mean the two stalk a tree from opposite sides and so surround a tree squirrel: flushed by one hawk, it is almost bound to be caught by the other.",
+   "on": [
+    "wp:Diet/p3/s4",
+    "wp:Diet/p3/s5"
+   ],
+   "why": "a good scene, but 37 words; left out to keep the page near 900 words"
+  },
+  {
+   "say": "The 1893 book says careful stomach examination has shown that poultry and game birds are not more than 10 per cent of this hawk’s food.",
+   "on": [
+    "food31"
+   ],
+   "why": "the book’s count of 562 stomachs, under Food, shows the same with its own numbers (54 held poultry or game birds)"
+  },
+  {
+   "say": "The United States has fewer than 5,000 falconers, so whatever effect they have on the hawk’s numbers is negligible. A hawk that eats a rodent which has taken rat poison can be affected too.",
+   "on": [
+    "wp:Use_in_falconry/p1/s4",
+    "wp:Distribution_and_ecology/p4/s3"
+   ],
+   "why": "the lines on its numbers and on poison in cities stand; these second halves were cut for length"
+  },
+  {
+   "say": "The way people settled the land is part of why it is so widespread in North America. It commonly hunts in one of two ways. Its legs and feet are yellow. In late autumn most migrants go no farther than southern Mexico.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s2",
+    "wp:Diet/p3/s1",
+    "wp:Description/p4/s8",
+    "wp:Migration/p2/s2"
+   ],
+   "why": "four half-lines cut from lines that stand, for length"
+  },
+  {
+   "say": "Another sentence has the spread wings at 105 to 141 cm; a male can reportedly be 45 to 60 cm long and a female 48 to 65 cm.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the opening’s spans of length and wings stand on the lead’s ruler; a second pair of spans for the same two things would only crowd it (said in doubts)"
+  },
+  {
+   "say": "A female outweighs a male by about 25%; elsewhere the article has her up to 25% larger.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s1"
+   ],
+   "why": "the ruler of the two weights shows it; left out to keep the page under 56 statements"
+  },
+  {
+   "say": "Eleven studies taken together give a mean of 837 g for males and 1,040.7 g for females, some 15% under weights published before.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "means of several studies; the two spans on the ruler are plainer"
+  },
+  {
+   "say": "The western birds vary most: light, dark and in-between forms, the last two making 10–20% of them.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The eye is yellowish at first and slowly turns reddish-brown as the bird matures, over 3–4 years.",
+   "on": [
+    "wp:Description/p5/s3",
+    "wp:Description/p5/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Best of all it likes fields mixed with forest, where trees or high bluffs may serve as perches. Only the peregrine falcon uses more kinds of country in North America.",
+   "on": [
+    "wp:Distribution_and_ecology/p2/s1",
+    "wp:Distribution_and_ecology/p2/s3"
+   ],
+   "why": "Habitat has its three lines; left out for length"
+  },
+  {
+   "say": "In cities, brown rats and rock pigeons, both common prey, may keep its numbers up.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s7"
+   ],
+   "why": "left out for length; the line on cities stands"
+  },
+  {
+   "say": "Highways lined with utility poles made perfect ground for hunting from a perch; trees that spread over the Great Plains in the last century let it spread west.",
+   "on": [
+    "wp:Distribution_and_ecology/p3/s5",
+    "wp:Distribution_and_ecology/p3/s4"
+   ],
+   "why": "the line on settlement under Conservation says the same kind of thing; left out for length"
+  },
+  {
+   "say": "The prey reported most often is mice, gophers, voles, chipmunks and squirrels of the ground and of trees.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the figure and the two lines of Food say rodents; a list of them is long"
+  },
+  {
+   "say": "On Caribbean islands, exceptionally, reptiles are most of its prey: lizards and snakes, for instance.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "left out for length; the map’s Caribbean now rests on the sentence about the breeding range, after a reader doubted a fill that rested on this sentence about food"
+  },
+  {
+   "say": "It can kill animals that easily outweigh most red-tails: a grown black-tailed jackrabbit, a striped skunk, a western diamondback rattlesnake.",
+   "on": [
+    "wp:Diet/p2/s1"
+   ],
+   "why": "a fourth fun fact; the scream, the city hawk and the book’s hidden meal were chosen"
+  },
+  {
+   "say": "It eats carrion if it must, though not by choice; in winter a captive bird gets through about 135 g of food a day, on average.",
+   "on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Hawks have been watched following American badgers to catch what they flush; several crows together can drive a hawk from a carcass, and eagles may steal its kills.",
+   "on": [
+    "wp:Diet/p5/s2",
+    "wp:Diet/p5/s3",
+    "wp:Diet/p5/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Great horned owls cannot build nests and typically take over a red-tail’s; the hawks then build anew, typically within a kilometre.",
+   "on": [
+    "wp:Reproduction/p4/s3",
+    "wp:Reproduction/p4/s5",
+    "wp:Reproduction/p4/s6"
+   ],
+   "why": "a good story, but it needs three lines to tell; left out for length"
+  },
+  {
+   "say": "Courting birds circle widely with shrill cries; the male dives steeply and climbs again, and sometimes briefly grips her talons with his own.",
+   "on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s7"
+   ],
+   "why": "Behaviour has its four tiles; left out for length"
+  },
+  {
+   "say": "Twigs make the nest; its lining is plant matter such as pine needles, bark, husks and corn cobs. In height it can reach 90 cm.",
+   "on": [
+    "wp:Reproduction/p3/s3",
+    "wp:Reproduction/p3/s2"
+   ],
+   "why": "left out for length; the nest’s width stands as a figure"
+  },
+  {
+   "say": "The mother broods the chicks while the father brings most of the food; it takes some 10 weeks until the young can fly and hunt, and 6 to 7 weeks or so later they catch prey of their own.",
+   "on": [
+    "wp:Reproduction/p5/s4",
+    "wp:Reproduction/p5/s7",
+    "wp:Reproduction/p5/s8"
+   ],
+   "why": "Nesting has its figures and two lines; left out for length"
+  },
+  {
+   "say": "Soaring, it flaps as little as it can, to save energy; in a wind it now and then hovers on beating wings.",
+   "on": [
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3"
+   ],
+   "why": "the two speeds stand on a ruler; left out for length"
+  },
+  {
+   "say": "People often liken the cry to a steam whistle; close by it croaks guh-runk, and young may wail klee-uk for food.",
+   "on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5"
+   ],
+   "why": "the main cry stands in a line and in a fun fact; left out for length"
+  },
+  {
+   "say": "It migrates only in part: most birds of Canada and Alaska leave their breeding grounds almost entirely, while on northern coasts they usually stay. Hawk watches have counted up to 15,000 in an autumn at Duluth’s Hawk Ridge, and up to 19,000 in a spring at Derby Hill.",
+   "on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p2/s4"
+   ],
+   "why": "Range has its map and two lines; the first sentence fills Canada and Alaska on the map; left out for length"
+  },
+  {
+   "say": "In the United States, most hawks that falconers catch are red-tails: common birds, and easily trained. Falconers usually fly them at ground game such as squirrels and rabbits.",
+   "on": [
+    "wp:lead/p3/s3",
+    "wp:Use_in_falconry/p2/s1"
+   ],
+   "why": "left out for length; the line on its numbers names the falconers"
+  },
+  {
+   "say": "Many indigenous peoples of America hold its feathers sacred; a law on eagle feathers governs who may have them.",
+   "on": [
+    "wp:lead/p3/s4",
+    "wp:Feathers_and_Native_American_use/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A treaty on migratory birds protects it by law in the United States, Canada and Mexico.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "left out to keep the page under 56 statements; Conservation has its four tiles"
+  },
+  {
+   "say": "Buteo is Latin for buzzard; birds of this genus are called buzzards in Europe and hawks in North America. The word jamaicensis points to Jamaica, the island.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the first line of Its names already tells of the specimen from Jamaica; left out for length"
+  },
+  {
+   "say": "The 1893 book says its large size, its wide distribution and its habit of hunting over open ground get it noticed by the most indifferent observer, and calls its note penetrating but not unpleasant.",
+   "on": [
+    "habits1",
+    "voice1"
+   ],
+   "why": "left out for length; the book stands on the page with the stomachs, the hidden meal, the name and its measures"
+  },
+  {
+   "say": "The 1893 book says that in the warmer parts of the year it feeds quite extensively on snakes and frogs, and that hard pressed by hunger it will eat almost any animal life, even offal or carrion.",
+   "on": [
+    "food8",
+    "food3"
+   ],
+   "why": "left out for length; the book’s staple food and its count of stomachs stand"
+  },
+  {
+   "say": "The 1893 book treats Harlan’s bird as one race of this hawk and says that until recently it was considered a good species.",
+   "on": [
+    "range6"
+   ],
+   "why": "the last line of Its names says the same of today; the book’s words on this race stand in the map’s box, among the places not drawn"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "Length and wings: the article’s opening gives 45–65 cm and 110–145 cm, both under one “typically”; its Description gives the wings at 105 to 141 cm and the length by sex (45 to 60 and 48 to 65 cm, as reported). The opening’s pair stands on the lead’s ruler, with “typically” in the rows’ names; the other pair is under candidates. The game card prints a wingspan of 124 cm, which the page does not show. The 1893 book’s 19 to 25 inches and 49 to 58 inches (its “extent”) are under candidates, in the book’s own inches: left out for length.",
+  "The clutch: the Reproduction section says one to five eggs, the article’s opening one to three. The first is the figure; the second stands under it, after the words “Also given:”.",
+  "Subspecies: the opening says 14, the Taxonomy section at least 14. The line says “at least 14”.",
+  "Pairs: the opening says flatly that a pair lasts for life; the Reproduction section says “for many years” and “in general”. The line rests on the opening.",
+  "The map, the book’s part. The United States is filled for the book’s words that as a species its range covers the whole United States (habitat6): words that hold the land’s own name. The area is the main part (su-USB): the smaller of the two areas that hold the name, and the one the same book’s words fill on the Broad-winged Hawk’s and the Mississippi Kite’s pages. I was not sure here: the guide’s sentence on a land that the set has twice gives the whole land (with Alaska and Hawaii) where the book names no far part by itself, and the book says “the whole United States”. No source names Hawaii for the bird; Alaska is filled for a sentence of the article.",
+  "Mexico is filled whole for “portions of Mexico”, which the book says of its western race (Buteo borealis calurus); the legend shows the race’s name with the words. The book’s “south to eastern Mexico”, said of the eastern bird, is a limit and stands among the places not drawn.",
+  "Lower California is filled for the book’s words on one further race (lucasanus), as the older name of the peninsula whose two states the map’s set has (Baja California, Baja California Sur); both were read true. Central America was not filled at first, though the same sentence of the book places the race costaricensis there and the article ends the breeding range there. Three things had been tried or looked at. (1) The book’s words as the set’s area of that name: read false in round 601, because that area also holds Mexico and, to that reader, the book’s words set the two apart. (2) The same area for the article’s sentence (wp:Distribution_and_ecology/p1/s2, clause “end”): the generator refuses it, as a fill that would paint over the book’s Mexico (by the map rule a finer fill keeps its kind inside a coarser one, so I think the refusal is wider than it need be; I did not work around it). (3) The seven lands that the name holds apart from Mexico, as one place for that sentence: doubted in round 602, since “south to” Central America does not say how far into it the bird breeds. So the book’s words stood under the places not drawn (nd5), with the reason that they name a whole region of several lands and not a single land, and the line under the map said that Central America was not filled. The seven lands are now filled as “Lives” for the book’s own words on that race, under the row “Central America” of the map’s list of ruled words, with the opening words of the same sentence as the fill’s ground in the legend (answered on 16 December 2026: a land that the bird’s own book says in words may be filled). The entry nd5 is gone, and the line under the map says that Central America is filled. Panama, which the article’s opening gives as the far end of the range, is one of the seven.",
+  "Florida was filled as “Winters” at first, for the book’s sentence that in winter the great majority pass south and spread over the country even into Florida (range4), as a land the book gives the bird in one season. That fill is taken out (answered on 16 December 2026: a land that a source names only as the end of a journey or of a spread in a season is not filled for those words): the sentence names the State after “even into”, as how far the spread goes. Its words stand in the map’s box as not drawn, with that reason, and Florida is drawn as “Lives” with the rest of the United States. The article has the bird breed south to Florida, and the line under the map says so.",
+  "The book’s “eastern North America” is not drawn by itself (nd1). The rulings’ table draws such words as Canada and the United States; both lands rest here on words that hold their own names (the book’s “the whole United States”; the article’s sentence that names Canada), as was asked, so the ruled fill was not tried.",
+  "The map, the article’s part. Canada and Alaska are filled as “Breeds” for the sentence that has the birds of Alaska and Canada, over most of the range there, leave their breeding grounds (wp:Migration/p1/s1). The Caribbean is filled as “Breeds” for “West Indies” in the sentence on the breeding range (clause “end”: the islands lie next to Florida); a first fill, as “Lives” for the sentence on what the hawks of Caribbean islands eat, was doubted in round 601 as a land named in passing. Canada is filled whole although other sentences name provinces and territories as ends of the breeding range (the Yukon, the Northwest Territories, southern Quebec, the Maritime Provinces): I read those as ends of a range, not as the parts the bird is in, and was not sure.",
+  "Not filled by themselves, because they lie inside lands already filled: Puerto Rico and Jamaica (inside the Caribbean), Nova Scotia, Ontario and Quebec (inside Canada), and the states the article and the book name inside the United States.",
+  "Food pictures: “rodents” under the rat, “reptiles” under the snake and “amphibians” under the frog are pairs a reader of pictures has held before (each a stand-in, named under the pictures). No picture stands for rabbits or squirrels: those pairs were not read for this bird, and the foods are said in lines or left to candidates.",
+  "The status: no sentence of the article was found that speaks of a Red List status; the article’s word “threatened” is said of city hawks and poison (a line now under candidates).",
+  "The book’s stomach count (food30) is the book’s own, of 1893, and stands under Food as the book’s; the article gives rodents at up to 85% of the diet, which stands as a figure. The book’s “not more than 10 per cent” of poultry and game birds (food31) is under candidates.",
+  "Length: 51 statements and 979 words on the face by the generator’s count, 50 and 935 before Central America was filled (the map’s legend, its two lines and the two lines of Range were some 320 of them and are 44 more now; the fixed lines of three rulers 54). Thirty-seven further facts stand under candidates; a reader may rule that more should go."
+ ]
+}

@@ -1,0 +1,925 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Male and female both call with a click, like one stone knocked on another. The bird’s English name comes from that call.",
+   "key_sha256": "9c4c4b050f1fb1803f2db4477a7b2228930491b730fd80fba9b8d86224586563",
+   "note": "Matches 'Both sexes have […]' and 'The English name […]'.",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book calls the male’s scolding note the most familiar sign that the bird is there.",
+   "key_sha256": "2b0f1144e104bf471ead03f31d0c743b0e125772abd6ea0c472cf828e2ce0413",
+   "note": "Saunders 1899 says the 'scolding note… uttered by the male' is 'the most familiar indication of the presence of this sprightly bird'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The male, it adds, is easy to pick out by his black head, white neck and ruddy breast.",
+   "key_sha256": "38a26e90e163326a4abe2bbeb6765d77f5ddf1083959e56b21f7cb7ff4179eec",
+   "note": "The book says the male is 'conspicuous by his black head, white neck, and ruddy breast', and 'easy to pick out' is a fair plain wording of that.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "len",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How long: 11.5–13 cm",
+   "key_sha256": "308ab138130d7386a92ac11ad245f3c62f5060e5fefd1f26e97af234303ba3de",
+   "note": "'11.5–13 cm… long' gives the same number, unit and span, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How heavy: 13–17 g",
+   "key_sha256": "09eda80992db93b3b0d98f4418cf2a9695b3b95f41393e0276f5b8b64f00195b",
+   "note": "'weighs 13–17 g' gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In summer the male is black on the head and above. His throat and breast are orange and his belly is white. A white half-collar marks the sides of his neck.",
+   "key_sha256": "e803a8a94bf03ad445ad1d25d35a74a354905035356b09ca9e78ef861791de81",
+   "note": "Matches 'black upperparts, a […]'. The line leaves out the vent, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The female is brown on the head and above, and has no white patches on the neck. The one white mark she has is a wing patch, which is often buff-white.",
+   "key_sha256": "b3e3f51e6ad67382ac565b33c93b15d85f421dfe9f2b2fdbdbd80ea990adfb00",
+   "note": "Matches 'brown upperparts and […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "size1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is a little smaller than a European robin. Male and female alike have short wings, shorter than a whinchat’s or a Siberian stonechat’s; those two birds migrate more.",
+   "key_sha256": "137bb7310a19e1562023729fb221f37a25556e66008b7dfea294ec7ffdbe2d32",
+   "note": "Matches 'slightly smaller than […]' and 'Both sexes have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It breeds on heaths, on dunes by the coast and in rough grassland, where heather, tussocks, open gorse, bramble or small shrubs stand here and there.",
+   "key_sha256": "baea7acfb95c57ce6bde7bfd9f0179a9fd1eeaee19911bb6a40e4e4f8613d678",
+   "note": "Matches 'breed in heathland […]'. 'Here and there' renders 'scattered', which the sentence can be read to apply to the whole list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book places the male on “some furze-covered moor”, darting from spray to spray.",
+   "key_sha256": "08ff6409aa7e72183bf9da63f8ce15bcbe94a393e016853e6e4cc8686565a88c",
+   "note": "Saunders 1899: 'he darts from spray to spray on some furze-covered moor'. The quote and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book names grubs, worms and beetles as its main food, with a few seeds added.",
+   "key_sha256": "d7e226dd71b84d3e2d0d960f2a4a917674fc99bdb4558c881b408c2198f4bebb",
+   "note": "The 1899 Saunders manual says \"grubs, worms and beetles forming its principal diet, with the addition of a few seeds\". The line gives that faithfully and names the right kind of source and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "food2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its insect prey, small moths and butterflies among it, is often caught on the wing, the same book says.",
+   "key_sha256": "433e7e1efb7db8a8410d3fb4551c919ffadb46d601ec481b6e792c74252ead51",
+   "note": "The book says \"The insect-prey ..., including small moths and butterflies, is often taken on the wing\". The hedge \"often\" is kept, and \"the same book\" correctly refers to the 1899 manual.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "d7c6c6eba335210b88c5b7b9c96c849c246e2ef6556cf3f2a837167478ebe8b6",
+   "note": "The article says \"The clutch is […]\". \"Usually\" keeps the hedge, and the number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–14 days",
+   "key_sha256": "8ff133abc972ece682f6ecd3061488145832e0fa9a2fd959da12f5f436d70b0e",
+   "note": "The article says \"They are incubated […]\". The figure and the name given to it match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Broods in a season: 2–3 broods",
+   "key_sha256": "f8a6c6e9d4c9e3acab02391fc4dcaa21f1124ae8108b970f38721e38974d5e82",
+   "note": "The article says \"The parents raise […]\", which matches 2–3 broods.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The female builds the nest all by herself, in thick plants near the ground. It is a loose cup of dry grass, not woven, with hair and feathers for a lining.",
+   "key_sha256": "97dc49c7f7cc2c6e3d801846028dc2363d31dfe8bff6b6b65fee6bf5e814c42a",
+   "note": "The article says \"built entirely by […]\" and \"loose unwoven cup […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book finds it hidden among the herbage on broken ground, or at the foot of a thick furze or other bush, and built very early in April.",
+   "key_sha256": "c7c5f0bc66cf71986391dd666f8108845d11ec1e9301821e16e5ab0188bfa2eb",
+   "note": "The 1899 book says the nest is \"constructed very early in April, is concealed amongst the herbage on broken ground, or at the foot of some thick furze or other bush\". The line matches this and names the right source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Egg colour: between pale blue and greenish blue. Red-brown freckles lie thickest at the larger end.",
+   "key_sha256": "8d320ebb8ac6baf8196a679cafe73dbce9e02f3770df19b9fdad9e02b957042c",
+   "note": "The article says \"pale blue to […]\". \"Thickest\" is a plain rendering of \"more numerous\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Hatching to fledging: 12–16 days",
+   "key_sha256": "f83501081d64b84678c3d131904dde03d778ce55542d14575bd6659b98b112df",
+   "note": "The article says \"The nestlings fledge […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "fed-both",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Both parents still feed: 4–5 days",
+   "key_sha256": "7467e2071659bdcf1535787b92a325fde0f01b25afabb26144775f24cca2dba2",
+   "note": "The article says the young \"continue to be […] fledging. \"Still feed\" carries the sense of \"a further\" period.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "fed-male",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Then the male feeds: 5–10 days",
+   "key_sha256": "679b1e7cb8a8138f3a19c15ba49b621fdbfc6e152813d4336d31945f803d9daa",
+   "note": "The sentence says the male \"continues […]\" after both parents have fed them for 4–5 days. The figure, the span and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The male sings a high song, a twitter that sounds like a dunnock’s.",
+   "key_sha256": "82d0c620fe756778a5ce2026d2a3bf12f22f04324a9e4d052dde006e06455885",
+   "note": "The source says \"The male's song […].\" The line only rewords this.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book calls the song short and rather pleasing; it starts early in spring and goes on to the later part of June.",
+   "key_sha256": "1c745d8a235eae5a1ffb9c9069d450cdf4dc053970a6981650e6be84d9ab5858",
+   "note": "The book (Saunders, Illustrated Manual of British Birds, 1899) says \"commenced early in the spring, continues until the latter part of June\" and \"although short, is rather pleasing\". The kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Stonechats breed for the first time at one year old. A pair keeps together for the breeding season, but not for life.",
+   "key_sha256": "76db268922fbb2e2b2c297c6660a9a48c98b8ffdeb1969afc2599239f40f711a",
+   "note": "The sources say \"first breed when […]\" and \"monogamous during the […]\". The line carries both.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Sitting on the eggs is the female’s work, and so is brooding the chicks. Father and mother both feed the chicks and look after them.",
+   "key_sha256": "405264102dd28cc3946462c1dcc676956c31a141fe8b3d37ff90e291bb3090c1",
+   "note": "The sources say \"incubated for 13 […]\" and \"Both parents care […]\". The line leaves out the number of days, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Ireland is filled as the area of that name in the map’s set. Turkey is filled whole for the book’s “Asia Minor”. Spain, where the book has the bird breeding, is filled as its main part. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "48eb89db4cb1149f036f4444dee9f2ade4a11fecc45f765f8aba700309461330",
+   "note": "The legend shows Ireland under All year (\"common and resident\"), Turkey filled whole under Winters for \"Asia Minor\" (allowed by T5/T12), and Spain (main part) under Breeds for \"breeding in Spain\" (T7). The map's text lists the book's undrawn words, Palestine among them (T2), so the line describes the map as it is.",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its range covers Europe and reaches east to the South Caucasus and Ukraine. Parts of North Africa have the bird as well.",
+   "key_sha256": "3cfd5548ffbd5f84a2e745d546b52c6f0ad7c34da65a6d370579038d846fb2a7",
+   "note": "The source says \"found across Europe […]\". The line rewords this without adding anything.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Some stonechats do not migrate, and the others travel only a short way. Part of them, above all birds from the north-east of the range, where winter is colder, move south for the winter: some to more southern parts of Europe, and more widely to North Africa.",
+   "key_sha256": "910017279bf839f6c4c6c9f5e72a5cc59056343d29a0211fb63bdf6b9b96e106",
+   "note": "The source says \"short-distance migrants […]\". The line keeps \"part of\" and \"above all\" for \"particularly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book on British birds calls it a resident in the greater part of “our islands”.",
+   "key_sha256": "8eee8fb2989c51753d6010007f60c8acbda449a90091775e723c46235d398078",
+   "note": "The 1899 Saunders book says \"the Stonechat is a resident in the greater part of our islands\". The kind of source, the year and the hedge are kept.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "status",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q838665, as it stood on 14 November 2026: it has no statement “IUCN conservation status”.",
+   "key_sha256": "1a003fca564d86658e4d76145f861f4d8625146e5f25c51f6e770cd546d3759d",
+   "note": "The Wikidata text for Q838665, revision 2569326301 (last changed 14 November 2026), lists only P7770, P7725 and P183. It has no P141 (IUCN conservation status) statement."
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In recent decades the bird has spread farther north.",
+   "key_sha256": "9e94b2763a28f9f0badfe185acc71cd370b5c832b4bbfc3418a81d4dbd618d91",
+   "note": "The grounds say \"Their range has […]\", and the line says no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Take Poland: in the middle of the 1900s stonechats lived only in its south (in spring and summer). By the first years of the 2000s they were all over the country, as far as the Baltic coast.",
+   "key_sha256": "8c3ce6f2351e722c78397a4534577e94e835efaacf34e82102b9110e0f359df2",
+   "note": "This matches \"in the mid […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A stonechat lays one egg a day, early in the morning.",
+   "key_sha256": "860cc28a9a52fcaf9f9b0c2bcf3e270836e902e61cd076a828adb69d75f635dc",
+   "note": "\"The eggs are […]\" carries one egg a day, early in the morning.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "For a long time it was counted among the thrushes. Its genes have put it, with its relatives, in the family of the Old World flycatchers.",
+   "key_sha256": "381ec51ac9b292b62fe3ec5b2c88f7bed134af3906864be94804bd1855e89665",
+   "note": "\"Long considered a […]\"; \"its genes\" is a plain way of saying genetic evidence.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A study of stonechats in Spain found that the white patch on the wing changes in size through a bird’s life. The patch could tell something about a bird’s long-term quality and its present state.",
+   "key_sha256": "2f548d7e1150f0a499332ec372cb336168a6af224a5f7c6b67d1e6e4ab9af235",
+   "note": "\"dynamic trait that […]\" in \"a Spanish population\", and the hedge of \"could convey information […]\" is kept as \"could tell\". Leaving out the subspecies and the consistency finding is omission only.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Saxicola, the first part of its scientific name, means “rock-dweller” in Latin. The second part, rubicola, joins the Latin words for brambles and for dwelling in.",
+   "key_sha256": "600a40aa5e2f0c1a9d6e653d151349dc407e9e3f248a63a8c22e1bbbaf3b3046",
+   "note": "\"Saxicola means 'rock […] … and incola\" and \"combines the Latin […] ('dwelling in')\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described the bird in 1766 and called it Motacilla rubicola.",
+   "key_sha256": "3d6e56224eab5ee08f2f216eee216a232655a8e565f8c45d8720b8ee604889df",
+   "note": "\"formally described by […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Stonechat” and uses the scientific name Pratincola rubicola.",
+   "key_sha256": "15df28fc571339a4a17ef0235cbdba657de335f8a7868590d040dba358076a8b",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, p. 29, is headed \"THE STONECHAT. Pratíncola rubícola (Linnæus).\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the past it was generally counted as one species with the Siberian and the African stonechat; together they were called the common stonechat.",
+   "key_sha256": "eabed9d5245a55c63df056b144f2dbd3a06a7633fa979b3c7cf03ec34124cb96",
+   "note": "\"generally considered conspecific […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “European stonechat”, the revision of 23 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Saunders, 1899, pp. 29–30: the length only. Wikidata, item Q838665, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "24fb50685cae239dced960840ac709de5dc916aa0e892d1d6a83ddfc4009904d",
+   "note": "No wingspan stands in any sentence, list, caption or box row of the article; the description gives only length and weight. The Saunders passages give only \"Length 5 in.\", and the Wikidata statements have no P2050."
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The picture under “beetles” is a stand-in: a scarab with its wings spread. Both words are an 1899 book’s.",
+   "key_sha256": "48988c0ebb50de77edbc719b34b5dcd1bd44f685714033f2e5173cc1db70f2d4",
+   "note": "Both \"beetles\" and \"seeds\" stand in Saunders 1899, p. 30. The reader's description (\"a beetle seen from above with wings spread… looks like an Egyptian scarab\") is held as a stand-in.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "When the 4–5 days are over, the female starts on a nest for the next brood, and the male goes on feeding the young.",
+   "key_sha256": "bbcb0cf384f7e9fc3840f6b088be202ceccb0081cd4a3901f2de879aa2dc1f28",
+   "note": "The sentence says that after the 4–5 days \"the female begins […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “a resident in the greater part of our islands”, and the map does not draw it: “our islands” is no name of a land; no area of the map’s set has it.",
+   "key_sha256": "52f8abb91816c10769171520de13ba32e36e13951d209f8a9232afa42156a426",
+   "note": "\"Our islands\" refers to the land only from the writer's own point of view. It is no name of a land, so leaving it undrawn fits T10 and T1.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “It breeds sparingly in the Orkneys, and is only a visitor to the Shetlands, but it is found to the extreme western limits of the Outer Hebrides, for I observed it on St. Kilda in August 1886”, and the map does not draw it: the Orkneys, the Shetlands, the Outer Hebrides and St. Kilda are islands for which the map’s set has no area; in the Shetlands the book has the bird only as a visitor.",
+   "key_sha256": "bcf58a8dfcff426445fe3296266c676b9f057e5e6e3f60ddc5635564518a7693",
+   "note": "The line quotes the book rightly and rightly has the Shetlands only as a visitor. The claim that the set has no area for these Scottish islands cannot be checked against the grounds, but small undrawn parts are allowed by T10 and T11.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “The northern range of the Stonechat in Europe is not nearly so extensive as that of the Whinchat, and scarcely reaches to the south of Sweden; while in the north of Germany the bird is uncommon beyond the Elbe and unknown beyond the Weser, as well as of irregular distribution”, and the map does not draw it: limits: the book says how far north the range goes in Europe, that it scarcely reaches the south of Sweden, and that in the north of Germany the bird is uncommon beyond one river and unknown beyond another.",
+   "key_sha256": "fafb58959b1fa5cb877bf2a9015307c80ce3ff3435898869db28f62efc0415dd",
+   "note": "The words give a northern limit with a hedge (\"scarcely reaches to the south of Sweden\") and parts of north Germany beyond two rivers. A part may be left unfilled with the words under the map (T10, T11), and the line restates the book faithfully.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “In Central Europe it is unaccountably local; but in the south it is common”, and the map does not draw it: parts of a continent, told by their place in it: no area of the map’s set is called Central Europe, and “the south” is a direction.",
+   "key_sha256": "132c7e0a7c3f441be015711a39fd71d1fb72edf98e4aa64c9ec2c5d9fc84ac8f",
+   "note": "\"Central Europe\" and \"in the south\" name no single land. The same sentence's Spain is drawn separately.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “the shores and islands of the Mediterranean, North Africa”, and the map does not draw it: the Mediterranean is a sea; “North Africa” is a part of a continent told by a direction, and the map’s area Northern Africa holds lands that the book’s words may not cover.",
+   "key_sha256": "8c26c5a6c2e1583d0ade4625e237642227f0cf6ed5447e0422cb15363b1df92b",
+   "note": "\"The shores and islands of the Mediterranean, North Africa\" are a sea and a region told by a direction. The reason the line gives, that the area Northern Africa may hold more than the book's words, is fair.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the Palestine of an 1899 book is an old name of a region that may be a wider land than the area “State of Palestine” of the map’s set.",
+   "key_sha256": "f4acde3f6a6f60fd5589aa14103523a43dd2b43b51f68ea949f347afcc1a896b",
+   "note": "T14 rules \"Palestine\" not drawn, because an old book's Palestine may be wider than \"State of Palestine\". The line says just that.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “examples have been obtained to the south of Senegal”, and the map does not draw it: the book says only that examples have been obtained there, and tells the place by a direction from a land (“to the south of”).",
+   "key_sha256": "700410a164de14bf8f98353392e8282bf8395b35952b4655c2fdec4c864bf795",
+   "note": "\"Examples have been obtained to the south of Senegal\" names stray birds only and gives the place by a direction.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1899, but for Poland and Ukraine, which sentences of Wikipedia’s add. The first line below has the bird across Europe; the map fills only lands that a source names one by one, and so shows less. Great Britain and Northern Ireland stay plain: the book’s “our islands” is no name the map can fill. North Africa is not filled, though the first line below has the bird in parts of it and the second has part of the birds wintering there: neither line names a land of North Africa by itself. The South Caucasus and Palestine are not drawn, nor is the far place of the book’s words “examples have been obtained to the south of Senegal”.",
+   "key_sha256": "7534a3474efea31334f26d7188a8b0476f471c4bcbff277120dafbee8d2cfd77",
+   "note": "Most claims hold: Ireland, Spain and Turkey (Asia Minor) are filled from the book, and Poland and Ukraine come from Wikipedia sentences. North Africa, the South Caucasus, Palestine and Senegal are rightly said not drawn. But the line gives \"our islands\" as the reason Northern Ireland stays plain, though the book's own \"In Ireland it is common and resident\" names the whole island, Northern Ireland included, so that reason misstates why it is unfilled.",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Ireland it is common and resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "73930f1bb50a80b47c53f5f360ef771f9b344f0c5ddf7d3f106059abcfdf75f3",
+   "note": "\"In Ireland it is common and resident\" names Ireland and says the bird stays there all year, which fits \"All year\"; the area is filled whole as T4 rules.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding in Spain even in the hot plains below Seville”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "50eab7f1a834657d8c1532d80d7b7aa0ec2e3b0fa4d08edadd0ad7bb68b4e794",
+   "note": "\"breeding in Spain even in the hot plains below Seville\" says the bird nests in Spain. Filling the main part follows T6, and filling it whole for a part (\"below Seville\") is allowed by the page's rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Asia Minor”. The legend’s word rests on: “Migrants from the north go down in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea35077f65520a85cbb4f489225a3bf40f6246016bb9de4aad235038e1734cb7",
+   "note": "\"Migrants from the north go down in winter to … Asia Minor\" names Asia Minor, an older name for most of Turkey, but the phrasing closely matches the journey-limit form \"migrating in winter to …\", which is not drawn. It also cannot be checked under T7 whether the article itself names Turkey.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Poland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Poland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "418525667f9e97727bfbe708d307636b04f0e5afc711091104ed023d721e7819",
+   "note": "\"by the early […]\" names Poland as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "false",
+   "line": "On the map the area “Ukraine (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ukraine”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "906e1de4ed8b60224ab48ef03d073258e820c649b8301dded42117421fe873de",
+   "note": "\"as far east […]\" gives Ukraine only as a limit of the range, and words of the form \"as far as …\" are not drawn. The page's own clause (\"an end of the bird's range\") does not carry the fill.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The stone-clicking call",
+   "key_sha256": "fcbeee588cfa5762158b7a69e444ce00898092ebd4d3604edb5f0994fa96a957",
+   "note": "The grounds say \"a clicking call […]\" and that the English name comes from that call. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e5e260ccc544eebd094459c3629da72bca6d44418c6555f110ff50201c9676f3",
+   "note": "The part gives length, weight, plumage and wing length (\"11.5–13 cm\", \"13–17 g\", the male and female plumage), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "95b6ed40086dd81e6efc00878fa8a0dba61157ce458f3131637bee0fbf836ea0",
+   "note": "The quotation is from Saunders, An Illustrated Manual of British Birds, 1899, which is a book of 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "e8fa44600a2474006403b45ee1e6ff17c28724d14171df8c8e7b07f64fbb5b20",
+   "note": "The figure stands on Wikidata's item Q838665, \"egg incubation period: 15 day\".",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "068ae8e4d46bf5d9c066c1cd5adcfd5f6f5b26d5cd5cfa3d842b45f228cd50c1",
+   "note": "\"They are incubated […]\" is about the eggs, so the row name claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b32c1310ece5c17c33d27e2a569ff08a13934803c45df17ac9bfe896a5b86c46",
+   "note": "The lines below cover the song and call (voice) and pairing, incubation and care of the chicks (behaviour). The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "which",
+   "kind": "say",
+   "round": "27003",
+   "verdict": "true",
+   "line": "The book’s Ireland is the whole island: it is filled as the map’s two areas there, Ireland and Northern Ireland. Spain, where the book has the bird breeding, is filled as its main part. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "5f4db5a34c098fa29ed98fdec11ec15d3a99f9d19f59c58b26801cfbd3ba3808",
+   "note": "The book's \"In Ireland it is common and resident\" (1899) names the island, so filling Ireland and Northern Ireland follows T5/T6. \"breeding in Spain\" is said of the bird in southern Europe, so Spain as its main part follows T7. The not-drawn list does appear in the map's words.",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "27003",
+   "verdict": "true",
+   "line": "The book names “Asia Minor”, and the map does not draw it: the end of a journey in one season (“go down in winter to”): the book names this region among the places that migrants from the north go down to in winter, and such words fill no land.",
+   "key_sha256": "c17aae4978754f10694c523ff087770d3816d8511bef1274298cca1253d80b41",
+   "note": "\"Migrants from the north go down in winter to … Asia Minor\" is the end of a journey in a season, which is a limit and is not drawn. I judged by T13's reading of 14 Dec, which the entry says is not the owner's ruling.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "27003",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for Poland and Ukraine, which sentences of Wikipedia’s add. The first line below has the bird across Europe; the map fills only lands that a source names one by one, and so shows less. Northern Ireland is filled with Ireland: a book of 1899 means the whole island by that name. Great Britain stays plain: the book’s “our islands” is no name the map can fill. North Africa is not filled, though the first line below has the bird in parts of it and the second has part of the birds wintering there: neither line names a land of North Africa by itself. The South Caucasus, Asia Minor and Palestine are not drawn, nor is the far place of the book’s words “examples have been obtained to the south of Senegal”.",
+   "key_sha256": "8867a926cc80f4b6199bfcaf445bbc3e5c8bde02efd0ebf3242421a0d248d706",
+   "note": "The fills match the map's words: Poland and Ukraine come from Wikipedia, the rest from the 1899 book. \"our islands\" names no area, \"parts of North Africa\" and \"north Africa\" name no single land, and Palestine is ruled not drawn (T2). Asia Minor and \"south of Senegal\" are a limit or a far place (T8, T13), and the shortfall is stated as T9 allows.",
+   "rests_on": [
+    "range4",
+    "nest1",
+    "range4",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "range1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "27003",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Ireland”. The legend’s word rests on: “it is common and resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2dc4cbad09b0bb43aaa90520e1b173577a051e751abb9665aed7254d361181ae",
+   "note": "\"In Ireland it is common and resident\": the 1899 book's Ireland is the whole island, which holds Northern Ireland, and \"resident\" carries \"All year\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Saxicola rubicola",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "27003",
+   "verdict": "true",
+   "line": "On the map the area “Ukraine (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ukraine”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "906e1de4ed8b60224ab48ef03d073258e820c649b8301dded42117421fe873de",
+   "note": "\"as far east […]\" names Ukraine as an end of the range, and it joins the Poland fill, so it is filled under T13's clause on an end. The sentence speaks of Europe, so the main part is drawn per T7, with Crimea left out (T16).",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}
