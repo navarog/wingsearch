@@ -28,5 +28,6 @@
   { "code": "ko", "name": "한국어", "english": "Korean", "dir": "ltr", "state": "listed", "offer": "이 사이트는 기계 번역으로 한국어로도 제공됩니다." },
   { "code": "zh-Hans", "name": "简体中文", "english": "Simplified Chinese", "dir": "ltr", "state": "listed", "offer": "本站也提供简体中文版本，为机器翻译。" },
   { "code": "zh-Hant", "name": "繁體中文", "english": "Traditional Chinese", "dir": "ltr", "state": "listed", "offer": "本網站也提供繁體中文版本，為機器翻譯。" },
-  { "code": "th", "name": "ไทย", "english": "Thai", "dir": "ltr", "state": "listed", "offer": "เว็บไซต์นี้ก็มีภาษาไทยด้วย ในรูปแบบการแปลโดยเครื่อง" }
+  { "code": "th", "name": "ไทย", "english": "Thai", "dir": "ltr", "state": "listed", "offer": "เว็บไซต์นี้ก็มีภาษาไทยด้วย ในรูปแบบการแปลโดยเครื่อง" },
+  { "code": "hi", "name": "हिन्दी", "english": "Hindi", "dir": "ltr", "state": "listed", "offer": "यह साइट मशीन अनुवाद के रूप में हिन्दी में भी उपलब्ध है।" }
 ]
