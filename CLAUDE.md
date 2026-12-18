@@ -615,6 +615,22 @@ and a letter,
 a space,
 a digit and an opening bracket after a symbol,
 which are tied to nothing.
+It also holds the symbols of a power's text as a card prints them (see "The glow under a symbol in a power's text"):
+each symbol that has a glow as a pair,
+the glow's picture first,
+kept from a screen reader,
+and the symbol's own picture named as it always was;
+the invertebrate and the fruit in their square box;
+the card and the predator as one picture with their glow,
+named as the sign;
+the die,
+the nests and every other symbol plain;
+no glow where none is asked for;
+the seed and the rodent dark where the darker pictures are asked for and light where not,
+and dark on a glow either way;
+the words and the spaces of a text as they are without a glow;
+a mark after a symbol on a glow tied to it;
+and a symbol on a glow said in the site's language as a plain one is.
 `src/app/words.directive.spec.ts` holds the ways a template says a text of the interface to a stand-in page that is OnPush,
 as every component is:
 the text in English,
@@ -1250,6 +1266,20 @@ nothing in it is drawn by nothing,
 and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
+`test/glow-pictures.test.mjs` holds the pictures of a power's text to the pipe that names them (see "The glow under a symbol in a power's text"):
+the pipe's tables are read as they are written,
+and no symbol is both on a layer and one picture with its glow;
+every picture the pipe can write for a power's text is a file,
+with its `.png` beside it;
+no glow picture is left in the folder that the pipe does not name;
+a glow picture is a square;
+a symbol that stands on its glow in the square box is on a layer,
+its own picture is no square,
+and the stylesheet gives the box one em;
+the stylesheet takes the card's sign on its glow for as wide as the plain picture is;
+and one place of the app asks the pipe for anything but plain symbols,
+the power's text of a bird's card,
+which asks for the darker pictures always and for a glow on a coloured power alone.
 `test/pwa-icons.test.mjs` holds the site's logo in every place it stands,
 the icons of the installed app and the tab's icon (see "The site's logo" and "The icons of the installed app"):
 every icon the manifest names and the page's `apple-touch-icon` is an opaque PNG of the size its entry says,
@@ -4658,6 +4688,37 @@ no egg lies over another and none reaches out of the card;
 and its reading is held to made-up boxes with a third egg in a row,
 an egg over another,
 an egg out of the card and an egg too few.
+`e2e/power-glow.spec.ts` holds the glow under a symbol of a coloured power where a browser draws it (see "The glow under a symbol in a power's text"),
+on cards it finds in the build's card data by rule,
+in the list and on the card's page:
+for the first card of each colour whose text has a symbol on a layer,
+the glow's frame two and a half times the symbol's size around the symbol's middle,
+that it lightens the band and lies under the row's letters,
+that the row makes a stacking order of its own and cuts what reaches out of it,
+that pixels of the row change with the glows and no pixel outside the row does,
+by two pictures of the row,
+one as it is and one with a clear picture in each glow's place,
+that in the list no letter over a glow is lighter than without it by more than 2 of 255 in its darkest pixel,
+and that the words are as large and in as many lines as with every glow taken out and the text fitted anew;
+for the card and for the predator,
+the one picture in the sign's own room,
+named as the sign;
+for a white power with the seed and for one with the rodent,
+no glow,
+the dark picture in the power's text,
+and the light pictures everywhere else on the card and in the power in words;
+for every card of each colour,
+as the list draws it,
+each glow's frame,
+no row that holds more across than it shows,
+and the words as without the glows;
+for the card of the brown powers whose glow reaches furthest past its row,
+no pixel outside the row that changes with its glows;
+the reading tried on rules the test adds to the page (a glow of the symbol's own size, one aside, one that does not lighten, one over the letters, a row that cuts nothing);
+and,
+with the service worker let in,
+every picture of such a row for a visitor whose worker has only what it fetched by itself,
+without a connection.
 `e2e/swift-marker.spec.ts` holds the Swift Start marker of a bird's card to the card's lower left corner (see "Under the card is where a line is added" in "A bird's page"):
 for every card that the build's card data marks `Swift Start`,
 in its tile of the list and on its own page,
@@ -8663,7 +8724,8 @@ There is no compile-time locale build.
   which a sheet that got those words from two sides would have,
   and on a workbook or a language file that lacks one of the chips' rows.
   No workbook has a translation of one of the chips' rows.
-- Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
+- Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`.
+  In a power's text on a bird's card it writes the darker pictures of the seed and the rodent, and on a coloured power a symbol on its glow (see "The glow under a symbol in a power's text").
   (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
   Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
   **The pipe draws whatever name is in the brackets**,
@@ -15475,6 +15537,80 @@ the old measured heights were integer `offsetHeight`,
 so the new fractional values differ by a fraction of a pixel (289 → 12.138px before, 289.297 → 12.1505px now; a radius of 10.925px where 436.8px × 0.025 is 10.92px).
 Screenshot diffs against a pre-container-query build show sub-pixel antialiasing, not a regression.
 
+### The glow under a symbol in a power's text
+
+In the text of a brown, a pink, a teal or a yellow power a card prints a symbol on a soft glow, which spreads into the band and under the letters beside the symbol.
+A bird's card draws it so wherever the card is drawn: in the list, on its page, in the daily puzzle's reveal and in a link's preview picture.
+Nothing else does: not a white power, not the marks beside a power, not the power in words of a card's page, not a hummingbird's card.
+`IconizePipe` writes it where it is asked to (`iconize:true:card.Color !== 'white'`: its second argument asks for the darker pictures and its third for the glow),
+and the power's text in `bird-card.component.html` is the one place that asks.
+
+- **A symbol and its glow are two pictures.**
+  The symbol is its plain picture, and under it lies a picture of the same name in `assets/icons/png/glow-layer/`, which holds the glow alone.
+  The symbols that have one are `GLOW_LAYERS` in the pipe:
+  the three habitats,
+  the invertebrate,
+  the seed,
+  the fruit,
+  the fish,
+  the rodent,
+  the nectar,
+  the wild food,
+  the egg,
+  the flocking sign and the bonus cards' sign.
+  The pipe writes the pair as one `span.icon-slot`, the glow first (`img.icon-glow`), and the slot is the symbol's own box in its line, so the words beside it stand where they stand without a glow.
+  The glow's picture is a square two and a half times the symbol's size (2.5em), around the symbol's middle (`.icon-glow` in `src/styles.scss`).
+  It lightens what is under it (`mix-blend-mode: screen`), and it lies under the row's letters and symbols (`z-index: -1`).
+  Its `alt` is empty and it is kept from a screen reader, which is told the symbol by the symbol's own picture, as before.
+- **The card and the predator are one picture with their glow** (`GLOW_MAP`: `card-glow@2x`, `predator-glow@2x`).
+  Such a picture is drawn 2.5em wide and high, with margins that take back what it is larger than the sign (`.icon-on-glow`), so it takes the sign's room in its line and is named as the sign is.
+  The card's sign is narrower than it is high,
+  so its margins at the sides are reckoned from the plain picture's 45 by 63 pixels (`.icon-on-glow-card`),
+  and `test/glow-pictures.test.mjs` holds the rule to that file.
+  The two pictures have twice the pixels of the plain ones across (the `@2x` of their names): their frame is two and a half times the sign, and a card's page draws the sign up to 24px high.
+- **The invertebrate and the fruit stand on their glow in a square box of one em**, the picture in its middle (`GLOW_IN_A_SQUARE`, `.icon-slot-square`).
+  Their plain pictures are not square (63 by 55 and 61 by 63 pixels), and the pictures that held each with its glow until December 2026 were.
+  In the plain picture's own box the words beside them stood up to 1.7px elsewhere, on 83 cards of the list.
+- **In every power's text the seed and the rodent are the darker pictures** (`DARK_MAP`: `seed-dark`, `rodent-dark`), on a white power too.
+  On a glow they are the darker ones whether those are asked for or not: the glow's picture is the darker picture's.
+  Everywhere else the two are the light pictures: in a food cost, in the filters and in the power in words of a card's page.
+  Until December 2026 a white power's text drew them light.
+- **The band keeps the glow.**
+  The power's row makes a stacking order of its own (`isolation: isolate` on `.power-row`), so a glow lies over the band's picture and under the row's letters.
+  And the row cuts what reaches out of it (`overflow: clip`):
+  a glow's frame reaches three quarters of a symbol's size past the symbol,
+  which is further than the row's edge is from a symbol in the first or the last line of a text that fills the row.
+  **The text is fitted as if no glow were there.**
+  `FitTextDirective` makes a text smaller while what its row holds is wider than the row, and the glow of a symbol at a line's end is a box that reaches past the row's edge.
+  So the text's own box cuts sideways what reaches out of it (`overflow-x: clip` on `.power .text`), which keeps a glow out of that count.
+  That box is wider than the words by the room the row keeps at its sides (`$row-side`: a padding, which a margin takes back), so a glow is cut where the band ends and not where the words do.
+  A word that is too wide for the row still makes the text's box too wide, and the fit makes the text smaller as before.
+  **A text that reaches out of its row is cut at the band's edge.**
+  Before, it was painted over what stands beside the row.
+  No text does in the list:
+  no power's text of any language of the site reaches out of its row there,
+  at 1280x800 or at 390x844 (read on the build on 18 Dec 2026; the cards' pages were read in English alone).
+- **How far a glow shows.**
+  A layer's glow shows about half of the symbol's size past the symbol (0.44 to 0.48 in the mean of a side, 0.12 to 0.65 from one symbol and band to another),
+  and the glow of the card's and of the predator's picture about two thirds (0.64 to 0.66 in the mean, 0.54 to 0.73),
+  where the frame ends at three quarters.
+  The pictures of two rows differ there by 2 of 255 or more,
+  one as it is and one with the glow taken out (measured on the build on 18 Dec 2026, in the list and on a card's page, at 1280x800 and at 390x844).
+- **On a card's page a letter over a glow is a little lighter.**
+  A card of the list draws its words in an ink that covers,
+  and a card of a page in one that lets the band show through (`rgba(0, 0, 0, 0.54)`, which the card takes from the page around it, as it did before there was a glow).
+  So on a page a letter over a glow is lighter by a part of what the glow adds to the band under it.
+  Beside a layer the darkest pixel of such a letter was lighter by up to 4.4 of 255 on a page, and beside the card's or the predator's picture by up to 6.4 (the same measure).
+  In the list it was lighter by up to 1.6 and 2.8, where the darkest pixel of a small letter is its soft edge.
+- **Not on a glow**: the die and the five nests, which a coloured power's text draws plain, and every symbol outside a power's text.
+- **A symbol that gets a glow** is a name in `GLOW_LAYERS` and a picture of that name in `glow-layer/`, a square that holds the glow alone, with its `.png` beside it.
+  The worker's list takes the folder whole, so the picture counts against the list's cap (see "What the service worker keeps for a visit without a connection").
+  `test/glow-pictures.test.mjs` fails on a name without its pictures and on a picture that no name asks for.
+- **What holds it**:
+  `src/app/iconize.pipe.spec.ts` what the pipe writes,
+  `test/glow-pictures.test.mjs` the pipe's names against the files,
+  and `e2e/power-glow.spec.ts` the glow where a browser draws it (see "Tests").
+
 ### The app serves WebP only
 
 Every image the app requests is a `.webp`.
@@ -16593,14 +16729,21 @@ So:
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
   which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
-  It is 719,532 bytes now.
-  The cards' symbols are drawn exactly,
+  It is 767,518 bytes now.
+  Since it was written the cards' symbols are drawn exactly,
   all but the five nests,
   which made the list 21,118 bytes larger;
   it holds the icon that the bar of a card's page shows the logo's bird from (10,688 bytes) and the one that the band draws its bird from (22,439 bytes);
-  and it no longer holds the page's background picture (36,678 bytes) or the painted flycatcher (66,812 bytes),
-  which no stylesheet draws.
-  That leaves 80,468 bytes: room for the two symbols of two more expansions at those sizes, and not of three.
+  it no longer holds the page's background picture (36,678 bytes) or the painted flycatcher (66,812 bytes),
+  which no stylesheet draws;
+  and a symbol in a coloured power's text has its glow from a picture of its own (see "The glow under a symbol in a power's text"),
+  which made the list 40,574 bytes larger:
+  the sixteen pictures that came for it are 62,376 bytes,
+  and the eleven that left,
+  each a symbol and its glow in one picture,
+  were 21,802.
+  Those numbers do not make up the whole difference: before the glows' pictures came the list was 726,944 bytes by the test's own count.
+  That leaves 32,482 bytes: room for the two symbols of one more expansion at those sizes, and not of two.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.

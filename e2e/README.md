@@ -2285,6 +2285,27 @@ an egg out of the card,
 an egg too few and an egg that takes no room.
 A build whose card gives an egg 18% of the row in the place of 30% fails every test of it but the last, on both screens.
 
+[power-glow.spec.ts](power-glow.spec.ts) holds the glow under a symbol in the text of a coloured power.
+A card prints such a symbol on a soft glow, and the site draws it as two pictures, the symbol and under it a picture of the glow alone, or for the card and the predator as one picture of both.
+The test names no bird:
+it takes its cards from the build's card data by rule (the first card of a colour whose text has such a symbol, by its number) and reads which symbols have a glow from the pipe that writes them.
+It opens a card's tile by a search for the bird's name in the address,
+with no press,
+and the card's page by a press on the tile,
+and waits for the row's pictures and three frames before it reads a row,
+because the text is fitted anew when a picture arrives.
+What the glow paints is read from two pictures of the row and the room around it, one as it is and one with a clear picture in each glow's place.
+The bird's own picture is painted right above the row, and a card of the list asks for it only when the card comes near the window, so the test waits for that picture before the first of the two.
+The glow is not hidden for the second picture: with a glow hidden the browser puts the row together another way and paints other things of the page anew, a few pixels another shade.
+A letter over a glow is held to its own darkness in the list alone: a card of a page draws its words in an ink that lets the band show through, so a letter over a glow is a little lighter there.
+The tests of every card of a colour open the list of that colour by its address (`?power=brown`) and scroll it to its end.
+The brown one, and the test of the glow that reaches furthest past its row, which reads the same list, are the longest of the file.
+A build whose row does not cut what reaches out of it fails by what the row's style says:
+a glow's frame reaches a few pixels past a row at the most,
+and what shows of a glow ends before its frame does.
+Its last test lets the service worker register, as [offline-pictures.spec.ts](offline-pictures.spec.ts) does, in a `describe` of its own.
+A build whose glow has the symbol's own size, does not lighten or lies over the letters fails it on both screens, and so does one that draws a white power's seed light.
+
 [swift-marker.spec.ts](swift-marker.spec.ts) holds the Swift Start marker of a bird's card to its card's lower left corner.
 The marker is the small picture that a card whose data has `Swift Start` draws there.
 It is taken out of the flow, and it is laid out against the card's own box (`.content-wrapper` in the card's stylesheet), so it stands in the card's corner wherever a card is drawn.
