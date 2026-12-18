@@ -590,7 +590,9 @@ test.describe('drawing', () => {
       const said = (await drawn(page, '.understood-note, .suggestion-note')).filter(piece => piece.text.includes(word))
       expect(said.length, 'the note that says the word back').toBe(1)
       expect(leftToTheDevice(said, script)).toEqual([])
-      expect(said[0].fonts.filter(font => font.family === face.family).reduce((sum, font) => sum + font.glyphs, 0), told(said[0])).toBe([...word].length)
+      // The note's own words are the language's too, where the language has them.
+      expect(said[0].fonts.filter(font => font.family === face.family).reduce((sum, font) => sum + font.glyphs, 0), told(said[0])).toBe(script.ofScript(said[0].text))
+      expect(script.ofScript(said[0].text), told(said[0])).toBeGreaterThanOrEqual([...word].length)
 
       // The rules question page, while the site has it: its box is set in the same list.
       if (!RULES_PAGE) return

@@ -589,7 +589,8 @@ test('the pages of the bird side use no character that their text’s fonts lack
   // The fonts of the part's text are the ones the component's stylesheet names, in its order.
   const text = /--text:\s*([^;]+);/.exec(uncomment(fs.readFileSync(path.join(root, BIRD_SIDE_SHEET), 'utf8')));
   assert.ok(text, `${BIRD_SIDE_SHEET} names the fonts of the part's text (--text)`);
-  const families = text[1].split(',').map(name => name.trim().replace(/^['"]|['"]$/g, ''));
+  // (After them the list names the script's property and the generic family, as every list of the site does.)
+  const families = text[1].replace(/var\([^)]*\)\s*,/, '').split(',').map(name => name.trim().replace(/^['"]|['"]$/g, ''));
   assert.deepEqual(families, ['Jost', 'Bird Side Signs', 'Open Sans', 'sans-serif']);
 
   const faces = fontFaces();
@@ -1090,13 +1091,17 @@ const GENERIC_FAMILIES = new Set(['serif', 'sans-serif', 'monospace', 'cursive',
 const TITLE_FACES = new Set(['cardeniomodernbold', 'amaticscbold']);
 // Left as they are, each for its reason:
 const STACKS_LEFT = [
-  // The part about the bird is English, and says so on its element; its two lists are the pages'
-  // own, one of them held to its families above, and its style sheet is taken in and never changed.
+  // The part about the bird is English, and says so on its element; its style sheet is taken in
+  // and never changed.
   // Not left: the mark of a part whose texts are shown in a language (NOTE_OF_THE_PART). Its box
   // holds the site's own words in the site's language, as the site's two other notes do.
-  /^src\/app\/bird-side\/(?!bird-texts-note\.component\.)/, /^src\/assets\/bird-side\//,
+  // Not left either: the frame's own sheet (FRAME_OF_THE_PART), which gives the part its two lists
+  // of families. The part's fixed words are shown in the page's language where the language has
+  // them, so in a script that has a family of its own they are that family's.
+  /^src\/app\/bird-side\/(?!bird-texts-note\.component\.|bird-side\.component\.scss$)/, /^src\/assets\/bird-side\//,
 ];
 const NOTE_OF_THE_PART = 'src/app/bird-side/bird-texts-note.component.scss';
+const FRAME_OF_THE_PART = 'src/app/bird-side/bird-side.component.scss';
 function stackProblems(text, file) {
   const problems = [];
   uncomment(text).split('\n').forEach((line, at) => {
@@ -1196,6 +1201,11 @@ test('every list of families that ends in a generic family names the script\'s p
   assert.ok(sheets.some(f => rel(f) === NOTE_OF_THE_PART), `${NOTE_OF_THE_PART} is read, though it lies in the part's folder`);
   assert.ok(uncomment(fs.readFileSync(path.join(root, NOTE_OF_THE_PART), 'utf8')).includes('font-family: Jost, var(--script-face, sans-serif), sans-serif;'),
     `${NOTE_OF_THE_PART} sets its box in Jost and, after it, in the script's family`);
+  // The frame of the part, and the two lists it hands the part.
+  assert.ok(sheets.some(f => rel(f) === FRAME_OF_THE_PART), `${FRAME_OF_THE_PART} is read, though it lies in the part's folder`);
+  const frame = uncomment(fs.readFileSync(path.join(root, FRAME_OF_THE_PART), 'utf8'));
+  assert.match(frame, /--text: [^;]*, var\(--script-face, sans-serif\), sans-serif;/, `${FRAME_OF_THE_PART}: the part's list for its texts ends in the script's family`);
+  assert.match(frame, /--head: [^;]*, var\(--script-name-face, sans-serif\), sans-serif;/, `${FRAME_OF_THE_PART}: the part's list for its headings ends in the script's bold family`);
 });
 
 test('the check of the lists of families finds a list without the property, and says what to write', () => {
