@@ -882,6 +882,67 @@
           "sha256": "f5b8c24c60457e780dec6230095d8de2fc557bb89e785533a3ecc26053069586"
         }
       }
+    },
+    {
+      "code": "zh-Hant",
+      "country": "Republic of China",
+      "page": {
+        "title": "File:Flag of the Republic of China.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:30:26Z",
+        "bytes": 187722,
+        "sha256": "329de13116d4184569ba3227c3a6626b1c6c9e5259f10750b475fa20cbd4766d"
+      },
+      "rights": {
+        "named": [
+          "Public domain",
+          "PD-ROC-exempt",
+          "PD-PRC-exempt"
+        ],
+        "exempt": {
+          "PD-ROC-exempt": {
+            "longer": "Public domain in the Republic of China",
+            "closes": "This work is from any of the items above and is in the public domain in Taiwan administered by the Republic of China and possibly other jurisdictions."
+          },
+          "PD-PRC-exempt": {
+            "longer": "Public domain in the People's Republic of China",
+            "closes": "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+          }
+        },
+        "states": [
+          "Copyright Act in effect in Taiwan: Article 9 The following items shall not be the subject matter of copyright: The constitution, acts, regulations, or official documents.",
+          "This work is from any of the items above and is in the public domain in Taiwan administered by the Republic of China and possibly other jurisdictions.",
+          "Copyright Law of the People's Republic of China: Article 5; This law shall not apply to:",
+          "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/7/72/Flag_of_the_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:47:22Z",
+        "bytes": 416,
+        "sha256": "11a8acaecfcc6258cfeedc15555fbc4dbe2b1df640497be2d5dcb4f60a5c4167",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 382,
+          "sha256": "efd732088388168c8acf00f6b13695963135b9abc3904c49a3046a2d5842eb83"
+        },
+        "jpg": {
+          "bytes": 2031,
+          "sha256": "63ce0f64a6c509045e085d9aad5bb9631096b7ed92d11bf527172eca63816802"
+        }
+      }
     }
   ]
 }
