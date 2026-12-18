@@ -5020,7 +5020,11 @@ the place given up in sight when the credits fail once the page is shown,
 on a page that ends with its plate (a card with a plate and with neither the part about the bird nor a map of its sightings,
 or,
 where no card is such a card,
-a card with a plate and without the part whose page is answered a list of sightings that names no bird),
+a card with a plate and without the part whose page is answered a list of sightings that names no bird,
+or,
+where every card with a plate has the part,
+the first card with a plate,
+shown as a card without the part is shown and answered such a list),
 which from 860px takes the container "Bird" from two columns to one,
 each of the three for a visitor who chose nothing and for one who chose the silhouettes;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
@@ -11709,6 +11713,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   because the maps are dealt evenly over the tests:
   a batch can bring small maps to stand together in a test,
   which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
+  Such a test takes the maps that follow its own in the index into its measure, one at a time and three at the most, until the floors are met for all of them together: no floor is lowered.
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
 - **After the part comes one line of the site's own**: "Something wrong or missing here?" and the link to the form that corrects a page (`app-correct-page`; see "A bird's page proposed by players").
   It is no part of the part's markup, which is a page that was passed elsewhere and of which the repository changes no word.
