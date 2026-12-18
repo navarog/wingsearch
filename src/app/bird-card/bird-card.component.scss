@@ -270,9 +270,9 @@ $row-side: 5;
     align-items: center;
     // The band is the ground that the glow under a symbol lightens (`.icon-glow` in src/styles.scss).
     // The row makes a stacking order of its own, so that a glow lies over the band's picture and
-    // under the row's letters, and it cuts what reaches out of its box: a glow reaches three
-    // quarters of a symbol's height past the symbol, which is further than the row's edge is from
-    // a symbol in its first or last line, and nothing of it is painted outside the band.
+    // under the row's letters, and it cuts what reaches out of its box: a glow's picture reaches
+    // three quarters of a symbol's height past the symbol, which is further than the row's edge is
+    // from a symbol in its first or last line, and nothing of it is painted outside the band.
     isolation: isolate;
     overflow: clip;
     // Ceiling only: appFitText reads this back and shrinks from here if the text overflows.

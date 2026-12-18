@@ -200,10 +200,10 @@ body {
 }
 
 // A symbol on its glow, in the text of a coloured power on a card (IconizePipe writes it so).
-// A card prints a soft glow under such a symbol: it reaches three quarters of the symbol's height
-// past the symbol on every side, lies under the letters beside it and lightens the band. The glow
-// is a picture of its own, a square 2.5 times the symbol's longer side with the symbol's place in
-// its middle.
+// A card prints a soft glow under such a symbol, which spreads past the symbol on every side, lies
+// under the letters beside it and lightens the band. The glow is a picture of its own, a square
+// 2.5 times the symbol's longer side with the symbol's place in its middle: the picture reaches
+// three quarters of the symbol's height past the symbol.
 //
 // `.icon-slot` is the symbol's own box in the line. An inline block that has no line height of
 // its own is exactly as large as the picture in it and stands on the text's line as the picture
