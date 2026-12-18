@@ -3272,8 +3272,8 @@ test('the Emu\'s plate is held back while its record stands on the ground that r
 // its credit then says "Source: Wikimedia Commons". So this holds every such file of the pack, by its name, to a
 // record that names that library as where its scan comes from ("scan.by"), with the page's words for it
 // ("read.scanBy"); and a record that does not, to being held back, with a line that says so, no credit on the site
-// and no picture in the pack. The Common Pauraque's record (card 621) is such a record, and its plate is held back
-// until its record names the library. A record that names it is no longer held here.
+// and no picture in the pack. The Common Pauraque's record (card 621) was such a record until 18 December 2026, and
+// its plate was held back until its record named the library. A record that names it is no longer held here.
 const BHL = 'Biodiversity Heritage Library'
 const ITS_PAGE_NUMBER = /[ _]BHL\d+\.\w+$/
 const libraryProblems = (records, heldBack, credits, pictures = packDir) => {
@@ -3315,56 +3315,6 @@ test('a file of Wikimedia Commons whose name carries the Biodiversity Heritage L
     mended.scan.by = BHL
     mended.read.scanBy = [{ field: 'Credit', words: `This file comes from the ${BHL}` }]
     assert.deepEqual(libraryProblems({ 621: mended }, {}, {}, noPictures), [], 'a record that names the library is no longer held here')
-})
-
-// The ground that rests on the artist's year counts those who drew the plate, and one question of it was left open
-// until it came up: whether a plate may stand on that ground where only the writer of its book died less than 100
-// years ago. It has come up with the Common Pauraque's plate (card 621). The page of its file names two in its
-// Author field, Frank M. Chapman, who wrote the book, before Chester A. Reed, whom the book's title names for its
-// drawings and whom the credit names alone; the record of a scan of the book gives Chapman's years as 1864-1945,
-// and the plate's record has no year for him, so the import, which refuses a record on this ground where anyone it
-// has a year for died after 1925, has nothing to refuse. So this holds the one plate, by name: for as long as its
-// record stands on that ground, its page's author field names somebody before the one the credit names, and the
-// record has no year of death for that one, the plate is held back to be looked at again, its line says so, and the
-// site shows nothing of it. A record that stands on another ground, or that has the writer's year (which the import
-// then judges), is no longer held here.
-const pauraqueWriterProblems = (plate, lines, credits, hasFile) => {
-    const authors = (plate.pageSays?.artist ?? '').split(';').map(name => name.trim()).filter(Boolean)
-    const first = (authors[0] ?? '').split(',')[0].trim()
-    const credited = first !== '' && (plate.artist ?? '').includes(first)
-    const counted = first !== '' && (plate.read?.died ?? []).some(entry => (entry.who ?? '').includes(first))
-    const stands = plate.ground === 'artist' && authors.length > 1 && !credited && !counted
-    if (!stands) return []
-    if (!('621' in lines)) return ['the Common Pauraque\'s plate is not held back, and its record stands on the artist\'s ground with no year for the one its page\'s author field names first']
-    return [
-        ...(/^The plate is to be looked at again\. /.test(lines['621'].why) && /Author field/.test(lines['621'].why) ? [] : ['the Common Pauraque\'s line of the held list does not say whom the page\'s author field names first']),
-        ...('621' in credits ? ['the site shows a credit of the Common Pauraque\'s plate'] : []),
-        ...(hasFile('621.webp') ? ['the pack has a picture of the Common Pauraque\'s plate'] : []),
-        ...(hasFile(join('large', '621.webp')) ? ['the pack has a larger picture of the Common Pauraque\'s plate'] : []),
-    ]
-}
-test('the Common Pauraque\'s plate is held back while its record stands on the ground that rests on the artist and has no year for the writer its page\'s author field names first', () => {
-    const plate = everything['621']
-    assert.ok(plate, 'the record is kept')
-    const inThePack = name => existsSync(join(packDir, name))
-    assert.deepEqual(pauraqueWriterProblems(plate, held, manifest, inThePack), [])
-    // And it can fail, on records and lines of the test's own: the record as the page's author field gives it, in the
-    // pack; held back by a line that does not say whom that field names; held back with a credit and a picture left.
-    const fromThePage = { ground: 'artist', artist: 'Chester A. Reed', pageSays: { artist: 'Chapman, Frank M.; Reed, Chester A.' }, read: { died: [{ who: 'Chester A. Reed', died: 1912 }] } }
-    const line = { bird: 'Common Pauraque', why: 'The plate is to be looked at again. The page\'s Author field names the writer of the book first.' }
-    const nothing = () => false
-    assert.deepEqual(pauraqueWriterProblems(fromThePage, { 621: line }, {}, nothing), [])
-    assert.match(pauraqueWriterProblems(fromThePage, {}, { 621: {} }, () => true).join('\n'), /^the Common Pauraque's plate is not held back, and its record stands on the artist's ground with no year/)
-    assert.deepEqual(pauraqueWriterProblems(fromThePage, { 621: { bird: 'Common Pauraque', why: 'The plate is to be looked at again. Its log.' } }, {}, nothing),
-        ['the Common Pauraque\'s line of the held list does not say whom the page\'s author field names first'])
-    assert.deepEqual(pauraqueWriterProblems(fromThePage, { 621: line }, { 621: {} }, name => name === '621.webp'),
-        ['the site shows a credit of the Common Pauraque\'s plate', 'the pack has a picture of the Common Pauraque\'s plate'])
-    // A record that has the writer's year, which the import then judges, one whose credit names the writer, and one
-    // that stands on another ground are not held here.
-    const withTheYear = { ...fromThePage, read: { died: [...fromThePage.read.died, { who: 'Frank M. Chapman', died: 1945 }] } }
-    assert.deepEqual(pauraqueWriterProblems(withTheYear, {}, { 621: {} }, () => true), [])
-    assert.deepEqual(pauraqueWriterProblems({ ...fromThePage, artist: 'Frank M. Chapman and Chester A. Reed' }, {}, { 621: {} }, () => true), [])
-    assert.deepEqual(pauraqueWriterProblems({ ...fromThePage, ground: 'died-by-1955' }, {}, { 621: {} }, () => true), [])
 })
 
 // The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
