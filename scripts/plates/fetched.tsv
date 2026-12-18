@@ -1444,3 +1444,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	species	https://species.wikimedia.org/wiki/Nyctidromus_albicollis	2026-12-16T22:35:37Z	82853	c90b12b744a8cbc0a779ae4476d92172941b1a411f80ee20c228ff05c72048be
 66	page	https://commons.wikimedia.org/wiki/File:Peucaea_cassinii.png	2026-12-11T23:43:34Z	88565	ef8e283587e6ed12c7e676a2ef08eae12bbc56a642089cdbc806a35219203cbd
 66	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Peucaea_cassinii.png/500px-Peucaea_cassinii.png	2026-12-09T15:55:23Z	243832	7582ec6dd789c9e61044ca21af2acaa83e9ec6887e36f000ac31183d8bd713ac
+171	page	https://commons.wikimedia.org/wiki/File:Bird_lore_(1916)_(14568678530).jpg	2026-12-09T15:38:45Z	136080	71101fc07efcce896522983a0ddcc0801d2e4da3e9434fdc62f0747f48834ef2
+171	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Bird_lore_%281916%29_%2814568678530%29.jpg/960px-Bird_lore_%281916%29_%2814568678530%29.jpg	2026-12-09T15:46:13Z	416367	44e75d20d804e1c71f9350da99034a714ccbd3e386727d7da96a98ceedf0fbb7
+-	book	https://archive.org/metadata/birdlore181916nati	2026-12-17T05:23:20Z	114657	01a02e534a39a048a07693ba832cd4d8e86b3787877eb2be567d2e2595a02c6e
