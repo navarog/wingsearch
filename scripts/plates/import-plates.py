@@ -4719,6 +4719,158 @@ def squeezed(words):
     return lettered(words).replace(' ', '')
 
 
+# One more form of the note on a maker's years that rest on a name (answered on 17 December 2026): the picture is
+# signed, and the signature has none of the print's words for who made it.
+BY_SIGNATURE = 'signature'
+A_DOUBTED_SIGN = re.compile(r'\[([^\[\]]*)\]')
+NAMES_ITS_PLATES = re.compile(r'\bplates?\b', re.I)
+
+
+def signature_both_vouch_for(readings):
+    """The signature as both of two readings vouch for it: the signs of the readings, which are the same signs once
+    the square brackets are taken away, less every sign that a reading has in square brackets. None where the two
+    readings do not give the same signs."""
+    bare = [A_DOUBTED_SIGN.sub(lambda found: found.group(1), text(reading)) for reading in readings]
+    if bare[0] != bare[1]:
+        return None
+    doubted = set()
+    for reading in readings:
+        at = 0
+        for found in re.finditer(r'\[([^\[\]]*)\]|.', text(reading)):
+            if found.group(1) is not None:
+                doubted.update(range(at, at + len(found.group(1))))
+                at += len(found.group(1))
+            else:
+                at += 1
+    return ''.join(sign for at, sign in enumerate(bare[0]) if at not in doubted).strip()
+
+
+def signed_years_problems(record, note, kinds):
+    """One more form of the note on a maker's years that rest on a name (MAKER_YEARS_BY_NAME, "by": "signature",
+    answered on 17 December 2026), for a leaf of a book whose ground rests on its makers and whose picture is signed
+    with a name alone, without one of the print's words for who made it.
+
+    "readings" is the signature as each of two readers read it, a sign that the reader does not vouch for in square
+    brackets; the brackets aside, the two give the same signs. "name" is the signature as BOTH vouch for it: the
+    readings' signs less every sign that either has in square brackets, so that no point and no letter that one
+    reading does not vouch for is given; the record quotes the signature as read on the plate ("read.artist") in
+    exactly those signs. "called" is the name by which the plate's own book names the author of its plates, as the
+    text of its scan has it.
+
+    The words quoted ("quotes") are of two places. ONE quote of a text of the scan of the plate's own book ("in": its
+    address), as the record quotes it under "read.artist", holds "called" and speaks of the plates; the last word of
+    "called" and the last word of the signature are the same letters or differ in one sign, which is what a machine
+    makes of a letter with a mark. And the heading of ONE person's page at Wikimedia Commons ("in": its address,
+    "field": the heading), as the record quotes it for the year of death ("read.died"), holds the name the credit
+    gives and the year of death the ground counts. More may be quoted of that page and of the record of the plate's
+    own book (a "field"); it is not in the sentence.
+
+    The credit's sentence says how the picture is signed, whom the book names as the author of its plates, that the
+    name and the years in the credit are those that Wikimedia Commons gives for the painter, and that no page of the
+    plate's book says that the two are one person. It never says that the one who signed is the credited one."""
+    kind, found = note['kind'], []
+    readings, name, called, names = note.get('readings'), text(note.get('name')), text(note.get('called')), drew(record)
+    died = (record.get('evidence') or {}).get('died')
+    read = record.get('read') or {}
+    crafts = lambda words: set(LETTERED_MAKER.findall(plain(words)))
+    last_word = lambda words: (re.findall(r'[^\W\d_]+', unmarked(plain(words))) or [''])[-1]
+    signed = None
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}: its sentence says what no page of the '
+                     f'plate\'s book says. A file of {COMMONS} names its maker on its own page, with the years')
+    if record.get('ground') not in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the ground "{record.get("ground")}" does not rest on who made the plate and on when they '
+                     f'died: the note says where a maker\'s years are from, and is for a ground that counts them '
+                     f'({", ".join(GROUNDS_ON_THE_MAKERS)})')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the signature as each of two readers read it, a sign that the reader does not '
+                     f'vouch for in square brackets: two readings')
+    elif signature_both_vouch_for(readings) is None:
+        found.append(f'"notes" ({kind}): the two readings do not give the signature alike ({readings[0]!r} and {readings[1]!r}), the '
+                     f'square brackets aside: the form "{BY_SIGNATURE}" is for a signature whose signs two readers read alike')
+    elif crafts(signature_both_vouch_for(readings)):
+        found.append(f'"notes" ({kind}): the signature {signature_both_vouch_for(readings)!r} holds one of the print\'s words for who made '
+                     f'it (del., pinx., lith., sc., fec.): such a line has the note in its first form, without "by"')
+    else:
+        signed = signature_both_vouch_for(readings)
+    if not name:
+        found.append(f'"notes" ({kind}): "name", the signature as both readings vouch for it, which the credit gives')
+    elif signed is not None and name != signed:
+        found.append(f'"notes" ({kind}): "name" is {note["name"]!r}, which is not the signature as both readings vouch for it '
+                     f'({signed!r}): a point or a letter that one reading does not vouch for is given nowhere')
+    on_the_plate = [text(entry.get('words')) for entry in read.get('artist') or [] if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if signed is not None and name == signed and on_the_plate != [signed]:
+        found.append(f'"notes" ({kind}): "read.artist" quotes as read on the plate ("on": "plate") {on_the_plate!r}: the record quotes '
+                     f'the signature once, in the signs that both readings vouch for ({signed!r}), and no point or letter more')
+    if not called:
+        found.append(f'"notes" ({kind}): "called", the name by which the plate\'s own book names the author of its plates, as the text '
+                     f'of its scan has it')
+    elif signed is not None and letters_apart(last_word(called), last_word(signed)) > 1:
+        found.append(f'"notes" ({kind}): {called!r} and the signature {signed!r} end in words that differ in more than one sign '
+                     f'({last_word(called)!r} and {last_word(signed)!r}): the book\'s name for the author of its plates is the signed '
+                     f'name, or differs from it in one sign as a machine read it')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                      or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+    of_the_record = lambda quote: 'in' not in quote and bool(text(quote.get('field')))
+    persons = [quote for quote in quotes if PERSON_PAGE.fullmatch(text(quote.get('in')))]
+    books = [quote for quote in quotes if of_the_book(quote)]
+    pages = sorted({quote['in'] for quote in persons})
+    artists = {(text(entry.get('in')), text(entry.get('words'))) for entry in read.get('artist') or [] if isinstance(entry, dict) and entry.get('in')}
+    deaths = [entry for entry in read.get('died') or [] if isinstance(entry, dict)]
+    if unquoted:
+        pass
+    elif not all(quote in persons or of_the_book(quote) or of_the_record(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of one person\'s page at {COMMONS} ("in": its address, a creator\'s page '
+                     f'or a category), of a text of the plate\'s own book ("in": its address) and of the record of that book (a '
+                     f'"field"), and of no other page: the page of another file is not what this note rests on')
+    else:
+        if len(books) != 1:
+            found.append(f'"notes" ({kind}): {len(books)} quotes are of a text of the plate\'s own book: ONE quote, in which the book '
+                         f'names the author of its plates')
+        elif (text(books[0].get('in')), text(books[0].get('words'))) not in artists:
+            found.append(f'"notes" ({kind}): the words quoted from the text of the plate\'s own book are not words the record quotes '
+                         f'under "read.artist", address for address and word for word: the note rests on what the record quotes of the book')
+        elif called and (called not in text(books[0].get('words')) or not NAMES_ITS_PLATES.search(text(books[0].get('words')))):
+            found.append(f'"notes" ({kind}): the words quoted from the text of the plate\'s own book do not hold {called!r} beside a '
+                         f'word for the plates: the sentence says whom the book names as the author of its plates')
+        if len(pages) != 1:
+            found.append(f'"notes" ({kind}): the words quoted are of {len(pages)} pages of persons: the note is for the name and the '
+                         f'years of ONE person\'s page')
+        elif not all(text(quote.get('field')) for quote in persons):
+            found.append(f'"notes" ({kind}): each of the words quoted from the person\'s page names the field of that page it stands in ("field")')
+        else:
+            headings = [quote for quote in persons if quote['field'] == HEADING_FIELD]
+            named = lambda words: bool(names) and all(unmarked(plain(word)) in unmarked(plain(words)) for maker in names for word in maker.split())
+            quoted = lambda quote: any(text(entry.get('in')) == quote['in'] and text(entry.get('words')) == text(quote['words'])
+                                       and entry.get('died') == died and text(entry.get('who')) in (names or []) for entry in deaths)
+            if names is None:
+                found.append(f'"notes" ({kind}): the credit names nobody: the note is for a plate whose credit names a person')
+            elif not any(named(quote['words']) for quote in headings):
+                found.append(f'"notes" ({kind}): no words quoted from the heading of the person\'s page ("field": "{HEADING_FIELD}") hold '
+                             f'the name the credit gives ({text(record.get("artist"))}): the name in the credit is the one that page gives')
+            elif not isinstance(died, int) or not any(named(quote['words']) and str(died) in years_of(quote['words']) for quote in headings):
+                found.append(f'"notes" ({kind}): no words quoted from the heading of the person\'s page hold {died}, the year of death the '
+                             f'ground counts ("evidence.died"): the years in the credit are those that page gives')
+            elif not any(named(quote['words']) and str(died) in years_of(quote['words']) and quoted(quote) for quote in headings):
+                found.append(f'"notes" ({kind}): the heading quoted from the person\'s page is not what the record quotes for the year '
+                             f'of death of the one its credit names ("read.died"), address for address and word for word')
+            elif signed is not None and names and not squeezed(signed).endswith(squeezed(names[-1].split()[-1])):
+                found.append(f'"notes" ({kind}): the signature {signed!r} does not end with the last name the credit gives '
+                             f'({names[-1].split()[-1]}), marks over letters aside: the note is for a signature of that name')
+    beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_LETTERED_NOT_NAMED, MAKER_FROM_OTHER_FILE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": this note is for a signature that two readers '
+                     f'read alike and whose name the credit gives in full, and the two do not stand together')
+    if set(note) - {'kind', 'by', 'readings', 'name', 'called', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "by", "readings", "name", "called" and "quotes", and nothing else: the note does not '
+                     f'say that the one who signed is the one the credit names')
+    return found
+
+
 def maker_years_problems(record, note, kinds):
     """A note on a maker's years that rest on a name (MAKER_YEARS_BY_NAME, answered on 14 December 2026), for a leaf of
     a book whose ground rests on its makers.
@@ -10336,6 +10488,9 @@ def notes_problems(record):
         elif kind == NAME_TIE_BOOK_LIST:
             # The lettered name, the earlier name its own book gives the bird, and the list of names that has that earlier name.
             found += book_list_problems(record, note, kinds)
+        elif kind == MAKER_YEARS_BY_NAME and note.get('by') == BY_SIGNATURE:
+            # One more form: a signature without a word for who made the plate, the book's name for the author of its plates, the person's page.
+            found += signed_years_problems(record, note, kinds)
         elif kind == MAKER_YEARS_BY_NAME:
             # The print's line, the lettered name, and the person's page whose years the credit's maker has.
             found += maker_years_problems(record, note, kinds)
@@ -10547,7 +10702,10 @@ def notes_credit(record):
               # what the line's word says the lettered one did, and that the print was coloured where quoted words say so
               **({'did': note['did'], **({'coloured': True} if coloured_said(note) else {})} if note['kind'] == DRAWER_NOT_LETTERED else {}),
               # the name the print letters for its maker, and what the line's word says that one did
-              **({'name': note['name'].strip(), 'did': note['did']} if note['kind'] == MAKER_YEARS_BY_NAME else {}),
+              **({'name': note['name'].strip(), 'did': note['did']} if note['kind'] == MAKER_YEARS_BY_NAME and note.get('by') != BY_SIGNATURE else {}),
+              # where the picture is signed: the signature as both readings vouch for it, and the book's name for the author of its plates
+              **({'name': note['name'].strip(), 'by': BY_SIGNATURE, 'called': note['called'].strip()}
+                 if note['kind'] == MAKER_YEARS_BY_NAME and note.get('by') == BY_SIGNATURE else {}),
               # the source that the page of the other file gives, where that page names the maker
               **({'source': next(quote['words'].strip() for quote in note_quotes(note) if 'in' in quote and quote.get('field') == SOURCE_FIELD)}
                  if note['kind'] == MAKER_FROM_OTHER_FILE else {}),

@@ -206,7 +206,7 @@ export type PlateNote =
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
   | { kind: 'name-tie-book-list', name: string, earlier: string, listed?: string }
-  | { kind: 'maker-years-by-name', name: string, did: string }
+  | { kind: 'maker-years-by-name', name: string, did?: string, by?: string, called?: string }
   | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
   | { kind: 'name-tie-inferred', name: string, another?: string }
   | { kind: 'initials-not-read', where: string }
@@ -1310,6 +1310,16 @@ export const NOTE_YEAR_OF_THE_WORK_NOT_SAID = phrase('The year in the credit is 
 export const NOTE_NAME_WORD_UNSURE_SECOND = phrase('Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card\'s scientific name; its first word could not be read for certain, is not the first word of this card\'s scientific name, and is not given.')
 
 /**
+ * The second wording of a maker's years that rest on a name (answered on 17 December 2026), for a
+ * picture that is signed with a name alone. `{name}` is the signature as two readings vouch for it,
+ * and `{called}` the name by which the Introduction of the plate's own book names the author of its
+ * plates, as a machine read its scan. The name and the years in the credit are those of one person's
+ * page at Wikimedia Commons. It never says that the one who signed is the one the credit names.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_YEARS_BY_SIGNATURE = phrase('The picture is signed {name}, and the Introduction of its book, as a machine read its scan, names {called} as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate\'s book says that the two are one person.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1421,6 +1431,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_SIGNATURE_IN_DOUBT_WORD, place: '{where}', fill: note.where }
   if (note.kind === 'name-word-unsure' && note.which === 'second')
     return { text: NOTE_NAME_WORD_UNSURE_SECOND, place: '{word}', fill: note.word }
+  if (note.kind === 'maker-years-by-name' && note.by === 'signature')
+    return { text: NOTE_MAKER_YEARS_BY_SIGNATURE, place: '{name}', fill: note.name, second: { place: '{called}', fill: note.called } }
   if (note.kind === 'maker-or-direction' && note.assistant)
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')

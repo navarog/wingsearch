@@ -2763,6 +2763,29 @@ beside the note for a maker's line that was not read for certain,
 with a sentence typed into it,
 twice in a record,
 and on the made-up plate that stands on its year and its place.
+It runs the import on that kind's second form,
+for a picture that is signed with a name alone,
+on the made-up leaf of a book:
+which passes with the signature and the book's name for the author of its plates in its credit,
+also where both readings vouch for every sign and with more of the person's page and of the book's record quoted,
+and is refused with a signature that the two readings do not give alike,
+with a point or a letter that one reading does not vouch for,
+with the point in what the record quotes as read on the plate,
+with a signature that the record does not quote as read on the plate,
+with one reading,
+with a line that has a word for who made the plate,
+with a year of death that the quoted words of the person's page do not give,
+with a credit's name that the person's page does not hold,
+with a heading that the record does not quote for the year of death,
+with no person's page,
+with a signature of another name than the credit's,
+with a name that the book's quoted words do not hold,
+with a book's name that differs from the signature in more than one sign,
+with words of the book that the record does not quote or with none,
+with words of the page of another file,
+with nothing quoted,
+and with a sentence or a name typed into it that says who signed;
+and it holds the form for a line of the print to refusing the signature.
 It holds the page that such a note quotes for its years to being a person's row of the fetch table.
 It runs the import on the kind for a print that letters who put it on stone or engraved it and nobody as having drawn it,
 on the made-up leaf of a book:
@@ -21082,6 +21105,43 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   More may be quoted of the person's page and of the plate's own book, and is not in the sentence.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_YEARS_BY_NAME` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **That kind has a second form** (answered on 17 December 2026), for a picture that is signed with a name alone, without one of the print's words for who made it.
+  The note then says that the tie is by the signature (`by`: `signature`) and has the signature as each of two readers read it,
+  a sign that the reader does not vouch for in square brackets,
+  the signature as both vouch for it (`name`),
+  the name by which the plate's own book names the author of its plates (`called`),
+  as the text of its scan has it,
+  and two quotes:
+  the book's words,
+  as the record quotes them under `read.artist`,
+  and the heading of one person's page,
+  as the record quotes it for the year of death (`read.died`).
+  **No point and no letter that one reading does not vouch for is given**: the record quotes the signature as read on the plate in the signs that both readings vouch for.
+  The credit is given the signature and the book's name for the author of its plates,
+  and its sentence,
+  the kind's second wording,
+  says how the picture is signed,
+  whom the Introduction of its book names as the author of its plates,
+  that the name and the years in the credit are those that Wikimedia Commons,
+  which volunteers write,
+  gives for the painter,
+  and that no page of the plate's book says that the two are one person.
+  It never says that the one who signed is the one the credit names.
+  The import refuses the form with a signature that the two readings do not give alike,
+  with a point or a letter that one reading does not vouch for,
+  in the note or in what the record quotes as read on the plate,
+  with a signature that has a word for who made the plate,
+  with a year of death that the quoted words of the person's page do not give,
+  with a credit's name that the person's page does not hold,
+  with a heading that the record does not quote for the year of death,
+  with a book's name for the author of its plates that the quoted words do not hold or that differs from the signature in more than one sign,
+  with words of the book that the record does not quote,
+  with words of any other page,
+  and with a sentence or a name typed into it.
+  The import cannot tell where in the book the quoted words stand: that they are the Introduction's is for whoever writes the record.
+  The kind's first form and its sentence are as they were.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_MAKER_YEARS_BY_SIGNATURE` in `plates.service.ts`).
+  No plate came in with the form itself.
   **One more kind of 14 December 2026 is for a print that letters who put it on stone or engraved it, and nobody as having drawn it.**
   `drawer-not-lettered`:
   the print's line names who put it on stone or engraved it,

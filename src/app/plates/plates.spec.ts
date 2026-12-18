@@ -82,6 +82,7 @@ import {
   NOTE_SIGNATURE_IN_DOUBT_WORD,
   NOTE_YEAR_OF_THE_WORK_NOT_SAID,
   NOTE_NAME_WORD_UNSURE_SECOND,
+  NOTE_MAKER_YEARS_BY_SIGNATURE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2483,6 +2484,33 @@ describe('historical plates', () => {
             .toEqual(['Das zweite Wort des zweiten Namens ist phasianellus; das erste ist nicht angegeben.'])
           const lost = 'Das erste Wort des zweiten Namens ist nicht angegeben.'
           expect(groundFacts(noted(second), words => words === NOTE_NAME_WORD_UNSURE_SECOND ? lost : words)).toEqual([told])
+        })
+      })
+      // The second wording of a maker's years that rest on a name (answered on 17 December 2026): a picture that is
+      // signed with a name alone, and the book's name for the author of its plates.
+      describe('a picture that is signed, whose name and years in the credit are those of a person\'s page', () => {
+        const signed: PlateNote = { kind: 'maker-years-by-name', name: 'A.Example', by: 'signature', called: 'Miss A. Exemple' }
+        const told = 'The picture is signed A.Example, and the Introduction of its book, as a machine read its scan, names '
+          + 'Miss A. Exemple as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, '
+          + 'which volunteers write, gives for the painter; no page of the plate\'s book says that the two are one person.'
+
+        it('gives the signature and the book\'s name for the author of its plates, and says on what the tie rests', () => {
+          expect(groundFacts(noted(signed), english)).toEqual([told])
+          expect(NOTE_MAKER_YEARS_BY_SIGNATURE.match(/\{\w+\}/g)).toEqual(['{name}', '{called}'])
+          expect(NOTE_MAKER_YEARS_BY_SIGNATURE).toContain('no page of the plate\'s book says that the two are one person')
+        })
+
+        it('keeps the kind\'s first wording for a line of the print that says who made the plate', () => {
+          expect(groundFacts(noted({ kind: 'maker-years-by-name', name: 'J. Smit', did: 'lithographer' }), english)[0])
+            .toContain('The plate letters J. Smit as its lithographer.')
+        })
+
+        it('puts both names where a language has their places, and is English where a place is lost', () => {
+          const german = 'Signiert {name}; das Buch nennt {called}.'
+          expect(groundFacts(noted(signed), words => words === NOTE_MAKER_YEARS_BY_SIGNATURE ? german : words))
+            .toEqual(['Signiert A.Example; das Buch nennt Miss A. Exemple.'])
+          const lost = 'Signiert {name}.'
+          expect(groundFacts(noted(signed), words => words === NOTE_MAKER_YEARS_BY_SIGNATURE ? lost : words)).toEqual([told])
         })
       })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).

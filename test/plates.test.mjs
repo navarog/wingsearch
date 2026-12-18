@@ -379,7 +379,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the list's spelling of that earlier name, where the book spells its second word with one letter more or less
     ...(note.kind === 'name-tie-book-list' && note.listed ? { listed: note.listed } : {}),
     // what the line's word says the lettered one did, beside the lettered name
-    ...(note.kind === 'maker-years-by-name' ? { did: note.did } : {}),
+    ...(note.kind === 'maker-years-by-name' && note.by !== 'signature' ? { did: note.did } : {}),
+    // where the picture is signed: that it is, and the book's name for the author of its plates
+    ...(note.kind === 'maker-years-by-name' && note.by === 'signature' ? { by: 'signature', called: note.called } : {}),
     // that the print was coloured, where words quoted with the note say so
     ...(note.kind === 'drawer-not-lettered' && (note.quotes ?? []).some(quote => /\bcolou?red\b|\bcolou?ring\b|\bcolori[ée]e?s?\b|\bkoloriert\b/i.test(quote.words)) ? { coloured: true } : {}),
     // the other bird that the same structured data names under the lettered name, where the note has one
@@ -11877,6 +11879,94 @@ test('a note gives the second word of a second name under the title, and its fir
     assert.match(NOTE_NAME_WORD_UNSURE_SECOND, /^Under its title the plate letters a second name of two words\. Its second word is \{word\}, the second word of this card's scientific name;/)
     assert.match(NOTE_NAME_WORD_UNSURE_SECOND, /its first word could not be read for certain, is not the first word of this card's scientific name, and is not given\.$/)
 })
+// A picture that is signed, whose name and years in the credit are those of a person's page (answered on 17 December
+// 2026): one more form of the note on a maker's years that rest on a name. The signature has none of the print's words
+// for who made it; the plate's own book names the author of its plates; and the name and the years in the credit are
+// those of one person's page at Wikimedia Commons. No sign of the signature that one reading does not vouch for is
+// given, and nothing says that the one who signed is the one the credit names.
+const NOTE_MAKER_YEARS_BY_SIGNATURE = 'The picture is signed {name}, and the Introduction of its book, as a machine read its scan, names {called} as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate\'s book says that the two are one person.'
+const SIGNED_BOOK_WORDS = 'The plates in the work testify to the artistic ability of their author, Miss A. Exemple'
+const SIGNED_HEADING = 'Ann Example (1815–1890)'
+const SIGNED_NOTE = { kind: 'maker-years-by-name', by: 'signature', readings: ['A.Example.', 'A.Example[.]'], name: 'A.Example', called: 'Miss A. Exemple',
+    quotes: [{ in: MADE_UP_BOOK_TEXT, words: SIGNED_BOOK_WORDS }, { in: MADE_UP_PERSON, field: 'heading', words: SIGNED_HEADING }] }
+// The made-up leaf with a signature, the book's sentence on the author of its plates and the person's page for the years.
+const signedYears = (change = () => {}) => plate => {
+    plate.read.artist = [{ on: 'plate', words: 'A.Example' }, { in: MADE_UP_BOOK_TEXT, words: SIGNED_BOOK_WORDS }]
+    plate.read.died = [{ who: 'Ann Example', died: 1890, in: MADE_UP_PERSON, words: SIGNED_HEADING }]
+    plate.notes = [structuredClone(SIGNED_NOTE)]
+    change(plate.notes[0], plate)
+}
+test('a note says how a picture is signed, and that the name and the years in the credit are those of a person\'s page', needsPython, async () => {
+    const KIND = 'maker-years-by-name'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const [book, heading] = [0, 1]
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes; the credit has the signature as both readings vouch for it and the book's name for the author of its plates.
+        const taken = await tried(signedYears())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'A.Example', by: 'signature', called: 'Miss A. Exemple' }])
+        assert.deepEqual(noteCredit(SIGNED_NOTE), taken.written.credits[MADE_UP_ID].notes[0])
+        // Two readings that both vouch for every sign, and more of the person's page and of the book's record quoted beside the two.
+        assert.equal((await tried(signedYears(note => { note.readings = ['A.Example', 'A.Example'] }))).code, 0)
+        assert.equal((await tried(signedYears(note => { note.quotes.push({ in: MADE_UP_PERSON, field: 'Description', words: 'English artist and lithographer' }, { field: 'creator', words: 'Sample, John' }) }))).code, 0)
+        await refused([
+            // The signature is one that two readers read alike, and no sign that one of them does not vouch for is given.
+            ['a signature that the two readings do not give alike', signedYears(note => { note.readings[1] = 'A.Exanple[.]' }),
+                say('the two readings do not give the signature alike \\(\'A\\.Example\\.\' and \'A\\.Exanple\\[\\.\\]\'\\), the square brackets aside')],
+            ['a point that one reading does not vouch for', signedYears(note => { note.name = 'A.Example.' }),
+                say('"name" is \'A\\.Example\\.\', which is not the signature as both readings vouch for it \\(\'A\\.Example\'\\): a point or a letter that one reading does not vouch for is given nowhere')],
+            ['a letter that one reading does not vouch for', signedYears(note => { note.readings = ['A.Example', 'A.Exampl[e]'] }),
+                say('"name" is \'A\\.Example\', which is not the signature as both readings vouch for it \\(\'A\\.Exampl\'\\)')],
+            ['the point in what the record quotes as read on the plate', signedYears((note, plate) => { plate.read.artist[0].words = 'A.Example.' }),
+                say('"read\\.artist" quotes as read on the plate \\("on": "plate"\\) \\[\'A\\.Example\\.\'\\]: the record quotes the signature once, in the signs that both readings vouch for \\(\'A\\.Example\'\\), and no point or letter more')],
+            ['a signature that the record does not quote as read on the plate', signedYears((note, plate) => { plate.read.artist.shift() }),
+                say('"read\\.artist" quotes as read on the plate \\("on": "plate"\\) \\[\\]')],
+            ['one reading', signedYears(note => { note.readings.pop() }), say('"readings", the signature as each of two readers read it, a sign that the reader does not vouch for in square brackets: two readings')],
+            ['a line with a word for who made the plate', signedYears((note, plate) => { note.readings = ['A.Example lith.', 'A.Example lith.']; note.name = 'A.Example lith.'; plate.read.artist[0].words = 'A.Example lith.' }),
+                say('the signature \'A\\.Example lith\\.\' holds one of the print\'s words for who made it')],
+            // The name and the years in the credit are those of the person's page, as the record quotes it for the year of death.
+            ['a year of death that the quoted words of the person\'s page do not give', signedYears((note, plate) => { note.quotes[heading].words = 'Ann Example (1815–1891)'; plate.read.died[0].words = 'Ann Example (1815–1891)' }),
+                say('no words quoted from the heading of the person\'s page hold 1890, the year of death the ground counts')],
+            ['a credit\'s name that the person\'s page does not hold', signedYears((note, plate) => { note.quotes[heading].words = 'Jane Sample (1815–1890)'; plate.read.died[0].words = 'Jane Sample (1815–1890)' }),
+                say('no words quoted from the heading of the person\'s page \\("field": "heading"\\) hold the name the credit gives \\(Ann Example\\)')],
+            ['a heading that the record does not quote for the year of death', signedYears(note => { note.quotes[heading].words = 'Ann Example, artist (1815–1890)' }),
+                say('the heading quoted from the person\'s page is not what the record quotes for the year of death of the one its credit names \\("read\\.died"\\)')],
+            ['no person\'s page', signedYears(note => { note.quotes.pop() }), say('the words quoted are of 0 pages of persons')],
+            ['a signature of another name than the credit\'s', signedYears((note, plate) => { note.readings = ['A.Sample', 'A.Sample']; note.name = 'A.Sample'; note.called = 'Miss A. Sample'; plate.read.artist[0].words = 'A.Sample'
+                note.quotes[book].words = plate.read.artist[1].words = 'The plates testify to the ability of their author, Miss A. Sample' }),
+                say('the signature \'A\\.Sample\' does not end with the last name the credit gives \\(Example\\), marks over letters aside')],
+            // The book names the author of its plates, in words the record quotes.
+            ['a name that the book\'s quoted words do not hold', signedYears(note => { note.called = 'Miss A. Exemqle' }),
+                say('the words quoted from the text of the plate\'s own book do not hold \'Miss A\\. Exemqle\' beside a word for the plates')],
+            ['a book\'s name that differs from the signature in more than one sign', signedYears((note, plate) => { note.called = 'Miss A. Exemqle'; note.quotes[book].words = plate.read.artist[1].words = SIGNED_BOOK_WORDS.replace('Exemple', 'Exemqle') }),
+                say('\'Miss A\\. Exemqle\' and the signature \'A\\.Example\' end in words that differ in more than one sign \\(\'exemqle\' and \'example\'\\)')],
+            ['words of the book that the record does not quote', signedYears((note, plate) => { plate.read.artist.pop() }),
+                say('the words quoted from the text of the plate\'s own book are not words the record quotes under "read\\.artist"')],
+            ['no words of the book', signedYears(note => { note.quotes.shift() }), say('0 quotes are of a text of the plate\'s own book: ONE quote')],
+            ['words of the page of another file', signedYears(note => { note.quotes.push({ in: 'https://commons.wikimedia.org/wiki/File:Another_leaf.jpg', field: 'category', words: 'Ann Example' }) }),
+                say('the words quoted are of one person\'s page at Wikimedia Commons \\("in": its address, a creator\'s page or a category\\), of a text of the plate\'s own book')],
+            ['nothing quoted', signedYears(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The note says on what the tie rests, and never that the one who signed is the one the credit names.
+            ['a sentence that says that the one who signed is the credited one', signedYears(note => { note.sentence = 'The picture is signed by Ann Example.' }),
+                say('the kind, "by", "readings", "name", "called" and "quotes", and nothing else: the note does not say that the one who signed is the one the credit names')],
+            ['the name of the signer in a field of its own', signedYears(note => { note.signer = 'Ann Example' }), say('the kind, "by", "readings", "name", "called" and "quotes", and nothing else')],
+        ])
+        // The form that stands is as it was: a note without "by" is held by the kind's rule, which asks a line with a word for who made the plate.
+        await refused([['the signature in the form for a line of the print', signedYears(note => { delete note.by }), say('the kind, "readings", "name", "did" and "quotes", and nothing else')]])
+    })
+    // The site says the form in the kind's second wording, which is a string of the pack.
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const service = read('src/app/plates/plates.service.ts')
+    assert.ok(strings.includes(NOTE_MAKER_YEARS_BY_SIGNATURE), 'the second wording of a maker\'s years that rest on a name is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_MAKER_YEARS_BY_SIGNATURE = phrase('${NOTE_MAKER_YEARS_BY_SIGNATURE.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_MAKER_YEARS_BY_SIGNATURE is not that sentence')
+    assert.ok(service.includes('  if (note.kind === \'maker-years-by-name\' && note.by === \'signature\')\n'
+        + '    return { text: NOTE_MAKER_YEARS_BY_SIGNATURE, place: \'{name}\', fill: note.name, second: { place: \'{called}\', fill: note.called } }\n'), 'the site does not choose the second wording where the note of the credit says that the picture is signed')
+    assert.deepEqual(NOTE_MAKER_YEARS_BY_SIGNATURE.match(/\{\w+\}/g), ['{name}', '{called}'])
+    // It says on what the tie rests, and never that the one who signed is the one the credit names.
+    assert.match(NOTE_MAKER_YEARS_BY_SIGNATURE, /are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate's book says that the two are one person\.$/)
+    assert.doesNotMatch(NOTE_MAKER_YEARS_BY_SIGNATURE, /signed by|is the painter|\{artist\}/)
+})
+
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed
 // with a scientific name, and the volume's list of plates has that name with the plate's number. The note holds the
@@ -14937,7 +15027,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{called}', '{name}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
