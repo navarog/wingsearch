@@ -70,8 +70,25 @@ CC0.** That is held in two ways:
 
 - `rights.named` is what the page's licence boxes are called in the field they carry for programs
   (`licensetpl_short`). Every box has to be one of `Public domain`, `PDM` (Creative Commons' Public
-  Domain Mark) or `CC0`. A page with a box of any other name is out, also where it has a
-  public-domain box beside it.
+  Domain Mark) or `CC0`, or one of the two boxes of the next point. A page with a box of any
+  other name is out, also where it has a public-domain box beside it.
+- **Two boxes more count, by their names and by nothing wider: `PD-PRC-exempt` and
+  `PD-ROC-exempt`.** Each quotes an article of a copyright law, of the People's Republic of China
+  or of the Republic of China, by which that law does not apply to such a work, and closes with a
+  sentence of its own: "This work is from any of the items above and is in the public domain in
+  mainland China and possibly other jurisdictions.", and "This work is from any of the items
+  above and is in the public domain in Taiwan administered by the Republic of China and possibly
+  other jurisdictions." Such a box states public domain in its own words, as the boxes of three
+  pages of the record do that say a law exempts a flag; what differs is its name for programs.
+  It counts where three things hold, and the script holds each: the longer name the box carries
+  for programs (`licensetpl_long`) begins with "Public domain"; `rights.states` quotes the
+  sentence the box closes with, and that sentence has the words "public domain"; and every other
+  box of the page is `Public domain`, `PDM`, `CC0` or the other of the two. The entry says the
+  longer name and the closing sentence under `rights.exempt`, by the box's name, and the check
+  holds both to the fetched page: the name letter for letter, the sentence as the paragraph the
+  box closes with. It is no pattern: a box of a third name, one that begins as these two do
+  among them, keeps the file out, and `test/flags.test.mjs` names the entries that have such a
+  box, so that the next one is looked at.
 - `rights.states` quotes the page's own words, word for word, and some of them have to say
   "public domain" or "CC0".
 
@@ -220,6 +237,7 @@ leaves among the temporary files, which is nothing.
 
 1. Fetch the file's page on Wikimedia Commons and read what it states about the file's rights,
    down to the end of its part "Structured data". If every licence box is public domain or CC0,
+   or one of the two boxes that count by name with what such a box has to say (above),
    write an entry: the code, the country, the page's title and address, `rights` in the page's
    words, and the address of the original file as the page names it. A page whose structured
    data says something else than public domain is a question for the site's owner first.
@@ -228,7 +246,9 @@ leaves among the temporary files, which is nothing.
    page, at a licence box of another name, at a notice of which nothing is quoted and at a line
    of the structured data that is not the entry's.
 4. Add a line to `CAME_IN` in `test/flags.test.mjs`: the code, the country and the mark of what
-   was read on the page, which the failing test prints. Add a row to the table above.
+   was read on the page, which the failing test prints. Add a row to the table above. An entry
+   whose page has one of the two boxes that count by name gets its line in `WITH_AN_EXEMPT_BOX`
+   there as well, with the names of those boxes as the page gives them.
 5. Where the flag's language is not in `i18n/languages.json` yet, add the line
    `"icons/i18n/<code>.*"` to the `ignore` list of each of the two copies of `src/assets` in
    `angular.json`, so that no build ships the flag; `test/languages.test.mjs` fails until both

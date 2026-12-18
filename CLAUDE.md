@@ -1591,6 +1591,8 @@ each with the time of its request,
 its size and its SHA-256,
 and quotes words of the page that say public domain,
 with every licence box of the page named public domain or CC0,
+or one of the two boxes that count by their names (`PD-PRC-exempt`, `PD-ROC-exempt`),
+which the test types and whose entries it names,
 and the two lines about rights of the page's structured data;
 what an entry says of its page is held to a mark of what was read there,
 so that a changed word fails until it was held to the fetched page again;
@@ -1606,6 +1608,18 @@ a file without an entry,
 a page under a licence,
 a rendition in the file's place,
 a host that only looks like the file host and others) and fails on a fault that is not found.
+It tries the two boxes that count by their names on made-up entries and on made-up pages,
+typed in the form a file page writes such a box in and fetched from nowhere:
+an entry and a page with one of the boxes and with both,
+which pass,
+and a box of another name,
+a name that only begins as the two do,
+one of the two boxes beside a box that names a licence,
+a box whose entry quotes no closing sentence with the words "public domain",
+a longer name that does not begin with "Public domain",
+a page whose box carries another longer name than the entry says,
+and a page whose box closes with another sentence while the entry's words stand elsewhere on the page,
+each of which stays out.
 A record that is not in order ends the script with what is wrong there, by name, also when it is handed the fetched files, which it then leaves alone.
 So do a record that is no record and a folder of fetched files that is not there.
 It starts the script by a path that has a link in it, where the script once did nothing and ended without a word, and holds it to checking there as well.
@@ -22696,6 +22710,19 @@ and the two pictures made of it.
 The twelve from before are listed there by their codes and nothing else is said of them.
 The test names those twelve and holds each of their files to being the file it was, so the list never grows.
 **A flag comes in only where its page states that the file is in the public domain or under CC0**: every licence box of the page is named so, and the entry quotes the page's words.
+**Two boxes more count,
+by their names and by nothing wider**:
+`PD-PRC-exempt` and `PD-ROC-exempt`,
+which quote an article of the copyright law of the People's Republic of China,
+or of the Republic of China,
+by which the law does not apply to such a work,
+and close with the sentence that the work is in the public domain there.
+Such a box counts where the longer name it carries for programs begins with "Public domain",
+where the entry quotes the sentence the box closes with,
+which has the words "public domain",
+and where every other box of the page is named public domain or CC0 or is the other of the two.
+The entry says the longer name and the sentence under `rights.exempt`, and the check holds both to the fetched page.
+A box of a third name keeps a flag out, and the test names the entries that have such a box.
 An entry also quotes the two lines about rights of the page's part "Structured data", "copyright status" and "copyright license", which volunteers and programs fill in apart from the page's own text.
 **Serbia's page says "copyrighted" there**, as a second value beside "copyrighted, dedicated to the public domain by copyright holder", while its licence box and its licence line say public domain.
 The flag is in the folder with that on record: the check says it at every run, and the test names it, so that a second such page is looked at before its flag comes in.
