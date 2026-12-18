@@ -28,6 +28,10 @@ LANGUAGES = ROOT / 'i18n/languages.json'
 # The files that hold a language's texts: every text of its cards and of the interface, and the
 # names of its species links.
 TEXTS = ('src/assets/data/i18n/{code}.json', 'src/assets/data/species/{code}.json')
+# And, where the language has one, its rulings: a ruling is shown in the language on a card's page,
+# in the list and where a rules question is answered, so its letters are letters of the language's
+# pages. A language whose texts are its workbook's alone has no such file.
+MORE_TEXTS = ('src/assets/data/rulings/{code}.json',)
 # The weights the site sets text in lie between these two (300 is drawn as 400).
 WEIGHTS = (400, 700)
 # The positioning a browser applies to running text without being asked: kerning, and the half
@@ -120,6 +124,11 @@ def characters_of(code):
             fail(f'{path.relative_to(ROOT)} is not there')
         for text in strings(json.loads(path.read_text(encoding='utf-8'))):
             found.update(text)
+    for pattern in MORE_TEXTS:
+        path = ROOT / pattern.format(code=code)
+        if path.exists():
+            for text in strings(json.loads(path.read_text(encoding='utf-8'))):
+                found.update(text)
     return {ord(character) for character in found if ord(character) > 0x7F}
 
 

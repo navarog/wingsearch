@@ -1195,10 +1195,13 @@ Pangolin and Cardenio Modern have from a face that is Open Sans' Greek file,
 under Open Sans' range and with the family's own weight (see "Fonts are files of the site");
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
 It also holds the fonts of other scripts (see "A script that the text families do not hold has a font of its own"):
-every character of every language's texts has a glyph in a font the site serves for that language,
+every character of every language's texts,
+which are its language file,
+its species links and its rulings file where it has one,
+has a glyph in a font the site serves for that language,
 and every character of a language's own name in the text families or in the font of the names;
 a character that a row of the interface keeps from its English text and that stands nowhere else in the language's file passes without a glyph,
-because the English page has none for it either (the heart of the footer's line),
+because the English page has none for it either (the heart of the footer's line, and in the same way an arrow that a ruling's translation keeps from the English ruling it is filed under),
 which the test says in a remark and tries on made-up files (a character that is kept,
 one that the translation adds,
 one that is kept in one row and added in another,
@@ -16316,8 +16319,14 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
   Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the characters of the site's file touch 45, 1,029,984 bytes.
   `scripts/fonts/script-subset.py` makes one file of them:
   every character above U+007F of the language's file,
-  of its species links' file and of its name that lies in the family's range,
+  of its species links' file,
+  of its rulings file where it has one,
+  and of its name that lies in the family's range,
   each glyph taken from the part that has it.
+  **The rulings count**:
+  a ruling is shown in the language on a card's page,
+  in the list and where a rules question is answered,
+  and the Korean rulings have eleven syllables that no other Korean text of the site has.
   **Beside the texts' characters the file holds the letters a visitor types,
   whole** (`typed` in the record):
   for Japanese every hiragana,
@@ -16333,8 +16342,8 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
   **For Korean the typed letters are the 51 letters a syllable is put together from** (U+3131 to U+3163), which no text of the site has.
   A Korean syllable is one character, which a keyboard puts together from two or three letters, and until it is whole the text box shows the letters themselves.
   The 11,172 syllables those letters make are not in the file, which with all of them would be about a megabyte: **a typed syllable that no text of the site has is the device's**, as a typed kanji is.
-  Noto Sans KR comes in 124 files as well, of which the characters of the site's file touch 42, 997,172 bytes.
-  On 18 December 2026 the Korean file was 957 characters, 906 of the texts and the 51 that are typed, in 107,412 bytes.
+  Noto Sans KR comes in 124 files as well, of which the characters of the site's file touch 43, 1,019,924 bytes.
+  On 18 December 2026 the Korean file was 968 characters, 917 of the texts and the 51 that are typed, in 109,208 bytes.
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -16424,7 +16433,7 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
   A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
-  A page in Korean asks for its own two in the same way: the script's, 107,412 bytes, and the font of the names.
+  A page in Korean asks for its own two in the same way: the script's, 109,208 bytes, and the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,

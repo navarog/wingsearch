@@ -683,11 +683,14 @@ const DRAWS_NOTHING = /[\p{Cf}\p{Cc}]/u;
 const typedOf = face => face.typed ? pairsOf(face.typed).flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)) : [];
 
 // A language's texts as scripts/fonts/script-subset.py reads them: every character above U+007F of
-// every text of its language file and of its species links (the names of the fields are English and
-// are no texts), and of its own name. Gives each character with a file that has it.
+// every text of its language file, of its species links and, where the language has one, of its
+// rulings file (the names of the fields are English and are no texts), and of its own name. Gives
+// each character with a file that has it. A ruling is shown in the language in four places of the
+// site, so a letter that only a ruling has is a letter of the language's pages like any other.
+const TEXT_FOLDERS = ['i18n', 'species', 'rulings'];
 const textsIn = data => (language) => {
   const found = new Map();
-  for (const file of [path.join(data, 'i18n', `${language.code}.json`), path.join(data, 'species', `${language.code}.json`)]) {
+  for (const file of TEXT_FOLDERS.map(folder => path.join(data, folder, `${language.code}.json`))) {
     if (!fs.existsSync(file)) continue;
     const walk_ = node => {
       if (typeof node === 'string') {
@@ -730,6 +733,15 @@ const keptFromEnglish = data => (language) => {
   }
   const species = path.join(data, 'species', `${language.code}.json`);
   if (fs.existsSync(species)) walk_(JSON.parse(fs.readFileSync(species, 'utf8')), null);
+  // A ruling and a heading of the rulings file are filed under their English text as well, and a
+  // translation keeps a sign of it in the same way (an arrow between two symbols).
+  const rulings = path.join(data, 'rulings', `${language.code}.json`);
+  if (fs.existsSync(rulings)) {
+    for (const rows of Object.values(JSON.parse(fs.readFileSync(rulings, 'utf8')))) {
+      if (rows && typeof rows === 'object') for (const [english, row] of Object.entries(rows)) walk_(row, english);
+      else walk_(rows, null);
+    }
+  }
   for (const c of elsewhere) kept.delete(c);
   return kept;
 };
@@ -912,6 +924,13 @@ test('the gate names the letter that a made-up language\'s font lacks, and what 
       assert.match(told[0], /scripts\/fonts\/script-subset\.py xx/);
       // The same letter in the names of the species links.
       assert.match(say(all, { 'Avis ficta': { w: lacks } })[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in species/xx\\.json`));
+      // The same letter in a ruling of the language's rulings file, which is a text of its pages too.
+      fs.mkdirSync(path.join(data, 'rulings'), { recursive: true });
+      fs.writeFileSync(path.join(data, 'rulings/xx.json'), JSON.stringify({ rulings: { 'An English ruling.': { t: `${lacks}`, m: true } }, headings: {} }));
+      const ruled = say(all);
+      fs.rmSync(path.join(data, 'rulings/xx.json'));
+      assert.equal(ruled.length, 1, ruled.join('\n'));
+      assert.match(ruled[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in rulings/xx\\.json, has no glyph in a font the site serves for this language\\.`));
       // A letter outside the family's range that no text family has: the range is what to change.
       const past = say(all + beyond);
       assert.equal(past.length, 1, past.join('\n'));
@@ -943,8 +962,8 @@ test('the gate names the letter that a made-up language\'s font lacks, and what 
     assert.ok(thai.length >= 6 && thai.every(p => p.includes(`No family of ${SCRIPT_RECORD} is for "th"`) && p.includes('The fonts of other scripts')), thai.join('\n'));
     assert.ok(thai.some(p => p.startsWith('th: ป (U+0E1B), in i18n/th.json')) && thai.some(p => p.startsWith('th: ไ (U+0E44), in its name')), thai.join('\n'));
   } finally {
-    for (const file of ['i18n/xx.json', 'i18n/th.json', 'species/xx.json']) fs.rmSync(path.join(data, file), { force: true });
-    for (const folder of ['i18n', 'species', '']) fs.rmdirSync(path.join(data, folder));
+    for (const file of ['i18n/xx.json', 'i18n/th.json', 'species/xx.json', 'rulings/xx.json']) fs.rmSync(path.join(data, file), { force: true });
+    for (const folder of ['i18n', 'species', 'rulings', '']) if (fs.existsSync(path.join(data, folder))) fs.rmdirSync(path.join(data, folder));
   }
 });
 

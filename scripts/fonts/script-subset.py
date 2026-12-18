@@ -10,8 +10,9 @@ every outline, every width and every variation it writes is the package's.
     a family that is cut   (Japanese, Chinese, Korean: tens of thousands of characters, which a
     ("cut": true)          package serves in some hundred files) holds the characters of its
                            language's own texts: every character above U+007F of
-                           src/assets/data/i18n/<code>.json, of src/assets/data/species/<code>.json
-                           and of the language's name in i18n/languages.json that lies in the
+                           src/assets/data/i18n/<code>.json, of src/assets/data/species/<code>.json,
+                           of src/assets/data/rulings/<code>.json where the language has one, and
+                           of the language's name in i18n/languages.json that lies in the
                            family's range. Beside them it holds the letters the record names as
                            "typed", whole, whether a text has them or not: a text box of a page in
                            the language is set in the family, and a Japanese word is typed in kana

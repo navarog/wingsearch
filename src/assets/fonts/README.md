@@ -54,7 +54,7 @@ address, and the font file carries the credit and the address.
 | `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
 | `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
 | `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts and every kana | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `86d893222db77cd766bb40482fb67f7f665bc4ea1cf56f4e71a4670e4d7e8c7e` |
-| `noto-sans-kr-ko-wght.woff2` | Noto Sans KR, weights 400 to 700, the characters of the site's Korean texts and the letters a Hangul syllable is typed from | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansKR-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-kr` 5.3.1 | `files/noto-sans-kr-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `54724448bd4c406444f24b266e0af7b65e3d29753fafd17a32f5f00297480d2e` |
+| `noto-sans-kr-ko-wght.woff2` | Noto Sans KR, weights 400 to 700, the characters of the site's Korean texts and the letters a Hangul syllable is typed from | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansKR-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-kr` 5.3.1 | `files/noto-sans-kr-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `87092e5f6184c668246c9b44a385d85556f118974bcd56d696f00ea7ec0873d1` |
 | `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP and Noto Sans KR at weight 400 | Adobe, by the files' own copyright notices; the packages name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1 | the files each family's own file is made from, the glyphs of the names' characters put together | `97351ad14550ed787800ce288ab9b0fe1eac1077ab2e761c11f476c8efc0a513` |
 
 What each one is used for:
@@ -287,7 +287,10 @@ family's characters, so that a browser fetches the parts a page's text touches; 
 of the site's file touch 45 of them, 1,029,984 bytes. So the site's file is cut to the texts instead:
 it holds every character above U+007F of `src/assets/data/i18n/ja.json`, of
 `src/assets/data/species/ja.json` and of the language's name in `i18n/languages.json` that lies
-in the family's range, each glyph taken from the part of the package that has it.
+in the family's range, each glyph taken from the part of the package that has it. Where a
+language has a rulings file (`src/assets/data/rulings/<code>.json`), the file holds that file's
+characters too: a ruling is shown in the language on a card's page and in the list, and the
+Korean rulings have syllables that no other Korean text of the site has.
 
 Beside those it holds the letters a visitor types, whole (`typed` in the record): every hiragana,
 every katakana and the mark of a long vowel. The search field and the rules question box of a
@@ -299,13 +302,13 @@ drawn by the device's font. On 11 December 2026 the file was 458 characters, 410
 and 48 more that are typed, in 106,336 bytes.
 
 Korean goes the same way. The package serves Noto Sans KR in 124 files as well, and the
-characters of the site's file touch 42 of them, 997,172 bytes. A Korean syllable is one character
+characters of the site's file touch 43 of them, 1,019,924 bytes. A Korean syllable is one character
 that a keyboard puts together from two or three letters, and until the syllable is whole the text
 box shows the letters themselves. So `typed` is the 51 letters of today's Korean (U+3131 to
 U+3163), which no text of the site has, and not the 11,172 syllables they make, which would be
 a file of about a megabyte: a typed syllable that no text of the site has is drawn by the
-device's font, as a typed kanji is. On 18 December 2026 the file was 957 characters, 906 of the
-texts and 51 that are typed, in 107,412 bytes.
+device's font, as a typed kanji is. On 18 December 2026 the file was 968 characters, 917 of the
+texts and 51 that are typed, in 109,208 bytes.
 
 `scripts/fonts/script-subset.py` makes the file. It draws nothing: every outline, every width and
 how both vary with the weight are the package's, and the script compares each glyph it wrote with
@@ -343,7 +346,8 @@ Run again, each gives the same file byte for byte, and with `--check` each write
 says whether the file in the repository is the one it makes. Neither makes a request.
 
 **A cut is made again only when the gate fails.** `test/fonts.test.mjs` reads every text of every
-language and fails on a character that no font the site serves for that language holds. It names
+language, its rulings among them, and fails on a character that no font the site serves for that
+language holds. It names
 the character, the file the text is in and the command to run. A text that loses a character
 leaves the character in the file until the file is next made; the test says so in a remark and
 does not fail. One kind of character passes without a glyph: one that a row of the interface
