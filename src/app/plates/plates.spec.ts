@@ -79,6 +79,7 @@ import {
   NOTE_ENGLISH_NAME_TIES,
   NOTE_SIGNATURE_IN_DOUBT_DIFFER,
   NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS,
+  NOTE_SIGNATURE_IN_DOUBT_WORD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2878,6 +2879,38 @@ describe('historical plates', () => {
         })
       })
 
+      // The fourth form of the kind for a signature, or a maker's word, that two readings do not give whole or alike
+      // (answered on 17 December 2026): one small word of which one reading doubts a letter, so the word is not quoted.
+      describe('a maker\'s word on the print of which one of two readings doubts a letter', () => {
+        const word: PlateNote = { kind: 'signature-in-doubt', where: 'in the lower border of its frame', as: 'word' }
+        const told = 'The print bears one small word in the lower border of its frame, where such a print names its maker. One '
+          + 'of two readings of the scan, made apart, gives it for certain and the other doubts one letter of it, so the word is '
+          + 'not quoted. The credit names the one whom the record of the plate\'s book names as the maker of its plates.'
+
+        it('says where the word stands, how the two readings stand, that it is not quoted, and whom the record of the book names', () => {
+          expect(groundFacts(noted(word), english)).toEqual([told])
+          expect(NOTE_SIGNATURE_IN_DOUBT_WORD.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the word and does not say that the word is the credited one's name.
+          expect(told).not.toMatch(/word is (?:the|that|his|her)|is the credited one's|signed by|\[[A-Za-z]\]|Martinet/)
+        })
+
+        it('keeps the wordings of the three other forms of a signature as they are', () => {
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'at its lower right corner', as: 'differ' }), english)[0])
+            .toContain('do not give it alike, so no letter of it is quoted')
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'not-read' }), english)[0])
+            .toContain('did not read it for certain, so it is not quoted, and the credit names nobody')
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'pieces' }), english)[0])
+            .toContain('give pieces of it alike, letter for letter')
+        })
+
+        it('puts where a maker\'s word stands where a language has that place, and is English where it is lost', () => {
+          const german = 'Der Druck trägt {where} ein kleines Wort, das zwei Lesungen nicht gleich sicher lesen.'
+          expect(groundFacts(noted(word), words => words === NOTE_SIGNATURE_IN_DOUBT_WORD ? german : words))
+            .toEqual(['Der Druck trägt in the lower border of its frame ein kleines Wort, das zwei Lesungen nicht gleich sicher lesen.'])
+          const lost = 'Der Druck trägt ein kleines Wort, das zwei Lesungen nicht gleich sicher lesen.'
+          expect(groundFacts(noted(word), words => words === NOTE_SIGNATURE_IN_DOUBT_WORD ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }

@@ -3969,6 +3969,33 @@ with a sentence that says that the signature is the credited one's,
 twice in a record,
 on a ground that rests on a maker for whom the record quotes no year of death,
 and on a file of Wikimedia Commons.
+It runs the import on that kind's fourth form,
+for one small word of which one reading doubts a letter,
+on the made-up leaf of a book that stands on its year and its place,
+whose record is made to quote two fields of the record of its book for its artist:
+which passes with where the word stands and the form in its credit,
+with the credit it has without the note otherwise,
+and is refused with the doubted letter in square brackets,
+with a reading that spells the word,
+with the doubted letter named by itself,
+with a piece of a name in a reading,
+with two readings that both say a doubt,
+with two readings that say no doubt,
+with one reading,
+with the word quoted in the record as read on the plate,
+with a credit's name that the quoted words do not hold,
+with words that the record does not quote,
+without words of the record that say who made the plates,
+with the creators' field alone,
+with a line of a book's text,
+with nothing quoted,
+on a credit that names nobody,
+without a place or with a place that gives a letter,
+beside the note for a picture on which no maker's line was found,
+with a sentence that says that the word is the credited one's name,
+twice in a record,
+on a ground that rests on a maker for whom the record quotes no year of death,
+and on a file of Wikimedia Commons.
 It runs the import on the kind for what the print itself says of rights and of its publisher beside the record of its book,
 on the made-up plate that stands on its year and its place,
 whose book record states no rights:
@@ -22551,6 +22578,57 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a letter or a sentence typed into it.
   No line of the first or of the second form changed, and no plate came in with the form itself.
   The Great-Tailed Grackle's plate (card 632) carries a note of this form since 18 December 2026, which came into the pack with it.
+  **That kind has a fourth form,
+  `word`,
+  for one small word of which one reading doubts a letter** (answered on 17 December 2026):
+  where such a print names its maker,
+  the print bears one small word;
+  one of two readings of the scan gives it for certain and the other doubts one letter of it;
+  the note has what each of the two readers made of the word,
+  in plain words and with no letter of it:
+  a reading has no square bracket,
+  no word that begins with a capital,
+  no letter named by itself and no word of the credit's name,
+  which would spell the word,
+  and one of the two says a doubt where the other does not;
+  the record quotes nothing as read on the plate for its artist,
+  so that the doubted letter is given nowhere;
+  the credit names somebody,
+  on a leaf of a book:
+  the note quotes fields of the record of the plate's own book,
+  each as the record quotes it under `read.artist`,
+  the creators' field,
+  which holds every word of the credit's name,
+  and another field,
+  whose words hold the last word of that name and say that this one made the plates;
+  where the ground rests on who made the plate,
+  the record quotes that maker's year of death;
+  the credit is given where the word stands and the form,
+  and its sentence,
+  the kind's fourth wording,
+  says that one of two readings of the scan gives the word for certain and the other doubts one letter of it,
+  that the word is not quoted,
+  and that the credit names the one whom the record of the plate's book names as the maker of its plates (`NOTE_SIGNATURE_IN_DOUBT_WORD` in `plates.service.ts`,
+  a row of the translators' sheets that no language has translated).
+  It gives no letter and does not say that the word is the credited one's name.
+  The import refuses the form on a file of Wikimedia Commons,
+  on a credit that names nobody,
+  with a reading that gives a letter,
+  in square brackets or by itself,
+  with a reading that spells the word,
+  with a piece of a name in a reading,
+  with two readings that both say a doubt or neither,
+  with one reading,
+  on a record that quotes the word as read on the plate,
+  with a credit's name that the quoted words of the creators' field do not hold,
+  with words that the record does not quote,
+  without words of the record that say who made the plates,
+  with a line of a book's text,
+  on a ground that rests on a maker for whom the record quotes no year of death,
+  beside another note on who made the picture,
+  and with a name,
+  a letter or a sentence typed into it.
+  No line of the first, of the second or of the third form changed, and no plate came in with the form itself.
   **One more kind of 17 December 2026 is for what the print itself says of rights and of its publisher beside the record of its book.**
   `copyright-line-in-print`:
   the record of a book at the Internet Archive has no field on rights,

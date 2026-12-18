@@ -8690,7 +8690,13 @@ SIGNATURE_NOT_READ = 'not-read'
 SIGNATURE_PIECES = 'pieces'
 # The third form (answered on 17 December 2026): two readings that differ, so that no letter of the signature is given.
 SIGNATURE_DIFFER = 'differ'
-SIGNATURE_FORMS = (SIGNATURE_NOT_READ, SIGNATURE_PIECES, SIGNATURE_DIFFER)
+# The fourth form (answered on 17 December 2026): one word of which one of two readings doubts a letter, so that the word is not quoted.
+SIGNATURE_WORD = 'word'
+SIGNATURE_FORMS = (SIGNATURE_NOT_READ, SIGNATURE_PIECES, SIGNATURE_DIFFER, SIGNATURE_WORD)
+# The words in which the record of a book says that somebody made its plates.
+MAKES_PLATES = re.compile(r'\b(?:drawn|drew|engraved|painted|etched|lithographed|illustrated)\b', re.IGNORECASE)
+# A reading that says that its reader doubts something.
+SAYS_A_DOUBT = re.compile(r'\bdoubt', re.IGNORECASE)
 # A word of a reading that begins with a capital and goes on with a letter: a name, or a piece of one.
 A_NAME_OR_A_PIECE = re.compile(r"(?<![^\W\d_])[A-ZÀ-ÖØ-Þ][^\W\d_]")
 # A letter that a reading names by itself ("the F", "a crossed t"): a letter that stands alone as a word, but for the
@@ -8946,6 +8952,107 @@ def signature_differ_problems(record, note, kinds):
     return found
 
 
+def signature_word_problems(record, note, kinds):
+    """The fourth form of a note on a signature, or a maker's word, that two readings do not give whole or alike
+    ("as": "word", answered on 17 December 2026): the print bears one small word where such a print names its maker;
+    one of two readings of the scan gives it for certain and the other doubts one letter of it.
+
+    "where" says where on the print the word stands, as in the other forms. "readings" are what each of two readers
+    made of the word, in plain words and with no letter of it: a reading has no square bracket, no word that begins
+    with a capital and goes on, no letter named by itself and no word of the credit's name, which would spell the
+    word; and one of the two says a doubt (SAYS_A_DOUBT) where the other does not. The record quotes nothing as read
+    on the plate under "read.artist": a word of which one reading doubts a letter is not quoted, in the record either.
+
+    The form is for a leaf of a book whose credit names somebody. "quotes" are fields of the record of the plate's
+    own book ("field", no address), each a quote that the record has under "read.artist": the creators' field
+    ("creator"), one value of which holds every word of the credit's name; and another field, whose words hold the
+    last word of the credit's name and say that this one made the plates (MAKES_PLATES). Where the ground rests on
+    who made the plate (GROUNDS_ON_THE_MAKERS), the record quotes that maker's year of death under "read.died": a
+    word that is not quoted gives nobody a year. The record has no other note on who made the picture.
+
+    The credit is given where the word stands and the form. Its sentence says that one of two readings gives the word
+    for certain and the other doubts one letter of it, that the word is not quoted, and that the credit names the one
+    whom the record of the plate's book names as the maker of its plates: not that the word is that one's name."""
+    kind, found = note['kind'], []
+    where, readings, artist = text(note.get('where')), note.get('readings'), text(record.get('artist'))
+    read = record.get('read') or {}
+    words_of = lambda words: re.findall(r'[^\W\d_]+', plain(words).lower())
+    name = words_of(artist) if artist and artist != ARTIST_NOT_NAMED else []
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the form "{SIGNATURE_WORD}" is for a leaf of a book at the {ARCHIVE}, whose record names the '
+                     f'one the credit names')
+    if not where:
+        found.append(f'"notes" ({kind}): "where", where on the picture the signature or the word stands, in plain words')
+    elif not PART_OF_A_BIRD.fullmatch(where) or A_LETTER_ALONE.search(where):
+        found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: a place on the picture in at most twelve plain words, small '
+                     f'letters, with no full stop, figure or bracket and no letter that stands alone')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers, apart, made of the word, in plain words: two readings')
+    else:
+        bracketed = [reading for reading in readings if DOUBT_MARK.search(reading)]
+        pieces = [reading for reading in readings if A_NAME_OR_A_PIECE.search(reading)]
+        alone = [reading for reading in readings if A_LETTER_NAMED.search(reading)]
+        named = [reading for reading in readings if any(word in words_of(reading) for word in name)]
+        if bracketed:
+            found.append(f'"notes" ({kind}): {bracketed[0]!r} marks a letter as in doubt: the form "{SIGNATURE_WORD}" gives no letter '
+                         f'of the word, in square brackets either, because the other reading would give the doubted letter outside '
+                         f'them; a reading says in plain words what its reader made of the word')
+        elif pieces:
+            found.append(f'"notes" ({kind}): {pieces[0]!r} has a word that begins with a capital ({A_NAME_OR_A_PIECE.search(pieces[0]).group(0)}…): '
+                         f'a name, or a piece of one, is not given by the form "{SIGNATURE_WORD}"')
+        elif alone:
+            found.append(f'"notes" ({kind}): {alone[0]!r} names a letter by itself ({A_LETTER_NAMED.search(alone[0]).group(0)}): the form '
+                         f'"{SIGNATURE_WORD}" gives no letter of the word')
+        elif named:
+            found.append(f'"notes" ({kind}): {named[0]!r} has a word of the credit\'s name: a reading that spells the word gives the '
+                         f'letter that the other reading doubts, outside square brackets')
+        elif sum(bool(SAYS_A_DOUBT.search(reading)) for reading in readings) != 1:
+            found.append(f'"notes" ({kind}): the form "{SIGNATURE_WORD}" is for a word that one of two readings gives for certain and of '
+                         f'which the other doubts a letter: one reading says a doubt, and the other does not')
+    if not name:
+        found.append(f'"notes" ({kind}): the credit names nobody: the form "{SIGNATURE_WORD}" is for a credit that names the one whom '
+                     f'the record of the book names; a signature that was not read, on a credit that names nobody, has the form '
+                     f'"{SIGNATURE_NOT_READ}"')
+    on_the_plate = [text(entry.get('words')) for entry in read.get('artist') or [] if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if on_the_plate:
+        found.append(f'"notes" ({kind}): "read.artist" quotes {on_the_plate[0]!r} as read on the plate ("on": "plate"): a word of which '
+                     f'one reading doubts a letter is not quoted, in the record either')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and name:
+        quotes = note_quotes(note)
+        as_the_record = lambda quote: any(isinstance(entry, dict) and 'in' not in entry and text(entry.get('field')) == text(quote.get('field'))
+                                          and text(entry.get('words')) == text(quote.get('words')) for entry in read.get('artist') or [])
+        creators = [quote for quote in quotes if text(quote.get('field')) == 'creator']
+        others = [quote for quote in quotes if text(quote.get('field')) != 'creator']
+        if not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are fields of the record of the plate\'s own book ("field": its name, and no '
+                         f'address), and of no other page: the sentence says that the record of the book names the credited one')
+        elif not all(as_the_record(quote) for quote in quotes):
+            found.append(f'"notes" ({kind}): the fields of the record of the book are quoted as the record quotes them: each is a quote '
+                         f'that "read.artist" has, with the same field and the same words')
+        elif not any(all(word in words_of(quote['words']) for word in name) for quote in creators):
+            found.append(f'"notes" ({kind}): no words quoted from the creators\' field of the record of the book ("field": "creator") hold '
+                         f'every word of the credit\'s name, {artist}: a credit\'s name that the quoted words do not hold rests on nothing')
+        elif not any(name[-1] in words_of(quote['words']) and MAKES_PLATES.search(quote['words']) for quote in others):
+            found.append(f'"notes" ({kind}): no words quoted from another field of the record of the book say that {artist.split()[-1]} '
+                         f'made its plates (drawn, engraved, painted, etched, lithographed or illustrated): the sentence says that the '
+                         f'record names that one as the maker of its plates')
+    if record.get('ground') in GROUNDS_ON_THE_MAKERS and not any(
+            isinstance(entry, dict) and text(entry.get('who')) == artist and isinstance(entry.get('died'), int) and text(entry.get('words'))
+            for entry in read.get('died') or []):
+        found.append(f'"notes" ({kind}): the ground "{record.get("ground")}" rests on who made the plate and on when they died, and '
+                     f'the record quotes no year of death for {artist or "the maker"} ("read.died"): a maker\'s word that is not '
+                     f'quoted gives nobody a year')
+    beside = [other for other in ON_WHO_MADE_THE_PICTURE if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note says what was not read of who made the picture')
+    if set(note) - {'kind', 'as', 'where', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "as", "where", "readings" and "quotes", and nothing else: no name, no letter and no '
+                     f'sentence on whose word it is is typed into a note')
+    return found
+
+
 def signature_in_doubt_problems(record, note, kinds):
     """A note on a signature, or a maker's word, on the picture that two readings do not give whole or alike
     (SIGNATURE_IN_DOUBT, answered on 17 December 2026).
@@ -8980,6 +9087,9 @@ def signature_in_doubt_problems(record, note, kinds):
     if form == SIGNATURE_DIFFER:
         # so has the third
         return signature_differ_problems(record, note, kinds)
+    if form == SIGNATURE_WORD:
+        # and the fourth
+        return signature_word_problems(record, note, kinds)
     if not where:
         found.append(f'"notes" ({kind}): "where", where on the picture the signature or the word stands, in plain words')
     elif not PART_OF_A_BIRD.fullmatch(where) or A_LETTER_ALONE.search(where):

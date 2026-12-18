@@ -5242,6 +5242,44 @@ give it alike, so no letter of it is quoted. The credit's name rests on lines of
 the plate's own book, as a machine read its scan, which name that one; the record of that book
 does not." It gives no letter, and it does not say that the signature is the credited one's.
 No line of the first or of the second form changed, and no plate came in with the form itself.
+**The fourth form, `"as": "word"`, is for one small word of which one reading doubts a letter**
+(answered on 17 December 2026). Where such a print names its maker, the print bears one small
+word. One of two readings of the scan, made apart, gives it for certain, and the other doubts
+one letter of it. The word is then not quoted, in the note either: the reading that is sure
+would give the doubted letter outside square brackets. Each reading says in plain words what
+its reader made of the word.
+
+```json
+"artist": "Ben Example",
+"read": { "artist": [{ "field": "creator", "words": "Example, Ben, 1874-1927" },
+                     { "field": "description", "words": "The plates were drawn and engraved by B. Example" }] },
+"notes": [{ "kind": "signature-in-doubt", "as": "word", "where": "in the lower border of its frame",
+            "readings": ["one small engraved word and a point, its fourth letter read with a doubt",
+                         "one small engraved word and a point, read for certain"],
+            "quotes": [{ "field": "creator", "words": "Example, Ben, 1874-1927" },
+                       { "field": "description", "words": "The plates were drawn and engraved by B. Example" }] }]
+```
+
+A reading of this form has no square bracket, no word that begins with a capital, no letter
+named by itself and no word of the credit's name, which would spell the word; one of the two
+says a doubt and the other does not. The record quotes nothing as read on the plate under
+`read.artist`. **The credit of this form names somebody**, on a leaf of a book: the words quoted
+are fields of the record of the plate's own book, each a quote that the record has under
+`read.artist`. One is of the creators' field and holds every word of the credit's name; another
+field's words hold the last word of that name and say that this one made the plates (drawn,
+engraved, painted, etched, lithographed or illustrated). Where the ground rests on who made the
+plate, the record quotes that maker's year of death (`read.died`). The import refuses the form
+on a file of Wikimedia Commons, on a credit that names nobody, with a reading that gives a
+letter or spells the word, with two readings that both say a doubt or neither, with the word
+quoted in the record as read on the plate, with a credit's name that the quoted words do not
+hold, with words that the record does not quote, without words that say who made the plates,
+with a line of a book's text, beside another note on who made the picture, and with anything
+typed into it. The credit is given where the word stands and the form, and its sentence says:
+"The print bears one small word …, where such a print names its maker. One of two readings of
+the scan, made apart, gives it for certain and the other doubts one letter of it, so the word
+is not quoted. The credit names the one whom the record of the plate's book names as the maker
+of its plates." It gives no letter, and it does not say that the word is the credited one's
+name. No line of the three forms before changed, and no plate came in with the form itself.
 ### A copyright line that the print carries and the record of the book does not have
 
 **`copyright-line-in-print`** (answered on 17 December 2026) is for a leaf of a journal on the

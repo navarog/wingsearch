@@ -16168,6 +16168,9 @@
     },
     "The plate letters this bird {name}, and no Latin name. A second book and a printed catalogue each enter this plate, by its work, its number and its caption, under this card's scientific name, {under}; both give another volume's number than the record of the scan. They are quoted as a machine read their scans, and no present-day authority was asked.": {
       "Translated": null
+    },
+    "The print bears one small word {where}, where such a print names its maker. One of two readings of the scan, made apart, gives it for certain and the other doubts one letter of it, so the word is not quoted. The credit names the one whom the record of the plate's book names as the maker of its plates.": {
+      "Translated": null
     }
   },
   "parameters": {
