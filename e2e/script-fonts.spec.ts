@@ -809,8 +809,9 @@ test.describe('a family that is not cut', () => {
 // their line, and `:lang()` sets the property for a language whose family's record says so
 // ("line", in em of the text's own size).
 test.describe('the lines of a card in a script that stacks marks', () => {
-  /** The first power text of the list that takes two lines or more: its line, its letters' size and whether its lines end inside its row. */
-  const powerText = (page: Page) => page.evaluate(() => {
+  /** Every power text of the list's cards that takes two lines or more: its card, its line, its letters' size and how far its lines end past its row. */
+  const powerTexts = (page: Page) => page.evaluate(() => {
+    const read = [] as { title: string, lines: number, line: number, size: number, set: string, past: number }[]
     for (const row of document.querySelectorAll<HTMLElement>('.card-grid app-bird-card .power-row')) {
       const tops = new Set<number>()
       const walker = document.createTreeWalker(row, NodeFilter.SHOW_TEXT)
@@ -822,23 +823,27 @@ test.describe('the lines of a card in a script that stacks marks', () => {
       }
       if (tops.size < 2) continue
       const style = getComputedStyle(row)
-      const title = row.closest('app-bird-card').querySelector('.title').textContent.trim()
-      return {
-        title, lines: tops.size, line: parseFloat(style.lineHeight), size: parseFloat(style.fontSize), set: style.getPropertyValue('--script-line').trim(),
+      read.push({
+        title: row.closest('app-bird-card').querySelector('.title').textContent.trim(),
+        lines: tops.size, line: parseFloat(style.lineHeight), size: parseFloat(style.fontSize), set: style.getPropertyValue('--script-line').trim(),
         past: Math.round((bottom - row.getBoundingClientRect().bottom) * 10) / 10,
-      }
+      })
     }
-    return null
+    return read
   })
 
-  test('a line of a fitted text is taller by what the property says and its text is fitted anew, and nothing is added where no language sets it', async ({ page, browser, baseURL }) => {
+  test('a line of a fitted text is taller by what the property says, also where the fit makes the text smaller, and nothing is added where no language sets it', async ({ page, browser, baseURL }) => {
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
-    const plain = await powerText(page)
-    expect(plain, 'a power text of two lines or more among the first cards').toBeTruthy()
-    expect(plain.set, 'the property on an English card').toBe('')
-    expect(plain.past, 'the text ends inside its row').toBeLessThanOrEqual(1)
+    const plain = await powerTexts(page)
+    expect(plain.length, 'the power texts of two lines or more among the first cards').toBeGreaterThan(3)
+    for (const text of plain) {
+      expect(text.set, `${text.title}: the property on an English card`).toBe('')
+      // A line is its letters and a pixel, at the stylesheet's size and at a size the fit wrote.
+      expect(text.line - text.size, `${text.title}: the line over its letters`).toBeCloseTo(1, 1)
+      expect(text.past, `${text.title}: the text ends inside its row`).toBeLessThanOrEqual(1)
+    }
 
     // The same list with a made-up value of the property, set before the page draws a card: half the letters' size.
     const context = await browser.newContext({ baseURL, viewport: page.viewportSize(), serviceWorkers: 'block' })
@@ -852,14 +857,19 @@ test.describe('the lines of a card in a script that stacks marks', () => {
     await made.goto('./')
     await expect(made.locator('.card-grid .card-tile')).toHaveCount(firstPage(page))
     await settled(made)
-    const taller = await powerText(made)
+    const taller = await powerTexts(made)
     await context.close()
-    expect(taller.title, 'the same card').toBe(plain.title)
-    expect(taller.set).toBe('0.5em')
-    // The line is the plain line and half of the letters' size as they are fitted now.
-    expect(taller.line - 0.5 * taller.size, 'the line less what the property adds').toBeCloseTo(plain.line, 1)
-    expect(taller.size, 'the letters are no larger than they were').toBeLessThanOrEqual(plain.size)
-    expect(taller.past, 'the text still ends inside its row').toBeLessThanOrEqual(1)
+    const before = new Map(plain.map(text => [text.title, text]))
+    for (const text of taller) {
+      expect(text.set, text.title).toBe('0.5em')
+      // The line is the letters, a pixel and half of the letters' size as they are fitted now.
+      expect(text.line - 1.5 * text.size, `${text.title}: the line less its letters and what the property adds`).toBeCloseTo(1, 1)
+      expect(text.past, `${text.title}: the text still ends inside its row`).toBeLessThanOrEqual(1)
+      if (before.has(text.title)) expect(text.size, `${text.title}: the letters are no larger than they were`).toBeLessThanOrEqual(before.get(text.title).size)
+    }
+    // Some of them the fit has made smaller for it: those are the texts whose line the fit writes itself.
+    const smaller = taller.filter(text => before.has(text.title) && text.size < before.get(text.title).size - 0.5)
+    expect(smaller.length, 'the power texts that the fit made smaller for the taller line').toBeGreaterThan(0)
   })
 
   for (const script of SCRIPTS.filter(script => script.face.line)) {
@@ -870,14 +880,16 @@ test.describe('the lines of a card in a script that stacks marks', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', code)
       await expect(tiles(page)).toHaveCount(firstPage(page))
       await settled(page)
-      const text = await powerText(page)
-      expect(text, 'a power text of two lines or more among the first cards').toBeTruthy()
-      // The build writes the number its own way (".18em" for "0.18em"): the same length.
-      expect(text.set, `:lang(${code}) { --script-line }`).toMatch(/^0?\.\d+em$/)
-      expect(parseFloat(text.set), `:lang(${code}) { --script-line }`).toBe(parseFloat(face.line))
-      // The line is the letters' own size at the most they can be, a pixel, and the record's share of the size they are fitted to.
-      expect(text.line - text.size - 1, 'what the line has over its letters and a pixel').toBeGreaterThanOrEqual(parseFloat(face.line) * text.size - 0.05)
-      expect(text.past, 'the text ends inside its row').toBeLessThanOrEqual(1)
+      const texts = await powerTexts(page)
+      expect(texts.length, 'the power texts of two lines or more among the first cards').toBeGreaterThan(3)
+      for (const text of texts) {
+        // The build writes the number its own way (".18em" for "0.18em"): the same length.
+        expect(text.set, `:lang(${code}) { --script-line }`).toMatch(/^0?\.\d+em$/)
+        expect(parseFloat(text.set), `:lang(${code}) { --script-line }`).toBe(parseFloat(face.line))
+        // The line is the letters, a pixel and the record's share of the size the letters are fitted to.
+        expect(text.line - text.size - parseFloat(face.line) * text.size, `${text.title}: the line less its letters and the script's share`).toBeCloseTo(1, 1)
+        expect(text.past, `${text.title}: the text ends inside its row`).toBeLessThanOrEqual(1)
+      }
     })
   }
 })

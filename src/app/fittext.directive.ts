@@ -310,7 +310,7 @@ class FitColumn {
         while (low <= high) {
           const mid = Math.floor((low + high) / 2)
           this.el.style.fontSize = mid + 'px'
-          this.el.style.lineHeight = (mid + 1) + 'px'
+          this.el.style.lineHeight = this.lineOf(mid)
 
           if (this.fits()) {
             best = mid
@@ -321,7 +321,18 @@ class FitColumn {
         }
 
         this.el.style.fontSize = best + 'px'
-        this.el.style.lineHeight = (best + 1) + 'px'
+        this.el.style.lineHeight = this.lineOf(best)
+    }
+
+    /**
+     * The line of a text that the fit sets in `px`: its letters and a pixel, as the stylesheets set
+     * a fitted text, and what a script adds to a line where the page's language sets it
+     * (`--script-line`, in em of the text's own size: see `src/_fonts.scss`). Where no language
+     * does, the line is written as it always was.
+     */
+    private lineOf(px: number): string {
+      const more = getComputedStyle(this.el).getPropertyValue('--script-line').trim()
+      return more ? `calc(${px + 1}px + ${more})` : (px + 1) + 'px'
     }
 
     // Whether the lines need more room than the box gives them: the box's height with its height
@@ -390,7 +401,7 @@ class FitColumn {
 
     private size(px: number) {
       this.el.style.fontSize = px + 'px'
-      this.el.style.lineHeight = (px + 1) + 'px'
+      this.el.style.lineHeight = this.lineOf(px)
     }
 
     /**

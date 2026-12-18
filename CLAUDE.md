@@ -73,6 +73,8 @@ a text that cannot help keeping its size,
 a note that is too long at its least size,
 which has no reach,
 the least share,
+the share that a script adds to a line (`--script-line`) kept on a text that the fit makes smaller,
+and nothing added where no language sets it,
 the order of giving way,
 the same sizes whatever sizes were there before,
 a pass when a font has arrived and when a picture in a text has loaded,
@@ -6625,9 +6627,11 @@ both loaded by the test from the site's two files,
 by the pixels of a canvas;
 a line of a card's power text is taller by a made-up value of `--script-line`,
 set by the test before a card is drawn,
-with the text fitted anew and inside its row,
+on every power text of the list's first cards,
+those that the fit has made smaller for it among them,
+each fitted anew and inside its row,
 and carries no such property on the English site;
-in a language whose family's record says `line` a line of a power text is taller by that share of its letters' size;
+in a language whose family's record says `line` a line of every such power text is taller by that share of its letters' size;
 in such a language no mark of a field's label in the open filters is cut by the label's box,
 and no mark of any bird's name of the language in the bar of a card's page,
 by the ink of the text and not by its box;
@@ -16717,6 +16721,9 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   So the texts of a card that are fitted to their box add `var(--script-line, 0px)` to their line: a bird's power text, and a bonus card's name, condition, scoring lines, explanation and share of cards.
   `:lang()` sets the property for a language whose family's record says `line`, in em of the text's own size, beside the two properties of its faces in `src/_fonts.scss`.
   The fit then makes such a text smaller where its box does not hold the taller lines (see "Cards size their own typography with container queries").
+  **The fit writes the line of a text that it makes smaller, and it writes the script's share into that line** (`lineOf()` in `fittext.directive.ts`).
+  It wrote such a line as the letters and a pixel alone at first, so exactly the texts that the taller line had made smaller had lines as tight as before.
+  Where no language sets the property the fit writes a line as it always did.
   **Where no language sets the property a line is what it was**: `0px` is what is added, and every use of the property says so.
   **A text that is not fitted to its box keeps its line**: a bird's name, which is one line on nearly every card, and its flavour text, which has no room for a taller one.
   **A family that is not cut has its lines measured in the change that brings it**,
