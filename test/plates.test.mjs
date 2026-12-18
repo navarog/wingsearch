@@ -4496,7 +4496,12 @@ test('the guide\'s sentence of the painted scenes counts the rows of the list by
         `scripts/plates/README.md, the painted scenes: the number of the search's rows is ${sentence[1] - 1} in the sentence, and the list has ${sentence[1]}`,
         `scripts/plates/README.md, the painted scenes: the three numbers by state add up to ${sentence[1]}, and the sentence's first number is ${sentence[1] - 1}`])
     // One row's state changed in a copy of the list: a row that waits is brought in, and two numbers of the sentence are wrong.
-    const brought = scenes.map((row, at) => at === scenes.findIndex(other => other.state === 'waits') ? { ...row, state: 'in' } : row)
+    // ONE more case (answered on 17 December 2026): where no painted scene waits, the list has no such row, the copy
+    // would be the list and the rule would name nothing. The first row of the search that is in is then made to wait
+    // in the copy, and the same two numbers of the sentence are wrong. Where a row waits, the trial is what it was.
+    const brought = scenesWaiting.length
+        ? scenes.map((row, at) => at === scenes.findIndex(other => other.state === 'waits') ? { ...row, state: 'in' } : row)
+        : scenes.map((row, at) => at === scenes.findIndex(other => other.state === 'in' && other.later === undefined) ? { ...row, state: 'waits' } : row)
     assert.deepEqual(scenesSaidProblems(guide, brought).map(problem => problem.match(/the number of rows with the state "\w+"/)?.[0]),
         ['the number of rows with the state "in"', 'the number of rows with the state "waits"'])
     // One of the lines under the sentence one higher: it is no longer the count of its rows, and the lines no longer add up.
