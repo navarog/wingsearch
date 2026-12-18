@@ -943,6 +943,55 @@
           "sha256": "63ce0f64a6c509045e085d9aad5bb9631096b7ed92d11bf527172eca63816802"
         }
       }
+    },
+    {
+      "code": "th",
+      "country": "Thailand",
+      "page": {
+        "title": "File:Flag of Thailand.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg",
+        "fetched": "2026-12-18T07:30:31Z",
+        "bytes": 186793,
+        "sha256": "6fd0692b8e8b6f642ef8073f465f933a4c65ad3d1ff58d39b9e7d1ed18a6d713"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image or media is now in the public domain in Thailand because its term of copyright has expired",
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_Thailand.svg",
+        "fetched": "2026-12-18T07:34:06Z",
+        "bytes": 259,
+        "sha256": "f137bb494e00c3c29e9d03fbf4d15c2650d82f2a8f02cf51341f6a4557117db9",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 86,
+          "sha256": "f28435fec5031cb6ca9cdf07c3bffc9a2572ee8343a2813dd9f98f2fdf9f581f"
+        },
+        "jpg": {
+          "bytes": 1360,
+          "sha256": "f2b85153efc13ca4931c493971e72b28b9ec8d005f2bd976db2939677bfc018e"
+        }
+      }
     }
   ]
 }
