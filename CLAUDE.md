@@ -613,7 +613,7 @@ which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
 `src/app/iconize.pipe.spec.ts` holds the marks that a symbol in a text keeps on its own line:
 each of them,
-the marks of a Japanese or Chinese sentence among them,
+the marks of a Japanese or Chinese sentence and the two dandas of a Hindi one among them,
 with the symbol in one piece that does not break,
 and a letter,
 a space,
@@ -16641,6 +16641,7 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   `IconizePipe` ties a symbol to the mark that follows it, so that no line begins with a full stop.
   Its list has the marks of a Japanese or Chinese sentence as well: `、 。 ， ： ； ！ ？ ） 」 』`.
   And it has the quotation mark that closes, `”`, which a Chinese text in simplified characters sets after a symbol it quotes; the mark that opens ties nothing.
+  And it has the danda and the double danda, `।` and `॥`, which end a Hindi sentence as a full stop ends an English one.
 - **A new script's first language** adds,
   in this order:
   one `npm pack` of the family's package,

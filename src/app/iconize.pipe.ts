@@ -22,8 +22,10 @@ export class IconizePipe implements PipeTransform {
   // The marks that stay on the line of the symbol before them: no line begins with one. The second
   // row is the marks of a text in Japanese or Chinese, where a symbol stands in a sentence the same
   // way; its last is the quotation mark that closes, which a Chinese text sets after a symbol it quotes.
+  // The third row is the danda and the double danda, which end a sentence in Hindi.
   private static readonly NON_SEPARATION_SPECIAL_CHARACTERS = ['\\.', ',', ';', '\\-', '\\_', '\\)',
-    '、', '。', '，', '：', '；', '！', '？', '）', '」', '』', '”']
+    '、', '。', '，', '：', '；', '！', '？', '）', '」', '』', '”',
+    '।', '॥']
 
   static nonSeparationSpecialCharactersRegex: string = IconizePipe.NON_SEPARATION_SPECIAL_CHARACTERS.join('|')
 
