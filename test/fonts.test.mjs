@@ -1031,12 +1031,6 @@ const TYPED = {
   // site's Latin faces draw, and a keyboard turns them into characters: one that no text of the
   // site has is the device's, as a typed kanji is.
   'Noto Sans SC': [],
-  // Chinese in traditional characters: the 37 letters of Zhuyin, which a keyboard of Taiwan shows
-  // while a character's sound is typed. (It is typed in Latin letters too, which the Latin faces
-  // draw.) The marks of the tones beside them are no letters of the family's range: the Latin
-  // faces draw the one they have, and the device the others. A character that no text of the site
-  // has is the device's, as a typed kanji is.
-  'Noto Sans TC': range(0x3105, 0x3129),
 };
 test('a family that is cut holds every letter that a visitor types in it, whether a text has it or not', () => {
   const record = scriptRecord();

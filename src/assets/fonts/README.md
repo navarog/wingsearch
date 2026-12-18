@@ -56,8 +56,7 @@ address, and the font file carries the credit and the address.
 | `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts and every kana | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `86d893222db77cd766bb40482fb67f7f665bc4ea1cf56f4e71a4670e4d7e8c7e` |
 | `noto-sans-kr-ko-wght.woff2` | Noto Sans KR, weights 400 to 700, the characters of the site's Korean texts and the letters a Hangul syllable is typed from | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansKR-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-kr` 5.3.1 | `files/noto-sans-kr-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `87092e5f6184c668246c9b44a385d85556f118974bcd56d696f00ea7ec0873d1` |
 | `noto-sans-sc-zh-hans-wght.woff2` | Noto Sans SC, weights 400 to 700, the characters of the site's texts in simplified Chinese | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansSC-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-sc` 5.3.1 | `files/noto-sans-sc-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `514924a13c0e12e268b66fecf763ec2a4b2abe4d4c4630e1e8d3c31c9d5f7cf6` |
-| `noto-sans-tc-zh-hant-wght.woff2` | Noto Sans TC, weights 400 to 700, the characters of the site's texts in traditional Chinese and the letters of Zhuyin | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansTC-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-tc` 5.3.1 | `files/noto-sans-tc-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `4540c5a5eb3c0645f7424ed3ac9cc20874cb991ec53d8e4ee08448831ccbc4d0` |
-| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP, Noto Sans KR, Noto Sans SC and Noto Sans TC at weight 400 | Adobe, by the files' own copyright notices; the packages name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1, `@fontsource-variable/noto-sans-sc` 5.3.1, `@fontsource-variable/noto-sans-tc` 5.3.1 | the files each family's own file is made from, the glyphs of the names' characters put together | `0bcf6b85aeabc1bf903e95e6b78b1abfa902f34878b824de1b41932aa6b2a24d` |
+| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP, Noto Sans KR and Noto Sans SC at weight 400 | Adobe, by the files' own copyright notices; the packages name Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2, `@fontsource-variable/noto-sans-kr` 5.3.1, `@fontsource-variable/noto-sans-sc` 5.3.1 | the files each family's own file is made from, the glyphs of the names' characters put together | `6dbb55ecec134cc6b4981bbf33f701576b5417818b22b4d285d1b70eb4cf2747` |
 
 What each one is used for:
 
@@ -87,8 +86,6 @@ What each one is used for:
 - **Noto Sans KR**: the Korean text of a page that is in Korean, in the same two ways. Only a page
   in Korean asks for the file.
 - **Noto Sans SC**: the Chinese text of a page that is in Chinese in simplified characters, in the
-  same two ways. Only such a page asks for the file.
-- **Noto Sans TC**: the Chinese text of a page that is in Chinese in traditional characters, in the
   same two ways. Only such a page asks for the file.
 - **Site Language Names**: a language's own name in the language picker and in the line that
   offers a language, where the name is written in a script that has a font here. See the same
@@ -266,14 +263,13 @@ other script used to be left to whatever font the visitor's device has, which is
 every device and on some devices none. A language in such a script has a family of its own here,
 taken from an npm package like the fonts above, and a page asks for the family's file only when
 the page is in that language. Japanese is the first, with Noto Sans JP. Korean has Noto Sans KR,
-Chinese in simplified characters Noto Sans SC and Chinese in traditional characters Noto Sans TC.
+and Chinese in simplified characters Noto Sans SC.
 
 | Package | Version | Licence file in the package | SHA-256 of the package tarball |
 |---|---|---|---|
 | `@fontsource-variable/noto-sans-jp` | 5.3.2 | `LICENSE` (OFL-1.1), here `NotoSansJP-OFL.txt` | `6086940bc1064b0359e8ffaa9d5d4dac0391c04597a4dd1a43bb90f935d7046a` |
 | `@fontsource-variable/noto-sans-kr` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansKR-OFL.txt` | `9bbb1134818e567b21024f0bf842b53a9419de67608febbf18b23072385c8bfa` |
 | `@fontsource-variable/noto-sans-sc` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansSC-OFL.txt` | `95a11c5bbacd9995d94fc8cf964ee687307aacf20957ca6a4a16077519388163` |
-| `@fontsource-variable/noto-sans-tc` | 5.3.1 | `LICENSE` (OFL-1.1), here `NotoSansTC-OFL.txt` | `8b71fb2cedb863e26379ee441c9d3ee56bbbbb4b4d2d508df23f54ab164dbf6d` |
 
 **The record** is `scripts/fonts/script-faces.json`, one entry a family. The two scripts that make
 the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
@@ -286,7 +282,7 @@ the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the fil
 | `package`, `version` | the npm package the glyphs come from |
 | `from` | which files of the package's folder `files` are read |
 | `cut` | `true`: the file holds the characters of its languages' own texts and the letters that are typed, and no others. `false`: the file is the package's one file for the script, with every letter and its layout tables |
-| `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel; Korean: the 51 letters a syllable is put together from; Chinese in simplified characters: none, it is typed in Latin letters; Chinese in traditional characters: the 37 letters of Zhuyin) |
+| `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel; Korean: the 51 letters a syllable is put together from; Chinese in simplified characters: none, it is typed in Latin letters) |
 | `range` | the `unicode-range` of the family's rules: the part of Unicode this family draws on the site |
 | `names` | the font of the languages' names: its family, its file and its licence text |
 
@@ -327,16 +323,6 @@ package (䳍 䳭 䴓 䴕 䴘 䴙 鴗, in the names of six birds and in nine flav
 line of `test/languages-today.json` names them, and they are left to a font of the device ("A
 letter that no file of the package has", below).
 
-Chinese in traditional characters is typed in Latin letters as well, and also in Zhuyin, whose
-letters a keyboard shows while a character's sound is typed. So `typed` is the 37 letters of
-Zhuyin (U+3105 to U+3129), and the family's range has their block. The marks of the tones that
-are typed beside them are no letters of that range: the Latin faces draw the one they have, and
-the device the others. The package serves Noto Sans TC in 108 files, and the characters of the
-site's file touch 72 of them, 3,441,892 bytes. On 18 December 2026 the file was 1,873 characters,
-1,836 of the texts and the 37 that are typed, in 540,620 bytes. Five letters of the texts are in
-no file of the package (䳍 䳭 鳾 and two letters of the simplified form, 红 and 鹮): the
-language's line names them, and they are left to a font of the device.
-
 `scripts/fonts/script-subset.py` makes the file. It draws nothing: every outline, every width and
 how both vary with the weight are the package's, and the script compares each glyph it wrote with
 the package's at the weights 400, 550 and 700 before it writes the file. What it changes:
@@ -367,10 +353,8 @@ mkdir kr && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-kr@5.3.
 scripts/fonts/script-subset.py ko kr/package/files
 mkdir sc && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-sc@5.3.1)" -C sc
 scripts/fonts/script-subset.py zh-Hans sc/package/files
-mkdir tc && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-tc@5.3.1)" -C tc
-scripts/fonts/script-subset.py zh-Hant tc/package/files
 # the font of the languages' names, below: the folder of every family that gives it a character
-scripts/fonts/language-names.py pkg/package/files kr/package/files sc/package/files tc/package/files
+scripts/fonts/language-names.py pkg/package/files kr/package/files sc/package/files
 ```
 
 Run again, each gives the same file byte for byte, and with `--check` each writes nothing and

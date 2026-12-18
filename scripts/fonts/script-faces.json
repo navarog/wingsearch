@@ -32,17 +32,6 @@
       "from": "noto-sans-sc-*-wght-normal.woff2",
       "cut": true,
       "range": "U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF"
-    },
-    {
-      "family": "Noto Sans TC",
-      "languages": ["zh-Hant"],
-      "file": "noto-sans-tc-zh-hant-wght.woff2",
-      "package": "@fontsource-variable/noto-sans-tc",
-      "version": "5.3.1",
-      "from": "noto-sans-tc-*-wght-normal.woff2",
-      "cut": true,
-      "range": "U+3000-303F, U+3100-312F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF",
-      "typed": "U+3105-3129"
     }
   ],
   "names": {

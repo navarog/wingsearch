@@ -10,7 +10,6 @@ import FrJson from '../../assets/data/i18n/fr.json'
 import JaJson from '../../assets/data/i18n/ja.json'
 import KoJson from '../../assets/data/i18n/ko.json'
 import ZhHansJson from '../../assets/data/i18n/zh-Hans.json'
-import ZhHantJson from '../../assets/data/i18n/zh-Hant.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
@@ -55,7 +54,6 @@ const payloads: { [language: string]: unknown } = {
     nl: NlJson, pl: PlJson, 'pt-BR': PtBrJson, tr: TrJson, uk: UkJson,
     ko: KoJson,
     'zh-Hans': ZhHansJson,
-    'zh-Hant': ZhHantJson,
 }
 
 // One translated state per language, built once: setLanguage builds the card arrays and the indexes.
@@ -355,7 +353,6 @@ describe('the text search in every script', () => {
     const OWN_SCRIPT: [language: string, script: RegExp][] = [
         ['ko', /\p{scx=Hangul}/u],
         ['zh-Hans', /\p{scx=Han}/u],
-        ['zh-Hant', /\p{scx=Han}/u],
     ]
     OWN_SCRIPT.forEach(([language, script]) => describe(`in a language whose script has a font of its own (${language}), with the site's own file`, () => {
         const ofScript = (text: unknown) => Array.from(String(text || '')).filter(letter => script.test(letter))

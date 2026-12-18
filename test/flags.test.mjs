@@ -73,7 +73,6 @@ const CAME_IN = [
   ['sr', 'Serbia', '12f40d0ff35fac02'],
   ['sv', 'Sweden', '443608cef2caa75f'],
   ['zh-Hans', 'People\'s Republic of China', 'a76ae262eb791b6c'],
-  ['zh-Hant', 'Republic of China', '28c2b1d05d54d5df'],
 ]
 const CODES = CAME_IN.map(([code]) => code)
 // What an entry says of its page, as one mark: the first sixteen figures of the SHA-256 of the
@@ -116,7 +115,7 @@ const SAYS_OTHERWISE = { sr: ['copyright status: copyrighted'] }
 // a box counts where the longer name it carries for programs begins with "Public domain" and the
 // entry quotes the sentence it closes with. An entry with such a box that is not listed here, or
 // a box of a third name, fails here until somebody has looked at its page.
-const WITH_AN_EXEMPT_BOX = { 'zh-Hans': ['PD-PRC-exempt'], 'zh-Hant': ['PD-ROC-exempt', 'PD-PRC-exempt'] }
+const WITH_AN_EXEMPT_BOX = { 'zh-Hans': ['PD-PRC-exempt'] }
 const EXEMPT_BOXES = ['PD-PRC-exempt', 'PD-ROC-exempt']
 
 test('every flag that came in with a record has its entry and its two files, 80 px high', () => {

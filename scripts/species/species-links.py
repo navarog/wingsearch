@@ -140,7 +140,6 @@ APP_LANGUAGES = {
     'el': 'el',
     'ko': 'ko',
     'zh-Hans': 'zh',
-    'zh-Hant': 'zh',
 }
 
 
