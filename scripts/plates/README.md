@@ -2456,7 +2456,9 @@ A plate has a larger picture only where it is worth a second file: where it is a
 wider (`WORTH`, 1.25) than the bird is in the card's picture.
 
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
-`test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
+`test/plates-large.test.mjs` failed above that. The qualities were chosen for 40 MB when the pack was
+weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
+test fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
 plates came later, one hundred and seventeen were edited and lost theirs, two hundred and nine edited plates
 have the larger picture of their edit, and the pack has 566). Two ways lead under 40, fewer pixels or
@@ -2495,11 +2497,12 @@ farther from the scan in brightness than the card's picture is, and the 27 that 
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 70 kB, so the pack has room for about three more.
+**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about seventy-four more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
-before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
+before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
-every picture, which is a decision for the site's owner and not for an import.
+every picture, which is a decision for the site's owner and not for an import. The bound was raised
+once so, from 40 MB to 45 MB, with the qualities as they are (answered on 17 December 2026).
 
 **The record.** A plate's record pins its larger picture under `large`, as it pins the card's
 picture under `picture`:

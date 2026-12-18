@@ -2164,7 +2164,7 @@ the upscaler's script reads its weights as numbers only and reaches nothing but 
 nothing but the plate of a card's page names a larger picture;
 no preload and no list of the service worker names one;
 and the numbers this file and the folder's README give for them are the records'.
-It holds the guide's one sentence on the room that is left under the 40 MB to the pack's two numbers:
+It holds the guide's one sentence on the room that is left under the 45 MB to the pack's two numbers:
 what a larger picture weighs,
 the pack's mean rounded to a kilobyte,
 and how many more of that weight the bound has room for,
@@ -18962,8 +18962,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     than fewer pixels (measured on 23 plates),
     and the two numbers were weighed on all 456 pictures the pack then had (the folder's README has both tables).
     At these qualities every one of them is closer to the scan in brightness than the card's picture is; the plates that came later were not weighed.
-    **The data test fails at 40 MB,
-    and the pack is close to it**:
+    **The data test fails at 45 MB** (answered on 17 December 2026; the bound was 40 MB until then, and the qualities stay as they were chosen for it):
     a new plate whose larger picture would not fit gets none,
     and its page draws the card's picture,
     until the site's owner raises the bound or lowers the qualities for every picture.
