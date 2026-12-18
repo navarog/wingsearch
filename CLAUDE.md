@@ -16413,6 +16413,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
 Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under the same licence.
 Chinese in simplified characters has Noto Sans SC, from `@fontsource-variable/noto-sans-sc` 5.3.1, under the same licence.
 Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/noto-sans-tc` 5.3.1, under the same licence.
+Thai has Noto Sans Thai, from `@fontsource-variable/noto-sans-thai` 5.3.0, under the same licence.
 [src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
 
 - **The record is `scripts/fonts/script-faces.json`**,
@@ -16565,8 +16566,10 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   today the three characters of 日本語,
   the 19 of Korean's name and of the sentence that offers Korean,
   16 of the name of Chinese in simplified characters and of the sentence that offers it,
-  and 6 of the name of Chinese in traditional characters and of its sentence,
-  in 7,124 bytes.
+  6 of the name of Chinese in traditional characters and of its sentence,
+  and the 31 of Thai's name and of its sentence,
+  with Noto Sans Thai's layout tables for them,
+  in 9,968 bytes.
   **A character that two languages share has one glyph there, that of the family the first of them in the list's order took it from.**
   本 stands in 日本語 and in the sentence that offers Chinese in simplified characters, so that sentence has it in Noto Sans JP's shape; the script says so for each such character.
   The two kinds of Chinese share 中 and 文 of their names and nine more characters of their sentences, each in Noto Sans SC's shape, which is the earlier of the two in the list.
@@ -16594,6 +16597,7 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   A page in Korean asks for its own two in the same way: the script's, 109,208 bytes, and the font of the names.
   So does a page in Chinese in simplified characters: the script's, 469,984 bytes, and the font of the names.
   And a page in Chinese in traditional characters: the script's, 540,620 bytes, and the font of the names.
+  A page in Thai asks for the script's file, 15,636 bytes, and the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
@@ -16651,6 +16655,11 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   `e2e/script-fonts.spec.ts` does not count such a family's glyphs against its characters,
   which are not so many:
   a text with a character of the script has to have a glyph of the family and none of the device.
+  **Thai's family is the first of that kind.**
+  Noto Sans Thai is the package's file `noto-sans-thai-thai-wght-normal.woff2` with its weights limited: 99 characters and 130 glyphs in 15,636 bytes.
+  Its range is the Thai block, the joiners and the space of no width, the dotted circle that a mark without a letter stands on, and three signs that the package's stylesheet gives the file.
+  Thai is written without spaces between its words, and a browser breaks its lines at the words it knows.
+  No Thai text of a card left its box sideways when every card was measured.
 - **The lines of a script that stacks marks.**
   A card sets its texts in lines as tall as their letters and one pixel.
   That is right for Latin letters and too tight for a script whose marks stand over and under its letters: a mark under a letter of one line then stands in a mark over a letter of the next.
@@ -16663,6 +16672,14 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   by the ink of its letters and not by their boxes:
   a line's box says nothing of a mark that stands higher than the box or hangs under it.
   The record's `line` is what that measure came to.
+  **Thai's is 0.18em**, the least that leaves no two lines of a fitted text sharing ink on a card of the list.
+  It was measured on 18 December 2026 on every card, in the list and on its own page, at both sizes, in the tests' browser.
+  With the lines as they were, a tone mark of one line of a power text stood in a vowel under the line above it on 18 cards of a wide window's list, 2 px deep at the most.
+  No two lines of a text of an English card share ink more than 0.75 px deep.
+  With the taller line no fitted text of a Thai card of the list does.
+  On a card's own page, where the letters are larger, two lines of a power text still share ink on five cards, 3.25 px deep at the most.
+  A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
+  Two lines of a flavour text share ink on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
 
 ### What the service worker keeps for a visit without a connection
 

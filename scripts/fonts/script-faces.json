@@ -43,6 +43,17 @@
       "cut": true,
       "range": "U+3000-303F, U+3100-312F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF",
       "typed": "U+3105-3129"
+    },
+    {
+      "family": "Noto Sans Thai",
+      "languages": ["th"],
+      "file": "noto-sans-thai-th-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-thai",
+      "version": "5.3.0",
+      "from": "noto-sans-thai-thai-wght-normal.woff2",
+      "cut": false,
+      "range": "U+02D7, U+0303, U+0331, U+0E00-0E7F, U+200B-200D, U+25CC",
+      "line": "0.18em"
     }
   ],
   "names": {
