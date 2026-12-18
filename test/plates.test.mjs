@@ -362,6 +362,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'name-tie-catalogue-plate' && note.volume ? { volume: note.volume } : {}),
     // where a second book and a printed catalogue enter the plate, the card's scientific name, under which they enter it
     ...(note.kind === 'name-tie-catalogue-plate' && note.by === 'books' ? { under: (plate ?? MADE_UP_RECORD).scientific } : {}),
+    // where the word that was read is the second word of a second name under the title
+    ...(note.kind === 'name-word-unsure' && note.which === 'second' ? { which: 'second' } : {}),
     // the second name of a printed catalogue's list, and the other species that the page of the scan names for the print
     ...(note.kind === 'name-tie-catalogue' ? { first: note.first, other: note.other } : {}),
     // the age that the plumage shows, where neither the print nor its page says it
@@ -11742,6 +11744,84 @@ test('a note says that the record does not say whether its year is the volume\'s
     assert.match(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /The plate's ground holds under every year that was read\.$/)
     assert.doesNotMatch(NOTE_YEAR_OF_THE_WORK_NOT_SAID, /\d|was printed in/)
 })
+// A second name under the title whose second word was read (answered on 17 December 2026): one more form of the note
+// on a lettered name of which one word was not read for certain. Under its title the plate letters a second name of
+// two words. Both readings give its second word alike, and it is the second word of the card's scientific name; its
+// first word was not read for certain, is not the first word of the card's scientific name, and is given nowhere.
+// The second name ties nothing: another note of the record says what ties the plate to its card.
+const NOTE_NAME_WORD_UNSURE_SECOND = 'Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card\'s scientific name; its first word could not be read for certain, is not the first word of this card\'s scientific name, and is not given.'
+const SECOND_WORD_PAGE = 'Plate 12 shows the American Bittern (Botaurus lentiginosus) among reeds'
+const SECOND_WORD_NOTE = { kind: 'name-word-unsure', which: 'second', word: 'lentiginosus', readings: ['Lentiginosus', 'Lentiginosus'],
+    quotes: [{ field: 'description', words: SECOND_WORD_PAGE }] }
+// The made-up leaf with a title that its own book ties and, under it, the one word of a second name that was read.
+const secondWordRead = (change = () => {}) => plate => {
+    plate.read.name = [{ on: 'plate', words: 'ARDEA MINOR.' }, { field: 'description', words: SECOND_WORD_PAGE }, { on: 'plate', words: 'Lentiginosus' }]
+    plate.notes = [structuredClone(MADE_UP_NOTES['name-tie-book']), structuredClone(SECOND_WORD_NOTE)]
+    change(plate.notes[1], plate)
+}
+test('a note gives the second word of a second name under the title, and its first word, which was not read for certain, is given nowhere', needsPython, async () => {
+    const KIND = 'name-word-unsure'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, beside the note that ties the plate; the credit has the word that was read and that it is the second.
+        const [taken, bare] = await Promise.all([tried(secondWordRead()), tried(secondWordRead((note, plate) => { plate.notes.pop() }))])
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.equal(bare.code, 0, bare.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes[1], { kind: KIND, word: 'lentiginosus', which: 'second' })
+        assert.deepEqual(noteCredit(SECOND_WORD_NOTE), taken.written.credits[MADE_UP_ID].notes[1])
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes[0], bare.written.credits[MADE_UP_ID].notes[0])
+        // The print may letter the word in capitals.
+        assert.equal((await tried(secondWordRead((note, plate) => { note.readings = ['LENTIGINOSUS', 'LENTIGINOSUS']; plate.read.name[2].words = 'LENTIGINOSUS' }))).code, 0)
+        await refused([
+            // The word that was read is the second word of the card's scientific name, as two readings give it alike.
+            ['a second word that is not the second word of the card\'s scientific name', secondWordRead((note, plate) => { note.word = 'minor'; note.readings = ['Minor', 'Minor']; plate.read.name[2].words = 'Minor' }),
+                say('"word" is \'minor\', which is not lentiginosus, the second word of the card\'s scientific name \\(Botaurus lentiginosus\\), as the card writes it')],
+            ['the first word of the card\'s scientific name as the word', secondWordRead((note, plate) => { note.word = 'Botaurus'; note.readings = ['Botaurus', 'Botaurus']; plate.read.name[2].words = 'Botaurus' }),
+                say('"word" is \'Botaurus\', which is not lentiginosus, the second word of the card\'s scientific name')],
+            ['a word given that the two readings do not give alike', secondWordRead(note => { note.readings[1] = 'Lentiginosis' }),
+                say('the two readings of the word differ \\(\'Lentiginosus\' and \'Lentiginosis\'\\): the note gives a word that two readers read alike')],
+            ['two readings that give another word than the note', secondWordRead(note => { note.readings = ['Minor', 'Minor'] }), say('the two readings give \'Minor\', which is not the word the note gives \\(\'lentiginosus\'\\)')],
+            ['one reading', secondWordRead(note => { note.readings.pop() }), say('"readings", the word as each of two readers read it on the print: two readings')],
+            // The first word is given nowhere, in any spelling: not in a reading, not as the word, not in a field of
+            // its own, and not in what the record quotes as read on the plate.
+            ['the first word in a reading', secondWordRead(note => { note.readings[0] = 'Ardea Lentiginosus' }),
+                say('a reading holds more than one word: the note gives the one word that was read for certain, and the first word of the second name is given nowhere, in any spelling')],
+            ['the first word with its doubted letter in square brackets', secondWordRead(note => { note.readings[1] = 'Ar[d]ea Lentiginosus' }), say('a reading holds more than one word')],
+            ['both words as the word', secondWordRead(note => { note.word = 'Ardea lentiginosus' }), say('"word", the one word of the second name that was read for certain: one word')],
+            ['the first word in a field of its own', secondWordRead(note => { note.first = 'Ardea' }),
+                say('the kind, "which", "word", "readings" and "quotes", and nothing else: the word that was not read for certain is given nowhere, in any spelling')],
+            ['the second name whole in what the record quotes as read on the plate', secondWordRead((note, plate) => { plate.read.name[2].words = 'Ardea Lentiginosus' }),
+                say('"read\\.name" quotes lettering of the plate \\("on": "plate"\\) that has a word before \'lentiginosus\'')],
+            ['a word that the record does not quote as read on the plate', secondWordRead((note, plate) => { plate.read.name.pop() }),
+                say('"read\\.name" quotes no lettering of the plate \\("on": "plate"\\) that is the word the note gives \\(\'lentiginosus\'\\)')],
+            // The words of the plate's own page that give the card's scientific name, as the record quotes them.
+            ['words of the page that do not hold the card\'s scientific name', secondWordRead((note, plate) => { note.quotes[0].words = 'Plate 12 shows a bittern among reeds'; plate.read.name[1].words = 'Plate 12 shows a bittern among reeds' }),
+                say('no words quoted from a field of the plate\'s own page that is no category hold the card\'s scientific name \\(Botaurus lentiginosus\\)')],
+            ['words that the record does not quote', secondWordRead(note => { note.quotes[0].words = 'The American Bittern (Botaurus lentiginosus)' }),
+                say('the words quoted are words the record quotes under "read\\.name", field for field and word for word')],
+            ['words of another page', secondWordRead(note => { note.quotes.push({ in: MADE_UP_SPECIES_PAGE, words: 'Botaurus lentiginosus' }) }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), and of no other page')],
+            ['nothing quoted', secondWordRead(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The second name ties nothing: the form stands beside the note that says what ties the plate.
+            ['the form on a record that no note ties to its card by another way', secondWordRead((note, plate) => { plate.notes.shift() }),
+                say('no note of the record says how the plate is tied to its card: a second name of which one word was not read ties nothing')],
+        ])
+        // The form that stands is as it was: a note without "which" is held by the kind's rule, which asks the first word.
+        await refused([['the second word in the form for a first word that was read', secondWordRead(note => { delete note.which }),
+            say('"word" is \'lentiginosus\', which is not Botaurus, the first word of the card\'s scientific name')]])
+    })
+    // The site says the form in the kind's second wording, which is a string of the pack.
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const service = read('src/app/plates/plates.service.ts')
+    assert.ok(strings.includes(NOTE_NAME_WORD_UNSURE_SECOND), 'the second wording of a lettered name of which one word was not read for certain is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_WORD_UNSURE_SECOND = phrase('${NOTE_NAME_WORD_UNSURE_SECOND.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_WORD_UNSURE_SECOND is not that sentence')
+    assert.ok(service.includes('  if (note.kind === \'name-word-unsure\' && note.which === \'second\')\n'
+        + '    return { text: NOTE_NAME_WORD_UNSURE_SECOND, place: \'{word}\', fill: note.word }\n'), 'the site does not choose the second wording where the note of the credit says that the word is the second')
+    assert.deepEqual(NOTE_NAME_WORD_UNSURE_SECOND.match(/\{\w+\}/g), ['{word}'])
+    // It has one place, for the word that was read, and says of the first word only that it is not given.
+    assert.match(NOTE_NAME_WORD_UNSURE_SECOND, /^Under its title the plate letters a second name of two words\. Its second word is \{word\}, the second word of this card's scientific name;/)
+    assert.match(NOTE_NAME_WORD_UNSURE_SECOND, /its first word could not be read for certain, is not the first word of this card's scientific name, and is not given\.$/)
+})
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed
 // with a scientific name, and the volume's list of plates has that name with the plate's number. The note holds the
@@ -14722,7 +14802,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

@@ -81,6 +81,7 @@ import {
   NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS,
   NOTE_SIGNATURE_IN_DOUBT_WORD,
   NOTE_YEAR_OF_THE_WORK_NOT_SAID,
+  NOTE_NAME_WORD_UNSURE_SECOND,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2456,6 +2457,32 @@ describe('historical plates', () => {
           const short = 'Zwei Bücher führen die Tafel unter {under}.'
           const lost = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS ? short : words
           expect(groundFacts(noted(byBooks), lost)).toEqual([told])
+        })
+      })
+      // The second wording of a lettered name of which one word was not read for certain (answered on 17 December 2026):
+      // a second name under the title, whose second word was read and whose first word is given nowhere.
+      describe('a second name under the title whose second word was read', () => {
+        const second: PlateNote = { kind: 'name-word-unsure', word: 'phasianellus', which: 'second' }
+        const told = 'Under its title the plate letters a second name of two words. Its second word is phasianellus, the second '
+          + 'word of this card\'s scientific name; its first word could not be read for certain, is not the first word of this '
+          + 'card\'s scientific name, and is not given.'
+
+        it('gives the second word that was read and says that the first is not given', () => {
+          expect(groundFacts(noted(second), english)).toEqual([told])
+          expect(NOTE_NAME_WORD_UNSURE_SECOND.match(/\{\w+\}/g)).toEqual(['{word}'])
+        })
+
+        it('keeps the kind\'s first wording for a first word that was read', () => {
+          expect(groundFacts(noted({ kind: 'name-word-unsure', word: 'Charadrius' }), english)[0])
+            .toContain('The plate letters this bird Charadrius and a second word')
+        })
+
+        it('puts the second word where a language has its place, and is English where the place is lost', () => {
+          const german = 'Das zweite Wort des zweiten Namens ist {word}; das erste ist nicht angegeben.'
+          expect(groundFacts(noted(second), words => words === NOTE_NAME_WORD_UNSURE_SECOND ? german : words))
+            .toEqual(['Das zweite Wort des zweiten Namens ist phasianellus; das erste ist nicht angegeben.'])
+          const lost = 'Das erste Wort des zweiten Namens ist nicht angegeben.'
+          expect(groundFacts(noted(second), words => words === NOTE_NAME_WORD_UNSURE_SECOND ? lost : words)).toEqual([told])
         })
       })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).

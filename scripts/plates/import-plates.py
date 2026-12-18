@@ -3890,6 +3890,81 @@ def age_from_plumage_problems(record, note, kinds):
     return found
 
 
+# One more form of the note on a lettered name of which one word was not read for certain (answered on 17 December
+# 2026): the word that was read is the SECOND word of a second name that the plate letters under its title.
+SECOND_WORD_READ = 'second'
+
+
+def second_word_read_problems(record, note, kinds):
+    """One more form of the note on a lettered name of which one word was not read for certain (NAME_WORD_UNSURE,
+    "which": "second", answered on 17 December 2026). Under its title the plate letters a second name of two words.
+    "word" is its second word, which is the second word of the card's scientific name, as the card writes it, and
+    "readings" is that word as each of two readers read it, alike. The first word was not read for certain, is not
+    the first word of the card's scientific name, and is given nowhere: a reading is ONE word, the note holds no
+    other word, and the record quotes the one word alone as read on the plate ("read.name"), beside whatever else
+    the plate letters; no lettering that the record quotes as read on the plate has a word before that word.
+    "quotes" are words of the plate's own page, each with its field, as the record quotes them under "read.name": a
+    field that is no category gives the card's scientific name.
+
+    The second name ties nothing: the plate is tied to its card by another note of the record (one of
+    NAMES_TIED_TO_THE_BIRD), and the form is refused on a record that has none. The form that stands, for a first
+    word that was read, is the kind's rule as it was."""
+    kind, found = note['kind'], []
+    scientific = text(record.get('scientific'))
+    species = scientific.split()[1] if len(scientific.split()) > 1 else ''
+    word = text(note.get('word'))
+    words_of = lambda words: re.findall(r'[^\W\d_]+', text(words))
+    named = [entry for entry in (record.get('read') or {}).get('name') or [] if isinstance(entry, dict)]
+    on_the_plate = [text(entry.get('words')) for entry in named if entry.get('on') == 'plate']
+    if len(words_of(word)) != 1:
+        found.append(f'"notes" ({kind}): "word", the one word of the second name that was read for certain: one word; the word that was '
+                     f'not read for certain is given nowhere, in a note either')
+    elif word != species:
+        found.append(f'"notes" ({kind}): "word" is {word!r}, which is not {species or "the second word"}, the second word of the card\'s '
+                     f'scientific name ({scientific}), as the card writes it: the form "{SECOND_WORD_READ}" is for a second name whose '
+                     f'second word is the second word of the card\'s name')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the word as each of two readers read it on the print: two readings')
+    elif any(len(words_of(reading)) != 1 for reading in readings):
+        found.append(f'"notes" ({kind}): a reading holds more than one word: the note gives the one word that was read for certain, and '
+                     f'the first word of the second name is given nowhere, in any spelling')
+    elif lettered(readings[0]) != lettered(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings of the word differ ({readings[0]!r} and {readings[1]!r}): the note gives a word '
+                     f'that two readers read alike')
+    elif len(words_of(word)) == 1 and lettered(readings[0]) != lettered(word):
+        found.append(f'"notes" ({kind}): the two readings give {readings[0]!r}, which is not the word the note gives ({word!r})')
+    whole = [words for words in on_the_plate if len(words_of(words)) > 1 and len(words_of(word)) == 1 and lettered(words_of(words)[-1]) == lettered(word)]
+    if whole:
+        found.append(f'"notes" ({kind}): "read.name" quotes lettering of the plate ("on": "plate") that has a word before {word!r}: the '
+                     f'record quotes the one word that was read for certain, alone, and the first word of the second name is given '
+                     f'nowhere, in any spelling')
+    elif len(words_of(word)) == 1 and not any(lettered(words) == lettered(word) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that is the word the note gives '
+                     f'({word!r}): the word is one the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        own = {(text(entry.get('field')), text(entry.get('words'))) for entry in named if text(entry.get('field')) and entry.get('on') != 'plate'}
+        if not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"), and of no other '
+                         f'page: the note says what the page of this plate gives')
+        elif not all((text(quote.get('field')), text(quote.get('words'))) in own for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are words the record quotes under "read.name", field for field and word for '
+                         f'word: the note rests on what the record quotes of the page')
+        elif not any(text(quote.get('field')) != CATEGORY_FIELD and holds_name(quote['words'], scientific) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from a field of the plate\'s own page that is no category hold the card\'s '
+                         f'scientific name ({scientific}): the sentence says which word of that name the plate letters')
+    if not any(other in kinds for other in NAMES_TIED_TO_THE_BIRD):
+        found.append(f'"notes" ({kind}): no note of the record says how the plate is tied to its card: a second name of which one word '
+                     f'was not read ties nothing, and the form "{SECOND_WORD_READ}" stands beside the note that says what ties the plate')
+    if set(note) - {'kind', 'which', 'word', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "which", "word", "readings" and "quotes", and nothing else: the word that was not read '
+                     f'for certain is given nowhere, in any spelling')
+    return found
+
+
 def name_word_unsure_problems(record, note, kinds):
     """A note on a lettered name of which one word was not read for certain (NAME_WORD_UNSURE, answered on 14 December
     2026). The print letters a name of two words: "word" is the first, which is the first word of the card's
@@ -10243,6 +10318,9 @@ def notes_problems(record):
         elif kind == NAME_TIE_OTHER_BOOK:
             # The name the print letters, a name of the second book whose species word is the card's, and that book's words that hold both.
             found += other_book_problems(record, note, kinds)
+        elif kind == NAME_WORD_UNSURE and note.get('which') == SECOND_WORD_READ:
+            # One more form: the second word of a second name under the title was read, and its first word was not.
+            found += second_word_read_problems(record, note, kinds)
         elif kind == NAME_WORD_UNSURE:
             # The one word of the lettered name that was read for certain, as two readings give it, and the page's words that give the card's name.
             found += name_word_unsure_problems(record, note, kinds)
@@ -10400,6 +10478,8 @@ def notes_credit(record):
               **({'card': text(record.get('scientific'))} if note['kind'] == NAME_TIE_CATALOGUE_PLATE and note.get('by') == 'plate' else {}),
               # where a second book and a printed catalogue enter the plate, the card's scientific name, under which they enter it
               **({'under': text(record.get('scientific'))} if note['kind'] == NAME_TIE_CATALOGUE_PLATE and note.get('by') == 'books' else {}),
+              # where the word that was read is the second word of a second name under the title
+              **({'which': SECOND_WORD_READ} if note['kind'] == NAME_WORD_UNSURE and note.get('which') == SECOND_WORD_READ else {}),
               # where nothing gives the plate a number, the volume of its work that the catalogue's line cites
               **({'volume': text(note.get('volume'))} if note['kind'] == NAME_TIE_CATALOGUE_PLATE and text(note.get('volume')) else {}),
               # how the leaf of text beside the plate is headed, what it says of its plate, and the number the list of plates gives the name

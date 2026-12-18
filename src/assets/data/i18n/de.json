@@ -14812,6 +14812,9 @@
     },
     "The year in the credit is the one the record of the scanned volume gives. The record does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the plate itself was printed was read nowhere. The plate's ground holds under every year that was read.": {
       "Translated": null
+    },
+    "Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card's scientific name; its first word could not be read for certain, is not the first word of this card's scientific name, and is not given.": {
+      "Translated": null
     }
   },
   "parameters": {

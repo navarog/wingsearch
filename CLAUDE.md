@@ -2601,6 +2601,29 @@ with words of another page,
 with nothing quoted,
 beside a note on how a name is tied,
 and twice in a record.
+It runs the import on one more form of that kind,
+for a second name under the title whose second word was read,
+on the made-up leaf of a book,
+whose record is made to carry a note that ties its title:
+which passes with the word and that it is the second in its credit,
+also with the word in capitals,
+and is refused with a second word that is not the second word of the card's scientific name,
+with the first word of the card's scientific name as the word,
+with a word that the two readings do not give alike,
+with two readings that give another word,
+with one reading,
+with the first word in a reading,
+also with its doubted letter in square brackets,
+with both words as the word,
+with the first word in a field of its own,
+with the second name whole in what the record quotes as read on the plate,
+with a word that the record does not quote as read on the plate,
+with words of the page that do not hold the card's scientific name,
+with words that the record does not quote,
+with words of another page,
+with nothing quoted,
+and on a record that no note ties to its card by another way;
+and it holds the form for a first word that was read to refusing the second word.
 It runs the import on the kind for a name on a print from a book that only a second book ties,
 on the made-up leaf of a book:
 which passes with the lettered name and the second book's name in its credit,
@@ -20826,6 +20849,45 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with anything else in it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_WORD_UNSURE` in `plates.service.ts`).
   No plate came in with the kind itself.
+  The kind has one more form,
+  for a second name under the title whose second word was read (answered on 17 December 2026):
+  under its title the plate letters a second name of two words;
+  both readings give its second word alike,
+  and it is the second word of the card's scientific name;
+  one reading gives the first word for certain and the other doubts a letter of it,
+  and it is not the first word of the card's scientific name.
+  The note then says which word was read (`which`: `second`) and has that word,
+  as the card's name writes it,
+  the word as each of two readers read it,
+  alike,
+  and the words of the plate's own page that give the card's scientific name,
+  as the record quotes them.
+  **The first word is given nowhere,
+  in any spelling**:
+  a reading is one word,
+  the note holds no other word,
+  and the record quotes the one word alone as read on the plate,
+  beside whatever else the plate letters.
+  The second name ties nothing: the form stands beside the note of the record that says what ties the plate to its card.
+  The credit is told which word was read,
+  and its sentence,
+  in a second wording,
+  says that under its title the plate letters a second name of two words,
+  that its second word is the second word of this card's scientific name,
+  and that its first word could not be read for certain,
+  is not the first word of this card's scientific name and is not given.
+  The import refuses the form with a word that is not the second word of the card's scientific name,
+  with a word that the two readings do not give alike,
+  with the first word in a reading,
+  as the word or in a field of its own,
+  with lettering quoted as read on the plate that has a word before the word,
+  with a word that the record does not quote as read on the plate,
+  with words of another page or words that the record does not quote,
+  on a record that no note ties to its card by another way,
+  and with anything else in it.
+  The form for a first word that was read is as it was.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_NAME_WORD_UNSURE_SECOND` in `plates.service.ts`).
+  No plate came in with the form itself.
   **One more kind of 14 December 2026 is for a name on a print from a book that only a second book ties.**
   `name-tie-other-book`:
   the print,

@@ -201,7 +201,7 @@ export type PlateNote =
   | { kind: 'race-not-told', name: string, older?: string }
   | { kind: 'name-tie-book-other-file', book: string, older?: string } & ({ name: string } | { number: string })
   | { kind: 'age-from-plumage', age: 'young' }
-  | { kind: 'name-word-unsure', word: string }
+  | { kind: 'name-word-unsure', word: string, which?: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
   | { kind: 'name-tie-pieces', pieces: string, source: string }
   | { kind: 'maker-from-other-file', source: string }
@@ -1300,6 +1300,16 @@ export const NOTE_SIGNATURE_IN_DOUBT_WORD = phrase('The print bears one small wo
 export const NOTE_YEAR_OF_THE_WORK_NOT_SAID = phrase('The year in the credit is the one the record of the scanned volume gives. The record does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the plate itself was printed was read nowhere. The plate\'s ground holds under every year that was read.')
 
 /**
+ * The second wording of a lettered name of which one word was not read for certain (answered on 17
+ * December 2026), for a second name of two words that the plate letters under its title. `{word}` is
+ * its second word, which is the second word of this card's scientific name. The first word was not
+ * read for certain, is not the first word of this card's scientific name, and is given nowhere. The
+ * second name ties nothing: another note of the record says what ties the plate to its card.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_WORD_UNSURE_SECOND = phrase('Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card\'s scientific name; its first word could not be read for certain, is not the first word of this card\'s scientific name, and is not given.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1409,6 +1419,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_SIGNATURE_IN_DOUBT_DIFFER, place: '{where}', fill: note.where }
   if (note.kind === 'signature-in-doubt' && note.as === 'word')
     return { text: NOTE_SIGNATURE_IN_DOUBT_WORD, place: '{where}', fill: note.where }
+  if (note.kind === 'name-word-unsure' && note.which === 'second')
+    return { text: NOTE_NAME_WORD_UNSURE_SECOND, place: '{word}', fill: note.word }
   if (note.kind === 'maker-or-direction' && note.assistant)
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')

@@ -3313,7 +3313,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `race-not-told` | the card's bird is a race, the print letters the species alone, and nothing that was read says which race it shows | the name the print letters as each of two readings gives it, and nothing else | "The print letters the species alone, …, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.", with the name of the species |
 | `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too. In the kind's second form, for a leaf that letters no name of a bird, only its number (`number` in the place of `name`): "The plate letters no name of a bird, only its number, …. The text of its own book names the bird of that plate ….", and then the same words on the other page |
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
-| `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
+| `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name."; where the word that was read is the second word of a second name under the title, and the second word of the card's scientific name (`which`: `second`: that word as two readings give it, beside the note that says what ties the plate; the first word nowhere, in any spelling), "Under its title the plate letters a second name of two words. Its second word is …, the second word of this card's scientific name; its first word could not be read for certain, is not the first word of this card's scientific name, and is not given." |
 | `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 | `name-tie-pieces` | a file of Wikimedia Commons whose own page names no bird; the title under the picture spells the card's scientific name, two readings doubt some of its letters, and the page of one other file of Wikimedia Commons gives the name in full | the title as each of two readers read it, each doubted letter in square brackets; the pieces that both give letter for letter, in their order, which stand in the card's scientific name and hold more than half of its letters; and words of the other file's page, each with its field, that give the card's scientific name, with that page's words for its source | "The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
 | `maker-from-other-file` | a file of Wikimedia Commons whose own page names no artist; the line under the picture where such a print names who drew it could be read in neither of two readings; and the credit's maker and the year of that maker's death are from the page of one other file of Wikimedia Commons | what each of two readers made of the line, with what could not be read in square brackets and no letter outside them; the words of the file's own page for its author, where it has such a field; and the other page's words for its author, which hold the credit's maker and the year of death the ground counts, and for its source, each with its field | "The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit's artist and the year of that artist's death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}." |
@@ -3539,6 +3539,40 @@ refuses it beside a note on how a name is tied ("How a name is tied", below): su
 the lettered name, and this one gives none. That the second word is not the species word of the
 card's name stays a judgement of the two readings, written down by the note's kind.
 
+**One more form of the kind: the second word of a second name under the title was read** (answered
+on 17 December 2026). Under its title a plate can letter a second name of two words. Where both
+readers read its second word alike, and that is the second word of the card's scientific name,
+while one of them doubts a letter of its first word, which is not the first word of the card's
+name, the note says `"which": "second"`:
+
+```json
+"read": { "name": [{ "on": "plate", "words": "<the title, as the plate letters it>" },
+                    { "field": "Flickr tags", "words": "<the page's words that give the card's scientific name>" },
+                    { "on": "plate", "words": "<the one word of the second name that was read for certain>" }] },
+"notes": [{ "kind": "name-tie-page", "name": "<the title>", "readings": ["…", "…"], "quotes": ["…"] },
+          { "kind": "name-word-unsure", "which": "second", "word": "<that word, as the card's scientific name writes it>",
+            "readings": ["<the word, as the first reader read it>", "<the same, as the second read it>"],
+            "quotes": [{ "field": "Flickr tags", "words": "<the page's words that give the card's scientific name>" }] }]
+```
+
+`word` is the second word of the card's scientific name, as the card writes it, and `readings`
+give it as each of the two read it on the print, alike. **The first word is given nowhere, in
+any spelling**: a reading is one word, the note holds no other word, and the record quotes the
+one word alone as read on the plate, beside whatever else the plate letters; lettering that the
+record quotes as read on the plate with a word before that word is refused. `quotes` are words
+of the plate's own page, as the record quotes them under `read.name`, and a field that is no
+category gives the card's scientific name. **The second name ties nothing**: the form stands
+beside the note that says what ties the plate to its card, and is refused on a record that has
+none. The credit is told which word was read, and its sentence, the kind's second wording,
+says: "Under its title the plate letters a second name of two words. Its second word is …, the
+second word of this card's scientific name; its first word could not be read for certain, is
+not the first word of this card's scientific name, and is not given." The import refuses the
+form with a word that is not the second word of the card's scientific name, with two readings
+that differ or give another word, with a reading of more than one word, with a field of its
+own for the first word, with a word that the record does not quote as read on the plate, with
+words of another page or words that the record does not quote, and with anything else in it.
+The form above, for a first word that was read, is as it was. No plate came in with the form
+itself.
 **`sex-not-told`: the sheet letters a male and a female, and nothing says which the picture shows.**
 
 ```json
