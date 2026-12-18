@@ -3010,6 +3010,10 @@ English and says so. What a sentence puts in its place (the other bird, the part
 what the page says a person is, the name a plate letters) is the record's own, and is the same in
 every language.
 
+**What a later hand wrote or drew on the scanned leaf** (answered on 17 December 2026), where it
+is no part of the print, lies outside the picture and nothing of the record rests on it, is said
+in no credit; the record of the plate's making keeps it.
+
 **Three more kinds** were answered on 13 December 2026, for what a visitor has to be told of a plate and no kind
 could say: a line of the print, where such a print names who made it, of which neither of two readers
 could read a piece (`maker-line-unread`; `maker-unsure` asks for a piece that both read alike); a
