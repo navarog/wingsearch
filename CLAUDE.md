@@ -1213,6 +1213,14 @@ a letter outside its family's range,
 a language whose script has no family,
 a letter that the record says is typed and the file lacks,
 and for each language of the record a name with a character more),
+and on a made-up language's line of `test/languages-today.json`:
+a letter that the line names under the family of its script,
+which passes,
+a letter without a glyph that the line does not name,
+a named letter that the family's file can draw,
+that no text has,
+that lies outside the family's range or that is named under a family that is not the language's,
+and an eleventh letter,
 and has to name the character,
 the file its text is in and what to run;
 a family that is cut holds every letter that the test says a visitor types in it,
@@ -9197,7 +9205,7 @@ the site in that language with the line that says so (`shown`),
 the English site with the line that offers the language (`offered`),
 or the English site and no line (`english`).
 It says whether the language's built files hold a text that a machine translated (`machineTexts`).
-And it names the letters of the language's texts that a text family of the site has no glyph for, where there are any (`noGlyph`).
+And it names the letters of the language's texts that a text family of the site, or the family of its script, has no glyph for, where there are any (`noGlyph`).
 Where a language is only listed although its count of English card texts would make it shipped,
 the line says why (`heldBack`):
 the cards on which one of its texts leaves its box or is cut,
@@ -16366,6 +16374,24 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
   The English page shows it from a font of the device, and the page of a language whose translation keeps the heart shows it the same way, so no font is owed for it.
   A character that a translation adds fails like any other, and so does one that also stands in a card's text, in the species links or in the language's name.
   The test says in a remark which characters are left to the device that way, and in which languages.
+  **A second kind passes: a letter that the language's line of `test/languages-today.json` names under the family of its script (`noGlyph`).**
+  A cut is made of the files of one package, and a language's texts can hold a rare letter that no file of that package has.
+  Such letters stand in names of birds that people wrote, and a name is not reworded to suit a font.
+  So the line names the letter,
+  the cut's script leaves it out and says so,
+  and a browser takes it from a font of the device,
+  in another face than its neighbours,
+  or draws a box where the device has none.
+  The site leaves a Latin or a Cyrillic letter that a text family lacks to the device in the same way, by the same field.
+  **The gate takes a named letter and no other,
+  and holds each named letter both ways**:
+  a text of the language has it,
+  and neither the family's file nor a text family can draw it,
+  so that a line does not outlive a better package;
+  the letter lies in the family's range.
+  **At most ten letters a language are named so**: a language whose package lacks more does not come onto the site.
+  The cut's script stops at a letter that the package lacks and the line does not name, as before, and says of a named letter that the package has that it is to be taken out of the line.
+  The test tries each of these on a made-up language and says in a remark which letters are left to the device, and in which languages.
 - **One file, two family names.**
   `Noto Sans JP` is the file at the weight its text asks for.
   `Noto Sans JP Bold` is the same file at weight 700 whatever its text asks for:

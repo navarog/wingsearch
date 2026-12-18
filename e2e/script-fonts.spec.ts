@@ -26,7 +26,9 @@ import { fromOwnServer } from './own-server'
 // DRAWING. On a page in a language no character of its script is left to a font of the device, a
 // name in a title face is drawn at weight 700 and a text in italics upright, and no text reaches
 // sideways out of its box. A word that a visitor types in the letters the record says are typed is
-// drawn by the family alone, whether a text of the site has its letters or not.
+// drawn by the family alone, whether a text of the site has its letters or not. A letter that the
+// language's line of test/languages-today.json names under the family is the one thing left to
+// the device: the family's file does not draw it, and nothing else of its text is the device's.
 //
 // No test rests on the fonts of the machine it runs on. A device that has the family itself draws
 // with its own copy and asks for no file (`local()` stands first in the rule), and each test asks
@@ -40,6 +42,12 @@ const RECORD = JSON.parse(readFileSync(join('scripts', 'fonts', 'script-faces.js
 }
 const LIST = JSON.parse(readFileSync(join('i18n', 'languages.json'), 'utf8')) as { code: string, name: string, english: string, offer?: string }[]
 const SCRIPT_FILES = RECORD.faces.map(face => face.file)
+// What each language is today. A line can name letters of the language's texts that no file of
+// its family's package has (`noGlyph`, under the family): the family's cut is made without them,
+// and a browser takes such a letter from a font of the device.
+const TODAY = (JSON.parse(readFileSync(join('test', 'languages-today.json'), 'utf8')) as {
+  languages: Record<string, { noGlyph?: Record<string, string> }>
+}).languages
 const NAMES = RECORD.names
 // The files of the faces that src/_fonts.scss declares for the family Jost, which the rows of the
 // picker are set in. A file of Jost's need not be named after Jost: the family has no Greek letter,
@@ -107,6 +115,8 @@ function scriptOf(face: Face, code: string) {
   const card = [FIRST_TRIED, ...Object.keys(file.birds)].find(fits)
   const bonus = Object.keys(file.bonuses).find(id => ofScript(String(file.bonuses[id].Name ?? '')) >= 2) ?? String(ENGLISH_BONUSES[0].id)
   const typed = face.typed ? lettersOf(face.typed) : []
+  const named = new Set([...(TODAY[code]?.noGlyph?.[face.family] ?? '')])
+  const withNamed = Object.keys(file.birds).find(id => [...String(file.birds[id]['Common name'] ?? '')].some(character => named.has(character)))
   const inTexts = new Set(['i18n', 'species'].flatMap(folder => [...JSON.stringify(data(folder, `${code}.json`))]))
   return {
     code,
@@ -125,6 +135,10 @@ function scriptOf(face: Face, code: string) {
     bonusName: (file.bonuses[bonus]?.Name ?? ENGLISH_BONUSES.find(one => String(one.id) === bonus)['Bonus card']) as string,
     typed,
     inNoText: typed.filter(letter => !inTexts.has(letter)),
+    /** The letters that the language's line names as left to a font of the device. */
+    named,
+    /** A bird whose name holds such a letter, where the language has one. */
+    namedCard: withNamed ? { id: withNamed, name: file.birds[withNamed]['Common name'] as string } : undefined,
   }
 }
 type Script = ReturnType<typeof scriptOf>
@@ -257,17 +271,20 @@ const told = (piece: Piece) => `${piece.what} "${piece.text.trim().replace(/\s+/
  * device's own copy where it has one. The language's own name on the picker's button is drawn by
  * the font of the names, as on every page. Every other glyph is drawn by a file of the site, but for
  * the words set in Material's list of families (Roboto, Helvetica Neue), which no file of the site
- * serves: their Latin letters are the device's, as they were.
+ * serves: their Latin letters are the device's, as they were. And a letter that the language's line
+ * names as left to the device is the device's, or a box where the device has no font for it: it is
+ * no character the family's file has to draw, and a glyph of the device may stand for it.
  */
 function leftToTheDevice(pieces: Piece[], script: Script): string[] {
   const problems: string[] = []
   for (const piece of pieces) {
-    const ofScript = script.ofScript(piece.text)
+    const named = [...piece.text].filter(character => script.named.has(character)).length
+    const ofScript = script.ofScript(piece.text) - named
     const byFamily = piece.fonts.filter(font => font.family === script.face.family || font.family === NAMES.family && font.own)
       .reduce((sum, font) => sum + font.glyphs, 0)
     const byDevice = piece.fonts.filter(font => !font.own && font.family !== script.face.family).reduce((sum, font) => sum + font.glyphs, 0)
     if (byFamily < ofScript) problems.push(`${ofScript} characters of the script, ${byFamily} glyphs of its fonts: ${told(piece)}`)
-    if (byDevice && piece.first !== 'Roboto') problems.push(`a font of the device: ${told(piece)}`)
+    if (byDevice > named && piece.first !== 'Roboto') problems.push(`a font of the device: ${told(piece)}`)
     if (byDevice > [...piece.text].length - ofScript) problems.push(`more glyphs of the device than other characters: ${told(piece)}`)
   }
   return problems
@@ -544,6 +561,32 @@ test.describe('drawing', () => {
         expect(past).toEqual([])
       })
     }
+
+    // A letter that the language's line names as left to the device: no file of the package has it,
+    // so the family's cut is made without it. On the page of a bird whose name holds one, the
+    // family's file draws every other character of the script in the name and not that letter,
+    // and nothing else of the name is the device's. Which font of the device draws the letter, or
+    // that none does, is the device's own and is not held.
+    if (script.named.size) test(`in ${english} a letter that the language's line names is left to the device: its script's file draws the rest of a name and not the letter`, async ({ page }) => {
+      expect(script.namedCard, `a bird of ${english} whose name holds one of ${[...script.named].join(' ')}`).toBeTruthy()
+      await page.goto(`card/${script.namedCard.id}?lang=${code}`)
+      await expect(page.locator('.card-page h1')).toHaveText(script.namedCard.name)
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+      await settled(page)
+      const device = await theDevice(page, face)
+      const pieces = (await drawn(page, '.card-page app-card-page-head, .card-page .card-content'))
+        .filter(piece => [...piece.text].some(character => script.named.has(character)))
+      expect(pieces.length, 'the texts of the page that hold a named letter: its heading and the name its card prints').toBeGreaterThan(1)
+      expect(leftToTheDevice(pieces, script)).toEqual([])
+      // A device that has the family itself draws with its own copy, which may hold the letter.
+      if (!device.texts && !device.names) {
+        for (const piece of pieces) {
+          const named = [...piece.text].filter(character => script.named.has(character)).length
+          const byFamily = piece.fonts.filter(font => font.family === face.family).reduce((sum, font) => sum + font.glyphs, 0)
+          expect(byFamily, `the glyphs of ${face.family} in ${told(piece)}`).toBe(script.ofScript(piece.text) - named)
+        }
+      }
+    })
 
     // What a visitor types. The search field of a page in the language is set in a list of families
     // that names the script's property (the site's text families), and so is what the page says

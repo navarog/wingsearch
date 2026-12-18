@@ -17,7 +17,11 @@ every outline, every width and every variation it writes is the package's.
                            "typed", whole, whether a text has them or not: a text box of a page in
                            the language is set in the family, and a Japanese word is typed in kana
                            before it is anything else. It holds no other character. Each glyph is
-                           taken from the file of the package that has it. A file of the package has the kerning of its own characters
+                           taken from the file of the package that has it. A character of the
+                           texts that no file of the package has stops the script, but for a
+                           letter that the language's line of test/languages-today.json names
+                           ("noGlyph", under the family): that one is left out, and a browser
+                           takes it from a font of the device. A file of the package has the kerning of its own characters
                            only, so the pairs between the characters of two files are in no file.
                            The cut keeps the kerning, and the half widths of punctuation marks
                            that stand side by side, which the file that gives the most characters
@@ -91,23 +95,34 @@ def cut(face, paths):
     wanted = of_texts | typed
     if typed:
         print(f'{len(of_texts)} characters of the texts, and {len(typed - of_texts)} more of the {len(typed)} that are typed ({face["typed"]})')
-    font, files = shared.join(paths, wanted)
+    named = shared.named_of(face)
+    font, files = shared.join(paths, wanted, named=named)
+    held = set().union(*(set(here) for here in files.values()))
+    left = sorted(wanted - held)
+    hexes = lambda code_points: ' '.join(f'U+{code_point:04X}' for code_point in code_points)  # noqa: E731
+    if left:
+        print(f'{len(left)} characters of the texts are in no file of the package and are left to a font of the device, '
+              f'as {shared.TODAY.relative_to(shared.ROOT)} names them: {hexes(left)}')
+    for what, code_points in (('which the package has: the cut holds them', sorted(named & held)), ('which no text has', sorted(named - wanted))):
+        if code_points:
+            print(f'{shared.TODAY.relative_to(shared.ROOT)} names {hexes(code_points)} under {face["family"]}, {what}. Take them out of the line.')
     before = {}
     for path, here in files.items():
         before.update(shared.drawn(TTFont(path), here, COMPARED_AT))
-    print(f'{len(wanted)} characters from {len(files)} of the package\'s {len(paths)} files '
+    print(f'{len(held)} characters from {len(files)} of the package\'s {len(paths)} files '
           f'({sum(path.stat().st_size for path in files):,} bytes as the package has them)')
-    return font, before, len(wanted)
+    return font, before, len(held), len(left)
 
 
-def describe(face, version, count):
+def describe(face, version, count, left=0):
     start = (f'A cut of {face["family"]} ({version}) for Wingsearch, made by scripts/fonts/script-subset.py from the files of the npm '
              f'package {face["package"]} {face["version"]}. ')
     weights = f'The weight axis is limited to {shared.WEIGHTS[0]} to {shared.WEIGHTS[1]}.'
     if face['cut']:
         typed = f', and the letters that are typed ({face["typed"]})' if face.get('typed') else ''
+        lacks = f', but for {left} that no file of the package has' if left else ''
         return (start + f'It holds {count} characters: those of the site\'s texts in {", ".join(face["languages"])} that lie in '
-                f'{face["range"]}{typed}. Their outlines, their widths and how both vary are the family\'s. {weights} The package serves '
+                f'{face["range"]}{lacks}{typed}. Their outlines, their widths and how both vary are the family\'s. {weights} The package serves '
                 'the family in parts, each with the layout tables of its own characters only. Of those the cut has the kerning and '
                 'the half widths of punctuation (' + ', '.join(shared.KEPT) + ') of the part that gives the most characters, for those '
                 'characters, and no other: no forms for text set downwards.')
@@ -126,9 +141,9 @@ def main():
     if face is None:
         shared.fail(f'{shared.RECORD.relative_to(shared.ROOT)} has no family for the language "{args.language}"')
     paths = shared.package_files(args.files, face['from'])
-    before, count = None, None
+    before, count, left = None, None, 0
     if face['cut']:
-        font, before, count = cut(face, paths)
+        font, before, count, left = cut(face, paths)
     else:
         if len(paths) != 1:
             shared.fail(f'"{face["from"]}" has to name one file of the package; it names {len(paths)}')
@@ -136,7 +151,7 @@ def main():
     version = font['name'].getDebugName(5)
     font = narrow(font)
     unique = f'{face["family"]};{"-".join(face["languages"])};{face["package"]} {face["version"]};cut'
-    shared.rename(font, face['family'], unique, describe(face, version, count))
+    shared.rename(font, face['family'], unique, describe(face, version, count, left))
     data = shared.woff2(font)
 
     if before is not None:

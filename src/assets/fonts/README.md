@@ -355,6 +355,15 @@ keeps from its English text and that stands nowhere else in the language's file 
 the footer's line). The English page shows it from a font of the device, and so does the page of
 the language; the test says in a remark which characters those are.
 
+**A letter that no file of the package has.** A language's texts can hold a rare letter that the
+family's package cannot draw: a name of a bird that people wrote is not reworded to suit a font.
+Such a letter is named in the language's line of `test/languages-today.json` (`noGlyph`, under
+the family), at most ten a language. `script-subset.py` then makes the cut without it and says
+which letters it left out, and a browser takes the letter from a font of the device. The script
+stops at a letter that the package lacks and the line does not name. The gate fails on a named
+letter that no text of the language has and on one that the family's file can draw, so a line
+goes when a later version of the package has the letter: the script says so when it meets one.
+
 **How a page comes by the font** is the second part of `src/_fonts.scss`:
 
 - The family's rules name the one file, with the family's own name on the visitor's device before
