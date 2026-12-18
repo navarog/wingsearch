@@ -4146,8 +4146,11 @@ and is refused with a field that the fetched record does not have,
 with a field quoted in other words,
 with words after the first words that are not the field's end or that begin inside a word,
 with a remark that is named and not quoted,
+with a status or a region of one word that is named and not quoted,
+the status beside a record that says the source states no rights,
 with a field that does not speak of rights,
-and with a field that is neither quoted nor named.
+and with a field that is neither quoted nor named;
+and a field whose value is an address passes named alone.
 It runs the import on the kind for a firm that the print letters as its one maker,
 on the made-up plate that stands on its year and its place,
 whose credit is made to name nobody:
@@ -19223,6 +19226,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and,
   as before,
   a field of the fetched record that speaks of rights and is neither quoted nor named.
+  **A field is named alone only where the check's typed list has it as a field that holds an account (`ACCOUNT_FIELDS`: `copyright-evidence-operator`) or where its value is an address.**
+  A value of one word is not taken for an account: a status of the record is one word too, and named alone it would stand unquoted beside a record that says the source states no rights.
   The import takes the place only on a record of a book at the Internet Archive,
   beside the statement or the "none" that the record has,
   and changes nothing else of what it asks about rights:

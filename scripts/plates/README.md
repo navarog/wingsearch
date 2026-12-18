@@ -353,10 +353,12 @@ after it, and the entry says that the field's first words are left out (`firstWo
 No account name and no address is written into a record, and the import refuses an entry that
 holds the sign of an address. `check-fetched.py` holds each entry to the fetched record, as it
 holds every quote: the field is a field of that record, its words are one of its values (or the
-end of one, from the beginning of a word on), a field that is named alone has a value of one
-word or an address, and the field speaks of rights. A field that an entry quotes or names
-counts as quoted; a field that speaks of rights and is neither quoted nor named is named by the
-check as before. The import takes the place only on a record of a book at the Internet Archive,
+end of one, from the beginning of a word on), a field that is named alone is one of the check's
+typed list of the fields that hold an account (`ACCOUNT_FIELDS`: `copyright-evidence-operator`)
+or has a value that is an address, and the field speaks of rights. **A value of one word is not
+taken for an account**: a status of the record is one word too (`IN_COPYRIGHT`), and a field
+that is not on the list is quoted. A field that an entry quotes or names counts as quoted; a
+field that speaks of rights and is neither quoted nor named is named by the check as before. The import takes the place only on a record of a book at the Internet Archive,
 and it changes nothing else of what the import asks about rights: a quoted remark or field lets
 no record in that its ground refuses, and holds none back. A credit says nothing of the place
 by this rule.

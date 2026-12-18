@@ -39,7 +39,8 @@ A record of a book can speak of rights beside its statement: in a remark of the 
 that say what the statement rests on. A plate's record quotes those under "pageSays.alsoOnRights",
 each with its field: the words are a value of that field, whole; or, where the record says that the
 field's first words are left out, the end of one of its values; and a field that holds the account
-name of a person or an address is named there alone, without words. Each entry is held to the
+name of a person or an address is named there alone, without words: a field of the check's typed
+list (ACCOUNT_FIELDS), or one whose value holds an at-sign, and no other. Each entry is held to the
 fetched record, and a field that an entry quotes or names counts as quoted.
 The first form of this check read the names of the fields and not their values, and passed
 "Copyright 1855 by John Cassin", which stands in a description. A quote with an address under "in"
@@ -510,6 +511,12 @@ def on_the_plates(records):
     return sum(1 for record in records.values() for entries in (record.get('read') or {}).values() for entry in entries if 'on' in entry)
 
 
+# The fields of the record of a book at the Internet Archive that hold the account name of a person: a plate's record
+# names such a field alone, without its words (answered on 17 December 2026). The list is typed, because a value of
+# one word is no sign of an account: a status of the record is one word too ("IN_COPYRIGHT"), and is quoted.
+ACCOUNT_FIELDS = ('copyright-evidence-operator',)
+
+
 def about_rights(fields):
     """Every (field, value) of a book's record that speaks of rights, by the field's name or by the value's words."""
     return [(name, value) for name, values in fields.items() for value in values if ABOUT_RIGHTS.search(name) or ABOUT_RIGHTS.search(value)]
@@ -524,14 +531,15 @@ def also_on_rights(record):
 
 def accounts_for(entry, name, value):
     """Whether an entry of "pageSays.alsoOnRights" accounts for one value of a field of the fetched record: the field
-    named alone, which is for a value that is the account name of a person or an address (one word, or words with an
-    at-sign); the value quoted whole; or, where the entry says that the field's first words are left out, the words
-    after them, from the beginning of a word on."""
+    named alone, which is for a field that holds the account name of a person (ACCOUNT_FIELDS, by the field's name) or
+    for a value that is an address (it holds an at-sign); the value quoted whole; or, where the entry says that the
+    field's first words are left out, the words after them, from the beginning of a word on. A value of one word is
+    not taken for an account: every other field is quoted."""
     if entry.get('field') != name:
         return False
     words = entry.get('words')
     if words is None:
-        return len(value.split()) == 1 or chr(64) in value    # chr(64): the sign of an address
+        return name in ACCOUNT_FIELDS or chr(64) in value    # chr(64): the sign of an address
     if not isinstance(words, str):
         return False
     if entry.get('firstWordsLeftOut') is True:
@@ -1032,8 +1040,9 @@ def main():
                 problems.append(f'{key} pageSays.alsoOnRights: the record of the book has no field {name!r} ({address})')
             elif not any(accounts_for(entry, name, value) for value in values):
                 problems.append(f'{key} pageSays.alsoOnRights: the record of the book has no {name!r} that {how} {words!r} ({address})' if words is not None else
-                                f'{key} pageSays.alsoOnRights: {name!r} is named without its words, which is for a field whose value is the '
-                                f'account name of a person or an address; the record of the book has other words there, and they are quoted ({address})')
+                                f'{key} pageSays.alsoOnRights: {name!r} is named without its words, which is for a field that holds the account '
+                                f'name of a person ({", ".join(map(repr, ACCOUNT_FIELDS))}) or whose value is an address; the record of the book has '
+                                f'other words there, and they are quoted ({address})')
             elif not any(accounts_for(entry, about_name, value) for about_name, value in about):
                 problems.append(f'{key} pageSays.alsoOnRights: {name!r} does not speak of rights, by its name or by its words: the place is for '
                                 f'the fields of the record of the book that do ({address})')

@@ -13152,10 +13152,11 @@ test('a record of a book quotes what its book record says of rights beside its s
             'copyright-evidence': `Evidence reported by anaccount ${evidence.words}`,
         }
         const leaf = flatPicture(960, 1200)
-        const check = (place, metadata = fields) => {
+        const check = (place, metadata = fields, change = () => {}) => {
             const bookFile = Buffer.from(JSON.stringify({ metadata }))
             const plate = structuredClone(MADE_UP_RECORD)
             if (place) plate.pageSays.alsoOnRights = structuredClone(place)
+            change(plate)
             plate.fetched.page.sha256 = sha256(bookFile)
             plate.fetched.rendition.sha256 = sha256(leaf)
             const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile]]
@@ -13187,9 +13188,24 @@ test('a record of a book quotes what its book record says of rights beside its s
             new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no 'copyright-evidence' that ends with 'visible notice of copyright; stated date is 1863\\.' `, 'm'), 'words after the first words that are not the field\'s end')
         refusedBy(check([...beside.slice(0, 3), { ...evidence, words: 'tice of copyright; stated date is 1862.' }]),
             new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no 'copyright-evidence' that ends with `, 'm'), 'words that begin inside a word')
-        refusedBy(check([{ field: 'notes' }, ...beside.slice(1)]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'notes' is named without its words, which is for a field whose value is the account name of a person or an address`, 'm'), 'a remark that is named and not quoted')
+        refusedBy(check([{ field: 'notes' }, ...beside.slice(1)]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'notes' is named without its words, which is for a field that holds the account name of a person \\('copyright-evidence-operator'\\) or whose value is an address`, 'm'), 'a remark that is named and not quoted')
         refusedBy(check([...beside, { field: 'contributor', words: 'Example Town Library' }]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'contributor' does not speak of rights, by its name or by its words`, 'm'), 'a field that does not speak of rights')
         refusedBy(check(beside.filter(entry => entry.field !== 'copyright-region')), new RegExp(`^${MADE_UP_ID} pageSays: the record of the book speaks of rights in words the plate's record does not quote, under 'copyright-region': 'US'`, 'm'), 'a field that is neither quoted nor named')
+        // A field is named alone where it is one of the check's typed fields that hold an account, or where its value is
+        // an address: a value of one word is not enough. A status of the book's record is one word too, and named alone
+        // it would stand unquoted beside a plate's record that says the source states no rights.
+        const noRights = plate => { delete plate.pageSays.licence; delete plate.pageSays.licenceField; plate.pageSays.rights = 'none' }
+        const inCopyright = check([{ field: 'possible-copyright-status' }, ...beside], { ...fields, 'possible-copyright-status': 'IN_COPYRIGHT' }, noRights)
+        refusedBy(inCopyright, new RegExp(`^${MADE_UP_ID} pageSays: the record of the book speaks of rights in words the plate's record does not quote, under 'possible-copyright-status': 'IN_COPYRIGHT'`, 'm'),
+            'a status of one word that is named and not quoted, beside a record that says the source states no rights')
+        refusedBy(inCopyright, new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'possible-copyright-status' is named without its words, which is for a field that holds the account name of a person \\('copyright-evidence-operator'\\) or whose value is an address`, 'm'),
+            'a status of one word that is named and not quoted')
+        refusedBy(check([remark, { field: 'copyright-evidence-operator' }, { field: 'copyright-region' }, evidence]),
+            new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'copyright-region' is named without its words`, 'm'), 'a region of one word that is named and not quoted')
+        // A field whose value is an address is named alone, whatever its name.
+        const contact = check([...beside, { field: 'rights-contact' }], { ...fields, 'rights-contact': `a.reader${AT}example.org` })
+        assert.equal(contact.status, 0, contact.stderr)
+        assert.match(contact.stdout, / 5 fields of the records of books that speak of rights beside their statement are quoted or named by the plates' records\./)
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }
