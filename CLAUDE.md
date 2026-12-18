@@ -75,6 +75,7 @@ which has no reach,
 the least share,
 the share that a script adds to a line (`--script-line`) kept on a text that the fit makes smaller,
 and nothing added where no language sets it,
+that share read once for a fit however many sizes the fit tries,
 the order of giving way,
 the same sizes whatever sizes were there before,
 a pass when a font has arrived and when a picture in a text has loaded,
@@ -17336,6 +17337,7 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   No two lines of a text of an English card share ink more than 0.75 px deep.
   With the taller line no fitted text of a Thai card of the list does.
   On a card's own page, where the letters are larger, no fitted text does either.
+  It reads the property once for a fit, and not at every size the fit tries.
   A Thai flavour text keeps its line: with the taller line 44 flavour texts were cut at their tile's lower edge where 4 are.
   Two lines of a flavour text share ink on three cards of a wide window's list, 1.25 px deep, and on the own pages of 16 cards, 2.5 px deep at the most.
   **Hindi's is 0.16em.**
