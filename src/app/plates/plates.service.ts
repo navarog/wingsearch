@@ -247,6 +247,7 @@ export type PlateNote =
   | { kind: 'sex-by-book-entry', name: string }
   | { kind: 'record-rights-fields', date: string, region: string }
   | { kind: 'author-no-maker', years: string, after: string }
+  | { kind: 'english-name-ties', name: string, latin: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1242,6 +1243,18 @@ export const NOTE_RECORD_RIGHTS_FIELDS = phrase('The record of this plate\'s boo
 export const NOTE_AUTHOR_NO_MAKER = phrase('The record of this plate\'s book names the book\'s author beside the painter, with the author\'s years, {years}: the author died later than {after}. By the book\'s title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter\'s. Nothing that was read says that the author drew or painted for the book, and the plate\'s ground counts those who painted or drew the plate.')
 
 /**
+ * A plate tied to its card by the card's English name, whose own volume gives the bird of that name
+ * another scientific name (answered on 17 December 2026). `{name}` is the name the print letters, which
+ * is the card's English name, and `{latin}` the scientific name that the text of the plate's own
+ * volume gives the bird of that name. The sentence says that the name ties the plate to its card,
+ * that the volume calls the bird one of two races of one species, that the card's scientific name
+ * stands nowhere in the volume and that no page that was read says that the volume's name is the
+ * card's bird. It does not say that the volume's name is the card's bird, or an older name of it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ENGLISH_NAME_TIES = phrase('The print letters this bird {name}, which is this card\'s English name, and that name is what ties the plate to its card. The text of the plate\'s own volume gives the bird of that name another scientific name than this card\'s, {latin}, and calls it one of two races of one species. This card\'s scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume\'s name is this card\'s bird.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1438,6 +1451,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'record-rights-fields': return { text: NOTE_RECORD_RIGHTS_FIELDS, place: '{date}', fill: note.date, second: { place: '{region}', fill: note.region } }
     // eslint-disable-next-line max-len
     case 'author-no-maker': return { text: NOTE_AUTHOR_NO_MAKER, place: '{years}', fill: note.years, second: { place: '{after}', fill: note.after } }
+    // eslint-disable-next-line max-len
+    case 'english-name-ties': return { text: NOTE_ENGLISH_NAME_TIES, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
     default: return null
   }
 }

@@ -76,6 +76,7 @@ import {
   NOTE_SIGNATURE_IN_DOUBT_PIECES,
   NOTE_RECORD_RIGHTS_FIELDS,
   NOTE_AUTHOR_NO_MAKER,
+  NOTE_ENGLISH_NAME_TIES,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2785,6 +2786,31 @@ describe('historical plates', () => {
           expect(groundFacts(noted(noMaker), words => words === NOTE_AUTHOR_NO_MAKER ? lost : words)).toEqual([told])
         })
       })
+      // A plate tied to its card by the card's English name, whose own volume gives the bird of that name another
+      // scientific name (answered on 17 December 2026).
+      describe('a plate tied by the card\'s English name whose own volume gives the bird another scientific name', () => {
+        const byEnglish: PlateNote = { kind: 'english-name-ties', name: 'Great-tailed Grackle', latin: 'Megaquiscalus major macrourus' }
+        const told = 'The print letters this bird Great-tailed Grackle, which is this card\'s English name, and that name is what ties '
+          + 'the plate to its card. The text of the plate\'s own volume gives the bird of that name another scientific name than this '
+          + 'card\'s, Megaquiscalus major macrourus, and calls it one of two races of one species. This card\'s scientific name stands '
+          + 'nowhere in that volume, as a machine read its scan, and no page that was read says that the volume\'s name is this '
+          + 'card\'s bird.'
+
+        it('says which name ties the plate, which other scientific name its volume gives, and what no page says', () => {
+          expect(groundFacts(noted(byEnglish), english)).toEqual([told])
+          expect(NOTE_ENGLISH_NAME_TIES.match(/\{\w+\}/g)).toEqual(['{name}', '{latin}'])
+          // It does not say that the volume's name is the card's bird, or an older name of it.
+          expect(NOTE_ENGLISH_NAME_TIES).not.toMatch(/older name|earlier name|same bird/)
+        })
+
+        it('puts the English name and the volume\'s name where a language has their places, and is English where one is lost', () => {
+          const german = 'Der Druck nennt den Vogel {name}; sein Band nennt ihn {latin}.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_ENGLISH_NAME_TIES ? german : words))
+            .toEqual(['Der Druck nennt den Vogel Great-tailed Grackle; sein Band nennt ihn Megaquiscalus major macrourus.'])
+          const lost = 'Der Druck nennt den Vogel {name}.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_ENGLISH_NAME_TIES ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -3051,7 +3077,7 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker']
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

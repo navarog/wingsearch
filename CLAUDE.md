@@ -4061,6 +4061,42 @@ with nothing quoted,
 with a sentence that says that the author had no hand in the pictures or the author's name typed into it,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on the kind for a plate tied to its card by the card's English name whose own volume gives the bird of that name another scientific name,
+on the made-up leaf of a book,
+whose print is made to letter the card's English name:
+which passes with the lettered name and the volume's scientific name in its credit,
+with the credit it has without the note otherwise,
+also with the name in other capitals,
+and is refused with a lettered name that is not the card's English name,
+with two readings that differ,
+with one reading,
+with readings that do not hold the name,
+with a name that the record does not quote as read on the plate,
+without the name,
+without the volume's scientific name,
+with one of two words or one that begins with the card's scientific name,
+with quoted words of the volume that hold the card's scientific name,
+with words of the volume that the record does not quote,
+that do not hold the volume's name for the bird or that do not call the bird one of two races,
+with the volume's words from two texts,
+with words of another book,
+with an English name that the quoted page of Wikispecies does not give,
+with the English name under another language,
+without words of Wikispecies,
+with the page Wikispecies has for another species,
+with a quote of a field of the record of the book,
+with nothing quoted,
+beside the name the plate prints and beside a note on a name that a list ties,
+with a sentence that says that the volume's name is an older name of the card's bird,
+with the volume's name typed into it as an older name,
+twice in a record,
+and on a file of Wikimedia Commons;
+and it holds the kind's sentence to saying neither that the volume's name is the card's bird nor that it is an older name of it.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where the made-up text of the volume's scan does not hold the card's scientific name,
+and is refused with a text that holds it,
+with an English name that the fetched page of Wikispecies does not hold,
+and with words that the text of the volume does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22554,6 +22590,55 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_AUTHOR_NO_MAKER` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Eastern Meadowlark's plate (card 584) carries the note since 18 December 2026, which came into the pack with it.
+  **One more kind of 17 December 2026 is for a plate tied to its card by the card's English name, whose own volume gives the bird of that name another scientific name.**
+  `english-name-ties`:
+  the print of a leaf of a book,
+  or of a volume of a journal,
+  letters its figure with the card's English name,
+  alike in two readings,
+  and that lettering ties the plate to its card;
+  the text of the plate's own volume gives the bird of that name another scientific name than the card's,
+  a race's name of three words,
+  and calls it one of two races of one species;
+  the card's scientific name stands nowhere in the volume,
+  and no page that was read says that the volume's name is the card's bird;
+  the page Wikispecies has for the card's scientific name gives the English name;
+  the kinds that say how another name than the card's is tied each refuse a name of the card itself,
+  so this is a kind of its own;
+  the note has the lettered name (`name`),
+  the volume's scientific name for the bird (`latin`),
+  the print's lettering as each of two readers read it,
+  and the words of two places:
+  of ONE text of the scan of the plate's own volume,
+  each as the record quotes it under `read.name`,
+  and of that page of Wikispecies;
+  the credit is given the lettered name and the volume's scientific name,
+  and its sentence says that the print letters the bird with this card's English name and that this name ties the plate to its card,
+  which other scientific name the text of the plate's own volume gives the bird of that name,
+  that it calls it one of two races of one species,
+  that this card's scientific name stands nowhere in that volume,
+  as a machine read its scan,
+  and that no page that was read says that the volume's name is this card's bird.
+  It never says that the volume's name is the card's bird, or an older name of it.
+  The import refuses the note on a file of Wikimedia Commons,
+  with a lettered name that is not the card's English name,
+  with two readings that differ or that do not hold the name,
+  with a name that the record does not quote as read on the plate,
+  with a scientific name of the volume that has not three words or that begins with the card's scientific name,
+  with quoted words of the volume that hold the card's scientific name,
+  which is the tie that `name-tie-book` says,
+  with words of the volume that the record does not quote,
+  that are of two texts,
+  that do not hold the volume's name beside the card's English name or that do not call the bird one of two races of one species,
+  with an English name that the quoted page of Wikispecies does not give,
+  with the page Wikispecies has for another species or a quote of any other page,
+  beside another note on how a name is tied,
+  beside `printedName` or `nameOfAnother`,
+  and with a sentence typed into it that says that the volume's name is the card's bird or an older name of it.
+  `check-fetched.py` reads the quoted text of the volume and refuses a note whose text holds the card's scientific name.
+  The page of Wikispecies that such a note quotes is a `species` row of the fetch table, which `test/plates.test.mjs` takes where a note of this kind quotes it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ENGLISH_NAME_TIES` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

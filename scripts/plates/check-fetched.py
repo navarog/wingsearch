@@ -956,6 +956,26 @@ def main():
                                 f'the entry is taken for this plate\'s by the lettered name, which ties it only where the text has '
                                 f'one entry with that name ({entry["in"]})')
 
+    # A note on a plate tied to its card by the card's English name, whose own volume gives the bird of that name
+    # another scientific name ("english-name-ties", answered on 17 December 2026), says that the card's scientific
+    # name stands nowhere in the volume. So the text of the scan that it quotes does not hold that name.
+    nowhere = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'english-name-ties':
+                continue
+            texts = sorted({quote.get('in') for quote in note.get('quotes') or [] if isinstance(quote, dict) and 'archive.org' in str(quote.get('in'))})
+            scientific = squash(str(record.get('scientific', ''))).lower()
+            for address in texts:
+                if by_address.get(address) is None or not scientific:
+                    continue    # the missing file is named above
+                times = squash(page_words(by_address[address].read_bytes())).lower().count(scientific)
+                nowhere += 1
+                if times:
+                    problems.append(f'{key} notes (english-name-ties): the text of the scan has {record.get("scientific")!r} {times} times: '
+                                    f'the note says that the card\'s scientific name stands nowhere in the volume, and a volume '
+                                    f'that has it ties the plate by its own words ({address})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -1201,7 +1221,8 @@ def main():
           + (f' {of_passages} passages that notes quote from the page of another file for a name\'s tie stand among that page\'s own words.' if of_passages else '')
           + (f' {in_the_author_field} passages that notes quote from the author field of a file\'s page stand in that field.' if in_the_author_field else '')
           + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else '')
-          + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else ''))
+          + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else '')
+          + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else ''))
 
 
 if __name__ == '__main__':
