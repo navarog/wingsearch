@@ -5255,7 +5255,11 @@ The year and the place are each a field of the record of the volume at the Inter
 quoted as the record's file writes the field, its name with its value, so that
 `check-fetched.py` finds the words in the fetched file as it finds every quote; the record of
 the volume is a row of the fetch table. Each is a quote that the record itself has for its
-ground, under `read.date` and under `read.publishedIn`. The year is one year, the year of the
+ground, under `read.date` and under `read.publishedIn`. **The year is quoted from the record's
+field `date`, `year` or `volume` and the place from its field `publisher`, by the field's
+name** (`YEAR_FIELDS_OF_A_VOLUME` and `PLACE_FIELDS_OF_A_VOLUME` in the import): a title that
+holds a year gives no year of publication, and the library that gave the scan, whose name can
+hold a city, gives no place of it. The year is one year, the year of the
 ground (`evidence.latest`), earlier than 1929, and the place is one of the import's places in
 the United States. Words of the file's own page name the volume, by the item of its record.
 
@@ -5267,6 +5271,8 @@ says what it holds of rights in its own fields; where `pageSays.licence` is more
 notice; where any of those words state a licence or hold a term that forbids the use; where the
 words on rights are of another page than the plate's own or do not hold the notice; without the
 year or without the place; with a year or a place that is no field of one record of a volume;
+with a year that is quoted from another field than the record's `date`, `year` or `volume`, or
+a place from another than its `publisher`;
 with a field that holds two years, a year of 1929 or later or another year than the ground's;
 with a place that is not in the United States; where the year or the place is not a quote of
 the record; where no words of the plate's own page name the volume; and with anything typed

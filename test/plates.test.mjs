@@ -12779,6 +12779,11 @@ test('a file whose page says of rights only that no copyright restrictions are k
     // More of the page's own words on rights may be quoted, and the page may be quoted for the year and the place too.
     assert.equal((await onAFile(given => { given.quotes.push({ field: 'Permission', words: 'At the time of upload, the image license was automatically confirmed using the Flickr API.' },
         { field: 'Date', words: String(year) }) })).code, 0)
+    // The year may be quoted from the record's "date" or "year" as well as from its "volume".
+    for (const field of ['date', 'year']) {
+        const fromIt = await onAFile((given, plate) => { given.quotes[2].words = `"${field}":"${year}"`; plate.read.date.at(-1).words = `"${field}":"${year}"` })
+        assert.equal(fromIt.code, 0, fromIt.stderr)
+    }
     // Without the note the import refuses the record in the words it always had: the note is the case.
     const unnoted = await onAFile(() => {}, false)
     assert.notEqual(unnoted.code, 0, 'the import took a record without the note')
@@ -12835,6 +12840,12 @@ test('a file whose page says of rights only that no copyright restrictions are k
             say('the year and the place are each a field of the record of the volume at the Internet Archive \\("in": https://archive\\.org/metadata/<item>\\), of one record, as the record\'s file writes the field')],
         ['a field with two years', (given, plate) => { given.quotes[2].words = `"date":"1899-${year}"`; plate.read.date.at(-1).words = `"date":"1899-${year}"` },
             say(`the field quoted for the year \\('"date":"1899-${year}"'\\) holds 2 years in figures: it gives one year, the year of publication`)],
+        // The year is the record's "date", "year" or "volume" and the place its "publisher", by the field's name: a
+        // title that holds a year and a library whose name holds a city give neither.
+        ['a year quoted from the title of the record', (given, plate) => { given.quotes[2].words = `"title":"A made-up journal of ${year}"`; plate.read.date.at(-1).words = `"title":"A made-up journal of ${year}"` },
+            say('the year is quoted from the record\'s field "date", "year" or "volume" and the place from its field "publisher", by the field\'s name: the year is quoted from \'title\' and the place from \'publisher\'')],
+        ['a place quoted from the library that gave the scan', (given, plate) => { given.quotes[3].words = '"contributor":"Boston Public Library"'; plate.read.publishedIn[0].words = '"contributor":"Boston Public Library"' },
+            say('the year is quoted from the record\'s field "date", "year" or "volume" and the place from its field "publisher", by the field\'s name: the year is quoted from \'volume\' and the place from \'contributor\'')],
         ['a year that is not before 1929', (given, plate) => { given.quotes[2].words = '"volume":"v. 31 (1929)"'; plate.read.date.at(-1).words = '"volume":"v. 31 (1929)"' },
             say('the field quoted for the year gives 1929, which is not before 1929')],
         ['a year that is not the year of the ground', (given, plate) => { given.quotes[2].words = `"volume":"v. 4 (${year - 1})"`; plate.read.date.at(-1).words = `"volume":"v. 4 (${year - 1})"` },

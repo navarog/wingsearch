@@ -9006,6 +9006,11 @@ NO_RESTRICTIONS_KNOWN = re.compile(r'no known copyright restrictions', re.I)
 FORBIDS_THE_USE = re.compile(r'all rights reserved|non-?commercial|no derivative|may not be|not be (?:used|reproduced|copied)'
                              r'|permission (?:is |was |must be )?(?:required|needed|obtained)|©', re.I)
 FIELD_AS_WRITTEN = re.compile(r'"([\w-]+)":"(.*)"')
+# The fields of the record of a volume that give its year and its place of publication, by the field's name. A year
+# that stands in a title ("Bird lore of 1916") is no year of publication, and the library that gave the scan, whose
+# name can hold a city ("Boston Public Library"), is no place of it.
+YEAR_FIELDS_OF_A_VOLUME = ('date', 'year', 'volume')
+PLACE_FIELDS_OF_A_VOLUME = ('publisher',)
 
 
 def no_known_restrictions_problems(record, note, kinds):
@@ -9018,8 +9023,10 @@ def no_known_restrictions_problems(record, note, kinds):
     notice; words of the plate's own page that name the volume, by the item of its record at the Internet Archive; the
     year of publication ("gives": "year") and the place of publication ("gives": "place"), each a field of that
     volume's record as the record's file writes it ("in": the record's address), and each a quote that the record
-    itself has under "read.date" and under "read.publishedIn". The year is one year, the year of the ground
-    ("evidence.latest"), earlier than 1929; the place is a place in the United States.
+    itself has under "read.date" and under "read.publishedIn". The year is quoted from the record's field "date",
+    "year" or "volume" (YEAR_FIELDS_OF_A_VOLUME) and the place from its field "publisher" (PLACE_FIELDS_OF_A_VOLUME),
+    by the field's name. The year is one year, the year of the ground ("evidence.latest"), earlier than 1929; the
+    place is a place in the United States.
 
     What each refusal reads. A licence: "licence", and the words of "pageSays.licence", of "read.licence", of
     "read.rights" and of the note's quotes. A term that forbids the use: the same words. The year: the note's quote
@@ -9080,6 +9087,12 @@ def no_known_restrictions_problems(record, note, kinds):
                 found.append(f'"notes" ({kind}): the year and the place are each a field of the record of the volume at the Internet Archive '
                              f'("in": {RECORD_OF_A_SCAN}<item>), of one record, as the record\'s file writes the field ("volume":"v. 18 '
                              f'(1916)"): a year or a place that no fetched page gives in words carries no plate')
+            elif written[0].group(1) not in YEAR_FIELDS_OF_A_VOLUME or written[1].group(1) not in PLACE_FIELDS_OF_A_VOLUME:
+                named = lambda fields: ' or '.join(filter(None, [', '.join(f'"{name}"' for name in fields[:-1]), f'"{fields[-1]}"']))
+                found.append(f'"notes" ({kind}): the year is quoted from the record\'s field {named(YEAR_FIELDS_OF_A_VOLUME)} and the place '
+                             f'from its field {named(PLACE_FIELDS_OF_A_VOLUME)}, by the field\'s name: the year is quoted from '
+                             f'{written[0].group(1)!r} and the place from {written[1].group(1)!r}; a title that holds a year gives no year '
+                             f'of publication, and a library whose name holds a city gives no place of it')
             elif len(in_figures) != 1:
                 found.append(f'"notes" ({kind}): the field quoted for the year ({year["words"]!r}) holds {len(in_figures)} years in figures: '
                              f'it gives one year, the year of publication')
