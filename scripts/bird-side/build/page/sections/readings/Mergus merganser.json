@@ -1,0 +1,936 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mergus merganser",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck eats mainly fish. The edges of its bill are toothed like a saw and help it grip its catch, so it is often called a “sawbill”.",
+   "key_sha256": "e59adefae3910c0262824b84d80ecef57d620e31657a958457981af7f345a8b4",
+   "note": "\"eats mainly fish\" keeps the hedge; \"serrated edges to […]'\" is matched, with \"often\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often a group fishes together: in a half circle the birds herd the fish into the shallows, where catching them is easier.",
+   "key_sha256": "f0dd83ae17c3b21315ed99d8977854a006461afd608ed151c2e514f2cd98268b",
+   "note": "\"They often fish […]\" is matched, with \"often\" kept.",
+   "rests_on": [
+    "wp:Habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of birds its writer kept: they ate more than two dozen fishes, each about four inches long, four times a day, and always seemed to want more.",
+   "key_sha256": "efb21ee3d4c827fe3007a070d5714f923ba14ae9df55e1cf71cbd634df0d2e6a",
+   "note": "Audubon's Birds of America, vol. 6, 1840–44: \"some which I have fed in captivity devoured more than two dozen of fishes about four inches in length, four times daily, and yet always seemed to be desirous of more.\" Kind of source, years, \"about\" and \"more than\" are all right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 58–72 cm",
+   "key_sha256": "9319e0bce9a155f05a89bfde040003b48a1e8d7b361ea9f7653160563fde8f8b",
+   "note": "\"It is 58 […] ... long\": the number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 78–97 cm",
+   "key_sha256": "4c768eb115c70438dc4c6be9b4b1e54df1ed8d87b3abba411efc91531156d516",
+   "note": "\"a 78–97 cm ... wingspan\": the figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.9–2.1 kg",
+   "key_sha256": "106bfe25662e8d7fae81ddd2b2395262fe359dd52c4a7e35b42e577743e3cec9",
+   "note": "\"a weight of […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in breeding plumage has a white body, more or less tinged with salmon-pink, a black head with a green shine, and a grey rump and tail.",
+   "key_sha256": "74be474ccaf2d409dfbc871678802448075c7a98d2db96452240cacbc30c69ae",
+   "note": "\"Adult males in […]\" is matched; the line only leaves out the wings.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is mostly grey; her head is reddish-brown, her chin white. From July to October, when not in breeding plumage, the male has these colours too.",
+   "key_sha256": "4990a58774039b292f4b3dfdefe9f6fa831d54bbacb825a38a51a61295bd35f5",
+   "note": "\"Females and males […]\" carries the line; \"largely\" is kept as \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on lakes and rivers where forests grow. It is as much at home on salt water as on fresh.",
+   "key_sha256": "17cecf283f6cfe61e98bccf8f839df1b86eb897508360dce0abc2039f55fb5de",
+   "note": "\"a large sea […]\" and \"equally at home […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44, of the Mississippi and the Ohio: when ice covers the larger streams, the birds move to smaller creeks with very rapid currents or cascades.",
+   "key_sha256": "664bb6497acc1e8d5b2ab512a6d141413b2eb803ad31890f325f11810ab74848",
+   "note": "Audubon 1840–44: \"On the Mississippi, the Ohio, and their tributaries ... when the larger streams are covered with ice, they betake themselves to such smaller creeks as have very rapid currents or cascades.\" The line leaves out only the tributaries and the feeding.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides fish it takes many other water animals, such as worms, molluscs, crustaceans, amphibians and the larvae of insects; more rarely it may take small mammals or birds.",
+   "key_sha256": "5351db8d970ea044af938761eab61669f0d6d2ad4d8ab8b87187ab6c36f6a4bd",
+   "note": "The ground has \"a wide range […]\". The line keeps both the list and the hedge.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males’ salmon-pink probably comes from their food: from pigments in some fish and crustaceans.",
+   "key_sha256": "360bcde3bcf0e2343eba9d88e95cb1f9f501d2f2191ec74944f6ac8ad92d3af2",
+   "note": "The ground has \"salmon-pink colouration […]\". The line keeps \"probably\" and \"some\"; dropping \"variably\" leaves a detail out but adds no claim.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 names its food: chiefly fish, but also bivalve shells, snails, leeches, water lizards, “crays” and frogs.",
+   "key_sha256": "17aba7616d0396af93149a2ce7ec0fce9aced073d13e5cc3d156b483a95b88a7",
+   "note": "The ground is Audubon's Birds of America, vol. 6, 1840–44: \"chiefly of fish, but also of bivalve shells, snails, leeches, aquatic lizards, crays, and frogs\". The line matches the book, the years and the list.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days old when the young fledge: 60–70 days",
+   "key_sha256": "d5560baf6741d637ac62e0bc741a6796f657d8d4e613be57bda05aebb3b0e1d7",
+   "note": "The ground has \"fledging at 60 […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in a hole in a tree, so it needs full-grown forest for breeding. It also readily uses large nest boxes where there are any.",
+   "key_sha256": "70fbb2cf015d03404b50660438b058114b34b69a697c2960c337b519ce9bb89f",
+   "note": "The ground has \"Nesting is usually […]\" and \"readily use large […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has it breeding on islands, mostly small ones, the nest very large and at times raised seven or eight inches on a bed of dead weeds.",
+   "key_sha256": "28a1f887b446ff3c6842ff0cff1c2079520a80c6454eee8b09836f8de3c6d2b3",
+   "note": "The ground has \"The islands on which the Goosander is wont to breed are mostly small\" and \"The nest is very large, at times raised seven or eight inches on the top of a bed of all the dead weeds\". The line carries both, hedges included.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many writers, the book says, have the bird breeding in hollow trees; of the nests its own writer found, not one was in such a place.",
+   "key_sha256": "4e048d4a90ed5e2dbc7463553c6dac861c93efb97e0bbd91a329a0ca6469c1c4",
+   "note": "The ground has \"Many writers have said that this bird breeds in the hollows of trees, or on their branches; but of the various nests which I have found, not one occurred in such situations\". Leaving out the branches is an omission, not a fault.",
+   "rests_on": [
+    "nest16"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white to yellowish; the book of 1840–44 calls them a dull cream colour all over.",
+   "key_sha256": "cbe67e7acc2c88ec35c746949a8d514ab8c367ddee79892d373facab0ffe238a",
+   "note": "The Wikipedia ground has \"white to yellowish […] the 1840–44 book has \"of a uniform dull cream-colour\". \"All over\" is a plain rendering of \"uniform\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it can sink backwards, as grebes do, and dives expertly, at times staying under for several minutes.",
+   "key_sha256": "e88c2cc7ae862550101a48a3624aae968dc2afbb29099cb349bbafbc64564f26",
+   "note": "The ground has \"Like the Grebes it has the power of sinking backwards, and it dives expertly, remaining occasionally several minutes beneath the surface\". \"At times\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get into the air it flaps along the top of the water. Once up, it flies strong and fast.",
+   "key_sha256": "111951781117d2613631af9dcfe2d87467630c35f2a2e882de8f208b9323f967",
+   "note": "The grounds have \"To rise from […]\" and \"Once they are […]\".",
+   "rests_on": [
+    "wp:Habits/p1/s5",
+    "wp:Habits/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44: a whole flock starts together and runs, as it were, on the water for twenty or thirty yards.",
+   "key_sha256": "af13fe18bc87d9f6ed5001ab04f10fa19814a1cc842fa5d3fa4c2330c273044b",
+   "note": "The 1840–44 Audubon passage says 'whatever number may be in the flock, they all start together … and thus run as it were on the water to the distance of twenty or thirty yards'.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its normal voice is a croak, harsh and low; in breeding time males and young birds also give a soft, plaintive whistle.",
+   "key_sha256": "e7f8edf19f2cb451d19f0b4195f2ec1b7cee31272704f27652a2c7cf1f2ec5f5",
+   "note": "The line matches 'normal vocalisation is […]'.",
+   "rests_on": [
+    "wp:Habits/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New York, Massachusetts and Maine are filled whole for their interior, Texas for birds met there in April 1837; the book’s “all parts of the Union” fills no further state. The book’s words fill nothing for Kentucky (it bred there once), Nova Scotia (“now and then”), South Carolina and the Floridas (exceedingly rare; none seen), or Labrador and Newfoundland (none found).",
+   "key_sha256": "7907df25f28e90e4950ab7b4f2b855843e638118134bcc1316b283b87d31abc1",
+   "note": "The legend fills New York, Massachusetts and Maine under Breeds for 'breed in the interior' (the book means only their interior, which the rule allows) and Texas under Lives for 'procured some in April, 1837'. Kentucky, Nova Scotia, South Carolina, the Floridas, Labrador and Newfoundland stand under 'not drawn', as the book's words ('some bred there also' formerly, 'now and then', 'exceedingly rare', 'none') say.",
+   "rests_on": [
+    "range1",
+    "food1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Europe, in Asia and in North America. Where rivers and big lakes freeze in winter the birds move away; where the water stays open they stay.",
+   "key_sha256": "628546aa30dc9fd98537d9f6cd0edb69c8511eed293b97cc3e572ecee321d171",
+   "note": "The grounds say 'rivers and lakes […]' and 'moving away from […]'. Leaving out the forested areas is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Movements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of eastern North America fly south in small groups, into the United States, to wherever lakes and rivers have no ice. On the Pacific coast, which is milder, they stay all year.",
+   "key_sha256": "ee573e5f7439130cb7a4e6a96a5d832fdc5a631a7c861178297b2383b120d7d6",
+   "note": "The line matches 'migrate south in […]'.",
+   "rests_on": [
+    "wp:Movements/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has many breeding in the interior of New York, Massachusetts and Maine, and has the bird in all parts of the Union from late autumn to early spring.",
+   "key_sha256": "2dce49fcb64068f2666a86bf56b0092790e56981f8e3beba1aec0880b68a6fd0",
+   "note": "The 1840–44 book says 'many individuals breed in the interior of the states of New York, Massachusetts, and Maine' and 'In the latter part of autumn, in winter, and in early spring, they are found in all parts of the Union'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In certain regions unlawful persecution by people with an interest in game fishing is a problem.",
+   "key_sha256": "dcffe85a4999cf65292aeebbc0551b9bdd7cb59e53e7298eee97760bceb0894a",
+   "note": "The line keeps the hedge of 'illegal persecution by […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since about 1850 its breeding range has pushed south from Scandinavia: it took in Scotland in 1871 and England in 1941.",
+   "key_sha256": "2bc7d4049fd449112f07e2ab4ced838747993f1155ff1ab8713c58ff19936b6c",
+   "note": "The line keeps 'about' from 'southward expansion of […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Ireland it is very rare: only a few pairs breed there regularly, in County Wicklow.",
+   "key_sha256": "b0e2db446e0cca1221f2ad7d0df22d13051417f66addb2c9512909882b32c86f",
+   "note": "The line matches 'very rare in […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Right after hatching, the ducklings ride on their mother’s back to a river or a lake.",
+   "key_sha256": "bd2350d0810603f84d07cad629dedd36cba054493bbb0734cd0fbed256b5e1b8",
+   "note": "The line matches 'carried by the […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has the young led to the water a few hours after hatching.",
+   "key_sha256": "636649acfaba9ca04d3fed312e6f664ca694bd7494307f7cef4eddb4c678d2fb",
+   "note": "The book says \"The young are led to the water in a few hours after they are hatched\", in Audubon's Birds of America, vol. 6, 1840–44.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck is known to form crèches: lone females have been seen with more than 70 ducklings at a time.",
+   "key_sha256": "165a35325c724f802485515bbc2225f20823b0eeb2969ac18a6bea190f96ad17",
+   "note": "This matches \"known to form […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On land it is clumsy: it runs only when it must, very upright like a penguin, often stumbling and falling.",
+   "key_sha256": "79496afbd64d2b7c16466cddc8933bc46e82f569c81ea26c1bdf41c106ed0307",
+   "note": "This matches \"move clumsily on […].\"",
+   "rests_on": [
+    "wp:Habits/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Common merganser” is the name used in North America; in Eurasia the bird is called the “goosander”.",
+   "key_sha256": "0d1dd53d6ba37d01a4af5f3cae697fe414eb079b382d99b4040ea1e477964aa9",
+   "note": "This matches \"'common merganser' is […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “Buff-breasted Merganser, or Goosander”.",
+   "key_sha256": "b8906573c8b5a8cbc5cd9079dc5b6224d6f4cc84889b2b95c9ab40e6079bb982",
+   "note": "The heading on p. 387 of the 1840–44 volume reads \"BUFF-BREASTED MERGANSER, OR GOOSANDER.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, first described it formally in 1758 and gave it the scientific name it still has, Mergus merganser.",
+   "key_sha256": "fbc0895a21fb3c6e59edce618559112a065d9688c3b6f2ffa09b5df8123f4d12",
+   "note": "The grounds say \"first formal description ... by Swedish naturalist […]\" and \"introduced the current […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “When I first resided in Kentucky, some bred there also, although at the present day none pass the summer in that country”, and the map does not draw it: the book tells of a time gone by: some bred there once, and it says that none stays the summer there now.",
+   "key_sha256": "f992c3edd62b70494d0bbe33881f352666a3ac37419591beca51f4dd40968e92",
+   "note": "The book says \"When I first resided in Kentucky, some bred there\" and \"at the present day none pass the summer in that country\". The note reads this rightly as past breeding and no summering now.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “they are found in all parts of the Union”, and the map does not draw it: the whole country, named as one; the book names single states of it as well (New York, Massachusetts, Maine), and by the page’s rule a land is then filled in the named parts only.",
+   "key_sha256": "871ce0bd1c39d2cbcfe9690ddcf0cd7038ef0a12c7f8cfcd3cc98a85cda1363e",
+   "note": "\"All parts of the Union\" names the whole country, and the book also names states (\"New York, Massachusetts, and Maine\"; Texas too). The page's fill rule is not in the grounds but is not against them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the Mississippi, the Ohio, and their tributaries”, and the map does not draw it: rivers: the book speaks of the waters, not of the states that bear those names.",
+   "key_sha256": "be0fad31005f7b84281094b24d7d04d26117dcaf2ffde6bfe191ca9331cd4d90",
+   "note": "\"On the Mississippi, the Ohio, and their tributaries\" names the rivers and their waters, not the states that bear those names.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “parts of our southern coast, where they are exceedingly rare, such as South Carolina, where my friend Dr. Bachman has never seen one, and the Floridas, in which none occurred to me during my rambles there”, and the map does not draw it: the book calls the bird exceedingly rare on these coasts and tells that its writer’s friend never saw one in South Carolina and that he himself met none in the Floridas: as good as missing there.",
+   "key_sha256": "d37dd887d81bd9e38a4fee133c72594d6c2486d5d2e109f3719ff5f8686065ef",
+   "note": "The book says \"exceedingly rare\", that Dr. Bachman \"has never seen one\" in South Carolina, and that \"none occurred to me\" in the Floridas. The note restates this faithfully.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it now and then breeds in Nova Scotia. Yet I found none in Labrador or Newfoundland, where the Red-breasted species was breeding in great numbers. Dr. Richardson found it in abundance in the Fur Countries”, and the map does not draw it: Nova Scotia comes with a hedge (“now and then”) and on another man’s word; in Labrador and Newfoundland the writer found none; and no area of the map’s set is called the Fur Countries.",
+   "key_sha256": "7a86c99cab3932ede115efb63d2cea97b5363ae4f669cda7d69abcdc5aaed65d",
+   "note": "The book says Professor MacCulloch assured the writer \"it now and then breeds in Nova Scotia\" and \"I found none in Labrador or Newfoundland\". The map lists these words as named but not drawn, and \"Fur Countries\" is no area of the set.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The four states are filled from a book of 1840–44, every other land for a sentence of Wikipedia’s. The three continents of the first line below, and the United States, are filled only in parts that a source names. For “Eastern North America” Canada is filled whole, though the book’s writer found no bird in Labrador or Newfoundland; for “western European”, the map’s Western Europe. The Pacific coast is no land of the map.",
+   "key_sha256": "a898f79368adf445d333a07ed2e16c62a4c7f3a3338dbdab0d2e5a7becb38b0d",
+   "note": "The map fills four states from the 1840–44 book (New York, Massachusetts, Maine, Texas) and the other lands from Wikipedia sentences. Canada stands under Lives for \"Eastern North America\" and Western Europe for \"western European\"; the note openly says the writer found none in Labrador or Newfoundland.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Movements/p1/s3",
+    "wp:Movements/p1/s2",
+    "wp:Movements/p1/s3",
+    "range4",
+    "wp:lead/p1/s1",
+    "wp:Movements/p1/s1",
+    "wp:Movements/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New York” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breed in the interior of the states of New York, Massachusetts, and Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7a808f0b932df1e33a7673431b1b4c50208740a28f058e867d2a62a7c8584814",
+   "note": "The book says \"many individuals breed in the interior of the states of New York, Massachusetts, and Maine\". It means only the interior, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Massachusetts” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breed in the interior of the states of New York, Massachusetts, and Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe038c729edf89bd61aade2da445df5c5d0c383aa61dc5a32bdda94197925573",
+   "note": "The book says \"many individuals breed in the interior of the states of ... Massachusetts\". It means only the interior, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maine” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breed in the interior of the states of New York, Massachusetts, and Maine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "306e473914be09c932b797a63ece93145e7e385e5ed45102cce232829a2ffa31",
+   "note": "The book says \"many individuals breed in the interior of the states of ... Maine\". It means only the interior, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Texas I procured some in April, 1837”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e2c464c0a41db598151b7896e6d03edf463021bdc18254582aaa0752db6ac0c2",
+   "note": "The book says \"in Texas I procured some in April, 1837, and in the beginning of May saw a considerable flock in Galveston Bay\". That says the bird is found there, which is what Lives means, and it is not called a straggler.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "649104970649e309d20f25213344f3d4fe2e94fa8c83a4aea06bfb15a2981679",
+   "note": "\"expansion of the […]\" places the breeding range in Scandinavia. That carries Breeds for Norway and Sweden, which Scandinavia covers.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Scotland” and “England” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Scotland in 1871, England”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6bddf3e0bd665a97747e4971eff65863fe0c1f7b60a77c1f0d275ca6d943970d",
+   "note": "The sentence says the breeding range expanded, \"colonising Scotland in […]\", which carries Breeds for both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "17062a6f031d92d7983a6859b9fef1b5e6521d17bc963dd29dae10f615140e3b",
+   "note": "\"They are very […]\" does place the bird there. But it is a strong hedge and a small, restricted population, against the rule's clause \"no hedge and no cut-off population\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russian”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aa4472f0adc267334dae683c4305ceba026451b1bc8339eec24f85a1c034007c",
+   "note": "\"Russian birds also […]\" speaks of the birds of Russia, which carries Lives for Russia.",
+   "rests_on": [
+    "wp:Movements/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Eastern North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a36d62dd317f37c9bfef37296024d134aacc153b8f4f23df33489ccaac4668e2",
+   "note": "\"Eastern North America\" does not name Canada. It is a region that also takes in the eastern United States, so it does not mark out the area \"Canada\". The sentence says birds from there migrate south, which speaks of leaving rather than of living there.",
+   "rests_on": [
+    "wp:Movements/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “western European”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "909073e93dad3987d156c7bf453e5a95d75007f1243ea4fd9b7bf3b0393240d3",
+   "note": "\"western European birds ... are largely resident\" names Western Europe as a place where the bird lives. The hedge \"largely\" bears on whether the birds migrate, not on whether they are there.",
+   "rests_on": [
+    "wp:Movements/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7b501a2992b70ab65135993904cbef8e09f87adc9417ab28bcd750d4b4ca1388",
+   "note": "\"Overall, the species […]\" states no other Red List category and gives no year. The persecution it mentions is not a status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sawbill",
+   "key_sha256": "9457763f24aed68a2b178b0c7e29b8a2023c9c7c4ed58349ccf3c0f5f861feb9",
+   "note": "\"they are often […]'\" carries the title of a part about what the bird is known for.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Feeding/p1/s1",
+    "wp:Habits/p2/s1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "533926b0e220c95ea1a753f9de48c3b988b20c3440d00d143240faad033985ae",
+   "note": "\"It is 58 […] ... long\" matches the figure 58–72 cm named as its length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ea6648e35e3ef96492cc71d331199010c52586cb105f265c5ae658201a442ead",
+   "note": "\"a 78–97 cm ... wingspan\" is the figure, and \"Its wings, spread\" is a plain word for wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "ce81b655b1ec0bc111d5738e006bc7d60c677bfddc2ce6249083ab1a2c70e045",
+   "note": "Wikidata gives \"mass: 1.709 kilogram; sex or gender: male organism; role: adult weight\", which matches \"A grown male's weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "2a9f2bf25fc14c06be868a06b3e7a220ec370e17f45f7e335dcbed864caa79ea",
+   "note": "The figure 1.709 kg comes from Wikidata's item Q180991, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "4a03dc0c796a2c140be81fa257fa9b874d426b91005b42f175ab712d82db6adf",
+   "note": "Wikidata gives \"mass: 1.232 kilogram; sex or gender: female organism; role: adult weight\", which matches \"A grown female's weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ad11658567c6cd5588b085ef57b3be381ab507b90d806ac432fabc6ed6111aed",
+   "note": "The figure 1.232 kg comes from Wikidata's item Q180991, so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "99d7048c153bd5c4832b5d77296735a612f0a592f24f740af9337332b980d4e1",
+   "note": "The title stands over the length (58–72 cm), wingspan (78–97 cm) and weight figures, Wikidata's male and female adult weights, and the plumage of males, females and eclipse males. These are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6fbbd38fd3b204c6903d7d40aad55cc9c1821ee1165a15c0e16299646a78355d",
+   "note": "The name stands over \"The female lays […]\", which is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "78f9fa2554cc837bcbc1e47ea5a65684f7c3ee8dcb0958acc8f5af6212e8c20d",
+   "note": "The ground is Audubon, The Birds of America, vol. 6, 1840–44, a book of those years. It says \"seldom more than seven or eight eggs\".",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "329a56adb72104b928fb3f266859df0608005dfc2dc13958531d79dccc773d76",
+   "note": "The title stands over sinking backwards and diving, taking off from the water and flying, and the croak and whistle. These are behaviour and voice, and each line keeps its source's hedges (\"occasionally\" as \"at times\", \"normal vocalisation\").",
+   "rests_on": [
+    "habitat2",
+    "wp:Habits/p1/s5",
+    "wp:Habits/p1/s6",
+    "size4",
+    "wp:Habits/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New York, Massachusetts and Maine are filled whole for their interior, Texas for birds got there in April 1837; “all parts of the Union” fills no further state. The book’s words for Kentucky, Nova Scotia, South Carolina, the Floridas, Labrador and Newfoundland fill nothing.",
+   "key_sha256": "683dd135f58c48f7a3ed9cd1617549ce6a4e3f71481872affd38b92003eaab50",
+   "note": "The map lists Breeds for New York, Massachusetts and Maine from \"breed in the interior of the states\" (only part of each state, which the rule allows) and Lives for Texas from \"in Texas I procured some in April, 1837\". The map shows no other state from \"all parts of the Union\", and Kentucky, Nova Scotia, South Carolina, the Floridas, Labrador and Newfoundland stand among \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "food1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Four states are filled from a book of 1840–44, the other lands for sentences of Wikipedia’s. The three continents of the first line below, and the United States, are not filled whole: only the legend’s lands and states are. “Scandinavia” is drawn as Norway’s main part and Sweden, “western European” as the map’s area Western Europe. Not drawn: “Eastern North America”, the Pacific coast, and Ireland, where the bird is very rare.",
+   "key_sha256": "4f47d443db396a8e79d4f43f61b8bc8c1db04aa6f0af23e89636ffb7cbf27ece",
+   "note": "The four book-filled states are New York, Massachusetts, Maine and Texas. \"Scandinavia\" maps to Norway (main part) and Sweden, and \"western European\" to Western Europe. The other fills (Russia, Scotland, England) rest on Wikipedia sentences, and Eastern North America, the Pacific coast and Ireland (\"very rare in Ireland\") do not appear on the map.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Movements/p1/s3",
+    "wp:Movements/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Movements/p1/s1",
+    "wp:Movements/p1/s2",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus merganser",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "99f68232422297cf45020bcebd8b61248f4407f043dd2e36b00d1a34b5af4e32",
+   "note": "The title stands over diving (\"sinking backwards... dives expertly\"), flight (\"flap along the surface\", \"strong and fast\") and voice (\"low, harsh croak\", \"plaintive, soft whistle\"). That is behaviour and voice, and it claims nothing more.",
+   "rests_on": [
+    "habitat2",
+    "wp:Habits/p1/s5",
+    "wp:Habits/p1/s6",
+    "wp:Habits/p2/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Mergus merganser",
+ "files": {
+  "sections/wikipedia/Common_merganser.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_merganser",
+   "fetched": "2026-12-07T20:02:21Z",
+   "bytes": 237922,
+   "sha256": "0168235e8bccfdc641fdfffe921f4c792fb1f12d5fe478143441e964f41386f6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q180991.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q180991.json",
+   "fetched": "2026-12-07T20:02:32Z",
+   "bytes": 197410,
+   "sha256": "345d33da863e8bc658fd86721f1f43c2468c3f272b4fa9e45f48a2eeb772ffc7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q180991.html": {
+   "url": "https://www.wikidata.org/wiki/Q180991",
+   "fetched": "2026-12-07T20:02:27Z",
+   "bytes": 715037,
+   "sha256": "969bbc07317219532c6f8b6377b7d0cb37a1d57c2353f648ae63e06c4303372d",
+   "licence": "CC0 1.0"
+  }
+ }
+}
