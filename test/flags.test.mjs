@@ -75,6 +75,7 @@ const CAME_IN = [
   ['zh-Hans', 'People\'s Republic of China', 'a76ae262eb791b6c'],
   ['zh-Hant', 'Republic of China', '28c2b1d05d54d5df'],
   ['th', 'Thailand', 'd6eae9338d6a35fe'],
+  ['hi', 'India', '2eca07e4a500a12e'],
 ]
 const CODES = CAME_IN.map(([code]) => code)
 // What an entry says of its page, as one mark: the first sixteen figures of the SHA-256 of the

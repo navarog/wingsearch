@@ -992,6 +992,53 @@
           "sha256": "f2b85153efc13ca4931c493971e72b28b9ec8d005f2bd976db2939677bfc018e"
         }
       }
+    },
+    {
+      "code": "hi",
+      "country": "India",
+      "page": {
+        "title": "File:Flag of India.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+        "fetched": "2026-12-18T07:30:37Z",
+        "bytes": 210186,
+        "sha256": "2766ead60a6e8e1ca43ccb3cd5b72fe5f4f5f9d11704c126f4b2f6dc204b077e"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This work is in the public domain in India because its term of copyright has expired or it is ineligible for copyright.",
+          "This image of a flag is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg",
+        "fetched": "2026-12-18T07:34:11Z",
+        "bytes": 848,
+        "sha256": "95d7239707482165fbc0f685d5f493633639f16771c1fef9701f7ee66dcdf343",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 572,
+          "sha256": "b86683df7aa7b99b76c28898b1bfb4eb06116c29460d9b57b3d50a48f819ddc2"
+        },
+        "jpg": {
+          "bytes": 2289,
+          "sha256": "a4866162e2478094d73cd8d5978c8fd395596832d9d7a90289eb45972e1e8f57"
+        }
+      }
     }
   ]
 }

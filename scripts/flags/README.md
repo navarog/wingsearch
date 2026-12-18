@@ -41,6 +41,7 @@ copies a `.jpg`.
 | `zh-Hans` | People's Republic of China | [File:Flag of the People's Republic of China.svg](https://commons.wikimedia.org/wiki/File:Flag_of_the_People's_Republic_of_China.svg) | Public domain, PD-PRC-exempt | 120 × 80 |
 | `zh-Hant` | Republic of China | [File:Flag of the Republic of China.svg](https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg) | Public domain, PD-ROC-exempt, PD-PRC-exempt | 120 × 80 |
 | `th` | Thailand | [File:Flag of Thailand.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg) | Public domain | 120 × 80 |
+| `hi` | India | [File:Flag of India.svg](https://commons.wikimedia.org/wiki/File:Flag_of_India.svg) | Public domain | 120 × 80 |
 
 `test/flags.test.mjs` holds this table to the record.
 
@@ -99,7 +100,7 @@ CC0.** That is held in two ways:
   "public domain" or "CC0".
 
 A page that states another licence, or nothing that can be read, gets no entry. No licence box
-of the nineteen pages names a licence, and each page states public domain in its own words.
+of the twenty pages names a licence, and each page states public domain in its own words.
 
 ### What a page's structured data says
 
@@ -111,7 +112,7 @@ page has no such line, and `--check <folder>` holds them to the page.
 
 - Twelve pages say "public domain" under "copyright status" and have no line "copyright license":
   `el fi hu id it nb pt-BR pt-PT ro sv zh-Hans th`.
-- Estonia's and South Korea's page and the page of the Republic of China's flag have neither line.
+- Estonia's, South Korea's and India's page and the page of the Republic of China's flag have neither line.
 - Bulgaria's, the Czech and Latvia's page say "copyrighted, dedicated to the public domain by
   copyright holder" and "released into the public domain by the copyright holder". That is
   another ground than their licence boxes give, which say that the flag cannot be copyrighted or
@@ -151,7 +152,7 @@ the file is a symbol of. The file is Latvia's flag.
   box's first words, the item of the law that names flags or state symbols, and the box's
   conclusion, each as a string of its own.
 - `rights.also` is what the page says beside that statement, word for word: notices about laws
-  other than copyright. Eighteen of the nineteen pages carry the box "This image shows a flag, a
+  other than copyright. Nineteen of the twenty pages carry the box "This image shows a flag, a
   coat of arms, a seal or some other official insignia. The use of such symbols is restricted in
   many countries. These restrictions are independent of the copyright status." The Czech and the
   Estonian page say that "in some instances the use" of the file "might be regulated by other
