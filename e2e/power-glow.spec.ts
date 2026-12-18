@@ -296,7 +296,7 @@ function compare(asIs: PNG, hidden: PNG, clip: Clip, row: Row, scale: number): C
 }
 
 /** A picture of one clear pixel. */
-const CLEAR = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='
+const CLEAR = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR42mNgAAIAAAUAAen63NgAAAAASUVORK5CYII='
 
 /**
  * The row of a card as it is and with its glows gone, compared pixel by pixel. `gone` says which
