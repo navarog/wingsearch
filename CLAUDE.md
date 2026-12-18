@@ -15592,7 +15592,7 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   The card's sign is narrower than it is high,
   so its right margin and its way onto the sign are reckoned from the plain picture's 45 by 63 pixels (`.icon-on-glow-card`),
   and `test/glow-pictures.test.mjs` holds the rule to that file.
-  The two pictures have twice the pixels of the plain ones across (the `@2x` of their names): their frame is two and a half times the sign, and a card's page draws the sign up to 24px high.
+  The two pictures have twice the pixels of the plain ones across (the `@2x` of their names): their frame is two and a half times the sign, and a card's page draws the sign up to 24.3px high.
 - **The invertebrate and the fruit stand on their glow in a square box of one em**, the picture in its middle (`GLOW_IN_A_SQUARE`, `.icon-slot-square`).
   Their plain pictures are not square (63 by 55 and 61 by 63 pixels), and the pictures that held each with its glow until December 2026 were.
   In the plain picture's own box the words beside them stood up to 1.7px elsewhere, on 83 cards of the list.
@@ -15632,7 +15632,7 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   no power's text of any language of the site reaches out of its row there,
   at 1280x800 or at 390x844 (read on the build on 18 Dec 2026; the cards' pages were read in English alone).
 - **How far a glow shows.**
-  A layer's glow shows about half of the symbol's size past the symbol (0.44 to 0.48 in the mean of a side, 0.12 to 0.65 from one symbol and band to another),
+  A layer's glow shows about half of the symbol's size past the symbol (0.43 to 0.48 in the mean of a side, 0.12 to 0.65 from one symbol and band to another),
   and the glow of the card's and of the predator's picture about two thirds (0.64 to 0.66 in the mean, 0.54 to 0.73),
   where the frame ends at three quarters.
   The pictures of two rows differ there by 2 of 255 or more,
