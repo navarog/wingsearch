@@ -16333,6 +16333,7 @@ Text in any other script was left to whatever font the visitor's device has: ano
 A language in such a script has a family of its own, taken from an npm package like the other fonts, **and a page asks for the family's file only when the page is in that language**.
 Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.3.2, under the Open Font License.
 Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under the same licence.
+Chinese in simplified characters has Noto Sans SC, from `@fontsource-variable/noto-sans-sc` 5.3.1, under the same licence.
 [src/assets/fonts/README.md](src/assets/fonts/README.md), "The fonts of other scripts", has the package, the commands and the fields of the record.
 
 - **The record is `scripts/fonts/script-faces.json`**,
@@ -16374,6 +16375,12 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
   The 11,172 syllables those letters make are not in the file, which with all of them would be about a megabyte: **a typed syllable that no text of the site has is the device's**, as a typed kanji is.
   Noto Sans KR comes in 124 files as well, of which the characters of the site's file touch 43, 1,019,924 bytes.
   On 18 December 2026 the Korean file was 968 characters, 917 of the texts and the 51 that are typed, in 109,208 bytes.
+  **Chinese in simplified characters has no typed letters**: it is typed in Latin letters, which the site's Latin faces draw, and a keyboard turns them into characters.
+  A typed character that no text of the site has is the device's, as a typed kanji is.
+  Noto Sans SC comes in 101 files, of which the characters of the site's file touch 67, 3,484,928 bytes.
+  On 18 December 2026 that file was 1,828 characters in 469,984 bytes.
+  **Seven letters of the Chinese texts are in no file of that package**, and the language's line names them (`noGlyph`): 䳍, 䳭, 䴓, 䴕, 䴘 and 䴙, and 鴗.
+  They stand in the names of six birds, which people wrote, and in nine flavour texts, and a browser takes them from a font of the device (the gate, below).
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -16467,8 +16474,12 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
   The picker lists every language by its own name, and a first visit can be offered a language in a sentence of that language, both on a page in another language.
   The font holds the characters of every `name` and every `offer` of `i18n/languages.json` that lie in the range of the language's family,
   each glyph that family's at weight 400:
-  today the three characters of 日本語 and the 19 of Korean's name and of the sentence that offers Korean,
-  in 2,576 bytes.
+  today the three characters of 日本語,
+  the 19 of Korean's name and of the sentence that offers Korean,
+  and 16 of the name of Chinese in simplified characters and of the sentence that offers it,
+  in 5,128 bytes.
+  **A character that two languages share has one glyph there, that of the family the first of them in the list's order took it from.**
+  本 stands in 日本語 and in the sentence that offers Chinese in simplified characters, so that sentence has it in Noto Sans JP's shape; the script says so for each such character.
   Its rule has a `unicode-range` of exactly those characters,
   so no page asks for it but one that shows such a name:
   the open picker,
@@ -16482,6 +16493,7 @@ Korean has Noto Sans KR, from `@fontsource-variable/noto-sans-kr` 5.3.1, under t
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
   A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
   A page in Korean asks for its own two in the same way: the script's, 109,208 bytes, and the font of the names.
+  So does a page in Chinese in simplified characters: the script's, 469,984 bytes, and the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,

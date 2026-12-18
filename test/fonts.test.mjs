@@ -1027,6 +1027,10 @@ const TYPED = {
   // together from two or three of them. A syllable is one character once it is whole, and there
   // are 11,172 of them: one that no text of the site has is the device's, as a typed kanji is.
   'Noto Sans KR': range(0x3131, 0x3163),
+  // Chinese in simplified characters: none. It is typed in Latin letters (pinyin), which the
+  // site's Latin faces draw, and a keyboard turns them into characters: one that no text of the
+  // site has is the device's, as a typed kanji is.
+  'Noto Sans SC': [],
 };
 test('a family that is cut holds every letter that a visitor types in it, whether a text has it or not', () => {
   const record = scriptRecord();

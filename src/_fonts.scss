@@ -552,7 +552,7 @@
     font-weight: 400;
     font-display: swap;
     src: url('assets/fonts/site-language-names.woff2') format('woff2');
-    unicode-range: U+65E5, U+672C, U+8A9E, U+ACC4, U+ACF5, U+AD6D, U+AE30, U+B294, U+B2C8, U+B2E4, U+B3C4, U+B429, U+B85C, U+BC88, U+C0AC, U+C5B4, U+C5ED, U+C73C, U+C774, U+C81C, U+D2B8, U+D55C;
+    unicode-range: U+3002, U+4E2D, U+4E3A, U+4E5F, U+4F53, U+4F9B, U+5668, U+63D0, U+6587, U+65E5, U+672C, U+673A, U+7248, U+7AD9, U+7B80, U+7FFB, U+8A9E, U+8BD1, U+ACC4, U+ACF5, U+AD6D, U+AE30, U+B294, U+B2C8, U+B2E4, U+B3C4, U+B429, U+B85C, U+BC88, U+C0AC, U+C5B4, U+C5ED, U+C73C, U+C774, U+C81C, U+D2B8, U+D55C, U+FF0C;
 }
 
 // Korean: Noto Sans KR, cut to the characters of the site's Korean texts and the letters a syllable is typed from.
@@ -595,4 +595,47 @@
 :lang(ko) {
     --script-face: 'Noto Sans KR';
     --script-name-face: 'Noto Sans KR Bold';
+}
+
+// Chinese in simplified characters: Noto Sans SC, cut to the characters of the site's texts in it. It is typed in Latin
+// letters, which the site's Latin faces draw, so the family holds no letter beyond its texts'.
+@font-face {
+    font-family: 'Noto Sans SC';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans SC'), url('assets/fonts/noto-sans-sc-zh-hans-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans SC';
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: local('Noto Sans SC'), url('assets/fonts/noto-sans-sc-zh-hans-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans SC Bold';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans SC Bold'), url('assets/fonts/noto-sans-sc-zh-hans-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+@font-face {
+    font-family: 'Noto Sans SC Bold';
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: local('Noto Sans SC Bold'), url('assets/fonts/noto-sans-sc-zh-hans-wght.woff2') format('woff2');
+    unicode-range: U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+:lang(zh-Hans) {
+    --script-face: 'Noto Sans SC';
+    --script-name-face: 'Noto Sans SC Bold';
 }

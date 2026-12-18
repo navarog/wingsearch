@@ -22,6 +22,16 @@
       "cut": true,
       "range": "U+3000-303F, U+3130-318F, U+3400-4DBF, U+4E00-9FFF, U+AC00-D7AF, U+FF00-FFEF",
       "typed": "U+3131-3163"
+    },
+    {
+      "family": "Noto Sans SC",
+      "languages": ["zh-Hans"],
+      "file": "noto-sans-sc-zh-hans-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-sc",
+      "version": "5.3.1",
+      "from": "noto-sans-sc-*-wght-normal.woff2",
+      "cut": true,
+      "range": "U+3000-303F, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF"
     }
   ],
   "names": {
