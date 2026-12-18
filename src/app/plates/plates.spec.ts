@@ -65,6 +65,26 @@ import {
   NOTE_YEAR_BY_THE_WORKS_CATEGORY,
   NOTE_FILE_DATA_TERMS_OF_USE,
   NOTE_MAKER_INITIAL_UNSURE,
+  NOTE_NO_KNOWN_RESTRICTIONS,
+  NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND,
+  NOTE_SIGNATURE_IN_DOUBT,
+  NOTE_NAME_TIE_BOOK_ENGLISH,
+  NOTE_COPYRIGHT_LINE_IN_PRINT,
+  NOTE_FIRM_LETTERED_ALONE,
+  NOTE_SEX_BY_BOOK_ENTRY,
+  NOTE_NAME_TIE_BOOK_INDEX,
+  NOTE_SIGNATURE_IN_DOUBT_PIECES,
+  NOTE_RECORD_RIGHTS_FIELDS,
+  NOTE_AUTHOR_NO_MAKER,
+  NOTE_ENGLISH_NAME_TIES,
+  NOTE_SIGNATURE_IN_DOUBT_DIFFER,
+  NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS,
+  NOTE_SIGNATURE_IN_DOUBT_WORD,
+  NOTE_YEAR_OF_THE_WORK_NOT_SAID,
+  NOTE_NAME_WORD_UNSURE_SECOND,
+  NOTE_MAKER_YEARS_BY_SIGNATURE,
+  NOTE_RACE_NOT_TOLD_LETTERED,
+  NOTE_COLOURIST_NOT_TOLD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -962,6 +982,32 @@ describe('historical plates', () => {
         })
       })
 
+      // One more wording of that kind (answered on 17 December 2026): a year of which the record of the scanned volume
+      // does not say whether it is the volume's or that of the beginning of the work.
+      describe('a year of which the record does not say what it is the year of', () => {
+        const notSaid: PlateNote = { kind: 'year-of-the-work', of: 'volume or work', rests: true }
+        const told = 'The year in the credit is the one the record of the scanned volume gives. The record does not say whether '
+          + 'it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the '
+          + 'plate itself was printed was read nowhere. The plate\'s ground holds under every year that was read.'
+
+        it('says whose year the credit shows, what the record does not say of it, and that the ground holds under every year', () => {
+          expect(groundFacts(noted(notSaid), english)).toEqual([told])
+          expect(NOTE_YEAR_OF_THE_WORK_NOT_SAID.match(/\{\w+\}/g)).toBeNull()
+          // It gives no year, and does not say when the plate itself was printed.
+          expect(NOTE_YEAR_OF_THE_WORK_NOT_SAID).not.toMatch(/\d|was printed in/)
+        })
+
+        it('keeps the kind\'s other wordings for a date of which the page says what it is the date of', () => {
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'volume', rests: true }), english)[0])
+            .toContain('the plate\'s public-domain ground rests on it')
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'whole work' }), english)[0]).toContain('whole work')
+        })
+
+        it('is said in a language\'s own words for a year of which the record does not say what it is the year of', () => {
+          const german = 'Das Jahr ist das des Bandes oder das des Beginns des Werks; der Katalogeintrag sagt es nicht.'
+          expect(groundFacts(noted(notSaid), words => words === NOTE_YEAR_OF_THE_WORK_NOT_SAID ? german : words)).toEqual([german])
+        })
+      })
       // Two more kinds of 14 December 2026: a name that one other page ties.
       describe('a name that the plate\'s page gives and one other page ties, and a name by hand that another file\'s page ties', () => {
         const listed: PlateNote = { kind: 'name-tie-page-name', name: 'Spilopelia chinensis', by: 'wikispecies' }
@@ -2004,6 +2050,65 @@ describe('historical plates', () => {
         })
       })
 
+      // The third form of a name that the plate's own book ties (answered on 17 December 2026): the plate letters an
+      // English name of its time, and its own book gives the plate's figures under the card's English name.
+      describe('a name that the plate\'s own book ties by the card\'s English name', () => {
+        const byEnglish: PlateNote = { kind: 'name-tie-book', name: 'Stake-driver', english: 'American Bittern' }
+        const told = 'The plate letters this bird Stake-driver. Its own book gives the plate\'s figures under this card\'s English '
+          + 'name, American Bittern, and calls the bird by either name. The book\'s scientific name for the bird is under another '
+          + 'genus, and neither the plate nor its book has this card\'s scientific name. The book is quoted as a machine read its scan.'
+
+        it('gives both English names and no scientific name, and does not say that the book\'s name is the card\'s bird', () => {
+          expect(groundFacts(noted(byEnglish), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_BOOK_ENGLISH.match(/\{\w+\}/g)).toEqual(['{name}', '{english}'])
+          expect(NOTE_NAME_TIE_BOOK_ENGLISH).not.toMatch(/also gives it this card's scientific name|is th(?:is|e) card's bird/)
+        })
+
+        it('is the first wording for a note without the card\'s English name, and the second for a name of the book\'s list', () => {
+          expect(groundFacts(noted({ kind: 'name-tie-book', name: 'Stake-driver' }), english))
+            .toEqual(['The plate letters this bird Stake-driver, and its own book also gives it this card\'s scientific name.'])
+          expect(groundFacts(noted({ kind: 'name-tie-book', name: 'Ardea minor', under: 'Ardea lentiginosns' }), english)[0])
+            .toMatch(/^The plate letters this bird Ardea minor\. The list of names in its own book's account of the bird has Ardea lentiginosns/)
+        })
+
+        it('puts both English names where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Die Tafel nennt {name}; ihr Buch führt die Figuren unter {english}.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_NAME_TIE_BOOK_ENGLISH ? german : words))
+            .toEqual(['Die Tafel nennt Stake-driver; ihr Buch führt die Figuren unter American Bittern.'])
+          const lost = 'Die Tafel nennt {name} allein.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_NAME_TIE_BOOK_ENGLISH ? lost : words)).toEqual([told])
+        })
+      })
+
+      // The fourth form of a name that the plate's own book ties (answered on 17 December 2026): the index of the book
+      // sets the lettered name beside one scientific name, and its printed line was read once.
+      describe('a name that the index of the plate\'s own book ties, whose printed line was read once', () => {
+        const byIndex: PlateNote = { kind: 'name-tie-book', name: 'Carol the Meadow Lark', index: true }
+        const told = 'The plate letters this bird Carol the Meadow Lark and no scientific name. The index of its own book sets that '
+          + 'name beside one scientific name, which the text of the scan, as a machine read it, has with a slip in the genus. The '
+          + 'picture of the index\'s leaf prints it as this card\'s scientific name; that printed line was read once.'
+
+        it('says which name the plate letters, where the slip is, and that the printed line was read once', () => {
+          expect(groundFacts(noted(byIndex), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_BOOK_INDEX.match(/\{\w+\}/g)).toEqual(['{name}'])
+          // It gives neither the machine's word nor a scientific name, and does not say that a reading was made twice.
+          expect(NOTE_NAME_TIE_BOOK_INDEX).not.toMatch(/Stumella|Sturnella|read twice|two readings/)
+        })
+
+        it('is the first wording for a note without the index', () => {
+          expect(groundFacts(noted({ kind: 'name-tie-book', name: 'Carol the Meadow Lark' }), english))
+            .toEqual(['The plate letters this bird Carol the Meadow Lark, and its own book also gives it this card\'s scientific name.'])
+        })
+
+        it('puts the lettered name where a language\'s own sentence of the index has its place, and is English where it is lost', () => {
+          const german = 'Die Tafel nennt {name}; das Register des Buches wurde einmal gelesen.'
+          expect(groundFacts(noted(byIndex), words => words === NOTE_NAME_TIE_BOOK_INDEX ? german : words))
+            .toEqual(['Die Tafel nennt Carol the Meadow Lark; das Register des Buches wurde einmal gelesen.'])
+          const lost = 'Das Register des Buches wurde einmal gelesen.'
+          expect(groundFacts(noted(byIndex), words => words === NOTE_NAME_TIE_BOOK_INDEX ? lost : words)).toEqual([told])
+        })
+      })
+
       // The second form of a sheet of a male and a female (answered on 15 December 2026): the sheet letters neither
       // word, and the plate's own book says that the plate figures a male and a female.
       describe('a male and a female that the plate\'s own book alone tells of', () => {
@@ -2324,6 +2429,133 @@ describe('historical plates', () => {
           expect(groundFacts(noted(byVolume), lost)).toEqual([told])
         })
       })
+      // Its fourth wording (answered on 17 December 2026): the plate letters a name in another language and a number, and no
+      // Latin name, and a second book and a printed catalogue each enter it under the card's scientific name.
+      describe('a plate without a Latin name that a second book and a printed catalogue enter under the card\'s scientific name', () => {
+        const byBooks: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'l\'Onoré rayé, de Cayenne', under: 'Tigrisoma lineatum' }
+        const told = 'The plate letters this bird l\'Onoré rayé, de Cayenne, and no Latin name. A second book and a printed '
+          + 'catalogue each enter this plate, by its work, its number and its caption, under this card\'s scientific name, '
+          + 'Tigrisoma lineatum; both give another volume\'s number than the record of the scan. They are quoted as a machine '
+          + 'read their scans, and no present-day authority was asked.'
+
+        it('says which name the plate letters, how the two books enter it and that the volumes\' numbers differ', () => {
+          expect(groundFacts(noted(byBooks), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS.match(/\{\w+\}/g)).toEqual(['{name}', '{under}'])
+          // It does not say that the books' plate is this plate for certain, and it gives no number.
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS).not.toMatch(/for certain|is this plate|the same plate|Wikispecies|\d/)
+          expect(NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS).toMatch(/both give another volume's number than the record of the scan/)
+        })
+
+        it('keeps the kind\'s three other wordings for a note without the heading the books enter the plate under', () => {
+          const lettered: PlateNote = { kind: 'name-tie-catalogue-plate', name: 'Falco aurantius', card: 'Falco rufigularis' }
+          expect(groundFacts(noted(lettered), english)[0]).toContain('its number is from its volume\'s list of plates')
+          expect(groundFacts(noted(byBooks), english)[0]).not.toContain('its number is from its volume\'s list of plates')
+        })
+
+        it('puts the lettered name and the card\'s name where a language has them, and is English where one is lost', () => {
+          const german = 'Unter {under} führen zwei Bücher die Tafel, die den Vogel {name} nennt.'
+          const said = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS ? german : words
+          expect(groundFacts(noted(byBooks), said))
+            .toEqual(['Unter Tigrisoma lineatum führen zwei Bücher die Tafel, die den Vogel l\'Onoré rayé, de Cayenne nennt.'])
+          const short = 'Zwei Bücher führen die Tafel unter {under}.'
+          const lost = (words: string) => words === NOTE_NAME_TIE_CATALOGUE_PLATE_BOOKS ? short : words
+          expect(groundFacts(noted(byBooks), lost)).toEqual([told])
+        })
+      })
+      // The second wording of a lettered name of which one word was not read for certain (answered on 17 December 2026):
+      // a second name under the title, whose second word was read and whose first word is given nowhere.
+      describe('a second name under the title whose second word was read', () => {
+        const second: PlateNote = { kind: 'name-word-unsure', word: 'phasianellus', which: 'second' }
+        const told = 'Under its title the plate letters a second name of two words. Its second word is phasianellus, the second '
+          + 'word of this card\'s scientific name; its first word could not be read for certain, is not the first word of this '
+          + 'card\'s scientific name, and is not given.'
+
+        it('gives the second word that was read and says that the first is not given', () => {
+          expect(groundFacts(noted(second), english)).toEqual([told])
+          expect(NOTE_NAME_WORD_UNSURE_SECOND.match(/\{\w+\}/g)).toEqual(['{word}'])
+        })
+
+        it('keeps the kind\'s first wording for a first word that was read', () => {
+          expect(groundFacts(noted({ kind: 'name-word-unsure', word: 'Charadrius' }), english)[0])
+            .toContain('The plate letters this bird Charadrius and a second word')
+        })
+
+        it('puts the second word where a language has its place, and is English where the place is lost', () => {
+          const german = 'Das zweite Wort des zweiten Namens ist {word}; das erste ist nicht angegeben.'
+          expect(groundFacts(noted(second), words => words === NOTE_NAME_WORD_UNSURE_SECOND ? german : words))
+            .toEqual(['Das zweite Wort des zweiten Namens ist phasianellus; das erste ist nicht angegeben.'])
+          const lost = 'Das erste Wort des zweiten Namens ist nicht angegeben.'
+          expect(groundFacts(noted(second), words => words === NOTE_NAME_WORD_UNSURE_SECOND ? lost : words)).toEqual([told])
+        })
+      })
+      // The second wording of a maker's years that rest on a name (answered on 17 December 2026): a picture that is
+      // signed with a name alone, and the book's name for the author of its plates.
+      describe('a picture that is signed, whose name and years in the credit are those of a person\'s page', () => {
+        const signed: PlateNote = { kind: 'maker-years-by-name', name: 'A.Example', by: 'signature', called: 'Miss A. Exemple' }
+        const told = 'The picture is signed A.Example, and the Introduction of its book, as a machine read its scan, names '
+          + 'Miss A. Exemple as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, '
+          + 'which volunteers write, gives for the painter; no page of the plate\'s book says that the two are one person.'
+
+        it('gives the signature and the book\'s name for the author of its plates, and says on what the tie rests', () => {
+          expect(groundFacts(noted(signed), english)).toEqual([told])
+          expect(NOTE_MAKER_YEARS_BY_SIGNATURE.match(/\{\w+\}/g)).toEqual(['{name}', '{called}'])
+          expect(NOTE_MAKER_YEARS_BY_SIGNATURE).toContain('no page of the plate\'s book says that the two are one person')
+        })
+
+        it('keeps the kind\'s first wording for a line of the print that says who made the plate', () => {
+          expect(groundFacts(noted({ kind: 'maker-years-by-name', name: 'J. Smit', did: 'lithographer' }), english)[0])
+            .toContain('The plate letters J. Smit as its lithographer.')
+        })
+
+        it('puts both names where a language has their places, and is English where a place is lost', () => {
+          const german = 'Signiert {name}; das Buch nennt {called}.'
+          expect(groundFacts(noted(signed), words => words === NOTE_MAKER_YEARS_BY_SIGNATURE ? german : words))
+            .toEqual(['Signiert A.Example; das Buch nennt Miss A. Exemple.'])
+          const lost = 'Signiert {name}.'
+          expect(groundFacts(noted(signed), words => words === NOTE_MAKER_YEARS_BY_SIGNATURE ? lost : words)).toEqual([told])
+        })
+      })
+      // The third wording of a race that was not told (answered on 17 December 2026): the card is a species, and the
+      // plate letters its scientific name and, after it, the name of a race.
+      describe('a plate that letters the card\'s scientific name and the name of a race after it', () => {
+        const lettered: PlateNote = { kind: 'race-not-told', name: 'Botaurus lentiginosus exemplaris', lettered: 'race' }
+        const told = 'The plate letters this bird Botaurus lentiginosus exemplaris: this card\'s scientific name and, after it, the '
+          + 'name of a race. Which race of today the plate\'s bird is was read nowhere.'
+
+        it('gives the name as the plate letters it and says that the race of today was read nowhere', () => {
+          expect(groundFacts(noted(lettered), english)).toEqual([told])
+          expect(NOTE_RACE_NOT_TOLD_LETTERED.match(/\{\w+\}/g)).toEqual(['{name}'])
+        })
+
+        it('keeps the kind\'s first wording for the card of a race whose print letters the species alone', () => {
+          expect(groundFacts(noted({ kind: 'race-not-told', name: 'Anser caerulescens' }), english)[0])
+            .toContain('The print letters the species alone, Anser caerulescens, and shows that species.')
+        })
+
+        it('puts the name where a language has its place, and is English where the place is lost', () => {
+          const german = 'Die Tafel nennt den Vogel {name}; welche Rasse von heute es ist, wurde nirgends gelesen.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_RACE_NOT_TOLD_LETTERED ? german : words))
+            .toEqual(['Die Tafel nennt den Vogel Botaurus lentiginosus exemplaris; welche Rasse von heute es ist, wurde nirgends gelesen.'])
+          const lost = 'Welche Rasse von heute es ist, wurde nirgends gelesen.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_RACE_NOT_TOLD_LETTERED ? lost : words)).toEqual([told])
+        })
+      })
+      // The kind for a colourist who is not told (answered on 17 December 2026).
+      describe('a colourist who is not told', () => {
+        const notTold: PlateNote = { kind: 'colourist-not-told' }
+        const told = 'The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not '
+          + 'say which of the two coloured this plate. Neither is lettered on it.'
+
+        it('says what the book says of its plates, and names nobody', () => {
+          expect(groundFacts(noted(notTold), english)).toEqual([told])
+          expect(NOTE_COLOURIST_NOT_TOLD.match(/\{\w+\}/g)).toBeNull()
+        })
+
+        it('is said in a language that has it', () => {
+          const german = 'Das Buch sagt nicht, wer von beiden diese Tafel koloriert hat.'
+          expect(groundFacts(noted(notTold), words => words === NOTE_COLOURIST_NOT_TOLD ? german : words)).toEqual([german])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -2492,6 +2724,316 @@ describe('historical plates', () => {
           ])
           const lost = (words: string) => words === NOTE_FILE_DATA_TERMS_OF_USE ? 'Die Daten der Datei nennen {library}.' : words
           expect(groundFacts(noted(terms), lost)).toEqual([told])
+        })
+      })
+      // The second wording of the kind for one numbered figure of a sheet of several (answered on 17 December 2026):
+      // for a note that has what the plate's legend calls the picture's figure.
+      describe('one numbered figure of a plate of several, with what the legend calls it', () => {
+        const sixth: PlateNote = { kind: 'one-figure-of-several', figure: '6', figures: '7', legend: 'MOUNTAIN CHICKADEE' }
+        const told = 'The plate shows 7 numbered figures of birds. This card\'s bird is the one the print numbers 6, '
+          + 'the figure that was cut out for this picture; the plate\'s legend calls it “MOUNTAIN CHICKADEE”.'
+
+        it('says how many figures the plate shows, which number was cut, and what the legend calls it', () => {
+          expect(groundFacts(noted(sixth), english)).toEqual([told])
+          expect(NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND.match(/\{\w+\}/g)).toEqual(['{figures}', '{figure}', '{legend}'])
+          // It says nothing of the other figures.
+          expect(told).not.toMatch(/other|races|another kind|was not read/)
+        })
+
+        it('is the first wording for a note without what the legend calls the figure', () => {
+          const plain: PlateNote = { kind: 'one-figure-of-several', figure: '6', figures: '7' }
+          expect(groundFacts(noted(plain), english)[0]).toContain('This picture is figure 6 of the 7 on its sheet')
+        })
+
+        it('puts the three things where a language\'s own sentence has their places', () => {
+          const german = 'Figur {figure} von {figures}; die Legende nennt sie „{legend}“.'
+          expect(groundFacts(noted(sixth), words => words === NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND ? german : words))
+            .toEqual(['Figur 6 von 7; die Legende nennt sie „MOUNTAIN CHICKADEE“.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the three places', () => {
+          const lost = 'Figur {figure} von {figures}.'
+          expect(groundFacts(noted(sixth), words => words === NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND ? lost : words)).toEqual([told])
+        })
+      })
+
+      // A file whose page says of rights only that no copyright restrictions are known (answered on 15 December 2026).
+      describe('a file whose page says of rights only that no copyright restrictions are known', () => {
+        const notice: PlateNote = { kind: 'no-known-restrictions' }
+        const told = 'The page of this scan says of rights only that no copyright restrictions are known: '
+          + 'it does not say that the plate is in the public domain, and it names no licence. '
+          + 'The plate is shown because the record of the volume it is from gives its year and its place of publication, '
+          + 'in the United States before 1929.'
+
+        it('says what the page says of rights and what it does not, and why the plate is shown', () => {
+          expect(groundFacts(noted(notice), english)).toEqual([told])
+          // It has no place, names nobody, and does not say that the plate is free of rights.
+          expect(NOTE_NO_KNOWN_RESTRICTIONS).not.toMatch(/\{\w+\}|free of|holder|holds/)
+        })
+
+        it('is said in a language\'s own sentence of the notice, which has no place to lose', () => {
+          const german = 'Die Seite des Scans sagt zu den Rechten nur, dass keine Einschränkungen bekannt sind.'
+          const said = (words: string) => words === NOTE_NO_KNOWN_RESTRICTIONS ? german : words
+          expect(groundFacts(noted(notice), said)).toEqual([german])
+        })
+      })
+      // A signature on the picture that two readings did not read for certain (answered on 17 December 2026): the
+      // first form of the kind for a signature, or a maker's word, that two readings do not give whole or alike.
+      describe('a signature on the picture that was not read', () => {
+        const signed: PlateNote = { kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'not-read' }
+        const told = 'The picture bears a signature in its lower right corner. Two readings of the scan, made apart, '
+          + 'did not read it for certain, so it is not quoted, and the credit names nobody.'
+
+        it('says where the signature stands, that it was not read for certain, and that the credit names nobody', () => {
+          expect(groundFacts(noted(signed), english)).toEqual([told])
+          expect(NOTE_SIGNATURE_IN_DOUBT.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the signature and does not say whose it is.
+          expect(told).not.toMatch(/signature of|signed by|\[[A-Za-z]\]|Fuertes/)
+        })
+
+        it('puts where the signature stands where a language\'s own sentence has that place', () => {
+          const german = 'Das Bild trägt eine Signatur {where}, die nicht sicher gelesen wurde.'
+          expect(groundFacts(noted(signed), words => words === NOTE_SIGNATURE_IN_DOUBT ? german : words))
+            .toEqual(['Das Bild trägt eine Signatur in its lower right corner, die nicht sicher gelesen wurde.'])
+        })
+
+        it('is the English sentence where a translation has lost its one place', () => {
+          const lost = 'Das Bild trägt eine Signatur, die nicht sicher gelesen wurde.'
+          expect(groundFacts(noted(signed), words => words === NOTE_SIGNATURE_IN_DOUBT ? lost : words)).toEqual([told])
+        })
+      })
+      // What the print itself says of rights and of its publisher beside the record of its book (answered on 17
+      // December 2026): a copyright line of the volume's year in the print, and another publisher on the title page.
+      describe('a copyright line that the print carries and the record of the book does not have', () => {
+        const inPrint: PlateNote = { kind: 'copyright-line-in-print' }
+        const told = 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in '
+          + 'carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, '
+          + 'and the volume\'s own title page prints another; both give a place in the United States.'
+
+        it('says what the record states, what the print carries and what the title page prints, and no more', () => {
+          expect(groundFacts(noted(inPrint), english)).toEqual([told])
+          expect(NOTE_COPYRIGHT_LINE_IN_PRINT).not.toMatch(/\{/)
+          // It does not say who holds a right, that the line is in force, or that it is not.
+          expect(told).not.toMatch(/holds|held by|in force|run out|expired|renewed|public domain/i)
+        })
+
+        it('is said in a language\'s own sentence of the copyright line, which has no place to lose', () => {
+          const german = 'Der Druck trägt eine Urheberrechtszeile des Jahres seines Bandes.'
+          expect(groundFacts(noted(inPrint), words => words === NOTE_COPYRIGHT_LINE_IN_PRINT ? german : words)).toEqual([german])
+        })
+      })
+      // A firm that the print letters as its one maker, and nobody who drew the bird (answered on 17 December 2026).
+      describe('a firm that the print letters as its one maker', () => {
+        const firm: PlateNote = { kind: 'firm-lettered-alone', firm: 'Bowen & Co.' }
+        const told = 'The print letters one line of a maker: a firm, Bowen & Co., which put it on stone and coloured it. '
+          + 'It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.'
+
+        it('names the firm, says what it did, and says that who drew the bird is not known', () => {
+          expect(groundFacts(noted(firm), english)).toEqual([told])
+          expect(NOTE_FIRM_LETTERED_ALONE.match(/\{\w+\}/g)).toEqual(['{firm}'])
+          // It does not say that the firm drew the bird, and names nobody of the firm.
+          expect(told).not.toMatch(/drawn by|drew it|painted by|of the firm/)
+        })
+
+        it('puts the firm\'s name where a language\'s own sentence has its place, and is English where the place is lost', () => {
+          const german = 'Der Druck nennt nur eine Firma, {firm}; wer den Vogel zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(firm), words => words === NOTE_FIRM_LETTERED_ALONE ? german : words))
+            .toEqual(['Der Druck nennt nur eine Firma, Bowen & Co.; wer den Vogel zeichnete, ist nicht bekannt.'])
+          const lost = 'Der Druck nennt nur eine Firma; wer den Vogel zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(firm), words => words === NOTE_FIRM_LETTERED_ALONE ? lost : words)).toEqual([told])
+        })
+      })
+      // The sex of the bird by the entry of the book's own explanation of the plates (answered on 17 December 2026).
+      describe('the sex of the bird by the entry of its book\'s own explanation of the plates', () => {
+        const byTheEntry: PlateNote = { kind: 'sex-by-book-entry', name: 'Podiceps Clarkii' }
+        const told = 'The print letters no word of a sex. The record says that the plate shows the female because the explanation '
+          + 'of the plates in its own volume gives the specimen figured under the name the plate letters, Podiceps Clarkii, as a '
+          + 'female. The entry is taken for this plate\'s by the lettered name and not by the plate\'s number, and the book is quoted '
+          + 'as a machine read its scan.'
+
+        it('says by what the record says the sex, and that the entry is tied by the lettered name and not by the plate\'s number', () => {
+          expect(groundFacts(noted(byTheEntry), english)).toEqual([told])
+          expect(NOTE_SEX_BY_BOOK_ENTRY.match(/\{\w+\}/g)).toEqual(['{name}'])
+        })
+
+        it('stands beside the sentence that the plate shows the female', () => {
+          const facts = groundFacts({ ...noted(byTheEntry), shows: 'female' }, english)
+          expect(facts).toContain(told)
+          expect(facts).toContain('The plate shows the female.')
+        })
+
+        it('puts the lettered name where a language\'s own sentence has its place, and is English where the place is lost', () => {
+          const german = 'Der Druck nennt kein Geschlecht; die Erklärung der Tafeln nennt unter {name} ein Weibchen.'
+          expect(groundFacts(noted(byTheEntry), words => words === NOTE_SEX_BY_BOOK_ENTRY ? german : words))
+            .toEqual(['Der Druck nennt kein Geschlecht; die Erklärung der Tafeln nennt unter Podiceps Clarkii ein Weibchen.'])
+          const lost = 'Der Druck nennt kein Geschlecht.'
+          expect(groundFacts(noted(byTheEntry), words => words === NOTE_SEX_BY_BOOK_ENTRY ? lost : words)).toEqual([told])
+        })
+      })
+      // The second form of the kind for a signature that two readings do not give whole or alike (answered on 17
+      // December 2026): both readings give pieces of the signature letter for letter, and each doubts other letters.
+      describe('a signature on the picture of which two readings give pieces alike', () => {
+        const pieces: PlateNote = { kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'pieces' }
+        const told = 'The picture bears a signature in its lower right corner. Two readings of the scan, made apart, give '
+          + 'pieces of it alike, letter for letter, and each doubts other letters, so it is not given whole. That the picture '
+          + 'is by the one the credit names rests on the text of the plate\'s own book, as a machine read its scan, and on the '
+          + 'record of that book.'
+
+        it('says where the signature stands, how the two readings stand, and on which words the credit\'s name rests', () => {
+          expect(groundFacts(noted(pieces), english)).toEqual([told])
+          expect(NOTE_SIGNATURE_IN_DOUBT_PIECES.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the signature and does not say that the signature is the credited one's.
+          expect(told).not.toMatch(/signature of|signed by|is the signature|\[[A-Za-z]\]|Agassiz/)
+        })
+
+        it('is the first wording for a signature that was not read', () => {
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'not-read' }), english))
+            .toEqual(['The picture bears a signature in its lower right corner. Two readings of the scan, made apart, did not read '
+              + 'it for certain, so it is not quoted, and the credit names nobody.'])
+        })
+
+        it('puts where the signature stands where a language\'s own sentence has that place, and is English where it is lost', () => {
+          const german = 'Das Bild trägt eine Signatur {where}, von der zwei Lesungen Teile gleich lesen.'
+          expect(groundFacts(noted(pieces), words => words === NOTE_SIGNATURE_IN_DOUBT_PIECES ? german : words))
+            .toEqual(['Das Bild trägt eine Signatur in its lower right corner, von der zwei Lesungen Teile gleich lesen.'])
+          const lost = 'Das Bild trägt eine Signatur, von der zwei Lesungen Teile gleich lesen.'
+          expect(groundFacts(noted(pieces), words => words === NOTE_SIGNATURE_IN_DOUBT_PIECES ? lost : words)).toEqual([told])
+        })
+      })
+
+      // What the record of a book says its statement of rights rests on (answered on 17 December 2026).
+      describe('what the record of a book says its statement of rights rests on', () => {
+        const restsOn: PlateNote = { kind: 'record-rights-fields', date: '1919', region: 'US' }
+        const told = 'The record of this plate\'s book states that the book is not in copyright. It says in further fields that this '
+          + 'rests on a notice of copyright that was seen, with the stated date 1919, and that it is said for the region US. The '
+          + 'plate itself is shown on the ground its credit names.'
+
+        it('says what the record states, what that rests on, and that the plate is shown on the ground its credit names', () => {
+          expect(groundFacts(noted(restsOn), english)).toEqual([told])
+          expect(NOTE_RECORD_RIGHTS_FIELDS.match(/\{\w+\}/g)).toEqual(['{date}', '{region}'])
+          // It does not say who entered the fields, and not whether the statement is right.
+          expect(NOTE_RECORD_RIGHTS_FIELDS).not.toMatch(/entered|operator|is right|is wrong|is in the public domain/)
+        })
+
+        it('puts the date and the region where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Der Datensatz des Buches nennt einen Vermerk mit dem Jahr {date} für die Region {region}.'
+          expect(groundFacts(noted(restsOn), words => words === NOTE_RECORD_RIGHTS_FIELDS ? german : words))
+            .toEqual(['Der Datensatz des Buches nennt einen Vermerk mit dem Jahr 1919 für die Region US.'])
+          const lost = 'Der Datensatz des Buches nennt einen Vermerk mit dem Jahr {date}.'
+          expect(groundFacts(noted(restsOn), words => words === NOTE_RECORD_RIGHTS_FIELDS ? lost : words)).toEqual([told])
+        })
+      })
+      // An author of the book who died later than the ground counts, and who is no maker of the plate (answered on 17
+      // December 2026).
+      describe('an author of the book who died later than the ground counts and is no maker of the plate', () => {
+        const noMaker: PlateNote = { kind: 'author-no-maker', years: '1874-1965', after: '1955' }
+        const told = 'The record of this plate\'s book names the book\'s author beside the painter, with the author\'s years, '
+          + '1874-1965: the author died later than 1955. By the book\'s title page, as a machine read it, the author wrote the '
+          + 'book and its illustrations in colour are the painter\'s. Nothing that was read says that the author drew or painted '
+          + 'for the book, and the plate\'s ground counts those who painted or drew the plate.'
+
+        it('says whom the record names beside the painter, what the title page says, and whom the ground counts', () => {
+          expect(groundFacts(noted(noMaker), english)).toEqual([told])
+          expect(NOTE_AUTHOR_NO_MAKER.match(/\{\w+\}/g)).toEqual(['{years}', '{after}'])
+          // It names nobody, and it does not say for certain that the author had no hand in the pictures.
+          expect(NOTE_AUTHOR_NO_MAKER).not.toMatch(/Burgess|had no hand|did not draw|never drew/)
+        })
+
+        it('puts the author\'s years and the ground\'s year where a language has their places, and is English where one is lost', () => {
+          const german = 'Der Datensatz des Buches nennt den Autor mit den Jahren {years}; er starb nach {after}.'
+          expect(groundFacts(noted(noMaker), words => words === NOTE_AUTHOR_NO_MAKER ? german : words))
+            .toEqual(['Der Datensatz des Buches nennt den Autor mit den Jahren 1874-1965; er starb nach 1955.'])
+          const lost = 'Der Datensatz des Buches nennt den Autor mit den Jahren {years}.'
+          expect(groundFacts(noted(noMaker), words => words === NOTE_AUTHOR_NO_MAKER ? lost : words)).toEqual([told])
+        })
+      })
+      // A plate tied to its card by the card's English name, whose own volume gives the bird of that name another
+      // scientific name (answered on 17 December 2026).
+      describe('a plate tied by the card\'s English name whose own volume gives the bird another scientific name', () => {
+        const byEnglish: PlateNote = { kind: 'english-name-ties', name: 'Great-tailed Grackle', latin: 'Megaquiscalus major macrourus' }
+        const told = 'The print letters this bird Great-tailed Grackle, which is this card\'s English name, and that name is what ties '
+          + 'the plate to its card. The text of the plate\'s own volume gives the bird of that name another scientific name than this '
+          + 'card\'s, Megaquiscalus major macrourus, and calls it one of two races of one species. This card\'s scientific name stands '
+          + 'nowhere in that volume, as a machine read its scan, and no page that was read says that the volume\'s name is this '
+          + 'card\'s bird.'
+
+        it('says which name ties the plate, which other scientific name its volume gives, and what no page says', () => {
+          expect(groundFacts(noted(byEnglish), english)).toEqual([told])
+          expect(NOTE_ENGLISH_NAME_TIES.match(/\{\w+\}/g)).toEqual(['{name}', '{latin}'])
+          // It does not say that the volume's name is the card's bird, or an older name of it.
+          expect(NOTE_ENGLISH_NAME_TIES).not.toMatch(/older name|earlier name|same bird/)
+        })
+
+        it('puts the English name and the volume\'s name where a language has their places, and is English where one is lost', () => {
+          const german = 'Der Druck nennt den Vogel {name}; sein Band nennt ihn {latin}.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_ENGLISH_NAME_TIES ? german : words))
+            .toEqual(['Der Druck nennt den Vogel Great-tailed Grackle; sein Band nennt ihn Megaquiscalus major macrourus.'])
+          const lost = 'Der Druck nennt den Vogel {name}.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_ENGLISH_NAME_TIES ? lost : words)).toEqual([told])
+        })
+      })
+      // The third form of the kind for a signature that two readings do not give whole or alike (answered on 17
+      // December 2026): the two readings differ, and no letter of the signature is given.
+      describe('a signature on the picture that two readings do not give alike', () => {
+        const differ: PlateNote = { kind: 'signature-in-doubt', where: 'at its lower right corner', as: 'differ' }
+        const told = 'The picture bears a signature at its lower right corner. Two readings of the scan, made apart, do not give '
+          + 'it alike, so no letter of it is quoted. The credit\'s name rests on lines of the text of the plate\'s own book, as a '
+          + 'machine read its scan, which name that one; the record of that book does not.'
+
+        it('says where the signature stands, that no letter of it is quoted, and on which lines the credit\'s name rests', () => {
+          expect(groundFacts(noted(differ), english)).toEqual([told])
+          expect(NOTE_SIGNATURE_IN_DOUBT_DIFFER.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the signature and does not say that the signature is the credited one's.
+          expect(told).not.toMatch(/signature of|signed by|is the signature|\[[A-Za-z]\]|Fuertes/)
+        })
+
+        it('keeps the wordings of the two other forms as they are', () => {
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'not-read' }), english))
+            .toEqual(['The picture bears a signature in its lower right corner. Two readings of the scan, made apart, did not read '
+              + 'it for certain, so it is not quoted, and the credit names nobody.'])
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'pieces' }), english)[0])
+            .toContain('give pieces of it alike, letter for letter')
+        })
+
+        it('puts where a signature that is read two ways stands where a language has that place, and is English where it is lost', () => {
+          const german = 'Das Bild trägt eine Signatur {where}, die zwei Lesungen verschieden lesen.'
+          expect(groundFacts(noted(differ), words => words === NOTE_SIGNATURE_IN_DOUBT_DIFFER ? german : words))
+            .toEqual(['Das Bild trägt eine Signatur at its lower right corner, die zwei Lesungen verschieden lesen.'])
+          const lost = 'Das Bild trägt eine Signatur, die zwei Lesungen verschieden lesen.'
+          expect(groundFacts(noted(differ), words => words === NOTE_SIGNATURE_IN_DOUBT_DIFFER ? lost : words)).toEqual([told])
+        })
+      })
+
+      // The fourth form of the kind for a signature, or a maker's word, that two readings do not give whole or alike
+      // (answered on 17 December 2026): one small word of which one reading doubts a letter, so the word is not quoted.
+      describe('a maker\'s word on the print of which one of two readings doubts a letter', () => {
+        const word: PlateNote = { kind: 'signature-in-doubt', where: 'in the lower border of its frame', as: 'word' }
+        const told = 'The print bears one small word in the lower border of its frame, where such a print names its maker. One '
+          + 'of two readings of the scan, made apart, gives it for certain and the other doubts one letter of it, so the word is '
+          + 'not quoted. The credit names the one whom the record of the plate\'s book names as the maker of its plates.'
+
+        it('says where the word stands, how the two readings stand, that it is not quoted, and whom the record of the book names', () => {
+          expect(groundFacts(noted(word), english)).toEqual([told])
+          expect(NOTE_SIGNATURE_IN_DOUBT_WORD.match(/\{\w+\}/g)).toEqual(['{where}'])
+          // It gives no letter of the word and does not say that the word is the credited one's name.
+          expect(told).not.toMatch(/word is (?:the|that|his|her)|is the credited one's|signed by|\[[A-Za-z]\]|Martinet/)
+        })
+
+        it('keeps the wordings of the three other forms of a signature as they are', () => {
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'at its lower right corner', as: 'differ' }), english)[0])
+            .toContain('do not give it alike, so no letter of it is quoted')
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'not-read' }), english)[0])
+            .toContain('did not read it for certain, so it is not quoted, and the credit names nobody')
+          expect(groundFacts(noted({ kind: 'signature-in-doubt', where: 'in its lower right corner', as: 'pieces' }), english)[0])
+            .toContain('give pieces of it alike, letter for letter')
+        })
+
+        it('puts where a maker\'s word stands where a language has that place, and is English where it is lost', () => {
+          const german = 'Der Druck trägt {where} ein kleines Wort, das zwei Lesungen nicht gleich sicher lesen.'
+          expect(groundFacts(noted(word), words => words === NOTE_SIGNATURE_IN_DOUBT_WORD ? german : words))
+            .toEqual(['Der Druck trägt in the lower border of its frame ein kleines Wort, das zwei Lesungen nicht gleich sicher lesen.'])
+          const lost = 'Der Druck trägt ein kleines Wort, das zwei Lesungen nicht gleich sicher lesen.'
+          expect(groundFacts(noted(word), words => words === NOTE_SIGNATURE_IN_DOUBT_WORD ? lost : words)).toEqual([told])
         })
       })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
@@ -2759,7 +3301,8 @@ describe('historical plates', () => {
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
-          'maker-initial-unsure']
+          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
@@ -2770,7 +3313,31 @@ describe('historical plates', () => {
       // years that were read; a notice only beside a year of publication in the United States,
       // where a copyright of a year before 1929 has run out.
       const onYears = ['artist', 'us-before-1929', 'printed-by-1849']
-      expect(Object.values(credits).filter(credit => credit.rights && !onYears.includes(credit.ground))).toEqual([])
+      // ONE more case (answered on 17 December 2026): the ground of a painter who died by 1955, where the
+      // source states no rights at all, never beside a notice, and the credit says who died and when, in
+      // 1955 or earlier. That the record quotes both years of that ground is held where the records are
+      // read (test/plates.test.mjs).
+      const twoYears = (credit: PlateCredit) => credit.ground === 'died-by-1955' && credit.rights === 'none'
+        && !!credit.last && credit.died !== undefined && credit.died <= 1955
+      const offItsGround = (credit: PlateCredit) => !!credit.rights && !onYears.includes(credit.ground) && !twoYears(credit)
+      expect(Object.values(credits).filter(offItsGround)).toEqual([])
+      // The case, tried on planted credits: taken with the two years' ground, and refused beside a
+      // notice, without the one who died, with a year of death after 1955 and on a ground of the source's word.
+      const planted: PlateCredit = {
+        artist: 'Cora Example', work: 'A Book of Birds', year: '1912', source: 'Internet Archive',
+        page: 'https://archive.org/details/abook/page/n77/mode/1up',
+        ground: 'died-by-1955', last: 'Cora Example', died: 1941, rights: 'none',
+      }
+      expect(offItsGround(planted)).toBeFalse()
+      const unnamed: PlateCredit = { ...planted, last: undefined, died: undefined }
+      for (const ground of onYears)
+        expect(offItsGround({ ...unnamed, ground: ground as PlateCredit['ground'] })).withContext(ground).toBeFalse()
+      expect(offItsGround({ ...planted, rights: 'notice', noticeYear: 1912 })).withContext('beside a notice').toBeTrue()
+      expect(offItsGround({ ...planted, last: undefined })).withContext('without the one who died').toBeTrue()
+      expect(offItsGround({ ...planted, died: undefined })).withContext('without the year of death').toBeTrue()
+      expect(offItsGround({ ...planted, died: 1956 })).withContext('a year of death after 1955').toBeTrue()
+      for (const ground of ['before-1870', 'old-publication', 'made-by-1849'])
+        expect(offItsGround({ ...planted, ground: ground as PlateCredit['ground'] })).withContext(ground).toBeTrue()
       const noted = Object.values(credits).filter(credit => credit.rights === 'notice' || credit.noticeYear)
       expect(noted.length).toBeGreaterThan(0)
       expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))

@@ -854,6 +854,10 @@ test('no visitor is sent a larger picture ahead of the page that draws it: no pr
 })
 
 // ---- The numbers the notes give --------------------------------------------------------------------
+// The bound of the larger pictures together: 45 MB (answered on 17 December 2026). It was 40 MB until then; the
+// qualities were chosen for 40 MB when the pack was weighed, and they stay as they are.
+const LARGER_BOUND = 45e6
+const boundProblems = bytes => bytes < LARGER_BOUND ? [] : [`the larger pictures are ${bytes} bytes, and their bound is ${LARGER_BOUND / 1e6} MB`]
 test('the numbers the README and the project notes give for the larger pictures are the records\'', () => {
     const bytes = ids.reduce((sum, id) => sum + plates[id].large.bytes, 0)
     const megabytes = (bytes / 1e6).toFixed(1)
@@ -868,8 +872,14 @@ test('the numbers the README and the project notes give for the larger pictures 
         const edited = `${editedWithOne.length} of the ${editedInThePack.length} plates that were edited after the cut have the larger picture of their edit`
         assert.ok(text.includes(edited), `${path}: ${edited}`)
     }
-    // Under 40 MB in all: the quality was chosen for that.
-    assert.ok(bytes < 40e6, `the larger pictures are ${bytes} bytes`)
+    // Under 45 MB in all. The quality was chosen for 40 MB, which was the bound when the pack was weighed.
+    assert.deepEqual(boundProblems(bytes), [])
+    // And the rule can fail: the pack filled with pictures of its own mean for as long as the bound has room, and
+    // then with one picture more, which takes it past the bound.
+    const mean = Math.round(bytes / ids.length)
+    const past = bytes + Math.ceil((LARGER_BOUND - bytes) / mean) * mean
+    assert.deepEqual(boundProblems(past - mean), [])
+    assert.deepEqual(boundProblems(past), [`the larger pictures are ${past} bytes, and their bound is 45 MB`])
 })
 
 // The guide says how much room is left under that bound, in one sentence of two numbers: what a larger picture
@@ -882,33 +892,36 @@ const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 
 const UNITS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
     'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen']
 const inWords = n => n < 20 ? UNITS[n] : n < 100 ? TENS[Math.floor(n / 10)] + (n % 10 ? `-${UNITS[n % 10]}` : '') : String(n)
-const roomProblems = (guide, sizes, bound = 40e6) => {
+const roomProblems = (guide, sizes, bound = LARGER_BOUND) => {
     const bytes = sizes.reduce((sum, size) => sum + size, 0)
     const kilobytes = Math.round(bytes / sizes.length / 1000)
     const room = Math.round((bound - bytes) / (kilobytes * 1000))
-    const said = guide.replace(/\s+/g, ' ').match(/\*\*When the 40 MB are full\.\*\* A larger picture is about (\d+) kB, so the pack has room for about ([a-z-]+|\d+) more\./)
-    if (!said) return ['the guide does not say how much room is left under the 40 MB']
+    // The sentence's first words name the bound.
+    const said = guide.replace(/\s+/g, ' ').match(new RegExp(`\\*\\*When the ${bound / 1e6} MB are full\\.\\*\\* A larger picture is about (\\d+) kB, so the pack has room for about ([a-z-]+|\\d+) more\\.`))
+    if (!said) return [`the guide does not say how much room is left under the ${bound / 1e6} MB`]
     return [
         ...(Number(said[1]) === kilobytes ? [] : [`the guide says that a larger picture is about ${said[1]} kB, and the pack's mean is ${kilobytes} kB`]),
         ...(said[2] === inWords(room) ? [] : [`the guide says that the pack has room for about ${said[2]} more, and it is ${inWords(room)} (${room}) at ${kilobytes} kB a picture`]),
     ]
 }
-test('the guide\'s sentence on the room that is left under the 40 MB has the pack\'s two numbers', () => {
+test('the guide\'s sentence on the room that is left under the 45 MB has the pack\'s two numbers', () => {
     const guide = read('scripts/plates/README.md')
     const sizes = ids.map(id => plates[id].large.bytes)
     assert.deepEqual(roomProblems(guide, sizes), [])
     // And the rule can fail: with a picture of the pack's mean more, which leaves room for one fewer, with pictures
-    // that are heavier by a tenth, and without the sentence.
+    // that are heavier by a tenth, without the sentence, and with the bound the sentence named until 17 December 2026
+    // in its first words.
     const mean = Math.round(sizes.reduce((sum, size) => sum + size, 0) / sizes.length)
     assert.match(roomProblems(guide, [...sizes, mean]).join('\n'), /the guide says that the pack has room for about [a-z-]+ more, and it is [a-z-]+ \(\d+\) at \d+ kB a picture$/)
     assert.equal(roomProblems(guide, sizes.map(size => Math.round(size * 1.1))).length, 2)
-    assert.deepEqual(roomProblems(guide.replace('When the 40 MB are full', 'When the pack is full'), sizes), ['the guide does not say how much room is left under the 40 MB'])
-    // The rule is the sentence's own, by two packs it was written for: 441 pictures of 34,101,610 bytes, and 442 of
-    // 34,150,772, each with the mean it then said, 77 kB.
+    assert.deepEqual(roomProblems(guide.replace('When the 45 MB are full', 'When the pack is full'), sizes), ['the guide does not say how much room is left under the 45 MB'])
+    assert.deepEqual(roomProblems(guide.replace('When the 45 MB are full', 'When the 40 MB are full'), sizes), ['the guide does not say how much room is left under the 45 MB'])
+    // The rule is the sentence's own, by two packs it was written for, under the bound of their day, 40 MB: 441
+    // pictures of 34,101,610 bytes, and 442 of 34,150,772, each with the mean it then said, 77 kB.
     const made = (kilobytes, room) => `**When the 40 MB are full.** A larger picture is about ${kilobytes} kB, so the pack has room for about ${room} more.`
     const pack = (count, bytes) => [...Array(count - 1).fill(Math.floor(bytes / count)), bytes - Math.floor(bytes / count) * (count - 1)]
-    assert.deepEqual(roomProblems(made(77, 'seventy-seven'), pack(441, 34101610)), [])
-    assert.deepEqual(roomProblems(made(77, 'seventy-six'), pack(442, 34150772)), [])
+    assert.deepEqual(roomProblems(made(77, 'seventy-seven'), pack(441, 34101610), 40e6), [])
+    assert.deepEqual(roomProblems(made(77, 'seventy-six'), pack(442, 34150772), 40e6), [])
 })
 
 // The cutter and the upscaler each say in a comment what the sample gave, to say why a bound is what

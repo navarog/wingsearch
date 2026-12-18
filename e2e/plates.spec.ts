@@ -51,11 +51,12 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for the Emu and is held back (scripts/plates/decisions.json): the page of its scan says
-// that the plate shows another bird than the card's, and its record stands on a ground that counts one of
-// the two makers its print letters. It keeps its silhouette.
-// (The Willow Tit's plate was this example while it was held back; it is in the pack since 16 December 2026.)
-const HELD_BACK = { id: 286, scientific: 'Dromaius novaehollandiae', names: { en: 'Emu', de: 'Emu' } }
+// A plate was found for Major Mitchell's Cockatoo and is held back (scripts/plates/decisions.json): the page of its
+// scan says that the file was changed after the scan was made, and the card has its record of the first import
+// and no picture in the pack. It keeps its silhouette.
+// (The Willow Tit's plate was this example while it was held back; it is in the pack since 16 December 2026. The
+// Emu's first plate was the example after it, until the card got another print on 18 December 2026.)
+const HELD_BACK = { id: 309, scientific: 'Lophochroa leadbeateri', names: { en: 'Major Mitchell\'s Cockatoo', de: 'Inkakakadu' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -93,17 +94,26 @@ const BARBET = 376
 // The two after it say what is not known of their plates, a sentence a note: a hummingbird's with three notes,
 // the longest credit of a hummingbird's page, and a bird's whose scan is under a ShareAlike licence, whose
 // line also names the licence its picture is offered under, with four notes: it was the longest credit of a
-// bird's page until the last but one of this list came.
+// bird's page until a later one of this list came.
 // The next rests on its licence alone, so its credit has no line of a ground: its first line names three
 // people, its licence's line also says what was done after the cut, the sheet's other birds have a line of
-// their own, and it has four notes: the longest credit of a bird's page but for the last two of this list.
-// The last but one has notes of more than one sentence: a bird's whose scan is under a licence that asks for
+// their own, and it has four notes.
+// The one after it has notes of more than one sentence: a bird's whose scan is under a licence that asks for
 // credit, with four notes, one of them of three sentences: it was the longest credit of a bird's page until
-// the last of this list came.
-// The very last is a leaf of a book whose sheet shows two kinds of bird: its credit names the other kind
+// the one after it in this list came.
+// That one is a leaf of a book whose sheet shows two kinds of bird: its credit names the other kind
 // and has four notes after its ground, on which figure is taken for the card's bird, on how its name is
-// tied, on who drew its stone and on its year: the longest credit of a bird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640, 445, 458, 264]
+// tied, on who drew its stone and on its year: it was the longest credit of a bird's page until the last
+// two of this list came.
+// The last two are leaves of books whose notes are longer. The last but one letters no Latin name: its
+// credit says which name the plate prints and that the source states no rights, and has three notes, on
+// how two books tie the name, on the small word where such a print names its maker and on its year. The
+// very last stands on the ground of the two years and has four notes of three sentences each, on how the
+// index of its book ties the name, on its signature, on what the record of its book says its statement of
+// rights rests on and on the book's author: the longest credit of a bird's page.
+const LONGEST = [
+  497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640, 445, 458, 264, 669, 584,
+]
 // The languages that have words of their own for the credit: English, and every language of the
 // list whose file in the build under test has the pack's name. `m` on that row says that a machine
 // translated it.
@@ -132,6 +142,18 @@ type Say = (text: string) => string
 // A sentence beside a ground, in the words of a language.
 type Fact = (say: Say) => string
 const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
+// A note of a credit can speak of rights as well, in the sentence of its kind: each such kind with its sentence.
+const NOTES_ON_RIGHTS: Record<string, string> = {
+  'no-known-restrictions': 'The page of this scan says of rights only that no copyright restrictions are known: it does not say that the '
+    + 'plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it '
+    + 'is from gives its year and its place of publication, in the United States before 1929.',
+  'copyright-line-in-print': 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in '
+    + 'carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one '
+    + 'publisher, and the volume\'s own title page prints another; both give a place in the United States.',
+}
+// The sentences of that table, for the rows of the list of credits whose credit has such a note.
+const notesOnRights = (credits: { notes?: { kind: string }[] }[]) =>
+  credits.flatMap(credit => (credit.notes ?? []).map(note => NOTES_ON_RIGHTS[note.kind]).filter(Boolean))
 const namedAs = (name: string): Fact => say => say(NAME_OF_ANOTHER).replace('{name}', name)
 const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
 // The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
@@ -276,8 +298,7 @@ const LIST_ABOUT = [
     + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
     + 'and nothing else of the site changes licence with it.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
-    + 'where its page says that the plate shows another bird, where a bird cannot be taken out of its painted scene '
-    + 'whole, or where a painted scene is not removed yet.',
+    + 'or where a bird cannot be taken out of its painted scene whole.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 // The sentence of the note of Robbie's birds, as the translators' sheet has it: `{name}` is who helped.
@@ -2163,7 +2184,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
   })))
   const written = Object.values(manifest) as {
     artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number,
-    nameOfAnother?: string, ground?: string, licence?: { name: string, version: string, url: string }
+    nameOfAnother?: string, ground?: string, licence?: { name: string, version: string, url: string }, notes?: { kind: string }[]
   }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
@@ -2183,7 +2204,8 @@ test('the credits list names every plate, with its artist, who made its scan, it
   expect(aboutRights.join(' '), 'a notice without its year').not.toMatch(/[{}]|undefined/)
   const sentences = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim())
   const said = sentences.filter(text => / rights\b/.test(text))
-  expect(said.sort()).toEqual(aboutRights.sort())
+  // A note's sentence that speaks of rights is in the rows whose credit has such a note, and in no other.
+  expect(said.sort()).toEqual([...aboutRights, ...notesOnRights(written)].sort())
   // And the sentence that a book's name for the bird was first given to another bird, in the rows whose credit names such a name.
   const otherNames = written.filter(c => c.nameOfAnother).map(c => namedAs(c.nameOfAnother)(text => text))
   expect(otherNames.length, 'plates whose book gives the bird a name that was first another bird\'s').toBeGreaterThan(0)

@@ -17110,9 +17110,6 @@
     "The sheet shows {birds} birds of {kinds} kinds and letters their names without figure numbers. The picture shows the {figure} bird, which is taken for this card's bird by the order of the names and of the figures alone: nothing else on the sheet says which figure is which. The other birds are not in the picture.": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": null
-    },
     "Public domain: a drawing, dated by when it was made, as its page gives it; made by 1849, so whoever made it cannot have died after 1955, which is more than 70 years ago": {
       "Translated": null
     },
@@ -17159,6 +17156,69 @@
       "Translated": null
     },
     "The print's small line names the maker as the one who drew the plate and put it on stone. Of the two initials before the name in that line, the second could not be read for certain. The credit names the maker whom the record of the book names with both initials.": {
+      "Translated": null
+    },
+    "The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929.": {
+      "Translated": null
+    },
+    "The plate shows {figures} numbered figures of birds. This card's bird is the one the print numbers {figure}, the figure that was cut out for this picture; the plate's legend calls it \u201c{legend}\u201d.": {
+      "Translated": null
+    },
+    "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}. Its own book gives the plate's figures under this card's English name, {english}, and calls the bird by either name. The book's scientific name for the bird is under another genus, and neither the plate nor its book has this card's scientific name. The book is quoted as a machine read its scan.": {
+      "Translated": null
+    },
+    "The record of this plate's book states no rights. The print of the journal's number that the plate is in carries a copyright line of the volume's year, as a machine read its scan. The record of the book names one publisher, and the volume's own title page prints another; both give a place in the United States.": {
+      "Translated": null
+    },
+    "The print letters one line of a maker: a firm, {firm}, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.": {
+      "Translated": null
+    },
+    "The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, {name}, as a female. The entry is taken for this plate's by the lettered name and not by the plate's number, and the book is quoted as a machine read its scan.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name} and no scientific name. The index of its own book sets that name beside one scientific name, which the text of the scan, as a machine read it, has with a slip in the genus. The picture of the index's leaf prints it as this card's scientific name; that printed line was read once.": {
+      "Translated": null
+    },
+    "The picture bears a signature {where}. Two readings of the scan, made apart, give pieces of it alike, letter for letter, and each doubts other letters, so it is not given whole. That the picture is by the one the credit names rests on the text of the plate's own book, as a machine read its scan, and on the record of that book.": {
+      "Translated": null
+    },
+    "The record of this plate's book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date {date}, and that it is said for the region {region}. The plate itself is shown on the ground its credit names.": {
+      "Translated": null
+    },
+    "The record of this plate's book names the book's author beside the painter, with the author's years, {years}: the author died later than {after}. By the book's title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter's. Nothing that was read says that the author drew or painted for the book, and the plate's ground counts those who painted or drew the plate.": {
+      "Translated": null
+    },
+    "The print letters this bird {name}, which is this card's English name, and that name is what ties the plate to its card. The text of the plate's own volume gives the bird of that name another scientific name than this card's, {latin}, and calls it one of two races of one species. This card's scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume's name is this card's bird.": {
+      "Translated": null
+    },
+    "The picture bears a signature {where}. Two readings of the scan, made apart, do not give it alike, so no letter of it is quoted. The credit's name rests on lines of the text of the plate's own book, as a machine read its scan, which name that one; the record of that book does not.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and no Latin name. A second book and a printed catalogue each enter this plate, by its work, its number and its caption, under this card's scientific name, {under}; both give another volume's number than the record of the scan. They are quoted as a machine read their scans, and no present-day authority was asked.": {
+      "Translated": null
+    },
+    "The print bears one small word {where}, where such a print names its maker. One of two readings of the scan, made apart, gives it for certain and the other doubts one letter of it, so the word is not quoted. The credit names the one whom the record of the plate's book names as the maker of its plates.": {
+      "Translated": null
+    },
+    "The year in the credit is the one the record of the scanned volume gives. The record does not say whether it is the year of this volume or of the beginning of the work, which was issued in parts, and the year in which the plate itself was printed was read nowhere. The plate's ground holds under every year that was read.": {
+      "Translated": null
+    },
+    "Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card's scientific name; its first word could not be read for certain, is not the first word of this card's scientific name, and is not given.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, or where a bird cannot be taken out of its painted scene whole.": {
+      "Translated": null
+    },
+    "The picture is signed {name}, and the Introduction of its book, as a machine read its scan, names {called} as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate's book says that the two are one person.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}: this card's scientific name and, after it, the name of a race. Which race of today the plate's bird is was read nowhere.": {
+      "Translated": null
+    },
+    "The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it.": {
       "Translated": null
     }
   },

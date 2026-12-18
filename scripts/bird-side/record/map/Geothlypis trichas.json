@@ -1,0 +1,110 @@
+{
+ "bird": "Geothlypis trichas",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S.",
+   "fact": "map1",
+   "why": "“breeds throughout most of this range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "southern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "breeds",
+   "words": "central Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "the West Indies",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "British Provinces",
+   "why": "an old name for a group of provinces; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to Labrador, W. in the Mississippi Valley",
+   "why": "a limit (“N. to”) and a direction with a river valley (“W. in”): the book says how far north and west the bird goes; a river valley is no area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "from the S. Atlantic and Gulf States",
+   "why": "a limit (“from … southward”): the book says where the winter range begins in the north; these are two groups of states, and no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "southward to the West Indies, Eastern Mexico, and Central America",
+   "why": "a limit (“southward to”): the book says how far south the winter range runs, and names after such words are ends of the range, which these words by themselves do not fill",
+   "fact": "nd4"
+  },
+  {
+   "words": "occasionally found at this season N. to Massachusetts",
+   "why": "a hedge and a limit (“occasionally”, “N. to”): the book has the bird that far north in winter only now and then",
+   "fact": "nd5"
+  }
+ ]
+}

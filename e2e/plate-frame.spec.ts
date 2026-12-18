@@ -52,13 +52,14 @@ const PIPIT: Framed = { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 1
 // painted scene was taken away. Its page is the one the tests of the two files open.
 const ROADRUNNER: Framed = { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 }
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
-// picture's own shape: they stand in it with more room at their sides. The second is one of the
-// edited plates: the trunk its bird perches on fades at the bottom, where the cut ended it, and
-// the last three rows of that are too faint to see.
+// picture's own shape: they stand in it with more room at their sides. The first and the third are
+// edited plates. The first was cut again and its background was taken away, and every side of it
+// is a hard edge. The third: the trunk its bird perches on fades at the bottom, where the cut ended
+// it, and the last three rows of that are too faint to see.
 const TALLEST: Framed[] = [
+  { id: 632, name: 'Great-Tailed Grackle', box: [184, 101, 133, 340], tall: 122 },
   { id: 330, name: 'Red-Backed Fairywren', box: [176, 101, 150, 340], tall: 122 },
   { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 339], tall: 122, faint: { bottom: 3 } },
-  { id: 2023, name: 'Violet Sabrewing', box: [170, 101, 161, 340], tall: 122 },
 ]
 // Between them: a tall plate whose frame is its own (and whose credit is the longest of the pack),
 // a wide one, and a hummingbird's, which is nearly square. The first is one of the edited plates:

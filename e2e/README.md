@@ -2808,7 +2808,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the Emu, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and Major Mitchell's Cockatoo, whose plate is held back, keep their silhouettes and their pages have no plate.
 No note opens when the plates or the silhouettes are picked in the list.
 The footer says in one line what the painted birds are,
 in both languages (in German the sentence in English, as the language file has it, before a button with the German name),
@@ -7113,6 +7113,12 @@ With 741 birds,
 on 18 Dec 2026,
 it is about a seven-hundred-and-sixty-ninth longer again,
 all of that tests of `bird-side.spec.ts`:
+no times were laid on its cut,
+and no run of the workflow has timed it.
+With 744 birds,
+on the same day,
+it is about a hundred-and-sixty-third longer again,
+nearly all of that tests of `bird-side.spec.ts`:
 no times were laid on its cut,
 and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.

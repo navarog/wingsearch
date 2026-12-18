@@ -1,0 +1,714 @@
+{
+ "bird": "Tyrannus forficatus",
+ "slug": "scissor-tailed-flycatcher",
+ "name": "Scissor-Tailed Flycatcher",
+ "sources": {
+  "wikipedia": "Scissor-tailed_flycatcher",
+  "wikidata": "Q1189983"
+ },
+ "why": [
+  "The bird is known for its tail, and its names in English and in Latin say so. So the lead is the tail, with the bird measured against its own wings on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (29 sentences), so the 1825 book stands beside it wherever it has something of its own: the bird’s length in inches, a row of feathers measured, its boldness, its note, and the range as it was known then. The map is the book’s one land with the article’s states and Mexico marked inside and beside it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The scissor tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its forked tail is extremely long, black above and white below. It is the bird’s own mark, and cannot be mistaken.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The second word of its scientific name, forficatus, goes back to forfex, Latin for a pair of scissors.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, at his longest",
+        "stat": {
+         "id": "len",
+         "fig": "38",
+         "unit": "cm",
+         "as": "38 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "38.1",
+         "unit": "cm",
+         "as": "38.1 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Reported of many birds",
+        "other": true,
+        "stat": {
+         "id": "rep",
+         "fig": "40",
+         "unit": "cm",
+         "as": "more than 40 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "The first two rows are nearly alike: a male at his longest measures about what the article gives as the wingspan."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1825 book calls this bird the Swallow-tailed Flycatcher. In full plumage, it says, the bird is eleven inches long.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The same book measures a row of its feathers: the outermost is five inches and a half long, and they get shorter down to the sixth, which is little more than two inches.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "43",
+        "unit": "g",
+        "as": "up to 43 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "Wikidata has, for a grown bird:",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is pale grey on its head and upper side, and light underneath. Its sides are salmon-pink, and its wings dark grey.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Under the wing it shows a patch of red.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tailf",
+      "say": "The tail of a female is shorter than a male’s, by as much as 30%.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "young",
+      "say": "A young bird is duller in colour, and its tail is shorter too.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open country with shrubs and scattered trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1825 book says it keeps most of all to the scanty forests that run, with many gaps, along three rivers: the “Arkansaw”, the Canadian and the Platte.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In some districts there, the book says, it does not seem to be very uncommon.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer its food is mainly insects, such as dragonflies, grasshoppers and robber flies.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It may sit waiting on a perch, then dart out and take an insect on the wing.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter it adds some berries to its food.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "three to six eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup, built in a tree or shrub that stands alone, or sometimes on something people made, such as a telephone pole near a town.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is three eggs at the fewest and six at the most.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Father and mother both bring food to the young.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To win a mate, the male puts on a spectacular show in the air, and the long forks of his tail stream out behind him.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Like the other kingbirds, it is very fierce when it defends its nest.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1825 book calls it as bold as the Kingbird: it attacks without wavering, and turns even the most powerful birds from their flight.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1825 book writes its note as a chirping that sounds like “tsch, tsch”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Wikidata calls it active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat4",
+       "from": "the trans-Mississippian territories",
+       "to": "frontier of the United States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat4",
+       "from": "the Arkansaw, Canadian, and Platte rivers",
+       "to": "the Arkansaw, Canadian, and Platte rivers"
+      },
+      "why": "three rivers, and a river is not filled; the state of Arkansas is not what the book names here"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the Canadian fork of the Arkansaw river",
+       "to": "the Canadian fork of the Arkansaw river"
+      },
+      "why": "a branch of a river, where the specimen the writer had before him was shot; a river is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book means only the lands beyond the Mississippi on its south-western frontier. The rivers the book names are not drawn.",
+    "on": [
+     "habitat4",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-TX",
+      "US-OK",
+      "US-KS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas",
+      "to": "Kansas"
+     }
+    },
+    {
+     "area": [
+      "US-LA",
+      "US-AR",
+      "US-MO"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Louisiana",
+      "to": "Missouri"
+     }
+    },
+    {
+     "area": "US-TN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Hybridization/p1/s1",
+      "from": "Tennessee"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southern Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States is filled whole, without Alaska and Hawaii, from a book of 1825, in which the bird’s range seems limited to that land’s south-western frontier. The breeding states and Mexico are marked for sentences of Wikipedia’s, each state whole: of Missouri, Arkansas and Louisiana the article names the western portions, and of Tennessee the west. Mexico is filled whole as a winter land, though the lines below name its south for the winter, its north-east for breeding and its east for the journey. New Mexico, named only for its far east, is not marked as a breeding land. Panama, where the winter range ends, is left plain, and so are Canada and the West Indies, which only strays reach; New York, Georgia and Florida, reached only by strays too, are filled with the rest of the United States.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Kansas, Oklahoma and Texas, in the west of Missouri, Arkansas and Louisiana, and westward to the far east of New Mexico and the north-east of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the east of Arkansas and the west of Tennessee it shares the land with the western kingbird. There the two kinds breed with each other, and it is possible that they compete for one and the same place in nature.",
+      "on": [
+       "wp:Hybridization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it migrates, by way of Texas and the east of Mexico, to a range that runs from the south of Mexico as far as Panama.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Now and then a stray is reported far away: in upstate New York or the south of Canada, in Georgia or Florida, or in the West Indies.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1825 book says its range seems to be limited to the lands beyond the Mississippi, on the south-western frontier of the United States.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The book’s writer had one bird before him, a fine grown male. Mr. Titian Peale had shot it on 24 August, on the Canadian fork of the “Arkansaw” river.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "As a breeding bird it has spread eastward in the last 50 years.",
+      "on": [
+       "wp:Hybridization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "So has the western kingbird, in the same years.",
+      "on": [
+       "wp:Hybridization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1825 book says its chirping is much like a prairie dog’s. It fooled the members of Long’s party, who believed they were coming to a prairie-dog village.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is Oklahoma’s state bird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Before migration the birds roost together. Such a roost, or a flock on its way south, may hold up to a thousand birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, described it for science in 1789. He put it with the flycatchers and named it Muscicapa forficata.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He went by a French account of 1778, by the Comte de Buffon, of a specimen from Mexico.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1825 book heads its account with that same name, Muscicapa forficata.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it is counted among the kingbirds: a group of 13 species, which scientists name Tyrannus.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Of them, the western kingbird is its closest relative.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "People also call it the swallow-tailed flycatcher or the scissorstail.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Scientists split it into no subspecies.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a weight of 3.43 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it, and one hatchling’s figure by itself tells a child little"
+  },
+  {
+   "say": "The French account of 1778 came with a picture: an engraving coloured by hand, the work of François-Nicolas Martinet.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "left out for length; Its names has its four tiles"
+  },
+  {
+   "say": "The genus Tyrannus itself dates from 1799, when Lacépède set it up.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a fact about the genus, not about this bird"
+  },
+  {
+   "say": "Gmelin’s description stands in his own, enlarged edition of the Systema Naturae of Linnaeus.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; the year and the name he gave are told"
+  },
+  {
+   "say": "The opening of the article has the bird in two parts of the Americas, the northern and the central.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lines of Range say the same more exactly, state by state; said again it only made the part longer"
+  },
+  {
+   "say": "The 1825 book says the fourth feather of the row it measures is shorter out of all proportion.",
+   "on": [
+    "size3"
+   ],
+   "why": "the line on the row of feathers is long enough with its two measures"
+  },
+  {
+   "say": "The game card prints a wingspan of 38 cm, grassland as the habitat, and invertebrates and fruit as the food.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the nest from the card; the article’s wingspan of 38.1 cm stands on the ruler"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Scissor-tailed flycatcher”, the revision of 15 November 2026: no sentence speaks of either; one says that its breeding range has grown eastward, which the page tells. Wikidata, item Q1189983, as it stood on 6 October 2026: the status alone. Bonaparte, 1825, vol. 1, pp. 15–17: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The old name: the 1825 book (Bonaparte) calls the bird the Swallow-tailed Flycatcher, Muscicapa forficata. The lead says so where the page first quotes the book; Its names tells where the Latin name came from.",
+  "The map, the book’s fill: the book’s one statement of range puts the bird in the territories beyond the Mississippi that lie on the south-western frontier of the United States. By the rule of names the land named is filled whole, as its main part (the United States of 1825 had neither Alaska nor Hawaii). Whether these words are of the kind ruled on 7 Dec 2026 (the row “Western U. S.”) the writer was not sure; the guide’s rule of names draws the same land, so the fill stands either way. A question for the builder.",
+  "The map, the book’s rivers: the Arkansaw, the Canadian and the Platte, and the Canadian fork where the specimen was shot, are rivers and are not drawn. “Arkansaw” is the river here, not the state.",
+  "The map, the sentences’ fills: Texas, Oklahoma and Kansas are named outright as breeding states (clause “named”). Louisiana, Arkansas and Missouri are named for their western portions and are filled whole (clause “part”). Tennessee is filled whole for its west, which a sentence names with the east of Arkansas as the zone where this bird and the western kingbird breed and interbreed (clause “part”).",
+  "The map, Mexico: three places of the article name parts of Mexico that the map’s set does not have: its north-east as breeding land, its east for the journey, its south as the near end of the winter range. One land takes one kind on the map. It is filled whole as “Winters” for the south (clause “part”), and the line under the map names all three parts. Whether “Breeds” for the north-east should have stood instead is a question for the builder.",
+  "The map, New Mexico: the breeding sentence names only its far east, and names it as the western end of the breeding range. Two clauses meet (an end that joins the other fills; a small part that may be left unmarked). The narrower was followed: New Mexico is not marked as a breeding land, and the line under the map says so. It lies inside the book’s fill of the United States. A question for the builder.",
+  "The map, Central America: the opening of the article names it outright beside North America; the body names only Panama, as the far end of the winter range, which would stand apart from the other fills. The narrower clause was followed: nothing south of Mexico is filled, and the line under the map says that Panama is left plain. North America is not filled whole either: the body names its parts (states). A question for the builder.",
+  "The map, strays: the south of Canada and the West Indies are named only for strays (a hedge) and are left plain. Upstate New York, Georgia and Florida are named for strays too; they lie inside the book’s fill of the United States, and the line under the map says so.",
+  "Length: the article says a grown male may reach 38 cm, and in another sentence that many birds are reported at more than 40 cm. Both stand on one ruler, each row named for what its sentence says. The 1825 book’s eleven inches (about 28 cm) stand in a line, in the book’s own unit: the passage is a quotation and gives no metric figure.",
+  "The hedge of the 38 cm: in the sentence the words for “at most” stand before the figure in inches, not right before the metric one; the figure is shown as the sentence writes it, and the row’s name carries the hedge (“at his longest”).",
+  "Wingspan: the article has 38.1 cm, the game card 38 cm; the card’s is not shown.",
+  "Weight: the article gives an upper figure of 43 g; Wikidata has 39 g for a grown bird, with a source of its own. Both are shown. Wikidata’s 3.43 g at birth is not shown.",
+  "The clutch: the article has three to six eggs. Wikidata’s “litter size” of 4.2 is a number with a fraction, by its look a mean, and may not be shown as a count.",
+  "Wikidata’s 16 days on the eggs cites the Handbook of the Birds of the World, a work this site links and never copies; it is not shown, and the article gives no such figure.",
+  "The row of feathers (size3): the passage as held begins with the outermost one and does not say which feathers it measures (by its measures, those of the tail). The page says “a row of its feathers” and no more than the words carry.",
+  "The niche: the article’s word for what the two kinds may compete for is told in plain words, as a place in nature.",
+  "S3: no sentence of the article speaks of a status, the Red List or the IUCN. The status tile is Wikidata’s alone; status_read is empty.",
+  "Conservation is thin: the article names no threat and no count of birds (a note under the sources says so). Its one line is the eastward spread of the breeding range.",
+  "Food pictures: “insects” under the beetle (a stand-in, named under the pictures) and “berries” under the blackcurrant were both read before. The three kinds of insect that the article names have no picture and are said in a line.",
+  "Wikipedia’s own words: 28 are shown, all that 5% of a short article allows. So the flock of a thousand and the female’s shorter tail are told in lines and not as figures, and the legend names the states without the words for their parts.",
+  "Length: 59 statements and about 1,100 words on the face, above the 900 to 1,000 the guide names. The line under the map has to name eight lands and parts that the lines speak of and the map draws otherwise; the fixed lines of the sources take the rest."
+ ]
+}

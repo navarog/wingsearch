@@ -1,0 +1,26 @@
+{
+ "bird": "Tyrannus forficatus",
+ "files": {
+  "sections/wikipedia/Scissor-tailed_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Scissor-tailed_flycatcher",
+   "fetched": "2026-12-08T00:13:46Z",
+   "bytes": 174201,
+   "sha256": "898f870bb2109051616d646730e0bfc2bc2626bf5dfc23a22925bfe355057eeb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1189983.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1189983.json",
+   "fetched": "2026-12-05T02:46:53Z",
+   "bytes": 140406,
+   "sha256": "be13523376932afcec2d0d752808f09f5a87917313c2e55b1ae995e5482e458e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1189983.html": {
+   "url": "https://www.wikidata.org/wiki/Q1189983",
+   "fetched": "2026-12-08T00:13:57Z",
+   "bytes": 509354,
+   "sha256": "4e42d8170c809a4c941bdf23f9eb419009a44445e0e48c9f861e9be34926ff80",
+   "licence": "CC0 1.0"
+  }
+ }
+}
