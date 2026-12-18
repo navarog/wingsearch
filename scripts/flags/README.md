@@ -38,6 +38,7 @@ copies a `.jpg`.
 | `ro` | Romania | [File:Flag of Romania.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg) | Public domain | 120 × 80 |
 | `sr` | Serbia | [File:Flag of Serbia.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg) | Public domain | 120 × 80 |
 | `sv` | Sweden | [File:Flag of Sweden.svg](https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg) | Public domain | 128 × 80 |
+| `zh-Hans` | People's Republic of China | [File:Flag of the People's Republic of China.svg](https://commons.wikimedia.org/wiki/File:Flag_of_the_People's_Republic_of_China.svg) | Public domain, PD-PRC-exempt | 120 × 80 |
 
 `test/flags.test.mjs` holds this table to the record.
 
@@ -45,7 +46,9 @@ A flag stands for a country and a language is not one, so which flag a language 
 choice: here it is the flag of the country the language is named after, and for the two kinds of
 Portuguese the flag of Brazil and the flag of Portugal. The `pt` file from before the record shows
 Portugal's flag as well. Korean is named after Korea, which is two states today; its flag here is
-South Korea's.
+South Korea's. Chinese is written in two forms and is named after no one state: Chinese in
+simplified characters has the flag of the People's Republic of China, whose usage its texts
+follow.
 
 ## The twelve from before
 
@@ -93,7 +96,7 @@ CC0.** That is held in two ways:
   "public domain" or "CC0".
 
 A page that states another licence, or nothing that can be read, gets no entry. No licence box
-of the sixteen pages names a licence, and each page states public domain in its own words.
+of the seventeen pages names a licence, and each page states public domain in its own words.
 
 ### What a page's structured data says
 
@@ -103,8 +106,8 @@ text. Two of its lines are about rights, "copyright status" and "copyright licen
 `rights.structured` quotes the values of both, in the page's order, with an empty list where the
 page has no such line, and `--check <folder>` holds them to the page.
 
-- Ten pages say "public domain" under "copyright status" and have no line "copyright license":
-  `el fi hu id it nb pt-BR pt-PT ro sv`.
+- Eleven pages say "public domain" under "copyright status" and have no line "copyright license":
+  `el fi hu id it nb pt-BR pt-PT ro sv zh-Hans`.
 - Estonia's and South Korea's page have neither line.
 - Bulgaria's, the Czech and Latvia's page say "copyrighted, dedicated to the public domain by
   copyright holder" and "released into the public domain by the copyright holder". That is
@@ -145,11 +148,12 @@ the file is a symbol of. The file is Latvia's flag.
   box's first words, the item of the law that names flags or state symbols, and the box's
   conclusion, each as a string of its own.
 - `rights.also` is what the page says beside that statement, word for word: notices about laws
-  other than copyright. Fifteen of the sixteen pages carry the box "This image shows a flag, a
+  other than copyright. Sixteen of the seventeen pages carry the box "This image shows a flag, a
   coat of arms, a seal or some other official insignia. The use of such symbols is restricted in
   many countries. These restrictions are independent of the copyright status." The Czech and the
   Estonian page say that "in some instances the use" of the file "might be regulated by other
-  laws", the Czech page has a second box about symbols that some nations prohibit by law, and
+  laws", the Czech page and the page of the People's Republic of China's flag have a second box
+  about symbols that some nations prohibit by law, and
   some pages have a note of their own (Hungary's on the law about the use of flags, Sweden's on
   the law about the flag in a trademark). None of them is a condition of a licence, so none keeps
   a flag out; they are on record so that whoever shows a flag has read them. `--check <folder>`
@@ -166,7 +170,7 @@ A person writes the code, the country, the two addresses, the page's title and t
 `make` writes everything that is measured, and never a word of a page.
 
 Some statements are about one country's law ("in the public domain in Brazil", "in Finland",
-"in Indonesia", "in the Republic of Korea (South Korea)") and the record quotes them as they stand. Latvia's box quotes the law's list of
+"in Indonesia", "in the Republic of Korea (South Korea)", "in mainland China") and the record quotes them as they stand. Latvia's box quotes the law's list of
 works that are not protected and has the words "Public domain" only as its name. The page of
 Portugal's flag is headed "The factual accuracy of this file is disputed", which is about how the
 flag is drawn and not about its rights; the record does not quote it.

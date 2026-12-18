@@ -824,6 +824,64 @@
           "sha256": "d0dfc63cdc94e620db9b679d64feb09066cfa2fdb30ee8f7084c35a90b702bae"
         }
       }
+    },
+    {
+      "code": "zh-Hans",
+      "country": "People's Republic of China",
+      "page": {
+        "title": "File:Flag of the People's Republic of China.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People's_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:30:21Z",
+        "bytes": 213804,
+        "sha256": "714b942ccd3df85e1167c6a591283a5a25803c696f0194074025673581e92741"
+      },
+      "rights": {
+        "named": [
+          "Public domain",
+          "PD-PRC-exempt"
+        ],
+        "exempt": {
+          "PD-PRC-exempt": {
+            "longer": "Public domain in the People's Republic of China",
+            "closes": "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+          }
+        },
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship.",
+          "Copyright Law of the People's Republic of China: Article 5; This law shall not apply to:",
+          "This work is from any of the items above and is in the public domain in mainland China and possibly other jurisdictions."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status.",
+          "This image contains a symbol prohibited by law in some nations, owing to it being a representation of communism, socialism, or a similar governmental structure; or of an associated political party/organization:"
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg",
+        "fetched": "2026-12-18T07:47:17Z",
+        "bytes": 563,
+        "sha256": "5fce7409cd290e6b3c5ecd09c0d2c400ae459e3d59c6c0539793ac0e803d0179",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 488,
+          "sha256": "b08ced0f7325424b5484af4dc6605422d763f65b1a4b2358f07bbb3484d5aed2"
+        },
+        "jpg": {
+          "bytes": 2315,
+          "sha256": "f5b8c24c60457e780dec6230095d8de2fc557bb89e785533a3ecc26053069586"
+        }
+      }
     }
   ]
 }
