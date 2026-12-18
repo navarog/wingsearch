@@ -8968,10 +8968,18 @@ test('the words that tie a name are on the fetched pages, and a category a note 
 // and this list is typed: no second card gains the note without the list changing. Every other card's plate is tied
 // to its card's name as before ("every plate sits on the bird it was picked for", above).
 const ANOTHER_BIRD_CARDS = ['286']
+// The file of each such card whose own page says that it shows another bird (answered on 16 December 2026). What this
+// test holds of that plate it holds for as long as a record of that file is in the pack: the note is asked of a record
+// of that file, and of no other. A card can get another print, whose own page names the card's bird: a record of
+// card 286 that is of another file needs no such note, and must not carry one, since its page does not say so.
+const ANOTHER_BIRD_FILES = { 286: 'Dromaius parvulus.jpg' }
+const ofTheFileThatSaysSo = (id, record) => record?.scan?.file === ANOTHER_BIRD_FILES[id]
 const anotherBirdProblems = (records, heldBack, credits = manifest) => [
     ...Object.keys(records).filter(id => noteOf(records[id], 'another-bird') && !ANOTHER_BIRD_CARDS.includes(id))
         .map(id => `${id} ${records[id].bird}: the note "another-bird" on a card that is not on the list of the cards that may have it (${ANOTHER_BIRD_CARDS.join(', ')})`),
-    ...ANOTHER_BIRD_CARDS.filter(id => records[id] !== undefined && !(id in heldBack)).flatMap(id => {
+    ...ANOTHER_BIRD_CARDS.filter(id => records[id] !== undefined && noteOf(records[id], 'another-bird') && !ofTheFileThatSaysSo(id, records[id]))
+        .map(id => `${id} ${records[id].bird}: the note "another-bird" on a record of another file than the one whose page says that it shows another bird (${ANOTHER_BIRD_FILES[id]})`),
+    ...ANOTHER_BIRD_CARDS.filter(id => records[id] !== undefined && !(id in heldBack) && ofTheFileThatSaysSo(id, records[id])).flatMap(id => {
         const note = noteOf(records[id], 'another-bird')
         if (note === undefined) return [`${id} ${records[id].bird}: the plate is in the pack, its page says that it shows another bird than the card's, and its record has no note "another-bird"`]
         return (credits[id]?.notes ?? []).some(said => said.kind === 'another-bird' && said.bird === note.bird) ? []
@@ -8982,13 +8990,16 @@ test('a plate whose page says that it shows another bird than its card\'s is in 
     assert.deepEqual(anotherBirdProblems(everything, held), [])
     // The Emu's page, as its line of the held list quoted it while the plate was held back: the note quotes the page.
     const page = 'of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)'
-    const emu = { ...structuredClone(everything['286']), notes: [{ kind: 'another-bird', bird: 'Kangaroo Island Emu (Dromaius baudinianus)', quotes: [{ field: 'Description', words: page }] }] }
+    // The test's own record is of that file, whatever record of the card the pack has.
+    const firstPlate = structuredClone(everything['286'])
+    firstPlate.scan = { ...firstPlate.scan, file: ANOTHER_BIRD_FILES[286] }
+    const emu = { ...structuredClone(firstPlate), notes: [{ kind: 'another-bird', bird: 'Kangaroo Island Emu (Dromaius baudinianus)', quotes: [{ field: 'Description', words: page }] }] }
     const inThePack = Object.fromEntries(Object.entries(held).filter(([id]) => id !== '286'))
     const said = { ...manifest, 286: { notes: [{ kind: 'another-bird', bird: 'Kangaroo Island Emu (Dromaius baudinianus)' }] } }
     assert.deepEqual(anotherBirdProblems({ ...everything, 286: emu }, inThePack, said), [])
     // And the rule can fail. The plate in the pack with no note; with a note that its credit does not say; and the
     // note on another card, in the pack or held back.
-    const bare = structuredClone(everything['286'])
+    const bare = structuredClone(firstPlate)
     delete bare.notes
     assert.match(anotherBirdProblems({ ...everything, 286: bare }, inThePack, said).join('\n'),
         /^286 Emu: the plate is in the pack, its page says that it shows another bird than the card's, and its record has no note "another-bird"$/)
@@ -8997,6 +9008,13 @@ test('a plate whose page says that it shows another bird than its card\'s is in 
     const other = Object.keys(plates).find(id => !ANOTHER_BIRD_CARDS.includes(id))
     assert.match(anotherBirdProblems({ ...everything, [other]: { ...everything[other], notes: emu.notes } }, held).join('\n'),
         new RegExp(`^${other} .*: the note "another-bird" on a card that is not on the list of the cards that may have it \\(286\\)$`, 'm'))
+    // A record of card 286 that is of another file, whose own page names the card's bird: nothing is asked of it,
+    // in the pack or held back; and the note on it is refused, since its page does not say so.
+    const anotherPrint = { ...structuredClone(bare), scan: { ...bare.scan, file: 'Another print of the Emu.tif' } }
+    assert.deepEqual(anotherBirdProblems({ ...everything, 286: anotherPrint }, inThePack, manifest[286]?.notes ? { ...manifest, 286: {} } : manifest), [])
+    assert.deepEqual(anotherBirdProblems({ ...everything, 286: anotherPrint }, { ...inThePack, 286: { bird: 'Emu', why: 'The plate is to be looked at again.' } }), [])
+    assert.match(anotherBirdProblems({ ...everything, 286: { ...anotherPrint, notes: emu.notes } }, inThePack, said).join('\n'),
+        /^286 Emu: the note "another-bird" on a record of another file than the one whose page says that it shows another bird \(Dromaius parvulus\.jpg\)$/)
 
     await onTheMadeUpPlate(async ({ tried, refused }) => {
         // In its form the note passes, and the credit names the other bird in the page's words.
@@ -15657,12 +15675,17 @@ test('the numbers the READMEs and the project notes give for the pack are the re
 // says: the record then has the note "another-bird", which quotes the page, and the credit says it
 // ("a plate whose page says that it shows another bird than its card's is in the pack on card 286", above).
 const HELD_EMU = /card 286: its page says the plate is "([^"]+)", and that "([^"]+)"\)/
+// (Answered on 16 December 2026.) What this test holds of that plate, the plate of the file whose page says so, it
+// holds for as long as a record of that file is in the pack. A record of card 286 that is of another file, in the pack
+// or held back by a line of its own, is asked nothing; no text then says that the Emu's plate is held back for what
+// its page says.
 const emuProblems = (heldBack, records, texts) => {
-    const emu = heldBack['286']
+    const firstPlate = ofTheFileThatSaysSo('286', records['286'])
+    const emu = firstPlate ? heldBack['286'] : undefined
     if (emu === undefined) {
         return [
             ...Object.keys(texts).filter(path => HELD_EMU.test(texts[path])).map(path => `${path} says that the Emu's plate is held back for what its page says, and it is not held back`),
-            ...(records['286'] !== undefined && !noteOf(records['286'], 'another-bird') ? ['286: the Emu\'s plate is not held back, and its record has no note "another-bird"'] : []),
+            ...(firstPlate && !noteOf(records['286'], 'another-bird') ? ['286: the Emu\'s plate is not held back, and its record has no note "another-bird"'] : []),
         ]
     }
     const quoted = [...emu.why.matchAll(/"([^"]+)"/g)].map(passage => passage[1])
@@ -15684,7 +15707,8 @@ test('what the README and the project notes say of the Emu\'s page is what its l
     const line = { bird: 'Emu', why: 'The plate shows another bird than the card\'s. Its page says "of a made-up emu", and that "it came from elsewhere".', words: 'of a made-up emu' }
     const saying = { 'a guide': 'held back (the Emu\'s, card 286: its page says the plate is "of a made-up emu", and that "it came from elsewhere") and more.' }
     const silent = { 'a guide': 'held back for other things, and more.' }
-    const withNote = { 286: { bird: 'Emu', notes: [{ kind: 'another-bird' }] } }, without = { 286: { bird: 'Emu' } }
+    const scan = { file: ANOTHER_BIRD_FILES[286] }
+    const withNote = { 286: { bird: 'Emu', scan, notes: [{ kind: 'another-bird' }] } }, without = { 286: { bird: 'Emu', scan } }
     assert.deepEqual(emuProblems({ 286: line }, without, saying), [])
     assert.deepEqual(emuProblems({}, withNote, silent), [])
     // Held back, and a text does not say it, or says it in other words than the line's.
@@ -15694,6 +15718,14 @@ test('what the README and the project notes say of the Emu\'s page is what its l
     // In the pack, and a text still says that it is held back; or the record does not say what the page says.
     assert.match(emuProblems({}, withNote, saying).join('\n'), /^a guide says that the Emu's plate is held back for what its page says, and it is not held back$/)
     assert.match(emuProblems({}, without, silent).join('\n'), /^286: the Emu's plate is not held back, and its record has no note "another-bird"$/)
+    // A record of the card that is of another file: nothing is asked of it, in the pack or held back by a line of its
+    // own; and a text that still tells the first plate as held back is named.
+    const anotherPrint = { 286: { bird: 'Emu', scan: { file: 'Another print of the Emu.tif' } } }
+    assert.deepEqual(emuProblems({}, anotherPrint, silent), [])
+    assert.deepEqual(emuProblems({ 286: { bird: 'Emu', why: 'The plate is to be looked at again.' } }, anotherPrint, silent), [])
+    assert.match(emuProblems({}, anotherPrint, saying).join('\n'), /^a guide says that the Emu's plate is held back for what its page says, and it is not held back$/)
+    assert.match(emuProblems({ 286: { bird: 'Emu', why: 'The plate is to be looked at again.' } }, anotherPrint, saying).join('\n'),
+        /^a guide says that the Emu's plate is held back for what its page says, and it is not held back$/)
 })
 
 // The offline cache. Listing the plates in the service worker's asset group would put a hash line

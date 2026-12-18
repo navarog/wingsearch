@@ -3374,6 +3374,16 @@ this plate says"), and with a `bird` that the quoted words do not hold. One card
 card, and fails on card 286's plate in the pack without the note or with a credit that does not
 say it. Every other plate is tied to its card's name as before.
 
+**The note is asked of a record of the file whose page says so** (answered on 16 December 2026).
+A card can get another print, whose own page names the card's bird. The test names, beside the
+card, the file whose page says that it shows another bird (`ANOTHER_BIRD_FILES`), and what it
+holds of that plate it holds for as long as a record of that file is in the pack: the note in
+the record and in the credit while the plate is shown, and, in the test of what the guide and
+the project notes say of the Emu's page, the page's two passages while the plate is held back.
+Of a record of the card that is of another file it asks nothing, in the pack or held back by a
+line of its own; it fails on the note for another bird on such a record, and on a text that
+still tells the first plate as held back for what its page says. The list of the cards that may
+carry the note stands as it was, and no kind left the pack.
 **`scan-cuts-figure`: the scan ends before the figure does.**
 
 ```json

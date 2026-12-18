@@ -2261,6 +2261,8 @@ the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
 what the two say of the Emu's page is what the held list quotes of it,
+while a record of the file whose page says so is in the pack and held back,
+a record of the Emu's card that is of another file is asked nothing of it,
 no text says that nothing else of the site is under a ShareAlike licence,
 which the words of Wikipedia on the birds' pages are,
 and the three texts that speak of it say that nothing else changes licence,
@@ -20038,6 +20040,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one card may have it,
   the Emu's (card 286),
   by a list that `test/plates.test.mjs` types.
+  The note is asked of a record of the file whose page says so,
+  and of no other record of the card (answered on 16 December 2026):
+  the test names that file beside the card (`ANOTHER_BIRD_FILES`),
+  holds what it holds of that plate for as long as a record of that file is in the pack,
+  asks nothing of a record of the card that is of another file,
+  whose own page names the card's bird,
+  and fails on the note on such a record.
   `scan-cuts-figure`:
   the scan ends before the figure does;
   the note names the edge and the part of the bird beyond it,
