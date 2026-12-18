@@ -5181,6 +5181,14 @@ is in carries a copyright line of the volume's year, as a machine read its scan.
 the book names one publisher, and the volume's own title page prints another; both give a place
 in the United States." **It says no more**: not who holds a right, not that the line is in
 force, and not that it is not. The plate's ground is held by its own rules, as without the note.
+**A mark above a letter of a lettered name** (answered on 17 December 2026). A print can set a
+dot above a capital I of a caption. Where both readings give the caption with such dots, the
+record quotes it as they give it, and the import's comparison of a lettered name with a name of
+a list (`lettered()`: small letters, without the marks over letters that it knows) takes the
+capital I with a dot above it for the I: it knows that one mark more (`DOT_ABOVE`). No kind of
+note says it: a mark that both readings give and the record quotes is nothing a visitor has to
+be told. No fetched page says what the dots are, and no text of the pack says it. A mark that
+the comparison does not know is refused as before, and is added to the import first.
 ### A firm that the print letters as its one maker
 
 **`firm-lettered-alone`** (answered on 17 December 2026) is for a leaf of a book whose print

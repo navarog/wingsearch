@@ -12550,6 +12550,41 @@ test('a note says that the print letters one line of a maker, a firm, and nobody
     assert.notEqual(onAFile.code, 0, 'the note was taken on a file of Wikimedia Commons')
     assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive, whose record names the firm'))
 })
+// A mark above a letter of a lettered name (answered on 17 December 2026). A print can set a dot above a capital I
+// of a caption; both readings then give the caption with the dots, and the record quotes it as they give it. The
+// import's comparison of a lettered name with a name of a list (small letters, without the marks over letters that it
+// knows) knows that one mark more: a capital I with a dot above it is the I. No kind of note is built for it: a mark
+// that both readings give and the record quotes is nothing a visitor has to be told, and no fetched page says what
+// the dots are. Shown on the made-up leaf with the note for a name that a list ties.
+test('the comparison of a lettered name takes a capital I with a dot above it for the plain letter, and no other mark that it does not know', needsPython, async () => {
+    const DOT = '\u0130', BAR = '\u012a'      // a capital I with a dot above it, and one with a bar above it
+    const dotted = `ARDEA M${DOT}NOR.`
+    const lettered = (caption, change = () => {}) => withNote('name-tie-list', (note, plate) => {
+        plate.read.name = [...plate.read.name.filter(entry => entry.on !== 'plate'), { on: 'plate', words: caption }]
+        note.readings = [caption, caption]
+        change(note, plate)
+    })
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // The caption without the dots passes, as before; with a dot above its capital I, as both readings give it, it
+        // passes too, and the credit gives the name as the note has it, without the dot.
+        const [plainCaption, taken] = await Promise.all([tried(lettered('ARDEA MINOR.')), tried(lettered(dotted))])
+        assert.equal(plainCaption.code, 0, plainCaption.stderr)
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea minor' }])
+        assert.deepEqual(taken.written.credits[MADE_UP_ID], plainCaption.written.credits[MADE_UP_ID])
+        // And the comparison can fail, as before.
+        await refused([
+            ['a caption with a mark that the comparison does not know', lettered(`ARDEA M${BAR}NOR.`), /"notes" \(name-tie-list\): /],
+            ['a caption with another letter beside the dot', lettered(`ARDEA M${DOT}NER.`), /"notes" \(name-tie-list\): /],
+            ['a quote with the dot beside readings without the name', lettered(dotted, note => { note.readings = ['ARDEA MAJOR.', 'ARDEA MAJOR.'] }),
+                /"notes" \(name-tie-list\): the two readings of the plate's lettering do not both hold 'Ardea minor'/],
+        ])
+    })
+    // The mark is one mark of the import's comparison, written once.
+    const source = read(script)
+    assert.match(source, /^DOT_ABOVE = '\\u0307'$/m, 'the one mark more that the comparison knows')
+    assert.match(source, /'ñ': 'n', DOT_ABOVE: ''\}\.get\(letter, letter\) for letter in words\)/, 'the comparison takes the mark out of a lettered name')
+})
 // What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
 // the file shows a table of the file's embedded data; rows of it name a library as the file's provider, its source and
 // its author, and two rows hold addresses on that library's site, under words that speak of a copyright statement and

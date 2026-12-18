@@ -3917,6 +3917,13 @@ with a sentence that says who of the firm worked on the print or that the firm d
 beside the note for a maker's line that the scan cuts off,
 twice in a record,
 and on a file of Wikimedia Commons.
+It runs the import on a caption with a dot above a capital I,
+on the made-up leaf of a book with the note for a name that a list ties:
+which passes with the caption quoted as both readings give it,
+with the credit it has without the dot,
+and is refused with a mark that the comparison does not know,
+with another letter beside the dot,
+and with readings that do not hold the name.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22119,6 +22126,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COPYRIGHT_LINE_IN_PRINT` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Bronzed Cowbird's plate (card 52) carries the note since 18 December 2026, which came into the pack with it.
+  **A mark above a letter of a lettered name is no kind of note** (answered on 17 December 2026).
+  A print can set a dot above a capital I of a caption, and both readings then give the caption with the dots.
+  The record quotes the caption as both readings give it,
+  and the import's comparison of a lettered name with a name of a list,
+  which reads a name in small letters and without the marks over letters that it knows,
+  knows that one mark more (`DOT_ABOVE` in `import-plates.py`):
+  a capital I with a dot above it is the I. The import says of every record that the pack had what it said before the mark.
+  No note is built: a mark that both readings give and the record quotes is nothing a visitor has to be told, no fetched page says what the dots are, and no text of the pack says it.
+  A caption with a mark that the comparison does not know is refused as before.
   **One more kind of 17 December 2026 is for a firm that the print letters as its one maker.**
   `firm-lettered-alone`:
   the print of a leaf of a book letters one line of a maker,

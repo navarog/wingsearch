@@ -2670,11 +2670,16 @@ def quotes_problems(kind, note, needed=True):
     return []
 
 
+# The mark of a dot above a letter, as it follows the small letter where a print sets a dot above a capital I and the
+# word is written in small letters (answered on 17 December 2026): a lettered name with such dots is the name without them.
+DOT_ABOVE = '\u0307'
+
+
 def unmarked(words):
     """Words without the marks over their letters and the strokes through them, to tell one name in two spellings."""
     return ''.join({'ø': 'o', 'ö': 'o', 'ó': 'o', 'ô': 'o', 'ò': 'o', 'ä': 'a', 'á': 'a', 'à': 'a', 'â': 'a', 'å': 'a', 'é': 'e', 'è': 'e',
                     'ê': 'e', 'ë': 'e', 'ü': 'u', 'ú': 'u', 'ù': 'u', 'û': 'u', 'í': 'i', 'ì': 'i', 'î': 'i', 'ï': 'i', 'ç': 'c',
-                    'ñ': 'n'}.get(letter, letter) for letter in words)
+                    'ñ': 'n', DOT_ABOVE: ''}.get(letter, letter) for letter in words)
 
 
 def lettered_makers(record):
