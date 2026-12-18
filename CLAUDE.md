@@ -20510,6 +20510,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and where its record stands on a ground that the import takes;
   whether the look was made and what it found is read from the papers of the plate's making,
   and is no part of a record or of a test.
+  Such a look stands as the look this rule asks for where it was made after the plate was made (answered on 17 December 2026):
+  by fresh eyes that had no part in the plate's making or mending and apart from it,
+  in a piece of work of its own that was read over as the making of a plate is,
+  and written down as every such look is;
+  a look by the one who made or mended the plate does not stand.
   `file-data-software`:
   the note quotes,
   each from the plate's own page,

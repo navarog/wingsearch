@@ -2754,7 +2754,11 @@ that says what was changed. A page can say nothing, in its file history or under
 while the data stored in the file, which the page shows in a table, name an image editor as the
 software used. Such a file is shown only where a look for a sign of a change in the picture was
 made and written down by fresh eyes when the plate was made, apart from the making, and found
-none, and where its record stands on a ground that the import takes. The credit then says what the
+none, and where its record stands on a ground that the import takes. Such a look stands as the look
+this rule asks for where it was made after the plate was made (answered on 17 December 2026): by
+fresh eyes that had no part in the plate's making or mending and apart from it, in a piece of work of
+its own that was read over as the making of a plate is, and written down as every such look is; a look
+by the one who made or mended the plate does not stand. The credit then says what the
 data name and that the page says nothing of a change to the picture (the note
 `file-data-software`: "A credit says what is not known", below), and no more: neither that the
 picture was changed nor that it was not. Whether such a look was made and what it found is no
