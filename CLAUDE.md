@@ -3875,6 +3875,32 @@ with nothing quoted,
 with a sentence that says whose signature it is or a name typed into it,
 and twice in a record;
 and it holds the kind's sentence to its one place and to saying neither a letter nor whose the signature is.
+It runs the import on that kind's second form,
+for a signature of which both readings give pieces alike,
+on the made-up leaf of a book,
+whose record is made to name its painter by the book's preface and to quote the signature in pieces:
+which passes with where the signature stands and the form in its credit,
+also where one reading doubts no letter,
+and is refused with a doubted letter outside square brackets in the record's quote of the signature,
+with the signature quoted whole beside its pieces or not quoted,
+with readings that differ in a letter that neither doubts,
+with a bracket that holds two letters,
+with a question mark in a reading,
+with two readings that doubt no letter,
+with readings that give no piece alike,
+with one reading,
+with a credit's name that the quoted words of the book do not hold,
+without a field of the record of the book or with one that names somebody else,
+with words of another book,
+with nothing quoted,
+on a credit that names nobody,
+on a ground that rests on a maker for whom the record quotes no year of death or quotes one for somebody else,
+without a place or with a place that gives a letter,
+on a record that quotes a maker's line read on the plate,
+beside the note for a picture on which no maker's line was found,
+with a sentence that says that the signature is the credited one's or the pieces typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
 It runs the import on the kind for what the print itself says of rights and of its publisher beside the record of its book,
 on the made-up plate that stands on its year and its place,
 whose book record states no rights:
@@ -22200,6 +22226,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SIGNATURE_IN_DOUBT` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Mountain Chickadee's plate (card 171) carries a note of its first form since 18 December 2026, which came into the pack with it.
+  **That kind has a second form,
+  `pieces`,
+  for a signature of which both readings give pieces alike** (answered on 17 December 2026):
+  the note has the signature as each of two readers read it,
+  each letter that the reader doubts in square brackets,
+  one letter a bracket;
+  without their brackets the two readings are the same signs,
+  and the pieces that both give letter for letter are what is left between the letters that either doubts (`pieces_both_give()` in `import-plates.py`);
+  the record quotes the signature as read on the plate in those pieces and in nothing else,
+  so that no letter that a reading doubts is given outside square brackets;
+  the credit names somebody,
+  on a leaf of a book:
+  a quote of a text of the scan of the plate's own book holds the credit's name whole,
+  and a field of the record of that book holds every word of it;
+  where the ground rests on who made the plate,
+  the record quotes that maker's year of death;
+  the credit is given where the signature stands and the form,
+  and its sentence,
+  the kind's second wording,
+  says that two readings give pieces of the signature alike and doubt other letters,
+  that it is not given whole,
+  and that the credit's name rests on the text of the plate's own book,
+  as a machine read its scan,
+  and on the record of that book (`NOTE_SIGNATURE_IN_DOUBT_PIECES` in `plates.service.ts`, a row of the translators' sheets that no language has translated).
+  It gives no letter and does not say that the signature is the credited one's.
+  The import refuses the form on a file of Wikimedia Commons,
+  on a credit that names nobody,
+  with a letter of the signature that the record quotes outside the pieces,
+  with readings that differ in a letter that neither doubts,
+  with a bracket that holds more than one letter or another mark of a doubt,
+  with two readings that doubt no letter or give no piece alike,
+  with a credit's name that no quoted words of the book's text hold whole or no quoted field of the book's record holds,
+  on a ground that rests on a maker for whom the record quotes no year of death,
+  on a record that quotes a maker's line read on the plate,
+  beside another note on who made the picture,
+  and with a name,
+  a letter or a sentence typed into it.
+  No line of the first form changed, and no plate came in with the form itself.
   **One more kind of 17 December 2026 is for what the print itself says of rights and of its publisher beside the record of its book.**
   `copyright-line-in-print`:
   the record of a book at the Internet Archive has no field on rights,

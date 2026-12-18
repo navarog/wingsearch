@@ -8467,7 +8467,10 @@ def published_on_a_notice(record):
 # each way the readings stand. A form that comes later is added here with its own rule, and no line of a form that
 # stands changes.
 SIGNATURE_NOT_READ = 'not-read'
-SIGNATURE_FORMS = (SIGNATURE_NOT_READ,)
+# The second form (answered on 17 December 2026): pieces of the signature that both readings give letter for letter,
+# where each reading marks the letters it doubts in square brackets.
+SIGNATURE_PIECES = 'pieces'
+SIGNATURE_FORMS = (SIGNATURE_NOT_READ, SIGNATURE_PIECES)
 # A word of a reading that begins with a capital and goes on with a letter: a name, or a piece of one.
 A_NAME_OR_A_PIECE = re.compile(r"(?<![^\W\d_])[A-ZÀ-ÖØ-Þ][^\W\d_]")
 # A letter that a reading names by itself ("the F", "a crossed t"): a letter that stands alone as a word, but for the
@@ -8476,6 +8479,138 @@ A_LETTER_NAMED = re.compile(r"(?<![\w'’-])(?![aI](?![\w'’-]))[^\W\d_](?![\w'
 # The kinds that say what was not read, or not found, of who made the picture: one note says it.
 ON_WHO_MADE_THE_PICTURE = (MAKER_UNSURE, MAKER_LINE_UNREAD, MAKER_NOT_LETTERED, MAKER_BY_SIGNATURE, MAKER_BY_PAGE_LINES_UNREAD,
                            MAKER_LINES_IN_DOUBT, INITIALS_NOT_READ, MAKER_INITIAL_UNSURE)
+
+
+# One letter that a reading doubts, in square brackets.
+ONE_DOUBTED_LETTER = re.compile(r'\[[^\W\d_]\]')
+
+
+def pieces_both_give(readings):
+    """The pieces of a lettering that both of two readings give letter for letter. Each reading marks a letter it
+    doubts in square brackets; without their brackets the two readings are the same signs; and a letter that either
+    reading doubts stands in no piece. None where the two readings, without their brackets, are not the same."""
+    signs = []
+    for reading in readings:
+        plain_signs, doubts, inside = [], [], False
+        for sign in reading:
+            if sign in '[]':
+                inside = sign == '['
+            else:
+                plain_signs.append(sign)
+                doubts.append(inside)
+        signs.append((''.join(plain_signs), doubts))
+    (one, doubts), (other, more) = signs
+    if one != other:
+        return None
+    pieces, piece = [], ''
+    for sign, doubted, also in zip(one, doubts, more):
+        if doubted or also:
+            pieces.append(piece)
+            piece = ''
+        else:
+            piece += sign
+    pieces.append(piece)
+    return [piece.strip() for piece in pieces if piece.strip()]
+
+
+def signature_pieces_problems(record, note, kinds):
+    """The second form of a note on a signature that two readings do not give whole or alike ("as": "pieces",
+    answered on 17 December 2026): both readings give pieces of the signature letter for letter.
+
+    "where" says where on the picture the signature stands, as in the first form. "readings" are the signature as
+    each of two readers read it, each letter that the reader doubts in square brackets, one letter a bracket. Without
+    their brackets the two readings are the same signs: readings that differ in a letter that neither doubts give no
+    piece, and are another form's. At least one reading doubts a letter: a signature that both read whole is quoted
+    as read on the plate and needs no note. The pieces that both give (pieces_both_give()) are what the record quotes
+    as read on the plate under "read.artist", joined by " / ", and nothing else of the signature is quoted there: no
+    letter that a reading doubts is given outside square brackets.
+
+    The form is for a leaf of a book whose credit names somebody. "quotes" are words of a text of the scan of the
+    plate's own book ("in") and fields of the record of that book ("field"). A quote of the text holds the credit's
+    name whole, and a field of the record holds every word of it: the sentence says that the name rests on both.
+    Where the ground rests on who made the plate (GROUNDS_ON_THE_MAKERS), the record quotes that maker's year of
+    death under "read.died": a signature in pieces gives nobody a year. The record quotes no maker's line of the
+    print as read on the plate, and has no other note on who made the picture.
+
+    The credit is given where the signature stands and the form. Its sentence says that two readings give pieces of
+    the signature alike and doubt other letters, that it is not given whole, and that the credit's name rests on the
+    text of the plate's own book and on the record of that book: not that the signature is the credited one's."""
+    kind, found = note['kind'], []
+    where, readings, artist = text(note.get('where')), note.get('readings'), text(record.get('artist'))
+    read = record.get('read') or {}
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    words_of = lambda words: re.findall(r'[^\W\d_]+', plain(words).lower())
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the form "{SIGNATURE_PIECES}" is for a leaf of a book at the {ARCHIVE}, whose own book and '
+                     f'its record name the one the credit names')
+    if not where:
+        found.append(f'"notes" ({kind}): "where", where on the picture the signature or the word stands, in plain words')
+    elif not PART_OF_A_BIRD.fullmatch(where) or A_LETTER_ALONE.search(where):
+        found.append(f'"notes" ({kind}): "where" is {note["where"]!r}: a place on the picture in at most twelve plain words, small '
+                     f'letters, with no full stop, figure or bracket and no letter that stands alone')
+    pieces = None
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the signature as each of two readers, apart, read it, each doubted letter in '
+                     f'square brackets: two readings')
+    else:
+        stray = [reading for reading in readings if DOUBT_MARK.search(ONE_DOUBTED_LETTER.sub('', reading))]
+        pieces = pieces_both_give(readings)
+        if stray:
+            found.append(f'"notes" ({kind}): {stray[0]!r}: a reading marks a letter it doubts in square brackets, one letter a '
+                         f'bracket, and has no other mark of a doubt')
+        elif pieces is None:
+            found.append(f'"notes" ({kind}): without their brackets the two readings are not the same ({readings[0]!r} and '
+                         f'{readings[1]!r}): readings that differ in a letter that neither doubts give no piece, and a form for '
+                         f'readings that differ gives no letter')
+        elif not any(ONE_DOUBTED_LETTER.search(reading) for reading in readings):
+            found.append(f'"notes" ({kind}): neither reading doubts a letter: a signature that both readers read whole is quoted as '
+                         f'read on the plate, and no note says that it is not given whole')
+        elif not pieces:
+            found.append(f'"notes" ({kind}): the two readings give no piece alike: a signature of which no piece was read has the '
+                         f'form "{SIGNATURE_NOT_READ}"')
+        else:
+            on_the_plate = [text(entry.get('words')) for entry in read.get('artist') or [] if isinstance(entry, dict) and entry.get('on') == 'plate']
+            if on_the_plate != [' / '.join(pieces)]:
+                found.append(f'"notes" ({kind}): "read.artist" quotes the signature as read on the plate ("on": "plate") in the pieces '
+                             f'that both readings give, {" / ".join(pieces)!r}, and in nothing else ({on_the_plate}): no letter that a '
+                             f'reading doubts is given outside square brackets')
+    if artist == ARTIST_NOT_NAMED or not artist:
+        found.append(f'"notes" ({kind}): the credit names nobody: the form "{SIGNATURE_PIECES}" is for a credit that names the one '
+                     f'whom the quoted words name')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and artist and artist != ARTIST_NOT_NAMED:
+        quotes = note_quotes(note)
+        of_the_text = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                           or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+        of_the_record = lambda quote: bool(text(quote.get('field'))) and 'in' not in quote
+        name = words_of(artist)
+        in_order = lambda words: ' '.join(name) in ' '.join(words_of(words))
+        if not all(of_the_text(quote) or of_the_record(quote) for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of a text of the scan of the plate\'s own book ("in": its address) '
+                         f'or of the record of that book, each with its field ("field"), and of no other page')
+        elif not any(of_the_text(quote) and in_order(quote['words']) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book hold the credit\'s name, '
+                         f'{artist}, whole: a credit\'s name that the quoted words do not hold rests on nothing')
+        elif not any(of_the_record(quote) and all(word in words_of(quote['words']) for word in name) for quote in quotes):
+            found.append(f'"notes" ({kind}): no field quoted from the record of the plate\'s own book holds the credit\'s name, '
+                         f'{artist}: the sentence says that the name rests on the book\'s text and on its record')
+    if record.get('ground') in GROUNDS_ON_THE_MAKERS and not any(
+            isinstance(entry, dict) and text(entry.get('who')) == artist and isinstance(entry.get('died'), int) and text(entry.get('words'))
+            for entry in read.get('died') or []):
+        found.append(f'"notes" ({kind}): the ground "{record.get("ground")}" rests on who made the plate and on when they died, and '
+                     f'the record quotes no year of death for {artist or "the maker"} ("read.died"): a signature in pieces gives '
+                     f'nobody a year')
+    if lettered_makers(record):
+        found.append(f'"notes" ({kind}): the record quotes a maker\'s line as read on the plate ({lettered_makers(record)[0]!r}): '
+                     f'the note is for a picture that bears a signature and no such line')
+    beside = [other for other in ON_WHO_MADE_THE_PICTURE if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": one note says what was not read of who made the picture')
+    if set(note) - {'kind', 'as', 'where', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "as", "where", "readings" and "quotes", and nothing else: no name, no letter and no '
+                     f'sentence on whose signature it is is typed into a note')
+    return found
 
 
 def signature_in_doubt_problems(record, note, kinds):
@@ -8506,6 +8641,9 @@ def signature_in_doubt_problems(record, note, kinds):
     if form not in SIGNATURE_FORMS:
         found.append(f'"notes" ({kind}): "as", how the two readings stand, one of: {", ".join(SIGNATURE_FORMS)}')
         return found
+    if form == SIGNATURE_PIECES:
+        # the second form has a rule of its own, and no line of the first form's rule reads its note
+        return signature_pieces_problems(record, note, kinds)
     if not where:
         found.append(f'"notes" ({kind}): "where", where on the picture the signature or the word stands, in plain words')
     elif not PART_OF_A_BIRD.fullmatch(where) or A_LETTER_ALONE.search(where):

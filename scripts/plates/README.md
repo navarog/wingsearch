@@ -5154,6 +5154,40 @@ signature is**, also where a category of the page names a painter: a category is
 volunteers file a page under, and it does not say what the one it names did for this picture.
 No plate came in with the kind itself, and the form is shown on the made-up plate that stands
 on its year and its place.
+**The second form, `"as": "pieces"`, is for a signature of which both readings give pieces
+alike** (answered on 17 December 2026). The two readings give the signature with each letter
+that the reader doubts in square brackets, one letter a bracket. Without their brackets the two
+are the same signs; a letter that either reader doubts stands in no piece, and what is left
+between such letters are the pieces that both give letter for letter (`pieces_both_give()`).
+
+```json
+"artist": "Ann Example",
+"read": { "artist": [{ "in": "<a text of the plate's own book>", "words": "Miss Ann Example, artist and naturalist, has made the plates" },
+                     { "on": "plate", "words": "n Ex / mple." }] },
+"notes": [{ "kind": "signature-in-doubt", "as": "pieces", "where": "in its lower right corner",
+            "readings": ["[A]nn Ex[a]mple.", "A[n]n Ex[a]mple."],
+            "quotes": [{ "in": "<the same text>", "words": "Miss Ann Example, artist and naturalist, has made the plates" },
+                       { "field": "creator", "words": "Example, Ann, 1815-1890" }] }]
+```
+
+The record quotes the signature as read on the plate in those pieces, joined by " / ", and in
+nothing else: **no letter that a reading doubts is given outside square brackets**, in the
+record or in the credit. Readings that differ in a letter that neither doubts give no piece and
+are refused, and so is a pair of readings that doubts no letter: a signature that both readers
+read whole is quoted as read on the plate and needs no note. **The credit of this form names
+somebody**, on a leaf of a book: a quote of a text of the scan of the plate's own book holds
+the credit's name whole, and a field of the record of that book holds every word of it. Where
+the ground rests on who made the plate, the record quotes that maker's year of death
+(`read.died`): a signature in pieces gives nobody a year. The import refuses the form on a file
+of Wikimedia Commons, on a credit that names nobody, with a credit's name that the quoted words
+do not hold, on a record that quotes a maker's line of the print, beside another note on who
+made the picture, and with anything typed into it. The credit is given where the signature
+stands and the form, and its sentence says: "The picture bears a signature …. Two readings of
+the scan, made apart, give pieces of it alike, letter for letter, and each doubts other
+letters, so it is not given whole. That the picture is by the one the credit names rests on the
+text of the plate's own book, as a machine read its scan, and on the record of that book." It
+gives no letter, and it does not say that the signature is the credited one's. No line of the
+first form changed, and no plate came in with the form itself.
 ### A copyright line that the print carries and the record of the book does not have
 
 **`copyright-line-in-print`** (answered on 17 December 2026) is for a leaf of a journal on the
