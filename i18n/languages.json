@@ -25,5 +25,6 @@
   { "code": "ro", "name": "română", "english": "Romanian", "dir": "ltr", "state": "listed" },
   { "code": "bg", "name": "български", "english": "Bulgarian", "dir": "ltr", "state": "listed" },
   { "code": "el", "name": "Ελληνικά", "english": "Greek", "dir": "ltr", "state": "listed" },
-  { "code": "ko", "name": "한국어", "english": "Korean", "dir": "ltr", "state": "listed", "offer": "이 사이트는 기계 번역으로 한국어로도 제공됩니다." }
+  { "code": "ko", "name": "한국어", "english": "Korean", "dir": "ltr", "state": "listed", "offer": "이 사이트는 기계 번역으로 한국어로도 제공됩니다." },
+  { "code": "zh-Hans", "name": "简体中文", "english": "Simplified Chinese", "dir": "ltr", "state": "listed", "offer": "本站也提供简体中文版本，为机器翻译。" }
 ]
