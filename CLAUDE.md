@@ -3050,6 +3050,26 @@ with nothing quoted,
 with words of another page,
 with words of the page that do not name the card's bird,
 and twice in a record.
+It runs the import on that kind's second form,
+for a note that has what the plate's legend calls the picture's figure,
+on the made-up leaf of a book:
+which passes with the two numbers and the legend's words in its credit,
+also without the print's full stop after the numbers and with a line that names the card's bird by its English name,
+and is refused in the first form with a line that has a full stop after its number,
+with a number that the two readings do not give alike,
+with a figure that is no number,
+with words of a legend's line whose number is not the figure's,
+with the number of another figure's line,
+with a part of the line's words or with none,
+with a line for the figure without a name,
+with a name in that line that the record's own tie does not give the card's bird,
+with a line for the figure that the record does not quote as read on the plate,
+with a name of which a reading doubts a letter,
+with a legend that leaves a figure out,
+with one reading,
+with a sentence on the other figures typed into it,
+and with nothing quoted;
+and it holds the second wording to its three places and to saying nothing of the other figures.
 It runs the import on the kind for a year of which the page does not say whether it is the plate's or its volume's,
 on the made-up leaf of a book:
 which passes with the kind alone in its credit,
@@ -20846,6 +20866,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   That the legend has no more lines than the note gives is for whoever writes the record: the import reads no print.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ONE_FIGURE_OF_SEVERAL` in `plates.service.ts`).
   No plate came in with the kind itself.
+  **That kind has a second form** (answered on 17 December 2026),
+  for a note that also has what the plate's legend calls the picture's figure (`legend`):
+  the words of the legend's line for the figure's number after that number,
+  as both readings give them.
+  The lines of that form may carry the full stop that the print sets after each number,
+  because a legend is written as it was read;
+  the first form's lines carry none,
+  and no word of the first form changed.
+  Everything else is held as in the first form.
+  The credit is given the legend's words beside the two numbers,
+  and its sentence,
+  the kind's second wording,
+  says how many numbered figures the plate shows,
+  by which printed number the card's bird is the one that was cut,
+  and what the legend calls it;
+  it says nothing of the other figures,
+  whose names stand in the credit's own line where the record has them under `also`.
+  The import refuses the form with a number that the two readings do not give alike,
+  with words under `legend` that are not the words of the line for the figure's number,
+  with a name in that line that the record's own tie does not give the card's bird,
+  and with everything the first form refuses of a legend.
+  Its second wording is a row of the translators' sheets that no language has translated (`NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND` in `plates.service.ts`).
+  No plate came in with the form itself.
   **The note on a maker's line that was not read for certain has a second form** (`maker-unsure`),
   for a line of which what was read for certain fits none of the names the credit gives:
   the page's field names the people of the book and does not say who made this plate,

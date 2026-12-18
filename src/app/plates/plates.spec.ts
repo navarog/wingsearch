@@ -66,6 +66,7 @@ import {
   NOTE_FILE_DATA_TERMS_OF_USE,
   NOTE_MAKER_INITIAL_UNSURE,
   NOTE_NO_KNOWN_RESTRICTIONS,
+  NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2495,6 +2496,37 @@ describe('historical plates', () => {
           expect(groundFacts(noted(terms), lost)).toEqual([told])
         })
       })
+      // The second wording of the kind for one numbered figure of a sheet of several (answered on 17 December 2026):
+      // for a note that has what the plate's legend calls the picture's figure.
+      describe('one numbered figure of a plate of several, with what the legend calls it', () => {
+        const sixth: PlateNote = { kind: 'one-figure-of-several', figure: '6', figures: '7', legend: 'MOUNTAIN CHICKADEE' }
+        const told = 'The plate shows 7 numbered figures of birds. This card\'s bird is the one the print numbers 6, '
+          + 'the figure that was cut out for this picture; the plate\'s legend calls it “MOUNTAIN CHICKADEE”.'
+
+        it('says how many figures the plate shows, which number was cut, and what the legend calls it', () => {
+          expect(groundFacts(noted(sixth), english)).toEqual([told])
+          expect(NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND.match(/\{\w+\}/g)).toEqual(['{figures}', '{figure}', '{legend}'])
+          // It says nothing of the other figures.
+          expect(told).not.toMatch(/other|races|another kind|was not read/)
+        })
+
+        it('is the first wording for a note without what the legend calls the figure', () => {
+          const plain: PlateNote = { kind: 'one-figure-of-several', figure: '6', figures: '7' }
+          expect(groundFacts(noted(plain), english)[0]).toContain('This picture is figure 6 of the 7 on its sheet')
+        })
+
+        it('puts the three things where a language\'s own sentence has their places', () => {
+          const german = 'Figur {figure} von {figures}; die Legende nennt sie „{legend}“.'
+          expect(groundFacts(noted(sixth), words => words === NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND ? german : words))
+            .toEqual(['Figur 6 von 7; die Legende nennt sie „MOUNTAIN CHICKADEE“.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the three places', () => {
+          const lost = 'Figur {figure} von {figures}.'
+          expect(groundFacts(noted(sixth), words => words === NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND ? lost : words)).toEqual([told])
+        })
+      })
+
       // A file whose page says of rights only that no copyright restrictions are known (answered on 15 December 2026).
       describe('a file whose page says of rights only that no copyright restrictions are known', () => {
         const notice: PlateNote = { kind: 'no-known-restrictions' }

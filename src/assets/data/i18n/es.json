@@ -16240,6 +16240,9 @@
     },
     "The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929.": {
       "Translated": null
+    },
+    "The plate shows {figures} numbered figures of birds. This card's bird is the one the print numbers {figure}, the figure that was cut out for this picture; the plate's legend calls it \u201c{legend}\u201d.": {
+      "Translated": null
     }
   },
   "parameters": {

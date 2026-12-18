@@ -221,7 +221,7 @@ export type PlateNote =
   | { kind: 'maker-lines-in-doubt', did: string }
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'year-plate-or-volume' }
-  | { kind: 'one-figure-of-several', figure: string, figures: string }
+  | { kind: 'one-figure-of-several', figure: string, figures: string, legend?: string }
   | { kind: 'author-not-credited', author: string, called: string }
   | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
   | { kind: 'maker-or-direction', maker: string, assistant?: true }
@@ -1119,6 +1119,19 @@ export const NOTE_MAKER_INITIAL_UNSURE = phrase('The print\'s small line names t
 export const NOTE_NO_KNOWN_RESTRICTIONS = phrase('The page of this scan says of rights only that no copyright restrictions are known: it does not say that the plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it is from gives its year and its place of publication, in the United States before 1929.')
 
 /**
+ * The second wording of the kind for one numbered figure of a sheet of several (answered on 17
+ * December 2026): for a note that has what the plate's legend calls the picture's figure (`legend`),
+ * as two readings give that line alike. `{figures}` is how many figures the legend numbers,
+ * `{figure}` the printed number of the figure that was cut out, and `{legend}` the words of the
+ * legend's line for that number, as they are lettered. The sentence says how many figures the plate
+ * shows, by which printed number the card's bird is the one that was cut, and what the legend calls
+ * it. It says nothing of the other figures: the names of the plate's other birds stand in the
+ * credit's own line where the record has them.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND = phrase('The plate shows {figures} numbered figures of birds. This card\'s bird is the one the print numbers {figure}, the figure that was cut out for this picture; the plate\'s legend calls it “{legend}”.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1196,6 +1209,10 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_VOLUME, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card }, third: { place: '{volume}', fill: note.volume } }
   if (note.kind === 'name-tie-catalogue-plate' && note.card !== undefined)
     return { text: NOTE_NAME_TIE_CATALOGUE_PLATE_LETTERED, place: '{name}', fill: note.name, second: { place: '{card}', fill: note.card } }
+  if (note.kind === 'one-figure-of-several' && note.legend !== undefined) {
+    // eslint-disable-next-line max-len
+    return { text: NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND, place: '{figure}', fill: note.figure, second: { place: '{figures}', fill: note.figures }, third: { place: '{legend}', fill: note.legend } }
+  }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
     const places = { place: '{number}', fill: note.number, second: { place: '{book}', fill: note.book } }
     return note.older === undefined ? { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, ...places }

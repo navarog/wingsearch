@@ -2119,6 +2119,9 @@ YEAR_IN_FIGURES = re.compile(r'(?<!\d)1\d{3}(?!\d)')
 ONE_FIGURE_OF_SEVERAL = 'one-figure-of-several'
 # A line of a legend, as a reading gives it: the figure's printed number, and after it what the legend letters there.
 LEGEND_LINE = re.compile(r'(\d{1,3})(?:\s+(\S.*))?')
+# The same line in the kind's second form (answered on 17 December 2026), where the print sets a full stop after each
+# figure's number ("6. MOUNTAIN CHICKADEE"): a legend is written as it was read, with its points.
+LEGEND_LINE_WITH_ITS_POINT = re.compile(r'(\d{1,3})\.?(?:\s+(\S.*))?')
 # The marks by which a reading says that it was not sure of a letter or of a word.
 DOUBT_MARK = re.compile(r'[\[\]?…]|\.\.\.')
 # What the page says of the one its author field names, where the credit names nobody (answered on 15 December
@@ -5651,10 +5654,22 @@ def figure_of_several_problems(record, note, kinds):
     numbered from 1 on, each number once and none left out, so that their count is the count of the sheet's figures
     (that the legend has no more lines than the note gives is for whoever writes the record). So the credit says
     which figure of how many the picture is, that the others are lettered with other names, and that it was not read
-    which of them are races of the card's bird and which are of another kind."""
+    which of them are races of the card's bird and which are of another kind.
+
+    The second form (answered on 17 December 2026) is told by "legend": what the plate's legend calls the picture's
+    figure, which is the words of the legend's line for the figure's number after that number, as both readings give
+    them. The lines of that form may carry the full stop that the print sets after each number. Everything else is
+    held as in the first form: the number as two readings give it alike, the line of that number as the record quotes
+    it from the plate, and a name in that line that is the card's, the one the plate prints or the one a note of the
+    record ties to the card's bird. The credit is then given the legend's words as well, and its sentence says how
+    many figures the plate shows, by which printed number the card's bird is the one that was cut, and what the
+    legend calls it: nothing of the other figures."""
     kind, found = note['kind'], []
     scientific, bird = text(record.get('scientific')), text(record.get('bird'))
     figure, readings = text(note.get('figure')), note.get('readings')
+    # the second form: what the legend calls the figure, and lines that may carry the print's point after the number
+    second_form = 'legend' in note
+    line_of = LEGEND_LINE_WITH_ITS_POINT if second_form else LEGEND_LINE
     if not re.fullmatch(r'\d{1,3}', figure):
         found.append(f'"notes" ({kind}): "figure", the printed number of the figure the picture shows, in figures')
     if not (isinstance(readings, list) and len(readings) == 2
@@ -5664,11 +5679,11 @@ def figure_of_several_problems(record, note, kinds):
     elif not found:
         lines = [[text(line) for line in reading] for reading in readings]
         every = lines[0] + [line for line in lines[1] if line not in lines[0]]
-        unnumbered = [line for line in every if not LEGEND_LINE.fullmatch(line)]
+        unnumbered = [line for line in every if not line_of.fullmatch(line)]
         doubted = [line for line in every if DOUBT_MARK.search(line)]
         alone = [line for line in every if line not in lines[0] or line not in lines[1]]
-        numbers = [LEGEND_LINE.fullmatch(line).group(1) for line in lines[0] if LEGEND_LINE.fullmatch(line)]
-        own = [line for line in lines[0] if LEGEND_LINE.fullmatch(line) and LEGEND_LINE.fullmatch(line).group(1) == figure]
+        numbers = [line_of.fullmatch(line).group(1) for line in lines[0] if line_of.fullmatch(line)]
+        own = [line for line in lines[0] if line_of.fullmatch(line) and line_of.fullmatch(line).group(1) == figure]
         on_the_plate = [text(entry.get('words')) for entries in (record.get('read') or {}).values() if isinstance(entries, list)
                         for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate']
         # The names by which the legend's line can name the card's bird: the card's own, the one the plate prints, and
@@ -5695,7 +5710,7 @@ def figure_of_several_problems(record, note, kinds):
         elif len(numbers) < 2:
             found.append(f'"notes" ({kind}): the readings give the legend\'s line for one figure: the note is for a sheet of several '
                          f'figures, and gives each figure\'s number')
-        elif not own or not A_WORD.search(LEGEND_LINE.fullmatch(own[0]).group(2) or ''):
+        elif not own or not A_WORD.search(line_of.fullmatch(own[0]).group(2) or ''):
             found.append(f'"notes" ({kind}): the readings have no line for figure {figure} with a name: the note holds the picture\'s figure '
                          f'number and the legend\'s line for it, as both readings give it')
         elif sorted(int(number) for number in numbers) != list(range(1, len(numbers) + 1)):
@@ -5709,13 +5724,18 @@ def figure_of_several_problems(record, note, kinds):
                          f'({scientific} or {bird}) nor a name that the plate prints or a note of the record ties to the card\'s bird')
         else:
             also = [line for line in lines[0] if line != own[0] and named(line)]
-            lettered_others = [line for line in lines[0] if line != own[0] and A_WORD.search(LEGEND_LINE.fullmatch(line).group(2) or '')]
+            lettered_others = [line for line in lines[0] if line != own[0] and A_WORD.search(line_of.fullmatch(line).group(2) or '')]
             if also:
                 found.append(f'"notes" ({kind}): the line {also[0]!r} letters another figure with the name that ties the picture\'s figure '
                              f'to the card\'s bird ({named(also[0])[0]}): the note says that the other figures are lettered with other names')
             elif not lettered_others:
                 found.append(f'"notes" ({kind}): no line of another figure has a name that both readings give: the note says that the other '
                              f'figures are lettered with other names, and gives those that were read alike')
+            elif second_form and text(note.get('legend')) != text(line_of.fullmatch(own[0]).group(2)):
+                found.append(f'"notes" ({kind}): "legend", what the plate\'s legend calls the picture\'s figure, is the words of the '
+                             f'legend\'s line for figure {figure} after its number ({text(line_of.fullmatch(own[0]).group(2))!r}), as both '
+                             f'readings give them, and not {text(note.get("legend"))!r}: a line whose number is not the figure\'s says '
+                             f'nothing of the picture')
     unquoted = quotes_problems(kind, note)
     found += unquoted
     quotes = [] if unquoted else note_quotes(note)
@@ -5727,8 +5747,9 @@ def figure_of_several_problems(record, note, kinds):
     elif not any(own_name and lettered(own_name) in lettered(quote['words']) for quote in quotes for own_name in (scientific, bird)):
         found.append(f'"notes" ({kind}): no words quoted from the plate\'s own page name the card\'s bird ({scientific} or {bird}): the '
                      f'note quotes the words in which the page names the birds of the sheet, the card\'s among them')
-    if set(note) - {'kind', 'figure', 'readings', 'quotes'}:
-        found.append(f'"notes" ({kind}): the kind, "figure", "readings" and "quotes", and nothing else: no sentence on which bird another '
+    holds = '"figure", "legend", "readings" and "quotes"' if second_form else '"figure", "readings" and "quotes"'
+    if set(note) - {'kind', 'figure', 'readings', 'quotes'} - ({'legend'} if second_form else set()):
+        found.append(f'"notes" ({kind}): the kind, {holds}, and nothing else: no sentence on which bird another '
                      f'figure is, or is not, is typed into a note')
     return found
 
@@ -8835,6 +8856,8 @@ def notes_credit(record):
               **({'fitsNone': True} if note['kind'] == MAKER_UNSURE and 'letters' in note else {}),
               # how many figures the sheet's legend numbers, beside the number of the one the picture shows
               **({'figures': str(len(note['readings'][0]))} if note['kind'] == ONE_FIGURE_OF_SEVERAL else {}),
+              # and, in that kind's second form, what the plate's legend calls the picture's figure, as it is lettered
+              **({'legend': note['legend'].strip()} if note['kind'] == ONE_FIGURE_OF_SEVERAL and 'legend' in note else {}),
               # what the page calls the one its author field names, in the page's own words, beside that name
               **({'called': note['called'].strip()} if note['kind'] == AUTHOR_NOT_CREDITED else {}),
               # what the choice of the figure rests on: the order of the print's two lines, or the words of the file's own page;
