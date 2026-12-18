@@ -5477,6 +5477,45 @@ book's scientific name for the bird is under another genus, and neither the plat
 has this card's scientific name. The book is quoted as a machine read its scan." It gives no
 scientific name, and it does not say that the book's scientific name is the card's bird: that
 stays a judgement of the words quoted, written down in the note.
+*Its fourth form, with `index`* (answered on 17 December 2026), is for a plate that letters a
+story's name for its bird and no scientific name, where the index of its own book sets that
+name beside one scientific name and the text of the scan, as a machine read it, has the genus
+of that name wrong by a letter or two. No quoted words of the text then hold the card's
+scientific name. The printed line, which holds it, was read once, on the picture of the
+index's leaf, which no script reads.
+
+```json
+"notes": [{ "kind": "name-tie-book", "name": "Boomer the Bittern", "machine": "Botauras",
+            "readings": ["BOOMER THE BITTERN.", "BOOMER THE BITTERN."],
+            "index": { "in": "<the picture of the index's leaf, a leaf of the plate's own book>",
+                       "words": "Bittern; Stake-driver; Boomer; (Botaurus lentiginosus)", "read": "once" },
+            "quotes": [{ "in": "<a text of the plate's own book>", "words": "Bittern; Stake-driver; Boomer; (Botauras lentiginosus) 41-44" },
+                       { "in": "<the same text>", "words": "Boomer the Bittern, 41-44" }] }]
+```
+
+`index` is the printed line: the address of the picture of the leaf, the line as it was read
+there, and `"read": "once"`, which says that one reader read it, once. `machine` is the one
+word that the text of the scan has in the place of the printed genus. The quotes are of one
+text of the plate's own book. One of them is the index's line as the machine has it: it holds
+the machine's word once, and with that word set right it holds the printed line. The machine's
+word and the genus of the card's scientific name differ in one letter or two, counted as the
+least number of letters put in, taken out or set otherwise (`letters_apart()`); a word that
+differs in more is another word. The printed line holds the card's scientific name, the
+index's line holds every word of the lettered name that has four letters or more, and a quote
+of the text holds the lettered name whole. The two readings of the caption are alike. Words of
+the text that give the card's scientific name letter for letter are refused: such a text ties
+the name by the kind's first form. The picture of the index's leaf is a row of a book in the
+fetch table, without a card: `check-fetched.py` refuses a note whose picture is no row, and
+`test/plates.test.mjs` takes such a row only where a note of a plate from the same book read
+a line on it, twice (`list`, `leaf`) or, marked so, once (`index`), and nothing quotes it. The
+credit is told that the tie goes through the index, and its sentence says: "The plate letters
+this bird … and no scientific name. The index of its own book sets that name beside one
+scientific name, which the text of the scan, as a machine read it, has with a slip in the
+genus. The picture of the index's leaf prints it as this card's scientific name; that printed
+line was read once." It gives neither the machine's word nor a scientific name. The record of
+such a plate keeps its line under `species`, which ties the name by the pack's own way; the
+note says what a visitor would otherwise not know, that the tie rests on a printed line which
+was read once.
 **`name-tie-unlettered`: the leaf letters no name.**
 
 ```json

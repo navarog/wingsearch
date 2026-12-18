@@ -2971,6 +2971,96 @@ def by_the_english_name_problems(kind, record, note, name, scientific, quotes):
     return found
 
 
+def letters_apart(one, other):
+    """How many letters lie between two words: the least number of letters put in, taken out or set otherwise that
+    makes the one of the other."""
+    row = list(range(len(other) + 1))
+    for i, a in enumerate(one, 1):
+        corner, row[0] = row[0], i
+        for j, b in enumerate(other, 1):
+            corner, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, corner + (a != b))
+    return row[-1]
+
+
+# The most letters that may lie between the word a machine read and the printed word, where a note gives both.
+A_SLIP_OF = 2
+
+
+def by_the_index_problems(kind, record, note, name, scientific, quotes):
+    """A tie through the index of the plate's own book where the machine's text has a slip (answered on 17 December
+    2026): a fourth form of NAME_TIE_BOOK, for a plate that letters a story's name for its bird and no scientific
+    name. The index of its own book sets that name beside one scientific name; the text of the scan, as a machine
+    read it, has the genus of that name wrong by a letter or two, so that no quoted words of the text hold the card's
+    scientific name; and the printed line, which holds it, was read once, on the picture of the index's leaf, which
+    no script reads.
+
+    "index" is that printed line: the address of the picture of the leaf ("in": a leaf of the plate's own book in the
+    Internet Archive's book reader, a row of the fetch table), the line as it was read there ("words"), and that it
+    was read once ("read": "once"). "machine" is the one word that the text of the scan has in the place of the
+    printed genus. The words quoted are of ONE text of the plate's own book. One of them is the index's line as the
+    machine has it: it holds the machine's word once, and with that word set right it holds the printed line. The
+    machine's word and the genus of the card's scientific name differ in one letter or two (A_SLIP_OF); the printed
+    line holds the card's scientific name; the index's line holds every word of the lettered name that has four
+    letters or more; and a quote of the text holds the lettered name whole. The two readings of the caption are
+    alike. No quoted words of the text hold the card's scientific name: a text that has it ties the name by the
+    kind's first form.
+
+    The credit is told that the tie goes through the index ("index"). Its sentence says which name the plate letters,
+    that the index sets that name beside one scientific name, which the text of the scan has with a slip in the
+    genus, that the picture of the index's leaf prints it as the card's scientific name, and that this printed line
+    was read once. That the picture is a row of the fetch table is held by the check of the fetched files."""
+    found, index, machine = [], note.get('index'), text(note.get('machine'))
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    genus = (scientific.split() or [''])[0]
+    words_of = lambda words: re.findall(r'[^\W\d_]+', plain(words).lower())
+    readings = note.get('readings')
+    if not (isinstance(index, dict) and set(index) == {'in', 'words', 'read'} and text(index.get('in')) and text(index.get('words'))):
+        found.append(f'"notes" ({kind}): "index", the printed line of the index of the plate\'s own book: the address of the '
+                     f'picture of that leaf ("in"), the line as it was read there ("words"), and how often it was read ("read"), '
+                     f'and nothing else')
+        return found
+    picture = LEAF_PICTURE.fullmatch(text(index.get('in')))
+    if index.get('read') != 'once':
+        found.append(f'"notes" ({kind}): "index" says how often its line was read ("read": "once"): the form is for a printed line '
+                     f'that was read once, and the credit says so')
+    if not (picture and item and picture.group(1) == item.group(1)):
+        found.append(f'"notes" ({kind}): "index" is read on the picture of a leaf of the plate\'s own book in the {ARCHIVE}\'s book '
+                     f'reader ("in"): the index of another book ties nothing to this plate')
+    if isinstance(readings, list) and len(readings) == 2 and lettered(text(readings[0])) != lettered(text(readings[1])):
+        found.append(f'"notes" ({kind}): the two readings of the caption differ ({readings[0]!r} and {readings[1]!r}): with "index" '
+                     f'the note is for a caption that both readers give alike')
+    if not re.fullmatch(r'[^\W\d_]+', machine):
+        found.append(f'"notes" ({kind}): "machine", the word that the text of the scan has in the place of the printed genus: one word')
+        return found
+    has_it = re.compile(rf'(?<![^\W\d_]){re.escape(machine)}(?![^\W\d_])')
+    line = [quote for quote in quotes if has_it.search(quote['words'])]
+    apart = letters_apart(machine.lower(), genus.lower())
+    if len({text(quote.get('in')) for quote in quotes}) != 1:
+        found.append(f'"notes" ({kind}): with "index" the words quoted are of ONE text of the plate\'s own book, and every quote '
+                     f'has that text\'s address')
+    elif any(plain(scientific) in plain(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): words quoted from the text of the plate\'s own book give the card\'s scientific name, '
+                     f'{scientific}, letter for letter: such a text ties the lettered name itself, and the note has no "index"')
+    elif len(line) != 1 or len(has_it.findall(line[0]['words'])) != 1:
+        found.append(f'"notes" ({kind}): one quote of the text of the scan is the index\'s line as the machine has it, with '
+                     f'{machine!r} in it once ({len(line)} quotes have the word)')
+    elif not 1 <= apart <= A_SLIP_OF:
+        found.append(f'"notes" ({kind}): "machine" ({machine!r}) and the printed word, {genus!r}, differ in {apart} letters: the '
+                     f'form takes a slip of one letter or of {A_SLIP_OF}, and a word that differs in more is another word')
+    elif plain(scientific) not in plain(index['words']):
+        found.append(f'"notes" ({kind}): the printed line ({index["words"]!r}) does not hold the card\'s scientific name, '
+                     f'{scientific}: a line that prints another name ties nothing to the card\'s bird')
+    elif plain(index['words']) not in plain(has_it.sub(genus, line[0]['words'])):
+        found.append(f'"notes" ({kind}): the printed line ({index["words"]!r}) is not the index\'s line as the machine has it '
+                     f'({line[0]["words"]!r}) with its one word set right: the two are one line of the index')
+    elif name and not all(word in words_of(line[0]['words']) for word in words_of(name) if len(word) >= 4):
+        found.append(f'"notes" ({kind}): the index\'s line ({line[0]["words"]!r}) does not hold the words of {name!r}, the name '
+                     f'the plate letters: a line for another name sets nothing beside this one')
+    elif name and not any(lettered(name) in lettered(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book hold {name!r}, the name the plate letters')
+    return found
+
+
 def name_tie_problems(record, note, kinds):
     """A note on how the plate's name is tied to the card's bird (NAME_TIES): the name the plate letters, as each of
     two readers read it, and the words of a fetched page that tie it. The kind says what the tie rests on, and the
@@ -3059,6 +3149,10 @@ def name_tie_problems(record, note, kinds):
         elif 'english' in note or 'latin' in note:
             # the book gives the plate's figures under the card's English name and calls the bird by either English name
             found += by_the_english_name_problems(kind, record, note, name, scientific, quotes)
+        elif 'index' in note or 'machine' in note:
+            # the index of the book sets the lettered name beside one scientific name, which the machine's text has with a
+            # slip in the genus; the printed line was read once, on the picture of the index's leaf
+            found += by_the_index_problems(kind, record, note, name, scientific, quotes)
         elif not any(holds(quote, scientific) for quote in quotes):
             found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book give the card\'s scientific name, {scientific}: '
                          f'a tie to another name is no tie to the card\'s bird')
@@ -3101,11 +3195,13 @@ def name_tie_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): "listed", the spelling of a list of names, is for a tie that rests on such a list '
                      f'("{NAME_TIE_LIST}"): leave the field out')
     elif (set(note) - {'kind', 'name', 'readings', 'quotes', 'listed'}
-          - (({'english', 'latin'} if 'under' not in note and ('english' in note or 'latin' in note) else {'under'}) if kind == NAME_TIE_BOOK else set())
+          - (({'english', 'latin'} if 'under' not in note and ('english' in note or 'latin' in note)
+              else {'index', 'machine'} if 'under' not in note and ('index' in note or 'machine' in note) else {'under'}) if kind == NAME_TIE_BOOK else set())
           - ({'title', 'titleReadings'} if kind == NAME_TIE_CATEGORY else set())):
         found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else'
                      + (' but "listed", the list\'s spelling of the name where it differs from the plate\'s by a last "i" against "ii"' if kind == NAME_TIE_LIST else '')
-                     + (' but "under", the name of the book\'s list that gives the card\'s species word under another genus' if kind == NAME_TIE_BOOK and ('under' in note or not ('english' in note or 'latin' in note)) else '')
+                     + (' but "under", the name of the book\'s list that gives the card\'s species word under another genus' if kind == NAME_TIE_BOOK and ('under' in note or not ('english' in note or 'latin' in note or 'index' in note or 'machine' in note)) else '')
+                     + (' but "index" and "machine", the printed line of the book\'s index as it was read once and the word the text of the scan has for the printed genus, where the index ties the plate' if kind == NAME_TIE_BOOK and 'under' not in note and not ('english' in note or 'latin' in note) and ('index' in note or 'machine' in note) else '')
                      + (' but "english" and "latin", the card\'s English name and the book\'s scientific name for the bird, where the book ties the plate by the card\'s English name' if kind == NAME_TIE_BOOK and 'under' not in note and ('english' in note or 'latin' in note) else '')
                      + (' but "title" and "titleReadings", a title the plate letters beside the name and its two readings' if kind == NAME_TIE_CATEGORY else ''))
     return found
@@ -9406,6 +9502,8 @@ def notes_credit(record):
               **({'under': note['under'].strip()} if note['kind'] == NAME_TIE_BOOK and text(note.get('under')) else {}),
               # the card's English name, where the plate's own book ties the lettered name by it (the kind's third form)
               **({'english': note['english'].strip()} if note['kind'] == NAME_TIE_BOOK and text(note.get('english')) else {}),
+              # that the tie goes through the index of the plate's own book, whose printed line was read once (the kind's fourth form)
+              **({'index': True} if note['kind'] == NAME_TIE_BOOK and isinstance(note.get('index'), dict) and 'under' not in note and 'english' not in note else {}),
               # the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
               # (a plate that letters no name of a bird gives its number in the place of a lettered name)
               **({**({'number': note['number'].strip()} if 'number' in note else {}),

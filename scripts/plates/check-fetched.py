@@ -715,6 +715,17 @@ def main():
             if picture and not any(row['address'] == picture for row in table):
                 problems.append(f'{key} notes ({NAME_TIE_CATALOGUE_PLATE}): the picture of the leaf on which the list of plates was read is '
                                 f'no row of fetched.tsv ({picture})')
+    # A note on a name that the index of the plate's own book ties where the machine's text has a slip ("name-tie-book"
+    # with "index", answered on 17 December 2026) reads the printed line once, on the picture of the index's leaf: that
+    # picture is a row of the table. No script reads a picture, and the one reading is the note's.
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-book' or not isinstance(note.get('index'), dict):
+                continue
+            picture = note['index'].get('in')
+            if picture and not any(row['address'] == picture for row in table):
+                problems.append(f'{key} notes (name-tie-book): the picture of the index\'s leaf, on which the printed line was read '
+                                f'once, is no row of fetched.tsv ({picture})')
     # A note on a maker whom the drawing's own signature names where the page names nobody ("maker-by-signature",
     # answered on 14 December 2026) quotes the page of one person at Wikimedia Commons as the page of the one the
     # credit names: the fetched page has that name.

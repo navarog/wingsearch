@@ -2207,7 +2207,9 @@ the credits are what the records give,
 every plate is a file of Wikimedia Commons or a leaf of a book at the Internet Archive,
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
 only the picture of a leaf may have a query in its address,
-the picture of a leaf of a plate's own book is a row of a book only where a note read a line on it twice,
+the picture of a leaf of a plate's own book is a row of a book only where a note read a line on it twice or,
+marked so,
+once,
 and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
@@ -3170,6 +3172,38 @@ with a lettered name that the record does not quote as read on the plate,
 with the name of a list of the second form beside it,
 with a sentence or the book's scientific name typed into it,
 and with the card's English name in a tie through a list of Wikispecies.
+It runs the import on the fourth form of that kind,
+for a name that the index of the plate's own book ties where the machine's text has a slip,
+on the made-up leaf of a book:
+which passes with the lettered name in its credit and with the credit told that the tie goes through the index,
+also with a slip of two letters,
+and is refused with a caption that the two readings do not give alike,
+with one reading,
+with a lettered name that the record does not quote as read on the plate,
+with a machine's word that differs from the printed word in more than two letters,
+with a machine's word that is the printed word,
+with a machine's word of two words or with none,
+with the machine's word in two quotes,
+with a printed line that does not hold the card's scientific name,
+with a printed line that is another line than the machine's,
+with a printed line that is not marked as read once or has no mark,
+with two readings of the printed line,
+with a leaf of another book,
+with a printed line that is quoted from the text and no picture,
+without a printed line,
+with a machine's text that holds the card's scientific name letter for letter,
+with an index's line for another name,
+without a quote that holds the lettered name whole,
+with quotes of two texts,
+with words of another book,
+with the name of a list of the second form or the card's English name of the third form beside it,
+with a sentence typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It holds its rule of the fetch table to taking the picture of the index's leaf as a row of a book that the note reads once,
+and to refusing the picture of a leaf of another book,
+a picture that is quoted as well and a picture that no note reads.
+It runs `check-fetched.py` on a folder it makes with such a note: a note whose picture of the index's leaf is no row of the fetch table is refused.
 It runs the import on the kind for a book that says its stones were drawn by the lettered maker or under that maker's direction,
 on the made-up leaf of a book:
 which passes with the maker's name in its credit and with the ground the record has,
@@ -20036,6 +20070,51 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with anything else in it.
   No plate came in with the form itself.
   The Bronzed Cowbird's plate (card 52) carries a note of that form since 18 December 2026, which came into the pack with it.
+  **That kind has a fourth form** (answered on 17 December 2026),
+  for a plate that letters a story's name for its bird and no scientific name,
+  where the index of its own book sets that name beside one scientific name and the text of the scan,
+  as a machine read it,
+  has the genus of that name wrong by a letter or two,
+  so that no quoted words of the text hold the card's scientific name:
+  the printed line,
+  which holds it,
+  was read once,
+  on the picture of the index's leaf,
+  which no script reads;
+  the note has that printed line with the address of the picture of its leaf,
+  marked as read once (`index`),
+  the one word that the text of the scan has in the place of the printed genus (`machine`),
+  and words of one text of the plate's own book,
+  one of which is the index's line as the machine has it;
+  the machine's word and the genus of the card's scientific name differ in one letter or two (`letters_apart()` in `import-plates.py`),
+  the printed line holds the card's scientific name and is the machine's line with its one word set right,
+  the index's line holds every word of the lettered name that has four letters or more,
+  and the two readings of the caption are alike;
+  the credit is told that the tie goes through the index,
+  and its sentence says which name the plate letters,
+  that the index of its own book sets that name beside one scientific name,
+  which the text of the scan has with a slip in the genus,
+  that the picture of the index's leaf prints it as this card's scientific name,
+  and that this printed line was read once (`NOTE_NAME_TIE_BOOK_INDEX` in `plates.service.ts`, a row of the translators' sheets that no language has translated).
+  It gives neither the machine's word nor a scientific name.
+  The import refuses the form with a caption that the two readings do not give alike,
+  with a machine's word that differs from the printed word in more than two letters,
+  with a printed line that does not hold the card's scientific name or is another line than the machine's,
+  with a printed line that is not marked as read once or is read on no picture of a leaf of the plate's own book,
+  where words quoted from the text give the card's scientific name letter for letter,
+  with an index's line for another name,
+  with quotes of two texts,
+  and with anything else in it.
+  The picture of the index's leaf is a row of a book in the fetch table,
+  without a card:
+  `check-fetched.py` refuses a note whose picture is no row,
+  and `test/plates.test.mjs` takes such a row only where a note of a plate from the same book reads a line on it,
+  twice or,
+  marked so,
+  once,
+  and nothing quotes it.
+  The record of such a plate keeps its line under `species`: the note says what a visitor would otherwise not know, that the tie rests on a printed line which was read once.
+  No plate came in with the form itself.
   `name-tie-unlettered`:
   the leaf of a book letters no name;
   the note has the name its own book gives the bird,

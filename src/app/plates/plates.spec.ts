@@ -72,6 +72,7 @@ import {
   NOTE_COPYRIGHT_LINE_IN_PRINT,
   NOTE_FIRM_LETTERED_ALONE,
   NOTE_SEX_BY_BOOK_ENTRY,
+  NOTE_NAME_TIE_BOOK_INDEX,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2038,6 +2039,35 @@ describe('historical plates', () => {
             .toEqual(['Die Tafel nennt Stake-driver; ihr Buch führt die Figuren unter American Bittern.'])
           const lost = 'Die Tafel nennt {name} allein.'
           expect(groundFacts(noted(byEnglish), words => words === NOTE_NAME_TIE_BOOK_ENGLISH ? lost : words)).toEqual([told])
+        })
+      })
+
+      // The fourth form of a name that the plate's own book ties (answered on 17 December 2026): the index of the book
+      // sets the lettered name beside one scientific name, and its printed line was read once.
+      describe('a name that the index of the plate\'s own book ties, whose printed line was read once', () => {
+        const byIndex: PlateNote = { kind: 'name-tie-book', name: 'Carol the Meadow Lark', index: true }
+        const told = 'The plate letters this bird Carol the Meadow Lark and no scientific name. The index of its own book sets that '
+          + 'name beside one scientific name, which the text of the scan, as a machine read it, has with a slip in the genus. The '
+          + 'picture of the index\'s leaf prints it as this card\'s scientific name; that printed line was read once.'
+
+        it('says which name the plate letters, where the slip is, and that the printed line was read once', () => {
+          expect(groundFacts(noted(byIndex), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_BOOK_INDEX.match(/\{\w+\}/g)).toEqual(['{name}'])
+          // It gives neither the machine's word nor a scientific name, and does not say that a reading was made twice.
+          expect(NOTE_NAME_TIE_BOOK_INDEX).not.toMatch(/Stumella|Sturnella|read twice|two readings/)
+        })
+
+        it('is the first wording for a note without the index', () => {
+          expect(groundFacts(noted({ kind: 'name-tie-book', name: 'Carol the Meadow Lark' }), english))
+            .toEqual(['The plate letters this bird Carol the Meadow Lark, and its own book also gives it this card\'s scientific name.'])
+        })
+
+        it('puts the lettered name where a language\'s own sentence of the index has its place, and is English where it is lost', () => {
+          const german = 'Die Tafel nennt {name}; das Register des Buches wurde einmal gelesen.'
+          expect(groundFacts(noted(byIndex), words => words === NOTE_NAME_TIE_BOOK_INDEX ? german : words))
+            .toEqual(['Die Tafel nennt Carol the Meadow Lark; das Register des Buches wurde einmal gelesen.'])
+          const lost = 'Das Register des Buches wurde einmal gelesen.'
+          expect(groundFacts(noted(byIndex), words => words === NOTE_NAME_TIE_BOOK_INDEX ? lost : words)).toEqual([told])
         })
       })
 

@@ -401,6 +401,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'name-tie-book' && note.under ? { under: note.under } : {}),
     // and, in that kind's third form, the card's English name, by which the plate's own book ties the lettered name
     ...(note.kind === 'name-tie-book' && note.english ? { english: note.english } : {}),
+    // and, in that kind's fourth form, that the tie goes through the index of the plate's own book
+    ...(note.kind === 'name-tie-book' && note.index ? { index: true } : {}),
     // the title the sheet letters for the other bird, which was left out of the picture
     ...(note.kind === 'other-kind-left-out' ? { other: note.other } : {}),
     // the title the plate letters beside the name of a tie that rests on a category, as it is spelled
@@ -1509,7 +1511,8 @@ test('a file whose page says that it was changed after the scan was made is held
 //     has no other address;
 //   - the picture of a leaf is a plate's rendition, or a row of a book without a card on which a note read a line
 //     twice (answered on 17 December 2026: the leaf with the volume's list of plates, under "list"), in a record of a
-//     plate from the same book; nothing quotes such a picture, because no script reads one;
+//     plate from the same book, or read a line once and says so (answered on 17 December 2026: the leaf of the
+//     book's index, under "index"); nothing quotes such a picture, because no script reads one;
 //   - no row is a file of thumb.wikimedia.org, and no address is in the table twice.
 const COLUMNS = ['card_id', 'what', 'address', 'log_time_utc', 'bytes', 'sha256']
 const tableRows = text => {
@@ -1527,11 +1530,14 @@ const fromABook = plate => plate.source?.name === ARCHIVE
 // The fields under which a note holds a line that was read twice on the picture of a leaf of the plate's own book,
 // with the picture's address ("in") and the two readings (answered on 17 December 2026).
 const LEAF_READINGS = ['list', 'leaf']
+// The field under which a note holds a line that was read once, and says so, on the picture of a leaf of the plate's
+// own book, with the picture's address ("in"): the printed line of the book's index (answered on 17 December 2026).
+const LEAF_READ_ONCE = ['index']
 const quotedPages = (records, review) => new Set([
     ...[
         ...Object.values(records).flatMap(plate => Object.values(plate.read ?? {}).flat()),
         ...Object.values(records).flatMap(plate => (plate.notes ?? []).flatMap(note => note.quotes ?? [])),
-        ...Object.values(records).flatMap(plate => (plate.notes ?? []).flatMap(note => LEAF_READINGS.map(field => note[field]).filter(Boolean))),
+        ...Object.values(records).flatMap(plate => (plate.notes ?? []).flatMap(note => [...LEAF_READINGS, ...LEAF_READ_ONCE].map(field => note[field]).filter(Boolean))),
         ...Object.entries(review.artists).filter(([field]) => field !== 'about').flatMap(([, entry]) => entry.read ?? []),
     ].map(entry => entry.in),
     ...Object.values(records).filter(fromABook).map(plate => plate.fetched?.page?.address),
@@ -1575,7 +1581,7 @@ const quotesItsOwnScan = (records, address) => {
 // The picture of a leaf that a note read a line on: read by a note under one of LEAF_READINGS, only in records of
 // plates from the book the leaf is of, and quoted by nothing (no entry under "read" and no quote of a note).
 const readOnItsOwnLeaf = (records, address) => {
-    const readers = Object.values(records).filter(plate => notesOf(plate).some(note => LEAF_READINGS.some(field => note[field]?.in === address)))
+    const readers = Object.values(records).filter(plate => notesOf(plate).some(note => [...LEAF_READINGS, ...LEAF_READ_ONCE].some(field => note[field]?.in === address)))
     return readers.length > 0 && quotedBy(records, address).length === 0
         && readers.every(plate => fromABook(plate) && new URL(address).searchParams.get('id') === plate.source.page.split('/').pop())
 }
@@ -1598,7 +1604,7 @@ function tableProblems(rows, records, review) {
             if (!['person', 'book', 'species', 'category', 'file'].includes(row.what)) problems.push(`${where}: a row without a card is a person's page, a book's or a species', a category's or another file's`)
             else if (!quoted.has(row.address)) problems.push(`${where}: a page that nothing reads`)
             else if (row.what === 'book' && LEAF_PICTURE.test(row.address) && !readOnItsOwnLeaf(records, row.address))
-                problems.push(`${where}: the picture of a leaf is a row of a book only where a note of a plate from that book read a line on it twice (${LEAF_READINGS.map(field => `"${field}"`).join(' or ')}), and nothing quotes it`)
+                problems.push(`${where}: the picture of a leaf is a row of a book only where a note of a plate from that book read a line on it twice (${LEAF_READINGS.map(field => `"${field}"`).join(' or ')}) or once, marked so (${LEAF_READ_ONCE.map(field => `"${field}"`).join(' or ')}), and nothing quotes it`)
             // The page of a category of Wikimedia Commons and the page of another file are in the table for one thing each: a
             // note on a name that one other page ties quotes them (answered on 14 December 2026). The page of another file is
             // quoted by the kinds of OTHER_FILE_KINDS.
@@ -5689,6 +5695,8 @@ test('a note says how a name is tied where the plate letters another name than t
                 ...(tieOf(plate).under ? { under: tieOf(plate).under } : {}),
                 // the card's English name, where a tie through the plate's own book rests on it (the kind's third form)
                 ...(tieOf(plate).english ? { english: tieOf(plate).english } : {}),
+                // that the tie goes through the index of the plate's own book, whose printed line was read once (the kind's fourth form)
+                ...(tieOf(plate).index ? { index: true } : {}),
                 // the title the plate letters beside the name, where a tie that rests on a category has one
                 ...(tieOf(plate).title ? { title: tieOf(plate).title } : {}) }, id)
 })
@@ -11141,7 +11149,7 @@ test('the words a note quotes from a catalogue that enters the plate stand under
         assert.deepEqual(leafTable(), [])
         // And the rule can fail: a leaf of another book, a picture that is quoted as well, and a picture that no note reads.
         const ANOTHER_BOOKS_LEAF = MADE_UP_LIST_PICTURE.replaceAll('madeuphistoryofshorebirds', 'anothermadeupbook')
-        const ONLY_FOR_A_READ_LEAF = /^- book \S+: the picture of a leaf is a row of a book only where a note of a plate from that book read a line on it twice \("list" or "leaf"\), and nothing quotes it$/
+        const ONLY_FOR_A_READ_LEAF = /^- book \S+: the picture of a leaf is a row of a book only where a note of a plate from that book read a line on it twice \("list" or "leaf"\) or once, marked so \("index"\), and nothing quotes it$/
         assert.match(leafTable(ANOTHER_BOOKS_LEAF).join('\n'), ONLY_FOR_A_READ_LEAF)
         assert.match(leafTable(MADE_UP_LIST_PICTURE, note => { note.quotes.push({ in: MADE_UP_LIST_PICTURE, words: 'Ardea minor' }) }).join('\n'), ONLY_FOR_A_READ_LEAF)
         assert.match(leafTable(MADE_UP_LIST_PICTURE, note => { delete note.list }).join('\n'), /^- book \S+page=n9_w960\.jpg: a page that nothing reads$/m)
@@ -12699,6 +12707,132 @@ test('a note says by what the record says the sex: the entry of the book\'s own 
         rmSync(folder, { recursive: true, force: true })
     }
 })
+// A name that the index of the plate's own book ties, where the machine's text has a slip (answered on 17 December
+// 2026): a fourth form of the kind for a tie through the plate's own book, for a plate that letters a story's name
+// for its bird and no scientific name. The index of its own book sets that name beside one scientific name; the text
+// of the scan, as a machine read it, has the genus of that name wrong by a letter or two, so that no quoted words of
+// the text hold the card's scientific name. The printed line, which holds it, was read once, on the picture of the
+// index's leaf, which no script reads: the note has that line with the picture's address, marked as read once, and
+// the picture is a row of a book in the fetch table.
+test('a note ties a lettered name through the index of its own book, whose printed line was read once where the machine\'s text has a slip in the genus', needsPython, async () => {
+    const KIND = 'name-tie-book'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const caption = 'BOOMER THE BITTERN.'
+    const INDEX_LEAF = MADE_UP_RECORD.fetched.rendition.address.replace('page=n123_', 'page=n431_')
+    assert.notEqual(INDEX_LEAF, MADE_UP_RECORD.fetched.rendition.address)
+    const asRead = 'Bittern; Stake-driver; Boomer; (Botauras lentiginosus) 41-44'
+    const printed = 'Bittern; Stake-driver; Boomer; (Botaurus lentiginosus)'
+    const tied = { kind: KIND, name: 'Boomer the Bittern', readings: [caption, caption], machine: 'Botauras',
+        index: { in: INDEX_LEAF, words: printed, read: 'once' },
+        quotes: [{ in: MADE_UP_BOOK_TEXT, words: asRead }, { in: MADE_UP_BOOK_TEXT, words: 'Boomer the Bittern, 41-44' }, { in: MADE_UP_BOOK_TEXT, words: 'Boomer the Bittern 42' }] }
+    assert.equal(MADE_UP_RECORD.scientific, 'Botaurus lentiginosus', 'the made-up leaf is the leaf of another bird than the test\'s')
+    const withIt = (change = () => {}) => plate => { plate.read.name = [{ on: 'plate', words: caption }]; plate.notes = [structuredClone(tied)]; change(plate.notes[0], plate) }
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the lettered name and that the tie goes through the index.
+        const taken = await tried(withIt())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Boomer the Bittern', index: true }])
+        assert.deepEqual(noteCredit(tied, MADE_UP_RECORD), taken.written.credits[MADE_UP_ID].notes[0])
+        // A slip of two letters is taken too.
+        const two = await tried(withIt(note => { note.machine = 'Botanras'; note.quotes[0].words = asRead.replace('Botauras', 'Botanras') }))
+        assert.equal(two.code, 0, two.stderr)
+        // And the rule can fail.
+        await refused([
+            // The caption: two readings, alike, which the record quotes as read on the plate.
+            ['a caption that the two readings do not give alike', withIt(note => { note.readings[1] = 'BOOMER THE BITTERN AT HOME.' }),
+                say('the two readings of the caption differ \\(\'BOOMER THE BITTERN\\.\' and \'BOOMER THE BITTERN AT HOME\\.\'\\): with "index" the note is for a caption that both readers give alike')],
+            ['one reading', withIt(note => { note.readings.pop() }), say('"readings", the plate\'s lettering of the name as each of two readers read it: two readings')],
+            ['a lettered name that the record does not quote as read on the plate', withIt((note, plate) => { plate.read.name = [{ on: 'plate', words: 'THE BITTERN.' }] }),
+                say('"read\\.name" quotes no lettering of the plate \\("on": "plate"\\) that holds \'Boomer the Bittern\'')],
+            // The machine's word and the printed word: a slip of one letter or two, and no more.
+            ['a machine\'s word that differs from the printed word in more than two letters', withIt(note => { note.machine = 'Batanras'; note.quotes[0].words = asRead.replace('Botauras', 'Batanras') }),
+                say('"machine" \\(\'Batanras\'\\) and the printed word, \'Botaurus\', differ in 3 letters: the form takes a slip of one letter or of 2, and a word that differs in more is another word')],
+            ['a machine\'s word that is the printed word', withIt(note => { note.machine = 'Botaurus' }), say('one quote of the text of the scan is the index\'s line as the machine has it, with \'Botaurus\' in it once \\(0 quotes have the word\\)')],
+            ['a machine\'s word of two words', withIt(note => { note.machine = 'Botauras lentiginosus' }), say('"machine", the word that the text of the scan has in the place of the printed genus: one word')],
+            ['no machine\'s word', withIt(note => { delete note.machine }), say('"machine", the word that the text of the scan has in the place of the printed genus: one word')],
+            ['the machine\'s word in two quotes', withIt(note => { note.quotes[1].words = 'Boomer the Bittern (Botauras), 41-44' }), say('one quote of the text of the scan is the index\'s line as the machine has it, with \'Botauras\' in it once \\(2 quotes have the word\\)')],
+            // The printed line: of the index of the plate's own book, read once, with the card's scientific name, and the machine's line set right.
+            ['a printed line that does not hold the card\'s scientific name', withIt(note => { note.index.words = 'Bittern; Stake-driver; Boomer; (Botaurus stellaris)' }),
+                say('the printed line \\(\'Bittern; Stake-driver; Boomer; \\(Botaurus stellaris\\)\'\\) does not hold the card\'s scientific name, Botaurus lentiginosus')],
+            ['a printed line that is another line than the machine\'s', withIt(note => { note.index.words = 'Heron; Boomer; (Botaurus lentiginosus)' }),
+                say('the printed line \\(\'Heron; Boomer; \\(Botaurus lentiginosus\\)\'\\) is not the index\'s line as the machine has it')],
+            ['a printed line that is not marked as read once', withIt(note => { note.index.read = 'twice' }), say('"index" says how often its line was read \\("read": "once"\\)')],
+            ['a printed line without its mark', withIt(note => { delete note.index.read }), say('"index", the printed line of the index of the plate\'s own book: the address of the picture of that leaf \\("in"\\), the line as it was read there \\("words"\\), and how often it was read \\("read"\\), and nothing else')],
+            ['two readings of the printed line', withIt(note => { note.index.readings = [printed, printed] }), say('"index", the printed line of the index of the plate\'s own book')],
+            ['a leaf of another book', withIt(note => { note.index.in = INDEX_LEAF.replaceAll('madeuphistoryofshorebirds', 'anothermadeupbook') }),
+                say('"index" is read on the picture of a leaf of the plate\'s own book in the Internet Archive\'s book reader \\("in"\\): the index of another book ties nothing to this plate')],
+            ['a printed line that is quoted from the text and no picture', withIt(note => { note.index.in = MADE_UP_BOOK_TEXT }), say('"index" is read on the picture of a leaf of the plate\'s own book')],
+            ['no printed line', withIt(note => { delete note.index }), say('"index", the printed line of the index of the plate\'s own book')],
+            // The quoted words: of one text of the plate's own book, without the card's scientific name, with the lettered name.
+            ['a machine\'s text that holds the card\'s scientific name letter for letter', withIt(note => { note.quotes.push({ in: MADE_UP_BOOK_TEXT, words: 'Botaurus lentiginosus, the Bittern' }) }),
+                say('words quoted from the text of the plate\'s own book give the card\'s scientific name, Botaurus lentiginosus, letter for letter: such a text ties the lettered name itself, and the note has no "index"')],
+            ['an index\'s line for another name', withIt(note => { note.quotes[0].words = 'Heron; Crane; (Botauras lentiginosus) 41-44'; note.index.words = 'Heron; Crane; (Botaurus lentiginosus)' }),
+                say('the index\'s line \\(\'Heron; Crane; \\(Botauras lentiginosus\\) 41-44\'\\) does not hold the words of \'Boomer the Bittern\', the name the plate letters')],
+            ['no quote that holds the lettered name whole', withIt(note => { note.quotes = note.quotes.slice(0, 1) }), say('no words quoted from the plate\'s own book hold \'Boomer the Bittern\', the name the plate letters')],
+            ['quotes of two texts of the book', withIt(note => { note.quotes[2].in = MADE_UP_BOOK_TEXT.replace('_djvu.txt', '_part2_djvu.txt') }),
+                say('with "index" the words quoted are of ONE text of the plate\'s own book, and every quote has that text\'s address')],
+            ['words of another book', withIt(note => { note.quotes[1].in = MADE_UP_OTHER_BOOK }), say('the words quoted are of a text of the plate\'s own book')],
+            // A note is its fields.
+            ['the name of a list of the second form beside it', withIt(note => { note.under = 'Ardea lentiginosns' }), /"notes" \(name-tie-book\): /],
+            ['the card\'s English name of the third form beside it', withIt(note => { note.english = 'American Bittern' }), /"notes" \(name-tie-book\): /],
+            ['a sentence typed into it', withIt(note => { note.says = 'The index names this card\'s bird.' }),
+                say('the kind, "name", "readings" and "quotes", and nothing else but "index" and "machine", the printed line of the book\'s index as it was read once and the word the text of the scan has for the printed genus, where the index ties the plate')],
+            ['the note twice', withIt((note, plate) => { plate.notes.push(structuredClone(tied)) }), /"notes": one note of a kind/],
+        ])
+    })
+    // A file of Wikimedia Commons has no such note.
+    const file = Object.keys(plates).find(key => everything[key].source.name === COMMONS && !(everything[key].notes ?? []).some(note => NAME_TIES.includes(note.kind)) && !everything[key].printedName && !everything[key].nameOfAnother)
+    const onAFile = await runImport(changed(file, plate => { plate.notes = [...(plate.notes ?? []), structuredClone(tied)] }))
+    assert.notEqual(onAFile.code, 0, 'the note was taken on a file of Wikimedia Commons')
+    assert.match(onAFile.stderr, say('the note is for a plate from a book, which its own book ties to a name'))
+    // The test's own rule of the fetch table takes the picture of the index's leaf as a row of a book, read by the note
+    // alone, once; and the check of the fetched files asks that it is a row.
+    const indexTable = (picture = INDEX_LEAF, change = () => {}) => {
+        const plate = structuredClone(MADE_UP_RECORD)
+        withIt(note => { note.index.in = picture; change(note) })(plate)
+        const row = (card, what, address, sum = 'a'.repeat(64)) => ({ card_id: card, what, address, log_time_utc: '2026-12-12T00:00:00Z', bytes: '10', sha256: sum })
+        return tableProblems([row(MADE_UP_ID, 'rendition', plate.fetched.rendition.address, plate.fetched.rendition.sha256), row('-', 'book', plate.fetched.page.address, plate.fetched.page.sha256),
+            row('-', 'book', MADE_UP_BOOK_TEXT), row('-', 'book', picture)], { [MADE_UP_ID]: plate }, { artists: {} })
+    }
+    assert.deepEqual(indexTable(), [])
+    const ONLY_FOR_A_READ_LEAF = /^- book \S+: the picture of a leaf is a row of a book only where a note of a plate from that book read a line on it twice \("list" or "leaf"\) or once, marked so \("index"\), and nothing quotes it$/
+    assert.match(indexTable(INDEX_LEAF.replaceAll('madeuphistoryofshorebirds', 'anothermadeupbook')).join('\n'), ONLY_FOR_A_READ_LEAF)
+    assert.match(indexTable(INDEX_LEAF, note => { note.quotes.push({ in: INDEX_LEAF, words: printed }) }).join('\n'), ONLY_FOR_A_READ_LEAF)
+    assert.match(indexTable(INDEX_LEAF, note => { delete note.index }).join('\n'), /^- book \S+page=n431_w960\.jpg: a page that nothing reads$/m)
+    const folder = mkdtempSync(join(tmpdir(), 'plates-index-leaf-'))
+    try {
+        mkdirSync(join(folder, 'files'))
+        const bookFile = Buffer.from(JSON.stringify({ metadata: {
+            title: 'A made-up history of shore birds', creator: 'Example, Ann, 1815-1890', date: '1862',
+            contributor: 'Example Town Library', 'possible-copyright-status': 'NOT_IN_COPYRIGHT',
+        } }))
+        const leaf = flatPicture(960, 1200), indexLeaf = flatPicture(960, 1201)
+        const check = (rows = () => true) => {
+            const plate = structuredClone(MADE_UP_RECORD)
+            withIt()(plate)
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile],
+                ['-', 'book', MADE_UP_BOOK_TEXT, Buffer.from(`INDEX\n\n${asRead}\n\nBoomer the Bittern, 41-44\n\nILLUSTRATIONS\n\nBoomer the Bittern 42\n`)],
+                ['-', 'book', INDEX_LEAF, indexLeaf]].filter(([, , address]) => rows(address))
+            files.forEach(([, , , data], at) => writeFileSync(join(folder, `files/${at}`), data))
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                ...files.map(([card, what, address, data]) => [card, what, address, '2026-12-12T00:00:00Z', data.length, sha256(data)].join('\t')), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const held = check()
+        assert.equal(held.status, 0, held.stderr)
+        const unpictured = check(address => address !== INDEX_LEAF)
+        assert.notEqual(unpictured.status, 0, 'an index whose leaf was not fetched went unnoticed')
+        assert.match(unpictured.stderr, new RegExp(`^${MADE_UP_ID} notes \\(name-tie-book\\): the picture of the index's leaf, on which the printed line was read once, is no row of fetched\\.tsv`, 'm'))
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
 // What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
 // the file shows a table of the file's embedded data; rows of it name a library as the file's provider, its source and
 // its author, and two rows hold addresses on that library's site, under words that speak of a copyright statement and
@@ -13654,7 +13788,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
