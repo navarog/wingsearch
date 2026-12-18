@@ -140,11 +140,13 @@ test('the stylesheet lays a glow\'s middle on the middle of its symbol, whatever
 });
 
 test('the stylesheet takes the card sign on its glow for as wide as the plain card sign is', () => {
-  // A picture that holds glow and sign together is shown 2.5em wide and high, and its margin box is
-  // the plain picture's: the left and the top margin take back its width and its height, and the
-  // right and the lower margin are the plain picture's own, 1em each for a square. For a plain
-  // picture that is not a square the right margin and the way to the sign's middle are written with
-  // the plain picture's own shape.
+  // A picture that holds glow and sign together is shown 2.5em wide and high. The left and the top
+  // margin take back its width and its height, and the right and the lower margin stand in for the
+  // plain picture's size, 1em each for a square. For a plain picture that is not a square the right
+  // margin and the way to the sign's middle are written with the plain picture's own shape. A
+  // browser cuts that margin once and the plain picture's width twice, so such a sign can take up
+  // to a thirty-second of a pixel more room in its line than its plain picture (the stylesheet's
+  // comment says it), which this test does not see: it reads the rule and no page.
   const sheet = read('src/styles.scss');
   for (const [name] of ONE_PICTURE) {
     const [width, height] = webpSize(`${FOLDER}/${name}.webp`);
@@ -161,7 +163,7 @@ test('the stylesheet takes the card sign on its glow for as wide as the plain ca
     }
   }
   assert.match(sheet, /\.icon-image\.icon-on-glow\s*\{[^}]*\bmargin: -2\.5em 1em 1em -2\.5em;/,
-    'src/styles.scss does not give .icon-on-glow the margin box of a plain picture of 1em each way');
+    'src/styles.scss does not give .icon-on-glow the margins that stand in for a plain picture of 1em each way');
 });
 
 test('the card asks for the darker pictures in every power\'s text, and for a glow in a coloured one alone', () => {

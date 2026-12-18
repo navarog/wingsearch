@@ -263,11 +263,11 @@ body {
 }
 
 // The two symbols whose glow and sign are one picture, the card and the predator mark: the same
-// square, with the sign in its middle. It is 2.5em wide and high, and its margin box is the plain
-// picture's, 1em high and as wide as the plain picture is: the left and the top margin take back
-// its width and its height by the very lengths they give, and the right and the lower margin are
-// the plain picture's own. So its line is as high and its words stand as with the plain picture.
-// From there it is moved until the sign in its middle lies where the plain picture is drawn. It is
+// square, with the sign in its middle. It is 2.5em wide and high. The left and the top margin take
+// back its width and its height by the very lengths they give, and the right and the lower margin
+// stand in for the plain picture's size, one em each. So its line is as high as with the plain
+// picture, and the predator mark takes the room in its line that its plain picture takes. From
+// there it is moved until the sign in its middle lies where the plain picture is drawn. It is
 // under the letters like a glow, and is not blended.
 .icon-image.icon-on-glow {
     width: 2.5em;
@@ -282,7 +282,12 @@ body {
     pointer-events: none;
 }
 
-// The plain picture of the card is 45 wide for 63 high.
+// The plain picture of the card is 45 wide for 63 high, so 45/63 of an em stands in for its width.
+// That is up to a thirty-second of a pixel more room than the plain picture takes: a browser cuts
+// the plain picture's height to a sixty-fourth of a pixel and then the width it makes of that
+// height once more, and it cuts this margin once. So a word that follows the card's sign in its
+// line can begin that much further right than after the plain picture, and where a line was full
+// to less than that, its last word stands on the next line.
 .icon-image.icon-on-glow-card {
     margin-right: calc(45em / 63);
     left: calc(1.25em + 45em / 126);

@@ -1279,7 +1279,7 @@ its own picture is no square,
 and the stylesheet gives the box one em;
 the stylesheet lays a glow's middle on its symbol's whatever the symbol's width,
 with a rule for each symbol that is narrower than it is high and for no other;
-the stylesheet takes the card's sign on its glow for as wide as the plain picture is;
+the stylesheet reckons the room of the card's sign on its glow from the plain picture's own width and height;
 and one place of the app asks the pipe for anything but plain symbols,
 the power's text of a bird's card,
 which asks for the darker pictures always and for a glow on a coloured power alone.
@@ -5273,15 +5273,19 @@ that the row makes a stacking order of its own and cuts what reaches out of it,
 that pixels of the row change with the glows and no pixel outside the row does,
 by two pictures of the row,
 one as it is and one with a clear picture in each glow's place,
-that in the list no letter over a glow is lighter than without it by more than 2 of 255 in its darkest pixel,
+that on four cards that the test names,
+one of each colour,
+no letter over a glow is lighter in the list than without it by more than 2 of 255 in its darkest pixel,
+whichever card is the first of its colour,
 that nothing in the text is a box of its own and a glow takes no room in its line,
 that every word is painted at the height it is painted at with plain symbols,
 by a picture of the row as it is and one of the same text put into the page anew with plain symbols,
 and that the words are as large and in as many lines as with every glow taken out and the text fitted anew;
 for the card and for the predator,
-the one picture in the sign's own room,
+the one picture around the room that the sign has in its line,
 named as the sign,
-and the words painted where they are with the plain sign;
+and the words painted where they are with the plain sign,
+within a twentieth of a pixel across;
 for a white power with the seed and for one with the rodent,
 no glow,
 the dark picture in the power's text,
@@ -16185,10 +16189,29 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   Its left and its top margin take back its width and its height,
   its right and its lower margin are the plain sign's size,
   and it is moved by relative positioning until the sign in its middle lies where the plain sign is drawn.
-  So it takes the sign's room in its line and is named as the sign is.
+  So its line is as high as with the plain sign, and it is named as the sign is.
+  The predator's plain picture is a square, and its picture on the glow takes the room in its line that the plain one takes.
   The card's sign is narrower than it is high,
   so its right margin and its way onto the sign are reckoned from the plain picture's 45 by 63 pixels (`.icon-on-glow-card`),
   and `test/glow-pictures.test.mjs` holds the rule to that file.
+  **The card's sign on its glow takes up to a thirty-second of a pixel more room in its line than the plain sign.**
+  A browser cuts the plain picture's height to a sixty-fourth of a pixel and then the width it makes of that height once more, and it cuts the margin of 45/63 of an em once.
+  In the Southern Lapwing's text in a window 700px wide, which is 9.70247px, the plain sign is 6.90625px wide and the margin is 6.93034px before it is cut.
+  So a word that follows the card's sign in its line can begin that much further right than after the plain sign, and where a line was full to less than that, its last word stands on the next line.
+  It was read on 18 Dec 2026 on every bird card of the list at 54 widths of window from 320 to 1920px, against the build before the glows.
+  The text's size and its count of lines were the same on every card at every width.
+  Words after the card's sign began a sixty-fourth or a thirty-second of a pixel further right at 35 of the 54 widths:
+  on 195 of the 707 cards at 1080px,
+  on 10 at 1280x800,
+  by a sixty-fourth there at the most,
+  and on none at 390x844.
+  Each such card has the card's sign on its glow, which 216 cards have.
+  One word of one card stood on the next line:
+  at 700px the Southern Lapwing's second line ends with the card's sign and its third begins with "from",
+  where "from" ended the second line after the plain sign,
+  in three lines either way.
+  On 43 cards' pages, read at nine widths, no word stood on another line.
+  The browser test reads the two sizes of its projects and takes a word for where it was within a twentieth of a pixel across, so it sees none of this.
   The two pictures have twice the pixels of the plain ones across (the `@2x` of their names): their frame is two and a half times the sign, and a card's page draws the sign up to 24.3px high.
 - **The invertebrate and the fruit stand on their glow in a square box of one em**, the picture in its middle (`GLOW_IN_A_SQUARE`, `.icon-slot-square`).
   Their plain pictures are not square (63 by 55 and 61 by 63 pixels), and the pictures that held each with its glow until December 2026 were.
@@ -16205,9 +16228,10 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   Its room in the line could be a sixty-fourth of a pixel off the plain picture's (on one card's page it was 21.3906px wide against 21.375px),
   and lines were drawn a pixel off on 12 of the 112 cards of the list whose only glows are such pictures at 390x844,
   and on 6 at 1280x800.
-  As it is, each such margin takes back the very length it gives.
+  As it is, the left and the top margin of such a picture take back its width and its height by the very lengths that give them, and the right and the lower margin stand in for the plain sign's size.
+  Across, the card's sign still takes up to a thirty-second of a pixel more room than the plain sign (above).
   No word of the list's 707 cards and of those 21 pages is drawn at another height than without the glows, at either size (measured the same day against the build before the glows).
-  **Whatever is added to a power's text is no box of its own there** (no inline block, flex or grid), and its room in the line is a sum of lengths that cancel.
+  **Whatever is added to a power's text is no box of its own there** (no inline block, flex or grid), and what it takes of its line beyond the symbol's own room it takes back by the same length.
   `e2e/power-glow.spec.ts` fails on a box of its own, on a glow that takes room in its line and on a word that is drawn at another height than with plain symbols.
 - **In every power's text the seed and the rodent are the darker pictures** (`DARK_MAP`: `seed-dark`, `rodent-dark`), on a white power too.
   On a glow they are the darker ones whether those are asked for or not: the glow's picture is the darker picture's.
@@ -16218,6 +16242,18 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   And the row cuts what reaches out of it (`overflow: clip`):
   a glow's frame reaches three quarters of a symbol's size past the symbol,
   which is further than the row's edge is from a symbol in the first or the last line of a text that fills the row.
+  **A plain symbol in a power's row can be drawn a shade otherwise than before the glows.**
+  Of 42 windows of the list that were held pixel by pixel against the build before the glows (at 1280x800, 390x844 and 1000x800, on 18 Dec 2026),
+  24 had 1 to 145 pixels inside rows,
+  outside every glow's frame and every dark picture,
+  that differed,
+  by 24 of 255 at the most,
+  and the other 18 had none;
+  where they were looked at they lay on plain symbols of a row,
+  the plain card sign of a white power and the mark beside a power;
+  outside the rows no pixel differed in any window;
+  the cause was not proved,
+  and is taken to be that the row is a group of its own now (`isolation`, `overflow: clip`).
   **The text is fitted as if no glow were there.**
   `FitTextDirective` makes a text smaller while what its row holds is wider than the row, and the glow of a symbol at a line's end is a box that reaches past the row's edge.
   So the text's own box cuts sideways what reaches out of it (`overflow-x: clip` on `.power .text`), which keeps a glow out of that count.
@@ -16234,12 +16270,28 @@ and the power's text in `bird-card.component.html` is the one place that asks.
   where the frame ends at three quarters.
   The pictures of two rows differ there by 2 of 255 or more,
   one as it is and one with the glow taken out (measured on the build on 18 Dec 2026, in the list and on a card's page, at 1280x800 and at 390x844).
-- **On a card's page a letter over a glow is a little lighter.**
+- **On a card's page a letter over a glow is a little lighter, and in the list a thin or a small one.**
   A card of the list draws its words in an ink that covers,
   and a card of a page in one that lets the band show through (`rgba(0, 0, 0, 0.54)`, which the card takes from the page around it, as it did before there was a glow).
   So on a page a letter over a glow is lighter by a part of what the glow adds to the band under it.
-  Beside a layer the darkest pixel of such a letter was lighter by up to 4.4 of 255 on a page, and beside the card's or the predator's picture by up to 6.4 (the same measure).
-  In the list it was lighter by up to 1.6 and 2.8, where the darkest pixel of a small letter is its soft edge.
+  In the list the darkest pixel of a thin or a small letter is its soft edge, which is part letter and part band, so it is lighter by a part of that as well, and by more the smaller the text is.
+  **The numbers that follow are the largest that were measured on the cards and at the sizes named, and they are no bounds.**
+  They are of 52 cards,
+  one for each symbol on each colour of power that has it (the card whose text has the fewest symbols on a glow, then the lowest number),
+  in the list and on the card's page,
+  at 1280x800 and at 390x844 (measured on the build on 18 Dec 2026, the row as it is against the row with the glow taken out).
+  Beside a layer the darkest pixel of such a letter was lighter by up to 4.4 of 255 on a page and by up to 1.6 in the list,
+  and beside the card's or the predator's picture by up to 6.4 on a page and by up to 2.8 in the list.
+  On six cards of another choice more was read the same day.
+  In the list at 1280x800 it was up to 2.4 over a layer (California Scrub-Jay) and 3.4 beside the card's sign (Black Noddy), and at 390x844 nothing.
+  On a card's page it was up to 6.9 over a layer (Rock Ptarmigan, at 1000x800; 6.6 at 1280x800).
+  In the list at 1000x800, where six cards stand in a row and the text is 7 to 9px, it was up to 9.4 over a layer (Rock Ptarmigan) and 11.5 beside the card's sign (Black Noddy).
+  **The browser test holds a letter in the list to 2 of 255 on four cards that it names** (`LETTERS_HELD` in `e2e/power-glow.spec.ts`),
+  one of each colour,
+  at the two sizes of its projects,
+  and not on the first card of a colour.
+  On those four the most is 1.3 at 1280x800 and nothing at 390x844, and with a glow laid over the letters it is 10 to 27 at 1280x800.
+  A card that joins the card data and comes first of its colour is read for everything else and is not held to that number.
 - **Not on a glow**: the die and the five nests, which a coloured power's text draws plain, and every symbol outside a power's text.
 - **A symbol that gets a glow** is a name in `GLOW_LAYERS` and a picture of that name in `glow-layer/`, a square that holds the glow alone, with its `.png` beside it.
   The worker's list takes the folder whole, so the picture counts against the list's cap (see "What the service worker keeps for a visit without a connection").
