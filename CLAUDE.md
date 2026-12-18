@@ -9510,6 +9510,14 @@ The other languages, in the order of the list:
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
   More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well:
+  the flavour texts of Greater Racket-Tailed Drongo (card 460),
+  Pacific Sea-Eagle (card 466),
+  Northern Pintail (card 486),
+  Northern Saw-Whet Owl (card 487),
+  North Island Kōkako (card 534),
+  Weka (card 545) and Red-Headed Barbet (card 664) are cut at the lower edge of the card's tile,
+  on a phone and in a wide window.
   Its letters are drawn by Noto Sans KR, a family of its own (see "A script that the text families do not hold has a font of its own").
 
 ### The note on a card's texts that are not printed
