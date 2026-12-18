@@ -420,6 +420,53 @@
       }
     },
     {
+      "code": "ko",
+      "country": "South Korea",
+      "page": {
+        "title": "File:Flag of South Korea.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
+        "fetched": "2026-12-18T07:30:16Z",
+        "bytes": 194865,
+        "sha256": "673eec88dffa6b1e9f6013158a7f88d4bd3693dd4ac8dd3bc9fa9bd50d962240"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This file is in the public domain in the Republic of Korea (South Korea) because its term of copyright has expired there.",
+          "This image of a flag is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg",
+        "fetched": "2026-12-18T07:34:01Z",
+        "bytes": 589,
+        "sha256": "d8ec2a77a317c28617cbd5e7114c3ec9697120670e343ede5ee5bd0b1b4cd110",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 1340,
+          "sha256": "6c34e4bb0ef2b8885546105aff46df1bf7260398d85b0ca44c99c8bbc7b383af"
+        },
+        "jpg": {
+          "bytes": 4025,
+          "sha256": "750b62b8919484760c508aa0715a0f6a71412b6f3e8eece9ee4cb2208c1fa7e8"
+        }
+      }
+    },
+    {
       "code": "lv",
       "country": "Latvia",
       "page": {

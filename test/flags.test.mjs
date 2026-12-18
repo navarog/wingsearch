@@ -64,6 +64,7 @@ const CAME_IN = [
   ['hu', 'Hungary', 'ffc066bd56357850'],
   ['id', 'Indonesia', '4b707949af72c26a'],
   ['it', 'Italy', '6acdb2652c15d734'],
+  ['ko', 'South Korea', '37892e753ec9459e'],
   ['lv', 'Latvia', '3f9526af6027219d'],
   ['nb', 'Norway', 'c4adaecfc9a5f4b3'],
   ['pt-BR', 'Brazil', 'aa7a0124216f4e3b'],
