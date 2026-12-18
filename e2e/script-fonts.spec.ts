@@ -35,7 +35,7 @@ import { fromOwnServer } from './own-server'
 // the browser whether this one does. Which font drew a text is the browser's own account of what it
 // painted (DevTools' "Rendered Fonts").
 
-interface Face { family: string, languages: string[], file: string, range: string, cut: boolean, typed?: string }
+interface Face { family: string, languages: string[], file: string, range: string, cut: boolean, typed?: string, line?: string }
 const RECORD = JSON.parse(readFileSync(join('scripts', 'fonts', 'script-faces.json'), 'utf8')) as {
   faces: Face[]
   names: { family: string, file: string }
@@ -49,6 +49,13 @@ const TODAY = (JSON.parse(readFileSync(join('test', 'languages-today.json'), 'ut
   languages: Record<string, { noGlyph?: Record<string, string> }>
 }).languages
 const NAMES = RECORD.names
+/**
+ * The glyphs a font drew of so many characters of a script. A family that is cut draws a glyph a
+ * character. One that is not cut is of a script that joins its letters and stacks marks on them:
+ * it draws one glyph in the place of several characters, or several in the place of one, so its
+ * glyphs are not counted against the characters.
+ */
+const glyphsOf = (face: Face, characters: number) => face.cut ? characters : expect.any(Number)
 // The files of the faces that src/_fonts.scss declares for the family Jost, which the rows of the
 // picker are set in. A file of Jost's need not be named after Jost: the family has no Greek letter,
 // and where the site has a language in Greek letters, Jost's face for them is Open Sans' Greek file.
@@ -274,6 +281,12 @@ const told = (piece: Piece) => `${piece.what} "${piece.text.trim().replace(/\s+/
  * serves: their Latin letters are the device's, as they were. And a letter that the language's line
  * names as left to the device is the device's, or a box where the device has no font for it: it is
  * no character the family's file has to draw, and a glyph of the device may stand for it.
+ *
+ * A family that is cut draws a glyph a character, so its glyphs are counted against the characters
+ * of the script: a box that the browser counts under a font of the site is found that way. A family
+ * that is not cut joins letters and stacks marks, and its glyphs are not so many as its characters:
+ * there a piece with a character of the script has to have a glyph of the family, and the look at
+ * the device's glyphs is what finds a letter the family did not draw.
  */
 function leftToTheDevice(pieces: Piece[], script: Script): string[] {
   const problems: string[] = []
@@ -283,7 +296,8 @@ function leftToTheDevice(pieces: Piece[], script: Script): string[] {
     const byFamily = piece.fonts.filter(font => font.family === script.face.family || font.family === NAMES.family && font.own)
       .reduce((sum, font) => sum + font.glyphs, 0)
     const byDevice = piece.fonts.filter(font => !font.own && font.family !== script.face.family).reduce((sum, font) => sum + font.glyphs, 0)
-    if (byFamily < ofScript) problems.push(`${ofScript} characters of the script, ${byFamily} glyphs of its fonts: ${told(piece)}`)
+    if (script.face.cut ? byFamily < ofScript : ofScript > 0 && byFamily === 0)
+      problems.push(`${ofScript} characters of the script, ${byFamily} glyphs of its fonts: ${told(piece)}`)
     if (byDevice > named && piece.first !== 'Roboto') problems.push(`a font of the device: ${told(piece)}`)
     if (byDevice > [...piece.text].length - ofScript) problems.push(`more glyphs of the device than other characters: ${told(piece)}`)
   }
@@ -441,7 +455,7 @@ test.describe('loading', () => {
     for (const script of SCRIPTS) {
       const rows = await drawn(page, `app-language-picker .panel.shown .rows.all .row .own[lang="${script.code}"]`)
       expect(rows.map(row => row.text), `the row of ${script.english}`).toEqual([script.name])
-      expect(rows[0].fonts, `${script.name} in its row`).toEqual([{ family: NAMES.family, own: true, glyphs: script.ofScript(script.name) }])
+      expect(rows[0].fonts, `${script.name} in its row`).toEqual([{ family: NAMES.family, own: true, glyphs: glyphsOf(script.face, script.ofScript(script.name)) }])
     }
 
     // A name in Greek letters, where the list has one, is drawn whole by a font the site served: no
@@ -472,7 +486,7 @@ test.describe('loading', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', 'en')
       await openFilters(page)
       const button = 'app-language-picker .language-button .name'
-      const byTheNames = [{ family: NAMES.family, own: true, glyphs: script.ofScript(name) }]
+      const byTheNames = [{ family: NAMES.family, own: true, glyphs: glyphsOf(face, script.ofScript(name)) }]
       await expect(languageName(page)).toHaveText(name)
       await expect(languageName(page)).toHaveAttribute('lang', code)
       await expect.poll(() => fontFiles(guard), 'the font of the names').toContain(NAMES.file)
@@ -512,12 +526,12 @@ test.describe('loading', () => {
       // of the sentence that the font holds, which is every character of the script where the
       // sentence is the list's own; those of a sentence that the list does not have are the device's.
       const way = await drawn(page, 'app-first-visit .first-visit .way')
-      expect(way.map(piece => piece.fonts)).toEqual([[{ family: NAMES.family, own: true, glyphs: script.ofScript(name) }]])
+      expect(way.map(piece => piece.fonts)).toEqual([[{ family: NAMES.family, own: true, glyphs: glyphsOf(face, script.ofScript(name)) }]])
       const sentence = await drawn(page, 'app-first-visit .first-visit p')
       const held = [...script.offer].filter(character => script.inScript(character) && IN_THE_NAMES.has(character)).length
       expect(held, 'the characters of the sentence that the font of the names holds').toBeGreaterThan(0)
       expect(sentence[0].fonts.filter(font => font.family === face.family), 'the script\'s family').toEqual([])
-      expect(sentence[0].fonts.find(font => font.family === NAMES.family)).toEqual({ family: NAMES.family, own: true, glyphs: held })
+      expect(sentence[0].fonts.find(font => font.family === NAMES.family)).toEqual({ family: NAMES.family, own: true, glyphs: glyphsOf(face, held) })
       if (held === script.ofScript(script.offer))
         expect(leftToTheDevice(sentence, script), 'the list\'s own sentence, whose every character of the script the font holds').toEqual([])
     })
@@ -733,6 +747,135 @@ test.describe('drawing', () => {
   })
 })
 
+// A SCRIPT THAT IS NOT CUT. The font of the names holds single characters of each family. A script
+// that joins its letters and stacks marks on them draws a word by its layout tables, so the font
+// of the names has the tables of such a family for its characters, and a name in it is the word
+// the family's own file draws. Both are drawn from the site's two files, loaded by the test under
+// names of its own, so that no font of the device and no rule of the stylesheet is in it.
+test.describe('a family that is not cut', () => {
+  const WHOLE = SCRIPTS.filter(script => !script.face.cut)
+
+  test('the record says of every family whether it is cut', () => {
+    for (const face of RECORD.faces) expect(typeof face.cut, face.family).toBe('boolean')
+  })
+
+  for (const script of WHOLE) {
+    const { face, english } = script
+
+    test(`the name of ${english} and the sentence that offers it are drawn by the font of the names as the script's own file draws them`, async ({ page }) => {
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      const texts = [script.name, ...(script.offer ? [script.offer] : [])]
+      for (const text of texts) {
+        const drawnAlike = await page.evaluate(async ([names, own, text]) => {
+          const load = async (family: string, file: string) => {
+            const face = new FontFace(family, `url(${new URL(`media/${file}`, document.baseURI).href})`, { weight: '400' })
+            document.fonts.add(await face.load())
+          }
+          await load('Names File Of The Test', names)
+          await load('Own File Of The Test', own)
+          const ink = (family: string) => {
+            const canvas = document.createElement('canvas')
+            canvas.width = 2400
+            canvas.height = 160
+            const pen = canvas.getContext('2d')
+            pen.font = `400 56px '${family}'`
+            pen.fillText(text, 10, 105)
+            return pen.getImageData(0, 0, canvas.width, canvas.height).data
+          }
+          const [one, two] = [ink('Names File Of The Test'), ink('Own File Of The Test')]
+          let inked = 0, apart = 0
+          for (let i = 3; i < one.length; i += 4) {
+            if (one[i] > 127 || two[i] > 127) inked++
+            if (Math.abs(one[i] - two[i]) > 96) apart++
+          }
+          return { inked, apart }
+        }, [NAMES.file, face.file, text])
+        expect(drawnAlike.inked, `"${text}" is drawn`).toBeGreaterThan(500)
+        // The same glyphs in the same places: a pixel here and there at an edge, and no letter or mark elsewhere.
+        expect(drawnAlike.apart / drawnAlike.inked, `"${text}": the pixels that differ, of those that are drawn (${JSON.stringify(drawnAlike)})`).toBeLessThan(0.01)
+      }
+    })
+  }
+})
+
+// THE LINES. A card sets its texts in lines as tall as their letters and a pixel. A script whose
+// marks stand over and under its letters needs more: a mark of one line then stands in the letters
+// of the next. The texts of a card that are fitted to their box add `var(--script-line, 0px)` to
+// their line, and `:lang()` sets the property for a language whose family's record says so
+// ("line", in em of the text's own size).
+test.describe('the lines of a card in a script that stacks marks', () => {
+  /** The first power text of the list that takes two lines or more: its line, its letters' size and whether its lines end inside its row. */
+  const powerText = (page: Page) => page.evaluate(() => {
+    for (const row of document.querySelectorAll<HTMLElement>('.card-grid app-bird-card .power-row')) {
+      const tops = new Set<number>()
+      const walker = document.createTreeWalker(row, NodeFilter.SHOW_TEXT)
+      let bottom = -Infinity
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        const range = document.createRange()
+        range.selectNodeContents(node)
+        for (const rect of range.getClientRects()) if (rect.width > 0.01) { tops.add(Math.round(rect.top)); bottom = Math.max(bottom, rect.bottom) }
+      }
+      if (tops.size < 2) continue
+      const style = getComputedStyle(row)
+      const title = row.closest('app-bird-card').querySelector('.title').textContent.trim()
+      return {
+        title, lines: tops.size, line: parseFloat(style.lineHeight), size: parseFloat(style.fontSize), set: style.getPropertyValue('--script-line').trim(),
+        past: Math.round((bottom - row.getBoundingClientRect().bottom) * 10) / 10,
+      }
+    }
+    return null
+  })
+
+  test('a line of a fitted text is taller by what the property says and its text is fitted anew, and nothing is added where no language sets it', async ({ page, browser, baseURL }) => {
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(firstPage(page))
+    await settled(page)
+    const plain = await powerText(page)
+    expect(plain, 'a power text of two lines or more among the first cards').toBeTruthy()
+    expect(plain.set, 'the property on an English card').toBe('')
+    expect(plain.past, 'the text ends inside its row').toBeLessThanOrEqual(1)
+
+    // The same list with a made-up value of the property, set before the page draws a card: half the letters' size.
+    const context = await browser.newContext({ baseURL, viewport: page.viewportSize(), serviceWorkers: 'block' })
+    await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort())
+    await context.addInitScript(() => {
+      const set = () => document.documentElement?.style.setProperty('--script-line', '0.5em')
+      new MutationObserver(set).observe(document, { childList: true })
+      set()
+    })
+    const made = await context.newPage()
+    await made.goto('./')
+    await expect(made.locator('.card-grid .card-tile')).toHaveCount(firstPage(page))
+    await settled(made)
+    const taller = await powerText(made)
+    await context.close()
+    expect(taller.title, 'the same card').toBe(plain.title)
+    expect(taller.set).toBe('0.5em')
+    // The line is the plain line and half of the letters' size as they are fitted now.
+    expect(taller.line - 0.5 * taller.size, 'the line less what the property adds').toBeCloseTo(plain.line, 1)
+    expect(taller.size, 'the letters are no larger than they were').toBeLessThanOrEqual(plain.size)
+    expect(taller.past, 'the text still ends inside its row').toBeLessThanOrEqual(1)
+  })
+
+  for (const script of SCRIPTS.filter(script => script.face.line)) {
+    const { face, code, english } = script
+
+    test(`in ${english} a line of a card's power text is taller than in English by what the record says`, async ({ page }) => {
+      await page.goto(`./?lang=${code}`)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      await settled(page)
+      const text = await powerText(page)
+      expect(text, 'a power text of two lines or more among the first cards').toBeTruthy()
+      expect(text.set, `:lang(${code}) { --script-line }`).toBe(face.line)
+      // The line is the letters' own size at the most they can be, a pixel, and the record's share of the size they are fitted to.
+      expect(text.line - text.size - 1, 'what the line has over its letters and a pixel').toBeGreaterThanOrEqual(parseFloat(face.line) * text.size - 0.05)
+      expect(text.past, 'the text ends inside its row').toBeLessThanOrEqual(1)
+    })
+  }
+})
+
 for (const script of SCRIPTS) {
   const { face, code, english } = script
 
@@ -798,7 +941,7 @@ for (const script of SCRIPTS) {
       expect(leftToTheDevice(pieces, script)).toEqual([])
       if (!device.names) {
         const name = pieces.find(piece => piece.text.trim() === script.cardName)
-        expect(name.fonts).toEqual([{ family: face.family, own: true, glyphs: [...script.cardName].length }])
+        expect(name.fonts).toEqual([{ family: face.family, own: true, glyphs: glyphsOf(face, [...script.cardName].length) }])
       }
     })
   })

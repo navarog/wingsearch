@@ -14,7 +14,7 @@ from pathlib import Path
 import brotli
 import fontTools
 from fontTools import subset
-from fontTools.pens.recordingPen import RecordingPen
+from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._c_m_a_p import CmapSubtable
 from fontTools.varLib.hvar import add_HVAR
@@ -329,12 +329,17 @@ def join(paths, wanted, positioning=True, named=None):
 
 
 def drawn(font, names, weights):
-    """For each weight, each glyph's width and outline as the font draws it there."""
+    """For each weight, each glyph's width and outline as the font draws it there.
+
+    A glyph that is put together from other glyphs (a Thai vowel over a consonant's lower form, a
+    Devanagari conjunct) is drawn as the outlines it comes to: two fonts that draw the same shape
+    need not name its parts alike.
+    """
     result = {}
     for weight in weights:
         glyphs = font.getGlyphSet(location={'wght': weight}) if 'fvar' in font else font.getGlyphSet()
         for key, name in names.items():
-            pen = RecordingPen()
+            pen = DecomposingRecordingPen(glyphs)
             glyphs[name].draw(pen)
             result[key, weight] = (glyphs[name].width, pen.value)
     return result
@@ -345,7 +350,7 @@ def furthest(before, after):
     most = 0.0
     for (code_point, weight), (width, outline) in before.items():
         other_width, other_outline = after[code_point, weight]
-        where = f'U+{code_point:04X} at weight {weight}'
+        where = f'{f"U+{code_point:04X}" if isinstance(code_point, int) else f"the glyph {code_point}"} at weight {weight}'
         if [(operation, len(points)) for operation, points in outline] != [(operation, len(points)) for operation, points in other_outline]:
             fail(f'{where} is not the outline the package has')
         most = max(most, abs(width - other_width))

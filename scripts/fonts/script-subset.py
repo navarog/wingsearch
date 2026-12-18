@@ -82,6 +82,17 @@ def narrow(font):
     return instancer.instantiateVariableFont(font, limits, optimize=False)
 
 
+def whole_file(font):
+    """What a family that is not cut has to keep of the package's file: its characters, every glyph as it is drawn, and its layout tables."""
+    names = {name: name for name in font.getGlyphOrder()}
+    layout = {}
+    for tag in ('GSUB', 'GPOS'):
+        if tag in font:
+            table = font[tag].table
+            layout[tag] = (len(table.ScriptList.ScriptRecord), len(table.FeatureList.FeatureRecord), len(table.LookupList.Lookup))
+    return {'characters': set(font.getBestCmap()), 'layout': layout, 'drawn': shared.drawn(font, names, COMPARED_AT)}
+
+
 def cut(face, paths):
     """A family's file with the characters of its languages' texts and the letters that are typed, each glyph from the package's file that has it."""
     pairs = shared.ranges(face['range'])
@@ -148,6 +159,7 @@ def main():
         if len(paths) != 1:
             shared.fail(f'"{face["from"]}" has to name one file of the package; it names {len(paths)}')
         font = TTFont(paths[0], recalcTimestamp=False)
+        whole = whole_file(font)
     version = font['name'].getDebugName(5)
     font = narrow(font)
     unique = f'{face["family"]};{"-".join(face["languages"])};{face["package"]} {face["version"]};cut'
@@ -162,6 +174,19 @@ def main():
         apart = shared.furthest(before, shared.drawn(made, mapped, COMPARED_AT))
         if apart > CLOSE:
             shared.fail(f'the made file is {apart:.2f} units from the package\'s files somewhere; {CLOSE} is allowed')
+        print(f'every outline and width is the package\'s at the weights {COMPARED_AT} (at most {apart:.2f} units apart)')
+    else:
+        made = TTFont(io.BytesIO(data))
+        after = whole_file(made)
+        if after['characters'] != whole['characters']:
+            shared.fail('the made file does not map exactly the characters of the package\'s file')
+        if after['layout'] != whole['layout']:
+            shared.fail(f'the made file\'s layout tables are not the package\'s: {after["layout"]} against {whole["layout"]}')
+        apart = shared.furthest(whole['drawn'], after['drawn'])
+        if apart > CLOSE:
+            shared.fail(f'the made file is {apart:.2f} units from the package\'s file somewhere; {CLOSE} is allowed')
+        print(f'{len(after["characters"])} characters and {len(made.getGlyphOrder())} glyphs, as the package\'s file has them; its layout tables are whole '
+              f'({", ".join(f"{tag}: {scripts} scripts, {features} features, {lookups} lookups" for tag, (scripts, features, lookups) in after["layout"].items())})')
         print(f'every outline and width is the package\'s at the weights {COMPARED_AT} (at most {apart:.2f} units apart)')
     print(f'{face["file"]}: {len(data):,} bytes, SHA-256 {shared.sha256(data)}')
     shared.finish(data, shared.FONTS / face['file'], args.check)

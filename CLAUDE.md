@@ -1230,7 +1230,26 @@ the file its text is in and what to run;
 a family that is cut holds every letter that the test says a visitor types in it,
 which for Japanese is every kana,
 whether a text of the site has it or not;
+a family that is not cut is tried on a made-up language too,
+which takes each family of the record in its turn,
+declared whole:
+a letter that such a file lacks is named with what the file is,
+its package's whole file,
+and with no script to run,
+and passes where the language's line names it;
 `src/_fonts.scss` declares every family of `scripts/fonts/script-faces.json` as the record says and ties it to its languages;
+the file of a family that is not cut holds,
+outside its family's range,
+only what draws nothing or what a text family of the site draws;
+the `:lang()` rule of a family sets `--script-line` to what the record says of its lines (`line`),
+and to nothing where the record says nothing,
+a family that is not cut says it,
+and no other file sets the property;
+the texts of a card that are fitted to their box add `var(--script-line, 0px)` to their line,
+by a list of the test's own,
+and no other use of the property stands under `src`;
+the font of the names has the layout tables of each family that is not cut and gives it a character,
+for a script of that family;
 every list of families of a stylesheet that ends in a generic family names the script's property before it,
 which the check is held to on planted lists;
 a list of families of a stylesheet that ends in no generic family is one the test names,
@@ -6598,6 +6617,16 @@ where the page says the search back and,
 while the site has the rules question page,
 in the rules question box;
 a name in the language in a title face is drawn at weight 700 and a text in italics upright;
+the name of a language whose family is not cut,
+and the sentence that offers it,
+are drawn by the font of the names as the family's own file draws them,
+both loaded by the test from the site's two files,
+by the pixels of a canvas;
+a line of a card's power text is taller by a made-up value of `--script-line`,
+set by the test before a card is drawn,
+with the text fitted anew and inside its row,
+and carries no such property on the English site;
+in a language whose family's record says `line` a line of a power text is taller by that share of its letters' size;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
@@ -16394,7 +16423,8 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   its package,
   whether it is cut,
   its `unicode-range`,
-  and for a family that is cut the letters that are typed.
+  for a family that is cut the letters that are typed,
+  and for a family that is not cut how much taller its lines are (`line`).
   The two scripts that make the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
 - **A family of Japanese, Chinese or Korean is cut to its language's own texts.**
   Such a family has tens of thousands of characters, and its package serves it in parts: Noto Sans JP in 124 files, of which the characters of the site's file touch 45, 1,029,984 bytes.
@@ -16549,6 +16579,15 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   The picker's rows, its button and that line name the font in lists of their own and never the two properties; the data test holds them to it.
   Its weight is 400; a row of the picker that is set heavier is made bold by the browser.
   Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
+  **The characters of a family that is not cut come with that family's layout tables for them**,
+  and with the glyphs those tables put in a character's place:
+  a script that joins its letters or stacks marks on them draws another word without them.
+  **The lines of the font are the first family's.**
+  Fonts that are put together take the highest ascent and the lowest descent of them all,
+  and a family with tall marks would make every line taller that holds a name,
+  the names of the other scripts among them;
+  the script keeps the ascent and the descent the font had,
+  so a row of the picker stands where it stood.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
   A page in Japanese asks for two files more than before: the script's, 106,336 bytes, and the font of the names, for the name on the picker's button.
@@ -16596,12 +16635,34 @@ Chinese in traditional characters has Noto Sans TC, from `@fontsource-variable/n
   a file without its row or its licence text,
   a script's font in a list the worker fetches ahead,
   and more than 5 MB of font files in the tree.
-  **A family of a script that joins or stacks its letters is not cut** (`"cut": false`): it is the package's one file for the script, with its layout tables.
-  **Thai and Devanagari need their line heights measured in the change that brings them**:
-  they stack marks over and under their letters,
-  a line of them is taller than a line of Latin letters of the same size,
-  and the cards' texts are fitted to boxes of a fixed height.
-  Nothing here has measured them.
+- **A family of a script that joins or stacks its letters is not cut** (`"cut": false`).
+  Its file is the package's one file for the script, whole, with its layout tables: a cut would take the glyphs that those tables put in a letter's place.
+  `scripts/fonts/script-subset.py` limits the weight axis to 400 to 700,
+  as for every family,
+  and changes nothing else;
+  it stops where the made file does not map exactly the characters of the package's file,
+  where its layout tables are not the package's,
+  or where a glyph is drawn another way at one of three weights.
+  Such a file holds a space and a few signs outside its family's range, which the site's own faces draw before it.
+  **A letter that such a file lacks is one its package lacks**:
+  no run of a script brings it,
+  the gate says so,
+  and the letter is named in the language's line (`noGlyph`) or the family is taken from another package.
+  `e2e/script-fonts.spec.ts` does not count such a family's glyphs against its characters,
+  which are not so many:
+  a text with a character of the script has to have a glyph of the family and none of the device.
+- **The lines of a script that stacks marks.**
+  A card sets its texts in lines as tall as their letters and one pixel.
+  That is right for Latin letters and too tight for a script whose marks stand over and under its letters: a mark under a letter of one line then stands in a mark over a letter of the next.
+  So the texts of a card that are fitted to their box add `var(--script-line, 0px)` to their line: a bird's power text, and a bonus card's name, condition, scoring lines, explanation and share of cards.
+  `:lang()` sets the property for a language whose family's record says `line`, in em of the text's own size, beside the two properties of its faces in `src/_fonts.scss`.
+  The fit then makes such a text smaller where its box does not hold the taller lines (see "Cards size their own typography with container queries").
+  **Where no language sets the property a line is what it was**: `0px` is what is added, and every use of the property says so.
+  **A text that is not fitted to its box keeps its line**: a bird's name, which is one line on nearly every card, and its flavour text, which has no room for a taller one.
+  **A family that is not cut has its lines measured in the change that brings it**,
+  by the ink of its letters and not by their boxes:
+  a line's box says nothing of a mark that stands higher than the box or hangs under it.
+  The record's `line` is what that measure came to.
 
 ### What the service worker keeps for a visit without a connection
 

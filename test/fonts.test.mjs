@@ -222,15 +222,22 @@ test('every font file is the file the credits table describes', () => {
 
 // The code points a font file has a glyph for, from its cmap table. Enough of WOFF2 and SFNT to
 // find that table, and cmap formats 4 and 12, which are the ones these files use.
-const WOFF2_TAGS = ['cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'OS/2', 'post', 'cvt ', 'fpgm', 'glyf', 'loca'];
-function cmapTable(file) {
+const WOFF2_TAGS = ['cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'OS/2', 'post', 'cvt ', 'fpgm', 'glyf', 'loca', 'prep', 'CFF ', 'VORG',
+  'EBDT', 'EBLC', 'gasp', 'hdmx', 'kern', 'LTSH', 'PCLT', 'VDMX', 'vhea', 'vmtx', 'BASE', 'GDEF', 'GPOS', 'GSUB'];
+const cmapTable = file => {
+  const table = fontTable(file, 'cmap');
+  if (!table) throw new Error(`${file}: no cmap table`);
+  return table;
+};
+// A table of a font file by its tag, or null where the file has none.
+function fontTable(file, wanted) {
   const buf = fs.readFileSync(file);
   if (buf.subarray(0, 4).toString('latin1') !== 'wOF2') {
     for (let i = 0; i < buf.readUInt16BE(4); i++) {
       const at = 12 + 16 * i;
-      if (buf.subarray(at, at + 4).toString('latin1') === 'cmap') return buf.subarray(buf.readUInt32BE(at + 8), buf.readUInt32BE(at + 8) + buf.readUInt32BE(at + 12));
+      if (buf.subarray(at, at + 4).toString('latin1') === wanted) return buf.subarray(buf.readUInt32BE(at + 8), buf.readUInt32BE(at + 8) + buf.readUInt32BE(at + 12));
     }
-    throw new Error(`${file}: no cmap table`);
+    return null;
   }
   let at = 48; // the WOFF2 header
   const base128 = () => {
@@ -254,10 +261,20 @@ function cmapTable(file) {
   const data = zlib.brotliDecompressSync(buf.subarray(at, at + buf.readUInt32BE(20)));
   let offset = 0;
   for (const t of tables) {
-    if (t.tag === 'cmap') return data.subarray(offset, offset + t.length);
+    if (t.tag === wanted) return data.subarray(offset, offset + t.length);
     offset += t.length;
   }
-  throw new Error(`${file}: no cmap table`);
+  return null;
+}
+// The scripts a font's layout tables are for, by their tags: of the table that puts one glyph in
+// another's place or joins glyphs (GSUB) and of the table that places a mark on its letter (GPOS).
+function layoutScripts(file) {
+  return Object.fromEntries(['GSUB', 'GPOS'].map(tag => {
+    const table = fontTable(file, tag);
+    if (!table) return [tag, null];
+    const list = table.subarray(table.readUInt16BE(4));
+    return [tag, Array.from({ length: list.readUInt16BE(0) }, (_, i) => list.subarray(2 + 6 * i, 6 + 6 * i).toString('latin1')).sort()];
+  }));
 }
 
 const glyphCache = new Map();
@@ -775,7 +792,10 @@ function scriptProblems({ languages, record, faces, texts, kept = () => new Map(
     const own = face ? faces.filter(f => f.family === face.family) : [];
     const pairs = face ? pairsOf(face.range) : [];
     const why = c => !face ? `No family of ${SCRIPT_RECORD} is for "${language.code}": ${RECIPE}, says what the first language of a script brings.`
-      : inPairs(pairs, c) ? `It lies in the range of ${face.family}, and ${face.file} does not hold it: make the file again (scripts/fonts/script-subset.py ${language.code} <the package's files>).`
+      : inPairs(pairs, c) ? (face.cut
+        ? `It lies in the range of ${face.family}, and ${face.file} does not hold it: make the file again (scripts/fonts/script-subset.py ${language.code} <the package's files>).`
+        : `It lies in the range of ${face.family}, which is not cut: ${face.file} is the package's whole file for its script, and the package has no glyph for the letter. `
+          + `Name the letter in the language's line of test/languages-today.json ("noGlyph", under ${face.family}), which leaves it to a font of the device, or take the family from another package.`)
         : `It lies outside the range of ${face.family} (${face.range}) and no text family has it: widen the range in ${SCRIPT_RECORD} and in src/_fonts.scss, and make the file again.`;
     const asEnglish = kept(language);
     const mine = texts(language);
@@ -1012,6 +1032,57 @@ test('the gate names the letter that a made-up language\'s font lacks, and what 
   }
 });
 
+// A family that is not cut is its package's whole file for a script: the script joins its letters
+// or stacks marks on them, and a cut would take the glyphs its layout tables put in a letter's
+// place. So a letter that such a file lacks is one the package lacks, and no run of a script brings
+// it: the gate says so, and takes the letter where the language's line names it. Tried on a made-up
+// language that takes each family of the record in its turn, declared whole.
+test('the gate says of a made-up family that is not cut that its file is the package\'s whole, and what to do about a letter it lacks', () => {
+  const record = scriptRecord();
+  const faces = fontFaces();
+  const text = faces.filter(f => TEXT_FAMILIES.includes(f.family));
+  const data = fs.mkdtempSync(path.join(os.tmpdir(), 'wingsearch-whole-fonts-'));
+  try {
+    fs.mkdirSync(path.join(data, 'i18n'));
+    const language = { code: 'xx', name: 'Made-up' };
+    let tried = 0;
+    for (const borrowed of record.faces) {
+      const { typed, ...rest } = borrowed;
+      const madeUp = { ...record, faces: [{ ...rest, cut: false, languages: ['xx'] }] };
+      const pairs = pairsOf(borrowed.range);
+      const holds = [...codePoints(path.join(FONTS_DIR, borrowed.file))].filter(c => inPairs(pairs, c)).sort((a, b) => a - b);
+      const lacking = pairs.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i))
+        .find(c => /\p{L}/u.test(String.fromCodePoint(c)) && !holds.includes(c) && !hasGlyph(text, c));
+      // A file that holds every letter of its range has nothing to be tried with.
+      if (!lacking) continue;
+      tried++;
+      const say = (words, named = {}) => {
+        fs.writeFileSync(path.join(data, 'i18n/xx.json'), JSON.stringify({ birds: { 1: { 'Common name': words } } }));
+        return scriptProblems({ languages: [language], record: madeUp, faces, texts: textsIn(data), named: () => named });
+      };
+      const all = String.fromCodePoint(...holds);
+      const lacks = String.fromCodePoint(lacking);
+      assert.deepEqual(say(all), [], borrowed.family);
+      // A letter the file lacks: by name, with what the file is, and no script to run.
+      const told = say(all + lacks);
+      assert.equal(told.length, 1, told.join('\n'));
+      assert.match(told[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in i18n/xx\\.json, has no glyph in a font the site serves for this language\\.`));
+      assert.match(told[0], new RegExp(`${escaped(borrowed.family)}, which is not cut: ${escaped(borrowed.file)} is the package's whole file`));
+      assert.match(told[0], new RegExp(`"noGlyph", under ${escaped(borrowed.family)}`));
+      assert.doesNotMatch(told[0], /make the file again|script-subset\.py/);
+      // Named in the language's line: left to a font of the device, and nothing to say.
+      assert.deepEqual(say(all + lacks, { [borrowed.family]: lacks }), []);
+      // A text with fewer characters than the file holds: a whole file holds what no text has, and nothing is said of it.
+      say(String.fromCodePoint(...holds.slice(1)));
+      assert.deepEqual(leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(borrowed.file)), []);
+    }
+    assert.ok(tried, 'a family of the record whose file lacks a letter of its range, to be tried as a whole one');
+  } finally {
+    fs.rmSync(path.join(data, 'i18n/xx.json'), { force: true });
+    for (const folder of ['i18n', '']) if (fs.existsSync(path.join(data, folder))) fs.rmdirSync(path.join(data, folder));
+  }
+});
+
 // What a visitor types is drawn by the family too. A family that is cut holds, whole, the letters
 // a visitor types in its languages before they become a character of a text, whether a text of the
 // site has them or not: e2e/script-fonts.spec.ts types such a word and asks the browser which
@@ -1174,8 +1245,9 @@ test('the gate names a character of a language\'s name that the font of the name
     const { code } = language;
     const face = faceOf(language);
     // Letters of the language's family that the font of the names does not hold: the first there are.
+    // (Of the family's range: a file that is not cut holds a letter or two outside it, which the text families draw.)
     const more = [...codePoints(path.join(FONTS_DIR, face.file))].sort((a, b) => a - b)
-      .filter(c => /\p{L}/u.test(String.fromCodePoint(c)) && !held.has(c)).slice(0, 12);
+      .filter(c => /\p{L}/u.test(String.fromCodePoint(c)) && inPairs(pairsOf(face.range), c) && !held.has(c)).slice(0, 12);
     assert.equal(more.length, 12, `${code}: letters of ${face.file} that ${record.names.file} does not hold`);
     // A name with a character more, and a sentence that offers the language.
     const longer = languages.map(l => l.code === code ? { ...l, name: l.name + String.fromCodePoint(more[0]) } : l);
@@ -1210,6 +1282,7 @@ function declaredBy(sheet, wanted) {
 // record's languages.
 test('src/_fonts.scss declares every family of the record as the record says and ties it to its languages', () => {
   const record = scriptRecord();
+  const textFaces = fontFaces().filter(f => TEXT_FAMILIES.includes(f.family));
   const rules = declaredBy('src/_fonts.scss', /^@font-face$/).map(r => r.says);
   const plain = name => name.replace(/^['"]|['"]$/g, '');
   const tied = new Map();
@@ -1233,12 +1306,26 @@ test('src/_fonts.scss declares every family of the record as the record says and
       }
     }
     // The range holds every character of the file, or the file would hold glyphs that are never drawn.
+    // A family that is not cut is its package's whole file, which brings a space and the like with
+    // it: outside its range it holds only what draws nothing, or what the site's own text faces
+    // draw before it.
     const pairs = pairsOf(face.range);
-    assert.deepEqual([...codePoints(path.join(FONTS_DIR, face.file))].filter(c => !inPairs(pairs, c)).map(shown), [], `${face.file}: characters outside its family's range`);
+    const outside = [...codePoints(path.join(FONTS_DIR, face.file))].filter(c => !inPairs(pairs, c));
+    if (face.cut) assert.deepEqual(outside.map(shown), [], `${face.file}: characters outside its family's range`);
+    else {
+      assert.deepEqual(outside.filter(c => c > 0x20 && !DRAWS_NOTHING.test(String.fromCodePoint(c)) && !hasGlyph(textFaces, c)).map(shown), [],
+        `${face.file}: characters outside its family's range that no text family of the site draws either`);
+    }
     for (const code of face.languages) {
       assert.equal(plain(tied.get(code)['--script-face']), face.family, `:lang(${code}) { --script-face }`);
       assert.equal(plain(tied.get(code)['--script-name-face']), `${face.family} Bold`, `:lang(${code}) { --script-name-face }`);
+      // How much taller a line of a fitted text is in the language: what the record says ("line"), and nothing where it says nothing.
+      assert.equal(tied.get(code)['--script-line'], face.line, `:lang(${code}) { --script-line }: the "line" of ${face.family} in ${SCRIPT_RECORD}`);
     }
+    // A family that is not cut is of a script that stacks marks over and under its letters, or joins them:
+    // its lines were measured, and the record says what the measure came to.
+    if (!face.cut) assert.match(String(face.line), /^0(\.\d+)?em$/, `${face.family} is not cut: its "line" in ${SCRIPT_RECORD}, in em of the text's own size`);
+    else assert.equal(face.line, undefined, `${face.family} is cut: no "line" in ${SCRIPT_RECORD}`);
   }
   // The font of the languages' names: one rule, for exactly the characters it holds. With a wider
   // range, or none, every page would ask for it: the picker's button names it after two families
@@ -1249,9 +1336,63 @@ test('src/_fonts.scss declares every family of the record as the record says and
   const held = [...codePoints(path.join(FONTS_DIR, record.names.file))].sort((a, b) => a - b);
   const range = pairsOf(names[0]['unicode-range']).flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)).sort((a, b) => a - b);
   assert.deepEqual(range.map(shown), held.map(shown), `${record.names.family}: its unicode-range is the characters of ${record.names.file} (scripts/fonts/language-names.py prints it)`);
-  // Nothing else sets the two properties.
+  // Nothing else sets the two properties, or the line's.
   for (const sheet of files.filter(f => /\.(s?css|html|ts)$/.test(f) && rel(f) !== 'src/_fonts.scss')) {
-    assert.ok(!/--script-(name-)?face\s*:/.test(uncomment(fs.readFileSync(sheet, 'utf8'))), `${rel(sheet)} sets a script's property; only src/_fonts.scss does`);
+    assert.ok(!/--script-(name-)?(face|line)\s*:/.test(uncomment(fs.readFileSync(sheet, 'utf8'))), `${rel(sheet)} sets a script's property; only src/_fonts.scss does`);
+  }
+});
+
+// The lines of a script that stacks marks. A card sets its texts in lines that are as tall as
+// their letters and a pixel, which is right for Latin letters and too tight for a script whose
+// marks stand over and under its letters: a mark of one line then stands in the letters of the
+// next. So the texts of a card that are fitted to their box add `var(--script-line, 0px)` to
+// their line, and `:lang()` says how much that is for a language whose family's record says so.
+// A text that is not fitted to its box (a bird's name, its flavour text) has no room for a taller
+// line, and keeps its own. Without the property a line is what it was: `0px` is what is added.
+const TALLER_LINES = [
+  ['src/app/bird-card/bird-card.component.scss', 'line-height: calc(var(--power-font-size) + 1px + var(--script-line, 0px));', 'a bird\'s power text'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(5.6cqh + 1px + var(--script-line, 0px));', 'a bonus card\'s name'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(var(--description-font-size) + 1px + var(--script-line, 0px));', 'its condition'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(5cqh + 1px + var(--script-line, 0px));', 'a line of its scoring'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(4.2cqh + 1px + var(--script-line, 0px));', 'its explanation'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(3.4cqh + 1px + var(--script-line, 0px));', 'its share of cards'],
+];
+test('the texts of a card that are fitted to their box add the script\'s line to their own, and nothing where no language sets it', () => {
+  for (const [sheet, declaration, what] of TALLER_LINES) {
+    assert.ok(uncomment(fs.readFileSync(path.join(root, sheet), 'utf8')).includes(declaration), `${sheet}: ${what} is set in "${declaration}"`);
+  }
+  // Every use of the property says what is added where no language sets it: nothing.
+  const uses = files.filter(f => /\.(s?css|html|ts)$/.test(f)).flatMap(f => [...uncomment(fs.readFileSync(f, 'utf8')).matchAll(/var\(--script-line[^)]*\)/g)].map(m => [rel(f), m[0]]));
+  assert.equal(uses.length, TALLER_LINES.length, `the uses of the property under src: ${uses.map(([file]) => file).join(', ')}`);
+  for (const [file, use] of uses) assert.equal(use, 'var(--script-line, 0px)', file);
+});
+
+// The font of the languages' names is made of single characters of each family. A family that is
+// not cut is of a script that puts one glyph in another's place, joins glyphs or sets a mark on
+// its letter by its layout tables: without them a name is drawn as its letters one after the
+// other, which is another word. So the font of the names has the layout tables of every such
+// family that gives it a character, for the script's own tags.
+const NOT_A_SCRIPT_OF_ITS_OWN = ['DFLT', 'latn', 'cyrl', 'grek'];
+test('the font of the names keeps the layout tables of a family that is not cut', (t) => {
+  const record = scriptRecord();
+  const names = path.join(FONTS_DIR, record.names.file);
+  const held = codePoints(names);
+  const whole = record.faces.filter(f => !f.cut);
+  if (!whole.length) t.diagnostic(`no family of ${SCRIPT_RECORD} is whole ("cut": false): nothing is held here until one is`);
+  for (const face of whole) {
+    const pairs = pairsOf(face.range);
+    const gives = [...held].filter(c => inPairs(pairs, c));
+    if (!gives.length) continue;
+    const own = layoutScripts(path.join(FONTS_DIR, face.file));
+    const made = layoutScripts(names);
+    for (const table of ['GSUB', 'GPOS']) {
+      const wanted = (own[table] ?? []).filter(tag => !NOT_A_SCRIPT_OF_ITS_OWN.includes(tag));
+      if (!wanted.length) continue;
+      assert.ok(made[table], `${record.names.file} has no ${table} table, and ${face.family}, which gives it ${gives.length} characters, has one: its names are drawn letter by letter. `
+        + 'Make the file again (scripts/fonts/language-names.py <the packages\' files>).');
+      // A script can have two tags, an older and a newer way of shaping it (deva and dev2): one of them is enough.
+      assert.ok(wanted.some(tag => made[table].includes(tag)), `${record.names.file}: its ${table} table is for ${made[table].join(', ')}, and for none of the scripts of ${face.family} (${wanted.join(', ')})`);
+    }
   }
 });
 

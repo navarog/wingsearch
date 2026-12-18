@@ -288,6 +288,7 @@ the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the fil
 | `cut` | `true`: the file holds the characters of its languages' own texts and the letters that are typed, and no others. `false`: the file is the package's one file for the script, with every letter and its layout tables |
 | `typed` | for a family that is cut: the letters a visitor types the language in, which the file holds whole, whether a text has them or not (Japanese: every hiragana, every katakana and the mark of a long vowel; Korean: the 51 letters a syllable is put together from; Chinese in simplified characters: none, it is typed in Latin letters; Chinese in traditional characters: the 37 letters of Zhuyin) |
 | `range` | the `unicode-range` of the family's rules: the part of Unicode this family draws on the site |
+| `line` | for a family that is not cut: how much taller a line of a card's fitted texts is in its languages, in em of the text's own size (`"0.18em"`). The family's `:lang()` rule sets `--script-line` to it |
 | `names` | the font of the languages' names: its family, its file and its licence text |
 
 **A family that is cut.** A font for Japanese, Chinese or Korean has tens of thousands of
@@ -353,10 +354,17 @@ the package's at the weights 400, 550 and 700 before it writes the file. What it
   description what was done. The licence allows modified versions; it reserves the font name
   "Source", which the family's name does not hold.
 
-A family that is not cut (`"cut": false`, for a script of some hundred letters) is the package's
-one file for the script with the weight axis limited in the same way and nothing else changed: a
-script that joins or stacks its letters cannot be set without its layout tables. No family of the
-record is of that kind yet.
+**A family that is not cut** (`"cut": false`, for a script of some hundred letters) is the
+package's one file for the script with the weight axis limited in the same way and nothing else
+changed: a script that joins or stacks its letters cannot be set without its layout tables, and a
+cut would take the glyphs that those tables put in a letter's place. For such a family
+`script-subset.py` stops where the file it made does not map exactly the characters of the
+package's file, where its layout tables are not the package's, and where a glyph is drawn another
+way at one of the three weights. Its file holds a space and a few signs outside the family's
+range, which the site's own faces draw before it; `test/fonts.test.mjs` fails on anything else
+there. A letter that such a file lacks is one its package lacks: no run of a script brings it,
+the gate says so, and the letter is named in the language's line or the family is taken from
+another package. No family of the record is of that kind yet.
 
 ```sh
 # in an empty folder, with the fontTools and brotli that scripts/requirements.txt pins
@@ -416,8 +424,14 @@ and a first visit can be offered a language in a sentence of that language. Both
 that is in another language, and must not make that page fetch a script's font. So
 `site-language-names.woff2` holds the characters of every `name` and every `offer` of
 `i18n/languages.json` that lie in the range of the language's family, each glyph that family's at
-weight 400, and nothing else: today the three characters of 日本語 and the 19 of Korean's name and
-of the sentence that offers Korean, in 2,576 bytes.
+weight 400, and nothing else: today the three characters of 日本語, the 19 of Korean's name and of
+the sentence that offers Korean, 16 of the name of Chinese in simplified characters and of its
+sentence, and 6 of the name of Chinese in traditional characters and of its sentence, in 7,124
+bytes. The characters of a family that is not cut come with that family's layout tables for them
+and with the glyphs those tables put in a character's place, or the name of a language that joins
+its letters would be another word there. The font keeps the lines of its first family: fonts that
+are put together take the highest ascent and the lowest descent of them all, and a family with
+tall marks would otherwise make every row taller that holds a name.
 `scripts/fonts/language-names.py` makes it, writes `SiteLanguageNames-OFL.txt`, which names every
 family a glyph came from with its copyright notice, as the font's own name table does, and prints
 the `unicode-range` its rule has to have. The picker's rows, its button and the line that offers a
@@ -432,7 +446,7 @@ What a change that brings the first language of a script adds, in this order:
 1. A row in the table of files at the top of this file for the family's file, with any 64 hex digits as its SHA-256, and a row in the table of packages of this section.
 1. The licence text of the package, in this folder, under a name that ends in `.txt`.
 1. One run of `scripts/fonts/script-subset.py <code> <the package's files>`, which writes the file and its SHA-256.
-1. In the second part of `src/_fonts.scss`: the family's face, which is the four rules that Noto Sans JP has, and one `:lang()` rule that sets `--script-face` and `--script-name-face`.
+1. In the second part of `src/_fonts.scss`: the family's face, which is the four rules that Noto Sans JP has, and one `:lang()` rule that sets `--script-face` and `--script-name-face`, and `--script-line` where the record says `line`.
 1. One run of `scripts/fonts/language-names.py` with the folders of every family of the record, and the `unicode-range` it prints in the rule of `Site Language Names`.
 
 A second language of a script that has a family adds its code to the family's `languages` and to the `:lang()` rule, and for a family that is cut one run of the script.
@@ -446,8 +460,27 @@ a script's font in a list that the service worker fetches ahead;
 and more than 5 MB of font files in the tree.
 `e2e/script-fonts.spec.ts` holds in a browser which font files a page asks for and which font drew a text.
 
-Thai and Devanagari stack marks over and under their letters, and a line of them is taller than a line of Latin letters of the same size.
-A language in either needs its line heights measured where the site sets them (the cards' texts are fitted to boxes of a fixed height), in the change that brings it: nothing here has measured them.
+### A script that joins or stacks its letters
+
+Such a script's family is not cut, and three things are added to the steps above.
+
+1. The record's entry says `"cut": false`, names the package's one file for the script under `from`, and has no `typed`: the file holds every letter.
+   Its `range` is the script's block and what else of the file's characters no text family of the site draws.
+1. The record's entry says `line`: how much taller a line of a card's fitted texts has to be.
+   A card sets those texts in lines as tall as their letters and one pixel, which is too tight for marks that stand over and under the letters.
+   The texts that are fitted to their box add `var(--script-line, 0px)` to their line (a bird's power text; a bonus card's name, condition, scoring lines, explanation and share of cards), and the fit makes a text smaller where its box does not hold the taller lines.
+   **Measure it by ink, not by boxes**: draw every card in the language and look, cluster by cluster, for a mark of one line that stands in the ink of the next and for a mark that a box cuts.
+   A line's box says nothing of a mark that reaches out of it.
+   The number is the least that leaves no such pair in the fitted texts.
+   A text that is not fitted keeps its line.
+1. The font of the names takes the family's layout tables for its characters by itself; look at the language's name and at the sentence that offers it in the open picker and in the line of a first visit beside the same words in the family's own file.
+
+`npm run test:data` says what is missing here too:
+a family that is not cut without `line`, or a `:lang()` rule whose `--script-line` is not the record's;
+a file of such a family that holds, outside its range, something that no text family draws;
+a font of the names without the layout tables of such a family;
+a fitted text of a card that does not add the property to its line, and a use of the property anywhere else.
+`e2e/script-fonts.spec.ts` holds in a browser that the name and the offer are drawn by the font of the names as the family's own file draws them, and that a line of a power text is taller by what the record says.
 
 ## The icon font
 

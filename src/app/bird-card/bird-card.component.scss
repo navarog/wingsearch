@@ -267,7 +267,7 @@
     align-items: center;
     // Ceiling only: appFitText reads this back and shrinks from here if the text overflows.
     font-size: var(--power-font-size);
-    line-height: calc(var(--power-font-size) + 1px);
+    line-height: calc(var(--power-font-size) + 1px + var(--script-line, 0px));
 
     ::ng-deep .intro {
         font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
