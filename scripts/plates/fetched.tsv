@@ -1471,3 +1471,8 @@ card_id	what	address	log_time_utc	bytes	sha256
 345	rendition	https://ia801505.us.archive.org/BookReader/BookReaderImages.php?id=historybirdsnew2bull&itemPath=%2F3%2Fitems%2Fhistorybirdsnew2bull&server=ia801505.us.archive.org&page=n132_w960.jpg	2026-12-04T18:17:46Z	386314	3a7d3ccf5955d99edc22c3dbc0606d0d0315858644584480b53d7f3085944b6c
 -	book	https://ia801505.us.archive.org/3/items/historybirdsnew2bull/historybirdsnew2bull_djvu.txt	2026-12-12T01:35:18Z	1523019	dcd96b7705d59a7f87417ba7a024cb76fe152ee4407d05f1f57749c1db352ab4
 -	book	https://ia601606.us.archive.org/4/items/catalogueofbirds23brit/catalogueofbirds23brit_hocr_searchtext.txt.gz	2026-12-05T00:44:27Z	376329	537e08043673fd9ab59d68ed99f88a52e34b6604461d8287c36f31278eac150f
+233	rendition	https://ia803100.us.archive.org/BookReader/BookReaderImages.php?id=birdsoftunisiabe01whit&itemPath=%2F21%2Fitems%2Fbirdsoftunisiabe01whit&server=ia803100.us.archive.org&page=n324_w960.jpg	2026-12-12T11:24:00Z	467445	12f261c31cec7d08d74dd7dcb3c381244ee5bbe9ec67def7aaf5c9f7f1b23034
+-	book	https://archive.org/metadata/birdsoftunisiabe01whit	2026-12-05T18:15:57Z	73218	27ffa742b37a9e978db6d976053bec4fb191e190888a71725b6a7d4079c5048d
+-	book	https://ia803100.us.archive.org/21/items/birdsoftunisiabe01whit/birdsoftunisiabe01whit_hocr_searchtext.txt.gz	2026-12-05T18:17:28Z	222798	8545c881b9cea16009752f2bed2b68c7b1eadcf905c10c4c6dedf88118a44137
+-	person	https://commons.wikimedia.org/wiki/Category:Henrik_Gr%C3%B6nvold	2026-12-09T16:55:22Z	298038	ae070b8a9410706008941a467fab19afb5dbe32b16dc152a933691d285f881bb
+-	species	https://species.wikimedia.org/wiki/Galerida_theklae	2026-12-12T11:23:53Z	86444	cb9bbe50df54ac72601bd3615a2406b9daafc3fbbaf3db2e935fb9409ecb9385
