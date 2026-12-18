@@ -14,7 +14,8 @@ import { shows } from './open-page'
 //
 // This file reads that where a browser draws it. No bird is named here: the cards are found in the
 // build's card data by rule, so a bird that joins the data or leaves it changes which cards are
-// read and no line of this file. Which symbols stand on a glow is read from the pipe that writes them.
+// read and no line of this file. Which symbols stand on a glow is read from the pipe that writes
+// them, whose names test/glow-pictures.test.mjs holds to the pictures.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
@@ -27,8 +28,12 @@ const tableOf = (name: string) => Object.fromEntries(
 const LAYERS: string[] = quoted(PIPE.match(/GLOW_LAYERS = \[([^\]]*)\]/)[1])
 /** The symbols that are one picture with their glow, and that picture. */
 const ONE: Record<string, string> = tableOf('GLOW_MAP')
-/** The symbols that a power's text draws dark, and their dark picture. */
-const DARK: Record<string, string> = tableOf('DARK_MAP')
+/**
+ * The symbols that a power's text draws dark, and their dark picture. Written out here and not read
+ * from the pipe: a symbol that left the pipe's table would be drawn light, and a test that went by
+ * the table would look for no dark one.
+ */
+const DARK: Record<string, string> = { seed: 'seed-dark', rodent: 'rodent-dark' }
 const COLOURS = ['brown', 'pink', 'teal', 'yellow']
 
 interface Bird { id: number, name: string, colour: string, marks: string[] }
