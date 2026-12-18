@@ -84,6 +84,7 @@ import {
   NOTE_NAME_WORD_UNSURE_SECOND,
   NOTE_MAKER_YEARS_BY_SIGNATURE,
   NOTE_RACE_NOT_TOLD_LETTERED,
+  NOTE_COLOURIST_NOT_TOLD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2539,6 +2540,22 @@ describe('historical plates', () => {
           expect(groundFacts(noted(lettered), words => words === NOTE_RACE_NOT_TOLD_LETTERED ? lost : words)).toEqual([told])
         })
       })
+      // The kind for a colourist who is not told (answered on 17 December 2026).
+      describe('a colourist who is not told', () => {
+        const notTold: PlateNote = { kind: 'colourist-not-told' }
+        const told = 'The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not '
+          + 'say which of the two coloured this plate. Neither is lettered on it.'
+
+        it('says what the book says of its plates, and names nobody', () => {
+          expect(groundFacts(noted(notTold), english)).toEqual([told])
+          expect(NOTE_COLOURIST_NOT_TOLD.match(/\{\w+\}/g)).toBeNull()
+        })
+
+        it('is said in a language that has it', () => {
+          const german = 'Das Buch sagt nicht, wer von beiden diese Tafel koloriert hat.'
+          expect(groundFacts(noted(notTold), words => words === NOTE_COLOURIST_NOT_TOLD ? german : words)).toEqual([german])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3285,7 +3302,7 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties']
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

@@ -248,6 +248,7 @@ export type PlateNote =
   | { kind: 'record-rights-fields', date: string, region: string }
   | { kind: 'author-no-maker', years: string, after: string }
   | { kind: 'english-name-ties', name: string, latin: string }
+  | { kind: 'colourist-not-told' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1330,6 +1331,15 @@ export const NOTE_MAKER_YEARS_BY_SIGNATURE = phrase('The picture is signed {name
 export const NOTE_RACE_NOT_TOLD_LETTERED = phrase('The plate letters this bird {name}: this card\'s scientific name and, after it, the name of a race. Which race of today the plate\'s bird is was read nowhere.')
 
 /**
+ * A colourist who is not told (answered on 17 December 2026): the plate's own book says that its
+ * plates were printed as lithographs and coloured by one of two colourists, and does not say which
+ * of the two coloured this plate; neither is lettered on it. The sentence names nobody, and never
+ * says which of the two coloured this plate.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_COLOURIST_NOT_TOLD = phrase('The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1542,6 +1552,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'author-no-maker': return { text: NOTE_AUTHOR_NO_MAKER, place: '{years}', fill: note.years, second: { place: '{after}', fill: note.after } }
     // eslint-disable-next-line max-len
     case 'english-name-ties': return { text: NOTE_ENGLISH_NAME_TIES, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
+    case 'colourist-not-told': return { text: NOTE_COLOURIST_NOT_TOLD }
     default: return null
   }
 }

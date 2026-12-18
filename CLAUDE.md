@@ -4291,6 +4291,23 @@ which passes where the made-up text of the volume's scan does not hold the card'
 and is refused with a text that holds it,
 with an English name that the fetched page of Wikispecies does not hold,
 and with words that the text of the volume does not hold.
+It runs the import on the kind for a colourist who is not told,
+on the made-up leaf of a book:
+which passes with the kind alone in its credit and with the ground the leaf has without the note,
+also where the book says both in one sentence,
+and is refused without quoted words that say that the plates were coloured,
+with quoted words that do not say by whom,
+with one colourist and with three,
+without quoted words on the printing,
+with quoted words that say who coloured this very plate,
+by the bird's name and by the plate's number,
+with a sentence that says which of the two coloured this plate,
+with a colourist in a field of its own,
+with a reading that names somebody,
+with one reading,
+with words of another page or a field of the record of the book,
+with nothing quoted,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23198,6 +23215,42 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_ENGLISH_NAME_TIES` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Great-Tailed Grackle's plate (card 632) carries the note since 18 December 2026, which came into the pack with it.
+  **One more kind of 17 December 2026 is for a colourist who is not told.**
+  `colourist-not-told`:
+  the text of the plate's own book says that its plates were printed as lithographs and names two who coloured them,
+  some the one and the others the other,
+  and does not say which of the two coloured this plate;
+  neither is lettered on the plate;
+  the kinds for a print that letters who put it on stone or coloured it are for lettering of the print,
+  and none of them takes what a book says of all its plates;
+  the note has what each of two readers found lettered on the scan beside the picture,
+  in plain words and with no name,
+  and words of one kind of place,
+  a text of the scan of the plate's own book:
+  words that say that the plates were printed as lithographs,
+  and words that say that they were coloured and by whom,
+  which name two;
+  the credit is given the kind alone,
+  and its sentence says that the book says that its plates were printed as lithographs and coloured by one of two colourists,
+  that it does not say which of the two coloured this plate,
+  and that neither is lettered on it.
+  It names nobody, and never says which of the two coloured this plate.
+  **The note gives the record no ground and takes none away**:
+  a colourist of whom nothing says that they coloured this plate is no maker the record counts,
+  and the record's ground is held by its own rules.
+  The import refuses the note on a file of Wikimedia Commons,
+  without quoted words that say that the plates were coloured,
+  with quoted words on the colouring that name one or three,
+  without quoted words on the printing,
+  where the quoted words on the colouring speak of one plate or name the card's bird,
+  which is the book saying who coloured this very plate,
+  with a reading that names somebody,
+  with one reading,
+  with words of any other page,
+  beside a note on what the print letters of who put it on stone or coloured it,
+  and with a name or a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COLOURIST_NOT_TOLD` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

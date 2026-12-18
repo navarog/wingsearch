@@ -2598,7 +2598,14 @@ AUTHOR_NO_MAKER = 'author-no-maker'
 # the print that letters the card's own English name, and is written down because the volume's scientific name is
 # another one.
 ENGLISH_NAME_TIES = 'english-name-ties'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES)
+# A colourist who is not told (answered on 17 December 2026). The text of the plate's own book says that its plates
+# were printed as lithographs and that they were coloured by two colourists, some by the one and the others by the
+# other, and does not say which of the two coloured this plate; neither is lettered on it. The kinds for a print
+# that letters who put it on stone (DRAWER_NOT_LETTERED), for a firm beside the one who drew the plate
+# (STONE_BY_A_FIRM) and for a firm that the print letters alone (FIRM_LETTERED_ALONE) are for lettering of the
+# print: this kind is for what the book says of all its plates, and names nobody.
+COLOURIST_NOT_TOLD = 'colourist-not-told'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10151,6 +10158,76 @@ def english_name_ties_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "name", "latin", "readings" and "quotes", and nothing else: no sentence that says that '
                      f'the volume\'s name is the card\'s bird, or an older name of it, is typed into a note')
     return found
+# What a book's words say where they say that its plates were printed as lithographs, where they name one who coloured
+# them, and where they speak of one plate: this plate, a plate by its number or its place, the frontispiece.
+PRINTED_AS_LITHOGRAPHS = re.compile(r'lithograph', re.I)
+COLOURED_BY_A_NAME = re.compile(r'\bby\s+(?:(?:Miss|Mrs|Mr|Messrs|Dr|Mme|Mlle|M)\.?\s+)?[A-Z]')
+COLOURING_OF_ONE_PLATE = re.compile(r'\bthis plate\b|\bplate\s+(?:of|facing|opposite|[ivxlcdm]+\b|\d)|\bfrontispiece\b', re.I)
+
+
+def colourist_not_told_problems(record, note, kinds):
+    """A note on a colourist who is not told (COLOURIST_NOT_TOLD, answered on 17 December 2026), for a leaf of a book.
+
+    "readings" is what each of two readers found lettered on the scan beside the picture, in plain words: no line of
+    a colourist, a lithographer or a printer. A reading names nobody: after its first word it has no word that begins
+    with a capital. The words quoted ("quotes") are of a text of the scan of the plate's own book ("in": its
+    address), and of no other page: words that say that the plates were printed as lithographs, and words that say
+    that they were coloured and by whom, which name two. No quoted words that speak of colouring speak of one plate
+    (this plate, a plate by its number or its place) or hold a name of the card: where the book says who coloured
+    this very plate, that is said, and this note is left out.
+
+    The credit's sentence says that the book says that its plates were printed as lithographs and coloured by one of
+    two colourists, that it does not say which of the two coloured this plate, and that neither is lettered on it. It
+    names nobody. The note gives no ground and takes none away: a colourist of whom nothing says that they coloured
+    this plate is no maker the record counts, and the record's ground is held by its own rules."""
+    kind, found = note['kind'], []
+    readings = note.get('readings')
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}: it says what the text of the plate\'s own '
+                     f'book says of the colouring of its plates')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers found lettered on the scan beside the picture, in plain '
+                     f'words: two readings')
+    elif any(re.search(r'\s\W*[A-Z]', text(reading)) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading names nobody: it says in plain words what was found lettered on the scan, and after '
+                     f'its first word it has no word that begins with a capital. A print that letters who coloured it has that line '
+                     f'quoted as read on the plate, and this note is left out')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                      or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+    coloured = [text(quote.get('words')) for quote in quotes if COLOURED.search(text(quote.get('words')))]
+    names = [name for name in (text(record.get('bird')), text(record.get('scientific'))) if name]
+    if unquoted:
+        pass
+    elif not all(of_the_book(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of a text of the scan of the plate\'s own book ("in": its address), and of '
+                     f'no other page: the sentence says what the book says')
+    else:
+        if not any(PRINTED_AS_LITHOGRAPHS.search(text(quote.get('words'))) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book say that the plates were printed as '
+                         f'lithographs: the sentence says so')
+        if not coloured:
+            found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book say that the plates were coloured: '
+                         f'the note rests on words that say that the print was coloured, and by whom')
+        elif sum(len(COLOURED_BY_A_NAME.findall(words)) for words in coloured) != 2:
+            found.append(f'"notes" ({kind}): the words quoted on the colouring name '
+                         f'{sum(len(COLOURED_BY_A_NAME.findall(words)) for words in coloured)} who coloured the plates ("by" and a name): '
+                         f'the sentence says that the plates were coloured by one of two colourists')
+        elif any(COLOURING_OF_ONE_PLATE.search(words) or any(lettered(name) in lettered(words) for name in names) for words in coloured):
+            found.append(f'"notes" ({kind}): the words quoted on the colouring speak of one plate or name the card\'s bird: where the '
+                         f'book says who coloured this very plate, that is what is said, and this note is left out')
+    beside = [other for other in (DRAWER_NOT_LETTERED, STONE_BY_A_FIRM, FIRM_LETTERED_ALONE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says what the print letters of who put it '
+                     f'on stone or coloured it: this note is for a plate on which neither colourist is lettered, and the two do not '
+                     f'stand together')
+    if set(note) - {'kind', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else: the note names nobody and does not say '
+                     f'which of the two coloured this plate')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -10559,6 +10636,9 @@ def notes_problems(record):
         elif kind == ENGLISH_NAME_TIES:
             # The legend's line twice, the volume's scientific name for the bird, the volume's words as the record quotes them, and the words of Wikispecies that give the English name.
             found += english_name_ties_problems(record, note, kinds)
+        elif kind == COLOURIST_NOT_TOLD:
+            # What two readers found lettered on the scan, and the book's words on the printing of its plates and on the two who coloured them.
+            found += colourist_not_told_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)

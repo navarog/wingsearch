@@ -3383,6 +3383,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `record-rights-fields` | a leaf of a book whose book record states that the book is not in copyright and says in further fields what that rests on, which the plate's record quotes beside the statement (`pageSays.alsoOnRights`) | two quotes, each a field of that place by its name and in the words the record quotes there: the field that says that a notice of copyright was seen, with its stated date, and the field that gives the region; no field that the place names without words (one that holds an account or an address), and nothing else | "The record of this plate's book states that the book is not in copyright. It says in further fields that this rests on a notice of copyright that was seen, with the stated date …, and that it is said for the region …. The plate itself is shown on the ground its credit names." |
 | `author-no-maker` | a leaf of a book on a ground that rests on those who painted or drew the plate, whose book record names the book's author beside the painter, with years of the author that end later than the ground takes | two quotes: the author's value of the creators' field of the record of the book, whole, and one line of the title page, from a text of the scan of the plate's own book, which names the author for the book and the credit's artist for its pictures; nothing else | "The record of this plate's book names the book's author beside the painter, with the author's years, …: the author died later than …. By the book's title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter's. Nothing that was read says that the author drew or painted for the book, and the plate's ground counts those who painted or drew the plate." |
 | `english-name-ties` | a leaf of a book, or of a volume of a journal, whose print letters the card's English name, where the text of its own volume gives the bird of that name another scientific name, a race's name, and has the card's scientific name nowhere | `name`, the lettered name, which is the card's English name; `latin`, the volume's scientific name for the bird, of three words; `readings`, the print's lettering twice, alike; `quotes`: words of ONE text of the scan of the plate's own volume, each as the record quotes it under `read.name`, which hold the English name beside `latin` and call the bird one of two races of one species, and the words of the page of Wikispecies for the card's scientific name that give the English name | "The print letters this bird …, which is this card's English name, and that name is what ties the plate to its card. The text of the plate's own volume gives the bird of that name another scientific name than this card's, …, and calls it one of two races of one species. This card's scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume's name is this card's bird." |
+| `colourist-not-told` | a leaf of a book whose own text says that its plates were printed as lithographs and names two who coloured them, without saying which of the two coloured this plate, where neither is lettered on it | `readings`, what each of two readers found lettered on the scan beside the picture, in plain words, with no name; `quotes`: words of a text of the scan of the plate's own book that say that the plates were printed as lithographs, and words of it that say that they were coloured and by whom, which name two and speak of no one plate | "The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5607,6 +5608,37 @@ drew the plate." It names nobody, and it does not say that the author had no han
 pictures for certain. **The note is no way round a ground**: the record's ground is held by
 its own rules, as without the note, and where a reading of the fetched pages finds a word
 that the author had a hand in the pictures, the plate does not come in by this note.
+### A colourist who is not told
+
+**`colourist-not-told`** (answered on 17 December 2026) is for a leaf of a book whose own text
+says that its plates were printed as lithographs and names two who coloured them, some the one
+and the others the other, without saying which of the two coloured this plate. Neither is
+lettered on the plate. The kinds for a print that letters who put it on stone or coloured it
+(`drawer-not-lettered`, `stone-by-a-firm`, `firm-lettered-alone`) are for lettering of the
+print, and none of them takes what a book says of all its plates.
+
+```json
+"notes": [{ "kind": "colourist-not-told",
+            "readings": ["<what the first reader found lettered on the scan beside the picture, in plain words>",
+                         "<what the second reader found>"],
+            "quotes": [{ "in": "<the address of a text of the scan of the plate's own book>", "words": "<its words on the printing of the plates>" },
+                       { "in": "<the same text>", "words": "<its words on who coloured the plates>" }] }]
+```
+
+A reading names nobody: after its first word it has no word that begins with a capital. The
+quoted words are of a text of the plate's own book and of no other page. One of them says that
+the plates were printed as lithographs. Those that speak of colouring name two who coloured the
+plates ("by" and a name, twice), speak of no one plate (this plate, a plate by its number or its
+place, the frontispiece) and hold no name of the card: where the book says who coloured this
+very plate, that is what is said, and the import refuses this note. It refuses the note beside
+the three kinds named above, and with anything typed into it: the note names nobody.
+
+The credit is given the kind alone, and its sentence says that the book says that its plates
+were printed as lithographs and coloured by one of two colourists, that it does not say which of
+the two coloured this plate, and that neither is lettered on it. **The note gives the record no
+ground and takes none away**: a colourist of whom nothing says that they coloured this plate is
+no maker the record counts, no year of anybody's death is asked for it, and the record's ground
+is held by its own rules, as without the note. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume
