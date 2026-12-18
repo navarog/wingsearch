@@ -132,6 +132,15 @@ type Say = (text: string) => string
 // A sentence beside a ground, in the words of a language.
 type Fact = (say: Say) => string
 const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
+// A note of a credit can speak of rights as well, in the sentence of its kind: each such kind with its sentence.
+const NOTES_ON_RIGHTS: Record<string, string> = {
+  'no-known-restrictions': 'The page of this scan says of rights only that no copyright restrictions are known: it does not say that the '
+    + 'plate is in the public domain, and it names no licence. The plate is shown because the record of the volume it '
+    + 'is from gives its year and its place of publication, in the United States before 1929.',
+}
+// The sentences of that table, for the rows of the list of credits whose credit has such a note.
+const notesOnRights = (credits: { notes?: { kind: string }[] }[]) =>
+  credits.flatMap(credit => (credit.notes ?? []).map(note => NOTES_ON_RIGHTS[note.kind]).filter(Boolean))
 const namedAs = (name: string): Fact => say => say(NAME_OF_ANOTHER).replace('{name}', name)
 const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
 // The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
@@ -2163,7 +2172,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
   })))
   const written = Object.values(manifest) as {
     artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number,
-    nameOfAnother?: string, ground?: string, licence?: { name: string, version: string, url: string }
+    nameOfAnother?: string, ground?: string, licence?: { name: string, version: string, url: string }, notes?: { kind: string }[]
   }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
@@ -2183,7 +2192,8 @@ test('the credits list names every plate, with its artist, who made its scan, it
   expect(aboutRights.join(' '), 'a notice without its year').not.toMatch(/[{}]|undefined/)
   const sentences = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim())
   const said = sentences.filter(text => / rights\b/.test(text))
-  expect(said.sort()).toEqual(aboutRights.sort())
+  // A note's sentence that speaks of rights is in the rows whose credit has such a note, and in no other.
+  expect(said.sort()).toEqual([...aboutRights, ...notesOnRights(written)].sort())
   // And the sentence that a book's name for the bird was first given to another bird, in the rows whose credit names such a name.
   const otherNames = written.filter(c => c.nameOfAnother).map(c => namedAs(c.nameOfAnother)(text => text))
   expect(otherNames.length, 'plates whose book gives the bird a name that was first another bird\'s').toBeGreaterThan(0)

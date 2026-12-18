@@ -21912,6 +21912,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NO_KNOWN_RESTRICTIONS` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Mountain Chickadee's plate (card 171) carries the note since 18 December 2026, which came into the pack with it.
+  The browser test of the list of credits types the kinds of note whose sentence speaks of rights (`NOTES_ON_RIGHTS` in `e2e/plates.spec.ts`),
+  and holds the list's sentences about rights to the credits' rights and to such notes together.
   **One kind of 17 December 2026 is for a signature, or a maker's word, on the picture that two readings do not give whole or alike.**
   `signature-in-doubt`:
   the picture,
