@@ -3924,6 +3924,34 @@ with the credit it has without the dot,
 and is refused with a mark that the comparison does not know,
 with another letter beside the dot,
 and with readings that do not hold the name.
+It runs the import on the kind for the sex of the bird by the entry of the book's own explanation of the plates,
+on the made-up leaf of a book,
+whose record is made to say that its plate shows the female by such an entry:
+which passes with the lettered name in its credit and with what the plate shows as without the note,
+and is refused on a record that says no sex,
+with a sex in the record that is not the entry's,
+with an entry of a male and a female,
+with an entry whose name is not the lettered name or that names the lettered bird after another,
+with a footnote that does not say that the specimens are the ones figured,
+with an entry that the record does not quote for what its plate shows,
+with the entry and the footnote of two texts,
+with words of another book,
+with a quote that does not say what it is or that is both,
+with two entries,
+without the footnote,
+with nothing quoted,
+with a reading that does not hold the name,
+with one reading,
+with a reading that has a word for a sex,
+with a name that the record does not quote as read on the plate,
+without the name,
+on a sheet that letters the word for the female,
+with the plate's number or a sentence on the specimen typed into it,
+twice in a record,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+which passes where the made-up text of the book's scan holds one entry with the lettered name,
+and is refused with a second entry that has the name and with a text that does not hold the entry.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22174,6 +22202,46 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside another note on the maker's line,
   and with a sentence typed into it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FIRM_LETTERED_ALONE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 17 December 2026 is for the sex of the bird by the entry of the book's own explanation of the plates.**
+  `sex-by-book-entry`:
+  the print of a leaf of a book letters no word of a sex,
+  and the record says which sex the plate shows (`shows`);
+  the explanation of the plates in the plate's own volume gives,
+  under the name the plate letters,
+  the one specimen that was figured,
+  with its sex,
+  and a footnote there says that the entries are of the specimens figured;
+  the numbers of the plates stand in a column that the machine did not read with the entries,
+  so the entry is tied to the plate by the lettered name and not by the plate's number;
+  the kind for a sheet of a male and a female that the book alone tells of (`sex-not-told`) says that nothing tells which bird is which,
+  and the kind for a female that was told by her plumage (`sex-from-plumage`) stands in the place of words that say the sex:
+  neither takes such an entry;
+  the note has the lettered name (`name`),
+  the plate's lettering of it as each of two readers read it,
+  with no word for a sex,
+  and two quotes of ONE text of the scan of the plate's own book,
+  the entry (`"entry": true`) and the footnote (`"footnote": true`);
+  the credit is given the lettered name,
+  and its sentence says that the print letters no word of a sex,
+  that the record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the lettered name as a female,
+  that the entry is taken for this plate's by the lettered name and not by the plate's number,
+  and that the book is quoted as a machine read its scan.
+  The import refuses the note on a file of Wikimedia Commons,
+  on a record that says no sex,
+  on a sheet that letters its own word for the female,
+  with an entry that does not begin with the lettered name,
+  with an entry that does not give the sex the record says or gives a second,
+  with a footnote that does not say that the entries are of the specimens figured,
+  with an entry that the record does not quote for what its plate shows,
+  with the two quotes from two texts or from a text that is not the plate's own book's,
+  with a reading that does not hold the name or holds a word for a sex,
+  with a name that the record does not quote as read on the plate,
+  beside the notes for a sex that was told by the plumage or was not told,
+  and with a number of the plate or a sentence typed into it.
+  `check-fetched.py` reads the quoted text and refuses a note whose text holds the lettered name more than once,
+  because a second entry with that name leaves the name unable to say which entry is the plate's.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SEX_BY_BOOK_ENTRY` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

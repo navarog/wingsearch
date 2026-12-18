@@ -244,6 +244,7 @@ export type PlateNote =
   | { kind: 'signature-in-doubt', where: string, as: string, pieces?: string, by?: string }
   | { kind: 'copyright-line-in-print' }
   | { kind: 'firm-lettered-alone', firm: string }
+  | { kind: 'sex-by-book-entry', name: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1181,6 +1182,17 @@ export const NOTE_COPYRIGHT_LINE_IN_PRINT = phrase('The record of this plate\'s 
 export const NOTE_FIRM_LETTERED_ALONE = phrase('The print letters one line of a maker: a firm, {firm}, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.')
 
 /**
+ * The sex of the bird by the entry of the book's own explanation of the plates (answered on 17
+ * December 2026): the print letters no word of a sex, and the record says that the plate shows the
+ * female because the explanation of the plates in the plate's own volume gives the specimen figured
+ * under the lettered name as a female. `{name}` is the name the plate letters. The sentence says
+ * that the entry is taken for this plate's by the lettered name and not by the plate's number, and
+ * that the book is quoted as a machine read its scan.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_BY_BOOK_ENTRY = phrase('The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, {name}, as a female. The entry is taken for this plate\'s by the lettered name and not by the plate\'s number, and the book is quoted as a machine read its scan.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1368,6 +1380,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'signature-in-doubt': return { text: NOTE_SIGNATURE_IN_DOUBT, place: '{where}', fill: note.where }
     case 'copyright-line-in-print': return { text: NOTE_COPYRIGHT_LINE_IN_PRINT }
     case 'firm-lettered-alone': return { text: NOTE_FIRM_LETTERED_ALONE, place: '{firm}', fill: note.firm }
+    case 'sex-by-book-entry': return { text: NOTE_SEX_BY_BOOK_ENTRY, place: '{name}', fill: note.name }
     default: return null
   }
 }

@@ -915,6 +915,25 @@ def main():
                                     f'{heading.get("words")!r} opens, up to the next such heading: a list of names quoted from another '
                                     f'account than the lettered bird\'s ties nothing ({heading["in"]})')
 
+    # A note that says the sex of the bird by the entry of the book's own explanation of the plates ("sex-by-book-entry",
+    # answered on 17 December 2026) ties the entry to the plate by the lettered name, not by the plate's number. So the
+    # text it quotes holds that name once: where a second entry has the name, the name does not say which is the plate's.
+    one_entry = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'sex-by-book-entry':
+                continue
+            entry = next((quote for quote in note.get('quotes') or [] if isinstance(quote, dict) and quote.get('entry') is True), None)
+            if entry is None or by_address.get(entry.get('in')) is None:
+                continue    # the import names a note without its entry, and the missing file is named above
+            name = squash(str(note.get('name', ''))).lower()
+            times = squash(page_words(by_address[entry['in']].read_bytes())).lower().count(name) if name else 0
+            one_entry += 1
+            if times != 1:
+                problems.append(f'{key} notes (sex-by-book-entry): the text of the scan has {note.get("name")!r} {times} times, not once: '
+                                f'the entry is taken for this plate\'s by the lettered name, which ties it only where the text has '
+                                f'one entry with that name ({entry["in"]})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -1159,7 +1178,8 @@ def main():
           + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else '')
           + (f' {of_passages} passages that notes quote from the page of another file for a name\'s tie stand among that page\'s own words.' if of_passages else '')
           + (f' {in_the_author_field} passages that notes quote from the author field of a file\'s page stand in that field.' if in_the_author_field else '')
-          + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else ''))
+          + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else '')
+          + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else ''))
 
 
 if __name__ == '__main__':

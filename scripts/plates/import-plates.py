@@ -2561,7 +2561,16 @@ COPYRIGHT_LINE_IN_PRINT = 'copyright-line-in-print'
 # The note has the firm's name as the record of the book gives it, the line as each of two readers read it, each
 # doubted letter in square brackets, and the record's words for the firm and for what it did.
 FIRM_LETTERED_ALONE = 'firm-lettered-alone'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE)
+# The sex of the bird by the entry of the book's own explanation of the plates (answered on 17 December 2026). The
+# print letters no word of a sex. The record says which sex the plate shows ("shows") because the explanation of the
+# plates in the plate's own volume gives, under the name the plate letters, the one specimen that was figured, with
+# its sex, and a footnote there says that the entries are of the specimens figured. The numbers of the plates stand
+# in a column that the machine did not read with the entries, so the entry is tied to the plate by the lettered name
+# and not by the plate's number. The kind for a sheet of a male and a female that the book alone tells of
+# (SEX_NOT_TOLD, by the book) says that nothing tells which bird is which, and the kind for a female that was told
+# by her plumage (SEX_FROM_PLUMAGE) stands in the place of words that say it: neither takes such an entry.
+SEX_BY_BOOK_ENTRY = 'sex-by-book-entry'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -8644,6 +8653,95 @@ def firm_lettered_alone_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "firm", "readings" and "quotes", and nothing else: no name of anybody of the '
                      f'firm, and no sentence that says who of the firm worked on the print or that the firm drew the bird')
     return found
+# The words in which an explanation of the plates says that its entries are of the specimens that were figured.
+SPECIMENS_FIGURED = re.compile(r'\bspecimens?\s+figured\b|\bfigured\s+specimens?\b', re.I)
+# A word for a male, as a text of a book has it beside a specimen (never the last letters of "female").
+MALE_IN_AN_ENTRY = re.compile(r'(?<![a-z])male\b|\bmas\b|♂', re.I)
+
+
+def sex_by_book_entry_problems(record, note, kinds):
+    """A note on the sex of the bird by the entry of the book's own explanation of the plates (SEX_BY_BOOK_ENTRY,
+    answered on 17 December 2026).
+
+    The note is for a leaf of a book at the Internet Archive whose record says what the plate shows ("shows": the
+    female) on words of a fetched page, where the sheet letters no word of a sex. "name" is the name the plate
+    letters, and "readings" are the plate's lettering of it as each of two readers read it: both hold the name, with
+    no word for a sex, and the record quotes the name as read on the plate ("read.name", "on": "plate"). "quotes" are
+    two, of ONE text of the scan of the plate's own book: the entry of the explanation of the plates ("entry": true),
+    which begins with the lettered name and gives the specimen's sex, the sex the record says, and no other; and the
+    footnote that says that the entries are of the specimens figured ("footnote": true). The entry's words are words
+    the record quotes for what its plate shows ("read.shows").
+
+    That the text holds one entry with the lettered name, and no second, is held by the check of the fetched files,
+    which reads the text. The credit is given the lettered name; its sentence says that the print letters no word of
+    a sex, that the record says the sex because the volume's own explanation of the plates gives the specimen figured
+    under the lettered name as of that sex, that the entry is taken for this plate's by the lettered name and not by
+    the plate's number, and that the book is quoted as a machine read it."""
+    kind, found = SEX_BY_BOOK_ENTRY, []
+    name = text(note.get('name'))
+    read = record.get('read') or {}
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the note is for a leaf of a book at the {ARCHIVE}, whose own volume explains its plates')
+    if record.get('shows') not in SHOWS:
+        found.append(f'"notes" ({kind}): the record does not say what its plate shows ("shows"): the note says by what the record '
+                     f'says the sex, and a record that says none has no such note')
+    if lettered_female(record):
+        found.append(f'"notes" ({kind}): the record quotes the sheet\'s own word for the female ("read.shows", "on": "plate"): the '
+                     f'note is for a print that letters no word of a sex')
+    if not name:
+        found.append(f'"notes" ({kind}): "name", the name the plate letters, by which the entry of the explanation is taken for this plate\'s')
+    readings = note.get('readings')
+    readings = [text(reading) for reading in readings] if isinstance(readings, list) else []
+    on_the_plate = [text(entry.get('words')) for entry in read.get('name') or [] if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if len(readings) != 2 or not all(readings):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering of the name as each of two readers read it: two readings')
+    elif name and not all(lettered(name) in lettered(reading) for reading in readings):
+        found.append(f'"notes" ({kind}): the two readings of the plate\'s lettering do not both hold {name!r}: the entry is tied to the '
+                     f'plate by the name that both readers read')
+    elif any(FEMALE_PRINTED.search(plain(reading)) or MALE_IN_AN_ENTRY.search(reading) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading of the plate\'s lettering holds a word for a sex: the note is for a print that '
+                     f'letters none; where the sheet letters the word, the record quotes it as read on the plate')
+    elif name and not any(lettered(name) in lettered(words) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {name!r}: the lettered '
+                     f'name is a name the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted and name:
+        quotes = note_quotes(note)
+        item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+        of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                           or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+        entries = [quote for quote in quotes if quote.get('entry') is True]
+        footnotes = [quote for quote in quotes if quote.get('footnote') is True]
+        said = FEMALE_PRINTED if record.get('shows') == 'female' else None
+        if any(set(quote) - {'in', 'words', 'entry', 'footnote'} or (quote.get('entry') is True) == (quote.get('footnote') is True) for quote in quotes):
+            found.append(f'"notes" ({kind}): a quote has the address of the text ("in"), its words, and what it is: the entry of the '
+                         f'explanation of the plates ("entry": true) or the footnote on the specimens figured ("footnote": true)')
+        elif len(entries) != 1 or len(footnotes) != 1 or len(quotes) != 2:
+            found.append(f'"notes" ({kind}): two quotes: the one entry of the explanation of the plates that has the lettered name, and '
+                         f'the footnote that says that the entries are of the specimens figured')
+        elif not all(of_the_book(quote) for quote in quotes) or entries[0].get('in') != footnotes[0].get('in'):
+            found.append(f'"notes" ({kind}): the entry and the footnote are quoted from ONE text of the scan of the plate\'s own book '
+                         f'("in": its address, a file of {item.group(1) if item else "the book"} at the {ARCHIVE}), and from no other text')
+        elif not lettered(entries[0]['words']).startswith(lettered(name)):
+            found.append(f'"notes" ({kind}): the entry quoted does not begin with {name!r}: an entry under another name than the one the '
+                         f'plate letters is not this plate\'s')
+        elif said is not None and (not said.search(plain(entries[0]['words'])) or MALE_IN_AN_ENTRY.search(entries[0]['words'])):
+            found.append(f'"notes" ({kind}): the entry quoted does not give the specimen as a {record.get("shows")} alone: the record '
+                         f'says that the plate shows the {record.get("shows")} ("shows"), and the sex it says is the entry\'s')
+        elif not SPECIMENS_FIGURED.search(footnotes[0]['words']):
+            found.append(f'"notes" ({kind}): the footnote quoted does not say that the entries are of the specimens figured: without it '
+                         f'the entry\'s specimen is not said to be the bird of the plate')
+        elif not any(entry['words'] == entries[0]['words'] for entry in shows_entries(record)):
+            found.append(f'"notes" ({kind}): the entry quoted is not among the words the record quotes for what its plate shows '
+                         f'("read.shows"): the note says by what the record says the sex')
+    beside = [said for said in (SEX_FROM_PLUMAGE, SEX_NOT_TOLD, AGES_NOT_TOLD) if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the note says by what the record says the sex: beside "{beside[0]}" it is left out')
+    if set(note) - {'kind', 'name', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else: no sentence on the specimen, and '
+                     f'no number of the plate, is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -9034,6 +9132,9 @@ def notes_problems(record):
         elif kind == FIRM_LETTERED_ALONE:
             # The firm's name, the firm's line as each of two readers read it, and the record's words for the firm and for what it did.
             found += firm_lettered_alone_problems(record, note, kinds)
+        elif kind == SEX_BY_BOOK_ENTRY:
+            # The lettered name, as two readers read it, and the entry and the footnote of the explanation of the plates, quoted from one text of the volume's scan.
+            found += sex_by_book_entry_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -9200,7 +9301,8 @@ def notes_credit(record):
              STONE_BY_A_FIRM: 'firm',
              FILE_DATA_TERMS_OF_USE: 'library',
              SIGNATURE_IN_DOUBT: 'where',
-             FIRM_LETTERED_ALONE: 'firm'}
+             FIRM_LETTERED_ALONE: 'firm',
+             SEX_BY_BOOK_ENTRY: 'name'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

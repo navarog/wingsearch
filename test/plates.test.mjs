@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -272,7 +272,7 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder', 'licence-version-described': 'stated', 'maker-lines-in-doubt': 'did', 'maker-by-page-lines-unread': 'did', 'one-figure-of-several': 'figure',
     'author-not-credited': 'author', 'which-figure': 'figure',
     'maker-or-direction': 'maker', 'other-kind-left-out': 'title',
-    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm' }
+    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -4945,6 +4945,7 @@ const NOTE_SENTENCES = {
     'signature-in-doubt': ['NOTE_SIGNATURE_IN_DOUBT', 'The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.'],
     'copyright-line-in-print': ['NOTE_COPYRIGHT_LINE_IN_PRINT', 'The record of this plate\'s book states no rights. The print of the journal\'s number that the plate is in carries a copyright line of the volume\'s year, as a machine read its scan. The record of the book names one publisher, and the volume\'s own title page prints another; both give a place in the United States.'],
     'firm-lettered-alone': ['NOTE_FIRM_LETTERED_ALONE', 'The print letters one line of a maker: a firm, {firm}, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known.'],
+    'sex-by-book-entry': ['NOTE_SEX_BY_BOOK_ENTRY', 'The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, {name}, as a female. The entry is taken for this plate\'s by the lettered name and not by the plate\'s number, and the book is quoted as a machine read its scan.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5301,7 +5302,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5325,7 +5326,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and a file whose page says of rights only that no copyright restrictions are known, for a file of Wikimedia Commons on the ground of a publication in the United States before 1929: it has a test of its own'
             + ', and a signature on the picture that two readings do not give whole or alike, whose first form is for a credit that names nobody on a ground that rests on no maker: it has a test of its own'
             + ', and what the print itself says of rights and of its publisher beside the record of its book, for a leaf of a book on the ground of a publication in the United States whose book record states no rights: it has a test of its own'
-            + ', and a firm that the print letters as its one maker, for a leaf of a book whose credit names no artist on a ground that rests on no maker: it has a test of its own')
+            + ', and a firm that the print letters as its one maker, for a leaf of a book whose credit names no artist on a ground that rests on no maker: it has a test of its own'
+            + ', and the sex of the bird by the entry of the book\'s own explanation of the plates, for a leaf of a book whose record says what the plate shows: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -12585,6 +12587,118 @@ test('the comparison of a lettered name takes a capital I with a dot above it fo
     assert.match(source, /^DOT_ABOVE = '\\u0307'$/m, 'the one mark more that the comparison knows')
     assert.match(source, /'ñ': 'n', DOT_ABOVE: ''\}\.get\(letter, letter\) for letter in words\)/, 'the comparison takes the mark out of a lettered name')
 })
+// The sex of the bird by the entry of the book's own explanation of the plates (answered on 17 December 2026). The
+// print letters no word of a sex. The record says which sex the plate shows because the explanation of the plates in
+// the plate's own volume gives, under the name the plate letters, the one specimen that was figured, with its sex, and
+// a footnote there says that the entries are of the specimens figured. The numbers of the plates stand in a column
+// that the machine did not read with the entries, so the entry is tied to the plate by the lettered name: the note
+// has that name as two readers read it, and the entry and the footnote from one text of the volume's scan. The check
+// of the fetched files holds the text to one entry with that name. Shown on the made-up leaf of a book, whose record
+// is made to say that its plate shows the female by such an entry.
+test('a note says by what the record says the sex: the entry of the book\'s own explanation of the plates for the specimen figured under the lettered name', needsPython, async () => {
+    const KIND = 'sex-by-book-entry'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const ENTRY = 'Botaurus lentiginosus, Steph.—American Bittern. 4410. Female. Example Marsh'
+    const FOOTNOTE = 'Where not otherwise mentioned, the specimens figured are to be considered as in the museum of the Example Society.'
+    const byTheEntry = { kind: KIND, name: 'Botaurus lentiginosus', readings: ['Botaurus lentiginosus.', 'BOTAURUS LENTIGINOSUS.'],
+        quotes: [{ in: MADE_UP_BOOK_TEXT, entry: true, words: ENTRY }, { in: MADE_UP_BOOK_TEXT, footnote: true, words: FOOTNOTE }] }
+    // The made-up leaf with a record that says what its plate shows, on the entry's words.
+    const female = plate => { plate.shows = 'female'; plate.read.shows = [{ in: MADE_UP_BOOK_TEXT, words: ENTRY }, { in: MADE_UP_BOOK_TEXT, words: FOOTNOTE }] }
+    const withIt = (change = () => {}) => plate => { female(plate); plate.notes = [structuredClone(byTheEntry)]; change(plate.notes[0], plate) }
+    const entry = note => note.quotes.find(quote => quote.entry), footnote = note => note.quotes.find(quote => quote.footnote)
+    const another = (note, plate, words) => { entry(note).words = words; plate.read.shows[0].words = words }
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes; the credit says what the plate shows, as without the note, and the note has the lettered name.
+        const [taken, bare] = await Promise.all([tried(withIt()), tried(female)])
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.equal(bare.code, 0, bare.stderr)
+        assert.equal(taken.written.credits[MADE_UP_ID].shows, 'female')
+        assert.equal(bare.written.credits[MADE_UP_ID].shows, 'female')
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Botaurus lentiginosus' }])
+        assert.deepEqual(noteCredit(byTheEntry, MADE_UP_RECORD), taken.written.credits[MADE_UP_ID].notes[0])
+        // And the rule can fail.
+        await refused([
+            // The record says a sex, and the sex it says is the entry's.
+            ['a record that says no sex', plate => { plate.notes = [structuredClone(byTheEntry)] },
+                say('the record does not say what its plate shows \\("shows"\\): the note says by what the record says the sex, and a record that says none has no such note')],
+            ['a sex in the record that is not the entry\'s', withIt((note, plate) => another(note, plate, ENTRY.replace('Female', 'Male'))),
+                say('the entry quoted does not give the specimen as a female alone: the record says that the plate shows the female \\("shows"\\), and the sex it says is the entry\'s')],
+            ['an entry of a male and a female', withIt((note, plate) => another(note, plate, ENTRY.replace('Female', 'Male and female'))), say('the entry quoted does not give the specimen as a female alone')],
+            // The entry is the one under the lettered name, and the footnote says that the entries are of the specimens figured.
+            ['an entry whose name is not the lettered name', withIt((note, plate) => another(note, plate, ENTRY.replace('Botaurus lentiginosus', 'Ardea minor'))),
+                say('the entry quoted does not begin with \'Botaurus lentiginosus\': an entry under another name than the one the plate letters is not this plate\'s')],
+            ['an entry that names the lettered bird after another', withIt((note, plate) => another(note, plate, `Ardea minor and ${ENTRY}`)), say('the entry quoted does not begin with \'Botaurus lentiginosus\'')],
+            ['a footnote that does not say that the specimens are the ones figured', withIt(note => { footnote(note).words = 'The numbers refer to the record of the Example Society.' }),
+                say('the footnote quoted does not say that the entries are of the specimens figured')],
+            ['an entry that the record does not quote for what its plate shows', withIt((note, plate) => { plate.read.shows = [{ field: 'description', words: 'Plate 12, the female' }] }),
+                say('the entry quoted is not among the words the record quotes for what its plate shows \\("read\\.shows"\\)')],
+            // Two quotes of one text of the plate's own book, each with what it is.
+            ['the entry and the footnote of two texts', withIt(note => { footnote(note).in = MADE_UP_BOOK_TEXT.replace('_djvu.txt', '_part2_djvu.txt') }),
+                say('the entry and the footnote are quoted from ONE text of the scan of the plate\'s own book')],
+            ['words of another book', withIt(note => { entry(note).in = MADE_UP_OTHER_BOOK; footnote(note).in = MADE_UP_OTHER_BOOK }), say('the entry and the footnote are quoted from ONE text of the scan of the plate\'s own book')],
+            ['a quote that does not say what it is', withIt(note => { delete footnote(note).footnote }), say('a quote has the address of the text \\("in"\\), its words, and what it is')],
+            ['a quote that is both', withIt(note => { entry(note).footnote = true }), say('a quote has the address of the text \\("in"\\), its words, and what it is')],
+            ['two entries', withIt(note => { note.quotes.push({ in: MADE_UP_BOOK_TEXT, entry: true, words: 'Botaurus lentiginosus, Steph.—American Bittern. 4411. Male.' }) }), say('two quotes: the one entry of the explanation of the plates that has the lettered name')],
+            ['no footnote', withIt(note => { note.quotes.pop() }), say('two quotes: the one entry of the explanation of the plates that has the lettered name')],
+            ['nothing quoted', withIt(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
+            // The lettered name: as two readers read it, with no word of a sex, and quoted by the record as read on the plate.
+            ['a reading that does not hold the name', withIt(note => { note.readings[1] = 'BOTAURUS MINOR.' }), say('the two readings of the plate\'s lettering do not both hold \'Botaurus lentiginosus\'')],
+            ['one reading', withIt(note => { note.readings.pop() }), say('"readings", the plate\'s lettering of the name as each of two readers read it: two readings')],
+            ['a reading with a word for a sex', withIt(note => { note.readings = ['Botaurus lentiginosus. Female.', 'Botaurus lentiginosus. Female.'] }), say('a reading of the plate\'s lettering holds a word for a sex')],
+            ['a name that the record does not quote as read on the plate', withIt((note, plate) => { plate.read.name = [{ on: 'plate', words: 'The Bittern.' }] }),
+                say('"read\\.name" quotes no lettering of the plate \\("on": "plate"\\) that holds \'Botaurus lentiginosus\'')],
+            ['no name', withIt(note => { delete note.name }), say('"name", the name the plate letters, by which the entry of the explanation is taken for this plate\'s')],
+            ['a sheet that letters the word for the female', withIt((note, plate) => { plate.read.shows.push({ on: 'plate', words: 'Female.' }); plate.printedName = 'Botaurus lentiginosus. Female.' }),
+                say('the record quotes the sheet\'s own word for the female \\("read\\.shows", "on": "plate"\\): the note is for a print that letters no word of a sex')],
+            // A note is its fields, and it stands once.
+            ['the plate\'s number typed into it', withIt(note => { note.plate = '12' }), say('the kind, "name", "readings" and "quotes", and nothing else: no sentence on the specimen, and no number of the plate, is typed into a note')],
+            ['a sentence on the specimen', withIt(note => { note.says = 'The specimen is the bird of the plate.' }), say('the kind, "name", "readings" and "quotes", and nothing else')],
+            ['the note twice', withIt((note, plate) => { plate.notes.push(structuredClone(byTheEntry)) }), /"notes": one note of a kind/],
+        ])
+    })
+    // A file of Wikimedia Commons has no such note.
+    const file = Object.keys(plates).find(key => everything[key].source.name === COMMONS && everything[key].shows === undefined)
+    const onAFile = await runImport(changed(file, plate => { plate.notes = [...(plate.notes ?? []), structuredClone(byTheEntry)] }))
+    assert.notEqual(onAFile.code, 0, 'the note was taken on a file of Wikimedia Commons')
+    assert.match(onAFile.stderr, say('the note is for a leaf of a book at the Internet Archive, whose own volume explains its plates'))
+    // The check of the fetched files, on a folder the test makes: the made-up leaf, the record of its book and the text
+    // of the book's scan. The text holds one entry with the lettered name: a second one is refused.
+    const folder = mkdtempSync(join(tmpdir(), 'plates-book-entry-'))
+    try {
+        mkdirSync(join(folder, 'files'))
+        const bookFile = Buffer.from(JSON.stringify({ metadata: {
+            title: 'A made-up history of shore birds', creator: 'Example, Ann, 1815-1890', date: '1862',
+            contributor: 'Example Town Library', 'possible-copyright-status': 'NOT_IN_COPYRIGHT',
+        } }))
+        const leaf = flatPicture(960, 1200)
+        const check = textLines => {
+            const plate = structuredClone(MADE_UP_RECORD)
+            withIt()(plate)
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile],
+                ['-', 'book', MADE_UP_BOOK_TEXT, Buffer.from(`${textLines.join('\n\n')}\n`)]]
+            files.forEach(([, , , data], at) => writeFileSync(join(folder, `files/${at}`), data))
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                ...files.map(([card, what, address, data]) => [card, what, address, '2026-12-12T00:00:00Z', data.length, sha256(data)].join('\t')), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const other = 'Ardea herodias, Linn.—Great Blue Heron. 4409. Male. Example Marsh'
+        const one = check(['EXPLANATION OF THE PLATES.', other, ENTRY, `** ${FOOTNOTE}`])
+        assert.equal(one.status, 0, one.stderr)
+        assert.match(one.stdout, / 1 texts that notes quote for the sex of a specimen figured hold the lettered name once\./)
+        const two = check(['EXPLANATION OF THE PLATES.', other, ENTRY, 'Botaurus lentiginosus, Steph.—American Bittern. 4411. Male. Example Marsh', `** ${FOOTNOTE}`])
+        assert.notEqual(two.status, 0, 'a text that holds a second entry with the lettered name went unnoticed')
+        assert.match(two.stderr, new RegExp(`^${MADE_UP_ID} notes \\(sex-by-book-entry\\): the text of the scan has 'Botaurus lentiginosus' 2 times, not once: the entry is taken for this plate's by the lettered name`, 'm'))
+        const none = check(['EXPLANATION OF THE PLATES.', other, `** ${FOOTNOTE}`])
+        assert.notEqual(none.status, 0, 'an entry that the text does not hold went unnoticed')
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
 // What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
 // the file shows a table of the file's embedded data; rows of it name a library as the file's provider, its source and
 // its author, and two rows hold addresses on that library's site, under words that speak of a copyright statement and
@@ -13540,7 +13654,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

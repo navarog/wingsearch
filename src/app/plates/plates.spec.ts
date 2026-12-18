@@ -71,6 +71,7 @@ import {
   NOTE_NAME_TIE_BOOK_ENGLISH,
   NOTE_COPYRIGHT_LINE_IN_PRINT,
   NOTE_FIRM_LETTERED_ALONE,
+  NOTE_SEX_BY_BOOK_ENTRY,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2647,6 +2648,33 @@ describe('historical plates', () => {
           expect(groundFacts(noted(firm), words => words === NOTE_FIRM_LETTERED_ALONE ? lost : words)).toEqual([told])
         })
       })
+      // The sex of the bird by the entry of the book's own explanation of the plates (answered on 17 December 2026).
+      describe('the sex of the bird by the entry of its book\'s own explanation of the plates', () => {
+        const byTheEntry: PlateNote = { kind: 'sex-by-book-entry', name: 'Podiceps Clarkii' }
+        const told = 'The print letters no word of a sex. The record says that the plate shows the female because the explanation '
+          + 'of the plates in its own volume gives the specimen figured under the name the plate letters, Podiceps Clarkii, as a '
+          + 'female. The entry is taken for this plate\'s by the lettered name and not by the plate\'s number, and the book is quoted '
+          + 'as a machine read its scan.'
+
+        it('says by what the record says the sex, and that the entry is tied by the lettered name and not by the plate\'s number', () => {
+          expect(groundFacts(noted(byTheEntry), english)).toEqual([told])
+          expect(NOTE_SEX_BY_BOOK_ENTRY.match(/\{\w+\}/g)).toEqual(['{name}'])
+        })
+
+        it('stands beside the sentence that the plate shows the female', () => {
+          const facts = groundFacts({ ...noted(byTheEntry), shows: 'female' }, english)
+          expect(facts).toContain(told)
+          expect(facts).toContain('The plate shows the female.')
+        })
+
+        it('puts the lettered name where a language\'s own sentence has its place, and is English where the place is lost', () => {
+          const german = 'Der Druck nennt kein Geschlecht; die Erklärung der Tafeln nennt unter {name} ein Weibchen.'
+          expect(groundFacts(noted(byTheEntry), words => words === NOTE_SEX_BY_BOOK_ENTRY ? german : words))
+            .toEqual(['Der Druck nennt kein Geschlecht; die Erklärung der Tafeln nennt unter Podiceps Clarkii ein Weibchen.'])
+          const lost = 'Der Druck nennt kein Geschlecht.'
+          expect(groundFacts(noted(byTheEntry), words => words === NOTE_SEX_BY_BOOK_ENTRY ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a maker's line of which one initial was not read for certain (answered on 17 December 2026).
       describe('a maker\'s line of which one initial was not read for certain', () => {
         const initial: PlateNote = { kind: 'maker-initial-unsure' }
@@ -2912,7 +2940,8 @@ describe('historical plates', () => {
           'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped',
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
-          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone']
+          'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
+          'sex-by-book-entry']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

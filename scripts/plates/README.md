@@ -3344,6 +3344,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `signature-in-doubt` | the picture, or the border of its frame, bears a signature, or one word where such a print names its maker, that two readings of the scan do not give whole or alike; the kind has a form for each way the readings stand (`as`); in its first form, `not-read`, the signature was not read, the credit names nobody and the ground rests on no maker | where on the picture the signature stands, in plain words (`where`), the form (`as`), what each of two readers made of it (no letter that one of them doubts: no square bracket, no word that begins with a capital, and the letters a reading names by themselves are those the other names), and words of the plate's own page, each with its field | "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody." |
 | `copyright-line-in-print` | a leaf of a book on the ground of a publication in the United States before 1929 whose book record states no rights (`pageSays.rights`: none), where the print of the journal's number that the plate is in carries a copyright line of the volume's year, which is no field of the record, and the volume's own title page prints another publisher than the record's field names | four quotes, each with what it gives (`gives`): the copyright line (`line`) and the title page's line for its publisher (`title page`), both from one text of the scan of the plate's own book, a row of the fetch table, and the record's fields for the year (`year`) and for the publisher (`publisher`), each as the record quotes it; the line has the word for a copyright and one year, the record's; the title page's line names a place in the United States and does not hold the firm of the record's field | "The record of this plate's book states no rights. The print of the journal's number that the plate is in carries a copyright line of the volume's year, as a machine read its scan. The record of the book names one publisher, and the volume's own title page prints another; both give a place in the United States." |
 | `firm-lettered-alone` | a leaf of a book whose print letters one line of a maker, a firm, with what the firm did, and nobody who drew the bird; the credit says "artist not named" and the ground rests on no maker | the firm's name as the record of the book gives it (`firm`); the firm's line as each of two readers read it, each doubted letter in square brackets (alike beyond those, with the firm's name, a word for putting on stone and a word for colouring, and no word for drawing); words of the record of the book, each with its field, one of which names the firm with what it did, and beside them words of a text of the plate's own book where the note has them | "The print letters one line of a maker: a firm, …, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit says artist not named, and who drew the bird is not known." |
+| `sex-by-book-entry` | a leaf of a book whose print letters no word of a sex, where the record says which sex the plate shows because the explanation of the plates in the plate's own volume gives the specimen figured under the lettered name with its sex | the name the plate letters (`name`); the plate's lettering of it as each of two readers read it, with no word for a sex; two quotes of ONE text of the scan of the plate's own book: the one entry of the explanation of the plates that begins with the lettered name (`"entry": true`), which gives the sex the record says and no other and which the record quotes for what its plate shows, and the footnote that says that the entries are of the specimens figured (`"footnote": true`); the check of the fetched files holds the text to one entry with that name | "The print letters no word of a sex. The record says that the plate shows the female because the explanation of the plates in its own volume gives the specimen figured under the name the plate letters, …, as a female. The entry is taken for this plate's by the lettered name and not by the plate's number, and the book is quoted as a machine read its scan." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5219,6 +5220,47 @@ given the firm's name, and its sentence says: "The print letters one line of a m
 …, which put it on stone and coloured it. It letters nobody who drew the bird, so the credit
 says artist not named, and who drew the bird is not known." It does not say who of the firm
 worked on the print, and not that the firm drew the bird.
+### The sex of the bird by the entry of the book's own explanation of the plates
+
+**`sex-by-book-entry`** (answered on 17 December 2026) is for a leaf of a book whose print
+letters no word of a sex, and whose record says which sex the plate shows (`shows`) on words
+of the plate's own volume: its explanation of the plates gives, under the name the plate
+letters, the one specimen that was figured, with its sex, and a footnote there says that the
+entries are of the specimens figured. The numbers of the plates stand in a column that the
+machine did not read with the entries, so the entry is tied to the plate by the lettered
+name and not by the plate's number. The kinds that stand near it take no such entry:
+`sex-not-told`, in its form for a book, says that nothing tells which bird is which, and
+`sex-from-plumage` stands in the place of words that say the sex.
+
+```json
+"shows": "female",
+"notes": [{ "kind": "sex-by-book-entry", "name": "Ardea minor",
+            "readings": ["ARDEA MINOR.", "ARDEA MINOR."],
+            "quotes": [{ "in": "https://archive.org/stream/amadeupbook/amadeupbook_djvu.txt", "entry": true,
+                         "words": "Ardea minor, Example.—Little Bittern. 4410. Female. Example Marsh" },
+                       { "in": "https://archive.org/stream/amadeupbook/amadeupbook_djvu.txt", "footnote": true,
+                         "words": "the specimens figured are to be considered as in the museum of the Example Society" }] }]
+```
+
+`name` is the name the plate letters, which the record quotes as read on the plate, and the
+two readings are the plate's lettering of it as each of two readers read it: both hold the
+name, and neither has a word for a sex. The two quotes are of ONE text of the scan of the
+plate's own book, a row of the fetch table. The entry begins with the lettered name, gives
+the sex the record says and no other, and is among the words the record quotes for what its
+plate shows (`read.shows`). The footnote says that the entries are of the specimens figured.
+`check-fetched.py` reads the text and refuses a note whose text holds the lettered name more
+than once: a second entry with that name leaves the name unable to say which is the plate's.
+The import refuses the note on a record that says no sex, with an entry whose name is not
+the lettered name, with a sex in the record that is not the entry's, on a sheet that letters
+its own word for the female, on a file of Wikimedia Commons, beside the notes for a sex that
+was told by the plumage or was not told, and with anything typed into it, the plate's number
+among that. The credit is given the lettered name, and its sentence says: "The print letters
+no word of a sex. The record says that the plate shows the female because the explanation of
+the plates in its own volume gives the specimen figured under the name the plate letters, …,
+as a female. The entry is taken for this plate's by the lettered name and not by the plate's
+number, and the book is quoted as a machine read its scan." It stands beside the credit's
+sentence that the plate shows the female, and does not say that the specimen was alive, or
+who shot it.
 ### How a name is tied
 
 Asked and answered on 12 December 2026, with the rule above: where a plate letters another name
