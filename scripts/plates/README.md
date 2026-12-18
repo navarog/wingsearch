@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 711 plates: 671 birds and 40 hummingbirds; 558 are files of Wikimedia Commons and 153 are leaves of books at the Internet Archive. The scans of 50 of them are under a licence that asks for credit, 46 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, and 4 held to be looked at again. 431 credits name who the scan comes from.
+The pack holds 712 plates: 672 birds and 40 hummingbirds; 558 are files of Wikimedia Commons and 154 are leaves of books at the Internet Archive. The scans of 50 of them are under a licence that asks for credit, 46 under CC BY 2.0 and 4 under a ShareAlike licence, and their credits name it. 7 picture files of the pack are offered under a ShareAlike licence. 15 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 5 more have a record and are held back: 1 whose file was changed after the scan was made, and 4 held to be looked at again. 432 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -230,15 +230,15 @@ The record of such a plate is the same record, read from other files:
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (85 of the plates from books that have a record: an older
+  the tie. Where they hold neither (86 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, a name that is no
   longer the bird's at all, or, on the card of a race, the name of the species alone), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 62 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 63 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
   or the list of names of the plate's account in the same volume (for the Greylag Goose's, card 143, whose plate is lettered *Anser ferus*, the account's list begins with *Anas anser*, which Wikispecies has as the name the card's *Anser anser* was first described under, so that its line says that its last step rests on Wikispecies), for two plates a list of the volume's own
   (its list of illustrations for Cassin's Finch's, card 65, below, and its lists of the birds collected and of its plates
   for the Verdin's, card 700, which give the figure under another genus, so that the line says that its last step rests
-  on Wikispecies), and for twenty-six plates a second
+  on Wikispecies), and for twenty-seven plates a second
   book (Gould's own *Handbook to the Birds of Australia* of 1865 for Lewin's Honeyeater, whose
   plate prints *Ptilotis chrysotis*, and for the Noisy Miner, whose plate prints *Myzantha garrula*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
   plate in Temminck is headed *Falco leucopterus*; and the British Museum's *Catalogue of the
@@ -370,7 +370,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 528 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 529 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 58 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first). ONE more case (answered on 15 December 2026): a file of Wikimedia Commons whose page says of rights only that no copyright restrictions are known, with the note `no-known-restrictions`, which quotes the year and the place from the record of the volume the file's page names (below) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 59 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -1596,10 +1596,10 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   9 December, the eight of 10 December, the seven more of that day,
   the five told under "The plates that were edited on 11 and 12 December 2026" and
   the one told under "The plate that was edited on 12 December 2026: card 321" were not of that import.
-  Thirty-three plates from books had their scene taken away
+  Thirty-four plates from books had their scene taken away
   the same way: the Red-Breasted Merganser (199), whose plain cut had kept a bank, reeds and
   water round the two birds, and the Common Goldeneye (82), the Tundra Swan (567), the Great
-  Egret (135) and the Swainson's Hawk (232), which were held back until then, and the Greater Flamingo (138), of whose drawn ground with its grasses a soft patch under the two birds is left, and the Red-Legged Partridge (204), of whose painted strip of land a soft patch of the ground under the feet is left, and the Eurasian Marsh-Harrier (385), of whose painted bank behind the two birds a soft patch of the painted ground under the feet is left, and the Northern Gannet (177), of whose painted sea, sand and far rock the rock the young bird lies on and a soft patch of the sand under the adult's feet are left, and the Purple Gallinule (191), of whose painted bank a soft patch under the standing foot is left, and the Black Rail (609), of whose painted bank a soft patch under the feet of the two birds is left, and the Plain Chachalaca (660), of whose painted bank of grass a soft patch under the foot and the belly is left, and the Clay-Colored Thrush (619), whose plain cut had kept the painted wash round both birds, and the Snowy Albatross (679), of whose painted scene of sea, rock and sky a soft patch of the rock under its feet is left, and the Royal Spoonbill (335), of whose painted scene of sky, water, trees and rock a soft patch of the ground under the front bird's feet is left, and the New Zealand Fairy Tern (530), of whose painted bank, water and far shore a soft oval of the ground under each of the two birds is left, and the Forster's Tern (126), of whose painted rock, water and far shore a soft patch of the rock's top under the feet is left, and the Western Screech-Owl (596), of whose painted fir forest and mist nothing is left, the owl standing on the wood of its dead pine, and the Trumpeter Swan (235), of whose painted sky and water the water the swan swims on is left inside an oval that fades to nothing on every side, and the Franklin's Gull (127), of whose painted grass and water a soft patch of the stone under the feet is left, and the Titicaca Grebe (691), of whose painted hills and reeds nothing is left, the water the bird swims on staying inside an oval that fades to nothing at its rim, and the American Golden-Plover (602), of whose painted shore, water and hills a soft patch of the sand under the feet of each of the two standing birds is left, and the Correndera Pipit (622), of whose engraved water and second rock nothing is left, the bird standing on the rock it stands on in the print, and the Spotted Sandpiper (227), of whose painted scene the stream the two birds stand by, with its rocks, its bank and the grass behind them, is kept inside one oval that fades to nothing all round, and the Greylag Goose (143), of whose painted bank, meadow and far flock a soft patch of the moss under the goose is left, and the Wilson's Snipe (253), of whose painted scene of a pool with its far shore, reeds and grass a slip of each bank under the three birds is left, and the Count Raggi's Bird-of-Paradise (281), of whose painted forest the little that lies under the smaller bird's plumes is kept inside a soft oval, and the Australasian Pipit (264), of whose painted scene with a bird of another kind, a rock, stalks and grass a soft patch of the painted ground under the feet is left, and the Western House Martin (522), whose plain cut had kept the washes of a wall behind the two martins and round their nest, and the Little Blue Heron (645), of whose painted marsh, far trees and tall grass nothing is left, nor of the small white heron that stands in them, the bird standing on the mud bank it stands on in the print, and the New Zealand Rock Wren (532), of whose painted scene with three birds of two other kinds the stone the bird grips is left, which fades with its distance from the bird, and the Prairie Falcon (590), whose plain cut had kept specks of scan paper beside the twigs, and the Chihuahuan Raven (71), whose plain cut had kept the top of the sheet's other raven's head in its lower left corner; and the rows of two
+  Egret (135) and the Swainson's Hawk (232), which were held back until then, and the Greater Flamingo (138), of whose drawn ground with its grasses a soft patch under the two birds is left, and the Red-Legged Partridge (204), of whose painted strip of land a soft patch of the ground under the feet is left, and the Eurasian Marsh-Harrier (385), of whose painted bank behind the two birds a soft patch of the painted ground under the feet is left, and the Northern Gannet (177), of whose painted sea, sand and far rock the rock the young bird lies on and a soft patch of the sand under the adult's feet are left, and the Purple Gallinule (191), of whose painted bank a soft patch under the standing foot is left, and the Black Rail (609), of whose painted bank a soft patch under the feet of the two birds is left, and the Plain Chachalaca (660), of whose painted bank of grass a soft patch under the foot and the belly is left, and the Clay-Colored Thrush (619), whose plain cut had kept the painted wash round both birds, and the Snowy Albatross (679), of whose painted scene of sea, rock and sky a soft patch of the rock under its feet is left, and the Royal Spoonbill (335), of whose painted scene of sky, water, trees and rock a soft patch of the ground under the front bird's feet is left, and the New Zealand Fairy Tern (530), of whose painted bank, water and far shore a soft oval of the ground under each of the two birds is left, and the Forster's Tern (126), of whose painted rock, water and far shore a soft patch of the rock's top under the feet is left, and the Western Screech-Owl (596), of whose painted fir forest and mist nothing is left, the owl standing on the wood of its dead pine, and the Trumpeter Swan (235), of whose painted sky and water the water the swan swims on is left inside an oval that fades to nothing on every side, and the Franklin's Gull (127), of whose painted grass and water a soft patch of the stone under the feet is left, and the Titicaca Grebe (691), of whose painted hills and reeds nothing is left, the water the bird swims on staying inside an oval that fades to nothing at its rim, and the American Golden-Plover (602), of whose painted shore, water and hills a soft patch of the sand under the feet of each of the two standing birds is left, and the Correndera Pipit (622), of whose engraved water and second rock nothing is left, the bird standing on the rock it stands on in the print, and the Spotted Sandpiper (227), of whose painted scene the stream the two birds stand by, with its rocks, its bank and the grass behind them, is kept inside one oval that fades to nothing all round, and the Greylag Goose (143), of whose painted bank, meadow and far flock a soft patch of the moss under the goose is left, and the Wilson's Snipe (253), of whose painted scene of a pool with its far shore, reeds and grass a slip of each bank under the three birds is left, and the Count Raggi's Bird-of-Paradise (281), of whose painted forest the little that lies under the smaller bird's plumes is kept inside a soft oval, and the Australasian Pipit (264), of whose painted scene with a bird of another kind, a rock, stalks and grass a soft patch of the painted ground under the feet is left, and the Western House Martin (522), whose plain cut had kept the washes of a wall behind the two martins and round their nest, and the Little Blue Heron (645), of whose painted marsh, far trees and tall grass nothing is left, nor of the small white heron that stands in them, the bird standing on the mud bank it stands on in the print, and the New Zealand Rock Wren (532), of whose painted scene with three birds of two other kinds the stone the bird grips is left, which fades with its distance from the bird, and the Prairie Falcon (590), whose plain cut had kept specks of scan paper beside the twigs, and the Chihuahuan Raven (71), whose plain cut had kept the top of the sheet's other raven's head in its lower left corner, and the Spotless Crake (345), whose plain cut had kept a hard-edged block of the painted scene with the sheet's other bird's breast in its corner; and the rows of two
   more plates from books in that table name a painted landscape and a block of painted water that
   were taken away, the Greater Roadrunner's (140) and the Great Cormorant's (393). Nobody has gone through all the plates of the first import for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
@@ -2135,6 +2135,7 @@ masks:
 | Great-Tailed Grackle (632) | the plain cut of the box round the card's bird kept parts of the sheet's two other-named birds and of the female behind his tail, stems and blades of the grass, two printed figure numbers, the painter's signature and scan paper in the closed gaps at the wing tips and round the feet; the plate is cut again with a smaller hole number, which opens those gaps, and the edit takes everything else away, keeping the male by his own mask and the stem he holds by a mask of its own, whole to its drawn point | recut, background removed |
 | Rufescent Tiger-Heron (669) | the plain cut kept the sheet's frame of drawn lines with its yellow wash, a piece of the engraved number, the engraved word in the frame's lower border and the painted mound that the frame cuts straight on three sides, and took the pale bill, the white of the face and the throat, the pale belly and thighs and parts of the legs and toes for paper; the edit keeps the bird by its own mask, which makes those pale parts solid, and a soft patch of the green ground under its feet, and takes the frame, the lettering and the rest of the mound away; the fine hair strokes under the tail went with the mask's outline | background removed, edges softened |
 | Sharp-Tailed Grouse (495) | the plain cut cropped the scan to a page whose upper edge ran through the top of the crest, took the white belly with the white under the tail, one white feathered leg and specks of the pale face, neck and breast for paper, and kept the whole painted scene with a piece of a small printed line; the plate is cut again with the whole scan as the page, so that the crest is whole, and the background is taken away: the edit keeps the bird by its own mask, which makes the pale parts solid, and a soft patch of the painted ground with the bird's shadow under its feet, and takes the scene and the lettering away | recut, background removed, edges softened |
+| Spotless Crake (345) | the sheet holds two birds of two kinds, each with its name lettered under it, and the plain cut of the crake's part kept a hard-edged block of the painted scene with the other bird's barred breast in its corner: the scene is taken away round the crake's own mask, also between the legs, the other bird and the ferns go with it, and a soft patch of the painted ground stays under the feet and fades to nothing all round; the hook of one claw of the right foot keeps a little of the ground (about 7 by 3 pixels of the card's picture), and the last pixel of the left hind claw's tip lies outside the mask | background removed, edges softened |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -2191,15 +2192,15 @@ of the books at the Internet Archive found 90 plates of that kind, and `scenes` 
 has a row for each, by its leaf, with what became of it.
 
 <!-- scenes -->
-Of the 90, 28 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with),
-1 was cut with the scene left out and is not in the pack yet (`"state": "waits"`), and
+Of the 90, 29 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with),
+0 were cut with the scene left out and are not in the pack yet (`"state": "waits"`), and
 61 are not shown (`"state": "skipped"`, with `why`):
 
-- 13 are not shown because the bird has a plate already: 11 were not cut, and 2 were cut with its
+- 14 are not shown because the bird has a plate already: 11 were not cut, and 3 were cut with its
   scene left out and waited each when the bird's plate came into the pack from another source (the
-  Ruddy Turnstone's leaf of *The Birds of Australia* and the American Wigeon's leaf of *The Birds of
-  America*). The row of each says what the cut had left out and lost.
-- 20 were not cut because of what was known of the plate before any cutting: the name of the bird
+  Ruddy Turnstone's leaf of *The Birds of Australia*, the American Wigeon's leaf of *The Birds of
+  America* and the Spotless Crake's leaf of *The Birds of Australia*). The row of each says what the cut had left out and lost.
+- 19 were not cut because of what was known of the plate before any cutting: the name of the bird
   was read on no picture of the plate, the plate shows several species, a subspecies or one picture
   for two species, the bird is not whole on the plate, or no ground could be read for it. The row
   says which.
@@ -2416,18 +2417,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-574 of the 711 plates have a larger picture: 574 from the scan's own pixels and none
+575 of the 712 plates have a larger picture: 575 from the scan's own pixels and none
 enlarged by an upscaler. 137 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 121 that were edited after the cut and have no larger picture of their edit
-(217 of the 338 plates that were edited after the cut have the larger picture of their edit: "An
+(218 of the 339 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 40.3 MB (the card's pictures are 18.7 MB); the mean is 70 kB and
+Together the larger pictures are 40.4 MB (the card's pictures are 18.8 MB); the mean is 70 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2469,9 +2470,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 338 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
+Of the 339 plates that were edited, 17 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 684, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 321 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 322 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2514,8 +2515,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 weighed and stay as they are; the bound is 45 MB since 17 December 2026 (answered on that day), and the
 test fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
-plates came later, one hundred and seventeen were edited and lost theirs, two hundred and seventeen edited plates
-have the larger picture of their edit, and the pack has 574). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, two hundred and eighteen edited plates
+have the larger picture of their edit, and the pack has 575). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2545,13 +2546,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and seventeen larger
-pictures of edited plates, the pack's larger pictures are 40.3 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the two hundred and eighteen larger
+pictures of edited plates, the pack's larger pictures are 40.4 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty-seven more.
+**When the 45 MB are full.** A larger picture is about 70 kB, so the pack has room for about sixty-six more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 45 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -5179,7 +5180,8 @@ visitor is told what was not read for certain. The kinds for a maker's line that
 for certain stand as they were: they refuse a record that quotes the line's words as read on
 the plate, and the kind for small initials that two readings do not give alike is for initials
 away from the maker's line. No plate came in with the kind itself, and the rule is shown on the
-made-up leaf of a book.
+made-up leaf of a book. The Spotless Crake's plate (card 345) carries the note since 18 December
+2026, which came into the pack with it.
 ### A file whose page says of rights only that no copyright restrictions are known
 
 **`no-known-restrictions`** (answered on 15 December 2026) is the ONE more case of the ground
@@ -6747,7 +6749,8 @@ none, that the catalogue is quoted as a machine read its scan, and that no prese
 was asked. It does not say that the catalogue enters this plate: what the leaf and the
 catalogue's line share are the name, the work, its edition, its volume and its year. The two
 forms that are held by the plate's number stand as they were. No plate came in with the form
-itself, and it is shown on the made-up leaf of a book.
+itself, and it is shown on the made-up leaf of a book. The Spotless Crake's plate (card 345) carries
+a note of this form since 18 December 2026, which came into the pack with it.
 **One more form of the kind: a second book and a printed catalogue enter a plate that letters no
 Latin name** (answered on 17 December 2026). A work of plates without text letters its leaves with
 a name in another language and a number. Such a leaf has no book of its own that gives it a
@@ -9987,6 +9990,18 @@ One plate came into the pack on 18 December 2026: the Rufescent Tiger-Heron's (c
 **The file was entered a second time.** The page's file history has two versions and says of the current one, in these words, "Replacing image by its original image from Flickr". The record quotes the words with their place (`pageSays.changed`), and the test's list of the files whose page says that they were changed has the plate's line. The page shows no table of embedded data.
 
 **The picture.** The plain cut cropped the scan to a page whose upper edge ran through the top of the crest, took the white belly, one white feathered leg and specks of the pale face, neck and breast for paper, and kept the whole painted scene. The plate is cut again with the whole scan as the page, and the background is taken away: the edit keeps the bird by its own mask, which makes the pale parts solid, and a soft patch of the painted ground with the bird's shadow under its feet. A look by fresh eyes found the bird whole and solid as the scan has it, the scene and the lettering gone and the ground a soft shape that ends in nothing on every side, and noted and let stand: a see-through sliver of about 8 by 1 pixels of the card under the right leg's feather tuft, which is the plate's own unpainted paper between the leg and the ground's wash; the ends of two toes of the left foot in the shadow, which lie outside the mask but in the solid middle of the ground, at full opacity; and in the larger picture that sliver and a faint green tint on the tail's pale tip. The larger picture, 644 by 582 pixels, is the edit's, made of the scan's own pixels.
+
+### A leaf that a printed catalogue ties by its volume, with which no painted scene waits, in the pack since 18 December 2026: card 345
+
+**The plate.** The Spotless Crake's plate (card 345) is Keulemans's plate from the second edition of Buller's *A History of the Birds of New Zealand* (volume 2, 1888), a leaf of a library's scan at the Internet Archive, a sheet it shares with a Land Rail. The sheet letters a name under each of its two birds, so that its own caption says which figure is the card's; the record names the other species under `also`, and the credit shows it. The pack had no plate and no record of the card: its bird stands under `drop` for another file, a cut-out that kept a line from the edge of that file's scan, and the card has a line under `again` now, for another plate and another scan.
+
+**The name.** The plate letters "ORTYGOMETRA TABUENSIS." under the crake, the species word of the card's *Zapornia tabuensis* under another genus. The plate bears no number. The British Museum's *Catalogue of the Birds* has the lettered name in the list of names under the heading of one species and cites the plate's work there, with its volume, and the same list has the card's scientific name. The record's note says so in the form of `name-tie-catalogue-plate` for a leaf that letters the name itself where nothing gives the plate a number (with `volume`, above). The catalogue is quoted as a machine read its scan, and four words of its lines that the machine read with one letter another are named as pairs; the number of the plate that the catalogue cites was held against none, and the credit does not say that the catalogue enters this plate. The record keeps its line under `species`.
+
+**The maker.** The print's small line close under the picture's lower left corner names the maker with two initials before the name and says that this one drew the plate and put it on stone. Two readings, made apart, give the name, the line's words and the first initial alike, and neither settles the second initial, which stands in square brackets in both readings and nowhere else. The record quotes the name and the line's words without the initials, and the free note of that quote says that neither reading settles the second initial and names no letter for it. The record of the book names its creator with both initials, and the credit names John Gerrard Keulemans, whose page gives the years (`maker-initial-unsure`, above).
+
+**The painted scenes.** The leaf stood in the list of painted scenes as skipped. Its row is `in` now, with the batch of this change: the scene is taken away by an edit after the plain cut, round the crake's own mask. The leaf of the card's other book, of *The Birds of Australia*, was cut with its scene left out and waited; its row is `skipped`, because the bird has a plate now, from another source. With that no painted scene waits: the sentence of the painted scenes counts none, and the list of all credits no longer says that a plate is held back where a painted scene is not removed yet ("A reason can lose its last plate", above).
+
+**The picture.** The plain cut of the crake's part was a hard-edged block of the painted scene with the other bird's barred breast in its corner. The scene is taken away round the crake's own mask, also between the legs; the Land Rail and the ferns go with it, and a soft patch of the painted ground stays under the feet and fades to nothing all round. A look by fresh eyes found one whole bird, no hole, no straight side and nothing of the other bird, of the ferns or of a page, and noted and let stand: the last two scan pixels of the left hind claw's tip lie outside the mask and show only faintly through the patch; the hook of the right middle toe's claw is closed by the mask and keeps about 7 by 3 pixels of the card's picture of ground, which reads as the claw; and on a dark ground alone a half-clear warm rim about one pixel of the card's picture wide runs along the back, the head and the bill. The larger picture is the edit's, made of the scan's own pixels.
 
 ## The American Bittern's wider scan
 

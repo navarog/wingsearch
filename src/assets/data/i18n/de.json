@@ -14795,9 +14795,6 @@
     "The record of this plate's book names the book's author beside the painter, with the author's years, {years}: the author died later than {after}. By the book's title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter's. Nothing that was read says that the author drew or painted for the book, and the plate's ground counts those who painted or drew the plate.": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": null
-    },
     "The print letters this bird {name}, which is this card's English name, and that name is what ties the plate to its card. The text of the plate's own volume gives the bird of that name another scientific name than this card's, {latin}, and calls it one of two races of one species. This card's scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume's name is this card's bird.": {
       "Translated": null
     },
@@ -14814,6 +14811,9 @@
       "Translated": null
     },
     "Under its title the plate letters a second name of two words. Its second word is {word}, the second word of this card's scientific name; its first word could not be read for certain, is not the first word of this card's scientific name, and is not given.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, or where a bird cannot be taken out of its painted scene whole.": {
       "Translated": null
     }
   },
