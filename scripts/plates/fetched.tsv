@@ -1463,3 +1463,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/birdlore241922nati	2026-12-17T05:43:51Z	102383	ab903d3dec65fd8b833e4a777d31389e4387b94df5af23d0552ba8942307a7f4
 -	book	https://ia601904.us.archive.org/22/items/birdlore241922nati/birdlore241922nati_hocr_searchtext.txt.gz	2026-12-17T05:44:05Z	578005	ac68b54466909c6bf67d077fc4ee3ae4153ffd1e553d9986e97d73c9b8d7e2d4
 -	species	https://species.wikimedia.org/wiki/Quiscalus_mexicanus	2026-12-11T23:25:14Z	88523	8e193687f647d63b956a9a87eb8c41b9d8f57b1c7c943afaeaffb3b69f556381
+669	rendition	https://ia600505.us.archive.org/BookReader/BookReaderImages.php?id=planchesenlumin09mart&itemPath=%2F3%2Fitems%2Fplanchesenlumin09mart&server=ia600505.us.archive.org&page=n126_w960.jpg	2026-12-17T06:58:25Z	213593	a724e3292f90437c1aeee3c34f69a8cd7859401545319b8736606be9a710b9ef
+-	book	https://archive.org/metadata/planchesenlumin09mart	2026-12-12T02:38:00Z	48604	ad70405aac147f3e7815f07063532524515fdcaaf3589bdfa1af3461c7cb4240
+-	book	https://ia601005.us.archive.org/35/items/cu31924000110498/cu31924000110498_hocr_searchtext.txt.gz	2026-12-04T18:05:33Z	524027	b9c9ab1cb5a9aa470b359fcc4cd12f8c82bfae5a3f74fc4f973c72e155daa3b3
