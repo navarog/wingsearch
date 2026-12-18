@@ -6906,6 +6906,113 @@ def species_of(record):
     return ' '.join(words[:2]) if len(words) == 3 else None
 
 
+# One more form of the note on a race that was not told (answered on 17 December 2026): the card is a species, and the
+# plate letters the card's scientific name and, after it, the name of a race.
+RACE_LETTERED = 'race'
+SAYS_A_RACE = re.compile(r'subspeci|trinomial|\brace\b', re.I)
+LISTS_ITS_RACES = re.compile(r'\bsubspecies\b', re.I)
+
+
+def race_lettered_problems(record, note, kinds):
+    """One more form of the note on a race that was not told (RACE_NOT_TOLD, "lettered": "race", answered on 17
+    December 2026), for a leaf of a book whose card is a species: a scientific name of two words.
+
+    "name" is the name the plate letters, of three words: the card's scientific name, with a joined letter written
+    out (the plate's "ae" in one sign is the card's "ae"), and after it the name of a race. "readings" is the plate's
+    lettering as each of two readers read it, alike, which holds that name; the record quotes it as read on the plate
+    ("read.name").
+
+    The words quoted ("quotes") are of two places. Words of a text of the scan of the plate's own book ("in": its
+    address), each as the record quotes it under "read.name": one of them holds the race's word and says that it is
+    the name of a race (a subspecies, a trinomial name). And words of the page Wikispecies has for the card's
+    scientific name ("in": its address), which name the races that page lists today and do NOT hold the lettered
+    race's word: where that page lists the lettered race, which race of today the plate's bird is can be read there,
+    and the note is left out.
+
+    The credit's sentence says that the plate letters this card's scientific name and, after it, the name of a race,
+    and that which race of today the plate's bird is was read nowhere. It never says which race of today it is, and
+    never calls the race the card's bird."""
+    kind, found = note['kind'], []
+    scientific, name, readings = text(record.get('scientific')), text(note.get('name')), note.get('readings')
+    read = record.get('read') or {}
+    words_of = lambda words: re.findall(r'[^\W\d_]+', lettered(words))
+    race = None
+    if not from_a_book(record):
+        found.append(f'"notes" ({kind}): the form "{RACE_LETTERED}" is for a leaf of a book at the {ARCHIVE}, whose own text says '
+                     f'that the lettered name is the name of a race')
+    if len(scientific.split()) != 2:
+        found.append(f'"notes" ({kind}): the card\'s scientific name is {scientific!r}, which has {len(scientific.split())} words: the '
+                     f'form "{RACE_LETTERED}" is for the card of a species, whose scientific name has two; the card of a race has the '
+                     f'note in its other forms')
+    elif len(name.split()) != 3:
+        found.append(f'"notes" ({kind}): "name", the name the plate letters, of three words: the card\'s scientific name and, after '
+                     f'it, the name of a race')
+    elif lettered(' '.join(name.split()[:2])) != lettered(scientific):
+        found.append(f'"notes" ({kind}): the plate letters {name!r}, whose first two words are not {scientific}, the card\'s '
+                     f'scientific name, with a joined letter written out: the form "{RACE_LETTERED}" is for a plate that letters '
+                     f'the card\'s own name and a race after it')
+    else:
+        race = words_of(name)[-1]
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering of the name as each of two readers read it: two readings')
+    elif text(readings[0]) != text(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings differ ({readings[0]!r} and {readings[1]!r}): the note is for a race that '
+                     f'two readers read alike')
+    elif race is not None and lettered(name) not in lettered(readings[0]):
+        found.append(f'"notes" ({kind}): the two readings of the plate\'s lettering ({readings[0]!r}) do not hold {name!r}: the '
+                     f'credit gives the name as the plate letters it')
+    on_the_plate = [text(entry.get('words')) for entry in read.get('name') or [] if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if race is not None and not any(lettered(name) in lettered(words) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {name!r}: the name '
+                     f'is one the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    of_the_book = lambda quote: bool(item) and 'field' not in quote and (f'/items/{item.group(1)}/' in text(quote.get('in'))
+                                                                      or text(quote.get('in')).startswith(f'https://archive.org/stream/{item.group(1)}'))
+    page = WIKISPECIES + scientific.replace(' ', '_')
+    books = [quote for quote in quotes if of_the_book(quote)]
+    listed = [quote for quote in quotes if text(quote.get('in')) == page]
+    own = {(text(entry.get('in')), text(entry.get('words'))) for entry in read.get('name') or [] if isinstance(entry, dict) and entry.get('in')}
+    if unquoted:
+        pass
+    elif not all(quote in books or quote in listed for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of a text of the plate\'s own book ("in": its address) and of the page '
+                     f'Wikispecies has for the card\'s scientific name ({page}), and of no other page')
+    elif race is not None:
+        if not books:
+            found.append(f'"notes" ({kind}): no words are quoted from a text of the plate\'s own book: the note rests on the book '
+                         f'saying that the lettered name is the name of a race')
+        elif not all((text(quote.get('in')), text(quote.get('words'))) in own for quote in books):
+            found.append(f'"notes" ({kind}): the words quoted from the text of the plate\'s own book are not words the record quotes '
+                         f'under "read.name", address for address and word for word: the note rests on what the record quotes of the book')
+        elif not any(race in words_of(quote['words']) and SAYS_A_RACE.search(text(quote['words'])) for quote in books):
+            found.append(f'"notes" ({kind}): no words quoted from the text of the plate\'s own book hold {race!r} and say that it is '
+                         f'the name of a race (a subspecies, a trinomial name): the sentence says that the plate letters the name '
+                         f'of a race after the card\'s scientific name')
+        if not listed:
+            found.append(f'"notes" ({kind}): no words are quoted from the page Wikispecies has for the card\'s scientific name '
+                         f'({page}): the note rests on the races that page lists today')
+        elif any(race in words_of(quote['words']) for quote in listed):
+            found.append(f'"notes" ({kind}): the words quoted from the page of Wikispecies list {race!r}, the race the plate letters: '
+                         f'which race of today the plate\'s bird is can then be read there, and the note is left out')
+        elif not any(LISTS_ITS_RACES.search(text(quote['words'])) for quote in listed):
+            found.append(f'"notes" ({kind}): no words quoted from the page of Wikispecies name the races it lists ("Subspecies"): the '
+                         f'note rests on the lettered race not being among the races that page lists today')
+    beside = [said for said in NAMES_TIED_TO_THE_BIRD if said in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}": the plate letters the card\'s own scientific '
+                     f'name, and a note on how another name is tied does not stand beside this form')
+    elif 'printedName' in record or 'nameOfAnother' in record:
+        found.append(f'"notes" ({kind}): the record gives another name that the plate prints ("printedName", "nameOfAnother"): the '
+                     f'form "{RACE_LETTERED}" is for a plate that letters the card\'s own scientific name, and its sentence gives the lettered name')
+    if set(note) - {'kind', 'lettered', 'name', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "lettered", "name", "readings" and "quotes", and nothing else: the note does not '
+                     f'say which race of today the plate\'s bird is, and does not call the race the card\'s bird')
+    return found
+
+
 def race_problems(record, note, kinds):
     """A note for the card of a race that shows a plate of its species (RACE_NOT_TOLD, answered on 13 December 2026).
 
@@ -10340,6 +10447,9 @@ def notes_problems(record):
                              f'year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
             if set(note) - {'kind', 'other', 'quotes'}:
                 found.append(f'"notes" ({kind}): the kind, "other" and "quotes", and nothing else')
+        elif kind == RACE_NOT_TOLD and note.get('lettered') == RACE_LETTERED:
+            # One more form: the card is a species, and the plate letters its scientific name and the name of a race after it.
+            found += race_lettered_problems(record, note, kinds)
         elif kind == RACE_NOT_TOLD:
             # The name the print letters, as two readings give it: the name of the species of which the card's bird is a race.
             found += race_problems(record, note, kinds)
@@ -10693,6 +10803,8 @@ def notes_credit(record):
               **({'name': species_of(record)} if note['kind'] == RACE_NOT_TOLD else {}),
               # the older name of the species that the print letters (the kind's form of 14 December 2026)
               **({'older': note['older']} if note['kind'] == RACE_NOT_TOLD and 'older' in note else {}),
+              # where the card is a species and the plate letters a race after its name: the name as the plate letters it
+              **({'name': note['name'].strip(), 'lettered': RACE_LETTERED} if note['kind'] == RACE_NOT_TOLD and note.get('lettered') == RACE_LETTERED else {}),
               # the other bird that the same structured data names under the lettered name, where the note has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_INFERRED and text(note.get('another')) else {}),
               # the earlier name that the plate's own book gives the bird, which the list of names has for the card's bird

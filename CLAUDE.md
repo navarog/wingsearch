@@ -2912,6 +2912,26 @@ and a quote of Wikispecies,
 in the record and in the note,
 is held to the page of the species,
 which is a row of the fetch table.
+It runs the import on that kind's third form,
+for a plate that letters its card's scientific name and the name of a race after it,
+on the made-up leaf of a book:
+which passes with the name as the plate letters it in its credit,
+also with the name in capitals,
+and is refused with a lettered name whose first two words are not the card's scientific name,
+with a race that the two readings do not give alike,
+with one reading,
+with readings that do not hold the name,
+with a name of two words,
+with a name that the record does not quote as read on the plate,
+with a quoted page that lists the lettered race,
+without words of the page of Wikispecies or with words of it that name no race,
+with the page Wikispecies has for another species,
+with words of the book that do not say that the name is a race's,
+with words of the book that the record does not quote or with none,
+with nothing quoted,
+with a sentence that says which race of today it is or with that race in a field of its own,
+and beside a note on how another name is tied;
+and it holds the form for the card of a race to refusing the card of a species.
 It runs the import on the kind for a year that the page gives with the day and the hour of the file's own data,
 on the made-up leaf of a book:
 which passes with the kind alone in its credit,
@@ -21302,6 +21322,42 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and for every other record it asks what it asked before;
   such a record keeps a line under `species` that says that the tie rests on Wikispecies.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RACE_NOT_TOLD_OLDER` in `plates.service.ts`).
+  No plate came in with the form itself.
+  **That kind has a third form** (answered on 17 December 2026), for the card of a species whose plate letters the card's scientific name and, after it, the name of a race.
+  The note then says that the plate letters a race (`lettered`: `race`) and has the name the plate letters,
+  of three words,
+  whose first two are the card's scientific name with a joined letter written out,
+  the plate's lettering as each of two readers read it,
+  alike,
+  and the words of two places:
+  of a text of the scan of the plate's own book,
+  each as the record quotes it under `read.name`,
+  one of which holds the race's word and says that it is the name of a race,
+  and of the page Wikispecies has for the card's scientific name,
+  which name the races that page lists today and do not hold the lettered race's word.
+  The credit is given the name as the plate letters it,
+  and its sentence,
+  the kind's third wording,
+  says that the plate letters this card's scientific name and,
+  after it,
+  the name of a race,
+  and that which race of today the plate's bird is was read nowhere.
+  It never says which race of today it is, and never calls the race the card's bird.
+  The import refuses the form on the card of a race,
+  with a lettered name whose first two words are not the card's scientific name,
+  with a race that the two readings do not give alike,
+  with a name that the record does not quote as read on the plate,
+  where the quoted page of Wikispecies lists the lettered race,
+  which is then read there,
+  without words of that page that name its races,
+  without words of the book that say that the name is a race's,
+  with words of the book that the record does not quote,
+  with words of any other page,
+  beside a note on how another name is tied,
+  and with a sentence or a race typed into it.
+  The page of Wikispecies that such a note quotes is a `species` row of the fetch table, which `test/plates.test.mjs` takes where a note of this form quotes it.
+  The kind's two other forms and their sentences are as they were.
+  Its third wording is a row of the translators' sheets that no language has translated (`NOTE_RACE_NOT_TOLD_LETTERED` in `plates.service.ts`).
   No plate came in with the form itself.
   **One more kind of 14 December 2026 is for a year that the page gives with the day and the hour of the file's own data.**
   `year-with-file-time`:

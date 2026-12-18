@@ -198,7 +198,7 @@ export type PlateNote =
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
-  | { kind: 'race-not-told', name: string, older?: string }
+  | { kind: 'race-not-told', name: string, older?: string, lettered?: string }
   | { kind: 'name-tie-book-other-file', book: string, older?: string } & ({ name: string } | { number: string })
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string, which?: string }
@@ -1320,6 +1320,16 @@ export const NOTE_NAME_WORD_UNSURE_SECOND = phrase('Under its title the plate le
 export const NOTE_MAKER_YEARS_BY_SIGNATURE = phrase('The picture is signed {name}, and the Introduction of its book, as a machine read its scan, names {called} as the author of its plates. The name and the years in the credit are those that Wikimedia Commons, which volunteers write, gives for the painter; no page of the plate\'s book says that the two are one person.')
 
 /**
+ * The third wording of a race that was not told (answered on 17 December 2026), for the card of a
+ * species whose plate letters the card's scientific name and, after it, the name of a race. `{name}`
+ * is the name as the plate letters it. The page of today's list of the species' races does not have
+ * the lettered race, so the sentence says that which race of today the plate's bird is was read
+ * nowhere. It never says which race it is and never calls the race the card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RACE_NOT_TOLD_LETTERED = phrase('The plate letters this bird {name}: this card\'s scientific name and, after it, the name of a race. Which race of today the plate\'s bird is was read nowhere.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1433,6 +1443,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_NAME_WORD_UNSURE_SECOND, place: '{word}', fill: note.word }
   if (note.kind === 'maker-years-by-name' && note.by === 'signature')
     return { text: NOTE_MAKER_YEARS_BY_SIGNATURE, place: '{name}', fill: note.name, second: { place: '{called}', fill: note.called } }
+  if (note.kind === 'race-not-told' && note.lettered === 'race')
+    return { text: NOTE_RACE_NOT_TOLD_LETTERED, place: '{name}', fill: note.name }
   if (note.kind === 'maker-or-direction' && note.assistant)
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')

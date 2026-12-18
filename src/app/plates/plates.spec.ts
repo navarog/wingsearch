@@ -83,6 +83,7 @@ import {
   NOTE_YEAR_OF_THE_WORK_NOT_SAID,
   NOTE_NAME_WORD_UNSURE_SECOND,
   NOTE_MAKER_YEARS_BY_SIGNATURE,
+  NOTE_RACE_NOT_TOLD_LETTERED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2511,6 +2512,31 @@ describe('historical plates', () => {
             .toEqual(['Signiert A.Example; das Buch nennt Miss A. Exemple.'])
           const lost = 'Signiert {name}.'
           expect(groundFacts(noted(signed), words => words === NOTE_MAKER_YEARS_BY_SIGNATURE ? lost : words)).toEqual([told])
+        })
+      })
+      // The third wording of a race that was not told (answered on 17 December 2026): the card is a species, and the
+      // plate letters its scientific name and, after it, the name of a race.
+      describe('a plate that letters the card\'s scientific name and the name of a race after it', () => {
+        const lettered: PlateNote = { kind: 'race-not-told', name: 'Botaurus lentiginosus exemplaris', lettered: 'race' }
+        const told = 'The plate letters this bird Botaurus lentiginosus exemplaris: this card\'s scientific name and, after it, the '
+          + 'name of a race. Which race of today the plate\'s bird is was read nowhere.'
+
+        it('gives the name as the plate letters it and says that the race of today was read nowhere', () => {
+          expect(groundFacts(noted(lettered), english)).toEqual([told])
+          expect(NOTE_RACE_NOT_TOLD_LETTERED.match(/\{\w+\}/g)).toEqual(['{name}'])
+        })
+
+        it('keeps the kind\'s first wording for the card of a race whose print letters the species alone', () => {
+          expect(groundFacts(noted({ kind: 'race-not-told', name: 'Anser caerulescens' }), english)[0])
+            .toContain('The print letters the species alone, Anser caerulescens, and shows that species.')
+        })
+
+        it('puts the name where a language has its place, and is English where the place is lost', () => {
+          const german = 'Die Tafel nennt den Vogel {name}; welche Rasse von heute es ist, wurde nirgends gelesen.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_RACE_NOT_TOLD_LETTERED ? german : words))
+            .toEqual(['Die Tafel nennt den Vogel Botaurus lentiginosus exemplaris; welche Rasse von heute es ist, wurde nirgends gelesen.'])
+          const lost = 'Welche Rasse von heute es ist, wurde nirgends gelesen.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_RACE_NOT_TOLD_LETTERED ? lost : words)).toEqual([told])
         })
       })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
