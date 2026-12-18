@@ -51,11 +51,12 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for the Emu and is held back (scripts/plates/decisions.json): the page of its scan says
-// that the plate shows another bird than the card's, and its record stands on a ground that counts one of
-// the two makers its print letters. It keeps its silhouette.
-// (The Willow Tit's plate was this example while it was held back; it is in the pack since 16 December 2026.)
-const HELD_BACK = { id: 286, scientific: 'Dromaius novaehollandiae', names: { en: 'Emu', de: 'Emu' } }
+// A plate was found for Major Mitchell's Cockatoo and is held back (scripts/plates/decisions.json): the page of its
+// scan says that the file was changed after the scan was made, and the card has its record of the first import
+// and no picture in the pack. It keeps its silhouette.
+// (The Willow Tit's plate was this example while it was held back; it is in the pack since 16 December 2026. The
+// Emu's first plate was the example after it, until the card got another print on 18 December 2026.)
+const HELD_BACK = { id: 309, scientific: 'Lophochroa leadbeateri', names: { en: 'Major Mitchell\'s Cockatoo', de: 'Inkakakadu' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -288,8 +289,7 @@ const LIST_ABOUT = [
     + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
     + 'and nothing else of the site changes licence with it.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
-    + 'where its page says that the plate shows another bird, where a bird cannot be taken out of its painted scene '
-    + 'whole, or where a painted scene is not removed yet.',
+    + 'where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 // The sentence of the note of Robbie's birds, as the translators' sheet has it: `{name}` is who helped.
