@@ -19274,6 +19274,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A copyright notice in the record of the book keeps such a plate off this ground, and so do words on rights that forbid the use.
   Both bounds are the ground's own, which the import holds as before: the case asks that the two years are quoted, adds no bound and takes none away, and no word of the import changed.
   The test of what a credit says of rights holds the case, and the test of the pack's numbers takes such a plate among those whose source states no rights.
+  The list's spec (`src/app/plates/plates.spec.ts`),
+  which holds every credit of the pack that says something of rights to a ground that rests on years,
+  has the same case,
+  for a credit that says who died and when,
+  and tries it on planted credits.
   No plate of the pack stood so when the case came.
   **The ground of a drawing or a painting.**
   The eighth ground,

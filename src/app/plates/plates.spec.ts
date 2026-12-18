@@ -3313,7 +3313,31 @@ describe('historical plates', () => {
       // years that were read; a notice only beside a year of publication in the United States,
       // where a copyright of a year before 1929 has run out.
       const onYears = ['artist', 'us-before-1929', 'printed-by-1849']
-      expect(Object.values(credits).filter(credit => credit.rights && !onYears.includes(credit.ground))).toEqual([])
+      // ONE more case (answered on 17 December 2026): the ground of a painter who died by 1955, where the
+      // source states no rights at all, never beside a notice, and the credit says who died and when, in
+      // 1955 or earlier. That the record quotes both years of that ground is held where the records are
+      // read (test/plates.test.mjs).
+      const twoYears = (credit: PlateCredit) => credit.ground === 'died-by-1955' && credit.rights === 'none'
+        && !!credit.last && credit.died !== undefined && credit.died <= 1955
+      const offItsGround = (credit: PlateCredit) => !!credit.rights && !onYears.includes(credit.ground) && !twoYears(credit)
+      expect(Object.values(credits).filter(offItsGround)).toEqual([])
+      // The case, tried on planted credits: taken with the two years' ground, and refused beside a
+      // notice, without the one who died, with a year of death after 1955 and on a ground of the source's word.
+      const planted: PlateCredit = {
+        artist: 'Cora Example', work: 'A Book of Birds', year: '1912', source: 'Internet Archive',
+        page: 'https://archive.org/details/abook/page/n77/mode/1up',
+        ground: 'died-by-1955', last: 'Cora Example', died: 1941, rights: 'none',
+      }
+      expect(offItsGround(planted)).toBeFalse()
+      const unnamed: PlateCredit = { ...planted, last: undefined, died: undefined }
+      for (const ground of onYears)
+        expect(offItsGround({ ...unnamed, ground: ground as PlateCredit['ground'] })).withContext(ground).toBeFalse()
+      expect(offItsGround({ ...planted, rights: 'notice', noticeYear: 1912 })).withContext('beside a notice').toBeTrue()
+      expect(offItsGround({ ...planted, last: undefined })).withContext('without the one who died').toBeTrue()
+      expect(offItsGround({ ...planted, died: undefined })).withContext('without the year of death').toBeTrue()
+      expect(offItsGround({ ...planted, died: 1956 })).withContext('a year of death after 1955').toBeTrue()
+      for (const ground of ['before-1870', 'old-publication', 'made-by-1849'])
+        expect(offItsGround({ ...planted, ground: ground as PlateCredit['ground'] })).withContext(ground).toBeTrue()
       const noted = Object.values(credits).filter(credit => credit.rights === 'notice' || credit.noticeYear)
       expect(noted.length).toBeGreaterThan(0)
       expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))

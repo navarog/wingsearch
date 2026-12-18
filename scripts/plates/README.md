@@ -462,7 +462,9 @@ Both bounds are the ground's own, which the import holds as before: the case ask
 years are quoted, adds no bound and takes none away, and no word of the import changed. The test
 of what a credit says of rights (`test/plates.test.mjs`) holds the case, the test of the pack's
 numbers takes such a plate among those whose source states no rights, and both try it on a
-planted leaf. No plate of the pack stood so when the case came.
+planted leaf. The list's spec (`src/app/plates/plates.spec.ts`), which holds every credit of the
+pack that says something of rights to a ground that rests on years, has the same case, for a
+credit that says who died and when, and tries it on planted credits. No plate of the pack stood so when the case came.
 
 **The ground is for plates that none of the older grounds carries.** A plate of the pack keeps
 the ground it has, and a new plate that an older ground carries is written on that one: a painter
