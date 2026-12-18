@@ -34,6 +34,9 @@ const TWO_LINES: { [code: string]: Screen[] } = {
   'zh-Hans': ['desktop'],
   'zh-Hant': ['desktop'],
 }
+// The rows that take two lines on the narrowest phone, 320px wide, where a row has less room than
+// on the phone project's 390px: there a row of two lines is 59.7px tall and a row of one 46px.
+const TWO_LINES_AT_320 = ['nb', 'pt-PT', 'zh-Hans', 'zh-Hant']
 const EDGE = 8
 // The room between the picker's panel and its button (language-picker.component.ts).
 const GAP = 6
@@ -362,6 +365,22 @@ test('every language has its flag in the open picker, loaded, before its name, a
   }
   // The flags are the panel's only pictures.
   await expect(languagePanel(page).locator('picture, svg, img:not(.flag)')).toHaveCount(0)
+})
+
+test('on the narrowest phone, 320px wide, the rows that take two lines are the ones the spec names, and no row takes more', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'a phone\'s size in the phone project')
+  await page.setViewportSize({ width: 320, height: 640 })
+  await start(page)
+  await openPicker(page)
+  const rows = page.locator('app-language-picker .rows.all .row')
+  await expect(rows).toHaveCount(LANGUAGES.length)
+  const tall = () => rows.evaluateAll(rows => rows.map(row => ({ code: (row as HTMLElement).dataset.code, tall: row.getBoundingClientRect().height })))
+  // A row's lines follow its letters' widths, so the rows are read until the faces have drawn them.
+  await expect.poll(async () => (await tall()).filter(row => row.tall > 47).map(row => row.code).sort(), 'the rows of more than one line')
+    .toEqual([...TWO_LINES_AT_320].sort())
+  for (const row of await tall()) {
+    expect(row.tall, `the row of ${row.code} takes no more than two lines`).toBeLessThanOrEqual(61)
+  }
 })
 
 test('a pick by its row shows the page in that language and its flag on the button, and leaves the filters open', async ({ page }) => {

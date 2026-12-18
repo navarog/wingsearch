@@ -6087,6 +6087,11 @@ and going with its button where the filters scroll by themselves beside the list
 every language's flag loaded in the open picker,
 before its name,
 in a row of one line (the spec names a language whose row takes two),
+on the narrowest phone,
+320px wide,
+the rows that take two lines there,
+those of both kinds of Chinese among them,
+and no row that takes more,
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
 `e2e/search-row-counts.spec.ts` holds the six counts to the tiles of the first two groups at the head of the filters (see "The filters: tiles, steps, typed ranges and what is set"):
@@ -9694,7 +9699,7 @@ A visitor who does not read English finds the button in the open filters, as the
   From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
   The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
   A row whose names and tag are longer than its column takes two lines, and `e2e/language-in-filters.spec.ts` names each such language with the screens it does so on (`TWO_LINES`).
-  The rows of both kinds of Chinese are such rows in a wide window, and one line on a phone.
+  The rows of both kinds of Chinese are such rows in a wide window and on a phone narrower than 360px, and one line on a phone from 360px wide.
   In a window narrower than 656px it is as wide as its two margins leave the window.
   It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.

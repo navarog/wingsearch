@@ -4133,6 +4133,11 @@ at the start of its row before the name,
 in a box of 32 by 16px,
 and every row is one line.
 A language whose two names and mark are longer than a column is wide is named in the spec (`TWO_LINES`) with the screens on which its row takes two lines, and is held to two there.
+On the narrowest phone,
+320px wide,
+a row has less room than at 390px:
+one test holds the rows that take two lines there to the ones the spec names (`TWO_LINES_AT_320`, the two kinds of Chinese among them, which are one line from 360px),
+and every row to two lines at the most.
 A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
 The button's name there is read from the build's file of that language.
 
