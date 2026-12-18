@@ -399,6 +399,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'maker-or-direction' && note.assistant === true ? { assistant: true } : {}),
     // the name of the book's list that gives the card's species word under another genus, as the text of the scan has it
     ...(note.kind === 'name-tie-book' && note.under ? { under: note.under } : {}),
+    // and, in that kind's third form, the card's English name, by which the plate's own book ties the lettered name
+    ...(note.kind === 'name-tie-book' && note.english ? { english: note.english } : {}),
     // the title the sheet letters for the other bird, which was left out of the picture
     ...(note.kind === 'other-kind-left-out' ? { other: note.other } : {}),
     // the title the plate letters beside the name of a tie that rests on a category, as it is spelled
@@ -7699,6 +7701,85 @@ test('a note says that the plate\'s own book figures a male and a female where t
     assert.match(onAFile.stderr, say('by the book, the note is for a leaf of a book, whose own book says what the plate figures'))
 })
 
+// A name that the plate's own book ties by the card's English name (answered on 17 December 2026): a third form of the
+// kind for a tie through the plate's own book, for a plate that letters an English name of its time and no scientific
+// name. The text of its own volume gives the plate's figures under the card's English name, with a scientific name
+// under another genus, and calls the bird by either English name. The note holds the lettered name, the card's
+// English name, the book's scientific name as the text of the scan has it, and words of one text of the book. The
+// credit is given the two English names and no scientific name; its sentence does not say that the book's scientific
+// name is the card's bird.
+test('a note ties a lettered English name through its own book, which gives the plate\'s figures under the card\'s English name', needsPython, async () => {
+    const KIND = 'name-tie-book'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const lines = '2. STAKE-DRIVER, MALE'
+    const figures = 'American Bittern (Ardea minor. Figs. 1, 2).'
+    const either = 'The plumage of the American Bittern or Stake-driver is much alike in both sexes'
+    const tied = { kind: KIND, name: 'Stake-driver', english: 'American Bittern', latin: 'Ardea minor', readings: [lines, lines],
+        quotes: [{ in: MADE_UP_BOOK_TEXT, words: '(See Frontispiece)' }, { in: MADE_UP_BOOK_TEXT, words: `${figures} ${either}` }] }
+    assert.equal(MADE_UP_RECORD.bird, tied.english, 'the made-up leaf is the leaf of another bird than the test\'s')
+    const withIt = (change = () => {}) => plate => { plate.read.name = [{ on: 'plate', words: lines }]; plate.notes = [structuredClone(tied)]; change(plate.notes[0], plate) }
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the lettered name and the card's English name, and no scientific name.
+        const taken = await tried(withIt())
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, [{ kind: KIND, name: 'Stake-driver', english: 'American Bittern' }])
+        assert.deepEqual(noteCredit(tied, MADE_UP_RECORD), taken.written.credits[MADE_UP_ID].notes[0])
+        // The figures and the two English names may stand in two quotes of the one text.
+        const apart = await tried(withIt(note => { note.quotes = [{ in: MADE_UP_BOOK_TEXT, words: figures }, { in: MADE_UP_BOOK_TEXT, words: either }] }))
+        assert.equal(apart.code, 0, apart.stderr)
+        // And the rule can fail.
+        await refused([
+            // The form is told by the card's English name, and the book's scientific name is under another genus.
+            ['another English name than the card\'s', withIt(note => { note.english = 'Common Bittern' }),
+                say('"english" is \'Common Bittern\': the form is told by the card\'s English name as the site\'s card bears it, \'American Bittern\'')],
+            ['a scientific name of the book under the card\'s own genus', withIt(note => { note.latin = 'Botaurus minor'; note.quotes[1].words = note.quotes[1].words.replace('Ardea minor', 'Botaurus minor') }),
+                say('"latin" \\(\'Botaurus minor\'\\) is under the card\'s own genus: the form is for a book whose scientific name for the bird is under another genus, and its sentence says so')],
+            ['no scientific name of the book', withIt(note => { delete note.latin }),
+                say('"latin", the book\'s scientific name for the bird, as the text of the scan has it: a genus and a species word')],
+            ['a scientific name of three words', withIt(note => { note.latin = 'Ardea minor major' }),
+                say('"latin", the book\'s scientific name for the bird, as the text of the scan has it: a genus and a species word')],
+            ['a scientific name that the quoted words do not hold beside the card\'s English name', withIt(note => { note.latin = 'Ardea stellaris' }),
+                say('no words quoted from the plate\'s own book hold \'Ardea stellaris\' beside the card\'s English name: "latin" is the book\'s scientific name for the bird, as the quoted text has it')],
+            // The quoted words: of one text, with the figures under the card's English name and with both English names.
+            ['quoted words that give the card\'s scientific name', withIt(note => { note.quotes.push({ in: MADE_UP_BOOK_TEXT, words: 'Botaurus lentiginosus of later writers' }) }),
+                say('words quoted from the plate\'s own book give the card\'s scientific name, Botaurus lentiginosus: such a book ties the lettered name itself, and the note has no "english"')],
+            ['quoted words without the plate\'s figures', withIt(note => { note.quotes[1].words = `American Bittern (Ardea minor). ${either}` }),
+                say('no words quoted from the plate\'s own book give the plate\'s figures under the card\'s English name \\(\'American Bittern\' with "Fig\\." or "Figs\\." beside it\\)')],
+            ['figures under another name than the card\'s English name', withIt(note => { note.quotes = [{ in: MADE_UP_BOOK_TEXT, words: 'Stake-driver (Ardea minor. Figs. 1, 2).' }, { in: MADE_UP_BOOK_TEXT, words: either }] }),
+                say('no words quoted from the plate\'s own book give the plate\'s figures under the card\'s English name')],
+            ['quoted words that do not hold both English names', withIt(note => { note.quotes[1].words = figures }),
+                say('no words quoted from the plate\'s own book hold both English names, \'Stake-driver\' and \'American Bittern\': the sentence says that the book calls the bird by either name')],
+            ['quotes of two texts of the book', withIt(note => { note.quotes[0].in = MADE_UP_BOOK_TEXT.replace('_djvu.txt', '_part2_djvu.txt') }),
+                say('with "english" the words quoted are of ONE text of the plate\'s own book, and every quote has that text\'s address')],
+            ['words of another book', withIt(note => { note.quotes[1].in = MADE_UP_OTHER_BOOK }), say('the words quoted are of a text of the plate\'s own book')],
+            // The lettering: two readings, alike, which the record quotes as read on the plate.
+            ['two readings that differ', withIt(note => { note.readings[1] = '2. STAKE DRIVER, FEMALE' }), /"notes" \(name-tie-book\): /],
+            ['one reading', withIt(note => { note.readings.pop() }), /"notes" \(name-tie-book\): /],
+            ['a lettered name that the record does not quote as read on the plate', withIt((note, plate) => { plate.read.name = [{ on: 'plate', words: '2. BITTERN' }] }), /"notes" \(name-tie-book\): /],
+            // A note is its fields: the name of the book's list of the second form, or a sentence, is no field of this form.
+            ['the name of a list of the second form beside it', withIt(note => { note.under = 'Ardea lentiginosns' }), /"notes" \(name-tie-book\): /],
+            ['a sentence typed into it', withIt(note => { note.says = 'The book\'s Ardea minor is this card\'s bird.' }),
+                say('the kind, "name", "readings" and "quotes", and nothing else but "english" and "latin", the card\'s English name and the book\'s scientific name for the bird, where the book ties the plate by the card\'s English name')],
+            ['the book\'s scientific name in the credit\'s place', withIt(note => { note.scientific = 'Ardea minor' }), say('the kind, "name", "readings" and "quotes", and nothing else but "english" and "latin"')],
+            // The card's English name is for the tie through the plate's own book alone.
+            ['the card\'s English name in a tie through a list of Wikispecies', withIt(note => { note.kind = 'name-tie-list' }), /"notes" \(name-tie-list\): /],
+        ])
+    })
+    // The site's third wording: a string of the pack with two places, written in one piece. It begins as the first
+    // wording does, gives no scientific name and does not say that the book's scientific name is the card's bird.
+    const service = read('src/app/plates/plates.service.ts')
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const ENGLISH = 'The plate letters this bird {name}. Its own book gives the plate\'s figures under this card\'s English name, {english}, and calls the bird by either name. The book\'s scientific name for the bird is under another genus, and neither the plate nor its book has this card\'s scientific name. The book is quoted as a machine read its scan.'
+    assert.ok(strings.includes(ENGLISH), 'the third wording of a name that the plate\'s own book ties is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_BOOK_ENGLISH = phrase('${ENGLISH.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_BOOK_ENGLISH is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-book\' && note.english !== undefined)\n'
+        + '    return { text: NOTE_NAME_TIE_BOOK_ENGLISH, place: \'{name}\', fill: note.name, second: { place: \'{english}\', fill: note.english } }'),
+        'the site does not say a name that the plate\'s own book ties with its third wording where the note gives the card\'s English name')
+    assert.ok(ENGLISH.startsWith('The plate letters this bird {name}') && !/also gives it this card's scientific name/.test(ENGLISH)
+        && !/is this card's bird|is the card's bird/.test(ENGLISH) && /The book is quoted as a machine read its scan\.$/.test(ENGLISH),
+        'the third wording begins as the first does, does not say that the book\'s name is the card\'s bird, and says how the book was read')
+})
+
 // A name that the plate's own book ties through a name of its list under another genus (answered on 15 December 2026):
 // a second form of the kind for a tie through the plate's own book. The book does not have the card's scientific name
 // as it is written today; the list of names of the bird's account gives the species word of that name under another
@@ -13087,6 +13168,8 @@ test('the strings of the switch and of the info button the plates once had, and 
 // `{figure}` in the two sentences on which figure of a sheet is the card's bird is the record's word for that figure.
 // `{maker}` in the two sentences on a book that says its stones were drawn by the lettered maker or under that maker's
 // direction is the maker's name as the print letters it.
+// `{english}` in the third wording of a name that the plate's own book ties is the card's English name, beside
+// `{name}`, the name the plate letters: a translation that has lost either falls back to English.
 // `{under}` in the second wording of a name that the plate's own book ties is the name of that book's list of names
 // that gives the card's species word under another genus: a translation that has lost it falls back to English.
 // `{title}` and `{other}` in the sentence of a bird of another kind that was left out of the picture are the two titles
@@ -13106,7 +13189,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

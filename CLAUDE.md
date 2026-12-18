@@ -3150,6 +3150,26 @@ and with such a name in a tie through a list of Wikispecies.
 It runs `check-fetched.py` on a folder it makes with such a note and a made-up text of a book:
 a line of the list that stands in the account before the heading's or after it is refused,
 and so is a heading that the text has only inside a sentence.
+It runs the import on the third form of that kind,
+for a plate that letters an English name of its time,
+on the made-up leaf of a book:
+which passes with the lettered name and the card's English name in its credit,
+also where the plate's figures and the two English names stand in two quotes,
+and is refused with another English name than the card's,
+with a scientific name of the book under the card's own genus,
+without one or with one of three words,
+with one that the quoted words do not hold beside the card's English name,
+with quoted words that give the card's scientific name,
+without the plate's figures or with figures under another name,
+with quoted words that do not hold both English names,
+with quotes of two texts,
+with words of another book,
+with two readings that differ,
+with one reading,
+with a lettered name that the record does not quote as read on the plate,
+with the name of a list of the second form beside it,
+with a sentence or the book's scientific name typed into it,
+and with the card's English name in a tie through a list of Wikispecies.
 It runs the import on the kind for a book that says its stones were drawn by the lettered maker or under that maker's direction,
 on the made-up leaf of a book:
 which passes with the maker's name in its credit and with the ground the record has,
@@ -19835,6 +19855,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `check-fetched.py` holds each quoted line of the list to the account that the quoted heading opens,
   so that a list quoted from another account than the lettered bird's is refused.
   The Australasian Pipit's plate (card 264) carries a note of that form since 15 December 2026, which came into the pack with it.
+  **That kind has a third form** (answered on 17 December 2026),
+  for a plate that letters an English name of its time and no scientific name,
+  where the text of its own volume gives the plate's figures under the card's English name:
+  the note has the card's English name as the site's card bears it (`english`),
+  the book's scientific name for the bird as the text of the scan has it (`latin`),
+  a genus that is not the card's and a species word,
+  and words of one text of the plate's own book,
+  which give the plate's figures under the card's English name,
+  hold that scientific name beside it and hold both English names;
+  the credit is given the lettered name and the card's English name,
+  and its sentence says that the book gives the plate's figures under the card's English name and calls the bird by either name,
+  that the book's scientific name for the bird is under another genus,
+  that neither the plate nor its book has the card's scientific name,
+  and that the book is quoted as a machine read its scan (`NOTE_NAME_TIE_BOOK_ENGLISH` in `plates.service.ts`, a row of the translators' sheets that no language has translated).
+  It gives no scientific name and does not say that the book's scientific name is the card's bird.
+  The import refuses the form with another English name than the card's,
+  with a scientific name of the book under the card's own genus,
+  with one that the quoted words do not hold beside the card's English name,
+  where quoted words give the card's scientific name,
+  where no quoted words give the plate's figures under the card's English name or none hold both English names,
+  with quotes of two texts,
+  and with anything else in it.
+  No plate came in with the form itself.
   `name-tie-unlettered`:
   the leaf of a book letters no name;
   the note has the name its own book gives the bird,

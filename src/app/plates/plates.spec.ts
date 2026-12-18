@@ -68,6 +68,7 @@ import {
   NOTE_NO_KNOWN_RESTRICTIONS,
   NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND,
   NOTE_SIGNATURE_IN_DOUBT,
+  NOTE_NAME_TIE_BOOK_ENGLISH,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2004,6 +2005,36 @@ describe('historical plates', () => {
           expect(groundFacts(noted(under), words => words === NOTE_NAME_TIE_BOOK_UNDER ? german : words))
             .toEqual(['Die Tafel nennt Ardea minor; die Liste des Buches hat Ardea lentiginosns.'])
           expect(groundFacts(noted(under), words => words === NOTE_NAME_TIE_BOOK_UNDER ? 'Die Tafel nennt {name}.' : words)).toEqual([told])
+        })
+      })
+
+      // The third form of a name that the plate's own book ties (answered on 17 December 2026): the plate letters an
+      // English name of its time, and its own book gives the plate's figures under the card's English name.
+      describe('a name that the plate\'s own book ties by the card\'s English name', () => {
+        const byEnglish: PlateNote = { kind: 'name-tie-book', name: 'Stake-driver', english: 'American Bittern' }
+        const told = 'The plate letters this bird Stake-driver. Its own book gives the plate\'s figures under this card\'s English '
+          + 'name, American Bittern, and calls the bird by either name. The book\'s scientific name for the bird is under another '
+          + 'genus, and neither the plate nor its book has this card\'s scientific name. The book is quoted as a machine read its scan.'
+
+        it('gives both English names and no scientific name, and does not say that the book\'s name is the card\'s bird', () => {
+          expect(groundFacts(noted(byEnglish), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_BOOK_ENGLISH.match(/\{\w+\}/g)).toEqual(['{name}', '{english}'])
+          expect(NOTE_NAME_TIE_BOOK_ENGLISH).not.toMatch(/also gives it this card's scientific name|is th(?:is|e) card's bird/)
+        })
+
+        it('is the first wording for a note without the card\'s English name, and the second for a name of the book\'s list', () => {
+          expect(groundFacts(noted({ kind: 'name-tie-book', name: 'Stake-driver' }), english))
+            .toEqual(['The plate letters this bird Stake-driver, and its own book also gives it this card\'s scientific name.'])
+          expect(groundFacts(noted({ kind: 'name-tie-book', name: 'Ardea minor', under: 'Ardea lentiginosns' }), english)[0])
+            .toMatch(/^The plate letters this bird Ardea minor\. The list of names in its own book's account of the bird has Ardea lentiginosns/)
+        })
+
+        it('puts both English names where a language\'s own sentence has their places, and is English where one is lost', () => {
+          const german = 'Die Tafel nennt {name}; ihr Buch führt die Figuren unter {english}.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_NAME_TIE_BOOK_ENGLISH ? german : words))
+            .toEqual(['Die Tafel nennt Stake-driver; ihr Buch führt die Figuren unter American Bittern.'])
+          const lost = 'Die Tafel nennt {name} allein.'
+          expect(groundFacts(noted(byEnglish), words => words === NOTE_NAME_TIE_BOOK_ENGLISH ? lost : words)).toEqual([told])
         })
       })
 

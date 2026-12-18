@@ -2847,6 +2847,55 @@ def lettered_title_problems(kind, record, note, name, on_the_plate):
     return found
 
 
+# The words by which a text gives the figures of a plate beside a name ("Figs. 4, 5", "Fig. 2").
+FIGURES_OF_A_PLATE = re.compile(r'\bFigs?\b', re.I)
+
+
+def by_the_english_name_problems(kind, record, note, name, scientific, quotes):
+    """A tie through the plate's own book by the card's English name (answered on 17 December 2026): a third form of
+    NAME_TIE_BOOK, for a plate that letters an English name of its time and no scientific name, where the text of its
+    own volume gives the plate's figures under the card's English name and calls the bird by either English name.
+
+    "english" is the card's English name, as the site's card bears it ("bird"). "latin" is the book's scientific name
+    for the bird, as the text of the scan has it: a genus that is not the card's and a species word. The words quoted
+    are of ONE text of the plate's own book. Among them: words that hold the card's English name with the plate's
+    figures ("Figs. 4, 5") and the book's scientific name; and words that hold both English names, the lettered one
+    and the card's. None holds the card's scientific name: a book that gives it has the note without "english".
+
+    The credit is given the lettered name and the card's English name. Its sentence says that the book's scientific
+    name for the bird is under another genus and that neither the plate nor its book has the card's scientific name;
+    it gives no scientific name, and it does not say that the book's name is the card's bird. That the quoted words
+    stand in the text is held by the check of the fetched files, which reads it."""
+    found, english, latin, bird = [], text(note.get('english')), text(note.get('latin')), text(record.get('bird'))
+    genus = lambda words: (lettered(words).split() or [''])[0]
+    has = lambda quote, words: bool(words) and lettered(words) in lettered(quote['words'])
+    if english != bird:
+        found.append(f'"notes" ({kind}): "english" is {note.get("english")!r}: the form is told by the card\'s English name as the '
+                     f'site\'s card bears it, {bird!r}')
+    if not re.fullmatch(r'[A-Z][a-z]+ [a-z]+', latin):
+        found.append(f'"notes" ({kind}): "latin", the book\'s scientific name for the bird, as the text of the scan has it: a genus '
+                     f'and a species word')
+    elif genus(latin) == genus(scientific):
+        found.append(f'"notes" ({kind}): "latin" ({latin!r}) is under the card\'s own genus: the form is for a book whose scientific '
+                     f'name for the bird is under another genus, and its sentence says so')
+    if len({text(quote.get('in')) for quote in quotes}) != 1:
+        found.append(f'"notes" ({kind}): with "english" the words quoted are of ONE text of the plate\'s own book, and every quote '
+                     f'has that text\'s address')
+    elif any(plain(scientific) in plain(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): words quoted from the plate\'s own book give the card\'s scientific name, {scientific}: '
+                     f'such a book ties the lettered name itself, and the note has no "english"')
+    elif not any(has(quote, bird) and FIGURES_OF_A_PLATE.search(quote['words']) for quote in quotes):
+        found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book give the plate\'s figures under the card\'s '
+                     f'English name ({bird!r} with "Fig." or "Figs." beside it)')
+    elif not any(has(quote, bird) and has(quote, name) for quote in quotes):
+        found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book hold both English names, {name!r} and '
+                     f'{bird!r}: the sentence says that the book calls the bird by either name')
+    elif re.fullmatch(r'[A-Z][a-z]+ [a-z]+', latin) and not any(has(quote, bird) and has(quote, latin) for quote in quotes):
+        found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book hold {latin!r} beside the card\'s English '
+                     f'name: "latin" is the book\'s scientific name for the bird, as the quoted text has it')
+    return found
+
+
 def name_tie_problems(record, note, kinds):
     """A note on how the plate's name is tied to the card's bird (NAME_TIES): the name the plate letters, as each of
     two readers read it, and the words of a fetched page that tie it. The kind says what the tie rests on, and the
@@ -2932,6 +2981,9 @@ def name_tie_problems(record, note, kinds):
         elif 'under' in note:
             # the book's list of names gives the card's species word under another genus and in another spelling
             found += under_another_genus_problems(kind, note, name, scientific, quotes)
+        elif 'english' in note or 'latin' in note:
+            # the book gives the plate's figures under the card's English name and calls the bird by either English name
+            found += by_the_english_name_problems(kind, record, note, name, scientific, quotes)
         elif not any(holds(quote, scientific) for quote in quotes):
             found.append(f'"notes" ({kind}): no words quoted from the plate\'s own book give the card\'s scientific name, {scientific}: '
                          f'a tie to another name is no tie to the card\'s bird')
@@ -2973,11 +3025,13 @@ def name_tie_problems(record, note, kinds):
     if kind != NAME_TIE_LIST and 'listed' in note:
         found.append(f'"notes" ({kind}): "listed", the spelling of a list of names, is for a tie that rests on such a list '
                      f'("{NAME_TIE_LIST}"): leave the field out')
-    elif (set(note) - {'kind', 'name', 'readings', 'quotes', 'listed'} - ({'under'} if kind == NAME_TIE_BOOK else set())
+    elif (set(note) - {'kind', 'name', 'readings', 'quotes', 'listed'}
+          - (({'english', 'latin'} if 'under' not in note and ('english' in note or 'latin' in note) else {'under'}) if kind == NAME_TIE_BOOK else set())
           - ({'title', 'titleReadings'} if kind == NAME_TIE_CATEGORY else set())):
         found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else'
                      + (' but "listed", the list\'s spelling of the name where it differs from the plate\'s by a last "i" against "ii"' if kind == NAME_TIE_LIST else '')
-                     + (' but "under", the name of the book\'s list that gives the card\'s species word under another genus' if kind == NAME_TIE_BOOK else '')
+                     + (' but "under", the name of the book\'s list that gives the card\'s species word under another genus' if kind == NAME_TIE_BOOK and ('under' in note or not ('english' in note or 'latin' in note)) else '')
+                     + (' but "english" and "latin", the card\'s English name and the book\'s scientific name for the bird, where the book ties the plate by the card\'s English name' if kind == NAME_TIE_BOOK and 'under' not in note and ('english' in note or 'latin' in note) else '')
                      + (' but "title" and "titleReadings", a title the plate letters beside the name and its two readings' if kind == NAME_TIE_CATEGORY else ''))
     return found
 
@@ -8982,6 +9036,8 @@ def notes_credit(record):
               **({'assistant': True} if note['kind'] == MAKER_OR_DIRECTION and note.get('assistant') is True else {}),
               # the name of the book's list that gives the card's species word under another genus, as the text of the scan has it
               **({'under': note['under'].strip()} if note['kind'] == NAME_TIE_BOOK and text(note.get('under')) else {}),
+              # the card's English name, where the plate's own book ties the lettered name by it (the kind's third form)
+              **({'english': note['english'].strip()} if note['kind'] == NAME_TIE_BOOK and text(note.get('english')) else {}),
               # the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
               # (a plate that letters no name of a bird gives its number in the place of a lettered name)
               **({**({'number': note['number'].strip()} if 'number' in note else {}),

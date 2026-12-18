@@ -188,7 +188,7 @@ export type PlateNote =
   | { kind: 'name-tie-list', name: string, listed?: string }
   | { kind: 'name-tie-page', name: string }
   | { kind: 'name-tie-category', name: string, title?: string }
-  | { kind: 'name-tie-book', name: string, under?: string }
+  | { kind: 'name-tie-book', name: string, under?: string, english?: string }
   | { kind: 'name-tie-unlettered', name: string }
   | { kind: 'name-tie-older', older: string, another?: string }
   | { kind: 'maker-not-lettered', role?: string }
@@ -1144,6 +1144,19 @@ export const NOTE_ONE_FIGURE_OF_SEVERAL_LEGEND = phrase('The plate shows {figure
 export const NOTE_SIGNATURE_IN_DOUBT = phrase('The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.')
 
 /**
+ * The third wording of a name that the plate's own book ties (answered on 17 December 2026), for a
+ * plate that letters an English name of its time and no scientific name, where the text of its own
+ * volume gives the plate's figures under the card's English name and calls the bird by either
+ * English name. `{name}` is the name the plate letters and `{english}` the card's English name, as
+ * the site's card bears it. The sentence says that the book's scientific name for the bird is under
+ * another genus and that neither the plate nor its book has this card's scientific name: it gives
+ * no scientific name and does not say that the book's scientific name is the card's bird. It says
+ * that the book is quoted as a machine read its scan.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_ENGLISH = phrase('The plate letters this bird {name}. Its own book gives the plate\'s figures under this card\'s English name, {english}, and calls the bird by either name. The book\'s scientific name for the bird is under another genus, and neither the plate nor its book has this card\'s scientific name. The book is quoted as a machine read its scan.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1239,6 +1252,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_SEX_NOT_TOLD_BOOK }
   if (note.kind === 'name-tie-book' && note.under !== undefined)
     return { text: NOTE_NAME_TIE_BOOK_UNDER, place: '{name}', fill: note.name, second: { place: '{under}', fill: note.under } }
+  if (note.kind === 'name-tie-book' && note.english !== undefined)
+    return { text: NOTE_NAME_TIE_BOOK_ENGLISH, place: '{name}', fill: note.name, second: { place: '{english}', fill: note.english } }
   if (note.kind === 'maker-or-direction' && note.assistant)
     return { text: NOTE_MAKER_OR_DIRECTION_ASSISTANT, place: '{maker}', fill: note.maker }
   if (note.kind === 'which-figure' && note.by === 'page')

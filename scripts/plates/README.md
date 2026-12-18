@@ -5300,6 +5300,32 @@ the scan as a machine read it; the printed page itself was not read." It does no
 book gives the card's scientific name. That the name of the list is the card's bird stays a
 judgement of the words quoted, written down in the note.
 
+*Its third form, with `english`* (answered on 17 December 2026), is for a plate that letters an
+English name of its time and no scientific name, where the text of its own volume gives the
+plate's figures under the card's English name and calls the bird by either English name. The
+book has a scientific name for the bird under another genus, and the card's scientific name
+stands in neither the plate nor its book.
+
+```json
+"notes": [{ "kind": "name-tie-book", "name": "Stake-driver", "english": "American Bittern", "latin": "Ardea minor",
+            "readings": ["2. STAKE-DRIVER, MALE", "2. STAKE-DRIVER, MALE"],
+            "quotes": [{ "in": "<a text of the plate's own book>", "words": "American Bittern (Ardea minor. Figs. 1, 2)." },
+                       { "in": "<the same text>", "words": "The plumage of the American Bittern or Stake-driver is much alike in both sexes" }] }]
+```
+
+`english` is the card's English name, as the site's card bears it, and no other name. `latin` is
+the book's scientific name for the bird as the text of the scan has it: a genus that is not the
+card's and a species word. The quotes are of one text of the plate's own book. Among them are
+words that hold the card's English name with the plate's figures ("Fig." or "Figs.") beside it,
+words that hold both English names, the lettered one and the card's, and words that hold `latin`
+beside the card's English name. Words that give the card's scientific name are refused: a book
+that gives it has the note without `english`. The credit is given the lettered name and the
+card's English name, and its sentence says: "The plate letters this bird …. Its own book gives
+the plate's figures under this card's English name, …, and calls the bird by either name. The
+book's scientific name for the bird is under another genus, and neither the plate nor its book
+has this card's scientific name. The book is quoted as a machine read its scan." It gives no
+scientific name, and it does not say that the book's scientific name is the card's bird: that
+stays a judgement of the words quoted, written down in the note.
 **`name-tie-unlettered`: the leaf letters no name.**
 
 ```json

@@ -14773,6 +14773,9 @@
     },
     "The picture bears a signature {where}. Two readings of the scan, made apart, did not read it for certain, so it is not quoted, and the credit names nobody.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. Its own book gives the plate's figures under this card's English name, {english}, and calls the bird by either name. The book's scientific name for the bird is under another genus, and neither the plate nor its book has this card's scientific name. The book is quoted as a machine read its scan.": {
+      "Translated": null
     }
   },
   "parameters": {
