@@ -12358,6 +12358,115 @@ test('a note says that the print of a journal\'s number carries a copyright line
         rmSync(folder, { recursive: true, force: true })
     }
 })
+// What the record of a book says of rights beside its statement (answered on 17 December 2026): a rule of the check
+// of the fetched files and of a record's form, and no kind of note. The check asks that every field of a book's record
+// at the Internet Archive that speaks of rights is quoted by the plate's record, which had one place for it: the
+// statement, or a notice. A record of a book can say more: a remark of the scanning that speaks of a copyright page
+// among pages it did not find, and fields that say what a statement rests on. ONE place more, "pageSays.alsoOnRights",
+// quotes those, each with its field; a field that holds the account name of a person or an address is named there
+// alone, and where such a name stands inside other words the quote is the words after it. The import takes the place
+// on a record of a book and holds its form; the check holds each entry to the fetched record. The credit says nothing
+// of the place.
+test('a record of a book quotes what its book record says of rights beside its statement, and the check of the fetched files holds each field to the fetched record', needsPython, async () => {
+    const say = message => new RegExp(`"pageSays\\.alsoOnRights": ${message}`)
+    const AT = String.fromCharCode(64)     // the sign of an address, which no file of the repository writes out here
+    const remark = { field: 'notes', words: 'No copyright page found. No table-of-contents pages found.' }
+    const evidence = { field: 'copyright-evidence', words: 'for item madeuphistoryofshorebirds on December 11, 2006: visible notice of copyright; stated date is 1862.', firstWordsLeftOut: true }
+    const beside = [remark, { field: 'copyright-evidence-operator' }, { field: 'copyright-region', words: 'US' }, evidence]
+    const withIt = (change = () => {}) => plate => { plate.pageSays.alsoOnRights = structuredClone(beside); change(plate.pageSays.alsoOnRights, plate) }
+    const form = say('an entry is the field\'s name \\("field"\\) and its words as the fetched record has them \\("words"\\)')
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // Beside the statement the place passes, and the credit is what it is without the place.
+        const [taken, bare] = await Promise.all([tried(withIt()), tried(() => {})])
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.equal(bare.code, 0, bare.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID], bare.written.credits[MADE_UP_ID])
+        // And the rule can fail.
+        await refused([
+            ['an entry that holds an address', withIt(list => { list[1] = { field: 'copyright-evidence-operator', words: `a.reader${AT}example.org` } }),
+                say('an entry holds an at-sign: an address is not written into a record; the field is named by its name alone')],
+            ['an entry without its field', withIt(list => { delete list[0].field }), form],
+            ['an entry with something else in it', withIt(list => { list[0].note = 'a remark of the scanning' }), form],
+            ['an entry with empty words', withIt(list => { list[2].words = ' ' }), form],
+            ['first words left out of a field that is named alone', withIt(list => { list[1].firstWordsLeftOut = true }), form],
+            ['first words left out, said in another way than by true', withIt(list => { list[3].firstWordsLeftOut = 'yes' }), form],
+            ['a field with its words twice', withIt(list => { list.push(structuredClone(list[0])) }), say('a field with its words stands there once')],
+            ['an empty list', withIt((list, plate) => { plate.pageSays.alsoOnRights = [] }), say('a list of the fields of the book\'s record that speak of rights beside its statement')],
+            ['a list of words', withIt((list, plate) => { plate.pageSays.alsoOnRights = ['No copyright page found.'] }), say('a list of the fields of the book\'s record that speak of rights beside its statement')],
+            ['the place beside nothing that the record says of rights', withIt((list, plate) => { delete plate.pageSays.licence; delete plate.pageSays.licenceField }),
+                say('the place stands beside what the record of the book says of rights \\("pageSays\\.licence", or "pageSays\\.rights"\\), and this record has neither')],
+        ])
+    })
+    // Beside "none" it passes too: the made-up plate whose book record states no rights.
+    await onTheMadeUpPlate(async ({ tried }) => {
+        const besideNone = await tried(plate => { plate.pageSays.alsoOnRights = [structuredClone(remark)] })
+        assert.equal(besideNone.code, 0, besideNone.stderr)
+        assert.equal(besideNone.written.credits[MADE_UP_ID].rights, 'none')
+    }, MADE_UP_FACTS_RECORD)
+    // A quoted field lets no record in that the import refuses for its ground: without its statement the made-up leaf
+    // is refused as before, with the place or without.
+    await onTheMadeUpPlate(async ({ tried }) => {
+        const noStatement = await tried(plate => { delete plate.pageSays.licence; delete plate.pageSays.licenceField; plate.pageSays.rights = 'none'; plate.ground = 'before-1870'; plate.pageSays.alsoOnRights = [structuredClone(remark)] })
+        assert.notEqual(noStatement.code, 0, 'a quoted remark let a record in on a ground that asks for the source\'s own statement')
+    })
+    // A file of Wikimedia Commons has no such place.
+    const file = Object.keys(plates).find(key => everything[key].source.name === COMMONS)
+    const onAFile = await runImport(changed(file, plate => { plate.pageSays.alsoOnRights = [structuredClone(remark)] }))
+    assert.notEqual(onAFile.code, 0, 'the place was taken on a file of Wikimedia Commons')
+    assert.match(onAFile.stderr, say('the place is for the record of a book at the Internet Archive'))
+    // The check of the fetched files, on a folder the test makes: the made-up leaf and the record of its book, which
+    // speaks of rights in its statement, in a remark of the scanning and in three fields on what the statement rests on.
+    const folder = mkdtempSync(join(tmpdir(), 'plates-also-on-rights-'))
+    try {
+        mkdirSync(join(folder, 'files'))
+        const fields = {
+            title: 'A made-up history of shore birds', creator: 'Example, Ann, 1815-1890', date: '1862', contributor: 'Example Town Library',
+            'possible-copyright-status': 'NOT_IN_COPYRIGHT', notes: remark.words, 'copyright-evidence-operator': 'anaccount', 'copyright-region': 'US',
+            'copyright-evidence': `Evidence reported by anaccount ${evidence.words}`,
+        }
+        const leaf = flatPicture(960, 1200)
+        const check = (place, metadata = fields) => {
+            const bookFile = Buffer.from(JSON.stringify({ metadata }))
+            const plate = structuredClone(MADE_UP_RECORD)
+            if (place) plate.pageSays.alsoOnRights = structuredClone(place)
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            const files = [[MADE_UP_ID, 'rendition', plate.fetched.rendition.address, leaf], ['-', 'book', plate.fetched.page.address, bookFile]]
+            files.forEach(([, , , data], at) => writeFileSync(join(folder, `files/${at}`), data))
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                ...files.map(([card, what, address, data]) => [card, what, address, '2026-12-12T00:00:00Z', data.length, sha256(data)].join('\t')), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const refusedBy = (run, message, what) => { assert.notEqual(run.status, 0, `${what} went unnoticed`); assert.match(run.stderr, message, what) }
+        // With the place every field that speaks of rights is quoted or named: it passes, and says how many it held.
+        const held = check(beside)
+        assert.equal(held.status, 0, held.stderr)
+        assert.match(held.stdout, / 4 fields of the records of books that speak of rights beside their statement are quoted or named by the plates' records\./)
+        // Without the place the check names each field, in the words it had before the rule.
+        const without = check(null)
+        for (const name of ['notes', 'copyright-evidence-operator', 'copyright-region', 'copyright-evidence'])
+            refusedBy(without, new RegExp(`^${MADE_UP_ID} pageSays: the record of the book speaks of rights in words the plate's record does not quote, under '${name}': `, 'm'), `the field ${name} without the place`)
+        // A record whose book record says nothing beside its statement passes as before, with nothing counted.
+        const plain = check(null, { title: fields.title, creator: fields.creator, date: fields.date, contributor: fields.contributor, 'possible-copyright-status': 'NOT_IN_COPYRIGHT' })
+        assert.equal(plain.status, 0, plain.stderr)
+        assert.doesNotMatch(plain.stdout, /beside their statement/)
+        // And the rule can fail.
+        refusedBy(check([...beside, { field: 'copyright-date', words: '1862' }]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no field 'copyright-date' `, 'm'), 'a field that the fetched record does not have')
+        refusedBy(check([{ field: 'notes', words: 'No copyright page was found.' }, ...beside.slice(1)]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no 'notes' that is 'No copyright page was found\\.' `, 'm'), 'a field quoted with other words')
+        refusedBy(check([...beside.slice(0, 3), { ...evidence, words: 'visible notice of copyright; stated date is 1863.' }]),
+            new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no 'copyright-evidence' that ends with 'visible notice of copyright; stated date is 1863\\.' `, 'm'), 'words after the first words that are not the field\'s end')
+        refusedBy(check([...beside.slice(0, 3), { ...evidence, words: 'tice of copyright; stated date is 1862.' }]),
+            new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: the record of the book has no 'copyright-evidence' that ends with `, 'm'), 'words that begin inside a word')
+        refusedBy(check([{ field: 'notes' }, ...beside.slice(1)]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'notes' is named without its words, which is for a field whose value is the account name of a person or an address`, 'm'), 'a remark that is named and not quoted')
+        refusedBy(check([...beside, { field: 'contributor', words: 'Example Town Library' }]), new RegExp(`^${MADE_UP_ID} pageSays\\.alsoOnRights: 'contributor' does not speak of rights, by its name or by its words`, 'm'), 'a field that does not speak of rights')
+        refusedBy(check(beside.filter(entry => entry.field !== 'copyright-region')), new RegExp(`^${MADE_UP_ID} pageSays: the record of the book speaks of rights in words the plate's record does not quote, under 'copyright-region': 'US'`, 'm'), 'a field that is neither quoted nor named')
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
 // What the data inside a scan's file say of a provider and of terms of use (answered on 16 December 2026). The page of
 // the file shows a table of the file's embedded data; rows of it name a library as the file's provider, its source and
 // its author, and two rows hold addresses on that library's site, under words that speak of a copyright statement and

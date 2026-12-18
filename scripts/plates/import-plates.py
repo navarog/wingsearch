@@ -1519,6 +1519,48 @@ def shown_problems(record):
     return found
 
 
+def also_on_rights_problems(record):
+    """What the record of a book says of rights beside its statement (answered on 17 December 2026): ONE place more in a
+    plate's record, "pageSays.alsoOnRights", where the fields of the book's record that speak of rights beside its
+    statement are quoted: a remark of the scanning, or the fields that say what a statement rests on.
+
+    The place is a list of entries, each with the field's name ("field") and its words as the fetched record has them
+    ("words"). A field that holds the account name of a person, or an address, is named by its field's name alone and
+    is not quoted; where a field holds such a name inside other words, the quote is the words after it, and the entry
+    says that the field's first words are left out ("firstWordsLeftOut": true). No at-sign stands in the place. It is
+    for the record of a book at the Internet Archive, beside the statement or the "none" that the record already has,
+    and changes nothing else of what the import asks about rights: a quoted field lets no record in and holds none
+    back. That each entry is a field of the fetched record, with those words, is held by the check of the fetched
+    files, which reads the record; the import reads no fetched file."""
+    says = record.get('pageSays') or {}
+    if 'alsoOnRights' not in says:
+        return []
+    entries = says['alsoOnRights']
+    if not from_a_book(record):
+        return ['"pageSays.alsoOnRights": the place is for the record of a book at the Internet Archive, whose fields can speak of rights '
+                'beside its statement; what the page of a file says of rights stands under "pageSays.licence" and "read.licence"']
+    if says.get('licence') is None and says.get('rights') is None:
+        return ['"pageSays.alsoOnRights": the place stands beside what the record of the book says of rights ("pageSays.licence", or '
+                '"pageSays.rights"), and this record has neither']
+    if not (isinstance(entries, list) and entries and all(isinstance(entry, dict) for entry in entries)):
+        return ['"pageSays.alsoOnRights": a list of the fields of the book\'s record that speak of rights beside its statement, each as '
+                '{"field": ..., "words": ...}, or {"field": ...} alone for a field that holds the account name of a person or an address']
+    found = []
+    for entry in entries:
+        name, words = entry.get('field'), entry.get('words')
+        if chr(64) in str(name) or chr(64) in str(words):    # chr(64): the sign of an address, which is not written here either
+            found.append('"pageSays.alsoOnRights": an entry holds an at-sign: an address is not written into a record; the field is '
+                         'named by its name alone')
+        elif not text(name) or set(entry) - {'field', 'words', 'firstWordsLeftOut'} or ('words' in entry and not text(words)) \
+                or ('firstWordsLeftOut' in entry and (entry['firstWordsLeftOut'] is not True or 'words' not in entry)):
+            found.append(f'"pageSays.alsoOnRights": an entry is the field\'s name ("field") and its words as the fetched record has them '
+                         f'("words"); {{"field": ...}} alone names a field that holds the account name of a person or an address; and '
+                         f'"firstWordsLeftOut": true says that the quote is the words after such a name ({entry!r})')
+    if len({(entry.get('field'), entry.get('words')) for entry in entries}) != len(entries):
+        found.append('"pageSays.alsoOnRights": a field with its words stands there once')
+    return found
+
+
 def notice_problems(record):
     """A copyright notice in the record of a book: quoted with its field and its year, and beside the one ground it cannot touch."""
     says = record.get('pageSays') or {}
@@ -9242,6 +9284,7 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
                      '(or "pageSays.rights": "none" where its record states no rights at all, "notice" where it holds a '
                      'copyright notice and nothing else about rights)')
     found += notice_problems(record)
+    found += also_on_rights_problems(record)
     found += ground_problems(record)
     found += licence_problems(record, held)
     found += fetched_problems(record)

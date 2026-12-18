@@ -329,6 +329,36 @@ The record of such a plate is the same record, read from other files:
   rights: that record has no field about rights, and the second line of its `description` is
   "Copyright 1855 by John Cassin".
 
+**What the record of a book says of rights beside its statement** (answered on 17 December
+2026). A record of a book can speak of rights in more than one place: in a remark of the
+scanning under its field `notes`, which speaks of a copyright page among other pages it did not
+find, or in fields that say what a statement rests on (a notice that was seen, its stated date,
+the region, who entered that and when). The plate's record quotes those in ONE place more,
+`pageSays.alsoOnRights`, beside its statement or its `"none"`:
+
+```json
+"pageSays": { "licence": "NOT_IN_COPYRIGHT", "licenceField": "possible-copyright-status",
+              "alsoOnRights": [{ "field": "notes", "words": "No copyright page found. No table-of-contents pages found." },
+                               { "field": "copyright-region", "words": "US" },
+                               { "field": "copyright-evidence-operator" },
+                               { "field": "copyright-evidence", "firstWordsLeftOut": true,
+                                 "words": "for item … on December 11, 2006: visible notice of copyright; stated date is 1862." }] }
+```
+
+Each entry has the field's name and its words as the fetched record has them, whole. **A field
+that holds the account name of a person, or an address, is named by its field's name alone and
+is not quoted**; where a field holds such a name inside other words, the quote is the words
+after it, and the entry says that the field's first words are left out (`firstWordsLeftOut`).
+No account name and no address is written into a record, and the import refuses an entry that
+holds the sign of an address. `check-fetched.py` holds each entry to the fetched record, as it
+holds every quote: the field is a field of that record, its words are one of its values (or the
+end of one, from the beginning of a word on), a field that is named alone has a value of one
+word or an address, and the field speaks of rights. A field that an entry quotes or names
+counts as quoted; a field that speaks of rights and is neither quoted nor named is named by the
+check as before. The import takes the place only on a record of a book at the Internet Archive,
+and it changes nothing else of what the import asks about rights: a quoted remark or field lets
+no record in that its ground refuses, and holds none back. A credit says nothing of the place
+by this rule.
 The years of death of the artists these plates print (John and Elizabeth Gould, Edward Lear,
 Henry Constantine Richter, William Matthew Hart, John Gerrard Keulemans) are quoted from the
 people's own pages on Wikimedia Commons, which the table already had.

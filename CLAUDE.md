@@ -3868,6 +3868,30 @@ and on a file of Wikimedia Commons.
 It runs `check-fetched.py` on a folder it makes with such a note:
 which passes where the made-up text of the book's scan holds both lines,
 and is refused with a copyright line or a title page's line that the text does not hold.
+It runs the import on a record of a book that quotes what its book record says of rights beside its statement,
+on the made-up leaf of a book:
+which passes with the credit it has without the place,
+also beside a book record that states no rights,
+and is refused with an entry that holds an address,
+without its field,
+with something else in it,
+with empty words,
+with first words left out of a field that is named alone,
+with a field and its words twice,
+with an empty list,
+beside nothing that the record says of rights,
+and on a file of Wikimedia Commons;
+and a record that its ground refuses is refused with the place as without.
+It runs `check-fetched.py` on a folder it makes with such a record:
+which passes where every field of the made-up record of the book that speaks of rights is quoted or named,
+names each such field without the place,
+in the words it had before,
+and is refused with a field that the fetched record does not have,
+with a field quoted in other words,
+with words after the first words that are not the field's end or that begin inside a word,
+with a remark that is named and not quoted,
+with a field that does not speak of rights,
+and with a field that is neither quoted nor named.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -18702,6 +18726,38 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   by its name or by its words,
   has to be one the plate's record quotes.
   The import reads no fetched file and cannot know, so a new record is done when both pass it.
+  **A record of a book can speak of rights beside its statement, and the plate's record quotes that in one place more** (answered on 17 December 2026).
+  Two things meet the check that the one place for what the source says of rights does not hold:
+  a remark of the scanning under the record's field `notes`,
+  which speaks of a copyright page among other pages it did not find,
+  and fields that say what a statement rests on:
+  a notice that was seen,
+  its stated date,
+  the region,
+  and who entered that and when.
+  The plate's record quotes them under `pageSays.alsoOnRights`, a list of entries, each with the field's name and its words as the fetched record has them.
+  **A field that holds the account name of a person,
+  or an address,
+  is named there by its field's name alone and is not quoted**;
+  where a field holds such a name inside other words,
+  the quote is the words after it,
+  and the entry says that the field's first words are left out (`firstWordsLeftOut`).
+  No account name and no address is written into a record, a test or a text of the repository by this rule, and the import refuses an entry that holds the sign of an address.
+  `check-fetched.py` holds each entry to the fetched record,
+  as it holds every quote,
+  and takes a field that an entry quotes or names as quoted:
+  it refuses a field that the fetched record does not have or has with other words,
+  a field that is named alone where the record has words there,
+  a field that does not speak of rights,
+  and,
+  as before,
+  a field of the fetched record that speaks of rights and is neither quoted nor named.
+  The import takes the place only on a record of a book at the Internet Archive,
+  beside the statement or the "none" that the record has,
+  and changes nothing else of what it asks about rights:
+  a quoted remark or field lets no record in that the import refuses for its ground,
+  and holds none back.
+  No record of the pack had such a field when the rule came, among the records of books whose fetched record could be read, and a credit says nothing of the place by this rule.
   The fifth ground,
   `printed-by-1849`,
   is for plates whose artist's year of death was read nowhere:

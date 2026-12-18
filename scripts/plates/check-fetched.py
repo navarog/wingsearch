@@ -35,6 +35,12 @@ round: every field of the fetched record whose name or whose value speaks of rig
 licence, the public domain) has to be one of those two quotes. So a record that says the source
 states no rights ("pageSays.rights": "none") is refused if the fetched record says anything about
 rights anywhere, and one that quotes a notice is refused if the record says more than that notice.
+A record of a book can speak of rights beside its statement: in a remark of the scanning, or in fields
+that say what the statement rests on. A plate's record quotes those under "pageSays.alsoOnRights",
+each with its field: the words are a value of that field, whole; or, where the record says that the
+field's first words are left out, the end of one of its values; and a field that holds the account
+name of a person or an address is named there alone, without words. Each entry is held to the
+fetched record, and a field that an entry quotes or names counts as quoted.
 The first form of this check read the names of the fields and not their values, and passed
 "Copyright 1855 by John Cassin", which stands in a description. A quote with an address under "in"
 is looked for in that file, which for such a book is the text of a scan (a title page, the heading
@@ -498,6 +504,30 @@ def about_rights(fields):
     return [(name, value) for name, values in fields.items() for value in values if ABOUT_RIGHTS.search(name) or ABOUT_RIGHTS.search(value)]
 
 
+def also_on_rights(record):
+    """The entries of "pageSays.alsoOnRights": what the plate's record quotes of the fields of the book's record that
+    speak of rights beside its statement (a remark of the scanning, what the statement rests on)."""
+    entries = (record.get('pageSays') or {}).get('alsoOnRights')
+    return [entry for entry in entries if isinstance(entry, dict)] if isinstance(entries, list) else []
+
+
+def accounts_for(entry, name, value):
+    """Whether an entry of "pageSays.alsoOnRights" accounts for one value of a field of the fetched record: the field
+    named alone, which is for a value that is the account name of a person or an address (one word, or words with an
+    at-sign); the value quoted whole; or, where the entry says that the field's first words are left out, the words
+    after them, from the beginning of a word on."""
+    if entry.get('field') != name:
+        return False
+    words = entry.get('words')
+    if words is None:
+        return len(value.split()) == 1 or chr(64) in value    # chr(64): the sign of an address
+    if not isinstance(words, str):
+        return False
+    if entry.get('firstWordsLeftOut') is True:
+        return value.endswith(' ' + words) and len(value) > len(words) + 1
+    return value == words
+
+
 def stated(record):
     """The (field, value) pairs a plate's record quotes as what the book's record says about rights."""
     says = record.get('pageSays') or {}
@@ -906,6 +936,7 @@ def main():
     # What the record of a book says about rights, in the name of a field or in its words, is what the
     # plate's record quotes of it, all of it: nothing where the plate's record says the source states
     # no rights, the notice and nothing else where it quotes a notice, the statement where it quotes one.
+    beside = 0
     for key, record in records.items():
         address = record['fetched']['page']['address']
         rights = (record.get('pageSays') or {}).get('rights')
@@ -919,10 +950,28 @@ def main():
             fields_of[address] = record_fields(by_address[address].read_bytes())
         checked += 1
         quoted = stated(record)
-        for name, value in about_rights(fields_of[address]):
-            if (name, value) not in quoted:
+        about, also = about_rights(fields_of[address]), also_on_rights(record)
+        for name, value in about:
+            if (name, value) not in quoted and not any(accounts_for(entry, name, value) for entry in also):
                 problems.append(f'{key} pageSays: the record of the book speaks of rights in words the plate\'s record does not quote, '
                                 f'under {name!r}: {value!r} ({address})')
+        # What the plate's record quotes of the record's fields on rights beside its statement ("pageSays.alsoOnRights"):
+        # each entry is held to the fetched record, as every quote is, and is of a field that speaks of rights.
+        for entry in also:
+            name, words = entry.get('field'), entry.get('words')
+            values = fields_of[address].get(name)
+            how = 'ends with' if entry.get('firstWordsLeftOut') is True else 'is'
+            if values is None:
+                problems.append(f'{key} pageSays.alsoOnRights: the record of the book has no field {name!r} ({address})')
+            elif not any(accounts_for(entry, name, value) for value in values):
+                problems.append(f'{key} pageSays.alsoOnRights: the record of the book has no {name!r} that {how} {words!r} ({address})' if words is not None else
+                                f'{key} pageSays.alsoOnRights: {name!r} is named without its words, which is for a field whose value is the '
+                                f'account name of a person or an address; the record of the book has other words there, and they are quoted ({address})')
+            elif not any(accounts_for(entry, about_name, value) for about_name, value in about):
+                problems.append(f'{key} pageSays.alsoOnRights: {name!r} does not speak of rights, by its name or by its words: the place is for '
+                                f'the fields of the record of the book that do ({address})')
+            else:
+                beside += 1
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
@@ -1098,6 +1147,7 @@ def main():
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
           + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
+          + (f' {beside} fields of the records of books that speak of rights beside their statement are quoted or named by the plates\' records.' if beside else '')
           + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
