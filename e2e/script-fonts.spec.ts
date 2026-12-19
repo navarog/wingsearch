@@ -1089,8 +1089,11 @@ test.describe('a mark under the row of a card\'s power', () => {
   // changed. In a pixel, white less black is how much of the pixel is the text's ink as the page
   // paints it, whatever lies under it, and nothing where something is painted over it. That is
   // done with the row not painted (`visibility: hidden`, which keeps the row's box) and with the
-  // row as the page has it. A pixel of the row's box has ink where the ink without the row is more
-  // than 32 of 255, and the row covers it where it has that much less ink with the row.
+  // row as the page has it. A pixel has ink where the ink without the row is more than 32 of 255,
+  // and the row covers it where it has that much less ink with the row. The pixels looked at are
+  // those of the row's box and of one CSS pixel above and below it: a browser paints a box at whole
+  // device pixels, by where the page is scrolled to, which can be a row of device pixels off the
+  // box as the page reckons it.
   //
   // WHAT IT CANNOT SEE: ink that the row covers by less than an eighth of a pixel; a text of the
   // card that is no flavour text; a card with a white power, whose row has no band; a card that is
@@ -1105,7 +1108,7 @@ test.describe('a mark under the row of a card\'s power', () => {
   const MASTER = data('master.json') as { id: number, Color: string | null, 'Native name'?: string | null }[]
   const twoFrames = (page: Page) => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
-  /** The device pixels of a card's power row that hold ink of the flavour text, and those of them that the row covers. */
+  /** The device pixels at a card's power row that hold ink of the flavour text, and those of them that the row covers. */
   async function underTheRow(page: Page, card: Locator) {
     await page.evaluate(look => {
       if (document.getElementById('under-the-row')) return
@@ -1119,9 +1122,9 @@ test.describe('a mark under the row of a card\'s power', () => {
     await expect.poll(() => card.evaluate(el => [...el.querySelectorAll('img')].every(img => img.complete))).toBe(true)
     await twoFrames(page)
     const box = await row.boundingBox()
-    // Every pixel that the row's box touches: its last row of device pixels is where a mark first reaches it.
-    const [left, top] = [Math.floor(box.x), Math.floor(box.y)]
-    const clip = { x: left, y: top, width: Math.ceil(box.x + box.width) - left, height: Math.ceil(box.y + box.height) - top }
+    // Every pixel that the row's box touches, and one CSS pixel more above and below.
+    const [left, top] = [Math.floor(box.x), Math.floor(box.y) - 1]
+    const clip = { x: left, y: top, width: Math.ceil(box.x + box.width) - left, height: Math.ceil(box.y + box.height) + 1 - top }
     const { width, height } = page.viewportSize()
     expect(clip.y >= 0 && clip.y + clip.height <= height && clip.x >= 0 && clip.x + clip.width <= width, 'the row is whole in the window').toBe(true)
     const picture = async (...classes: string[]) => {
@@ -1185,8 +1188,7 @@ test.describe('a mark under the row of a card\'s power', () => {
     const { code, english } = script
     const file = data('i18n', `${code}.json`) as { birds: Entries }
     // The first three birds of the card data that have a coloured power and a flavour text in the
-    // script, and the first three of them whose card prints a native name under its name: on a
-    // phone the marks of a Hindi flavour text reached the row on cards of that kind alone.
+    // script, and the first three of them whose card prints a native name under its name.
     const coloured = MASTER.filter(card => BANDS.includes((card.Color ?? '').toLowerCase())
       && script.ofScript(String(file.birds[card.id]?.['Flavor text'] ?? '')) >= 5)
     const pages = [...coloured.slice(0, 3), ...coloured.filter(card => card['Native name']).slice(0, 3)]
@@ -1198,7 +1200,7 @@ test.describe('a mark under the row of a card\'s power', () => {
       const covered = [] as string[]
       for (const card of cards) {
         const seen = await underTheRow(page, card)
-        if (seen.covered) covered.push(`"${seen.name}": ${seen.covered} of the ${seen.ink} pixels with ink in the row's box`)
+        if (seen.covered) covered.push(`"${seen.name}": ${seen.covered} of the ${seen.ink} pixels with ink at the row`)
       }
       expect(covered, 'the cards whose power row covers ink of the flavour text').toEqual([])
     })
@@ -1214,7 +1216,7 @@ test.describe('a mark under the row of a card\'s power', () => {
         await expect(page.locator('.card-page.arriving')).toHaveCount(0)
         await settled(page)
         const seen = await underTheRow(page, card)
-        if (seen.covered) covered.push(`card ${id}, "${seen.name}": ${seen.covered} of the ${seen.ink} pixels with ink in the row's box`)
+        if (seen.covered) covered.push(`card ${id}, "${seen.name}": ${seen.covered} of the ${seen.ink} pixels with ink at the row`)
       }
       expect(covered, 'the pages whose power row covers ink of the flavour text').toEqual([])
     })

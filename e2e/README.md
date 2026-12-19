@@ -786,9 +786,14 @@ in the list,
 on the first ten cards of the first page that have a coloured power,
 and on the own pages of six birds:
 the first three of the card data that have a coloured power and a flavour text in the script,
-and the first three of them whose card prints a native name under its name,
-the kind of card on which the marks of a Hindi flavour text reached the row on a phone.
-The look sees ink by four pictures of the row's box: the flavour text painted black and then white, with the row not painted and with the row as the page has it.
+and the first three of them whose card prints a native name under its name.
+The look sees ink by four pictures of the row's box and of one CSS pixel above and below it:
+the flavour text painted black and then white,
+with the row not painted and with the row as the page has it.
+A browser paints a box at whole device pixels,
+by where the page is scrolled to,
+which can be a row of device pixels off the box as the page reckons it,
+so the pictures are a pixel taller than the box at either end.
 In a pixel, white less black is how much of the pixel is the text's ink as the page paints it, whatever lies under it, and nothing where something is painted over it.
 A pixel has ink where that is more than 32 of 255 without the row, and the row covers it where it has that much less ink with the row.
 No card may have a covered pixel.

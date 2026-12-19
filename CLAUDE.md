@@ -7301,7 +7301,7 @@ and no mark of any bird's name of the language in the bar of a card's page,
 by the ink of the text and not by its box;
 in such a language the row of a coloured power covers no ink of the flavour text under it,
 in the list and on a card's own page,
-by four pictures of the row's box,
+by four pictures taken at the row's box,
 and that look is held to naming covered ink once the flavour text is painted before the row;
 and the lists of families of a Ukrainian tile end as they did),
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
@@ -17671,12 +17671,12 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   In Thai a tone mark over a vowel sign lost its top:
   in the list on 391 of the 707 bird cards in a wide window,
   1 px deep,
-  and on 408 on a phone,
+  and on 465 on a phone,
   and on a card's own page on 459 of the 707,
-  2 px deep in a wide window and 1.33 px on a phone,
+  2 px deep in a wide window and 1.67 px on a phone,
   by the page's pixels (19 December 2026, in the tests' browser).
   In Hindi nothing was covered in the list or on a card's own page in a wide window.
-  On a phone a row of device pixels at the top of a vowel sign, a third of a pixel, was covered on the own pages of a few cards, and on which of them went by where the page stood.
+  On a phone one row of device pixels at the top of a vowel sign, a third of a pixel, was covered on the own pages of 339 of the 707 bird cards.
   The measure paints a card's texts black and then white, with the row not painted and with the row as it is: white less black is, in each pixel, how much of it is ink as the page paints it.
   In the two languages the flavour text's box is a positioned box.
   Such a box is painted with the boxes that make a stacking order, in the document's order, and the footer follows the row, so the text is painted over the band.
