@@ -11669,8 +11669,8 @@ test('a note says how a second book and a printed catalogue enter a plate that l
             ['no quote of the heading from one of the books', enteredByTwoBooks(note => { note.quotes[CATALOGUE_HEADING].words = 'Botaurus, Steph.' }),
                 say('no words quoted from \\S+ begin with the heading')],
             // The line enters the plate by its work, its number and its caption.
-            ['a plate\'s number in a quoted line that is not the number the plate letters', enteredByTwoBooks(note => { note.quotes[CATALOGUE_LINE].words = 'Le Butor tacbeté d\' Amérique, Exampl. Made-up Hist. iii. pi. 31 (adult).' }),
-                say('the line quoted from \\S+ cites the plate\'s number as 31, and the plate letters 23: a line with another number enters another plate')],
+            ['a plate\'s number in a quoted line that is not the number the plate letters', enteredByTwoBooks(note => { note.quotes[CATALOGUE_LINE].words = 'Le Butor tacbeté d\' Amérique, Exampl. Made-up Hist. iii. pi. 32 (adult).' }),
+                say('the line quoted from \\S+ cites the plate\'s number as 32, and the plate letters 23: a line with another number enters another plate')],
             ['a cited work that is not the record\'s work', enteredByTwoBooks(note => { note.quotes[BOOK_LINE].words = '7. Botaurus lentiginosus. Le Butor tacheté d\'Amérique, Exampl. Ois. Amér. iii. t. 23' }),
                 say('no line quoted from \\S+ cites the record\'s work, \'A Made-Up History of Shore Birds\', in a short form')],
             ['a caption whose words after the first are not the lettered caption\'s', enteredByTwoBooks(note => { note.quotes[BOOK_LINE].words = '7. Botaurus lentiginosus. Le Butor d\'Amérique, Exampl. Made-up Hist. iii. t. 23' }),
@@ -11864,7 +11864,7 @@ test('a note says that the record does not say whether its year is the volume\'s
             ['no quote of the volume', yearNotSaid(note => { note.quotes.splice(YEAR_VOLUME, 1) }), say('the field for the volume is quoted once \\("field": "volume"\\), as the record has it')],
             ['another volume than the record\'s', yearNotSaid(note => { note.quotes[YEAR_VOLUME].words = 't.8' }), say('the field for the volume is quoted once \\("field": "volume"\\), as the record has it')],
             ['no line of a catalogue', yearNotSaid(note => { note.quotes.pop() }), say('ONE line of the text of the scan of another book is quoted')],
-            ['a catalogue\'s line without a year', yearNotSaid(note => { note.quotes[YEAR_TABLE].words = 'Ardea minor, Bodd. Tabl. Made-up Hist. p. 53' }), say('ONE line of the text of the scan of another book is quoted')],
+            ['a catalogue\'s line without a year', yearNotSaid(note => { note.quotes[YEAR_TABLE].words = 'Ardea minor, Bodd. Tabl. Made-up Hist. p. 52' }), say('ONE line of the text of the scan of another book is quoted')],
             ['a line of the plate\'s own book', yearNotSaid(note => { note.quotes[YEAR_TABLE].in = MADE_UP_BOOK_TEXT }), say('the words quoted are fields of the record of the plate\'s own book')],
             ['nothing quoted', yearNotSaid(note => { delete note.quotes }), say('"quotes", the words of a fetched page the note rests on')],
             // Beside another note on a year, and with a sentence typed into it.

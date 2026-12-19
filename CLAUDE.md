@@ -17761,7 +17761,7 @@ So:
   each a symbol and its glow in one picture,
   were 21,802.
   Those numbers do not make up the whole difference: before the glows' pictures came the list was 726,944 bytes by the test's own count.
-  That leaves 31,482 bytes: room for the two symbols of one more expansion at those sizes, and not of two.
+  That leaves 32,482 bytes: room for the two symbols of one more expansion at those sizes, and not of two.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
