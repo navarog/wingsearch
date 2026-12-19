@@ -89,6 +89,7 @@ import {
   NOTE_SOURCE_SCAN_LICENCE,
   NOTE_SECOND_LINE_NOT_READ,
   NOTE_SECOND_FIGURE_NOT_NAMED,
+  NOTE_SEX_SIGN_NOT_QUOTED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2668,6 +2669,31 @@ describe('historical plates', () => {
           expect(groundFacts(noted(secondFigure), words => words === NOTE_SECOND_FIGURE_NOT_NAMED ? lost : words)).toEqual([told])
         })
       })
+      // A small sign after the printed title whose form two readings do not settle (answered on 17 December 2026).
+      describe('a sign after the printed title that is not quoted', () => {
+        const sign: PlateNote = { kind: 'sex-sign-not-quoted', where: 'after the comma of the title under the picture' }
+        const told = 'A small sign stands after the comma of the title under the picture. Two readings of the scan, made apart, did '
+          + 'not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, '
+          + 'says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record '
+          + 'says nothing of a sex.'
+
+        it('says where the sign stands, that it is not quoted, what the account says, and that the record says no sex', () => {
+          expect(groundFacts(noted(sign), english)).toEqual([told])
+          expect(NOTE_SEX_SIGN_NOT_QUOTED.match(/\{\w+\}/g)).toEqual(['{where}'])
+        })
+
+        it('quotes no sign, and never says that the bird of the picture is a male', () => {
+          expect(NOTE_SEX_SIGN_NOT_QUOTED).not.toMatch(/[♂♀]|is a male|shows the male|the male\b|female/)
+        })
+
+        it('puts the sign\'s place where a language has it, and is English where the place is lost', () => {
+          const german = 'Ein kleines Zeichen steht {where}. Es wird nicht zitiert.'
+          expect(groundFacts(noted(sign), words => words === NOTE_SEX_SIGN_NOT_QUOTED ? german : words))
+            .toEqual(['Ein kleines Zeichen steht after the comma of the title under the picture. Es wird nicht zitiert.'])
+          const lost = 'Ein kleines Zeichen steht hinter dem Titel. Es wird nicht zitiert.'
+          expect(groundFacts(noted(sign), words => words === NOTE_SEX_SIGN_NOT_QUOTED ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3415,7 +3441,7 @@ describe('historical plates', () => {
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
-          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named']
+          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

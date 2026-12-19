@@ -3403,6 +3403,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `source-scan-licence` | a file of Wikimedia Commons whose page states the public domain and no licence, and links a scan of the volume at the Internet Archive whose record states a licence for the scan and names the library the scan is from; the plate stands on a ground of its own | the library (`library`), word for word as a quoted field `contributor` or `sponsor` of the item's record has it; `quotes` of the plate's own page, each with its field: words that state the public domain, and words that hold the item's name (the page's link to the scan); and of the record of ONE item at the Internet Archive, each with its field: its `licenseurl`, the address of one Creative Commons licence with its version, and its field for the library, and no other field of it; the record of the item is a row of a book in the fetch table | "The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence … for the scan and names … as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file's own page gives." |
 | `second-line-not-read` | a file of Wikimedia Commons whose print letters its maker in a line that both readings hold, whom the page names as its author and whom the plate's own account in the same volume names by the same surname, and under whose picture a second small line stands that neither reading gives for certain | the maker's line (`line`), as both of two readings hold it and as the record quotes it as read on the plate; where the second line stands, in plain words (`where`); what each of two readers made of it, in plain words (`made`): no square bracket, no figure, no word that begins with a capital after the first and no letter that stands alone; `quotes` of the author field of the plate's own page, which name every maker the record names, and of ONE text of a scan at the Internet Archive, the plate's own account, which hold the last word of the credit's name | "Under the picture the print letters “…”. The page of this plate names the one this credit names as its author, and the plate's own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands …. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it." |
 | `second-figure-not-named` | a file of Wikimedia Commons whose sheet has, beside the card's bird, a small second figure in the painted scene with no lettering beside it, of which nothing that was read says what it is; the plate's own account in its volume speaks of one drawing | where the figure stands, in plain words (`where`); what each of two readers found of it, in plain words (`readings`): no word that begins with a capital inside a sentence, no word for a sex or an age, and never "the same bird"; `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, one of which speaks of the drawing | "Beside the bird of this picture the sheet has a small second figure …, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species." |
+| `sex-sign-not-quoted` | a file of Wikimedia Commons whose printed title ends in a small sign whose form two readings do not settle; the plate's own account in its volume says that the birds it tells of turned out to be males and that the drawing was taken from one of them | where the sign stands, in plain words (`where`); what each of two readers made of it, in plain words and without the sign itself (`readings`); `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, each with what it gives (`gives`: `males`, `drawn`, and `alike` where the note has the account's words on the sexes) | "A small sign stands …. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate's own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5820,6 +5821,37 @@ The credit is given where the figure stands, and its sentence says that the shee
 second figure there with no lettering beside it, that nothing that was read says what it is,
 and that the record names no second species. It never says what the figure is, and never
 that it is the same bird. No plate came in with the kind itself.
+### A sign after the printed title that is not quoted
+
+**`sex-sign-not-quoted`** (answered on 17 December 2026) is for a file of Wikimedia Commons
+whose printed title ends in a small sign. Both readings of the scan find the sign and neither
+settles its form, so it is not quoted. The plate's own account in the same volume, read in the
+text of a scan, says that the birds it tells of turned out to be males and that the drawing was
+taken from one of them. `sex-not-told` is for a sheet that letters a male and a female, or whose
+book says that it figures both; `sex-by-book-entry` and `sex-from-plumage` go with a record that
+says what its plate shows. This kind says no sex.
+
+```json
+"notes": [{ "kind": "sex-sign-not-quoted", "where": "<where the sign stands, in plain words>",
+            "readings": ["<what the first reader made of the sign, in plain words>", "<what the second reader made of it>"],
+            "quotes": [{ "in": "<the address of the text of a scan of the volume>", "words": "<the account's words that the birds turned out to be males>", "gives": "males" },
+                       { "in": "<the same address>", "words": "<the account's words on the drawing>", "gives": "drawn" }] }]
+```
+
+A third quote may give the account's words that the sexes are alike (`"gives": "alike"`).
+
+What each refusal reads: the sign quoted is looked for in the note's `readings`, in every entry
+under `read` that is marked as read on the plate, in `printedName` and `nameOfAnother`, and in
+what the record's other notes hold beside their quotes; a sex beside the note is looked for
+under `shows` and `read.shows`, as a word for a sex in `printedName` or `nameOfAnother`, and
+among the record's notes (`sex-not-told`, `sex-from-plumage`, `sex-by-book-entry`); a sentence
+that says that the bird is a male is looked for in every field of the note beyond its form.
+The quoted words are of ONE text of a scan. The import refuses the note on a leaf of a book.
+
+The credit is given where the sign stands, and its sentence says that a small sign stands
+there, that two readings did not settle its form and it is not quoted, what the account says,
+and that the record says nothing of a sex. It never says that the bird of the picture is a
+male. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

@@ -4455,6 +4455,32 @@ with words of two texts,
 with nothing quoted,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a sign after the printed title that is not quoted,
+on a file of the pack whose record says no sex and gives no printed name,
+with a made-up account:
+which passes with where the sign stands in its credit and no sex,
+also without the account's words on the sexes,
+and is refused with the sign quoted in a reading,
+as read on the plate,
+in the name the plate prints or in a reading of another note of the record,
+on a record that says what the plate shows or quotes words for it,
+with a word for a sex in the name the plate prints,
+beside the note for a sheet of a male and a female,
+with a sentence that says that the bird is a male,
+with a sex in a field of its own,
+with a place that has a word for a sex,
+with a place that is no plain words or with none,
+with one reading,
+without the account's words on the males or with words there that speak of females too,
+without the account's words on the drawing,
+with words on the sexes that do not speak of them,
+with a quote that does not say what it gives,
+with two quotes that give the same,
+with words of the file's own page,
+with words of two texts,
+with nothing quoted,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23855,6 +23881,50 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with words of the account that do not speak of the drawing,
   and with words of any other page or of two texts.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SECOND_FIGURE_NOT_NAMED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `sex-sign-not-quoted`:
+  a small sign after the printed title whose form two readings do not settle;
+  both readings of the scan of a file of Wikimedia Commons find the sign,
+  and neither settles its form,
+  so it is not quoted;
+  the plate's own account in the same volume,
+  read in the text of a scan,
+  says that the birds it tells of turned out to be males and that the drawing was taken from one of them;
+  the kind for a sheet of a male and a female asks for the sheet's word for each or for a book that says that the plate figures both,
+  and the kinds for a sex by the book's entry and by the plumage go with a record that says what its plate shows;
+  the note has where the sign stands,
+  in plain words,
+  what each of two readers made of it,
+  in plain words and without the sign itself,
+  and words of the account from ONE text of a scan,
+  each with what it gives (`gives`):
+  that the birds turned out to be males,
+  that the drawing was taken from one of them,
+  and,
+  where the note has them,
+  the account's words that the sexes are alike;
+  the credit is given where the sign stands,
+  and its sentence says that a small sign stands there,
+  that two readings did not settle its form and that it is not quoted,
+  what the account says,
+  and that the record says nothing of a sex.
+  It never says that the bird of the picture is a male.
+  **What each refusal reads**:
+  the sign quoted is looked for in the note's readings,
+  in every entry under `read` that is marked as read on the plate,
+  in `printedName` and `nameOfAnother`,
+  and in what the record's other notes hold beside their quotes;
+  a sex beside the note is looked for under `shows` and `read.shows`,
+  as a word for a sex in `printedName` or `nameOfAnother`,
+  and among the record's notes for a sex that is told or left open;
+  a sentence that says that the bird is a male is looked for in every field of the note beyond its form.
+  The import also refuses the note on a leaf of a book,
+  with a place that is not a few plain words or that has a word for a sex,
+  with one reading,
+  without the account's words on the males or on the drawing,
+  with a quote that does not say what it gives,
+  and with words of any other page or of two texts.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SEX_SIGN_NOT_QUOTED` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

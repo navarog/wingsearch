@@ -253,6 +253,7 @@ export type PlateNote =
   | { kind: 'source-scan-licence', licence: string, library: string }
   | { kind: 'second-line-not-read', line: string, where: string }
   | { kind: 'second-figure-not-named', where: string }
+  | { kind: 'sex-sign-not-quoted', where: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1383,6 +1384,15 @@ export const NOTE_SECOND_LINE_NOT_READ = phrase('Under the picture the print let
 export const NOTE_SECOND_FIGURE_NOT_NAMED = phrase('Beside the bird of this picture the sheet has a small second figure {where}, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species.')
 
 /**
+ * A small sign after the printed title whose form two readings do not settle (answered on
+ * 17 December 2026). The sentence says that a small sign stands there, that its form was not
+ * settled and it is not quoted, what the plate's own account says of the birds and of the
+ * drawing, and that the record says nothing of a sex. It never says that the bird is a male.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_SIGN_NOT_QUOTED = phrase('A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1602,6 +1612,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'second-line-not-read': return { text: NOTE_SECOND_LINE_NOT_READ, place: '{line}', fill: note.line, second: { place: '{where}', fill: note.where } }
     case 'second-figure-not-named': return { text: NOTE_SECOND_FIGURE_NOT_NAMED, place: '{where}', fill: note.where }
+    case 'sex-sign-not-quoted': return { text: NOTE_SEX_SIGN_NOT_QUOTED, place: '{where}', fill: note.where }
     default: return null
   }
 }
