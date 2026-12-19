@@ -200,6 +200,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.',
     'The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.',
     'The page of this plate names {author} as its author and describes that one as "{called}"; it does not say what that one did for this plate. Who drew the bird is not known.',
+    'The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.',
     'The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists {listed} for this card\'s bird; the book spells the name\'s second word otherwise than the list does, by one letter, and the two are taken for one word. Neither the plate nor its book has this card\'s scientific name.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone

@@ -3413,6 +3413,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `sex-sign-not-quoted` | a file of Wikimedia Commons whose printed title ends in a small sign whose form two readings do not settle; the plate's own account in its volume says that the birds it tells of turned out to be males and that the drawing was taken from one of them | where the sign stands, in plain words (`where`); what each of two readers made of it, in plain words and without the sign itself (`readings`); `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, each with what it gives (`gives`: `males`, `drawn`, and `alike` where the note has the account's words on the sexes) | "A small sign stands …. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate's own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex." |
 | `file-put-back` | a file of Wikimedia Commons whose page lists three or more versions of its file, where the entry of the current version says in words that it is the first one again; the record quotes that entry's words under `pageSays.changed` | the versions that the file history lists, the newest first (`entries`), each with its time (`when`), its size (`size`) and the first words of its entry (`words`), and with nothing else: never the name of an account; `quotes`: one quote of the field `file history`, the current entry's words | "The page of this plate lists … versions of its file. By its own entry in the file history the current one is the first version again, with the first one's size. No sentence of the page says that the picture itself was changed." |
 | `lettering-not-quoted` | its credit names nobody and its record quotes no lettering as read on the plate, because two readings of the scan, made apart, found no lettering on it; its ground rests on no maker | its form (`form`: `scan-letters-nobody`) and what each of two readers of the scan looked at and found, in plain words and with no letter (`readings`); it quotes no page | "The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody." |
+| `figure-by-page-note` | a file of Wikimedia Commons whose sheet shows birds of more than one kind and whose scan bears no caption that names any of them; its page has no word for where a figure stands and says which figure is which only in notes laid on the picture, each with its box in numbers | the half of the picture in which the box of the card's note lies wholly (`figure`), which the import reckons from the quoted numbers; what each of two readers found lettered on the scan, with no letter (`readings`); `quotes` of the page's field `Annotations`: the laid-on note that names the card's bird, as the record quotes it under `read.name`, and one that names another bird of the sheet, as the record quotes it under `read.also` | "The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card's bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the … half of the sheet.", with the half |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5978,6 +5979,48 @@ and the site says a second wording, the first without its sentence on a small li
 print: "The page of this plate names … as its author and describes that one as "…"; it does
 not say what that one did for this plate. Who drew the bird is not known." No plate came in
 with the kind itself.
+### Which figure is the card's bird, by a note that the page lays on the picture
+
+**`figure-by-page-note`** (answered on 17 December 2026) is for a file of Wikimedia Commons
+whose sheet shows birds of more than one kind, as its record tells it under `also`, and whose
+scan bears no caption that names any of them. `which-figure`, where it rests on the page, asks
+for the page's word for where the card's figure stands and for where the other stands. This
+page has no such word: it says which figure is which only in the notes it lays on the picture
+(its field `Annotations`), each with its box in numbers.
+
+```json
+"also": ["<the other bird of the sheet>"],
+"read": { "name": [{ "field": "Annotations", "words": "594 9 1130 1223 2034 2616 English: <the note's words, with a name of the card>" }],
+          "also": [{ "field": "Annotations", "words": "210 830 1288 1782 2034 2616 English: <the note's words, with the other bird>" }] },
+"notes": [{ "kind": "figure-by-page-note", "figure": "upper",
+            "readings": ["<what the first reader found lettered on the scan, in plain words>", "<what the second found>"],
+            "quotes": [{ "field": "Annotations", "words": "594 9 1130 1223 2034 2616 English: <the note for the card's bird>" },
+                       { "field": "Annotations", "words": "210 830 1288 1782 2034 2616 English: <the note for the other bird>" }] }]
+```
+
+A laid-on note is quoted as the page gives it: six whole numbers, the note's box (x, y, width
+and height) and the width and height of the whole picture, and then the note's words
+(`LAID_ON_NOTE` in the import). The quoted notes are of one picture. ONE of them names the
+card's bird, by its scientific or its English name, and is a quote the record has under
+`read.name`; another names a bird that the record gives under `also` and is a quote the record
+has under `read.also`. `figure` is the half of the picture (`upper`, `lower`, `left` or `right`)
+in which the box of the card's note lies wholly, and the import reckons it from the quoted
+numbers (`halves_of()`): it refuses another half, a box that reaches across the picture's
+middle both ways, and a box of the other bird's note that lies wholly in the same half.
+`readings` is what each of two readers found lettered on the scan, in plain words and with no
+letter.
+
+What each refusal reads: a caption on the scan is looked for in every entry of `read.name` and
+of `read.also` that is marked `"on": "plate"`, and a sheet whose lettering tells of its figures
+among the record's other notes (`which-figure`, `one-figure-of-several`, `other-kind-left-out`,
+`second-figure-not-named`). The import also refuses the note on a leaf of a book, on a record
+that names no other bird, with a quote of another field or another page, and with anything
+else in it.
+
+The credit is given the half, and its sentence says that the sheet shows birds of more than
+one kind, that the scan bears no caption that names any of them, and that which figure is this
+card's bird is said by the page alone, in a note laid on the picture whose box lies in that
+half. It never says that the figure is the card's bird. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

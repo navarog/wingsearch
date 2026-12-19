@@ -92,6 +92,7 @@ import {
   NOTE_SEX_SIGN_NOT_QUOTED,
   NOTE_FILE_PUT_BACK,
   NOTE_LETTERING_NOT_QUOTED, NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING,
+  NOTE_FIGURE_BY_PAGE_NOTE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2773,6 +2774,31 @@ describe('historical plates', () => {
           expect(groundFacts(noted(named), words => words === NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING ? lost : words)).toEqual([told])
         })
       })
+      // Which figure of a sheet is the card's bird, by a note that the page lays on the picture (answered on
+      // 17 December 2026).
+      describe('which figure of a sheet is the card\'s bird, by a note that the page lays on the picture', () => {
+        const laidOn: PlateNote = { kind: 'figure-by-page-note', figure: 'upper' }
+        const told = 'The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is '
+          + 'this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the '
+          + 'upper half of the sheet.'
+
+        it('says that the page alone says which figure is the card\'s bird, and in which half the note\'s box lies', () => {
+          expect(groundFacts(noted(laidOn), english)).toEqual([told])
+          expect(NOTE_FIGURE_BY_PAGE_NOTE.match(/\{\w+\}/g)).toEqual(['{figure}'])
+        })
+
+        it('does not say that the figure is the card\'s bird for certain, or that the other bird is not in the picture', () => {
+          expect(NOTE_FIGURE_BY_PAGE_NOTE).not.toMatch(/for certain|other bird is not/)
+        })
+
+        it('puts the half where a language has it, and is English where the half\'s place is lost', () => {
+          const german = 'Welche Figur der Vogel dieser Karte ist, sagt allein die Seite: in der {figure} Hälfte.'
+          expect(groundFacts(noted(laidOn), words => words === NOTE_FIGURE_BY_PAGE_NOTE ? german : words))
+            .toEqual(['Welche Figur der Vogel dieser Karte ist, sagt allein die Seite: in der upper Hälfte.'])
+          const lost = 'Welche Figur der Vogel dieser Karte ist, sagt allein die Seite.'
+          expect(groundFacts(noted(laidOn), words => words === NOTE_FIGURE_BY_PAGE_NOTE ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3521,7 +3547,7 @@ describe('historical plates', () => {
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
           'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
-          'lettering-not-quoted']
+          'lettering-not-quoted', 'figure-by-page-note']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

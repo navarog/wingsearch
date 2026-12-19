@@ -4556,6 +4556,29 @@ one that quotes none is refused,
 with ONE note of the kind it passes,
 and with the note twice,
 with a note of another kind or on the artist ground it is refused.
+It runs the import on the kind for which figure of a sheet is the card's bird by a note that the page lays on the picture,
+on a file of the pack that is made a sheet of two birds whose record quotes the page's two laid-on notes:
+which passes with the half in its credit,
+and is refused with another half than the box of the card's note lies in,
+with a box that reaches across the picture's middle both ways,
+with a box of the other bird's note that lies wholly in the same half,
+with a half that is none or with no half,
+with a quote of another field of the page,
+with a quote without its numbers,
+with notes of two pictures,
+with a box that reaches out of its picture,
+with no note or with two notes that name the card's bird,
+with a note for the card's bird or for the other bird that the record does not quote,
+with no note that names another bird,
+with nothing quoted,
+on a record that quotes a name as read on the plate,
+on a record that names no other bird,
+with one reading,
+with a reading that gives a caption,
+beside the note for which figure the print's lines give,
+with a sentence typed into it,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -24130,6 +24153,53 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   without that note the kind's first form holds,
   in the words it had.
   No plate came in with the form itself.
+  **One more kind of 17 December 2026 says which figure of a sheet is the card's bird where the page says it only by a note that it lays on the picture.**
+  `figure-by-page-note`:
+  which figure of a sheet is the card's bird,
+  by a note that the page lays on the picture (answered on 17 December 2026);
+  the sheet of a file of Wikimedia Commons shows birds of more than one kind,
+  as its record tells it under `also`,
+  the scan bears no caption that names any of them,
+  and the file's own page has no word for where a figure stands:
+  it says which figure is which only in the notes it lays on the picture,
+  each with its box in numbers;
+  the kind for which figure of a sheet is the card's bird asks,
+  where it rests on the page,
+  for the page's word for the card's figure and for the other,
+  which this page does not have;
+  the note quotes two notes of the page's field `Annotations`,
+  each as the page gives it,
+  six whole numbers and then its words:
+  the one that names the card's bird,
+  as the record quotes it under `read.name`,
+  and one that names another bird of the sheet,
+  as the record quotes it under `read.also`;
+  it has what each of two readers found lettered on the scan,
+  in plain words and with no letter,
+  and the half of the picture in which the box of the card's note lies wholly (`figure`),
+  which the import reckons from the quoted numbers (`halves_of()` in `import-plates.py`);
+  the credit is given the half,
+  and its sentence says that the sheet shows birds of more than one kind,
+  that the scan bears no caption that names any of them,
+  and that which figure is this card's bird is said by the page of the plate alone,
+  in a note laid on the picture whose box lies in that half of the sheet.
+  It never says that the figure is the card's bird.
+  **What each refusal reads**:
+  a caption on the scan is looked for in every entry of `read.name` and of `read.also` that is marked `"on": "plate"`;
+  a sheet whose lettering tells of its figures is looked for among the record's other notes (`which-figure`, `one-figure-of-several`, `other-kind-left-out`, `second-figure-not-named`).
+  The import also refuses the note on a leaf of a book,
+  on a record that names no other bird,
+  with another half than the quoted numbers give,
+  with a box that reaches across the picture's middle both ways,
+  with a box of the other bird's note that lies wholly in the same half,
+  with notes of two pictures or a box that reaches out of its picture,
+  with no quoted note or two that name the card's bird,
+  with a note that the record does not quote,
+  with a quote of another field,
+  with one reading or a reading that gives a letter,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FIGURE_BY_PAGE_NOTE` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

@@ -258,6 +258,7 @@ export type PlateNote =
   | { kind: 'sex-sign-not-quoted', where: string }
   | { kind: 'file-put-back', versions: string }
   | { kind: 'lettering-not-quoted' }
+  | { kind: 'figure-by-page-note', figure: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1424,6 +1425,16 @@ export const NOTE_LETTERING_NOT_QUOTED = phrase('The scan that this plate is mad
 export const NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING = phrase('The page of this plate names {author} as its author and describes that one as "{called}"; it does not say what that one did for this plate. Who drew the bird is not known.')
 
 /**
+ * Which figure of a sheet is the card's bird, by a note laid on the picture (answered on
+ * 17 December 2026): the sheet shows birds of more than one kind, the scan bears no caption that
+ * names any of them, and the page of the plate says which figure is which only in notes laid on
+ * the picture. `figure` is the half of the sheet (upper, lower, left or right) in which the box
+ * of the card's note lies. The sentence says that this rests on the page alone.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FIGURE_BY_PAGE_NOTE = phrase('The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1650,6 +1661,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'sex-sign-not-quoted': return { text: NOTE_SEX_SIGN_NOT_QUOTED, place: '{where}', fill: note.where }
     case 'file-put-back': return { text: NOTE_FILE_PUT_BACK, place: '{versions}', fill: note.versions }
     case 'lettering-not-quoted': return { text: NOTE_LETTERING_NOT_QUOTED }
+    case 'figure-by-page-note': return { text: NOTE_FIGURE_BY_PAGE_NOTE, place: '{figure}', fill: note.figure }
     default: return null
   }
 }

@@ -2670,7 +2670,18 @@ FILE_PUT_BACK = 'file-put-back'
 # lettering on the scan, that nothing is quoted and that the credit therefore names nobody; it names no person, says
 # of no line what it is, and does not say that the print itself letters nobody.
 LETTERING_NOT_QUOTED = 'lettering-not-quoted'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED)
+# Which figure of a sheet is the card's bird, by a note laid on the picture (answered on 17 December 2026), for a file
+# of Wikimedia Commons. The sheet shows birds of more than one kind, as its record tells it ("also"), the scan bears
+# no caption that names any of them, and the file's own page has no word for where a figure stands: it says which
+# figure is which only by the notes it lays on the picture (LAID_ON_FIELD), each with its box in numbers. WHICH_FIGURE,
+# where it rests on the page, asks for the page's word for the card's figure and for the other, and this page has
+# none. The note quotes the page's laid-on note that names the card's bird and one that names another bird of the
+# sheet, has what each of two readers found lettered on the scan ("readings"), with no letter, and says in which
+# half of the picture the box of the card's note lies ("figure"), which the import reckons from the quoted numbers.
+# Its sentence says that the scan bears no caption that names a bird, that the page alone says which figure is the
+# card's bird, in a note laid on the picture, and in which half of the sheet that note's box lies.
+FIGURE_BY_PAGE_NOTE = 'figure-by-page-note'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK, LETTERING_NOT_QUOTED, FIGURE_BY_PAGE_NOTE)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10994,6 +11005,122 @@ def lettering_not_quoted_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "form" and "readings", and nothing else: the note quotes no page, and no sentence '
                      f'of it says that the print, and not the scan, letters nobody')
     return found
+
+
+# The field of a file's own page that holds the notes laid on its picture, and one such note as the page gives it: six
+# whole numbers, the note's box (x, y, width, height) and the width and height of the whole picture, and the note's
+# words.
+LAID_ON_FIELD = 'Annotations'
+LAID_ON_NOTE = re.compile(r'(\d+) (\d+) (\d+) (\d+) (\d+) (\d+) (\S.*)', re.S)
+
+
+def halves_of(box):
+    """The halves of the picture that a laid-on note's box lies wholly in, in the words of FIGURES: none where the box
+    reaches across the picture's middle both ways, two where it lies in a corner."""
+    x, y, wide, high, picture_wide, picture_high = box
+    return [half for half, lies in (('upper', 2 * (y + high) <= picture_high), ('lower', 2 * y >= picture_high),
+                                    ('left', 2 * (x + wide) <= picture_wide), ('right', 2 * x >= picture_wide)) if lies]
+
+
+def figure_by_page_note_problems(record, note, kinds):
+    """A note on which figure of a sheet is the card's bird, by a note that the file's own page lays on the picture
+    (FIGURE_BY_PAGE_NOTE, answered on 17 December 2026), for a file of Wikimedia Commons whose sheet shows birds of
+    more than one kind, as its record tells it ("also").
+
+    "quotes" are notes of the plate's own page that are laid on its picture (LAID_ON_FIELD), each as the page gives
+    it (LAID_ON_NOTE: the box in numbers, then the words), all of one picture. ONE of them names the card's bird, by
+    its scientific or its English name, and is a quote the record has for the bird's name ("read.name", with that
+    field); another names a bird that the record gives under "also" and is a quote the record has under "read.also".
+    "figure" is the half of the picture in which the box of the card's note lies wholly (halves_of()), which the
+    import reckons from the quoted numbers; the box of the other bird's note does not lie wholly in that half.
+    "readings" is what each of two readers found lettered on the scan, in plain words and with no letter (the marks
+    of GIVES_LETTERS, and A_LETTER_GIVEN): the scan bears no caption that names a bird.
+
+    What each refusal reads. A caption on the scan: every entry of "read.name" and of "read.also" that is marked
+    "on": "plate". A sheet whose figures the print letters or numbers: the record's other notes (WHICH_FIGURE,
+    ONE_FIGURE_OF_SEVERAL, OTHER_KIND_LEFT_OUT, SECOND_FIGURE_NOT_NAMED).
+
+    The credit is given the half. Its sentence says that the sheet shows birds of more than one kind, that the scan
+    bears no caption that names any of them, and that which figure is the card's bird is said by the page alone, in
+    a note laid on the picture whose box lies in that half. It never says that the figure is the card's bird."""
+    kind, found = note['kind'], []
+    figure = note.get('figure')
+    bird, scientific = text(record.get('bird')), text(record.get('scientific'))
+    read = record.get('read') if isinstance(record.get('read'), dict) else {}
+    also = [text(other) for other in record.get('also') or [] if text(other)] if isinstance(record.get('also'), list) else []
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page lays notes on its picture; which figure of '
+                     f'a leaf of a book is the card\'s bird is told by "{WHICH_FIGURE}"')
+    if not also:
+        found.append(f'"notes" ({kind}): the record names no other bird on the sheet ("also"): the note is for a sheet that shows '
+                     f'birds of more than one kind, as its record tells it')
+    on_the_plate = [name for name in ('name', 'also')
+                    if any(isinstance(entry, dict) and entry.get('on') == 'plate' for entry in read.get(name) or [])]
+    if on_the_plate:
+        found.append(f'"notes" ({kind}): the record quotes words as read on the plate for a bird ("read.{on_the_plate[0]}", "on": '
+                     f'"plate"): the note is for a scan that bears no caption that names a bird, and a sheet whose lettering '
+                     f'names its figures is told by "{WHICH_FIGURE}"')
+    beside = [other for other in (WHICH_FIGURE, ONE_FIGURE_OF_SEVERAL, OTHER_KIND_LEFT_OUT, SECOND_FIGURE_NOT_NAMED) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which is for a sheet whose lettering tells of its '
+                     f'figures: this note is for a scan that bears no caption, and the two do not stand together')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", what each of two readers found lettered on the scan, in plain words: two readings')
+    elif any(GIVES_LETTERS.search(reading) or A_LETTER_GIVEN.search(reading.strip()) for reading in readings):
+        found.append(f'"notes" ({kind}): a reading gives a letter (a quotation mark or a square bracket, a capital that does not begin '
+                     f'the reading, a letter that stands alone, a figure): the note is for a scan that bears no caption that names '
+                     f'a bird, and a reading that found lettering is no reading of this kind')
+    if figure not in FIGURES:
+        found.append(f'"notes" ({kind}): "figure", the half of the picture in which the box of the card\'s note lies, one of: '
+                     f'{", ".join(FIGURES)}')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    laid = [LAID_ON_NOTE.fullmatch(quote['words'].strip()) for quote in quotes]
+    if unquoted:
+        pass
+    elif any('in' in quote or text(quote.get('field')) != LAID_ON_FIELD for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are notes that the plate\'s own page lays on its picture ("field": '
+                     f'"{LAID_ON_FIELD}"), and of no other field and no other page')
+    elif not all(laid):
+        found.append(f'"notes" ({kind}): a quote is not a laid-on note as the page gives it: six whole numbers, its box (x, y, width, '
+                     f'height) and the width and height of the whole picture, and then its words')
+    else:
+        boxes = [tuple(int(number) for number in match.groups()[:6]) for match in laid]
+        words = [match.group(7) for match in laid]
+        mine = [at for at, said in enumerate(words) if (scientific and holds_name(said, scientific)) or (bird and holds_name(said, bird))]
+        others = [at for at, said in enumerate(words) if at not in mine and any(holds_name(said, other) for other in also)]
+        of_the_record = lambda name: [(text(entry.get('field')), text(entry.get('words'))) for entry in read.get(name) or [] if isinstance(entry, dict)]
+        if len({box[4:] for box in boxes}) != 1 or any(box[0] + box[2] > box[4] or box[1] + box[3] > box[5] for box in boxes):
+            found.append(f'"notes" ({kind}): the quoted notes are not laid on one picture (their last two numbers, the width and height '
+                         f'of the whole picture, differ), or a box reaches out of its picture')
+        elif len(mine) != 1:
+            found.append(f'"notes" ({kind}): {len(mine)} quoted notes name the card\'s bird ({scientific or bird}), not ONE: the note '
+                         f'quotes the one laid-on note of the page that names this card\'s bird')
+        elif (LAID_ON_FIELD, text(quotes[mine[0]]['words'])) not in of_the_record('name'):
+            found.append(f'"notes" ({kind}): the laid-on note that names the card\'s bird is no quote the record has for the bird\'s name '
+                         f'("read.name", with the field "{LAID_ON_FIELD}"): the note quotes it as the record does')
+        elif not others:
+            found.append(f'"notes" ({kind}): no quoted note names another bird of the sheet ({", ".join(also) or "under also"}): the note '
+                         f'quotes the page\'s laid-on note for the card\'s bird and one for another bird, so that the two boxes can be '
+                         f'held against each other')
+        elif not any((LAID_ON_FIELD, text(quotes[at]['words'])) in of_the_record('also') for at in others):
+            found.append(f'"notes" ({kind}): the laid-on note that names another bird of the sheet is no quote the record has for that '
+                         f'bird ("read.also", with the field "{LAID_ON_FIELD}"): the note quotes it as the record does')
+        elif figure in FIGURES:
+            halves = halves_of(boxes[mine[0]])
+            if figure not in halves:
+                found.append(f'"notes" ({kind}): the box of the card\'s note does not lie wholly in the {figure} half of the picture '
+                             f'(by its numbers it lies wholly in: {", ".join(halves) or "no half"}): "figure" is the half that the '
+                             f'quoted numbers give, and a box that reaches across the middle both ways says no half')
+            elif any(figure in halves_of(boxes[at]) for at in others):
+                found.append(f'"notes" ({kind}): the box of another bird\'s note lies wholly in the {figure} half too: the two boxes do '
+                             f'not tell the figures apart by that half')
+    if set(note) - {'kind', 'figure', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "figure", "readings" and "quotes", and nothing else: no sentence says that the figure '
+                     f'is the card\'s bird, and the page\'s other words stay on the page')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11426,6 +11553,9 @@ def notes_problems(record):
         elif kind == LETTERING_NOT_QUOTED:
             # Which form the note has and what each of two readings of the scan found: no letter, no place of a line and no page.
             found += lettering_not_quoted_problems(record, note, kinds)
+        elif kind == FIGURE_BY_PAGE_NOTE:
+            # The page's notes laid on the picture, the half that the box of the card's note lies in, and two readings of the scan.
+            found += figure_by_page_note_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -11605,7 +11735,8 @@ def notes_credit(record):
              SOURCE_SCAN_LICENCE: 'library',
              SECOND_LINE_NOT_READ: 'line',
              SECOND_FIGURE_NOT_NAMED: 'where',
-             SEX_SIGN_NOT_QUOTED: 'where'}
+             SEX_SIGN_NOT_QUOTED: 'where',
+             FIGURE_BY_PAGE_NOTE: 'figure'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

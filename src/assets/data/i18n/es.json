@@ -16321,6 +16321,9 @@
     },
     "The page of this plate names {author} as its author and describes that one as \"{called}\"; it does not say what that one did for this plate. Who drew the bird is not known.": {
       "Translated": null
+    },
+    "The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card's bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.": {
+      "Translated": null
     }
   },
   "parameters": {
