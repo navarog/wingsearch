@@ -3270,6 +3270,11 @@ With files that never answer the first page must be held for its limit and the n
 The next card opened from a page must have its credit when it is shown.
 A file that cannot be fetched must give the plate's place up before the page is shown.
 The credit of every plate that has a map alone under it must be no taller than the room of a late page, thirty cards a test, because no other test opens those pages for it.
+The bird's credit that says the most is opened in every language of the site on a screen 320px wide, six languages a test, and must leave two of its lines free in the room of a late page.
+The browser of these tests sets letters on whole pixels and a visitor's Chrome sets them between pixels,
+where a sentence that fills its lines here takes a line more:
+one of the two lines is that line,
+and the other is the line the room has to spare over the tallest credit.
 While every card with a plate has the part about the bird, no page has a map alone under its plate, and no test of such a page is made.
 And a page that ends with its plate must hold the room of the plate's column from 860px and none below it.
 [credit-room.ts](credit-room.ts) is what a test reads the room of a late credit with:

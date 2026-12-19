@@ -5543,6 +5543,12 @@ Files that do not answer hold the first page for its limit and no page after it,
 The next card opened from a page has its credit when it is shown.
 A file that cannot be fetched gives the plate's place up before the page is shown.
 No credit of a plate with a map alone under it is taller than the room a page holds for a credit that is late.
+The bird's credit that says the most leaves two of its lines free in that room on a screen 320px wide,
+in every language of the site,
+six languages a test:
+one line for what a visitor's browser was measured to set more than the tests' own,
+which sets letters on whole pixels,
+and one to spare.
 And a page that ends with its plate keeps the room of the plate's column from 860px and holds none below it.
 `e2e/credit-room.ts` reads the room of a late credit from an open page, for the tests that hold a credit to it.
 `e2e/ruling-note.spec.ts` holds the note beside a ruling in the four places that show one (see "The note beside a ruling"),
@@ -11198,7 +11204,7 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column, 1144px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
+  The room of the plate's credit is held in that column, 1182px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
   A page that goes on under its plate,
   with the part about the bird or with the bird's map alone,
   holds that room,
@@ -11594,32 +11600,64 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
     From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
     `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
-    The room is the height of the longest credit in any language, where a plate is narrowest: 1144px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
+    The room is the height of the longest credit in any language,
+    where a plate is narrowest,
+    and on a bird's page one line of the credit more:
+    1182px on a bird's page and 282px on a hummingbird's page,
+    whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
     270px wide in a window of 1200 to 1423px and 320px in a wider one,
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
-    The longest of a bird's page is the credit of the Grey Teal's plate (card 293),
-    1030.7px in the column,
+    The longest of a bird's page is the credit of the Grey Teal's plate (card 293).
+    **It was measured in two browsers, in every language of the site (19 Dec 2026), and it is not as tall in both.**
+    The browser that a test run starts by itself sets letters on whole pixels.
+    The whole Chromium of the tests' package sets them between pixels, as a visitor's Chrome does, and a sentence that fills its lines to the last pixel in the first takes a line more in the second.
+    Of the 620 measures of that day,
+    four credits in 31 languages at five sizes of window,
+    the whole Chromium's credit was as tall as the tests' own browser's in 467,
+    one line taller in 146 and two lines taller in 7.
+    In the column,
+    in a window 860px wide and in one 1424px wide,
+    the Grey Teal's credit is 1030.7px in the tests' own browser,
     in Bulgarian,
     German,
     Japanese,
     Lithuanian,
     Polish,
     Brazilian Portuguese and Ukrainian,
-    measured in a window 860px wide and in one 1424px wide (19 Dec 2026).
-    Below 860px it is taller where the plate is narrowest:
-    1143.8px on a phone 320px wide,
+    and 1049.6px in the whole Chromium,
+    in those seven and in Spanish,
+    Italian and European Portuguese.
+    Below 860px it is taller where the plate is narrowest.
+    On a phone 320px wide,
     where the plate is 288px wide,
+    it is 1143.8px in the tests' own browser,
     in sixteen languages,
     German,
     Japanese and Polish among them,
-    955.3px on a phone 390px wide,
-    in Ukrainian,
-    and 823.4px in a window 859px wide,
-    where the plate is 400px wide.
-    A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 113px more than the longest credit takes there.
+    and 1162.6px in the whole Chromium,
+    in those sixteen and in French.
+    On a phone 390px wide it is 955.3px in both browsers, in Ukrainian, and in a window 859px wide, where the plate is 400px wide, 823.4px in both.
+    Of the five languages that came last,
+    Korean,
+    Thai and Hindi come to 1124.9px on the phone 320px wide in the tests' own browser and to 1143.8px in the whole Chromium,
+    and both kinds of Chinese to 1106.1px and to 1124.9px.
+    A page holds one room at every width.
+    **The room is the tallest of those measures, the whole Chromium's 1162.6px, and one line of the credit to spare, 18.85px: 1182px.**
+    In the column it is 132px more than the longest credit takes there in the whole Chromium.
+    Until 19 December 2026 the room of a bird's page was that credit's height in the tests' own browser alone,
+    1144px,
+    which the whole Chromium's credit was a line taller than in seventeen languages:
+    on a phone 320px wide what follows the Grey Teal's plate would have moved down by a line when a late credit came.
+    A hummingbird's room has no line to spare and was measured in the tests' own browser alone.
+    `e2e/credits-gap.spec.ts` holds the room of a bird's page with lines to spare:
+    it opens the bird's credit that says the most in every language of the site on a screen 320px wide and fails where the credit leaves less than two of its lines free in the room,
+    one for the line that a visitor's browser was measured to set more than the tests' own,
+    and one to spare.
+    **A plate import that brings a longer credit measures it in both browsers** (`MEASURE_WHOLE=1` is the whole Chromium in the measure of that day),
+    and that test is red until the room has its line again.
     The Grey Teal's plate is a file of Wikimedia Commons on the ground of the two years,
     whose line says both years,
     it was edited after the cut,

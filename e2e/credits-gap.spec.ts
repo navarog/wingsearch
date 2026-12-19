@@ -538,6 +538,45 @@ for (let first = 0; first < MAPS_ALONE.length; first += MAPS_A_TEST) {
     })
 }
 
+// ---- the longest credit, with lines to spare ----
+
+// e2e/bird-side.spec.ts opens every bird that has the part in every language on a screen 320px wide and holds its
+// credit to the room, to half a pixel. That is a measure of the browser of these tests, which sets letters on whole
+// pixels. A visitor's Chrome sets them between pixels, and a sentence that fills its lines here to the last pixel
+// takes a line more there: measured on the Grey Teal's credit in the whole Chromium of the tests' package, where it
+// is a line taller than here in most languages and two lines taller in one. So the bird's credit that says the most
+// is opened in every language of the site on a screen 320px wide, where a credit is narrowest, and has to leave two
+// of its lines free in the room: one is the line that a visitor's browser was measured to set more, and the other is
+// the line that the room has to spare over the tallest credit.
+const SAYS_THE_MOST = mostFirst(BIRDS)[0]
+const LANGUAGES: string[] = (JSON.parse(repo('i18n/languages.json')) as { code: string }[]).map(language => language.code)
+const LANGUAGES_A_TEST = 6
+const LINES_TO_SPARE = 2
+for (let first = 0; SAYS_THE_MOST && first < LANGUAGES.length; first += LANGUAGES_A_TEST) {
+  const codes = LANGUAGES.slice(first, first + LANGUAGES_A_TEST)
+  test(`the bird’s credit that says the most leaves two of its lines free in the room for a late credit, on a screen 320px wide (${SAYS_THE_MOST.name}: ${codes.join(', ')})`,
+    async ({ page, isMobile }) => {
+      test.skip(isMobile, 'one screen: the window is made a phone’s width')
+      test.setTimeout(30_000 + codes.length * 8_000)
+      const found: string[] = []
+      for (const code of codes) {
+        await open(page, SAYS_THE_MOST, code === 'en' ? '' : code)
+        await resizeTo(page, 320, 640)
+        const { lines } = await atRest(page)
+        const held = await roomForALateCredit(page)
+        // A line of the credit, as the stylesheet sets it: the tallest of its parts' lines.
+        const line = await page.locator('.card-page app-page-plate figcaption').evaluate(caption =>
+          Math.max(0, ...Array.from(caption.children).map(part => parseFloat(getComputedStyle(part).lineHeight) || 0)))
+        if (!(line > 0)) found.push(`${code}: no part of the credit says how tall its lines are`)
+        else if (lines + LINES_TO_SPARE * line > held + 0.5) {
+          found.push(`${code}: a credit ${lines}px tall, with lines of ${line}px, leaves ${Math.round((held - lines) * 10) / 10}px of the ${held}px `
+            + `that a page holds for a credit that is late: less than ${LINES_TO_SPARE} lines`)
+        }
+      }
+      expect(found).toEqual([])
+    })
+}
+
 // ---- a page that ends with its plate ----
 
 // Nothing stands under such a plate, so no room is left empty between two things. The page is as it was: from
