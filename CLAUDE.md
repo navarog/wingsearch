@@ -24957,7 +24957,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and its sentence says that the plate letters this card's English name and that this name is what ties the plate to this card,
   which other Latin name the plate letters beside it and that a word of that name was read with a doubt,
   that the page of the plate gives it no name of a bird,
+  because its fields,
+  its tags and its categories hold neither this card's English name nor its scientific name,
+  and a tag that is a word for birds or one word of this card's English name names no one bird by itself,
   and that no page that was read gives this card's scientific name for the plate.
+  The clause on the page's tags stands there since the Brazilian Teal's page was read once more: its tags hold the words "Birds" and "teal".
   It never says that the other Latin name is this card's bird, which bird it means or how old it is.
   **The credit of such a record has no `printedName`** (`printed_name_credit()` in `import-plates.py`):
   the site's sentence for a printed name,

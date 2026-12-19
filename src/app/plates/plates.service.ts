@@ -1460,13 +1460,14 @@ export const NOTE_NAME_TIE_SPECIES_FILE = phrase('The plate letters this bird {l
  * A print that letters this card's own English name, on a page that names no bird (answered on
  * 19 December 2026): `name` is the English name as the plate letters it and `latin` the other
  * Latin name the plate letters beside it, of which one word was read with a doubt. The English
- * name is what ties the plate to this card: the page of the plate gives it no name of a bird,
- * and no page that was read gives this card's scientific name for the plate. The sentence says
- * so, and never that the other Latin name is this card's bird, which bird it means or how old
+ * name is what ties the plate to this card: the page of the plate gives it no name of a bird
+ * (it holds neither name of the card, and a tag that is a word for birds or one word of the
+ * card's English name names no one bird by itself), and no page that was read gives this
+ * card's scientific name for the plate. The sentence says so, and never that the other Latin name is this card's bird, which bird it means or how old
  * it is. Such a credit has no `printedName`: this sentence gives the other Latin name.
  */
 // eslint-disable-next-line max-len
-export const NOTE_ENGLISH_NAME_LETTERED = phrase('The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird, and no page that was read gives this card\'s scientific name for the plate.')
+export const NOTE_ENGLISH_NAME_LETTERED = phrase('The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card\'s English name nor its scientific name, and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. No page that was read gives this card\'s scientific name for the plate.')
 
 /**
  * A name tied in two steps through the plate's own book and a list of names has a second wording

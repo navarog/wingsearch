@@ -5270,7 +5270,7 @@ const NOTE_SENTENCES = {
     'figure-by-page-note': ['NOTE_FIGURE_BY_PAGE_NOTE', 'The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.'],
     'sex-and-age-not-said': ['NOTE_SEX_AND_AGE_NOT_SAID', 'Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.'],
     'name-tie-species-file': ['NOTE_NAME_TIE_SPECIES_FILE', 'The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site\'s own species file takes for this card\'s bird. Against that tie: this card\'s scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write.'],
-    'english-name-lettered': ['NOTE_ENGLISH_NAME_LETTERED', 'The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird, and no page that was read gives this card\'s scientific name for the plate.'],
+    'english-name-lettered': ['NOTE_ENGLISH_NAME_LETTERED', 'The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card\'s English name nor its scientific name, and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. No page that was read gives this card\'s scientific name for the plate.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -13606,6 +13606,13 @@ test('a note says that the English name the plate letters ties it to its card, o
         assert.match(onALeaf.stderr, say('the note is for a file of Wikimedia Commons whose own page names no bird; a leaf of a book that letters the card\'s English name is tied by the text of its own volume '
             + '\\("english-name-ties", "name-tie-book"\\)'))
     })
+    // The site says the kind in one sentence. It says what the page of the plate holds of the card's names, and of a tag
+    // of the page that is a word for birds or one word of the card's English name that it names no one bird by itself:
+    // a page of such a plate can have such tags, and "no name of a bird" alone would say more than was read.
+    const [, sentence] = NOTE_SENTENCES[KIND]
+    assert.deepEqual(sentence.match(/\{\w+\}/g), ['{name}', '{latin}'])
+    assert.match(sentence, /The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card's English name nor its scientific name, and a tag that is a word for birds or one word of this card's English name names no one bird by itself\. No page that was read gives this card's scientific name for the plate\.$/)
+    assert.doesNotMatch(sentence, /no name of a bird[,.]/, 'the sentence says that the page gives no name of a bird without its clause on the page\'s tags')
 })
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed

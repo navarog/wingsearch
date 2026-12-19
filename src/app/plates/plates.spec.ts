@@ -2858,7 +2858,10 @@ describe('historical plates', () => {
         const lettered: PlateNote = { kind: 'english-name-lettered', name: 'EXAMPLE BIRD', latin: 'Avis exemplaris (Gm.)' }
         const told = 'The plate letters this card\'s English name, EXAMPLE BIRD, and that name is what ties the plate to this card. '
           + 'Beside it the plate letters another Latin name, Avis exemplaris (Gm.), of which one word was read with a doubt. '
-          + 'The page of this plate gives it no name of a bird, and no page that was read gives this card\'s scientific name for the plate.'
+          + 'The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither '
+          + 'this card\'s English name nor its scientific name, '
+          + 'and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. '
+          + 'No page that was read gives this card\'s scientific name for the plate.'
 
         it('says that the English name is the tie, which other Latin name the plate letters, and that no page names the bird', () => {
           expect(groundFacts(noted(lettered), english)).toEqual([told])
