@@ -773,7 +773,7 @@ The flavour text of some birds holds such a letter as the bird's name does:
 with the test pointed at such a bird,
 a count made in every text of the page was one too many in the flavour text on a device with Latin fonts alone,
 and right on a device with a font for the letter.
-**A test that counts a family's glyphs in a text is run once in such a browser before it is handed over.**
+**A test that counts a family's glyphs in a text is run once in such a browser before it is merged.**
 
 [marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
 A reader of the Kea's page saw "Maōri" where the text says "Māori".

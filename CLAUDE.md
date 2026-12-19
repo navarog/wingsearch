@@ -17285,7 +17285,7 @@ Hindi has Noto Sans Devanagari, from `@fontsource-variable/noto-sans-devanagari`
   **What the account cannot tell on a device without a font for a script is a box inside a stretch that a font holds**,
   for a character that the font's rule has lost:
   `test/fonts.test.mjs` holds the rule's range to the file's characters on every machine.
-  **A test that counts a family's glyphs in a text is run once in a browser that has Latin fonts alone before it is handed over**: `e2e/README.md` says how such a browser is made.
+  **A test that counts a family's glyphs in a text is run once in a browser that has Latin fonts alone before it is merged**: `e2e/README.md` says how such a browser is made.
 - **What a Japanese page looks like with it** was looked at in the tests' browser alone:
   a name and a heading are bold where the device's font drew them at its one weight,
   and the texts are Noto Sans JP's letters.
