@@ -4986,6 +4986,30 @@ with the form itself, and the rule is shown on a changed copy of a file of the p
 made-up file page. The Willie-Wagtail's plate (card 356) carries a note of this form since
 16 December 2026, which came into the pack with it.
 
+**`file-data-software` has one more form, for a page whose field "Other versions" lists files
+taken out of the picture** (answered on 17 December 2026). The kind is for a page that says
+nothing of a change, and `check-fetched.py` refuses the note where the fetched page has a field
+"Other versions", because that field is one of the two places where a page says what was
+changed. A page can have the field and say no change in it: it lists files that were taken out
+of the picture, one for each bird of a sheet. The note then quotes that field, whole, beside
+its rows:
+
+```json
+"notes": [{ "kind": "file-data-software",
+            "quotes": [{ "field": "embedded data", "row": "Software used", "words": "A Photo Editor 10.0" },
+                       { "field": "Other versions", "words": "This image has multiple extracted files: A bird.jpg Another bird.jpg" }] }]
+```
+
+The import takes one such quote: its words say that the picture has extracted files
+(`EXTRACTED_FILES`) and hold no word for a change to a picture (`PICTURE_CHANGED`: a word such
+as retouched, cropped, colour or contrast); a field that says what was changed is told by
+`pageSays.changed`, and this note is not for it. **`check-fetched.py` holds the field of the
+fetched page to being, whole, the quoted words**, refuses a quote of a field that the page does
+not have, and refuses the field of a page whose note does not quote it, in the words it had.
+Its sentence on such pages says how many of them have a field that the note quotes whole. The
+credit and its sentence are as without the quote: the page says nothing of a change to the
+picture. No plate came in with the form itself.
+
 **`maker-line-cut-off`: the scan cuts off the line where a book's plates name their makers**
 (answered on 17 December 2026). The kinds for a maker's line that was not read each say whom the
 credit names all the same, the one its page gives (`maker-line-unread`, `maker-not-lettered`), or

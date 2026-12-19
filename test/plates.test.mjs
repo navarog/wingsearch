@@ -13068,6 +13068,45 @@ test('a note says that neither the scan nor what was read on the page says the s
     assert.equal(sentence, 'Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.')
     assert.doesNotMatch(sentence, /\bmale\b|female|adult|young|is a /)
 })
+// One more form of the kind for a file whose embedded data name a program (answered on 17 December 2026), for a page
+// whose field "Other versions" lists files that were taken out of the picture and says nothing of a change to it. The
+// note then quotes that field, whole, beside its rows; the import holds the quoted words to saying that the picture has
+// extracted files and to holding no word for a change, and the check of the fetched files holds them to being all that
+// the field of the fetched page says (shown where that check is tried on a made-up file page). The credit and its
+// sentence are as without the quote. Shown on the made-up plate.
+test('a note of a file whose data name a program quotes the page\'s field of other versions, where it lists files taken out of the picture', needsPython, async () => {
+    const KIND = 'file-data-software'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const takenOut = { field: 'Other versions', words: 'This image has multiple extracted files: A bird.jpg Another bird.jpg' }
+    const asThePackHasIt = () => {}
+    const withTheField = (change = asThePackHasIt) => plate => { plate.notes = [structuredClone(MADE_UP_NOTES[KIND])]; plate.notes[0].quotes.push(structuredClone(takenOut)); change(plate.notes[0], plate) }
+    const source = read(script)
+    assert.match(source, /^OTHER_VERSIONS_FIELD = CHANGED_WHERE\[1\]$/m, 'the field is the one of the two places where a page says what was changed')
+    assert.match(source, /^EXTRACTED_FILES = re\.compile\(r'\\bextracted \(\?:files\?\|images\?\)\\b', re\.I\)$/m, 'the words by which such a field lists files taken out of the picture')
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // With the field quoted the note passes, and the credit is what it is without the quote.
+        const taken = await tried(withTheField())
+        assert.equal(taken.code, 0, taken.stderr)
+        const plain = await tried(plate => { plate.notes = [structuredClone(MADE_UP_NOTES[KIND])] })
+        assert.equal(plain.code, 0, plain.stderr)
+        assert.deepEqual(taken.written.credits[MADE_UP_ID].notes, plain.written.credits[MADE_UP_ID].notes)
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), taken.written.credits[MADE_UP_ID].notes[0])
+        // And the rule can fail.
+        await refused([
+            ['a field that does not list files taken out of the picture', withTheField(note => { note.quotes.at(-1).words = 'A newer scan of the same plate' }),
+                say('the words quoted from the field "Other versions" do not say that the picture has extracted files: the note quotes that field only where it lists files that were taken out of the picture')],
+            ['a field that lists such files and speaks of a change', withTheField(note => { note.quotes.at(-1).words = 'This image has multiple extracted files: A bird (retouched).jpg' }),
+                say('the words quoted from the field "Other versions" hold a word for a change to a picture \\(\'retouch\'\\): the note is for a page that says nothing of a change')],
+            ['a field that lists a cropped file', withTheField(note => { note.quotes.at(-1).words = 'This image has an extracted image: A bird (cropped).jpg' }),
+                say('the words quoted from the field "Other versions" hold a word for a change to a picture \\(\'crop\'\\)')],
+            ['the field quoted twice', withTheField(note => { note.quotes.push(structuredClone(takenOut)) }), say('one quote of the field "Other versions", which holds all that the field says')],
+            ['the field on a record that says what its page says was changed', withTheField((note, plate) => { plate.pageSays.changed = { words: 'Cropped and colour-corrected', where: 'Other versions' } }),
+                say('the record says that its page lists another version of the file or says what was changed')],
+            ['a quote of another field', withTheField(note => { note.quotes.at(-1).field = 'Description' }),
+                say('the words quoted are rows of the table of the file\'s embedded data on the plate\'s own page')],
+        ])
+    })
+})
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed
 // with a scientific name, and the volume's list of plates has that name with the plate's number. The note holds the
@@ -16701,6 +16740,21 @@ test('a record that says nothing of a second version of its file is refused when
         assert.match(withANote(filePage(1, true, field + table([SOFT])), software()).stderr,
             new RegExp(`^${id} notes \\(file-data-software\\): the fetched page has a field "Other versions": the note is for a file whose page lists one version `
                 + 'and says nothing of a change .*\\n1 problem\\(s\\)\\.\\n$'))
+        // (answered on 17 December 2026) One more form: where the note quotes the page's field "Other versions", whole,
+        // and that field lists files that were taken out of the picture, the page passes, and the script says how many
+        // such pages there are; a field that says more than the note quotes, and a quote of a field that the page does
+        // not have, are refused.
+        const TAKEN_OUT = 'This image has multiple extracted files: A bird.jpg Another bird.jpg'
+        const fieldQuoted = { field: 'Other versions', words: TAKEN_OUT }
+        const withTheField = withANote(filePage(1, true, otherVersions(TAKEN_OUT) + table([SOFT])), software(fieldQuoted))
+        assert.equal(withTheField.status, 0, withTheField.stderr)
+        assert.match(withTheField.stdout, / 1 pages of files whose embedded data name a program list one version and have no field of other versions, or a field that the note quotes whole \(1 of them\)\./)
+        assert.doesNotMatch(unchangedPage.stdout, /a field that the note quotes whole/)
+        assert.match(withANote(filePage(1, true, otherVersions(`${TAKEN_OUT} A third bird.jpg`) + table([SOFT])), software(fieldQuoted)).stderr,
+            new RegExp(`^${id} notes \\(file-data-software\\): the field "Other versions" of the fetched page is not, whole, the words the note quotes from it `
+                + '\\(\'This image has multiple extracted files: A bird\\.jpg Another bird\\.jpg\'\\): the note quotes all that the field says ', 'm'))
+        assert.match(withANote(filePage(1, true, table([SOFT])), software(fieldQuoted)).stderr,
+            /notes \(file-data-software\): the fetched page has no field "Other versions", and the note quotes 'This image has multiple extracted files: A bird\.jpg Another bird\.jpg' from it /)
         // a quoted keyword on a page whose table has no row of keywords, one that is only a part of an item of the
         // row's list, the name of the row that an item of the list gives, and a row of the software with another value;
         const NO_KEYWORD = /notes \(file-data-software\): the row 'Keywords' of the table of the file's embedded data on the fetched page has no keyword 'retouch'/

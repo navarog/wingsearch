@@ -73,7 +73,9 @@ this script finds the row in the table of the fetched page, by its name and its 
 merely its words somewhere on the page. The row "Keywords" holds a list, and a note quotes one
 keyword of it: this script finds that keyword as one whole item of the row's list. A record with the note for a file whose embedded data name
 a program while its page says nothing of a change ("file-data-software") is held to that page: its
-file history lists one version, it has no field "Other versions", and the comment of the version
+file history lists one version, it has no field "Other versions" (or, answered on 17 December
+2026, a field that lists files taken out of the picture, which the note then quotes whole: the
+field of the fetched page is, whole, the quoted words), and the comment of the version
 that the note quotes (the field "file history") stands in the file history's one entry. Where such
 a note quotes the file itself, with the address of the record's scan (answered on 16 December
 2026: a page that shows no table of the file's embedded data), this script finds the quoted words
@@ -1057,7 +1059,7 @@ def main():
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
-    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = unchanged_pages = 0
+    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = unchanged_pages = fields_quoted = 0
     held = decisions.get('held', {})
     for key, record in records.items():
         address = record['fetched']['page']['address']
@@ -1137,9 +1139,23 @@ def main():
             if versions(raw) != 1:
                 problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the file history of the fetched page lists {versions(raw)} version(s): the note '
                                 f'is for a file whose page lists one version and says nothing of a change ({address})')
-            if other_versions(raw) is not None:
+            # (answered on 17 December 2026) One more form: the note quotes the page's field "Other versions", whole, where
+            # that field lists files that were taken out of the picture and says nothing of a change to it. The field of
+            # the fetched page is then, whole, the quoted words; a field that the note does not quote is refused as before.
+            versions_field = other_versions(raw)
+            taken_out = [str(entry.get('words', '')) for entry in software.get('quotes') or []
+                         if isinstance(entry, dict) and entry.get('field') == 'Other versions' and 'in' not in entry]
+            if versions_field is not None and not taken_out:
                 problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page has a field "Other versions": the note is for a file whose '
                                 f'page lists one version and says nothing of a change ({address})')
+            elif versions_field is not None and squash(taken_out[0]) != squash(versions_field):
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the field "Other versions" of the fetched page is not, whole, the words '
+                                f'the note quotes from it ({taken_out[0]!r}): the note quotes all that the field says ({address})')
+            elif versions_field is None and taken_out:
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page has no field "Other versions", and the note quotes '
+                                f'{taken_out[0]!r} from it ({address})')
+            elif taken_out:
+                fields_quoted += 1
             entries = history_entries(raw)
             for entry in software.get('quotes') or []:
                 if isinstance(entry, dict) and entry.get('field') == HISTORY_FIELD and 'in' not in entry:
@@ -1263,7 +1279,8 @@ def main():
           f'{histories} file histories list the number of versions their records say.'
           + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
           + (f' {beside} fields of the records of books that speak of rights beside their statement are quoted or named by the plates\' records.' if beside else '')
-          + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
+          + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions'
+             + (f', or a field that the note quotes whole ({fields_quoted} of them)' if fields_quoted else '') + '.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
           + (f' {persons} pages of persons that notes quote for a maker whom a signature names have the name the credit gives.' if persons else '')

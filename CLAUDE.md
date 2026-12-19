@@ -3018,6 +3018,8 @@ on a page with a field "Other versions",
 with a quoted keyword that is no item of the list that the page's row of keywords holds,
 with a row of the software of another value,
 and with a comment that the file history's entry does not hold.
+It passes there as well where the made-up page has a field "Other versions" that lists files taken out of the picture and the note quotes that field whole,
+and is refused where the field says more than the note quotes and where the page has no such field.
 It runs the import on the kind for a name that a printed catalogue's list of names ties,
 against the page of the scan,
 on a file of the pack that was found by the bird's name,
@@ -4598,6 +4600,16 @@ with a sex in a field of its own,
 with a sentence that says an age,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the one more form of the kind for a file whose embedded data name a program,
+on the made-up plate,
+with the page's field "Other versions" quoted beside the note's rows:
+which passes with the credit it has without the quote,
+and is refused with a field that does not list files taken out of the picture,
+with a field that lists such files and speaks of a change,
+with a field that lists a cropped file,
+with the field quoted twice,
+on a record that says what its page says was changed,
+and with a quote of another field.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -22741,6 +22753,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its second wording is a row of the translators' sheets that no language has translated (`NOTE_FILE_DATA_SOFTWARE_FILE` in `plates.service.ts`).
   No plate came in with the form itself.
   The Willie-Wagtail's plate (card 356) carries a note of this form since 16 December 2026, which came into the pack with it.
+  **The kind for a file whose embedded data name a program has one more form** (answered on 17 December 2026),
+  for a page whose field "Other versions" lists files that were taken out of the picture and says nothing of a change to it.
+  The kind is for a page that says nothing of a change,
+  and `check-fetched.py` refuses the note where the fetched page has a field "Other versions",
+  which is one of the two places where a page says what was changed.
+  In this form the note quotes that field,
+  whole,
+  beside its rows:
+  the import takes one such quote,
+  whose words say that the picture has extracted files (`EXTRACTED_FILES` in `import-plates.py`) and hold no word for a change to a picture (`PICTURE_CHANGED`),
+  and `check-fetched.py` holds the field of the fetched page to being,
+  whole,
+  the quoted words.
+  It refuses a quote of a field that the page does not have, and the field of a page whose note does not quote it, in the words it had.
+  The credit and its sentence are as without the quote: the page says nothing of a change to the picture.
+  No plate came in with the form itself.
   **Kinds of note that were answered on 17 December 2026** say what a visitor has to be told of a plate that no kind could say.
   `name-tie-catalogue-plate`:
   a name tied through a printed catalogue that enters the very plate;

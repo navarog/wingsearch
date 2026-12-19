@@ -5814,12 +5814,22 @@ def file_own_data_problems(record, note, kinds):
     return found
 
 
+# One more form of FILE_DATA_SOFTWARE (answered on 17 December 2026), for a page that has a field "Other versions"
+# which says nothing of a change: it lists files that were taken out of the picture. The note then quotes that field,
+# whole (OTHER_VERSIONS_FIELD); its words say that the picture has extracted files (EXTRACTED_FILES) and hold no word
+# for a change to a picture (PICTURE_CHANGED). The check of the fetched files holds the quote to being all that the
+# field of the fetched page says, and refuses the field of a page whose note does not quote it, as before. The credit
+# and its sentence are as without the quote: the page says nothing of a change to the picture.
+OTHER_VERSIONS_FIELD = CHANGED_WHERE[1]
+EXTRACTED_FILES = re.compile(r'\bextracted (?:files?|images?)\b', re.I)
 def file_data_software_problems(record, note, kinds):
     """A note on a file whose embedded data name a program while its page says nothing of a change (FILE_DATA_SOFTWARE,
     answered on 13 December 2026). "quotes" are of the plate's own page: rows of the table of the file's embedded data,
     each with the field EMBEDDED_FIELD, its name under "row" and its value as its words, one of which names the
     software (SOFTWARE_ROW) and the others a time (DATA_TIME_ROWS) or keywords (KEYWORD_ROWS); and at most one quote
-    of the file history (HISTORY_FIELD), the comment of the file's one version. The record says nothing of another
+    of the file history (HISTORY_FIELD), the comment of the file's one version; and, in one more form, one quote of
+    the page's field "Other versions" (OTHER_VERSIONS_FIELD), whole, where that field lists files that were taken out
+    of the picture (EXTRACTED_FILES) and has no word for a change (PICTURE_CHANGED). The record says nothing of another
     version of the file and quotes no change: a file whose page lists a second version, or says what was changed, is
     told by "pageSays", and this note is not for it. The note holds nothing else: what a look at the picture found
     is no part of a record, and a credit never says that a picture was changed or that it was not."""
@@ -5829,9 +5839,11 @@ def file_data_software_problems(record, note, kinds):
     if not unquoted:
         quotes, rows = note_quotes(note), embedded_quotes(note)
         history = [quote for quote in quotes if text(quote.get('field')) == HISTORY_FIELD and 'in' not in quote]
+        # (one more form) a quote of the page's field "Other versions", whole, where it lists files taken out of the picture
+        taken_out = [quote for quote in quotes if text(quote.get('field')) == OTHER_VERSIONS_FIELD and 'in' not in quote]
         named = [quote.get('row') for quote in rows]
         allowed = (SOFTWARE_ROW,) + DATA_TIME_ROWS + KEYWORD_ROWS
-        if len(rows) + len(history) != len(quotes):
+        if len(rows) + len(history) + len(taken_out) != len(quotes):
             found.append(f'"notes" ({kind}): the words quoted are rows of the table of the file\'s embedded data on the plate\'s own page '
                          f'("field": "{EMBEDDED_FIELD}", with the row\'s name under "row") and, where the note quotes it, the comment of the '
                          f'file\'s one version ("field": "{HISTORY_FIELD}"): the note says what the file\'s data name and quotes nothing else')
@@ -5846,6 +5858,16 @@ def file_data_software_problems(record, note, kinds):
             found.append(f'"notes" ({kind}): a row of the file\'s embedded data is quoted twice: each row once')
         elif len(history) > 1:
             found.append(f'"notes" ({kind}): one quote of the file history, the comment of the file\'s one version')
+        elif len(taken_out) > 1:
+            found.append(f'"notes" ({kind}): one quote of the field "{OTHER_VERSIONS_FIELD}", which holds all that the field says')
+        elif taken_out and not EXTRACTED_FILES.search(taken_out[0]['words']):
+            found.append(f'"notes" ({kind}): the words quoted from the field "{OTHER_VERSIONS_FIELD}" do not say that the picture has '
+                         f'extracted files: the note quotes that field only where it lists files that were taken out of the picture; '
+                         f'a field that says what was changed is told by "pageSays.changed", and this note is not for it')
+        elif taken_out and PICTURE_CHANGED.search(taken_out[0]['words']):
+            found.append(f'"notes" ({kind}): the words quoted from the field "{OTHER_VERSIONS_FIELD}" hold a word for a change to a '
+                         f'picture ({PICTURE_CHANGED.search(taken_out[0]["words"]).group(0)!r}): the note is for a page that says '
+                         f'nothing of a change, and a field that speaks of one is told by "pageSays.changed"')
     says = record.get('pageSays') or {}
     if says.get('versions', 1) != 1 or 'turned' in says or 'changed' in says:
         found.append(f'"notes" ({kind}): the record says that its page lists another version of the file or says what was changed '
