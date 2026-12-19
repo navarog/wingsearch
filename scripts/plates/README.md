@@ -3399,6 +3399,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `author-no-maker` | a leaf of a book on a ground that rests on those who painted or drew the plate, whose book record names the book's author beside the painter, with years of the author that end later than the ground takes | two quotes: the author's value of the creators' field of the record of the book, whole, and one line of the title page, from a text of the scan of the plate's own book, which names the author for the book and the credit's artist for its pictures; nothing else | "The record of this plate's book names the book's author beside the painter, with the author's years, …: the author died later than …. By the book's title page, as a machine read it, the author wrote the book and its illustrations in colour are the painter's. Nothing that was read says that the author drew or painted for the book, and the plate's ground counts those who painted or drew the plate." |
 | `english-name-ties` | a leaf of a book, or of a volume of a journal, whose print letters the card's English name, where the text of its own volume gives the bird of that name another scientific name, a race's name, and has the card's scientific name nowhere | `name`, the lettered name, which is the card's English name; `latin`, the volume's scientific name for the bird, of three words; `readings`, the print's lettering twice, alike; `quotes`: words of ONE text of the scan of the plate's own volume, each as the record quotes it under `read.name`, which hold the English name beside `latin` and call the bird one of two races of one species, and the words of the page of Wikispecies for the card's scientific name that give the English name | "The print letters this bird …, which is this card's English name, and that name is what ties the plate to its card. The text of the plate's own volume gives the bird of that name another scientific name than this card's, …, and calls it one of two races of one species. This card's scientific name stands nowhere in that volume, as a machine read its scan, and no page that was read says that the volume's name is this card's bird." |
 | `colourist-not-told` | a leaf of a book whose own text says that its plates were printed as lithographs and names two who coloured them, without saying which of the two coloured this plate, where neither is lettered on it | `readings`, what each of two readers found lettered on the scan beside the picture, in plain words, with no name; `quotes`: words of a text of the scan of the plate's own book that say that the plates were printed as lithographs, and words of it that say that they were coloured and by whom, which name two and speak of no one plate | "The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it." |
+| `name-tie-account` | a file of Wikimedia Commons whose record ties the lettered name by the list of Wikispecies (`name-tie-list`), where the plate's own account in the same volume, read in the text of a scan as a machine read it, is headed with that name, says that the bird is the species that was described under the card's scientific name and lists that name, and takes the lettered name wider than the card's bird; the note stands beside the tie by the list, not in its place | the lettered name (`name`), which is the name of the note for the tie by the list, and the plate's lettering of it as each of two readers read it, alike; `quotes` of ONE text of a scan at the Internet Archive, four of which say what they give (`gives`): the heading of the account, whose words begin with the lettered name (`heading`), a line of its list of names that holds the card's scientific name (`names`), words of it that hold the card's scientific name and the lettered name (`says`), and words in which it takes the two names for one bird, with the last word of each (`wider`); the text is a row of a book in the fetch table | "The plate's own account in the same volume is headed …, the name the plate letters. It says that the bird is the species that was described under this card's scientific name, lists that name among its names, and holds the lettered name to be wider than this card's bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5662,6 +5663,47 @@ ground and takes none away**: a colourist of whom nothing says that they coloure
 no maker the record counts, no year of anybody's death is asked for it, and the record's ground
 is held by its own rules, as without the note. No plate came in with the kind itself.
 The Thekla's Lark's plate (card 233) carries the note since 18 December 2026, which came into the pack with it.
+### What the plate's own account says of the name, beside the tie by a list
+
+**`name-tie-account`** (answered on 17 December 2026) is for a file of Wikimedia Commons whose
+record ties the name the plate letters by the list of Wikispecies, in a note `name-tie-list`,
+which stands as it is. The plate's own account in the same volume, read in the text of a scan
+at the Internet Archive as a machine read it, is headed with the lettered name, says that the
+bird is the species that was described under the card's scientific name, and lists that name
+among its names; and it takes the lettered name wider than the card's bird. The kinds for a tie
+through the plate's own book (`name-tie-book`, `name-tie-book-list`, `name-tie-other-book`) are
+for a leaf of a book and stand in the place of every other tie. This kind stands beside the tie
+by the list, not in its place, and is none of the kinds that tie a name.
+
+```json
+"notes": [{ "kind": "name-tie-list", "name": "<the name the plate letters>", "readings": ["…", "…"], "quotes": [ … ] },
+          { "kind": "name-tie-account", "name": "<the same name>",
+            "readings": ["<the plate's lettering of the name, as the first reader read it>", "<as the second reader read it>"],
+            "quotes": [{ "in": "<the address of the text of a scan of the volume>", "words": "<the heading of the account>", "gives": "heading" },
+                       { "in": "<the same text>", "words": "<a line of the account's list of names>", "gives": "names" },
+                       { "in": "<the same text>", "words": "<the account's words on the species>", "gives": "says" },
+                       { "in": "<the same text>", "words": "<the words in which it takes the two names for one bird>", "gives": "wider" }] }]
+```
+
+The name is the name of the note for the tie by the list, the two readings are alike and hold
+it, and the record quotes it as read on the plate. Every quote is of ONE text of a scan at the
+Internet Archive, with that text's address and without a field; a quote without `gives` is more
+of the same account. One quote is the heading, and its words begin with the lettered name. A
+quoted line of the list of names holds the card's scientific name; quoted words of the account
+hold the card's scientific name and the lettered name; and quoted words in which the account
+takes the two for one bird hold the last word of each name. The import refuses the note on a
+leaf of a book, on a record that has no note for the tie by the list, with another name than
+that note's, with words of any other page, with words of two texts, and with anything typed
+into it: no sentence says that the lettered name is this card's bird alone. The import reads no
+fetch table: `test/plates.test.mjs` holds the quoted text to being a row of a book in the
+table, and `check-fetched.py` finds the quoted words in the fetched text.
+
+The credit is given the lettered name, and its sentence says that the plate's own account in
+the same volume is headed with that name, that it says that the bird is the species that was
+described under this card's scientific name and lists that name among its names, that it holds
+the lettered name to be wider than this card's bird, and that the account was read in the text
+of a scan as a machine read it and not on the printed page. It stands after the sentence of the
+tie by the list. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

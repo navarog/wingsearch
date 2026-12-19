@@ -249,6 +249,7 @@ export type PlateNote =
   | { kind: 'author-no-maker', years: string, after: string }
   | { kind: 'english-name-ties', name: string, latin: string }
   | { kind: 'colourist-not-told' }
+  | { kind: 'name-tie-account', name: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1340,6 +1341,16 @@ export const NOTE_RACE_NOT_TOLD_LETTERED = phrase('The plate letters this bird {
 export const NOTE_COLOURIST_NOT_TOLD = phrase('The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it.')
 
 /**
+ * What the plate's own account says of the lettered name, beside the tie by a list of names
+ * (answered on 17 December 2026): the account in the plate's volume is headed with the lettered
+ * name, says that the bird is the species described under the card's scientific name and lists
+ * that name, and takes the lettered name wider than the card's bird. It was read as a machine read
+ * a scan. The sentence never says that the lettered name is this card's bird alone.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_ACCOUNT = phrase('The plate\'s own account in the same volume is headed {name}, the name the plate letters. It says that the bird is the species that was described under this card\'s scientific name, lists that name among its names, and holds the lettered name to be wider than this card\'s bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1553,6 +1564,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'english-name-ties': return { text: NOTE_ENGLISH_NAME_TIES, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
     case 'colourist-not-told': return { text: NOTE_COLOURIST_NOT_TOLD }
+    case 'name-tie-account': return { text: NOTE_NAME_TIE_ACCOUNT, place: '{name}', fill: note.name }
     default: return null
   }
 }

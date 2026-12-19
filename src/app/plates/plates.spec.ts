@@ -85,6 +85,7 @@ import {
   NOTE_MAKER_YEARS_BY_SIGNATURE,
   NOTE_RACE_NOT_TOLD_LETTERED,
   NOTE_COLOURIST_NOT_TOLD,
+  NOTE_NAME_TIE_ACCOUNT,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2556,6 +2557,35 @@ describe('historical plates', () => {
           expect(groundFacts(noted(notTold), words => words === NOTE_COLOURIST_NOT_TOLD ? german : words)).toEqual([german])
         })
       })
+      // What the plate's own account says of the lettered name, beside the tie by a list of names (answered on 17
+      // December 2026).
+      describe('what the plate\'s own account says of the name, beside the tie by a list of names', () => {
+        const byTheAccount: PlateNote = { kind: 'name-tie-account', name: 'Anas gibberifrons' }
+        const told = 'The plate\'s own account in the same volume is headed Anas gibberifrons, the name the plate letters. It says '
+          + 'that the bird is the species that was described under this card\'s scientific name, lists that name among its names, '
+          + 'and holds the lettered name to be wider than this card\'s bird. The account was read in the text of a scan of the '
+          + 'volume as a machine read it; the printed page itself was not read.'
+
+        it('says what the account says and lists, how it was read, and that it holds the lettered name to be wider', () => {
+          expect(groundFacts(noted(byTheAccount), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_ACCOUNT.match(/\{\w+\}/g)).toEqual(['{name}'])
+          expect(NOTE_NAME_TIE_ACCOUNT).not.toMatch(/is this card's bird|this card's bird alone/)
+        })
+
+        it('stands after the sentence of the tie by the list, which is said as without it', () => {
+          const tie: PlateNote = { kind: 'name-tie-list', name: 'Anas gibberifrons' }
+          const facts = groundFacts(noted(tie, byTheAccount), english)
+          expect(facts).toEqual([...groundFacts(noted(tie), english), told])
+        })
+
+        it('puts the name of the account\'s heading where a language\'s own sentence has its place, and is English where the place is lost', () => {
+          const german = 'Der eigene Bericht der Tafel im selben Band ist mit {name} überschrieben.'
+          expect(groundFacts(noted(byTheAccount), words => words === NOTE_NAME_TIE_ACCOUNT ? german : words))
+            .toEqual(['Der eigene Bericht der Tafel im selben Band ist mit Anas gibberifrons überschrieben.'])
+          const lost = 'Der eigene Bericht der Tafel im selben Band nennt den Namen.'
+          expect(groundFacts(noted(byTheAccount), words => words === NOTE_NAME_TIE_ACCOUNT ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3302,7 +3332,7 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told']
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

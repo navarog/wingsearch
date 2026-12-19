@@ -16186,6 +16186,9 @@
     },
     "The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it.": {
       "Translated": null
+    },
+    "The plate's own account in the same volume is headed {name}, the name the plate letters. It says that the bird is the species that was described under this card's scientific name, lists that name among its names, and holds the lettered name to be wider than this card's bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read.": {
+      "Translated": null
     }
   },
   "parameters": {

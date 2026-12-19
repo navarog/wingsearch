@@ -2605,7 +2605,15 @@ ENGLISH_NAME_TIES = 'english-name-ties'
 # (STONE_BY_A_FIRM) and for a firm that the print letters alone (FIRM_LETTERED_ALONE) are for lettering of the
 # print: this kind is for what the book says of all its plates, and names nobody.
 COLOURIST_NOT_TOLD = 'colourist-not-told'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD)
+# What the plate's own account says of the lettered name, beside the tie by a list of names (answered on 17 December
+# 2026), for a file of Wikimedia Commons. The record ties the name the plate letters by the list of Wikispecies
+# (NAME_TIE_LIST). The plate's own account in the same volume, read in the text of a scan as a machine read it, is
+# headed with that name, says that the bird is the species that was described under the card's scientific name and
+# lists that name; it also takes the lettered name wider than the card's bird. The kinds for a tie through the
+# plate's own book (NAME_TIE_BOOK and the kinds beside it) are for a leaf of a book and stand in the place of every
+# other tie: this kind stands beside the tie by the list and is none of NAME_TIES.
+NAME_TIE_ACCOUNT = 'name-tie-account'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10241,6 +10249,95 @@ def colourist_not_told_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "readings" and "quotes", and nothing else: the note names nobody and does not say '
                      f'which of the two coloured this plate')
     return found
+
+
+# What a quote of the plate's own account gives (NAME_TIE_ACCOUNT): its heading, a line of its list of names, its words on
+# the species, and the words in which it takes the two names for one bird.
+ACCOUNT_GIVES = ('heading', 'names', 'says', 'wider')
+
+
+def account_tie_problems(record, note, kinds):
+    """A note on what the plate's own account says of the lettered name, beside the tie by a list of names
+    (NAME_TIE_ACCOUNT, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    The record ties the lettered name by the list of Wikispecies (NAME_TIE_LIST), and that note stands as it is: this
+    note stands beside it, not in its place, and is none of the kinds that tie a name. "name" is the name the plate
+    letters, the name of the note for the tie by the list, as two readings give the lettering alike ("readings") and as
+    the record quotes it as read on the plate. The words quoted ("quotes") are of ONE text of a scan at the Internet
+    Archive ("in": its address), each without a field, and of no other page. Four of them say what they give
+    ("gives"): the heading of the account, whose words begin with the lettered name ("heading", once); a line of the
+    account's list of names that holds the card's scientific name ("names"); words of the account that hold the
+    card's scientific name and the lettered name ("says"); and words in which the account takes the two for one bird,
+    which hold the last word of each name ("wider"). A quote without "gives" is more of the same account.
+
+    The credit is given the lettered name. Its sentence says which name the plate letters, what the account says and
+    lists, that the account was read as a machine read a scan and that the printed page itself was not read, and that
+    the account holds the lettered name to be wider than this card's bird. It never says that the lettered name is
+    this card's bird alone, and no such sentence is typed into the note. That the quoted text is a row of a book in
+    the fetch table is held by test/plates.test.mjs, which reads the table; this script reads none."""
+    kind, found = note['kind'], []
+    name, scientific = text(note.get('name')), text(record.get('scientific'))
+    tie = note_of(record, NAME_TIE_LIST)
+    on_the_plate = [text(entry.get('words')) for entry in (record.get('read') or {}).get('name') or []
+                    if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose name a list of names ties and whose own account '
+                     f'in its volume says more of that name; a leaf of a book is tied by its own book ("{NAME_TIE_BOOK}")')
+    if tie is None:
+        found.append(f'"notes" ({kind}): the record has no note for the tie by the list of names ("{NAME_TIE_LIST}"): the account '
+                     f'stands beside that tie, not in its place, and this note ties no name by itself')
+    readings = note.get('readings')
+    if not name:
+        found.append(f'"notes" ({kind}): "name", the name the plate letters for its bird, which the credit gives')
+    elif tie is not None and lettered(name) != lettered(text(tie.get('name'))):
+        found.append(f'"notes" ({kind}): "name" is {note["name"]!r}, and the note for the tie by the list of names has '
+                     f'{text(tie.get("name"))!r}: the account is quoted for the name that the list ties')
+    elif not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the plate\'s lettering of the name as each of two readers read it: two readings')
+    elif text(readings[0]) != text(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings of the lettered name differ ({readings[0]!r} and {readings[1]!r}): the note is '
+                     f'for a name that two readers read alike')
+    elif lettered(name) not in lettered(readings[0]):
+        found.append(f'"notes" ({kind}): the two readings do not hold {name!r}: the credit gives the name as both readers read it')
+    elif not any(lettered(name) in lettered(words) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that holds {name!r}: the name '
+                     f'the credit gives is a name the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    of_a_scan = lambda quote: 'field' not in quote and SCAN_TEXT.fullmatch(text(quote.get('in'))) is not None
+    giving = lambda what: [quote for quote in quotes if quote.get('gives') == what]
+    last = lambda words: lettered(words).split()[-1] if lettered(words).split() else ''
+    if unquoted or not name or not scientific:
+        pass
+    elif not all(of_a_scan(quote) for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the text of a scan of the plate\'s volume at the {ARCHIVE} ("in": its '
+                     f'address), each without a field, and of no other page: the sentence says what the account says')
+    elif len({text(quote.get('in')) for quote in quotes}) != 1:
+        found.append(f'"notes" ({kind}): the words quoted are of {len({text(quote.get("in")) for quote in quotes})} texts: the account is '
+                     f'quoted from ONE text of a scan, and every quote has that text\'s address')
+    elif any(quote.get('gives') is not None and quote.get('gives') not in ACCOUNT_GIVES for quote in quotes):
+        found.append(f'"notes" ({kind}): a quote says what it gives ("gives") in one of {", ".join(ACCOUNT_GIVES)}, or does not say it: '
+                     f'the heading of the account, a line of its list of names, its words on the species, and the words in which it '
+                     f'takes the two names for one bird')
+    elif len(giving('heading')) != 1 or not lettered(giving('heading')[0]['words']).startswith(lettered(name)):
+        found.append(f'"notes" ({kind}): one quote is the heading of the account ("gives": "heading"), and its words begin with '
+                     f'{name!r}, the name the plate letters: the sentence says that the account is headed with that name')
+    elif not any(holds_name(quote['words'], scientific) for quote in giving('names')):
+        found.append(f'"notes" ({kind}): no quoted line of the account\'s list of names ("gives": "names") holds the card\'s '
+                     f'scientific name, {scientific}: the sentence says that the account lists that name')
+    elif not any(holds_name(quote['words'], scientific) and holds_name(quote['words'], name) for quote in giving('says')):
+        found.append(f'"notes" ({kind}): no quoted words of the account ("gives": "says") hold the card\'s scientific name, '
+                     f'{scientific}, and {name!r}: the sentence says that the account takes the bird for the species that was '
+                     f'described under this card\'s scientific name')
+    elif not any(holds_name(quote['words'], last(scientific)) and holds_name(quote['words'], last(name)) for quote in giving('wider')):
+        found.append(f'"notes" ({kind}): no quoted words of the account ("gives": "wider") hold {last(scientific)!r} and {last(name)!r}, '
+                     f'the last word of each name: the sentence says that the account holds the lettered name to be wider than this '
+                     f'card\'s bird, and the account\'s words that take the two for one bird are quoted for it')
+    if set(note) - {'kind', 'name', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "name", "readings" and "quotes", and nothing else: no sentence that says that the '
+                     f'lettered name is this card\'s bird alone is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -10652,6 +10749,9 @@ def notes_problems(record):
         elif kind == COLOURIST_NOT_TOLD:
             # What two readers found lettered on the scan, and the book's words on the printing of its plates and on the two who coloured them.
             found += colourist_not_told_problems(record, note, kinds)
+        elif kind == NAME_TIE_ACCOUNT:
+            # The lettered name, its two readings, and the account's heading, line of names and words, quoted from ONE text of a scan.
+            found += account_tie_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -10826,7 +10926,8 @@ def notes_credit(record):
              SIGNATURE_IN_DOUBT: 'where',
              FIRM_LETTERED_ALONE: 'firm',
              SEX_BY_BOOK_ENTRY: 'name',
-             ENGLISH_NAME_TIES: 'name'}
+             ENGLISH_NAME_TIES: 'name',
+             NAME_TIE_ACCOUNT: 'name'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

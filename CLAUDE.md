@@ -4347,6 +4347,32 @@ with one reading,
 with words of another page or a field of the record of the book,
 with nothing quoted,
 and twice in a record.
+It runs the import on the kind for what the plate's own account says of a name that a list ties,
+on a file of the pack whose record has a note for the tie by the list of Wikispecies,
+with a made-up account:
+which passes with the lettered name in its credit,
+beside the note for the tie by the list,
+whose sentence and the record's ground are as without it,
+and is refused with a line of the list of names that does not hold the card's scientific name or with none,
+with words of the account that do not hold the card's scientific name or the lettered name,
+without the words in which the account takes the two names for one bird,
+with a heading of another name,
+with no heading and with two,
+with a quote that gives something else,
+with words of the page of Wikispecies or of the file's own page,
+with words of two texts,
+with nothing quoted,
+on a record that has no note for the tie by the list,
+with another name than the list ties,
+without a name,
+with two readings that differ,
+with one reading,
+with readings that do not hold the name,
+with a sentence that says that the lettered name is this card's bird alone,
+with the card's bird in a field of its own,
+twice in a record,
+and on the made-up leaf of a book.
+It holds the text that such a note quotes to being a row of a book in the fetch table: without the row the note quotes a page the table lacks, and a row of another sort is refused.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23568,6 +23594,52 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_COLOURIST_NOT_TOLD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The Thekla's Lark's plate (card 233) carries the note since 18 December 2026, which came into the pack with it.
+  **Kinds of note that were answered on 17 December 2026 for a file of Wikimedia Commons whose own account in its volume was read** say what a visitor has to be told of such a plate beside what its page gives.
+  `name-tie-account`:
+  what the plate's own account says of the lettered name,
+  beside the tie by a list of names;
+  the record ties the name the plate letters by the list of Wikispecies,
+  in a note `name-tie-list`,
+  which stands as it is;
+  the plate's own account in the same volume,
+  read in the text of a scan at the Internet Archive as a machine read it,
+  is headed with the lettered name,
+  says that the bird is the species that was described under the card's scientific name and lists that name among its names,
+  and takes the lettered name wider than the card's bird;
+  the kinds for a tie through the plate's own book are for a leaf of a book and stand in the place of every other tie,
+  and this kind stands beside the tie by the list,
+  not in its place,
+  and is none of the kinds that tie a name;
+  the note has the lettered name,
+  which is the name of the note for the tie by the list,
+  the plate's lettering of it as each of two readers read it,
+  alike,
+  and quotes of ONE text of a scan,
+  four of which say what they give (`gives`):
+  the heading of the account,
+  whose words begin with the lettered name,
+  a line of its list of names that holds the card's scientific name,
+  words of it that hold the card's scientific name and the lettered name,
+  and words in which it takes the two names for one bird,
+  which hold the last word of each name;
+  the credit is given the lettered name,
+  and its sentence says with which name the account is headed,
+  what it says and lists,
+  that it holds the lettered name to be wider than this card's bird,
+  and that it was read in the text of a scan as a machine read it and not on the printed page.
+  It never says that the lettered name is this card's bird alone.
+  The import refuses the note on a leaf of a book,
+  on a record that has no note for the tie by the list,
+  with another name than that note's,
+  with two readings that differ or that do not hold the name,
+  with a line of the list of names or words of the account that do not hold the card's scientific name,
+  without the words in which the account takes the two names for one bird,
+  with a heading that does not begin with the lettered name,
+  with words of any other page or of two texts,
+  and with a sentence typed into it.
+  The import reads no fetch table: `test/plates.test.mjs` holds the text that such a note quotes to being a row of a book in the table (`BOOK_ROW_KINDS`).
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_TIE_ACCOUNT` in `plates.service.ts`).
+  No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
