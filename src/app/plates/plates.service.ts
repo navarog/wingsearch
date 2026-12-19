@@ -251,6 +251,7 @@ export type PlateNote =
   | { kind: 'colourist-not-told' }
   | { kind: 'name-tie-account', name: string }
   | { kind: 'source-scan-licence', licence: string, library: string }
+  | { kind: 'second-line-not-read', line: string, where: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1362,6 +1363,16 @@ export const NOTE_NAME_TIE_ACCOUNT = phrase('The plate\'s own account in the sam
 export const NOTE_SOURCE_SCAN_LICENCE = phrase('The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence {licence} for the scan and names {library} as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file\'s own page gives.')
 
 /**
+ * A second small line under the picture that two readings do not give for certain, beside a
+ * maker's line that is read (answered on 17 December 2026): the print letters its maker, whom the
+ * page names as its author and whom the plate's own account names by the same surname; a second
+ * small line was not read for certain. The sentence gives no letter of that line, names nobody
+ * from it, and never says whose line it is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SECOND_LINE_NOT_READ = phrase('Under the picture the print letters “{line}”. The page of this plate names the one this credit names as its author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands {where}. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1578,6 +1589,8 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'name-tie-account': return { text: NOTE_NAME_TIE_ACCOUNT, place: '{name}', fill: note.name }
     // eslint-disable-next-line max-len
     case 'source-scan-licence': return { text: NOTE_SOURCE_SCAN_LICENCE, place: '{licence}', fill: note.licence, second: { place: '{library}', fill: note.library } }
+    // eslint-disable-next-line max-len
+    case 'second-line-not-read': return { text: NOTE_SECOND_LINE_NOT_READ, place: '{line}', fill: note.line, second: { place: '{where}', fill: note.where } }
     default: return null
   }
 }

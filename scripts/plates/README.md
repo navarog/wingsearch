@@ -3401,6 +3401,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `colourist-not-told` | a leaf of a book whose own text says that its plates were printed as lithographs and names two who coloured them, without saying which of the two coloured this plate, where neither is lettered on it | `readings`, what each of two readers found lettered on the scan beside the picture, in plain words, with no name; `quotes`: words of a text of the scan of the plate's own book that say that the plates were printed as lithographs, and words of it that say that they were coloured and by whom, which name two and speak of no one plate | "The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it." |
 | `name-tie-account` | a file of Wikimedia Commons whose record ties the lettered name by the list of Wikispecies (`name-tie-list`), where the plate's own account in the same volume, read in the text of a scan as a machine read it, is headed with that name, says that the bird is the species that was described under the card's scientific name and lists that name, and takes the lettered name wider than the card's bird; the note stands beside the tie by the list, not in its place | the lettered name (`name`), which is the name of the note for the tie by the list, and the plate's lettering of it as each of two readers read it, alike; `quotes` of ONE text of a scan at the Internet Archive, four of which say what they give (`gives`): the heading of the account, whose words begin with the lettered name (`heading`), a line of its list of names that holds the card's scientific name (`names`), words of it that hold the card's scientific name and the lettered name (`says`), and words in which it takes the two names for one bird, with the last word of each (`wider`); the text is a row of a book in the fetch table | "The plate's own account in the same volume is headed …, the name the plate letters. It says that the bird is the species that was described under this card's scientific name, lists that name among its names, and holds the lettered name to be wider than this card's bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read." |
 | `source-scan-licence` | a file of Wikimedia Commons whose page states the public domain and no licence, and links a scan of the volume at the Internet Archive whose record states a licence for the scan and names the library the scan is from; the plate stands on a ground of its own | the library (`library`), word for word as a quoted field `contributor` or `sponsor` of the item's record has it; `quotes` of the plate's own page, each with its field: words that state the public domain, and words that hold the item's name (the page's link to the scan); and of the record of ONE item at the Internet Archive, each with its field: its `licenseurl`, the address of one Creative Commons licence with its version, and its field for the library, and no other field of it; the record of the item is a row of a book in the fetch table | "The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence … for the scan and names … as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file's own page gives." |
+| `second-line-not-read` | a file of Wikimedia Commons whose print letters its maker in a line that both readings hold, whom the page names as its author and whom the plate's own account in the same volume names by the same surname, and under whose picture a second small line stands that neither reading gives for certain | the maker's line (`line`), as both of two readings hold it and as the record quotes it as read on the plate; where the second line stands, in plain words (`where`); what each of two readers made of it, in plain words (`made`): no square bracket, no figure, no word that begins with a capital after the first and no letter that stands alone; `quotes` of the author field of the plate's own page, which name every maker the record names, and of ONE text of a scan at the Internet Archive, the plate's own account, which hold the last word of the credit's name | "Under the picture the print letters “…”. The page of this plate names the one this credit names as its author, and the plate's own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands …. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5746,6 +5747,49 @@ the licence binds the plate or that it does not, or that the statement of the pa
 its own rules, as without the note. The import reads no fetch table: `test/plates.test.mjs`
 holds the item's record to being a row of a book in the table, and `check-fetched.py` holds
 each quoted field to the fetched record. No plate came in with the kind itself.
+### A second small line that was not read, beside a maker's line that is read
+
+**`second-line-not-read`** (answered on 17 December 2026) is for a file of Wikimedia Commons
+whose print letters its maker in a small line that both of two readings hold. The page of the
+file names that one as its author, and the plate's own account in the same volume, read in the
+text of a scan, names the one who took the drawing by the same surname. A second small line
+stands elsewhere under the picture, and neither reading gives it for certain. The kind for a
+signature that two readings do not give whole or alike (`signature-in-doubt`) is, in its first
+form, for a credit that names nobody, and in its other forms for a leaf of a book;
+`maker-lines-in-doubt` has the print's words for who did what in the small lines, of which
+none was read here; and `maker-line-unread` in its second form is for a line on who drew the
+plate and for a ground that does not count the makers.
+
+```json
+"notes": [{ "kind": "second-line-not-read", "line": "<the maker's line, as both readings hold it>",
+            "readings": ["<the maker's line as the first reader read it>", "<as the second reader read it>"],
+            "where": "<where the second line stands, in plain words>",
+            "made": ["<what the first reader made of the second line, in plain words>", "<what the second reader made of it>"],
+            "quotes": [{ "field": "Author", "words": "<the page's author field>" },
+                       { "in": "<the address of the text of a scan of the volume>", "words": "<the account's words on who took the drawing>" }] }]
+```
+
+The line has one of the print's words for who made the plate, both readings hold it (a reading
+may have a doubted sign before it in square brackets), the record quotes it as read on the
+plate, and it holds the last word of the name the credit gives. What each refusal reads: a
+letter of the second line is looked for in the note's `made` (a square bracket, a figure, a
+word that begins with a capital after the first, a letter that stands alone), in every entry
+of `read.artist` that is marked as read on the plate and is not the maker's line, and in
+`evidence.others`; and somebody whom only that line could name is looked for wherever a
+record keeps the name of a maker, under `artist`, `evidence.last`, `evidence.others`,
+`read.died` and `pageSays.people`, each of which the quoted words of the page's author field
+have to name. The quoted words of the account hold the last word of the credit's name. The
+import refuses the note on a leaf of a book, with words of any other page or of two texts,
+beside the notes for a maker's line or a signature that was not read or not found
+(`maker-line-unread`, `maker-lines-in-doubt`, `signature-in-doubt`, `maker-not-lettered`,
+`maker-unsure`), and with anything typed into it.
+
+The credit is given the lettered line and where the second line stands. Its sentence says
+what the print letters, that the page names the credited one as its author and that the
+account names the one who took the drawing by the same surname, that a second small line
+stands there, that two readings did not read it for certain, that nothing of it is quoted and
+that the credit names nobody from it. It never says as a fact whose line the second one is.
+No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

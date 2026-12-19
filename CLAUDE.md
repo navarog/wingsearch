@@ -4404,6 +4404,38 @@ with who holds a right in a field of its own,
 twice in a record,
 and on the made-up leaf of a book.
 It holds the record that such a note quotes to being a row of a book in the fetch table.
+It runs the import on the kind for a second small line that was not read for certain beside a maker's line that is read,
+on a file of the pack whose page names one artist in its author field,
+changed so that its record quotes a maker's line as read on the plate:
+which passes with the lettered line and where the second line stands in its credit,
+with the artist and the ground the record has without the note,
+and is refused with a letter of the second line in square brackets,
+with a name in a reading of the second line,
+with a letter of it named by itself,
+with one reading of it,
+with the second line quoted in the record as read on the plate,
+with somebody of the second line named beside the maker,
+with a credit that names a second maker,
+with a ground that counts a second maker,
+with a year of death quoted for a second maker,
+with life dates of a second maker from the page,
+without words of the page's author field,
+with a maker's line without a word for who made the plate,
+with a reading that does not hold the line,
+with one reading of the maker's line,
+with a line that the record does not quote as read on the plate,
+with a line of another name than the credit's,
+without a line,
+with a place that gives a name or with none,
+with words of the account that do not name the credited one or with none,
+with words of another field of the page,
+with words of two texts,
+with nothing quoted,
+with a sentence that says as a fact that the line is the printer's,
+with whose line it is in a field of its own,
+beside the note for a maker's line of which nothing could be read,
+twice in a record,
+and on the made-up leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23720,6 +23752,56 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and with a judgement on the licence's reach typed into it.
   `test/plates.test.mjs` holds the record that such a note quotes to being a row of a book in the fetch table.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SOURCE_SCAN_LICENCE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `second-line-not-read`:
+  a second small line under the picture that two readings do not give for certain,
+  beside a maker's line that is read;
+  the print of a file of Wikimedia Commons letters its maker in a small line that both of two readings hold,
+  the page of the file names that one as its author,
+  and the plate's own account in the same volume,
+  read in the text of a scan,
+  names the one who took the drawing by the same surname;
+  a second small line stands elsewhere under the picture,
+  and neither reading gives it for certain;
+  the kind for a signature that two readings do not give whole or alike is for a credit that names nobody or for a leaf of a book,
+  the kind for small lines that were each read with a letter in doubt has the print's words for who did what,
+  of which none was read here,
+  and the second form of the kind for a maker's line of which nothing could be read is for a line on who drew the plate and for a ground that does not count the makers;
+  the note has the maker's line,
+  as both readings hold it and as the record quotes it as read on the plate,
+  where the second line stands,
+  in plain words,
+  what each of two readers made of it,
+  in plain words and with no letter of it,
+  the words of the page's author field,
+  and words of the account from ONE text of a scan;
+  the credit is given the lettered line and where the second line stands,
+  and its sentence says what the print letters,
+  that the page names the credited one as its author and that the account names the one who took the drawing by the same surname,
+  that a second small line stands there,
+  that two readings did not read it for certain,
+  that nothing of it is quoted and that the credit names nobody from it.
+  It never says as a fact whose line the second one is.
+  **What each refusal reads**:
+  a letter of the second line is looked for in the note's readings of it,
+  in every entry of `read.artist` that is marked as read on the plate and is not the maker's line,
+  and in `evidence.others`;
+  somebody whom only that line could name is looked for wherever a record keeps the name of a maker,
+  under `artist`,
+  `evidence.last`,
+  `evidence.others`,
+  `read.died` and `pageSays.people`,
+  each of which the quoted words of the page's author field have to name.
+  The import also refuses the note on a leaf of a book,
+  with a maker's line that has no word for who made the plate,
+  that a reading does not hold,
+  that the record does not quote or that does not hold the last word of the credit's name,
+  with a place that is not a few plain words,
+  with words of the account that do not hold the last word of the credit's name,
+  with words of any other page or of two texts,
+  beside a note for a maker's line or a signature that was not read or not found,
+  and with a sentence typed into it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SECOND_LINE_NOT_READ` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

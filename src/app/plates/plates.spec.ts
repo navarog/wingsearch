@@ -87,6 +87,7 @@ import {
   NOTE_COLOURIST_NOT_TOLD,
   NOTE_NAME_TIE_ACCOUNT,
   NOTE_SOURCE_SCAN_LICENCE,
+  NOTE_SECOND_LINE_NOT_READ,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2615,6 +2616,33 @@ describe('historical plates', () => {
           expect(groundFacts(noted(ofTheScan), words => words === NOTE_SOURCE_SCAN_LICENCE ? lost : words)).toEqual([told])
         })
       })
+      // A second small line under the picture that two readings do not give for certain, beside a maker's line that is
+      // read (answered on 17 December 2026).
+      describe('a second small line that was not read for certain, beside a maker\'s line that is read', () => {
+        const second: PlateNote = { kind: 'second-line-not-read', line: 'Smit lith.', where: 'under the picture at the right' }
+        const told = 'Under the picture the print letters “Smit lith.”. The page of this plate names the one this credit names as its '
+          + 'author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the '
+          + 'drawing by the same surname. A second small line stands under the picture at the right. Two readings of the scan, made '
+          + 'apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.'
+
+        it('says what the print letters, whom the page and the account name, and that nothing of the second line is quoted', () => {
+          expect(groundFacts(noted(second), english)).toEqual([told])
+          expect(NOTE_SECOND_LINE_NOT_READ.match(/\{\w+\}/g)).toEqual(['{line}', '{where}'])
+        })
+
+        it('never says whose line the second one is', () => {
+          expect(NOTE_SECOND_LINE_NOT_READ).not.toMatch(/printer|engraver|line of the/)
+        })
+
+        it('puts the line and the place where a language has them, and is English where a place is lost', () => {
+          const german = 'Der Druck trägt „{line}“; eine zweite Zeile steht {where} und wurde nicht sicher gelesen.'
+          expect(groundFacts(noted(second), words => words === NOTE_SECOND_LINE_NOT_READ ? german : words))
+            .toEqual(['Der Druck trägt „Smit lith.“; eine zweite Zeile steht under the picture at the right und wurde nicht sicher '
+              + 'gelesen.'])
+          const lost = 'Der Druck trägt „{line}“; eine zweite Zeile wurde nicht sicher gelesen.'
+          expect(groundFacts(noted(second), words => words === NOTE_SECOND_LINE_NOT_READ ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3362,7 +3390,7 @@ describe('historical plates', () => {
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
-          'source-scan-licence']
+          'source-scan-licence', 'second-line-not-read']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

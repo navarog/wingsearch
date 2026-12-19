@@ -2622,7 +2622,17 @@ NAME_TIE_ACCOUNT = 'name-tie-account'
 # DEDICATION_BESIDE_GROUND is for words of the plate's own page: this kind quotes the record of an item that the
 # page links. It gives the record no ground and takes none away.
 SOURCE_SCAN_LICENCE = 'source-scan-licence'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE)
+# A second small line under the picture that two readings do not give for certain, beside a maker's line that is read
+# (answered on 17 December 2026), for a file of Wikimedia Commons. The print letters its maker in a line that both
+# readings hold; the page of the file names that one as its author, and the plate's own account in the same volume
+# names the one who took the drawing by the same surname. A second small line stands elsewhere under the picture,
+# and neither reading gives it for certain. SIGNATURE_IN_DOUBT in its first form is for a credit that names nobody
+# and in its other forms for a leaf of a book; MAKER_LINES_IN_DOUBT has the print's words for who did what in the
+# small lines, of which none was read here; MAKER_LINE_UNREAD in its second form is for a line on who drew the plate
+# and for a ground that does not count the makers. This kind gives no letter of the second line, names nobody from
+# it, and never says whose line it is.
+SECOND_LINE_NOT_READ = 'second-line-not-read'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10451,6 +10461,126 @@ def source_scan_licence_problems(record, note, kinds):
                      f'typed into a note: not who holds a right, not that the licence binds the plate or that it does not, and not '
                      f'that the statement of the page is right')
     return found
+
+
+# What a reader's plain words on a line that was not read may not hold (SECOND_LINE_NOT_READ): a square bracket, a
+# figure, a word that begins with a capital after the first word, or a letter that stands alone (but "a").
+A_LETTER_OF_A_LINE = re.compile(r'[\[\]\d]|\s\W*[A-Z]|(?<![\w\'’])[b-zB-Z](?![\w\'’])')
+# The fields of the plate's own page under which a note quotes the page's author (SECOND_LINE_NOT_READ).
+AUTHOR_FIELDS = ('Author', 'Artist')
+
+
+def makers_a_record_names(record):
+    """Everyone a record names as a maker of its plate, wherever a record keeps such a name: the names of its
+    credit's first line ("artist"), the one its ground counts ("evidence.last"), whoever else the plate letters
+    ("evidence.others"), everyone it quotes a year of death for ("read.died"), and everyone whose life dates it has
+    from its page ("pageSays.people")."""
+    evidence, says = record.get('evidence') or {}, record.get('pageSays') or {}
+    named = list(drew(record) or []) + [text(evidence.get('last'))]
+    named += [text(other.get('who')) for other in evidence.get('others') or [] if isinstance(other, dict)]
+    named += [text(entry.get('who')) for entry in (record.get('read') or {}).get('died') or [] if isinstance(entry, dict)]
+    named += [text(person[0]) for person in says.get('people') or [] if isinstance(person, (list, tuple)) and person]
+    return [name for at, name in enumerate(named) if name and name not in named[:at]]
+
+
+def second_line_problems(record, note, kinds):
+    """A note on a second small line under the picture that two readings do not give for certain, beside a maker's
+    line that is read (SECOND_LINE_NOT_READ, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    "line" is the maker's line that the print letters, as both of two readings hold it ("readings") and as the
+    record quotes it as read on the plate ("read.artist", "on": "plate"); it has one of the print's words for who
+    made it and holds the last word of the credit's name. "where" says in plain words where the second line stands,
+    and "made" what each of two readers made of it, in plain words: no square bracket, no figure, no word that
+    begins with a capital after the first, and no letter that stands alone, so that no letter of that line is
+    given. The words quoted ("quotes") are of two places and of no other: the author field of the plate's own page
+    ("field": "Author" or "Artist"), and ONE text of a scan at the Internet Archive ("in": its address), the plate's
+    own account, whose quoted words hold the last word of the credit's name.
+
+    What each refusal reads. A letter of the second line: the note's "made", every entry of "read.artist" that is
+    marked as read on the plate, and "evidence.others". Somebody whom only that line could name: every name the
+    record gives for a maker, under "artist", "evidence.last", "evidence.others", "read.died" and
+    "pageSays.people" (makers_a_record_names()), each of which the quoted words of the page's author field name.
+
+    The credit is given the lettered line and where the second line stands. Its sentence says what the print
+    letters, that the page names the credited one as its author and that the account names the one who took the
+    drawing by the same surname, that a second line stands there, that nothing of it is quoted and that the credit
+    names nobody from it. It never says as a fact whose line the second one is, and no such sentence is typed into
+    the note."""
+    kind, found = note['kind'], []
+    line, where = text(note.get('line')), text(note.get('where'))
+    credited = drew(record) or []
+    surname = lettered(credited[-1]).split()[-1] if credited and lettered(credited[-1]).split() else ''
+    on_the_plate = [text(entry.get('words')) for entry in (record.get('read') or {}).get('artist') or []
+                    if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page names its author and whose own account in '
+                     f'its volume is quoted from the text of a scan; a leaf of a book whose small lines were read with a doubt has '
+                     f'the note "{MAKER_LINES_IN_DOUBT}" or "{MAKER_LINE_UNREAD}"')
+    readings = note.get('readings')
+    if not line:
+        found.append(f'"notes" ({kind}): "line", the maker\'s line that the print letters, as both readings give it, which the credit gives')
+    elif not LETTERED_MAKER.search(lettered(line)):
+        found.append(f'"notes" ({kind}): "line" is {note["line"]!r}, which has none of the print\'s words for who made it '
+                     f'({", ".join(LETTERED_CRAFT)}): the note is for a print whose maker\'s line is read')
+    elif not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the maker\'s line as each of two readers read it: two readings')
+    elif not all(lettered(line) in lettered(text(reading).replace('[', '').replace(']', '')) for reading in readings):
+        found.append(f'"notes" ({kind}): the two readings of the maker\'s line do not both hold {line!r}: the credit gives the line as '
+                     f'far as both readers read it')
+    elif not any(lettered(words) == lettered(line) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.artist" does not quote {line!r} as read on the plate ("on": "plate"): the line the '
+                     f'credit gives is the line the record quotes')
+    elif surname and not holds_name(line, surname):
+        found.append(f'"notes" ({kind}): the lettered line does not hold {surname!r}, the last word of the name the credit gives: '
+                     f'the note is for a line that names the credited one')
+    beyond = [words for words in on_the_plate if line and lettered(words) != lettered(line)]
+    if beyond:
+        found.append(f'"notes" ({kind}): the record quotes {beyond[0]!r} as read on the plate beside the maker\'s line ("read.artist", '
+                     f'"on": "plate"): no letter of the second line is quoted, in the record either')
+    if (record.get('evidence') or {}).get('others'):
+        found.append(f'"notes" ({kind}): the record names somebody whom the plate letters beside its maker ("evidence.others"): no '
+                     f'letter of the second line is quoted, and the credit names nobody from it')
+    if not PART_OF_A_BIRD.fullmatch(where):
+        found.append(f'"notes" ({kind}): "where", where the second line stands, in at most twelve plain words in small letters '
+                     f'("under the picture at the right"), which the credit gives')
+    made = note.get('made')
+    if not (isinstance(made, list) and len(made) == 2 and all(text(reading) for reading in made)):
+        found.append(f'"notes" ({kind}): "made", what each of two readers made of the second line, in plain words: two readings')
+    elif any(A_LETTER_OF_A_LINE.search(text(reading)) for reading in made):
+        found.append(f'"notes" ({kind}): a reading of the second line gives a letter of it (a square bracket, a figure, a word that '
+                     f'begins with a capital after the first, or a letter that stands alone): what each reader made of the line is '
+                     f'said in plain words, and no letter of it is quoted')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    authors = [quote for quote in quotes if text(quote.get('field')) in AUTHOR_FIELDS and 'in' not in quote]
+    account = [quote for quote in quotes if 'field' not in quote and SCAN_TEXT.fullmatch(text(quote.get('in')))]
+    unnamed = [name for name in makers_a_record_names(record) if not any(names(quote['words'], name) for quote in authors)]
+    if unquoted:
+        pass
+    elif len(authors) + len(account) != len(quotes) or len({text(quote.get('in')) for quote in account}) > 1:
+        found.append(f'"notes" ({kind}): the words quoted are of the author field of the plate\'s own page ("field": '
+                     f'{" or ".join(chr(34) + name + chr(34) for name in AUTHOR_FIELDS)}) and of ONE text of a scan at the {ARCHIVE} '
+                     f'("in": its address), the plate\'s own account, and of no other page')
+    elif not credited:
+        found.append(f'"notes" ({kind}): the credit names nobody ("artist"): the note is for a print whose maker\'s line is read and '
+                     f'whose credit names that one')
+    elif unnamed:
+        found.append(f'"notes" ({kind}): the record names {unnamed[0]!r} as a maker ("artist", "evidence.last", "evidence.others", '
+                     f'"read.died" or "pageSays.people"), and no quoted words of the page\'s author field name that one: a credit '
+                     f'that names somebody whom only the second line could name rests on a line that was not read')
+    elif not any(holds_name(quote['words'], surname) for quote in account):
+        found.append(f'"notes" ({kind}): no quoted words of the plate\'s own account ("in": the text of a scan) hold {surname!r}, the '
+                     f'last word of the name the credit gives: the sentence says that the account names the one who took the '
+                     f'drawing by the same surname')
+    beside = [other for other in (MAKER_LINE_UNREAD, MAKER_LINES_IN_DOUBT, SIGNATURE_IN_DOUBT, MAKER_NOT_LETTERED, MAKER_UNSURE) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which is for a maker\'s line or a signature that '
+                     f'was not read or not found: this note is for a print whose maker\'s line is read, and the two do not stand together')
+    if set(note) - {'kind', 'line', 'readings', 'where', 'made', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "line", "readings", "where", "made" and "quotes", and nothing else: no sentence '
+                     f'that says whose line the second one is, and no letter of it, is typed into a note')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -10868,6 +10998,9 @@ def notes_problems(record):
         elif kind == SOURCE_SCAN_LICENCE:
             # The page's words on the public domain and its link to the scan, and the linked item's fields on the licence and on the library.
             found += source_scan_licence_problems(record, note, kinds)
+        elif kind == SECOND_LINE_NOT_READ:
+            # The maker's line as both readings hold it, where the second line stands, what each reader made of it, and the page's and the account's words.
+            found += second_line_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -11044,7 +11177,8 @@ def notes_credit(record):
              SEX_BY_BOOK_ENTRY: 'name',
              ENGLISH_NAME_TIES: 'name',
              NAME_TIE_ACCOUNT: 'name',
-             SOURCE_SCAN_LICENCE: 'library'}
+             SOURCE_SCAN_LICENCE: 'library',
+             SECOND_LINE_NOT_READ: 'line'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
@@ -11073,6 +11207,8 @@ def notes_credit(record):
               **({'latin': note['latin'].strip()} if note['kind'] == ENGLISH_NAME_TIES and text(note.get('latin')) else {}),
               # the licence that the record of the scan a file's page links states, by its name and version, read from the quoted address
               **({'licence': linked_scan_licence(note)} if note['kind'] == SOURCE_SCAN_LICENCE else {}),
+              # where the second small line stands, beside a maker's line that is read
+              **({'where': note['where'].strip()} if note['kind'] == SECOND_LINE_NOT_READ and text(note.get('where')) else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page
