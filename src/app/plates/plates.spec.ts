@@ -2578,7 +2578,7 @@ describe('historical plates', () => {
           expect(facts).toEqual([...groundFacts(noted(tie), english), told])
         })
 
-        it('puts the name of the account\'s heading where a language\'s own sentence has its place, and is English where the place is lost', () => {
+        it('puts the name of the account\'s heading where a language has its place, and is English where the place is lost', () => {
           const german = 'Der eigene Bericht der Tafel im selben Band ist mit {name} überschrieben.'
           expect(groundFacts(noted(byTheAccount), words => words === NOTE_NAME_TIE_ACCOUNT ? german : words))
             .toEqual(['Der eigene Bericht der Tafel im selben Band ist mit Anas gibberifrons überschrieben.'])
