@@ -397,10 +397,15 @@ test('the two links of a bird\'s page that lead to a form each say the form\'s n
   const { page } = told
   await staysHere(told.context)
   const [withPart, without] = [cardsOf('bird').find(card => card.part), cardsOf('bird').find(card => !card.part)]
+  // The way to propose the part stands on the page of a bird without it. Where every bird of the data has the
+  // part, the way to correct it is pressed and held as below, and the test then skips itself and says that the
+  // way to propose was pressed on no page.
   const kinds: [string, number, Locator, string][] = [
     ['the way to correct the part, after it', withPart.number, page.locator('app-bird-side app-correct-page a'), 'correct'],
-    ['the way to propose the part, on a bird without it', without.number, page.locator('app-propose-page a'), 'propose'],
   ]
+  if (without) {
+    kinds.push(['the way to propose the part, on a bird without it', without.number, page.locator('app-propose-page a'), 'propose'])
+  }
   const heard: Record<string, string[]> = {}
   for (const [kind, card, link, form] of kinds) {
     await page.goto(`./card/${card}`)
@@ -424,6 +429,7 @@ test('the two links of a bird\'s page that lead to a form each say the form\'s n
   await expect.poll(() => whichSince(told), { timeout: 10_000 }).toEqual([member('bird-page-form', 'correct'), member('link-source', 'bird-part')])
   await expectOnlyNames(told)
   await leave(told)
+  test.skip(!without, 'not tried: no bird of the data is without the part about the bird, so no page has the way to propose it')
 })
 
 // Birdle has three buttons that open a sheet, under one name: "How to play" and "Results" in its

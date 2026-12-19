@@ -40,12 +40,21 @@ const hasSide = (card: Row) => card['Scientific name'] in SIDES
 const hasPlate = (card: Row) => String(card.id) in PLATES
 const hasMap = (card: Row) => card['Scientific name'] in SEEN
 
-interface Kind { what: string, card: Row, kind: 'bird' | 'hummingbird' | 'bonus' }
+interface Kind {
+  what: string, card: Row, kind: 'bird' | 'hummingbird' | 'bonus'
+  /** Why a build can be without a card of this kind. A kind that says nothing here has to have its card. */
+  noneWhen?: string
+}
 // The cards are found by what the build has of them, so that none is named: a bird that gets the
 // part, or a plate, changes which bird is opened and no line of this file.
+// A bird with neither is there only while a bird of the build is without the part and without a plate.
+// On a build in which every bird has one of the two, the two tests of that kind skip themselves and say so.
 const KINDS: Kind[] = [
   { what: 'a bird with the part about the bird and a plate', kind: 'bird', card: BIRDS.find(card => hasSide(card) && hasPlate(card)) },
-  { what: 'a bird with neither', kind: 'bird', card: BIRDS.find(card => !hasSide(card) && !hasPlate(card) && card['Power text']) },
+  {
+    what: 'a bird with neither', kind: 'bird', card: BIRDS.find(card => !hasSide(card) && !hasPlate(card) && card['Power text']),
+    noneWhen: 'not tried: no bird of this build is without the part about the bird and without a plate',
+  },
   { what: 'a bird of a promo pack with a native name', kind: 'bird', card: BIRDS.find(card => card['Native name'] && /^promo/.test(card.Set)) },
   // Its tile of the beak says "Neither" in a word that is not drawn, which is laid out inside the tile.
   { what: 'a bird whose beak faces neither way', kind: 'bird', card: BIRDS.find(card => card['Beak direction'] === 'N') },
@@ -272,6 +281,7 @@ const look = (page: Page, want: Wanted) => page.evaluate(want => {
 
 for (const kind of KINDS) {
   test(`the page of ${kind.what} has the bar, the head and its containers, opened by its address`, async ({ page }) => {
+    test.skip(!kind.card && !!kind.noneWhen, kind.noneWhen)
     expect(kind.card, `the build has ${kind.what}`).toBeTruthy()
     await page.goto(`card/${kind.card.id}`)
     await shown(page, kind)
@@ -282,6 +292,7 @@ for (const kind of KINDS) {
   })
 
   test(`the page of ${kind.what} is the same page opened from the list`, async ({ page }) => {
+    test.skip(!kind.card && !!kind.noneWhen, kind.noneWhen)
     await page.goto('./')
     await searchBox(page).fill(nameOf(kind.card))
     const tile = tiles(page).filter({ has: page.locator('.title', { hasText: nameOf(kind.card) }) }).first().locator('mat-card')

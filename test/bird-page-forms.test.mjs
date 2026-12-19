@@ -385,12 +385,15 @@ test('every string of the two places is a row of every language file', () => {
 
 // ---- the pages written at build time ----
 
-test('the page written at build time has the app\'s link and words for every bird without the part, and nothing for any other card', () => {
+// Pages come in batches, and with the last of them no bird is without the part. The words for such a bird are then held
+// on no card: every other card is still held to saying nothing, and the test then skips itself and says so.
+test('the page written at build time has the app\'s link and words for every bird without the part, and nothing for any other card', t => {
   assert.deepEqual([pages.PAGE_FORMS, pages.PROPOSE_TEMPLATE, pages.PROPOSE_TITLE], [PAGE_FORMS, PROPOSE_TEMPLATE, PROPOSE_TITLE])
   // The words are strings the app's block hands to the translation, letter for letter.
   const app = wordsOf(TEMPLATES[0])
   for (const [name, text] of Object.entries(pages.PROPOSE_WORDS)) assert.ok(app.includes(text), `${name}: the app does not say "${text}"`)
-  assert.ok(withPart.size > 0 && withPart.size < birds.length, 'some birds have the part and some do not')
+  assert.ok(withPart.size > 0 && withPart.size <= birds.length, 'some birds have the part')
+  const without = birds.filter(card => !withPart.has(card['Scientific name'])).length
   for (const card of cards) {
     const { propose } = pages.describeCard(card, undefined, withPart)
     const summary = pages.renderSummary(pages.describeCard(card, undefined, withPart))
@@ -412,6 +415,7 @@ test('the page written at build time has the app\'s link and words for every bir
   }
   // Without the list of the birds that have the part nothing is said, of any card.
   assert.equal(pages.describeCard(birds[0]).propose, null)
+  if (!without) t.skip('not tried: no bird of the card data is without the part "The bird"')
 })
 
 // ---- the guide ----

@@ -63,12 +63,13 @@ def the_views_with_one_map():
     """The line the tool says of the four views when one bird that has a page gets a map of sightings and no
     other bird gets one. How many birds have a page is read from the site's index of its pages, and how many
     cards there are from the keys: neither is written out here, because the pages come to more birds with
-    every hand-over of pages, and a number of them written here was true of one day's index."""
+    every hand-over of pages, and a number of them written here was true of one day's index. Every card can
+    have a page: the line then says that no card has neither."""
     with open(PARTS_INDEX, encoding='utf-8') as f:
         site = json.load(f)['birds']
     cards = sightings_read.read_keys(T.KEYS)[0]
     pages = sum(c['scientific'] in site for c in cards)
-    assert 1 < pages < len(cards), (pages, len(cards))
+    assert 1 < pages <= len(cards), (pages, len(cards))
     return 'both views, Sightings first: 1; Range only: %d; Sightings alone: 0; neither: %d' % (pages - 1, len(cards) - pages)
 
 
