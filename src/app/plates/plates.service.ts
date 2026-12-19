@@ -150,7 +150,9 @@ export type FigureByNames = { kind: 'which-figure', figure: string, by: 'names',
  * has for a picture of the same leaf ties it to the card's bird, and nothing in print that was read.
  * `author-not-credited` (answered on 15 December 2026) is for a credit that names nobody: the
  * author field of the plate's own page names `author` and the page says that this one is
- * `called`, in the page's own words, and does not say what they did for this plate.
+ * `called`, in the page's own words, and does not say what they did for this plate. `noLettering`
+ * (answered on 17 December 2026) says that two readings of the scan found no lettering, so that
+ * the sentence, in a second wording, has no word of a small line of the print.
  * `which-figure` (answered on 15 December 2026) is for a sheet that shows birds of more than one
  * kind: `figure` is the figure the picture shows, in the record's word (upper, lower, left or
  * right), and `by` what that rests on, the order of the print's two lines or the words of the
@@ -222,7 +224,7 @@ export type PlateNote =
   | { kind: 'maker-by-page-lines-unread', did: string }
   | { kind: 'year-plate-or-volume' }
   | { kind: 'one-figure-of-several', figure: string, figures: string, legend?: string }
-  | { kind: 'author-not-credited', author: string, called: string }
+  | { kind: 'author-not-credited', author: string, called: string, noLettering?: boolean }
   | { kind: 'which-figure', figure: string, by: 'order' | 'page' }
   | { kind: 'maker-or-direction', maker: string, assistant?: true }
   | { kind: 'other-kind-left-out', title: string, other: string }
@@ -249,6 +251,17 @@ export type PlateNote =
   | { kind: 'author-no-maker', years: string, after: string }
   | { kind: 'english-name-ties', name: string, latin: string }
   | { kind: 'colourist-not-told' }
+  | { kind: 'name-tie-account', name: string }
+  | { kind: 'source-scan-licence', licence: string, library: string }
+  | { kind: 'second-line-not-read', line: string, where: string }
+  | { kind: 'second-figure-not-named', where: string }
+  | { kind: 'sex-sign-not-quoted', where: string }
+  | { kind: 'file-put-back', versions: string }
+  | { kind: 'lettering-not-quoted' }
+  | { kind: 'figure-by-page-note', figure: string }
+  | { kind: 'sex-and-age-not-said' }
+  | { kind: 'name-tie-species-file', lettered: string, filed: string, says: string }
+  | { kind: 'english-name-lettered', name: string, latin: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1340,6 +1353,123 @@ export const NOTE_RACE_NOT_TOLD_LETTERED = phrase('The plate letters this bird {
 export const NOTE_COLOURIST_NOT_TOLD = phrase('The book says that its plates were printed as lithographs and coloured by one of two colourists, and does not say which of the two coloured this plate. Neither is lettered on it.')
 
 /**
+ * What the plate's own account says of the lettered name, beside the tie by a list of names
+ * (answered on 17 December 2026): the account in the plate's volume is headed with the lettered
+ * name, says that the bird is the species described under the card's scientific name and lists
+ * that name, and takes the lettered name wider than the card's bird. It was read as a machine read
+ * a scan. The sentence never says that the lettered name is this card's bird alone.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_ACCOUNT = phrase('The plate\'s own account in the same volume is headed {name}, the name the plate letters. It says that the bird is the species that was described under this card\'s scientific name, lists that name among its names, and holds the lettered name to be wider than this card\'s bird. The account was read in the text of a scan of the volume as a machine read it; the printed page itself was not read.')
+
+/**
+ * What the record of the scan that a file's page links says of a licence, beside the plate's own
+ * ground (answered on 17 December 2026): the page of the file states the public domain and no
+ * licence, and the record of the scan it links, at the Internet Archive, states a licence for the
+ * scan and names the library the scan is from. The sentence says no more: not who holds a right,
+ * and neither that the licence binds the plate nor that it does not.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SOURCE_SCAN_LICENCE = phrase('The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at the Internet Archive, and the record of that scan states the licence {licence} for the scan and names {library} as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and its ground rests on what that file\'s own page gives.')
+
+/**
+ * A second small line under the picture that two readings do not give for certain, beside a
+ * maker's line that is read (answered on 17 December 2026): the print letters its maker, whom the
+ * page names as its author and whom the plate's own account names by the same surname; a second
+ * small line was not read for certain. The sentence gives no letter of that line, names nobody
+ * from it, and never says whose line it is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SECOND_LINE_NOT_READ = phrase('Under the picture the print letters “{line}”. The page of this plate names the one this credit names as its author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands {where}. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.')
+
+/**
+ * A small second figure in the painted scene, with no lettering beside it, of which nothing that
+ * was read says what it is (answered on 17 December 2026). The sentence says that the sheet has
+ * the figure, that nothing that was read says what it is, and that the record names no second
+ * species. It never says what the figure is, and never that it is the same bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SECOND_FIGURE_NOT_NAMED = phrase('Beside the bird of this picture the sheet has a small second figure {where}, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species.')
+
+/**
+ * A small sign after the printed title whose form two readings do not settle (answered on
+ * 17 December 2026). The sentence says that a small sign stands there, that its form was not
+ * settled and it is not quoted, what the plate's own account says of the birds and of the
+ * drawing, and that the record says nothing of a sex. It never says that the bird is a male.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_SIGN_NOT_QUOTED = phrase('A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds that died turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.')
+
+/**
+ * A file whose page lists more than one version, where the entry of the current version says in
+ * words that it is the first one again (answered on 17 December 2026). The sentence says how
+ * many versions the page lists, that the current one is by its own entry the first again, and
+ * that no sentence of the page says that the picture itself was changed. It names no account.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FILE_PUT_BACK = phrase('The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.')
+
+/**
+ * A credit that names nobody because nothing of the scan could be quoted (answered on
+ * 17 December 2026): two readings of the scan, made apart, found no lettering on it. The
+ * sentence says so, that nothing is quoted and that the credit therefore names nobody. It
+ * speaks of the scan and never says that the print itself bears no lettering.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_LETTERING_NOT_QUOTED = phrase('The scan that this plate is made from was read for lettering twice, apart, and each reading found none: the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.')
+
+/**
+ * The second wording of `author-not-credited` (answered on 17 December 2026), for a plate whose
+ * scan shows no lettering: it says whom the page names as its author and as what, that the page
+ * does not say what that one did for this plate, and that who drew the bird is not known. It
+ * has no word of a small line of the print: two readings of the scan found none.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING = phrase('The page of this plate names {author} as its author and describes that one as "{called}"; it does not say what that one did for this plate. Who drew the bird is not known.')
+
+/**
+ * Which figure of a sheet is the card's bird, by a note laid on the picture (answered on
+ * 17 December 2026): the sheet shows birds of more than one kind, the scan bears no caption that
+ * names any of them, and the page of the plate says which figure is which only in notes laid on
+ * the picture. `figure` is the half of the sheet (upper, lower, left or right) in which the box
+ * of the card's note lies. The sentence says that this rests on the page alone.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FIGURE_BY_PAGE_NOTE = phrase('The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the {figure} half of the sheet.')
+
+/**
+ * Neither the scan nor what was read on the page says the sex or the age of the bird drawn
+ * (answered on 17 December 2026). The sentence says so and says no sex and no age.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_SEX_AND_AGE_NOT_SAID = phrase('Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the bird drawn.')
+
+/**
+ * A name tied by the page's one category of a bird and by the site's own species file (answered
+ * on 17 December 2026): the plate letters another name than its card's, its page gives this
+ * card's scientific name nowhere and files the plate under one category of a bird, of the
+ * species that the site's own species file takes for this card. `lettered` is the title and the
+ * name the plate letters, `filed` the species the page files the plate under, and `says` what
+ * the species file says of this card's scientific name, in its own words. The sentence says
+ * what speaks against the tie, and never that the lettered name is this card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_SPECIES_FILE = phrase('The plate letters this bird {lettered}. The page of this plate files it under {filed}, which the site\'s own species file takes for this card\'s bird. Against that tie: this card\'s scientific name stands nowhere on that page; of that name the species file says “{says}”; and one category alone ties the lettered name to that species, a category of a wiki that volunteers write.')
+
+/**
+ * A print that letters this card's own English name, on a page that names no bird (answered on
+ * 19 December 2026): `name` is the English name as the plate letters it and `latin` the other
+ * Latin name the plate letters beside it, of which one word was read with a doubt. The English
+ * name is what ties the plate to this card: the page of the plate gives it no name of a bird
+ * (it holds neither name of the card, and a tag that is a word for birds or one word of the
+ * card's English name names no one bird by itself), and no page that was read gives this
+ * card's scientific name for the plate. The sentence says so, and never that the other Latin name is this card's bird, which bird it means or how old
+ * it is. Such a credit has no `printedName`: this sentence gives the other Latin name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_ENGLISH_NAME_LETTERED = phrase('The plate letters this card\'s English name, {name}, and that name is what ties the plate to this card. Beside it the plate letters another Latin name, {latin}, of which one word was read with a doubt. The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither this card\'s English name nor its scientific name, and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. No page that was read gives this card\'s scientific name for the plate.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1391,6 +1521,10 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     return { text: NOTE_MAKER_LINE_UNREAD_BESIDE, place: '{craft}', fill: note.craft }
   if (note.kind === 'maker-unsure' && note.fitsNone)
     return { text: NOTE_MAKER_UNSURE_FITS_NONE, place: '{role}', fill: note.role }
+  if (note.kind === 'author-not-credited' && note.noLettering) {
+    // eslint-disable-next-line max-len
+    return { text: NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING, place: '{author}', fill: note.author, second: { place: '{called}', fill: note.called } }
+  }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   if (note.kind === 'name-tie-inferred' && note.another)
@@ -1553,6 +1687,21 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'english-name-ties': return { text: NOTE_ENGLISH_NAME_TIES, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
     case 'colourist-not-told': return { text: NOTE_COLOURIST_NOT_TOLD }
+    case 'name-tie-account': return { text: NOTE_NAME_TIE_ACCOUNT, place: '{name}', fill: note.name }
+    // eslint-disable-next-line max-len
+    case 'source-scan-licence': return { text: NOTE_SOURCE_SCAN_LICENCE, place: '{licence}', fill: note.licence, second: { place: '{library}', fill: note.library } }
+    // eslint-disable-next-line max-len
+    case 'second-line-not-read': return { text: NOTE_SECOND_LINE_NOT_READ, place: '{line}', fill: note.line, second: { place: '{where}', fill: note.where } }
+    case 'second-figure-not-named': return { text: NOTE_SECOND_FIGURE_NOT_NAMED, place: '{where}', fill: note.where }
+    case 'sex-sign-not-quoted': return { text: NOTE_SEX_SIGN_NOT_QUOTED, place: '{where}', fill: note.where }
+    case 'file-put-back': return { text: NOTE_FILE_PUT_BACK, place: '{versions}', fill: note.versions }
+    case 'lettering-not-quoted': return { text: NOTE_LETTERING_NOT_QUOTED }
+    case 'figure-by-page-note': return { text: NOTE_FIGURE_BY_PAGE_NOTE, place: '{figure}', fill: note.figure }
+    case 'sex-and-age-not-said': return { text: NOTE_SEX_AND_AGE_NOT_SAID }
+    // eslint-disable-next-line max-len
+    case 'name-tie-species-file': return { text: NOTE_NAME_TIE_SPECIES_FILE, place: '{lettered}', fill: note.lettered, second: { place: '{filed}', fill: note.filed }, third: { place: '{says}', fill: note.says } }
+    // eslint-disable-next-line max-len
+    case 'english-name-lettered': return { text: NOTE_ENGLISH_NAME_LETTERED, place: '{name}', fill: note.name, second: { place: '{latin}', fill: note.latin } }
     default: return null
   }
 }

@@ -85,6 +85,17 @@ import {
   NOTE_MAKER_YEARS_BY_SIGNATURE,
   NOTE_RACE_NOT_TOLD_LETTERED,
   NOTE_COLOURIST_NOT_TOLD,
+  NOTE_NAME_TIE_ACCOUNT,
+  NOTE_SOURCE_SCAN_LICENCE,
+  NOTE_SECOND_LINE_NOT_READ,
+  NOTE_SECOND_FIGURE_NOT_NAMED,
+  NOTE_SEX_SIGN_NOT_QUOTED,
+  NOTE_FILE_PUT_BACK,
+  NOTE_LETTERING_NOT_QUOTED, NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING,
+  NOTE_FIGURE_BY_PAGE_NOTE,
+  NOTE_SEX_AND_AGE_NOT_SAID,
+  NOTE_NAME_TIE_SPECIES_FILE,
+  NOTE_ENGLISH_NAME_LETTERED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2556,6 +2567,325 @@ describe('historical plates', () => {
           expect(groundFacts(noted(notTold), words => words === NOTE_COLOURIST_NOT_TOLD ? german : words)).toEqual([german])
         })
       })
+      // What the plate's own account says of the lettered name, beside the tie by a list of names (answered on 17
+      // December 2026).
+      describe('what the plate\'s own account says of the name, beside the tie by a list of names', () => {
+        const byTheAccount: PlateNote = { kind: 'name-tie-account', name: 'Anas gibberifrons' }
+        const told = 'The plate\'s own account in the same volume is headed Anas gibberifrons, the name the plate letters. It says '
+          + 'that the bird is the species that was described under this card\'s scientific name, lists that name among its names, '
+          + 'and holds the lettered name to be wider than this card\'s bird. The account was read in the text of a scan of the '
+          + 'volume as a machine read it; the printed page itself was not read.'
+
+        it('says what the account says and lists, how it was read, and that it holds the lettered name to be wider', () => {
+          expect(groundFacts(noted(byTheAccount), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_ACCOUNT.match(/\{\w+\}/g)).toEqual(['{name}'])
+          expect(NOTE_NAME_TIE_ACCOUNT).not.toMatch(/is this card's bird|this card's bird alone/)
+        })
+
+        it('stands after the sentence of the tie by the list, which is said as without it', () => {
+          const tie: PlateNote = { kind: 'name-tie-list', name: 'Anas gibberifrons' }
+          const facts = groundFacts(noted(tie, byTheAccount), english)
+          expect(facts).toEqual([...groundFacts(noted(tie), english), told])
+        })
+
+        it('puts the name of the account\'s heading where a language has its place, and is English where the place is lost', () => {
+          const german = 'Der eigene Bericht der Tafel im selben Band ist mit {name} überschrieben.'
+          expect(groundFacts(noted(byTheAccount), words => words === NOTE_NAME_TIE_ACCOUNT ? german : words))
+            .toEqual(['Der eigene Bericht der Tafel im selben Band ist mit Anas gibberifrons überschrieben.'])
+          const lost = 'Der eigene Bericht der Tafel im selben Band nennt den Namen.'
+          expect(groundFacts(noted(byTheAccount), words => words === NOTE_NAME_TIE_ACCOUNT ? lost : words)).toEqual([told])
+        })
+      })
+      // What the record of the scan that a file's page links says of a licence, beside the plate's own ground (answered
+      // on 17 December 2026).
+      describe('what the record of the scan that a file\'s page links says of a licence', () => {
+        const ofTheScan: PlateNote = { kind: 'source-scan-licence', licence: 'CC BY-NC 3.0',
+          library: 'Natural History Museum Library, London' }
+        const told = 'The page of this plate states the public domain and no licence. Its Source field links a scan of the volume at '
+          + 'the Internet Archive, and the record of that scan states the licence CC BY-NC 3.0 for the scan and names Natural History '
+          + 'Museum Library, London as the library the scan is from. The plate is made from the file of Wikimedia Commons alone, and '
+          + 'its ground rests on what that file\'s own page gives.'
+
+        it('says what the page states, what the record of the linked scan states and of what, and on what the ground rests', () => {
+          expect(groundFacts(noted(ofTheScan), english)).toEqual([told])
+          expect(NOTE_SOURCE_SCAN_LICENCE.match(/\{\w+\}/g)).toEqual(['{licence}', '{library}'])
+        })
+
+        it('has no judgement on the reach of the scan\'s licence', () => {
+          expect(NOTE_SOURCE_SCAN_LICENCE).not
+            .toMatch(/binds?|applies to the plate|does not apply|holds? (?:the|a) (?:copy)?right|may be used/)
+        })
+
+        it('puts the licence and the library where a language has their places, and is English where a place is lost', () => {
+          const german = 'Der Datensatz des verlinkten Scans nennt {library} und die Lizenz {licence}.'
+          expect(groundFacts(noted(ofTheScan), words => words === NOTE_SOURCE_SCAN_LICENCE ? german : words))
+            .toEqual(['Der Datensatz des verlinkten Scans nennt Natural History Museum Library, London und die Lizenz CC BY-NC 3.0.'])
+          const lost = 'Der Datensatz des verlinkten Scans nennt die Lizenz {licence}.'
+          expect(groundFacts(noted(ofTheScan), words => words === NOTE_SOURCE_SCAN_LICENCE ? lost : words)).toEqual([told])
+        })
+      })
+      // A second small line under the picture that two readings do not give for certain, beside a maker's line that is
+      // read (answered on 17 December 2026).
+      describe('a second small line that was not read for certain, beside a maker\'s line that is read', () => {
+        const second: PlateNote = { kind: 'second-line-not-read', line: 'Smit lith.', where: 'under the picture at the right' }
+        const told = 'Under the picture the print letters “Smit lith.”. The page of this plate names the one this credit names as its '
+          + 'author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the '
+          + 'drawing by the same surname. A second small line stands under the picture at the right. Two readings of the scan, made '
+          + 'apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.'
+
+        it('says what the print letters, whom the page and the account name, and that nothing of the second line is quoted', () => {
+          expect(groundFacts(noted(second), english)).toEqual([told])
+          expect(NOTE_SECOND_LINE_NOT_READ.match(/\{\w+\}/g)).toEqual(['{line}', '{where}'])
+        })
+
+        it('never says whose line the second one is', () => {
+          expect(NOTE_SECOND_LINE_NOT_READ).not.toMatch(/printer|engraver|line of the/)
+        })
+
+        it('puts the line and the place where a language has them, and is English where a place is lost', () => {
+          const german = 'Der Druck trägt „{line}“; eine zweite Zeile steht {where} und wurde nicht sicher gelesen.'
+          expect(groundFacts(noted(second), words => words === NOTE_SECOND_LINE_NOT_READ ? german : words))
+            .toEqual(['Der Druck trägt „Smit lith.“; eine zweite Zeile steht under the picture at the right und wurde nicht sicher '
+              + 'gelesen.'])
+          const lost = 'Der Druck trägt „{line}“; eine zweite Zeile wurde nicht sicher gelesen.'
+          expect(groundFacts(noted(second), words => words === NOTE_SECOND_LINE_NOT_READ ? lost : words)).toEqual([told])
+        })
+      })
+      // A small second figure in the painted scene, with no lettering beside it, of which nothing that was read says what
+      // it is (answered on 17 December 2026).
+      describe('a small second figure of which nothing that was read says what it is', () => {
+        const secondFigure: PlateNote = { kind: 'second-figure-not-named', where: 'in the background at the right' }
+        const told = 'Beside the bird of this picture the sheet has a small second figure in the background at the right, with no '
+          + 'lettering beside it. Nothing that was read says what that figure is, and this record names no second species.'
+
+        it('says that the sheet has the figure, that nothing says what it is, and that the record names no second species', () => {
+          expect(groundFacts(noted(secondFigure), english)).toEqual([told])
+          expect(NOTE_SECOND_FIGURE_NOT_NAMED.match(/\{\w+\}/g)).toEqual(['{where}'])
+        })
+
+        it('names no species, no sex and no age for the figure, and never calls it the same bird', () => {
+          expect(NOTE_SECOND_FIGURE_NOT_NAMED).not.toMatch(/same bird|same species|\bmale\b|female|young|adult/)
+        })
+
+        it('puts the figure\'s place where a language has it, and is English where the place is lost', () => {
+          const german = 'Das Blatt hat {where} eine kleine zweite Figur ohne Beschriftung.'
+          expect(groundFacts(noted(secondFigure), words => words === NOTE_SECOND_FIGURE_NOT_NAMED ? german : words))
+            .toEqual(['Das Blatt hat in the background at the right eine kleine zweite Figur ohne Beschriftung.'])
+          const lost = 'Das Blatt hat eine kleine zweite Figur ohne Beschriftung.'
+          expect(groundFacts(noted(secondFigure), words => words === NOTE_SECOND_FIGURE_NOT_NAMED ? lost : words)).toEqual([told])
+        })
+      })
+      // A small sign after the printed title whose form two readings do not settle (answered on 17 December 2026).
+      describe('a sign after the printed title that is not quoted', () => {
+        const sign: PlateNote = { kind: 'sex-sign-not-quoted', where: 'after the comma of the title under the picture' }
+        const told = 'A small sign stands after the comma of the title under the picture. Two readings of the scan, made apart, did '
+          + 'not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, '
+          + 'says that the birds that died turned out to be males and that the drawing was taken from one of them. This record '
+          + 'says nothing of a sex.'
+
+        it('says where the sign stands, that it is not quoted, what the account says, and that the record says no sex', () => {
+          expect(groundFacts(noted(sign), english)).toEqual([told])
+          expect(NOTE_SEX_SIGN_NOT_QUOTED.match(/\{\w+\}/g)).toEqual(['{where}'])
+        })
+
+        it('quotes no sign, and never says that the bird of the picture is a male', () => {
+          expect(NOTE_SEX_SIGN_NOT_QUOTED).not.toMatch(/[♂♀]|is a male|shows the male|the male\b|female/)
+        })
+
+        it('puts the sign\'s place where a language has it, and is English where the place is lost', () => {
+          const german = 'Ein kleines Zeichen steht {where}. Es wird nicht zitiert.'
+          expect(groundFacts(noted(sign), words => words === NOTE_SEX_SIGN_NOT_QUOTED ? german : words))
+            .toEqual(['Ein kleines Zeichen steht after the comma of the title under the picture. Es wird nicht zitiert.'])
+          const lost = 'Ein kleines Zeichen steht hinter dem Titel. Es wird nicht zitiert.'
+          expect(groundFacts(noted(sign), words => words === NOTE_SEX_SIGN_NOT_QUOTED ? lost : words)).toEqual([told])
+        })
+      })
+      // A file whose page lists more than one version, where the current entry says in words that it is the first one
+      // again (answered on 17 December 2026).
+      describe('a file whose first version was put back', () => {
+        const putBack: PlateNote = { kind: 'file-put-back', versions: '3' }
+        const told = 'The page of this plate lists 3 versions of its file. By its own entry in the file history the current one is '
+          + 'the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.'
+
+        it('says how many versions the page lists, that the current one is the first again, and that no sentence says a change', () => {
+          expect(groundFacts(noted(putBack), english)).toEqual([told])
+          expect(NOTE_FILE_PUT_BACK.match(/\{\w+\}/g)).toEqual(['{versions}'])
+        })
+
+        it('names no account, and says neither that the picture was changed nor that it was not', () => {
+          expect(NOTE_FILE_PUT_BACK).not.toMatch(/account|upload|user|was not changed|is unchanged/i)
+        })
+
+        it('puts the number of versions where a language has it, and is English where the place is lost', () => {
+          const german = 'Die Seite nennt {versions} Fassungen der Datei.'
+          expect(groundFacts(noted(putBack), words => words === NOTE_FILE_PUT_BACK ? german : words))
+            .toEqual(['Die Seite nennt 3 Fassungen der Datei.'])
+          const lost = 'Die Seite nennt mehrere Fassungen der Datei.'
+          expect(groundFacts(noted(putBack), words => words === NOTE_FILE_PUT_BACK ? lost : words)).toEqual([told])
+        })
+      })
+      // A credit that names nobody because nothing of the scan could be quoted (answered on 17 December 2026): two
+      // readings of the scan, made apart, found no lettering on it.
+      describe('a credit that names nobody because two readings of the scan found no lettering', () => {
+        const nothing: PlateNote = { kind: 'lettering-not-quoted' }
+        const told = 'The scan that this plate is made from was read for lettering twice, apart, and each reading found none: '
+          + 'the scan shows no line that names a maker. Nothing is quoted, and the credit therefore names nobody.'
+
+        it('says that two readings of the scan found no lettering, that nothing is quoted and that the credit names nobody', () => {
+          expect(groundFacts(noted(nothing), english)).toEqual([told])
+          expect(NOTE_LETTERING_NOT_QUOTED.match(/\{\w+\}/g)).toBeNull()
+        })
+
+        it('speaks of the scan, names no person and says of no line what it is', () => {
+          expect(NOTE_LETTERING_NOT_QUOTED).not.toMatch(/\bprint\b|\bsheet\b|printer|drew|drawn|engrav|lithograph|"/)
+        })
+
+        it('is said in a language\'s own sentence where the language has one', () => {
+          const german = 'Der Scan wurde zweimal nach Beschriftung abgesucht, und keine Lesung fand eine.'
+          expect(groundFacts(noted(nothing), words => words === NOTE_LETTERING_NOT_QUOTED ? german : words)).toEqual([german])
+        })
+      })
+
+      // The second wording of the kind for what the page says of the one its author field names (answered on
+      // 17 December 2026), for a plate whose scan shows no lettering.
+      describe('what the page says of the one its author field names, where the scan shows no lettering', () => {
+        const called = 'lithographer and printer'
+        const named: PlateNote = { kind: 'author-not-credited', author: 'Carl Sample', called, noLettering: true }
+        const told = 'The page of this plate names Carl Sample as its author and describes that one as "lithographer and printer"; '
+          + 'it does not say what that one did for this plate. Who drew the bird is not known.'
+
+        it('gives the name and the page\'s words for what that one is, with no word of a small line of the print', () => {
+          expect(groundFacts(noted(named), english)).toEqual([told])
+          expect(NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING.match(/\{\w+\}/g)).toEqual(['{author}', '{called}'])
+          expect(NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING).not.toMatch(/small line|printer|drew the plate|drawn by|engraved|lithographed/)
+        })
+
+        it('stands after the sentence that two readings of the scan found no lettering, in the credit\'s order', () => {
+          const nothing: PlateNote = { kind: 'lettering-not-quoted' }
+          expect(groundFacts(noted(nothing, named), english)).toEqual([english(NOTE_LETTERING_NOT_QUOTED), told])
+        })
+
+        it('puts the name and the page\'s words where a language\'s own second wording has their places', () => {
+          const german = 'Die Seite nennt {author} als Urheber und beschreibt ihn als „{called}“. Wer zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(named), words => words === NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING ? german : words))
+            .toEqual(['Die Seite nennt Carl Sample als Urheber und beschreibt ihn als „lithographer and printer“. '
+              + 'Wer zeichnete, ist nicht bekannt.'])
+        })
+
+        it('is the English second wording where a translation of it has lost one of the two places', () => {
+          const lost = 'Die Seite nennt {author} als Urheber. Wer den Vogel zeichnete, ist nicht bekannt.'
+          expect(groundFacts(noted(named), words => words === NOTE_AUTHOR_NOT_CREDITED_NO_LETTERING ? lost : words)).toEqual([told])
+        })
+      })
+      // Which figure of a sheet is the card's bird, by a note that the page lays on the picture (answered on
+      // 17 December 2026).
+      describe('which figure of a sheet is the card\'s bird, by a note that the page lays on the picture', () => {
+        const laidOn: PlateNote = { kind: 'figure-by-page-note', figure: 'upper' }
+        const told = 'The sheet shows birds of more than one kind, and the scan bears no caption that names any of them. Which figure is '
+          + 'this card\'s bird is said by the page of this plate alone, in a note laid on the picture: the box of that note lies in the '
+          + 'upper half of the sheet.'
+
+        it('says that the page alone says which figure is the card\'s bird, and in which half the note\'s box lies', () => {
+          expect(groundFacts(noted(laidOn), english)).toEqual([told])
+          expect(NOTE_FIGURE_BY_PAGE_NOTE.match(/\{\w+\}/g)).toEqual(['{figure}'])
+        })
+
+        it('does not say that the figure is the card\'s bird for certain, or that the other bird is not in the picture', () => {
+          expect(NOTE_FIGURE_BY_PAGE_NOTE).not.toMatch(/for certain|other bird is not/)
+        })
+
+        it('puts the half where a language has it, and is English where the half\'s place is lost', () => {
+          const german = 'Welche Figur der Vogel dieser Karte ist, sagt allein die Seite: in der {figure} Hälfte.'
+          expect(groundFacts(noted(laidOn), words => words === NOTE_FIGURE_BY_PAGE_NOTE ? german : words))
+            .toEqual(['Welche Figur der Vogel dieser Karte ist, sagt allein die Seite: in der upper Hälfte.'])
+          const lost = 'Welche Figur der Vogel dieser Karte ist, sagt allein die Seite.'
+          expect(groundFacts(noted(laidOn), words => words === NOTE_FIGURE_BY_PAGE_NOTE ? lost : words)).toEqual([told])
+        })
+      })
+      // Neither the scan nor what was read on the page says the sex or the age of the bird drawn (answered on
+      // 17 December 2026).
+      describe('a plate of which nothing that was read says the sex or the age of the bird drawn', () => {
+        const unsaid: PlateNote = { kind: 'sex-and-age-not-said' }
+        const told = 'Nothing lettered on the scan and nothing that was read on the page of this plate says the sex or the age of the '
+          + 'bird drawn.'
+
+        it('says that nothing lettered on the scan and nothing read on the page says the sex or the age', () => {
+          expect(groundFacts(noted(unsaid), english)).toEqual([told])
+          expect(NOTE_SEX_AND_AGE_NOT_SAID.match(/\{\w+\}/g)).toBeNull()
+        })
+
+        it('says no sex and no age for the bird drawn', () => {
+          expect(NOTE_SEX_AND_AGE_NOT_SAID).not.toMatch(/\bmale\b|female|adult|young/)
+        })
+
+        it('is said in the words a language has for it', () => {
+          const german = 'Weder der Scan noch die Seite sagt Geschlecht oder Alter des gezeichneten Vogels.'
+          expect(groundFacts(noted(unsaid), words => words === NOTE_SEX_AND_AGE_NOT_SAID ? german : words)).toEqual([german])
+        })
+      })
+      // A name tied by the page's one category of a bird and by the site's own species file (answered on
+      // 17 December 2026).
+      describe('a name tied by the page\'s one category of a bird and by the site\'s own species file', () => {
+        const says = 'eBird split Example Bird; Avis vetus is now the resident Other Bird.'
+        const filed: PlateNote = { kind: 'name-tie-species-file', lettered: 'Example Bird, Avis exemplaris', filed: 'Avis nova', says }
+        const told = 'The plate letters this bird Example Bird, Avis exemplaris. The page of this plate files it under Avis nova, '
+          + 'which the site\'s own species file takes for this card\'s bird. Against that tie: this card\'s scientific name stands '
+          + `nowhere on that page; of that name the species file says “${says}”; and one category alone ties the lettered name `
+          + 'to that species, a category of a wiki that volunteers write.'
+
+        it('says which name the plate letters, under which name its page files it, and what speaks against the tie', () => {
+          expect(groundFacts(noted(filed), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_SPECIES_FILE.match(/\{\w+\}/g)).toEqual(['{lettered}', '{filed}', '{says}'])
+        })
+
+        it('does not say that the lettered name is this card\'s bird, or that a printed text says so', () => {
+          expect(NOTE_NAME_TIE_SPECIES_FILE).not.toMatch(/is this card's bird|in print|printed text/)
+          expect(NOTE_NAME_TIE_SPECIES_FILE).toMatch(/Against that tie: .*nowhere on that page; .*one category alone/)
+        })
+
+        it('puts the three where a language has them, and is English where a place is lost', () => {
+          const german = 'Die Tafel nennt {lettered}; die Seite führt sie unter {filed}; die Artendatei sagt: „{says}“.'
+          expect(groundFacts(noted(filed), words => words === NOTE_NAME_TIE_SPECIES_FILE ? german : words))
+            .toEqual([`Die Tafel nennt Example Bird, Avis exemplaris; die Seite führt sie unter Avis nova; die Artendatei sagt: „${says}“.`
+            ])
+          const lost = 'Die Tafel nennt {lettered}; die Seite führt sie unter {filed}.'
+          expect(groundFacts(noted(filed), words => words === NOTE_NAME_TIE_SPECIES_FILE ? lost : words)).toEqual([told])
+        })
+      })
+      // A print that letters this card's own English name, on a page that names no bird (answered on
+      // 19 December 2026).
+      describe('a print that letters the card\'s own English name, on a page that names no bird', () => {
+        const lettered: PlateNote = { kind: 'english-name-lettered', name: 'EXAMPLE BIRD', latin: 'Avis exemplaris (Gm.)' }
+        const told = 'The plate letters this card\'s English name, EXAMPLE BIRD, and that name is what ties the plate to this card. '
+          + 'Beside it the plate letters another Latin name, Avis exemplaris (Gm.), of which one word was read with a doubt. '
+          + 'The page of this plate gives it no name of a bird: its fields, its tags and its categories hold neither '
+          + 'this card\'s English name nor its scientific name, '
+          + 'and a tag that is a word for birds or one word of this card\'s English name names no one bird by itself. '
+          + 'No page that was read gives this card\'s scientific name for the plate.'
+
+        it('says that the English name is the tie, which other Latin name the plate letters, and that no page names the bird', () => {
+          expect(groundFacts(noted(lettered), english)).toEqual([told])
+          expect(NOTE_ENGLISH_NAME_LETTERED.match(/\{\w+\}/g)).toEqual(['{name}', '{latin}'])
+        })
+
+        it('does not say that the other Latin name is this card\'s bird, which bird it means or how old it is', () => {
+          expect(NOTE_ENGLISH_NAME_LETTERED).not.toMatch(/is this card's bird|names this bird|older|earlier|former|synonym|Wikispecies/)
+          expect(NOTE_ENGLISH_NAME_LETTERED)
+            .toMatch(/that name is what ties the plate to this card\. .*one word was read with a doubt\. .*no name of a bird/)
+        })
+
+        it('stands without the sentence for a printed name, which such a credit does not have', () => {
+          expect(groundFacts(noted(lettered), english).join(' ')).not.toContain('The plate names this bird')
+        })
+
+        it('puts the two where a language has them, and is English where a place is lost', () => {
+          const german = 'Die Tafel trägt den englischen Namen {name}; daneben {latin}, ein Wort davon unsicher gelesen.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_ENGLISH_NAME_LETTERED ? german : words))
+            .toEqual(['Die Tafel trägt den englischen Namen EXAMPLE BIRD; daneben Avis exemplaris (Gm.), ein Wort davon unsicher gelesen.'])
+          const lost = 'Die Tafel trägt den englischen Namen {name}.'
+          expect(groundFacts(noted(lettered), words => words === NOTE_ENGLISH_NAME_LETTERED ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3302,7 +3632,9 @@ describe('historical plates', () => {
           'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off',
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
-          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told']
+          'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
+          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back',
+          'lettering-not-quoted', 'figure-by-page-note', 'sex-and-age-not-said', 'name-tie-species-file', 'english-name-lettered']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

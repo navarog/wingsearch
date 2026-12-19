@@ -103,16 +103,24 @@ const BARBET = 376
 // the one after it in this list came.
 // That one is a leaf of a book whose sheet shows two kinds of bird: its credit names the other kind
 // and has four notes after its ground, on which figure is taken for the card's bird, on how its name is
-// tied, on who drew its stone and on its year: it was the longest credit of a bird's page until the last
-// two of this list came.
-// The last two are leaves of books whose notes are longer. The last but one letters no Latin name: its
+// tied, on who drew its stone and on its year: it was the longest credit of a bird's page until the two
+// after it in this list came.
+// Those two are leaves of books whose notes are longer. The first of them letters no Latin name: its
 // credit says which name the plate prints and that the source states no rights, and has three notes, on
 // how two books tie the name, on the small word where such a print names its maker and on its year. The
-// very last stands on the ground of the two years and has four notes of three sentences each, on how the
+// second stands on the ground of the two years and has four notes of three sentences each, on how the
 // index of its book ties the name, on its signature, on what the record of its book says its statement of
-// rights rests on and on the book's author: the longest credit of a bird's page.
+// rights rests on and on the book's author: it was the longest credit of a bird's page until the last of
+// this list came.
+// The very last is a file of Wikimedia Commons on the ground of the two years whose credit has seven notes
+// after its ground, six of them of several sentences: on how a list ties the name its plate letters, on
+// what the plate's own account says of that name, on the licence that the record of the scan its page
+// links states, on a second small line that was not read, on a small second figure that nothing names, on
+// a sign after its title that is not quoted and on the versions of its file: the longest credit of a
+// bird's page.
 const LONGEST = [
   497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640, 445, 458, 264, 669, 584,
+  293,
 ]
 // The languages that have words of their own for the credit: English, and every language of the
 // list whose file in the build under test has the pack's name. `m` on that row says that a machine

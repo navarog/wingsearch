@@ -73,7 +73,9 @@ this script finds the row in the table of the fetched page, by its name and its 
 merely its words somewhere on the page. The row "Keywords" holds a list, and a note quotes one
 keyword of it: this script finds that keyword as one whole item of the row's list. A record with the note for a file whose embedded data name
 a program while its page says nothing of a change ("file-data-software") is held to that page: its
-file history lists one version, it has no field "Other versions", and the comment of the version
+file history lists one version, it has no field "Other versions" (or, answered on 17 December
+2026, a field that lists files taken out of the picture, which the note then quotes whole: the
+field of the fetched page is, whole, the quoted words), and the comment of the version
 that the note quotes (the field "file history") stands in the file history's one entry. Where such
 a note quotes the file itself, with the address of the record's scan (answered on 16 December
 2026: a page that shows no table of the file's embedded data), this script finds the quoted words
@@ -358,6 +360,12 @@ EMBEDDED_FIELD = 'embedded data'
 # which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
 FILE_DATA_SOFTWARE = 'file-data-software'
 HISTORY_FIELD = 'file history'
+# The note for a file whose current version is by its own entry the first one put back, as the import has it
+# (FILE_PUT_BACK there), and the words in which a row of the file history says that the picture itself was changed
+# (PICTURE_CHANGED there). A sentence of the page says so in the words of the site's own box for a changed picture.
+FILE_PUT_BACK = 'file-put-back'
+PICTURE_CHANGED = re.compile(r'retouch|crop|colou?r|contrast|bright|lighten|darken|sharpen|levels|restor', re.I)
+PAGE_SAYS_CHANGED = re.compile(r'retouch|digitally (?:altered|enhanced|manipulated|restored)|\bcropped\b|colou?r[- ]correct', re.I)
 # The note that says what the record of a book says its statement of rights rests on, as the import has it
 # (RECORD_RIGHTS_FIELDS there).
 RECORD_RIGHTS_FIELDS = 'record-rights-fields'
@@ -990,6 +998,45 @@ def main():
                                     f'the note says that the card\'s scientific name stands nowhere in the volume, and a volume '
                                     f'that has it ties the plate by its own words ({address})')
 
+    # A note on a name tied by the page's one category of a bird and by the site's own species file
+    # ("name-tie-species-file", answered on 17 December 2026) says that the card's scientific name stands nowhere on
+    # the page of the plate. So the fetched page does not hold that name.
+    nowhere_on_pages = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-species-file':
+                continue
+            address = ((record.get('fetched') or {}).get('page') or {}).get('address')
+            scientific = squash(str(record.get('scientific', ''))).lower()
+            if by_address.get(address) is None or not scientific:
+                continue    # the missing file is named above
+            times = squash(page_words(by_address[address].read_bytes())).lower().count(scientific)
+            nowhere_on_pages += 1
+            if times:
+                problems.append(f'{key} notes (name-tie-species-file): the fetched page has {record.get("scientific")!r} {times} times: '
+                                f'the note says that the card\'s scientific name stands nowhere on the page of the plate, and a page '
+                                f'that has it ties the plate by its own words ({address})')
+
+    # A note on a print that letters the card's own English name, on a page that names no bird
+    # ("english-name-lettered", answered on 19 December 2026), says that the page of the plate gives it no name of a
+    # bird. So the fetched page of the plate holds neither name of the card, the scientific or the English one.
+    named_by_no_page = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'english-name-lettered':
+                continue
+            address = ((record.get('fetched') or {}).get('page') or {}).get('address')
+            if by_address.get(address) is None:
+                continue    # the missing file is named above
+            words = squash(page_words(by_address[address].read_bytes())).lower()
+            named_by_no_page += 1
+            for name in (str(record.get('scientific', '')), str(record.get('bird', ''))):
+                times = words.count(squash(name).lower()) if squash(name) else 0
+                if times:
+                    problems.append(f'{key} notes (english-name-lettered): the fetched page has {name!r} {times} times: the note says '
+                                    f'that the page of the plate gives it no name of a bird, and a page that has a name of the card '
+                                    f'ties the plate by its own words ({address})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -1051,7 +1098,7 @@ def main():
 
     # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
     # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
-    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = unchanged_pages = 0
+    histories = quoted_changes = embedded_quoted = copyright_rows = note_rows = unchanged_pages = fields_quoted = 0
     held = decisions.get('held', {})
     for key, record in records.items():
         address = record['fetched']['page']['address']
@@ -1131,9 +1178,23 @@ def main():
             if versions(raw) != 1:
                 problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the file history of the fetched page lists {versions(raw)} version(s): the note '
                                 f'is for a file whose page lists one version and says nothing of a change ({address})')
-            if other_versions(raw) is not None:
+            # (answered on 17 December 2026) One more form: the note quotes the page's field "Other versions", whole, where
+            # that field lists files that were taken out of the picture and says nothing of a change to it. The field of
+            # the fetched page is then, whole, the quoted words; a field that the note does not quote is refused as before.
+            versions_field = other_versions(raw)
+            taken_out = [str(entry.get('words', '')) for entry in software.get('quotes') or []
+                         if isinstance(entry, dict) and entry.get('field') == 'Other versions' and 'in' not in entry]
+            if versions_field is not None and not taken_out:
                 problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page has a field "Other versions": the note is for a file whose '
                                 f'page lists one version and says nothing of a change ({address})')
+            elif versions_field is not None and squash(taken_out[0]) != squash(versions_field):
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the field "Other versions" of the fetched page is not, whole, the words '
+                                f'the note quotes from it ({taken_out[0]!r}): the note quotes all that the field says ({address})')
+            elif versions_field is None and taken_out:
+                problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched page has no field "Other versions", and the note quotes '
+                                f'{taken_out[0]!r} from it ({address})')
+            elif taken_out:
+                fields_quoted += 1
             entries = history_entries(raw)
             for entry in software.get('quotes') or []:
                 if isinstance(entry, dict) and entry.get('field') == HISTORY_FIELD and 'in' not in entry:
@@ -1156,6 +1217,39 @@ def main():
                 if path is not None and not (said and any(said.encode(coding) in path.read_bytes() for coding in ('utf-8', 'utf-16-be', 'utf-16-le'))):
                     problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched file does not hold {said!r}, in plain letters or two '
                                     f'bytes a letter ({scan["address"]})')
+        # A record with the note for a file whose current version is by its own entry the first one put back
+        # (answered on 17 December 2026): the note has one entry for each row of the fetched page's file history,
+        # the newest first, and each row has the entry's time, then its size, then, after the row's column for an
+        # account, the entry's words. The page has no field "Other versions", and neither a row of the history nor a
+        # sentence of the page says that the picture itself was changed. A row holds the name of an account: a
+        # message names the row by its number and never quotes it.
+        put_back = next((note for note in record.get('notes') or [] if isinstance(note, dict) and note.get('kind') == FILE_PUT_BACK), None)
+        if put_back is not None:
+            raw = by_address[address].read_bytes()
+            listed_rows = [squash(row) for row in history_entries(raw)]
+            entries = [entry for entry in put_back.get('entries') or [] if isinstance(entry, dict)]
+            if len(entries) != len(listed_rows):
+                problems.append(f'{key} notes ({FILE_PUT_BACK}): the file history of the fetched page lists {len(listed_rows)} version(s) and '
+                                f'the note has {len(entries)} entries: one entry for each version ({address})')
+            for number, (entry, row) in enumerate(zip(entries, listed_rows), 1):
+                when, size, words = (squash(str(entry.get(name, ''))) for name in ('when', 'size', 'words'))
+                at = row.find(when + size) if when and size else -1
+                if at < 0 or not words or words not in row[at + len(when + size):]:
+                    problems.append(f'{key} notes ({FILE_PUT_BACK}): row {number} of the fetched page\'s file history, the newest first, is '
+                                    f'not of {entry.get("when")!r} with the size {entry.get("size")!r} and the words {entry.get("words")!r} '
+                                    f'({address})')
+                elif PICTURE_CHANGED.search(row[at + len(when + size):]):
+                    problems.append(f'{key} notes ({FILE_PUT_BACK}): row {number} of the fetched page\'s file history, the newest first, '
+                                    f'says in words that the picture itself was changed (retouched, cropped, changed in colour or in '
+                                    f'light): the note is for a page of which no entry says so ({address})')
+            if other_versions(raw) is not None:
+                problems.append(f'{key} notes ({FILE_PUT_BACK}): the fetched page has a field "Other versions": the note is for a file '
+                                f'whose page says of a change nothing but the current entry\'s words ({address})')
+            sentences = html.unescape(re.sub(r'(?s)<[^>]*>', ' ', own_words(raw).decode('utf-8', 'replace')))
+            if PAGE_SAYS_CHANGED.search(sentences):
+                problems.append(f'{key} notes ({FILE_PUT_BACK}): the fetched page says in words that the picture itself was changed '
+                                f'({PAGE_SAYS_CHANGED.search(sentences).group(0)!r}): the note is for a page of which no sentence says '
+                                f'so ({address})')
         # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
         # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
         # reads no page, so a row that the record leaves out would never be held to that.
@@ -1224,7 +1318,8 @@ def main():
           f'{histories} file histories list the number of versions their records say.'
           + (f' {note_rows} rows of embedded data that notes quote are rows of the tables on their pages.' if note_rows else '')
           + (f' {beside} fields of the records of books that speak of rights beside their statement are quoted or named by the plates\' records.' if beside else '')
-          + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions.' if unchanged_pages else '')
+          + (f' {unchanged_pages} pages of files whose embedded data name a program list one version and have no field of other versions'
+             + (f', or a field that the note quotes whole ({fields_quoted} of them)' if fields_quoted else '') + '.' if unchanged_pages else '')
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
           + (f' {persons} pages of persons that notes quote for a maker whom a signature names have the name the credit gives.' if persons else '')
@@ -1237,7 +1332,9 @@ def main():
           + (f' {in_the_author_field} passages that notes quote from the author field of a file\'s page stand in that field.' if in_the_author_field else '')
           + (f' {in_the_account} lines that notes quote from the list of names of an account of a book stand in that account.' if in_the_account else '')
           + (f' {one_entry} texts that notes quote for the sex of a specimen figured hold the lettered name once.' if one_entry else '')
-          + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else ''))
+          + (f' {nowhere} texts of a volume that notes quote for a plate tied by its card\'s English name hold the card\'s scientific name nowhere.' if nowhere else '')
+          + (f' {nowhere_on_pages} pages of plates whose name the site\'s own species file ties hold the card\'s scientific name nowhere.' if nowhere_on_pages else '')
+          + (f' {named_by_no_page} pages of plates that the English name they letter ties hold neither name of the card.' if named_by_no_page else ''))
 
 
 if __name__ == '__main__':
