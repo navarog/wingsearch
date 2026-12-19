@@ -259,12 +259,22 @@
     }
 }
 
+// The room a power's row keeps at its sides, in hundredths of the card's width.
+$row-side: 5;
+
 .power-row {
     height: 18.8%;
     width: 90%;
-    padding: 2% 5%;
+    padding: 2% #{$row-side * 1%};
     display: flex;
     align-items: center;
+    // The band is the ground that the glow under a symbol lightens (`.icon-glow` in src/styles.scss).
+    // The row makes a stacking order of its own, so that a glow lies over the band's picture and
+    // under the row's letters, and it cuts what reaches out of its box: a glow's picture reaches
+    // three quarters of a symbol's height past the symbol, which is further than the row's edge is
+    // from a symbol in its first or last line, and nothing of it is painted outside the band.
+    isolation: isolate;
+    overflow: clip;
     // Ceiling only: appFitText reads this back and shrinks from here if the text overflows.
     font-size: var(--power-font-size);
     line-height: calc(var(--power-font-size) + 1px + var(--script-line, 0px));
@@ -296,6 +306,19 @@
             font-weight: 400;
             font-style: normal;
             font-variation-settings: "wdth" 75;
+            // The text is fitted to the row by what reaches out of the row sideways (appFitText),
+            // and a glow is a box that can: beside a symbol at a line's end it ends past the row's
+            // edge. Counted as text that is too wide, it would make the words smaller. So the text
+            // cuts sideways what reaches out of its own box, which keeps a glow out of that count,
+            // and its box is wider than its words by the room the row keeps at its sides: a glow is
+            // cut where the band ends and not where the words do. The margins take that room back,
+            // so the words stand where they stood, and a word that is too wide for the row still
+            // makes the box itself too wide, which the fit sees as before.
+            margin-left: #{$row-side * -1cqw};
+            margin-right: #{$row-side * -1cqw};
+            padding-left: #{$row-side * 1cqw};
+            padding-right: #{$row-side * 1cqw};
+            overflow-x: clip;
         }
     }
 }

@@ -67,7 +67,9 @@
       @if (card.Color) {
         <div class='text'>
           <span [innerHtml]="getPowerTitle()"></span>
-          <span [innerHtml]="(card['Power text'] | iconize:card.Color !== 'white':card.Color !== 'white')"
+          <!-- In a power's text a card prints the seed and the rodent dark, whatever the power's
+               colour, and on a coloured band every symbol that has one on its glow. -->
+          <span [innerHtml]="(card['Power text'] | iconize:true:card.Color !== 'white')"
             [appEnglish]="englishOnly(card, 'Power text')"></span>
         </div>
       }
