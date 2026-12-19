@@ -255,7 +255,7 @@ const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex
     'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-book-list', 'maker-years-by-name', 'drawer-not-lettered', 'name-tie-inferred', 'initials-not-read', 'name-tie-other-file-category', 'year-with-file-time', 'file-data-software', 'name-tie-catalogue', 'year-in-a-span', 'maker-by-signature', 'dedication-beside-ground', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread',
     'year-plate-or-volume', 'one-figure-of-several',
     'author-not-credited', 'which-figure', 'maker-or-direction', 'other-kind-left-out',
-    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted']
+    'part-of-work-not-named', 'ages-not-told', 'volume-margins-cropped', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -272,7 +272,7 @@ const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-
     'file-data-software': 'rows', 'name-tie-catalogue': 'name', 'year-in-a-span': 'from', 'maker-by-signature': 'name', 'dedication-beside-ground': 'holder', 'licence-version-described': 'stated', 'maker-lines-in-doubt': 'did', 'maker-by-page-lines-unread': 'did', 'one-figure-of-several': 'figure',
     'author-not-credited': 'author', 'which-figure': 'figure',
     'maker-or-direction': 'maker', 'other-kind-left-out': 'title',
-    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name', 'record-rights-fields': 'date', 'author-no-maker': 'years', 'english-name-ties': 'name', 'name-tie-account': 'name', 'source-scan-licence': 'licence', 'second-line-not-read': 'line', 'second-figure-not-named': 'where', 'sex-sign-not-quoted': 'where' }
+    'volume-margins-cropped': 'says', 'name-tie-catalogue-plate': 'name', 'printed-name-cut-off': 'heading', 'stone-by-a-firm': 'firm', 'name-tie-figure-number': 'page', 'file-data-terms-of-use': 'library', 'signature-in-doubt': 'where', 'firm-lettered-alone': 'firm', 'sex-by-book-entry': 'name', 'record-rights-fields': 'date', 'author-no-maker': 'years', 'english-name-ties': 'name', 'name-tie-account': 'name', 'source-scan-licence': 'licence', 'second-line-not-read': 'line', 'second-figure-not-named': 'where', 'sex-sign-not-quoted': 'where', 'file-put-back': 'versions' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file. A title that was read only in pieces, on a file whose own page
@@ -359,6 +359,8 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
         /creativecommons\.org\/licenses\/by((?:-(?:nc|nd|sa))*)\/(\d\.\d)/i.exec(note.quotes.find(quote => quote.in !== undefined && quote.field === 'licenseurl')?.words ?? '')) } : {}),
     // where the second small line stands, beside a maker's line that is read
     ...(note.kind === 'second-line-not-read' && note.where !== undefined ? { where: note.where } : {}),
+    // how many versions the file history lists, where the current one is by its own entry the first again
+    ...(note.kind === 'file-put-back' ? { versions: String(note.entries.length) } : {}),
     // how the leaf of text beside a plate whose printed name the scan cuts off is headed, what it says of its plate, and the plate's number
     ...(note.kind === 'printed-name-cut-off' ? { heading: [note.name, note.called].filter(Boolean).join(', '), says: note.says, plate: note.plate } : {}),
     // the name of the list of a catalogue that enters the very plate which Wikispecies gives as the one the species was first described under
@@ -5040,6 +5042,7 @@ const NOTE_SENTENCES = {
     'second-line-not-read': ['NOTE_SECOND_LINE_NOT_READ', 'Under the picture the print letters “{line}”. The page of this plate names the one this credit names as its author, and the plate\'s own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands {where}. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it.'],
     'second-figure-not-named': ['NOTE_SECOND_FIGURE_NOT_NAMED', 'Beside the bird of this picture the sheet has a small second figure {where}, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species.'],
     'sex-sign-not-quoted': ['NOTE_SEX_SIGN_NOT_QUOTED', 'A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.'],
+    'file-put-back': ['NOTE_FILE_PUT_BACK', 'The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -5396,7 +5399,7 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
         assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told', 'name-tie-pieces', 'maker-from-other-file', 'name-tie-inferred',
             'name-tie-catalogue', 'maker-by-signature', 'licence-version-described', 'maker-lines-in-doubt', 'maker-by-page-lines-unread', 'author-not-credited', 'which-figure',
-            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted'],
+            'maker-or-direction', 'other-kind-left-out', 'maker-not-a-person', 'date-of-the-album', 'name-tie-catalogue-plate', 'printed-name-cut-off', 'maker-line-cut-off', 'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use', 'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone', 'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account', 'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back'],
             'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
             + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three of those have a test of their own, '
             + 'and so have the name that a printed catalogue\'s list ties and the maker whom a drawing\'s signature names, which are for a file of Wikimedia Commons too, '
@@ -5430,7 +5433,8 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             + ', and what the record of the scan that a file\'s page links says of a licence, for a file of Wikimedia Commons whose page states the public domain: it has a test of its own'
             + ', and a second small line that two readings do not give for certain, beside a maker\'s line that is read, for a file of Wikimedia Commons whose own account is quoted: it has a test of its own'
             + ', and a small second figure that nothing names, for a file of Wikimedia Commons whose own account is quoted: it has a test of its own'
-            + ', and a sign after the printed title that is not quoted, for a file of Wikimedia Commons whose own account is quoted: it has a test of its own')
+            + ', and a sign after the printed title that is not quoted, for a file of Wikimedia Commons whose own account is quoted: it has a test of its own'
+            + ', and a file whose first version was put back, for a file of Wikimedia Commons whose page lists its versions: it has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -12588,6 +12592,146 @@ test('a note says that a sign after the printed title is not quoted, since two r
     assert.match(sentence, /says that the birds it tells of turned out to be males and that the drawing was taken from one of them\. This record says nothing of a sex\.$/)
     assert.doesNotMatch(sentence, /[♂♀]|is a male|shows the male|the male\b|female/)
 })
+// A file whose page lists more than one version, where the entry of the current version says in words that it is the
+// first one again (answered on 17 December 2026), for a file of Wikimedia Commons. The record quotes the current entry's
+// words as what its page says of a change, as the rule for a changed file asks; the note has the versions the file
+// history lists, each with its time, its size and the first words of its entry, and never the name of an account. A
+// page that says in words that the picture was retouched, cropped or changed in colour is quoted in those words, without
+// this note. Shown on a file of the pack, with a made-up history, on the made-up leaf, and on a made-up fetched page.
+const PUT_BACK_ENTRIES = [
+    { when: '15:54, 28 April 2011', size: '2,761 × 1,918 (635 KB)', words: 'Reverted to version as of 15:49, 28 April 2011' },
+    { when: '15:54, 28 April 2011', size: '2,890 × 1,876 (1.59 MB)', words: '{{Information |Description=\'\'Avis altera\'\' adult and young' },
+    { when: '15:49, 28 April 2011', size: '2,761 × 1,918 (635 KB)', words: '{{Information |Description=\'\'Avis exempla\'\'' }]
+test('a note says that the page lists more than one version of its file, of which the current one is by its own entry the first again', needsPython, async () => {
+    const KIND = 'file-put-back'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const id = Object.keys(plates).find(key => everything[key].source.name === COMMONS && !everything[key].notes && !everything[key].licence
+        && everything[key].pageSays.versions === undefined && !everything[key].pageSays.changed && !everything[key].pageSays.turned)
+    assert.ok(id, 'no file of the pack whose record says nothing of a second version, to try the kind on')
+    const putBack = PUT_BACK_ENTRIES[0].words
+    const note = { kind: KIND, entries: structuredClone(PUT_BACK_ENTRIES), quotes: [{ field: 'file history', words: putBack }] }
+    const asThePageHasIt = plate => { plate.pageSays.versions = 3; plate.pageSays.changed = { words: putBack, where: 'file history' } }
+    const onAFile = (change = () => {}) => runImport(changed(id, plate => { asThePageHasIt(plate); plate.notes = [structuredClone(note)]; change(plate.notes[0], plate) }), { mode: [] })
+    // In its form it passes, and the credit has the number of versions, and no account.
+    const taken = await onAFile()
+    assert.equal(taken.code, 0, taken.stderr)
+    assert.deepEqual(taken.written.credits[id].notes, [{ kind: KIND, versions: '3' }])
+    assert.deepEqual(noteCredit(note, everything[id]), taken.written.credits[id].notes[0])
+    const refused = async list => {
+        const runs = await Promise.all(list.map(([, change]) => onAFile(change)))
+        list.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    }
+    await refused([
+        // The words of the current version's entry are quoted, by the note and by the record.
+        ['an entry without the quoted words of the current version', given => { delete given.quotes }, say('"quotes", the words of a fetched page the note rests on')],
+        ['a quote of the words of another entry', given => { given.quotes[0].words = PUT_BACK_ENTRIES[2].words },
+            say('"quotes", the words of the current version\'s entry and nothing else: one quote of the field "file history" of the plate\'s own page, whose words are the words of the first of "entries"')],
+        ['a second quote', given => { given.quotes.push({ field: 'Description', words: 'Avis exempla' }) }, say('"quotes", the words of the current version\'s entry and nothing else')],
+        ['a record that does not quote the current entry as what its page says of a change', (given, plate) => { delete plate.pageSays.changed },
+            say('the record quotes the words of the current version\'s entry as what its page says of a change \\("pageSays\\.changed": those words, "where": "file history"\\), and no others')],
+        // A page that says in words that the picture was changed is quoted in those words, and has no such note.
+        ['a record whose page says in its file history that the picture was retouched', (given, plate) => { plate.pageSays.changed = { words: 'retouched and cropped', where: 'file history' } },
+            say('\'retouched and cropped\' says in words that the picture itself was changed \\(retouched, cropped, changed in colour or in light\\): the note is for a page of which no entry says so')],
+        ['a record whose page says among its other versions that the colours were changed', (given, plate) => { plate.pageSays.changed = { words: 'Colour-corrected from the original', where: 'Other versions' } },
+            say('the record quotes the words of the current version\'s entry as what its page says of a change .*, and no others: a page that says in words that the picture was retouched, cropped or changed in colour is quoted there in those words, and such a record has no such note')],
+        ['an entry that says that the picture was cropped', given => { given.entries[1].words = 'cropped to the plate' }, say('\'cropped to the plate\' says in words that the picture itself was changed')],
+        ['a bot\'s turn of the file beside it', (given, plate) => { plate.pageSays.turned = ['Bot: Image rotated by 90°', 'Bot: Image rotated by 90°'] },
+            say('the record says that every version after the first is a bot\'s turn of the file \\("pageSays\\.turned"\\): a turn is no version put back, and the two do not stand together')],
+        // Never the name of an account.
+        ['an account\'s name in a field of an entry', given => { given.entries[0].user = 'AnAccount' },
+            say('an entry has more than its time, its size and its words \\(user\\): an entry never has the name of an account, and nothing else of the page\'s row')],
+        ['an account\'s name in the words of an entry', given => { given.entries[2].words = `AnAccount (talk | contribs) ${PUT_BACK_ENTRIES[2].words}` },
+            say('the words of an entry hold the page\'s column for an account \\("talk", "contribs", "User:"\\): an entry never has the name of an account')],
+        ['an account in a field of the note', given => { given.account = 'AnAccount' }, say('the kind, "entries" and "quotes", and nothing else: no field names an account, and no sentence says that the picture was changed or that it was not')],
+        ['a sentence that says that the picture was not changed', given => { given.sentence = 'The picture is the first upload, unchanged.' }, say('the kind, "entries" and "quotes", and nothing else')],
+        // The versions, the newest first, each with its time and its size; the current one puts the first back.
+        ['two entries', given => { given.entries.splice(1, 1) }, say('"entries", the versions that the file history lists, the newest first, each with its time \\("when"\\), its size \\("size"\\) and the first words of its entry \\("words"\\): three or more')],
+        ['another number of versions than the record says', (given, plate) => { plate.pageSays.versions = 4 }, say('the note has 3 entries and the record says 4 versions \\("pageSays\\.versions"\\): one entry for each version that the file history lists')],
+        ['an entry without its size', given => { delete given.entries[1].size }, say('each entry has its time as the page writes it \\("when": "15:49, 28 April 2011"\\), its size')],
+        ['a time that is not written as the page writes it', given => { given.entries[2].when = '2011-04-28 15:49' }, say('each entry has its time as the page writes it')],
+        ['a current entry that does not say that an older version is put back', (given, plate) => { given.entries[0].words = given.quotes[0].words = plate.pageSays.changed.words = 'a second scan of the same plate' },
+            say('the words of the current version\'s entry, the first of "entries", say that it is an older version put back')],
+        ['a current entry that puts back another version than the first', given => { given.entries[2].when = '15:40, 28 April 2011' },
+            say('the current entry says that the version of 15:49, 28 April 2011 is put back, and has the size 2,761 × 1,918 \\(635 KB\\); the first version, the last of "entries", is of 15:40, 28 April 2011 and has the size 2,761 × 1,918 \\(635 KB\\): the note is for a FIRST version that is put back')],
+        ['a current version of another size than the first', given => { given.entries[2].size = '2,761 × 1,918 (640 KB)' }, say('the current entry says that the version of .*: the note is for a FIRST version that is put back, with the first one\'s size')],
+        ['the kind twice in a record', (given, plate) => { plate.notes.push(structuredClone(note)) }, /"notes": one note of a kind/],
+    ])
+    // A leaf of a book has no file history: the kind is for a file of Wikimedia Commons.
+    await onTheMadeUpPlate(async ({ tried }) => {
+        const onALeaf = await tried(plate => { plate.notes = [structuredClone(note)] })
+        assert.notEqual(onALeaf.code, 0)
+        assert.match(onALeaf.stderr, say('the note is for a file of Wikimedia Commons, whose page lists the versions of its file'))
+    })
+    // What check-fetched.py makes of such a note, on a folder the test makes: a made-up file page that holds the words
+    // the record quotes and a file history of three rows, each with a column for an account, as the site writes one.
+    const folder = mkdtempSync(join(tmpdir(), 'plates-put-back-'))
+    try {
+        const plate = structuredClone(everything[id])
+        plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
+        delete plate.pageSays.embedded
+        asThePageHasIt(plate)
+        plate.notes = [structuredClone(note)]
+        const quoted = Object.values(plate.read).flat().map(entry => entry.words)
+        const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        const row = (entry, n) => `<tr><td>${n ? '' : 'current'}</td><td class="${n ? '' : 'filehistory-selected'}">${entry.when}</td><td></td><td>${entry.size}</td>`
+            + `<td>AnAccount (talk | contribs)</td><td>${escaped(entry.words)}${entry.more ?? ''}</td></tr>`
+        const filePage = (entries = PUT_BACK_ENTRIES, field = '') => Buffer.from(`<!DOCTYPE html><html><body><p>${quoted.map(escaped).join('</p><p>')}</p>${field}`
+            + '<h2 id="filehistory">File history</h2><table class="wikitable filehistory">'
+            + '<tr><th></th><th>Date/Time</th><th>Thumbnail</th><th>Dimensions</th><th>User</th><th>Comment</th></tr>'
+            + `${entries.map(row).join('\n')}</table></body></html>`)
+        const rendition = Buffer.from('the rendition of a file, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/rendition'), rendition)
+        const check = page => {
+            writeFileSync(join(folder, 'files/page'), page)
+            const held = structuredClone(plate)
+            held.fetched.page.sha256 = sha256(page)
+            held.fetched.rendition.sha256 = sha256(rendition)
+            const line = (what, file, data) => [id, what, held.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                line('rendition', 'rendition', rendition), line('page', 'page', page), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: held } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const there = message => new RegExp(`^${id} notes \\(${KIND}\\): ${message}`, 'm')
+        // The page as the note has it: each row has its entry's time, its size and, after the account, its words.
+        const asItIs = check(filePage())
+        assert.equal(asItIs.status, 0, asItIs.stderr)
+        // A row of another size, a row with other words, and a fourth row that the note does not have.
+        const [, second] = PUT_BACK_ENTRIES
+        assert.match(check(filePage([PUT_BACK_ENTRIES[0], { ...second, size: '2,890 × 1,876 (1.60 MB)' }, PUT_BACK_ENTRIES[2]])).stderr,
+            there('row 2 of the fetched page\'s file history, the newest first, is not of \'15:54, 28 April 2011\' with the size \'2,890 × 1,876 \\(1\\.59 MB\\)\' and the words '))
+        assert.match(check(filePage([PUT_BACK_ENTRIES[0], { ...second, words: 'another plate of the volume' }, PUT_BACK_ENTRIES[2]])).stderr, there('row 2 of the fetched page\'s file history, the newest first, is not of '))
+        const fourth = check(filePage([{ when: '16:20, 28 April 2011', size: '2,761 × 1,918 (635 KB)', words: 'a fourth version' }, ...PUT_BACK_ENTRIES]))
+        assert.match(fourth.stderr, there('the file history of the fetched page lists 4 version\\(s\\) and the note has 3 entries: one entry for each version'))
+        // A row that goes on to say that the picture was cropped, a field of other versions, and a sentence of the page.
+        assert.match(check(filePage([PUT_BACK_ENTRIES[0], { ...second, more: ' (cropped to the plate)' }, PUT_BACK_ENTRIES[2]])).stderr,
+            there('row 2 of the fetched page\'s file history, the newest first, says in words that the picture itself was changed'))
+        const otherVersions = '<table><tr><td id="fileinfotpl&#95;ver" class="fileinfo-paramfield" lang="en">Other versions</td>\n<td>\nthe scan as the library gives it</td>\n</tr></table>'
+        assert.match(check(filePage(PUT_BACK_ENTRIES, otherVersions)).stderr, there('the fetched page has a field "Other versions": the note is for a file whose page says of a change nothing but the current entry\'s words'))
+        const retouched = check(filePage(PUT_BACK_ENTRIES, '<p>This is a retouched picture, which means that it has been digitally altered from its original version.</p>'))
+        assert.match(retouched.stderr, there('the fetched page says in words that the picture itself was changed \\(\'retouch\'\\): the note is for a page of which no sentence says so'))
+        // No message quotes a row: the rows hold the name of an account.
+        for (const run of [asItIs, fourth, retouched])
+            assert.doesNotMatch(run.stdout + run.stderr, /AnAccount/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+    // The words for a changed picture are the same in the import and in the check of the fetched files.
+    const words = /^PICTURE_CHANGED = .*$/m
+    assert.equal(read('scripts/plates/check-fetched.py').match(words)[0], read('scripts/plates/import-plates.py').match(words)[0])
+    // The site says the kind in one sentence, which names no account.
+    const [, sentence] = NOTE_SENTENCES[KIND]
+    assert.deepEqual(sentence.match(/\{\w+\}/g), ['{versions}'])
+    assert.match(sentence, /^The page of this plate lists \{versions\} versions of its file\. By its own entry in the file history the current one is the first version again, with the first one's size\./)
+    assert.match(sentence, /No sentence of the page says that the picture itself was changed\.$/)
+    assert.doesNotMatch(sentence, /account|upload|user|was not changed|is unchanged/i)
+})
 // A printed name that the scan cuts off (answered on 17 December 2026). The scan of a leaf of a book ends above the
 // foot of the plate's title: what is left of its letters settles no word. The leaf of text beside the plate is headed
 // with a scientific name, and the volume's list of plates has that name with the plate's number. The note holds the
@@ -15675,7 +15819,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{craft}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{called}', '{name}'], ['{name}'], ['{name}'], ['{library}', '{licence}'], ['{line}', '{where}'], ['{where}'], ['{where}'], ['{earlier}', '{listed}', '{name}'],
+        ['{name}', '{older}'], ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{book}', '{number}'], ['{book}', '{number}', '{older}'], ['{listed}', '{name}'], ['{word}'], ['{name}', '{older}'], ['{pieces}', '{source}'], ['{source}'], ['{earlier}', '{name}'], ['{did}', '{name}'], ['{did}'], ['{did}'], ['{name}'], ['{another}', '{name}'], ['{where}'], ['{name}'], ['{rows}'], ['{file}'], ['{first}', '{name}', '{other}'], ['{from}', '{to}', '{who}'], ['{name}'], ['{holder}'], ['{described}', '{stated}'], ['{did}'], ['{did}'], ['{figures}', '{figure}'], ['{role}'], ['{author}', '{called}'], ['{figure}'], ['{figure}'], ['{birds}', '{figure}', '{kinds}'], ['{maker}'], ['{maker}'], ['{name}', '{under}'], ['{other}', '{title}'], ['{name}', '{title}'], ['{says}'], ['{first}', '{name}'], ['{heading}', '{plate}', '{says}'], ['{card}', '{name}'], ['{card}', '{name}', '{volume}'], ['{firm}'], ['{number}', '{page}', '{race}'], ['{library}', '{under}'], ['{figures}', '{figure}', '{legend}'], ['{where}'], ['{english}', '{name}'], ['{firm}'], ['{name}'], ['{name}'], ['{where}'], ['{date}', '{region}'], ['{after}', '{years}'], ['{latin}', '{name}'], ['{where}'], ['{name}', '{under}'], ['{where}'], ['{word}'], ['{called}', '{name}'], ['{name}'], ['{name}'], ['{library}', '{licence}'], ['{line}', '{where}'], ['{where}'], ['{where}'], ['{versions}'], ['{earlier}', '{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

@@ -254,6 +254,7 @@ export type PlateNote =
   | { kind: 'second-line-not-read', line: string, where: string }
   | { kind: 'second-figure-not-named', where: string }
   | { kind: 'sex-sign-not-quoted', where: string }
+  | { kind: 'file-put-back', versions: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -1393,6 +1394,15 @@ export const NOTE_SECOND_FIGURE_NOT_NAMED = phrase('Beside the bird of this pict
 export const NOTE_SEX_SIGN_NOT_QUOTED = phrase('A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate\'s own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.')
 
 /**
+ * A file whose page lists more than one version, where the entry of the current version says in
+ * words that it is the first one again (answered on 17 December 2026). The sentence says how
+ * many versions the page lists, that the current one is by its own entry the first again, and
+ * that no sentence of the page says that the picture itself was changed. It names no account.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_FILE_PUT_BACK = phrase('The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.')
+
+/**
  * A name tied in two steps through the plate's own book and a list of names has a second wording
  * (answered on 15 December 2026), with a third place: for an earlier name whose second word the
  * book spells with one letter more or less than the list does. The list's spelling goes there.
@@ -1613,6 +1623,7 @@ const noteSentence = (note: PlateNote | FigureByNames): NoteSentence | null => {
     case 'second-line-not-read': return { text: NOTE_SECOND_LINE_NOT_READ, place: '{line}', fill: note.line, second: { place: '{where}', fill: note.where } }
     case 'second-figure-not-named': return { text: NOTE_SECOND_FIGURE_NOT_NAMED, place: '{where}', fill: note.where }
     case 'sex-sign-not-quoted': return { text: NOTE_SEX_SIGN_NOT_QUOTED, place: '{where}', fill: note.where }
+    case 'file-put-back': return { text: NOTE_FILE_PUT_BACK, place: '{versions}', fill: note.versions }
     default: return null
   }
 }

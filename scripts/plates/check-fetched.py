@@ -358,6 +358,12 @@ EMBEDDED_FIELD = 'embedded data'
 # which it quotes the comment of the file's one version, as the import has them (FILE_DATA_SOFTWARE, HISTORY_FIELD).
 FILE_DATA_SOFTWARE = 'file-data-software'
 HISTORY_FIELD = 'file history'
+# The note for a file whose current version is by its own entry the first one put back, as the import has it
+# (FILE_PUT_BACK there), and the words in which a row of the file history says that the picture itself was changed
+# (PICTURE_CHANGED there). A sentence of the page says so in the words of the site's own box for a changed picture.
+FILE_PUT_BACK = 'file-put-back'
+PICTURE_CHANGED = re.compile(r'retouch|crop|colou?r|contrast|bright|lighten|darken|sharpen|levels|restor', re.I)
+PAGE_SAYS_CHANGED = re.compile(r'retouch|digitally (?:altered|enhanced|manipulated|restored)|\bcropped\b|colou?r[- ]correct', re.I)
 # The note that says what the record of a book says its statement of rights rests on, as the import has it
 # (RECORD_RIGHTS_FIELDS there).
 RECORD_RIGHTS_FIELDS = 'record-rights-fields'
@@ -1156,6 +1162,39 @@ def main():
                 if path is not None and not (said and any(said.encode(coding) in path.read_bytes() for coding in ('utf-8', 'utf-16-be', 'utf-16-le'))):
                     problems.append(f'{key} notes ({FILE_DATA_SOFTWARE}): the fetched file does not hold {said!r}, in plain letters or two '
                                     f'bytes a letter ({scan["address"]})')
+        # A record with the note for a file whose current version is by its own entry the first one put back
+        # (answered on 17 December 2026): the note has one entry for each row of the fetched page's file history,
+        # the newest first, and each row has the entry's time, then its size, then, after the row's column for an
+        # account, the entry's words. The page has no field "Other versions", and neither a row of the history nor a
+        # sentence of the page says that the picture itself was changed. A row holds the name of an account: a
+        # message names the row by its number and never quotes it.
+        put_back = next((note for note in record.get('notes') or [] if isinstance(note, dict) and note.get('kind') == FILE_PUT_BACK), None)
+        if put_back is not None:
+            raw = by_address[address].read_bytes()
+            listed_rows = [squash(row) for row in history_entries(raw)]
+            entries = [entry for entry in put_back.get('entries') or [] if isinstance(entry, dict)]
+            if len(entries) != len(listed_rows):
+                problems.append(f'{key} notes ({FILE_PUT_BACK}): the file history of the fetched page lists {len(listed_rows)} version(s) and '
+                                f'the note has {len(entries)} entries: one entry for each version ({address})')
+            for number, (entry, row) in enumerate(zip(entries, listed_rows), 1):
+                when, size, words = (squash(str(entry.get(name, ''))) for name in ('when', 'size', 'words'))
+                at = row.find(when + size) if when and size else -1
+                if at < 0 or not words or words not in row[at + len(when + size):]:
+                    problems.append(f'{key} notes ({FILE_PUT_BACK}): row {number} of the fetched page\'s file history, the newest first, is '
+                                    f'not of {entry.get("when")!r} with the size {entry.get("size")!r} and the words {entry.get("words")!r} '
+                                    f'({address})')
+                elif PICTURE_CHANGED.search(row[at + len(when + size):]):
+                    problems.append(f'{key} notes ({FILE_PUT_BACK}): row {number} of the fetched page\'s file history, the newest first, '
+                                    f'says in words that the picture itself was changed (retouched, cropped, changed in colour or in '
+                                    f'light): the note is for a page of which no entry says so ({address})')
+            if other_versions(raw) is not None:
+                problems.append(f'{key} notes ({FILE_PUT_BACK}): the fetched page has a field "Other versions": the note is for a file '
+                                f'whose page says of a change nothing but the current entry\'s words ({address})')
+            sentences = html.unescape(re.sub(r'(?s)<[^>]*>', ' ', own_words(raw).decode('utf-8', 'replace')))
+            if PAGE_SAYS_CHANGED.search(sentences):
+                problems.append(f'{key} notes ({FILE_PUT_BACK}): the fetched page says in words that the picture itself was changed '
+                                f'({PAGE_SAYS_CHANGED.search(sentences).group(0)!r}): the note is for a page of which no sentence says '
+                                f'so ({address})')
         # And a row of the table that speaks of a copyright is a row the record quotes, where the plate is not held
         # back: the import asks a record that quotes such a row for a ground that rests on the plate itself, and it
         # reads no page, so a row that the record leaves out would never be held to that.

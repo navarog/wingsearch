@@ -15801,6 +15801,9 @@
     },
     "A small sign stands {where}. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate's own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex.": {
       "Translated": null
+    },
+    "The page of this plate lists {versions} versions of its file. By its own entry in the file history the current one is the first version again, with the first one's size. No sentence of the page says that the picture itself was changed.": {
+      "Translated": null
     }
   },
   "parameters": {

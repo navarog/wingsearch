@@ -3404,6 +3404,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `second-line-not-read` | a file of Wikimedia Commons whose print letters its maker in a line that both readings hold, whom the page names as its author and whom the plate's own account in the same volume names by the same surname, and under whose picture a second small line stands that neither reading gives for certain | the maker's line (`line`), as both of two readings hold it and as the record quotes it as read on the plate; where the second line stands, in plain words (`where`); what each of two readers made of it, in plain words (`made`): no square bracket, no figure, no word that begins with a capital after the first and no letter that stands alone; `quotes` of the author field of the plate's own page, which name every maker the record names, and of ONE text of a scan at the Internet Archive, the plate's own account, which hold the last word of the credit's name | "Under the picture the print letters “…”. The page of this plate names the one this credit names as its author, and the plate's own account in the same volume, read as a machine read its scan, names the one who took the drawing by the same surname. A second small line stands …. Two readings of the scan, made apart, did not read it for certain, so nothing of it is quoted, and the credit names nobody from it." |
 | `second-figure-not-named` | a file of Wikimedia Commons whose sheet has, beside the card's bird, a small second figure in the painted scene with no lettering beside it, of which nothing that was read says what it is; the plate's own account in its volume speaks of one drawing | where the figure stands, in plain words (`where`); what each of two readers found of it, in plain words (`readings`): no word that begins with a capital inside a sentence, no word for a sex or an age, and never "the same bird"; `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, one of which speaks of the drawing | "Beside the bird of this picture the sheet has a small second figure …, with no lettering beside it. Nothing that was read says what that figure is, and this record names no second species." |
 | `sex-sign-not-quoted` | a file of Wikimedia Commons whose printed title ends in a small sign whose form two readings do not settle; the plate's own account in its volume says that the birds it tells of turned out to be males and that the drawing was taken from one of them | where the sign stands, in plain words (`where`); what each of two readers made of it, in plain words and without the sign itself (`readings`); `quotes` of ONE text of a scan at the Internet Archive, the plate's own account, each with what it gives (`gives`: `males`, `drawn`, and `alike` where the note has the account's words on the sexes) | "A small sign stands …. Two readings of the scan, made apart, did not settle its form, so it is not quoted. The plate's own account in the same volume, read as a machine read its scan, says that the birds it tells of turned out to be males and that the drawing was taken from one of them. This record says nothing of a sex." |
+| `file-put-back` | a file of Wikimedia Commons whose page lists three or more versions of its file, where the entry of the current version says in words that it is the first one again; the record quotes that entry's words under `pageSays.changed` | the versions that the file history lists, the newest first (`entries`), each with its time (`when`), its size (`size`) and the first words of its entry (`words`), and with nothing else: never the name of an account; `quotes`: one quote of the field `file history`, the current entry's words | "The page of this plate lists … versions of its file. By its own entry in the file history the current one is the first version again, with the first one's size. No sentence of the page says that the picture itself was changed." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -5852,6 +5853,45 @@ The credit is given where the sign stands, and its sentence says that a small si
 there, that two readings did not settle its form and it is not quoted, what the account says,
 and that the record says nothing of a sex. It never says that the bird of the picture is a
 male. No plate came in with the kind itself.
+### A file whose first version was put back
+
+**`file-put-back`** (answered on 17 December 2026) is for a file of Wikimedia Commons whose
+page lists more than one version of its file, where the entry of the current version says in
+words that it is the first one again ("Reverted to version as of …") and gives the first
+one's size. `file-data-software` is for a page that lists one version, and `pageSays.turned`
+for versions that are a bot's turn of the file. The record quotes the current entry's words as
+what its page says of a change (`pageSays.changed`, with `"where": "file history"`), as the
+rule for a file that was changed asks, and the test's typed list of such files gets the
+plate's line.
+
+```json
+"notes": [{ "kind": "file-put-back",
+            "entries": [{ "when": "<the time of the current version, as the page writes it>", "size": "<its size, as the page writes it>", "words": "Reverted to version as of <the time of the first version>" },
+                        { "when": "…", "size": "…", "words": "<the first words of the entry of the version between>" },
+                        { "when": "<the time of the first version>", "size": "<its size>", "words": "<the first words of its entry>" }],
+            "quotes": [{ "field": "file history", "words": "Reverted to version as of <the time of the first version>" }] }]
+```
+
+What each refusal reads: the quoted words of the current version are looked for in the note's
+`quotes` and under `pageSays.changed`; a page that says in words that the picture was
+retouched, cropped or changed in colour is looked for in the words of `pageSays.changed`,
+which are the current entry's words and no others, in the words of every entry of the note
+and under `pageSays.turned`; the name of an account is looked for in every field of an entry
+beyond `when`, `size` and `words`, in the words of each entry (the page's column for an
+account: "talk", "contribs", "User:") and in every field of the note beyond its form. The
+note has one entry for each version the record says (`pageSays.versions`), the current
+entry's words name the time of the first version, and the two have one size.
+
+`check-fetched.py` holds the note to the fetched page: one entry for each row of its file
+history, the newest first, each row with the entry's time, then its size, then, after the
+row's column for an account, the entry's words; no field "Other versions"; and neither a row
+nor a sentence of the page says that the picture itself was changed. A message of it names a
+row by its number and never quotes it.
+
+The credit is given the number of versions, and its sentence says how many versions the page
+lists, that the current one is by its own entry the first again, with the first one's size,
+and that no sentence of the page says that the picture itself was changed. It names no
+account. No plate came in with the kind itself.
 ### A plate tied by the card's English name, whose own volume gives the bird another scientific name
 
 **`english-name-ties`** (answered on 17 December 2026) is for a leaf of a book, or of a volume

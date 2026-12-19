@@ -2646,7 +2646,14 @@ SECOND_FIGURE_NOT_NAMED = 'second-figure-not-named'
 # book says that it figures both, SEX_BY_BOOK_ENTRY and SEX_FROM_PLUMAGE go with a record that says what its plate
 # shows. This kind says no sex: the record says none, and the sentence never says that the bird is a male.
 SEX_SIGN_NOT_QUOTED = 'sex-sign-not-quoted'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED)
+# A file whose page lists more than one version, where the entry of the current version says in words that it is the
+# first one again (answered on 17 December 2026), for a file of Wikimedia Commons. FILE_DATA_SOFTWARE is for a page
+# that lists one version, and "pageSays.turned" for versions that are a bot's turn of the file. The record quotes the
+# current entry's words as what its page says of a change ("pageSays.changed"), as the rule for a changed file asks,
+# and the note has the versions with their times and sizes, and never the name of an account. A page that says in
+# words that the picture was retouched, cropped or changed in colour is quoted in those words, without this note.
+FILE_PUT_BACK = 'file-put-back'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE, NAME_TIE_OTHER_BOOK, NAME_TIE_PIECES, MAKER_FROM_OTHER_FILE, NAME_TIE_BOOK_LIST, MAKER_YEARS_BY_NAME, DRAWER_NOT_LETTERED, NAME_TIE_INFERRED, INITIALS_NOT_READ, NAME_TIE_OTHER_FILE_CATEGORY, YEAR_WITH_FILE_TIME, FILE_DATA_SOFTWARE, NAME_TIE_CATALOGUE, YEAR_IN_A_SPAN, MAKER_BY_SIGNATURE, DEDICATION_BESIDE_GROUND, LICENCE_VERSION_DESCRIBED, MAKER_LINES_IN_DOUBT, MAKER_BY_PAGE_LINES_UNREAD, YEAR_PLATE_OR_VOLUME, ONE_FIGURE_OF_SEVERAL, AUTHOR_NOT_CREDITED, WHICH_FIGURE, MAKER_OR_DIRECTION, OTHER_KIND_LEFT_OUT, PART_OF_WORK_NOT_NAMED, AGES_NOT_TOLD, VOLUME_MARGINS_CROPPED, MAKER_NOT_A_PERSON, DATE_OF_THE_ALBUM, NAME_TIE_CATALOGUE_PLATE, PRINTED_NAME_CUT_OFF, MAKER_LINE_CUT_OFF, STONE_BY_A_FIRM, NAME_TIE_FIGURE_NUMBER, MAKER_BY_TITLE_WORDS, YEAR_BY_THE_WORKS_CATEGORY, FILE_DATA_TERMS_OF_USE, MAKER_INITIAL_UNSURE, NO_KNOWN_RESTRICTIONS, SIGNATURE_IN_DOUBT, COPYRIGHT_LINE_IN_PRINT, FIRM_LETTERED_ALONE, SEX_BY_BOOK_ENTRY, RECORD_RIGHTS_FIELDS, AUTHOR_NO_MAKER, ENGLISH_NAME_TIES, COLOURIST_NOT_TOLD, NAME_TIE_ACCOUNT, SOURCE_SCAN_LICENCE, SECOND_LINE_NOT_READ, SECOND_FIGURE_NOT_NAMED, SEX_SIGN_NOT_QUOTED, FILE_PUT_BACK)
 # The kinds of note on a year: a record has the first alone, and the last three stand beside none of the others.
 NOTES_ON_A_YEAR = (YEAR_NOT_KNOWN_NOTE, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, YEAR_WITH_FILE_TIME, YEAR_IN_A_SPAN, YEAR_PLATE_OR_VOLUME)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
@@ -10758,6 +10765,107 @@ def sex_sign_problems(record, note, kinds):
         found.append(f'"notes" ({kind}): the kind, "where", "readings" and "quotes", and nothing else: no sentence and no field says '
                      f'a sex for the bird of the picture, and none says that the bird is a male')
     return found
+
+
+# How the file history of a file page of Wikimedia Commons writes the time of a version and its size.
+HISTORY_WHEN = re.compile(r'\d{1,2}:\d{2}, \d{1,2} [A-Z][a-z]+ \d{4}')
+HISTORY_SIZE = re.compile(r'[\d,]+ × [\d,]+ \([\d.,]+ (?:bytes|[KMG]B)\)')
+# The words in which an entry of that history says that its version is an older one put back, with that one's time.
+PUT_BACK = re.compile(rf'Reverted to version as of ({HISTORY_WHEN.pattern})')
+# Words in which an entry says that the picture itself was changed: retouched, cropped, changed in colour or in light.
+PICTURE_CHANGED = re.compile(r'retouch|crop|colou?r|contrast|bright|lighten|darken|sharpen|levels|restor', re.I)
+# What an entry of a note on a file whose first version was put back has, and nothing else: no field for an account.
+PUT_BACK_ENTRY = ('when', 'size', 'words')
+# Words of the page's column for an account, which stand in no entry's words.
+ACCOUNT_COLUMN = re.compile(r'\(\s*talk\b|\bcontribs\b|\bUser:', re.I)
+
+
+def file_put_back_problems(record, note, kinds):
+    """A note on a file whose page lists more than one version, where the entry of the current version says in words
+    that it is the first one again (FILE_PUT_BACK, answered on 17 December 2026), for a file of Wikimedia Commons.
+
+    "entries" has the versions that the file history lists, the newest first, one for each version the record says
+    ("pageSays.versions"): each with its time as the page writes it ("when"), its size ("size") and the first words
+    of its entry ("words"), and with nothing else. The words of the current entry, the first, say that an older
+    version is put back ("Reverted to version as of <time>"); that time is the time of the first version, the last
+    entry, and the two have one size. The record quotes those words as what its page says of a change
+    ("pageSays.changed", "where": "file history"), and the note quotes them ("quotes": one quote of the field
+    "file history") and nothing else.
+
+    What each refusal reads. The quoted words of the current version: the note's "quotes" and "pageSays.changed".
+    A page that says in words that the picture was retouched, cropped or changed in colour: the words of
+    "pageSays.changed", which are the current entry's words and no others, the words of every entry of the note,
+    and "pageSays.turned". The name of an account: every field of an entry beyond its time, its size and its words,
+    the words of each entry (the page's column for an account: "talk", "contribs", "User:"), and every field of the
+    note beyond its form. The check of the fetched files holds the entries to the rows of the fetched page.
+
+    The credit is given the number of versions. Its sentence says how many versions the page lists, that the current
+    one is by its own entry the first again, and that no sentence of the page says that the picture itself was
+    changed. It never names an account, and never says that the picture was or was not changed."""
+    kind, found = note['kind'], []
+    says = record.get('pageSays') or {}
+    if (record.get('source') or {}).get('name') != COMMONS:
+        found.append(f'"notes" ({kind}): the note is for a file of {COMMONS}, whose page lists the versions of its file')
+    entries = note.get('entries')
+    if not (isinstance(entries, list) and len(entries) >= 3 and all(isinstance(entry, dict) for entry in entries)):
+        found.append(f'"notes" ({kind}): "entries", the versions that the file history lists, the newest first, each with its time '
+                     f'("when"), its size ("size") and the first words of its entry ("words"): three or more, because a first '
+                     f'version that is put back has another version between')
+        entries = None
+    elif any(set(entry) - set(PUT_BACK_ENTRY) for entry in entries):
+        more = sorted({name for entry in entries for name in set(entry) - set(PUT_BACK_ENTRY)})
+        found.append(f'"notes" ({kind}): an entry has more than its time, its size and its words ({", ".join(more)}): an entry never '
+                     f'has the name of an account, and nothing else of the page\'s row')
+        entries = None
+    elif not all(HISTORY_WHEN.fullmatch(text(entry.get('when'))) and HISTORY_SIZE.fullmatch(text(entry.get('size')))
+                 and text(entry.get('words')) for entry in entries):
+        found.append(f'"notes" ({kind}): each entry has its time as the page writes it ("when": "15:49, 28 April 2011"), its size '
+                     f'("size": "2,761 × 1,918 (635 KB)") and the first words of its entry ("words")')
+        entries = None
+    elif any(ACCOUNT_COLUMN.search(entry['words']) for entry in entries):
+        found.append(f'"notes" ({kind}): the words of an entry hold the page\'s column for an account ("talk", "contribs", "User:"): '
+                     f'an entry never has the name of an account')
+        entries = None
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if entries:
+        current, first = entries[0], entries[-1]
+        if says.get('versions') != len(entries):
+            found.append(f'"notes" ({kind}): the note has {len(entries)} entries and the record says {says.get("versions")!r} versions '
+                         f'("pageSays.versions"): one entry for each version that the file history lists')
+        back = PUT_BACK.fullmatch(text(current['words']))
+        if not back:
+            found.append(f'"notes" ({kind}): the words of the current version\'s entry, the first of "entries", say that it is an '
+                         f'older version put back ("Reverted to version as of 15:49, 28 April 2011"): the note is for a file whose '
+                         f'current version is by its own entry the first again')
+        elif back.group(1) != text(first['when']) or text(current['size']) != text(first['size']):
+            found.append(f'"notes" ({kind}): the current entry says that the version of {back.group(1)} is put back, and has the size '
+                         f'{text(current["size"])}; the first version, the last of "entries", is of {text(first["when"])} and has the '
+                         f'size {text(first["size"])}: the note is for a FIRST version that is put back, with the first one\'s size')
+        changed = says.get('changed')
+        if not (isinstance(changed, dict) and text(changed.get('words')) == text(current['words'])
+                and changed.get('where') == CHANGED_IN_THE_HISTORY):
+            found.append(f'"notes" ({kind}): the record quotes the words of the current version\'s entry as what its page says of a '
+                         f'change ("pageSays.changed": those words, "where": "{CHANGED_IN_THE_HISTORY}"), and no others: a page that '
+                         f'says in words that the picture was retouched, cropped or changed in colour is quoted there in those words, '
+                         f'and such a record has no such note')
+        told = [text(entry['words']) for entry in entries] + ([text(changed.get('words'))] if isinstance(changed, dict) else [])
+        said = next((words for words in told if PICTURE_CHANGED.search(words)), None)
+        if said:
+            found.append(f'"notes" ({kind}): {said!r} says in words that the picture itself was changed (retouched, cropped, changed in '
+                         f'colour or in light): the note is for a page of which no entry says so')
+        quotes = note.get('quotes')
+        if not unquoted and not (len(quotes) == 1 and set(quotes[0]) == {'field', 'words'} and quotes[0]['field'] == HISTORY_FIELD
+                                 and text(quotes[0]['words']) == text(current['words'])):
+            found.append(f'"notes" ({kind}): "quotes", the words of the current version\'s entry and nothing else: one quote of the '
+                         f'field "{HISTORY_FIELD}" of the plate\'s own page, whose words are the words of the first of "entries"')
+    if 'turned' in says:
+        found.append(f'"notes" ({kind}): the record says that every version after the first is a bot\'s turn of the file '
+                     f'("pageSays.turned"): a turn is no version put back, and the two do not stand together')
+    if set(note) - {'kind', 'entries', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "entries" and "quotes", and nothing else: no field names an account, and no '
+                     f'sentence says that the picture was changed or that it was not')
+    return found
 def notes_problems(record):
     """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
     if 'notes' not in record:
@@ -11184,6 +11292,9 @@ def notes_problems(record):
         elif kind == SEX_SIGN_NOT_QUOTED:
             # Where the sign stands, what each of two readers made of it, and the account's words on the birds and on the drawing.
             found += sex_sign_problems(record, note, kinds)
+        elif kind == FILE_PUT_BACK:
+            # The versions the file history lists, with their times and sizes, and the current entry's words, which put the first back.
+            found += file_put_back_problems(record, note, kinds)
         elif kind == YEAR_PLATE_OR_VOLUME:
             # The page's word for the volume, and the page's words: of its date field, and of the field that names the work and its volume.
             found += year_plate_or_volume_problems(record, note, kinds)
@@ -11394,6 +11505,8 @@ def notes_credit(record):
               **({'licence': linked_scan_licence(note)} if note['kind'] == SOURCE_SCAN_LICENCE else {}),
               # where the second small line stands, beside a maker's line that is read
               **({'where': note['where'].strip()} if note['kind'] == SECOND_LINE_NOT_READ and text(note.get('where')) else {}),
+              # how many versions the file history lists, where the current one is by its own entry the first again
+              **({'versions': str(len(note['entries']))} if note['kind'] == FILE_PUT_BACK else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
               # whose line of the print could not be read, beside a line that was read: the credit says so, and names no page

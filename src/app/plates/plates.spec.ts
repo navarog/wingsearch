@@ -90,6 +90,7 @@ import {
   NOTE_SECOND_LINE_NOT_READ,
   NOTE_SECOND_FIGURE_NOT_NAMED,
   NOTE_SEX_SIGN_NOT_QUOTED,
+  NOTE_FILE_PUT_BACK,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish,
@@ -2694,6 +2695,30 @@ describe('historical plates', () => {
           expect(groundFacts(noted(sign), words => words === NOTE_SEX_SIGN_NOT_QUOTED ? lost : words)).toEqual([told])
         })
       })
+      // A file whose page lists more than one version, where the current entry says in words that it is the first one
+      // again (answered on 17 December 2026).
+      describe('a file whose first version was put back', () => {
+        const putBack: PlateNote = { kind: 'file-put-back', versions: '3' }
+        const told = 'The page of this plate lists 3 versions of its file. By its own entry in the file history the current one is '
+          + 'the first version again, with the first one\'s size. No sentence of the page says that the picture itself was changed.'
+
+        it('says how many versions the page lists, that the current one is the first again, and that no sentence says a change', () => {
+          expect(groundFacts(noted(putBack), english)).toEqual([told])
+          expect(NOTE_FILE_PUT_BACK.match(/\{\w+\}/g)).toEqual(['{versions}'])
+        })
+
+        it('names no account, and says neither that the picture was changed nor that it was not', () => {
+          expect(NOTE_FILE_PUT_BACK).not.toMatch(/account|upload|user|was not changed|is unchanged/i)
+        })
+
+        it('puts the number of versions where a language has it, and is English where the place is lost', () => {
+          const german = 'Die Seite nennt {versions} Fassungen der Datei.'
+          expect(groundFacts(noted(putBack), words => words === NOTE_FILE_PUT_BACK ? german : words))
+            .toEqual(['Die Seite nennt 3 Fassungen der Datei.'])
+          const lost = 'Die Seite nennt mehrere Fassungen der Datei.'
+          expect(groundFacts(noted(putBack), words => words === NOTE_FILE_PUT_BACK ? lost : words)).toEqual([told])
+        })
+      })
       // The kind for a printed name that the scan cuts off (answered on 17 December 2026).
       describe('a printed name that the scan cuts off', () => {
         const cutOff: PlateNote = { kind: 'printed-name-cut-off', heading: 'Threskiornis strictipennis, White Ibis',
@@ -3441,7 +3466,7 @@ describe('historical plates', () => {
           'stone-by-a-firm', 'name-tie-figure-number', 'maker-by-title-words', 'year-by-the-works-category', 'file-data-terms-of-use',
           'maker-initial-unsure', 'no-known-restrictions', 'signature-in-doubt', 'copyright-line-in-print', 'firm-lettered-alone',
           'sex-by-book-entry', 'record-rights-fields', 'author-no-maker', 'english-name-ties', 'colourist-not-told', 'name-tie-account',
-          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted']
+          'source-scan-licence', 'second-line-not-read', 'second-figure-not-named', 'sex-sign-not-quoted', 'file-put-back']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

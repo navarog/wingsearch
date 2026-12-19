@@ -4481,6 +4481,40 @@ with words of two texts,
 with nothing quoted,
 twice in a record,
 and on the made-up leaf of a book.
+It runs the import on the kind for a file whose first version was put back,
+on a file of the pack whose record says nothing of a second version,
+with a made-up history:
+which passes with the number of versions in its credit,
+and is refused without the quoted words of the current version,
+with a quote of the words of another entry,
+with a second quote,
+on a record that does not quote the current entry as what its page says of a change,
+on a record whose page says in its file history that the picture was retouched or among its other versions that the colours were changed,
+with an entry that says that the picture was cropped,
+beside a bot's turn of the file,
+with an account's name in a field of an entry,
+in the words of an entry or in a field of the note,
+with a sentence that says that the picture was not changed,
+with two entries,
+with another number of versions than the record says,
+with an entry without its size,
+with a time that is not written as the page writes it,
+with a current entry that does not say that an older version is put back,
+with a current entry that puts back another version than the first,
+with a current version of another size than the first,
+twice in a record,
+and on the made-up leaf of a book.
+It runs `check-fetched.py` on a folder it makes with such a note and a made-up file page whose history has a column for an account:
+which passes where each row has its entry's time,
+its size and its words,
+and is refused with a row of another size,
+with a row of other words,
+with a fourth row that the note does not have,
+with a row that goes on to say that the picture was cropped,
+with a field "Other versions",
+and with a sentence of the page that says that the picture was retouched;
+and no message of it holds the name of the account.
+It holds the words for a changed picture to being the same in the import and in `check-fetched.py`.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -23925,6 +23959,55 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with a quote that does not say what it gives,
   and with words of any other page or of two texts.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_SEX_SIGN_NOT_QUOTED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  `file-put-back`:
+  a file whose page lists more than one version,
+  where the entry of the current version says in words that it is the first one again;
+  the kind for a file whose data name a program is for a page that lists one version,
+  and `pageSays.turned` is for versions that are a bot's turn of the file;
+  the record of such a file of Wikimedia Commons quotes the current entry's words as what its page says of a change (`pageSays.changed`),
+  as the rule for a file that was changed asks;
+  the note has the versions that the file history lists,
+  the newest first,
+  each with its time,
+  its size and the first words of its entry,
+  and with nothing else,
+  and one quote of the field `file history`,
+  the current entry's words;
+  the credit is given the number of versions,
+  and its sentence says how many versions the page lists,
+  that the current one is by its own entry the first again,
+  with the first one's size,
+  and that no sentence of the page says that the picture itself was changed.
+  It never names an account.
+  **What each refusal reads**:
+  the quoted words of the current version are looked for in the note's quotes and under `pageSays.changed`;
+  a page that says in words that the picture was retouched,
+  cropped or changed in colour is looked for in the words of `pageSays.changed`,
+  which are the current entry's words and no others,
+  in the words of every entry of the note and under `pageSays.turned`;
+  the name of an account is looked for in every field of an entry beyond its time,
+  its size and its words,
+  in the words of each entry,
+  by the words of the page's column for an account,
+  and in every field of the note beyond its form.
+  The import also refuses the note on a leaf of a book,
+  with fewer than three entries,
+  with another number of entries than the record says versions,
+  with a time or a size that is not written as the page writes it,
+  with a current entry that does not say that an older version is put back,
+  and with a current entry that puts back another version than the first or has another size than the first.
+  `check-fetched.py` holds the note to the fetched page:
+  one entry for each row of its file history,
+  each row with the entry's time,
+  its size and,
+  after the row's column for an account,
+  its words,
+  no field "Other versions",
+  and neither a row nor a sentence of the page that says that the picture itself was changed;
+  a message of it names a row by its number and never quotes it.
+  The plate's line in the test's typed list of the files whose page says that they were changed is a typed place of the plate's own change, and no assertion of that test changed.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_FILE_PUT_BACK` in `plates.service.ts`).
   No plate came in with the kind itself.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
