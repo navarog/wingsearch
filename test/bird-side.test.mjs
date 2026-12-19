@@ -738,7 +738,10 @@ test('the service worker lists no file of the part’s texts in a language and f
 test('the part’s headings take the site’s second face after the part’s own space', () => {
   const sheet = read('src/app/bird-side/bird-side.component.scss').replace(/\/\/.*$/gm, '')
   const [, head] = sheet.match(/--head: ([^;]+);/)
-  assert.deepEqual(head.split(',').map(face => face.trim()), ['CardenioModernBold', '\'Bird Side Head Space\'', 'AmaticSCBold', 'sans-serif'])
+  // After the two faces the list names the script's property, as every list of the site does: a fixed word of
+  // the part in a script that has a family of its own is drawn by that family (test/fonts.test.mjs reads the list too).
+  assert.deepEqual(head.replace(/var\(([^)]*)\)/, (_, inside) => `var(${inside.replace(',', ' or')})`).split(',').map(face => face.trim()),
+    ['CardenioModernBold', '\'Bird Side Head Space\'', 'AmaticSCBold', 'var(--script-name-face or sans-serif)', 'sans-serif'])
   assert.equal([...sheet.matchAll(/--head:/g)].length, 1)
   // The two faces are the site's own, by the names its style sheet gives them, and the second has no range of its own.
   const faces = read('src/styles.scss')

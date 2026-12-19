@@ -40,7 +40,7 @@
     border-width: 3px;
     // Ceiling only: appFitText reads this back and shrinks from here if the title overflows.
     font-size: 5.6cqh;
-    line-height: calc(5.6cqh + 1px);
+    line-height: calc(5.6cqh + 1px + var(--script-line, 0px));
     text-align: center;
     text-transform: uppercase;
 
@@ -63,7 +63,7 @@
     font-weight: 300;
     text-align: center;
     font-size: var(--description-font-size);
-    line-height: calc(var(--description-font-size) + 1px);
+    line-height: calc(var(--description-font-size) + 1px + var(--script-line, 0px));
 
     ::ng-deep {
         table {
@@ -123,7 +123,7 @@
         max-width: 50%;
         margin: 2% 0;
         font-size: 5cqh;
-        line-height: calc(5cqh + 1px);
+        line-height: calc(5cqh + 1px + var(--script-line, 0px));
         
         .part.point{
             font-size: 1.5em;
@@ -165,7 +165,7 @@
     text-align: center;
     max-height: 9%;
     font-size: 4.2cqh;
-    line-height: calc(4.2cqh + 1px);
+    line-height: calc(4.2cqh + 1px + var(--script-line, 0px));
 }
 
 .percentage {
@@ -175,7 +175,7 @@
     margin-bottom: 2%;
     text-align: center;
     font-size: 3.4cqh;
-    line-height: calc(3.4cqh + 1px);
+    line-height: calc(3.4cqh + 1px + var(--script-line, 0px));
 }
 
 .footer {

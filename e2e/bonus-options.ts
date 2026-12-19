@@ -3,6 +3,8 @@ import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { expect, openFilters } from './fixtures'
 import { Drawn, judge, linesOf, Text } from './card-texts'
+// Where a step of a scoring ends: the app's own rule, from a file that imports nothing.
+import { STEP_END } from '../src/app/bonus-card/step-end'
 
 // The suggestions of the bonus cards field, read where a browser has laid them, and the measure
 // that says what is wrong with a row. bonus-options.spec.ts asks it of every card, in every
@@ -252,7 +254,7 @@ export function cardsIn(code: string): CardFacts[] {
     const text = (key: string, english: string | null) => String(own[key] ?? '').trim() || String(english ?? '')
     return {
       id: card.id, english: card['Bonus card'], name: text('Name', card['Bonus card']), condition: text('Condition', card.Condition),
-      steps: text('VP', card.VP).split(';').filter(step => step.trim()), note: text('Explanatory text', card['Explanatory text']),
+      steps: text('VP', card.VP).split(STEP_END).filter(step => step.trim()), note: text('Explanatory text', card['Explanatory text']),
     }
   })
 }

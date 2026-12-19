@@ -222,15 +222,22 @@ test('every font file is the file the credits table describes', () => {
 
 // The code points a font file has a glyph for, from its cmap table. Enough of WOFF2 and SFNT to
 // find that table, and cmap formats 4 and 12, which are the ones these files use.
-const WOFF2_TAGS = ['cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'OS/2', 'post', 'cvt ', 'fpgm', 'glyf', 'loca'];
-function cmapTable(file) {
+const WOFF2_TAGS = ['cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'OS/2', 'post', 'cvt ', 'fpgm', 'glyf', 'loca', 'prep', 'CFF ', 'VORG',
+  'EBDT', 'EBLC', 'gasp', 'hdmx', 'kern', 'LTSH', 'PCLT', 'VDMX', 'vhea', 'vmtx', 'BASE', 'GDEF', 'GPOS', 'GSUB'];
+const cmapTable = file => {
+  const table = fontTable(file, 'cmap');
+  if (!table) throw new Error(`${file}: no cmap table`);
+  return table;
+};
+// A table of a font file by its tag, or null where the file has none.
+function fontTable(file, wanted) {
   const buf = fs.readFileSync(file);
   if (buf.subarray(0, 4).toString('latin1') !== 'wOF2') {
     for (let i = 0; i < buf.readUInt16BE(4); i++) {
       const at = 12 + 16 * i;
-      if (buf.subarray(at, at + 4).toString('latin1') === 'cmap') return buf.subarray(buf.readUInt32BE(at + 8), buf.readUInt32BE(at + 8) + buf.readUInt32BE(at + 12));
+      if (buf.subarray(at, at + 4).toString('latin1') === wanted) return buf.subarray(buf.readUInt32BE(at + 8), buf.readUInt32BE(at + 8) + buf.readUInt32BE(at + 12));
     }
-    throw new Error(`${file}: no cmap table`);
+    return null;
   }
   let at = 48; // the WOFF2 header
   const base128 = () => {
@@ -254,10 +261,20 @@ function cmapTable(file) {
   const data = zlib.brotliDecompressSync(buf.subarray(at, at + buf.readUInt32BE(20)));
   let offset = 0;
   for (const t of tables) {
-    if (t.tag === 'cmap') return data.subarray(offset, offset + t.length);
+    if (t.tag === wanted) return data.subarray(offset, offset + t.length);
     offset += t.length;
   }
-  throw new Error(`${file}: no cmap table`);
+  return null;
+}
+// The scripts a font's layout tables are for, by their tags: of the table that puts one glyph in
+// another's place or joins glyphs (GSUB) and of the table that places a mark on its letter (GPOS).
+function layoutScripts(file) {
+  return Object.fromEntries(['GSUB', 'GPOS'].map(tag => {
+    const table = fontTable(file, tag);
+    if (!table) return [tag, null];
+    const list = table.subarray(table.readUInt16BE(4));
+    return [tag, Array.from({ length: list.readUInt16BE(0) }, (_, i) => list.subarray(2 + 6 * i, 6 + 6 * i).toString('latin1')).sort()];
+  }));
 }
 
 const glyphCache = new Map();
@@ -457,11 +474,13 @@ test('Jost, Open Sans and Pangolin keep every subset, each under its own unicode
 // was so when Google served Jost, too. A language whose texts bring such a letter names it, by
 // family, in its line of test/languages-today.json (`noGlyph`): an addition there means a letter is
 // drawn in another face than its neighbours, and the test below fails on a letter that is named and
-// is in no text of that language, or has a glyph by now.
+// is in no text of that language, or has a glyph by now. A line can also name letters under the
+// family of its language's script (scripts/fonts/script-faces.json): those are the gate's, further
+// down, which holds them the same two ways.
 const TODAY = JSON.parse(fs.readFileSync(path.join(root, 'test/languages-today.json'), 'utf8')).languages;
 const NO_GLYPH = { Jost: '', 'Open Sans': '', Pangolin: '' };
 for (const language of Object.values(TODAY))
-  for (const [family, letters] of Object.entries(language.noGlyph ?? {})) NO_GLYPH[family] = [...new Set(NO_GLYPH[family] + letters)].join('');
+  for (const [family, letters] of Object.entries(language.noGlyph ?? {})) if (family in NO_GLYPH) NO_GLYPH[family] = [...new Set(NO_GLYPH[family] + letters)].join('');
 
 test('every Latin and Cyrillic letter of every language has a glyph in Jost, Open Sans and Pangolin', () => {
   const data = path.join(root, 'src/assets/data');
@@ -487,8 +506,11 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
     // The file writes a letter beyond ASCII as an escape: read, and written again, it is the letter.
     const text = ['i18n', 'rulings'].map(name => path.join(data, name, `${code}.json`)).filter(file => fs.existsSync(file))
       .map(file => JSON.stringify(JSON.parse(fs.readFileSync(file, 'utf8')))).join('\n');
+    const ofItsScript = scriptRecord().faces.find(face => face.languages.includes(code))?.family;
     for (const [family, named] of Object.entries(language.noGlyph ?? {})) {
-      assert.ok(family in NO_GLYPH, `${code}: noGlyph names ${family}, which is none of ${Object.keys(NO_GLYPH).join(', ')}`);
+      // The letters named under the family of the language's script are the gate's to hold.
+      if (family === ofItsScript) continue;
+      assert.ok(family in NO_GLYPH, `${code}: noGlyph names ${family}, which is none of ${Object.keys(NO_GLYPH).join(', ')}${ofItsScript ? ` and not ${ofItsScript}, the family of its script` : ''}`);
       for (const ch of named) assert.ok(text.includes(ch), `${code}: noGlyph names "${ch}" for ${family}, and no file of ${code} has such a letter`);
     }
   }
@@ -589,7 +611,8 @@ test('the pages of the bird side use no character that their text’s fonts lack
   // The fonts of the part's text are the ones the component's stylesheet names, in its order.
   const text = /--text:\s*([^;]+);/.exec(uncomment(fs.readFileSync(path.join(root, BIRD_SIDE_SHEET), 'utf8')));
   assert.ok(text, `${BIRD_SIDE_SHEET} names the fonts of the part's text (--text)`);
-  const families = text[1].split(',').map(name => name.trim().replace(/^['"]|['"]$/g, ''));
+  // (After them the list names the script's property and the generic family, as every list of the site does.)
+  const families = text[1].replace(/var\([^)]*\)\s*,/, '').split(',').map(name => name.trim().replace(/^['"]|['"]$/g, ''));
   assert.deepEqual(families, ['Jost', 'Bird Side Signs', 'Open Sans', 'sans-serif']);
 
   const faces = fontFaces();
@@ -682,11 +705,14 @@ const DRAWS_NOTHING = /[\p{Cf}\p{Cc}]/u;
 const typedOf = face => face.typed ? pairsOf(face.typed).flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)) : [];
 
 // A language's texts as scripts/fonts/script-subset.py reads them: every character above U+007F of
-// every text of its language file and of its species links (the names of the fields are English and
-// are no texts), and of its own name. Gives each character with a file that has it.
+// every text of its language file, of its species links and, where the language has one, of its
+// rulings file (the names of the fields are English and are no texts), and of its own name. Gives
+// each character with a file that has it. A ruling is shown in the language in four places of the
+// site, so a letter that only a ruling has is a letter of the language's pages like any other.
+const TEXT_FOLDERS = ['i18n', 'species', 'rulings'];
 const textsIn = data => (language) => {
   const found = new Map();
-  for (const file of [path.join(data, 'i18n', `${language.code}.json`), path.join(data, 'species', `${language.code}.json`)]) {
+  for (const file of TEXT_FOLDERS.map(folder => path.join(data, folder, `${language.code}.json`))) {
     if (!fs.existsSync(file)) continue;
     const walk_ = node => {
       if (typeof node === 'string') {
@@ -729,9 +755,22 @@ const keptFromEnglish = data => (language) => {
   }
   const species = path.join(data, 'species', `${language.code}.json`);
   if (fs.existsSync(species)) walk_(JSON.parse(fs.readFileSync(species, 'utf8')), null);
+  // A ruling and a heading of the rulings file are filed under their English text as well, and a
+  // translation keeps a sign of it in the same way (an arrow between two symbols).
+  const rulings = path.join(data, 'rulings', `${language.code}.json`);
+  if (fs.existsSync(rulings)) {
+    for (const rows of Object.values(JSON.parse(fs.readFileSync(rulings, 'utf8')))) {
+      if (rows && typeof rows === 'object') for (const [english, row] of Object.entries(rows)) walk_(row, english);
+      else walk_(rows, null);
+    }
+  }
   for (const c of elsewhere) kept.delete(c);
   return kept;
 };
+
+// How many letters a language's line may name under the family of its script (`noGlyph`), to be
+// left to a font of the device.
+const NAMED_AT_MOST = 10;
 
 // The gate. A character of a language's texts has to have a glyph in a font the site serves for
 // that language: in a face of the three text families, or in the family the record names for the
@@ -739,8 +778,12 @@ const keptFromEnglish = data => (language) => {
 // has to have one in the text families or in the font of the languages' names, which is what
 // draws a name on the page of another language. A character that a row of the interface keeps
 // from its English text, and that stands nowhere else in the language's file, is the one thing let
-// through without a glyph (`kept`, above): the English page has no glyph for it either.
-function scriptProblems({ languages, record, faces, texts, kept = () => new Map() }) {
+// through without a glyph (`kept`, above): the English page has no glyph for it either. And a
+// letter that the language's line of test/languages-today.json names under the family of its
+// script (`named` gives a line's `noGlyph`) is left to a font of the device: at most
+// NAMED_AT_MOST of them, each a letter of the language's texts that lies in the family's range
+// and that neither the family's file nor a text family can draw.
+function scriptProblems({ languages, record, faces, texts, kept = () => new Map(), named = () => ({}) }) {
   const problems = [];
   const text = faces.filter(f => TEXT_FAMILIES.includes(f.family));
   const names = faces.filter(f => f.family === record.names.family);
@@ -749,11 +792,36 @@ function scriptProblems({ languages, record, faces, texts, kept = () => new Map(
     const own = face ? faces.filter(f => f.family === face.family) : [];
     const pairs = face ? pairsOf(face.range) : [];
     const why = c => !face ? `No family of ${SCRIPT_RECORD} is for "${language.code}": ${RECIPE}, says what the first language of a script brings.`
-      : inPairs(pairs, c) ? `It lies in the range of ${face.family}, and ${face.file} does not hold it: make the file again (scripts/fonts/script-subset.py ${language.code} <the package's files>).`
+      : inPairs(pairs, c) ? (face.cut
+        ? `It lies in the range of ${face.family}, and ${face.file} does not hold it: make the file again (scripts/fonts/script-subset.py ${language.code} <the package's files>).`
+        : `It lies in the range of ${face.family}, which is not cut: ${face.file} is the package's whole file for its script, and the package has no glyph for the letter. `
+          + `Name the letter in the language's line of test/languages-today.json ("noGlyph", under ${face.family}), which leaves it to a font of the device, or take the family from another package.`)
         : `It lies outside the range of ${face.family} (${face.range}) and no text family has it: widen the range in ${SCRIPT_RECORD} and in src/_fonts.scss, and make the file again.`;
     const asEnglish = kept(language);
-    for (const [c, file] of [...texts(language)].sort(([a], [b]) => a - b)) {
+    const mine = texts(language);
+    const line = named(language) ?? {};
+    const says = `${language.code}: its line of test/languages-today.json names`;
+    for (const family of Object.keys(line)) {
+      if (TEXT_FAMILIES.includes(family) || family === face?.family) continue;
+      problems.push(`${says} letters under "${family}" ("noGlyph"), which is neither a text family (${TEXT_FAMILIES.join(', ')}) nor `
+        + (face ? `${face.family}, the family of its script.` : `the family of a script: ${SCRIPT_RECORD} names none for "${language.code}".`));
+    }
+    const left = face ? [...new Set(line[face.family] ?? '')].map(ch => ch.codePointAt(0)) : [];
+    if (left.length > NAMED_AT_MOST) {
+      problems.push(`${says} ${left.length} letters under ${face.family} ("noGlyph"); at most ${NAMED_AT_MOST} may be left to a font of the device, `
+        + 'and a language whose package lacks more does not come onto the site.');
+    } else {
+      for (const c of left) {
+        const letter = `${says} ${shown(c)} under ${face.family} ("noGlyph"), and`;
+        if (!mine.has(c)) problems.push(`${letter} no text of ${language.code} has such a letter: take the letter out of the line.`);
+        else if (hasGlyph(own, c)) problems.push(`${letter} ${face.file} can draw it: take the letter out of the line.`);
+        else if (hasGlyph(text, c)) problems.push(`${letter} a text family of the site can draw it: take the letter out of the line.`);
+        else if (!inPairs(pairs, c)) problems.push(`${letter} the letter lies outside the family's range (${face.range}), so the family's file is not what would draw it.`);
+      }
+    }
+    for (const [c, file] of [...mine].sort(([a], [b]) => a - b)) {
       if (DRAWS_NOTHING.test(String.fromCodePoint(c)) || hasGlyph(text, c) || hasGlyph(own, c) || asEnglish.has(c)) continue;
+      if (left.length <= NAMED_AT_MOST && left.includes(c)) continue;
       problems.push(`${language.code}: ${shown(c)}, in ${file}, has no glyph in a font the site serves for this language. ${why(c)}`);
     }
     for (const c of face ? typedOf(face) : []) {
@@ -802,8 +870,18 @@ test('every character of every language\'s texts and names has a glyph in a font
   const texts = textsIn(path.join(root, 'src/assets/data'));
   assert.ok(languages.filter(l => texts(l).size > above(l.name).length).length >= 11, 'the language files of the list');
   const kept = keptFromEnglish(path.join(root, 'src/assets/data'));
-  assert.deepEqual(scriptProblems({ languages, record: scriptRecord(), faces: fontFaces(), texts, kept }), []);
+  const named = language => TODAY[language.code]?.noGlyph ?? {};
+  assert.deepEqual(scriptProblems({ languages, record: scriptRecord(), faces: fontFaces(), texts, kept, named }), []);
   for (const line of leftOver({ languages, record: scriptRecord(), texts })) t.diagnostic(`${line}; it goes when the file is next made`);
+  // Said, and no fault: the letters that a language's line names under the family of its script.
+  for (const language of languages) {
+    const face = scriptRecord().faces.find(f => f.languages.includes(language.code));
+    const letters = face ? [...new Set(named(language)[face.family] ?? '')] : [];
+    if (letters.length) {
+      t.diagnostic(`${language.code}: ${letters.map(ch => shown(ch.codePointAt(0))).join(', ')} ${letters.length === 1 ? 'is' : 'are'} left to a font of the device: `
+        + `${face.file} has no glyph for ${letters.length === 1 ? 'it' : 'them'}, and the language's line of test/languages-today.json names ${letters.length === 1 ? 'it' : 'them'}`);
+    }
+  }
   // Said, and no fault: what a font of the device draws in a language because it draws it in English.
   const faces = fontFaces().filter(f => TEXT_FAMILIES.includes(f.family));
   const left = new Map();
@@ -866,58 +944,82 @@ test('the gate lets through a character that a row of the interface keeps from i
 });
 
 // The gate is tried on files of the test's own: made-up languages, each in a folder of temporary
-// files, with fonts the repository has (no font of another script is in it). The made-up language
-// `xx` takes the Japanese family as its own.
+// files, with fonts the repository has. The made-up language `xx` takes, one after the other, each
+// family of the record that is cut as its own, so a family that joins the record is tried by its
+// entry alone.
+const escaped = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// Letters of five scripts: the first of them that lies outside a family's range is a letter the family is not for.
+const OF_OTHER_SCRIPTS = [0x0E01, 0x0915, 0xAC00, 0x4E00, 0x3042];
 test('the gate names the letter that a made-up language\'s font lacks, and what to do', () => {
   const record = scriptRecord();
   const faces = fontFaces();
-  const japanese = record.faces.find(f => f.languages.includes('ja'));
-  assert.ok(japanese && japanese.cut, 'the Japanese family of the record, which the made-up language borrows');
-  const holds = [...codePoints(path.join(FONTS_DIR, japanese.file))].sort((a, b) => a - b);
+  const text = faces.filter(f => TEXT_FAMILIES.includes(f.family));
+  const cut = record.faces.filter(f => f.cut);
+  assert.ok(cut.length, 'the families of the record that are cut, each of which the made-up language borrows');
   const data = fs.mkdtempSync(path.join(os.tmpdir(), 'wingsearch-script-fonts-'));
   try {
     fs.mkdirSync(path.join(data, 'i18n'));
     fs.mkdirSync(path.join(data, 'species'));
-    const madeUp = { ...record, faces: [{ ...japanese, languages: ['xx'] }] };
     const language = { code: 'xx', name: 'Made-up' };
-    const say = (text, species = {}) => {
-      fs.writeFileSync(path.join(data, 'i18n/xx.json'), JSON.stringify({ birds: { 1: { 'Common name': text } }, other: { 'A name of a field: 鬱': { Translated: 'plain' } } }));
-      fs.writeFileSync(path.join(data, 'species/xx.json'), JSON.stringify(species));
-      return scriptProblems({ languages: [language], record: madeUp, faces, texts: textsIn(data) });
-    };
-    const all = String.fromCodePoint(...holds);
-    // Exactly the characters the file holds: nothing to say. The name of a field is no text.
-    assert.deepEqual(say(all), []);
-    // One letter more, which the file lacks: the letter by name, and the script to run.
-    const lacking = 0x9B31;
-    assert.ok(!holds.includes(lacking) && inPairs(pairsOf(japanese.range), lacking), 'a letter of the family\'s range that the file does not hold');
-    const told = say(all + String.fromCodePoint(lacking));
-    assert.equal(told.length, 1, told.join('\n'));
-    assert.match(told[0], /^xx: 鬱 \(U\+9B31\), in i18n\/xx\.json, has no glyph in a font the site serves for this language\./);
-    assert.match(told[0], /scripts\/fonts\/script-subset\.py xx/);
-    // The same letter in the names of the species links.
-    assert.match(say(all, { 'Avis ficta': { w: '鬱' } })[0], /^xx: 鬱 \(U\+9B31\), in species\/xx\.json/);
-    // A letter outside the family's range that no text family has: the range is what to change.
-    const outside = say(all + 'ก');
-    assert.equal(outside.length, 1, outside.join('\n'));
-    assert.match(outside[0], /^xx: ก \(U\+0E01\).* outside the range of Noto Sans JP/);
-    // One character fewer in the texts: no fault, and the file is said to hold a character that no text has.
-    assert.deepEqual(say(String.fromCodePoint(...holds.slice(1))), []);
-    const fewer = leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(japanese.file));
-    assert.deepEqual(fewer, [`${japanese.file} holds ${shown(holds[0])}, which no text of xx has any more`]);
-    // The same character fewer in the texts, where the record says that it is typed: nothing is left over.
-    const typedToo = { ...record, faces: [{ ...japanese, languages: ['xx'], typed: `U+${holds[0].toString(16).toUpperCase()}` }] };
-    assert.deepEqual(leftOver({ languages: [language], record: typedToo, texts: textsIn(data) }).filter(line => line.startsWith(japanese.file)), []);
-    say(all);
-    assert.deepEqual(leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(japanese.file)), []);
-    // A letter that the record says is typed and the file lacks: the letter by name, and the script to run.
-    const typedMore = { ...record, faces: [{ ...japanese, languages: ['xx'], typed: 'U+9B31' }] };
-    const untyped = scriptProblems({ languages: [language], record: typedMore, faces, texts: textsIn(data) });
-    assert.equal(untyped.length, 1, untyped.join('\n'));
-    assert.match(untyped[0], /^xx: 鬱 \(U\+9B31\), a letter that is typed \("typed" in scripts\/fonts\/script-faces\.json\), has no glyph in noto-sans-jp-ja-wght\.woff2: make the file again \(scripts\/fonts\/script-subset\.py xx /);
-    // One that lies outside the family's range.
-    const typedOutside = { ...record, faces: [{ ...japanese, languages: ['xx'], typed: 'U+0E01' }] };
-    assert.match(scriptProblems({ languages: [language], record: typedOutside, faces, texts: textsIn(data) })[0], /^xx: ก \(U\+0E01\), a letter that is typed .* lies outside the range of Noto Sans JP/);
+    for (const borrowed of cut) {
+      const holds = [...codePoints(path.join(FONTS_DIR, borrowed.file))].sort((a, b) => a - b);
+      const pairs = pairsOf(borrowed.range);
+      const madeUp = { ...record, faces: [{ ...borrowed, languages: ['xx'] }] };
+      // A letter of the family's range that the file does not hold: the first there is.
+      const lacking = pairs.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i))
+        .find(c => /\p{L}/u.test(String.fromCodePoint(c)) && !holds.includes(c) && !hasGlyph(text, c));
+      assert.ok(lacking, `${borrowed.family}: a letter of the family's range that ${borrowed.file} does not hold`);
+      // A letter of another script, which the family is not for and no text family has.
+      const outside = OF_OTHER_SCRIPTS.find(c => !inPairs(pairs, c) && !hasGlyph(text, c));
+      assert.ok(outside, `${borrowed.family}: a letter outside the family's range`);
+      const [lacks, beyond] = [lacking, outside].map(c => String.fromCodePoint(c));
+      const hex = c => `U+${c.toString(16).toUpperCase()}`;
+      const say = (text, species = {}) => {
+        fs.writeFileSync(path.join(data, 'i18n/xx.json'), JSON.stringify({ birds: { 1: { 'Common name': text } }, other: { [`A name of a field: ${lacks}`]: { Translated: 'plain' } } }));
+        fs.writeFileSync(path.join(data, 'species/xx.json'), JSON.stringify(species));
+        return scriptProblems({ languages: [language], record: madeUp, faces, texts: textsIn(data) });
+      };
+      const all = String.fromCodePoint(...holds);
+      // Exactly the characters the file holds: nothing to say. The name of a field is no text.
+      assert.deepEqual(say(all), [], borrowed.family);
+      // One letter more, which the file lacks: the letter by name, and the script to run.
+      const told = say(all + lacks);
+      assert.equal(told.length, 1, told.join('\n'));
+      assert.match(told[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in i18n/xx\\.json, has no glyph in a font the site serves for this language\\.`));
+      assert.match(told[0], /scripts\/fonts\/script-subset\.py xx/);
+      // The same letter in the names of the species links.
+      assert.match(say(all, { 'Avis ficta': { w: lacks } })[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in species/xx\\.json`));
+      // The same letter in a ruling of the language's rulings file, which is a text of its pages too.
+      fs.mkdirSync(path.join(data, 'rulings'), { recursive: true });
+      fs.writeFileSync(path.join(data, 'rulings/xx.json'), JSON.stringify({ rulings: { 'An English ruling.': { t: `${lacks}`, m: true } }, headings: {} }));
+      const ruled = say(all);
+      fs.rmSync(path.join(data, 'rulings/xx.json'));
+      assert.equal(ruled.length, 1, ruled.join('\n'));
+      assert.match(ruled[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in rulings/xx\\.json, has no glyph in a font the site serves for this language\\.`));
+      // A letter outside the family's range that no text family has: the range is what to change.
+      const past = say(all + beyond);
+      assert.equal(past.length, 1, past.join('\n'));
+      assert.match(past[0], new RegExp(`^xx: ${escaped(shown(outside))}.* outside the range of ${escaped(borrowed.family)}`));
+      // One character fewer in the texts: no fault, and the file is said to hold a character that no text has.
+      const first = holds.find(c => !typedOf(borrowed).includes(c));
+      assert.deepEqual(say(String.fromCodePoint(...holds.filter(c => c !== first))), []);
+      const fewer = leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(borrowed.file));
+      assert.deepEqual(fewer, [`${borrowed.file} holds ${shown(first)}, which no text of xx has any more`]);
+      // The same character fewer in the texts, where the record says that it is typed: nothing is left over.
+      const typedToo = { ...record, faces: [{ ...borrowed, languages: ['xx'], typed: [borrowed.typed, hex(first)].filter(Boolean).join(', ') }] };
+      assert.deepEqual(leftOver({ languages: [language], record: typedToo, texts: textsIn(data) }).filter(line => line.startsWith(borrowed.file)), []);
+      say(all);
+      assert.deepEqual(leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(borrowed.file)), []);
+      // A letter that the record says is typed and the file lacks: the letter by name, and the script to run.
+      const typedMore = { ...record, faces: [{ ...borrowed, languages: ['xx'], typed: hex(lacking) }] };
+      const untyped = scriptProblems({ languages: [language], record: typedMore, faces, texts: textsIn(data) });
+      assert.equal(untyped.length, 1, untyped.join('\n'));
+      assert.match(untyped[0], new RegExp(`^xx: ${escaped(shown(lacking))}, a letter that is typed \\("typed" in scripts/fonts/script-faces\\.json\\), has no glyph in ${escaped(borrowed.file)}: make the file again \\(scripts/fonts/script-subset\\.py xx `));
+      // One that lies outside the family's range.
+      const typedOutside = { ...record, faces: [{ ...borrowed, languages: ['xx'], typed: hex(outside) }] };
+      assert.match(scriptProblems({ languages: [language], record: typedOutside, faces, texts: textsIn(data) })[0],
+        new RegExp(`^xx: ${escaped(shown(outside))}, a letter that is typed .* lies outside the range of ${escaped(borrowed.family)}`));
+    }
     // A language in a script that no family of the record is for: every letter of it, with where the recipe is.
     fs.writeFileSync(path.join(data, 'i18n/th.json'), JSON.stringify({ other: { Close: { Translated: 'ปิด' } } }));
     const thai = scriptProblems({ languages: [{ code: 'th', name: 'ไทย' }], record: { ...record, faces: [] }, faces, texts: textsIn(data) }).filter(p => p.startsWith('th:'));
@@ -925,26 +1027,204 @@ test('the gate names the letter that a made-up language\'s font lacks, and what 
     assert.ok(thai.length >= 6 && thai.every(p => p.includes(`No family of ${SCRIPT_RECORD} is for "th"`) && p.includes('The fonts of other scripts')), thai.join('\n'));
     assert.ok(thai.some(p => p.startsWith('th: ป (U+0E1B), in i18n/th.json')) && thai.some(p => p.startsWith('th: ไ (U+0E44), in its name')), thai.join('\n'));
   } finally {
-    for (const file of ['i18n/xx.json', 'i18n/th.json', 'species/xx.json']) fs.rmSync(path.join(data, file), { force: true });
-    for (const folder of ['i18n', 'species', '']) fs.rmdirSync(path.join(data, folder));
+    for (const file of ['i18n/xx.json', 'i18n/th.json', 'species/xx.json', 'rulings/xx.json']) fs.rmSync(path.join(data, file), { force: true });
+    for (const folder of ['i18n', 'species', 'rulings', '']) if (fs.existsSync(path.join(data, folder))) fs.rmdirSync(path.join(data, folder));
   }
 });
 
-// What a visitor types is drawn by the family too. The Japanese family holds every hiragana and
-// every katakana and the mark of a long vowel, whether a text of the site has them or not:
-// e2e/script-fonts.spec.ts types such a word and asks the browser which fonts drew it. A kanji
-// that no text has is still the device's: nobody can list the kanji a visitor will type.
-test('the Japanese family holds every kana, which a visitor types, whether a text has it or not', () => {
+// A family that is not cut is its package's whole file for a script: the script joins its letters
+// or stacks marks on them, and a cut would take the glyphs its layout tables put in a letter's
+// place. So a letter that such a file lacks is one the package lacks, and no run of a script brings
+// it: the gate says so, and takes the letter where the language's line names it. Tried on a made-up
+// language that takes each family of the record in its turn, declared whole.
+test('the gate says of a made-up family that is not cut that its file is the package\'s whole, and what to do about a letter it lacks', () => {
   const record = scriptRecord();
-  const japanese = record.faces.find(f => f.languages.includes('ja'));
-  const typed = typedOf(japanese);
-  const kana = [...Array.from({ length: 0x3096 - 0x3041 + 1 }, (_, i) => 0x3041 + i), ...Array.from({ length: 0x30FA - 0x30A1 + 1 }, (_, i) => 0x30A1 + i), 0x30FC];
-  assert.deepEqual(typed.map(shown), kana.map(shown), 'the record\'s "typed": the hiragana, the katakana and the mark of a long vowel');
-  const holds = codePoints(path.join(FONTS_DIR, japanese.file));
-  assert.deepEqual(typed.filter(c => !holds.has(c)).map(shown), [], `${japanese.file} lacks a letter that is typed: make the file again (scripts/fonts/script-subset.py ja <the package's files>)`);
-  // Some of them are in no Japanese text of the site: without the record's "typed" the cut would lack them.
-  const inTexts = new Set(textsIn(path.join(root, 'src/assets/data'))({ code: 'ja', name: '' }).keys());
-  assert.ok(typed.some(c => !inTexts.has(c)), 'a kana that no text of the site has');
+  const faces = fontFaces();
+  const text = faces.filter(f => TEXT_FAMILIES.includes(f.family));
+  const data = fs.mkdtempSync(path.join(os.tmpdir(), 'wingsearch-whole-fonts-'));
+  try {
+    fs.mkdirSync(path.join(data, 'i18n'));
+    const language = { code: 'xx', name: 'Made-up' };
+    let tried = 0;
+    for (const borrowed of record.faces) {
+      const { typed, ...rest } = borrowed;
+      const madeUp = { ...record, faces: [{ ...rest, cut: false, languages: ['xx'] }] };
+      const pairs = pairsOf(borrowed.range);
+      const holds = [...codePoints(path.join(FONTS_DIR, borrowed.file))].filter(c => inPairs(pairs, c)).sort((a, b) => a - b);
+      const lacking = pairs.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i))
+        .find(c => /\p{L}/u.test(String.fromCodePoint(c)) && !holds.includes(c) && !hasGlyph(text, c));
+      // A file that holds every letter of its range has nothing to be tried with.
+      if (!lacking) continue;
+      tried++;
+      const say = (words, named = {}) => {
+        fs.writeFileSync(path.join(data, 'i18n/xx.json'), JSON.stringify({ birds: { 1: { 'Common name': words } } }));
+        return scriptProblems({ languages: [language], record: madeUp, faces, texts: textsIn(data), named: () => named });
+      };
+      const all = String.fromCodePoint(...holds);
+      const lacks = String.fromCodePoint(lacking);
+      assert.deepEqual(say(all), [], borrowed.family);
+      // A letter the file lacks: by name, with what the file is, and no script to run.
+      const told = say(all + lacks);
+      assert.equal(told.length, 1, told.join('\n'));
+      assert.match(told[0], new RegExp(`^xx: ${escaped(shown(lacking))}, in i18n/xx\\.json, has no glyph in a font the site serves for this language\\.`));
+      assert.match(told[0], new RegExp(`${escaped(borrowed.family)}, which is not cut: ${escaped(borrowed.file)} is the package's whole file`));
+      assert.match(told[0], new RegExp(`"noGlyph", under ${escaped(borrowed.family)}`));
+      assert.doesNotMatch(told[0], /make the file again|script-subset\.py/);
+      // Named in the language's line: left to a font of the device, and nothing to say.
+      assert.deepEqual(say(all + lacks, { [borrowed.family]: lacks }), []);
+      // A text with fewer characters than the file holds: a whole file holds what no text has, and nothing is said of it.
+      say(String.fromCodePoint(...holds.slice(1)));
+      assert.deepEqual(leftOver({ languages: [language], record: madeUp, texts: textsIn(data) }).filter(line => line.startsWith(borrowed.file)), []);
+    }
+    assert.ok(tried, 'a family of the record whose file lacks a letter of its range, to be tried as a whole one');
+  } finally {
+    fs.rmSync(path.join(data, 'i18n/xx.json'), { force: true });
+    for (const folder of ['i18n', '']) if (fs.existsSync(path.join(data, folder))) fs.rmdirSync(path.join(data, folder));
+  }
+});
+
+// What a visitor types is drawn by the family too. A family that is cut holds, whole, the letters
+// a visitor types in its languages before they become a character of a text, whether a text of the
+// site has them or not: e2e/script-fonts.spec.ts types such a word and asks the browser which
+// fonts drew it. Which letters those are is said here for each cut family, and the record's
+// "typed" is held to it, so that a family that is cut says them, or says that it has none.
+const range = (from, to = from) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+const TYPED = {
+  // Japanese: every hiragana, every katakana and the mark of a long vowel. A word is typed in kana
+  // before it is anything else. A kanji that no text has is still the device's: nobody can list the
+  // kanji a visitor will type.
+  'Noto Sans JP': [...range(0x3041, 0x3096), ...range(0x30A1, 0x30FA), 0x30FC],
+  // Korean: the 51 letters of today's Korean, as a keyboard shows them while a syllable is put
+  // together from two or three of them. A syllable is one character once it is whole, and there
+  // are 11,172 of them: one that no text of the site has is the device's, as a typed kanji is.
+  'Noto Sans KR': range(0x3131, 0x3163),
+  // Chinese in simplified characters: none. It is typed in Latin letters (pinyin), which the
+  // site's Latin faces draw, and a keyboard turns them into characters: one that no text of the
+  // site has is the device's, as a typed kanji is.
+  'Noto Sans SC': [],
+  // Chinese in traditional characters: the 37 letters of Zhuyin, which a keyboard of Taiwan shows
+  // while a character's sound is typed. (It is typed in Latin letters too, which the Latin faces
+  // draw.) The marks of the tones beside them are no letters of the family's range: the Latin
+  // faces draw the one they have, and the device the others. A character that no text of the site
+  // has is the device's, as a typed kanji is.
+  'Noto Sans TC': range(0x3105, 0x3129),
+};
+test('a family that is cut holds every letter that a visitor types in it, whether a text has it or not', () => {
+  const record = scriptRecord();
+  const cut = record.faces.filter(f => f.cut);
+  assert.ok(cut.length, 'the families of the record that are cut');
+  assert.deepEqual(Object.keys(TYPED).filter(family => !cut.some(f => f.family === family)), [], 'TYPED names a family that the record does not have as a cut one');
+  for (const face of cut) {
+    assert.ok(TYPED[face.family], `${face.family} is cut: say in TYPED which letters a visitor types in ${face.languages.join(', ')} before they become a character of a text, or that there are none`);
+    const typed = typedOf(face);
+    assert.deepEqual(typed.map(shown), TYPED[face.family].map(shown), `${face.family}: the record's "typed"`);
+    const holds = codePoints(path.join(FONTS_DIR, face.file));
+    assert.deepEqual(typed.filter(c => !holds.has(c)).map(shown), [],
+      `${face.file} lacks a letter that is typed: make the file again (scripts/fonts/script-subset.py ${face.languages[0]} <the package's files>)`);
+    // Some of them are in no text of the site: without the record's "typed" the cut would lack them.
+    const texts = textsIn(path.join(root, 'src/assets/data'));
+    const inTexts = new Set(face.languages.flatMap(code => [...texts({ code, name: '' }).keys()]));
+    if (typed.length) assert.ok(typed.some(c => !inTexts.has(c)), `${face.family}: a letter that is typed and that no text of the site has`);
+  }
+});
+
+// A letter that a script's package cannot draw. A cut family is made of the files of one package,
+// and a language's texts can hold a rare letter that no file of that package has: a name of a bird
+// that people wrote is not reworded to suit a font. Such a letter is named in the language's line
+// of test/languages-today.json (`noGlyph`, under the family of its script) and is then left to a
+// font of the device, as the letters named there under a text family are. The gate takes a named
+// letter and no other, and holds each named letter both ways: a text of the language has it, and
+// the family's file cannot draw it, so that the line does not outlive a better package. At most
+// ten letters a language may be named so; a language whose package lacks more does not come onto
+// the site. Tried on a made-up language that borrows each cut family of the record in its turn.
+function withNamedLetters(run) {
+  const record = scriptRecord();
+  const faces = fontFaces();
+  const text = faces.filter(f => TEXT_FAMILIES.includes(f.family));
+  const cut = record.faces.filter(f => f.cut);
+  assert.ok(cut.length, 'the families of the record that are cut, each of which the made-up language borrows');
+  const data = fs.mkdtempSync(path.join(os.tmpdir(), 'wingsearch-named-letters-'));
+  try {
+    fs.mkdirSync(path.join(data, 'i18n'));
+    for (const borrowed of cut) {
+      const holds = [...codePoints(path.join(FONTS_DIR, borrowed.file))].sort((a, b) => a - b);
+      const pairs = pairsOf(borrowed.range);
+      // Letters of the family's range that its file does not hold: one more than may be named.
+      const lacking = pairs.flatMap(([a, b]) => range(a, b))
+        .filter(c => /\p{L}/u.test(String.fromCodePoint(c)) && !holds.includes(c) && !hasGlyph(text, c)).slice(0, NAMED_AT_MOST + 1);
+      assert.equal(lacking.length, NAMED_AT_MOST + 1, `${borrowed.family}: letters of the family's range that ${borrowed.file} does not hold`);
+      const madeUp = { ...record, faces: [{ ...borrowed, languages: ['xx'] }] };
+      /** What the gate says of a made-up language whose one name holds these letters, with these letters named in its line. */
+      const gate = (letters, named) => {
+        fs.writeFileSync(path.join(data, 'i18n/xx.json'), JSON.stringify({ birds: { 1: { 'Common name': String.fromCodePoint(...holds.slice(0, 20), ...letters) } } }));
+        return scriptProblems({ languages: [{ code: 'xx', name: 'Made-up' }], record: madeUp, faces, texts: textsIn(data), named: () => named });
+      };
+      run({ borrowed, holds, lacking, gate, under: letters => ({ [borrowed.family]: String.fromCodePoint(...letters) }) });
+    }
+  } finally {
+    fs.rmSync(path.join(data, 'i18n/xx.json'), { force: true });
+    for (const folder of ['i18n', '']) fs.rmdirSync(path.join(data, folder));
+  }
+}
+
+test('the gate lets through a letter that a language\'s line names under the family of its script', () => {
+  withNamedLetters(({ borrowed, lacking, gate, under }) => {
+    const [one, other] = lacking;
+    assert.deepEqual(gate([one], under([one])), [], borrowed.family);
+    assert.deepEqual(gate([one, other], under([one, other])), [], borrowed.family);
+    // As many as may be named, each of them in a text: nothing to say.
+    assert.deepEqual(gate(lacking.slice(0, NAMED_AT_MOST), under(lacking.slice(0, NAMED_AT_MOST))), [], borrowed.family);
+  });
+});
+
+test('the gate names a letter without a glyph that a language\'s line does not name', () => {
+  withNamedLetters(({ borrowed, lacking, gate, under }) => {
+    const [one, other] = lacking;
+    const lacks = c => new RegExp(`^xx: ${escaped(shown(c))}, in i18n/xx\\.json, has no glyph in a font the site serves for this language\\.`);
+    // No line at all, and a line that names another letter: the letter by name, as before.
+    const plain = gate([one], {});
+    assert.equal(plain.length, 1, plain.join('\n'));
+    assert.match(plain[0], lacks(one), borrowed.family);
+    const beside = gate([one, other], under([one]));
+    assert.equal(beside.length, 1, beside.join('\n'));
+    assert.match(beside[0], lacks(other), borrowed.family);
+    // A letter that is named under a text family is not named under the script's: it has no glyph all the same.
+    assert.match(gate([one], { Jost: String.fromCodePoint(one) })[0], lacks(one), borrowed.family);
+  });
+});
+
+test('the gate names a letter of a language\'s line that the family\'s file can draw, or that no text has', () => {
+  withNamedLetters(({ borrowed, holds, lacking, gate, under }) => {
+    const [one, other] = lacking;
+    // A letter the file holds, in a text and named: the line has outlived its reason.
+    const drawn = holds.find(c => /\p{L}/u.test(String.fromCodePoint(c)) && inPairs(pairsOf(borrowed.range), c));
+    const can = gate([one], under([one, drawn]));
+    assert.equal(can.length, 1, can.join('\n'));
+    assert.match(can[0], new RegExp(`^xx: its line of test/languages-today\\.json names ${escaped(shown(drawn))} under ${escaped(borrowed.family)} \\("noGlyph"\\), and ${escaped(borrowed.file)} can draw it: take the letter out of the line\\.`));
+    // A letter that no text of the language has.
+    const nowhere = gate([one], under([one, other]));
+    assert.equal(nowhere.length, 1, nowhere.join('\n'));
+    assert.match(nowhere[0], new RegExp(`^xx: its line of test/languages-today\\.json names ${escaped(shown(other))} under ${escaped(borrowed.family)} \\("noGlyph"\\), and no text of xx has such a letter: take the letter out of the line\\.`));
+    // A family that is neither a text family nor the family of the language's script.
+    const elsewhere = gate([one], { ...under([one]), 'Noto Sans Nowhere': String.fromCodePoint(other) });
+    assert.equal(elsewhere.length, 1, elsewhere.join('\n'));
+    assert.match(elsewhere[0], new RegExp(`^xx: its line of test/languages-today\\.json names letters under "Noto Sans Nowhere" \\("noGlyph"\\), which is neither a text family \\(Jost, Open Sans, Pangolin\\) nor ${escaped(borrowed.family)}, the family of its script\\.`));
+    // A letter outside the family's range: the family's file is not what would draw it.
+    const outside = OF_OTHER_SCRIPTS.find(c => !inPairs(pairsOf(borrowed.range), c) && !hasGlyph(fontFaces().filter(f => TEXT_FAMILIES.includes(f.family)), c));
+    const past = gate([one, outside], under([one, outside]));
+    assert.equal(past.length, 1, past.join('\n'));
+    assert.match(past[0], new RegExp(`^xx: its line of test/languages-today\\.json names ${escaped(shown(outside))} under ${escaped(borrowed.family)} \\("noGlyph"\\), and the letter lies outside the family's range`));
+  });
+});
+
+test('the gate takes at most ten letters that a language\'s line names under the family of its script', () => {
+  assert.equal(NAMED_AT_MOST, 10);
+  withNamedLetters(({ borrowed, lacking, gate, under }) => {
+    const eleven = gate(lacking, under(lacking));
+    assert.match(eleven[0], new RegExp(`^xx: its line of test/languages-today\\.json names 11 letters under ${escaped(borrowed.family)} \\("noGlyph"\\); at most 10 may be left to a font of the device, and a language whose package lacks more does not come onto the site\\.`));
+    // And none of the eleven is let through: each is named as a letter without a glyph, as it is without a line.
+    assert.deepEqual(eleven.slice(1).map(problem => problem.slice(0, problem.indexOf(', in '))), lacking.map(c => `xx: ${shown(c)}`), borrowed.family);
+  });
 });
 
 test('the gate names a character of a language\'s name that the font of the names lacks, and the font is said to hold one for no name', () => {
@@ -954,18 +1234,36 @@ test('the gate names a character of a language\'s name that the font of the name
   const none = () => new Map();
   const names = problems => problems.filter(p => p.includes(record.names.file));
   assert.deepEqual(names(scriptProblems({ languages, record, faces, texts: none })), []);
-  // A name with a character more, and a sentence that offers the language.
-  const longer = languages.map(l => l.code === 'ja' ? { ...l, name: l.name + '版' } : l);
-  assert.deepEqual(names(scriptProblems({ languages: longer, record, faces, texts: none })).map(p => p.slice(0, 16)), ['ja: 版 (U+7248), ']);
-  const offered = languages.map(l => l.code === 'ja' ? { ...l, offer: 'このサイトは日本語でも読めます。' } : l);
-  const told = names(scriptProblems({ languages: offered, record, faces, texts: none }));
-  assert.ok(told.length >= 10 && told.every(p => p.startsWith('ja: ') && p.includes('scripts/fonts/language-names.py')), told.join('\n'));
-  // Without the language whose name it holds, the font holds characters for no name: said, and no fault.
   assert.deepEqual(leftOver({ languages, record, texts: none }).filter(line => line.startsWith(record.names.file)), []);
-  const without = languages.filter(l => l.code !== 'ja');
-  assert.deepEqual(names(scriptProblems({ languages: without, record, faces, texts: none })), []);
-  assert.deepEqual(leftOver({ languages: without, record, texts: none }).filter(line => line.startsWith(record.names.file)),
-    ['日', '本', '語'].map(ch => `${record.names.file} holds ${shown(ch.codePointAt(0))}, which no language's name has any more`).sort());
+  const held = codePoints(path.join(FONTS_DIR, record.names.file));
+  // What the font holds for a language: the characters of its name and of the sentence that offers it that lie in its family's range.
+  const faceOf = language => record.faces.find(f => f.languages.includes(language.code));
+  const inNames = language => above(language.name + (language.offer || '')).filter(c => inPairs(pairsOf(faceOf(language).range), c));
+  const named = languages.filter(faceOf);
+  assert.ok(named.length, 'the languages of the list that have a family of the record');
+  for (const language of named) {
+    const { code } = language;
+    const face = faceOf(language);
+    // Letters of the language's family that the font of the names does not hold: the first there are.
+    // (Of the family's range: a file that is not cut holds a letter or two outside it, which the text families draw.)
+    const more = [...codePoints(path.join(FONTS_DIR, face.file))].sort((a, b) => a - b)
+      .filter(c => /\p{L}/u.test(String.fromCodePoint(c)) && inPairs(pairsOf(face.range), c) && !held.has(c)).slice(0, 12);
+    assert.equal(more.length, 12, `${code}: letters of ${face.file} that ${record.names.file} does not hold`);
+    // A name with a character more, and a sentence that offers the language.
+    const longer = languages.map(l => l.code === code ? { ...l, name: l.name + String.fromCodePoint(more[0]) } : l);
+    assert.deepEqual(names(scriptProblems({ languages: longer, record, faces, texts: none })).map(p => p.slice(0, p.indexOf(', ') + 2)), [`${code}: ${shown(more[0])}, `]);
+    const offered = languages.map(l => l.code === code ? { ...l, offer: (l.offer || '') + String.fromCodePoint(...more) } : l);
+    const told = names(scriptProblems({ languages: offered, record, faces, texts: none }));
+    assert.ok(told.length === more.length && told.every(p => p.startsWith(`${code}: `) && p.includes('scripts/fonts/language-names.py')), told.join('\n'));
+    // Without the language whose name it holds, the font holds characters for no name: said, and no fault.
+    const without = languages.filter(l => l.code !== code);
+    assert.deepEqual(names(scriptProblems({ languages: without, record, faces, texts: none })), []);
+    const others = new Set(without.filter(faceOf).flatMap(inNames));
+    const alone = [...new Set(inNames(language))].filter(c => !others.has(c)).sort((a, b) => a - b);
+    assert.ok(alone.length, `${code}: a character of its name that no other language's name has`);
+    assert.deepEqual(leftOver({ languages: without, record, texts: none }).filter(line => line.startsWith(record.names.file)),
+      alone.map(c => `${record.names.file} holds ${shown(c)}, which no language's name has any more`));
+  }
 });
 
 // Every rule of a stylesheet of src, by its selector, with what it declares.
@@ -984,6 +1282,7 @@ function declaredBy(sheet, wanted) {
 // record's languages.
 test('src/_fonts.scss declares every family of the record as the record says and ties it to its languages', () => {
   const record = scriptRecord();
+  const textFaces = fontFaces().filter(f => TEXT_FAMILIES.includes(f.family));
   const rules = declaredBy('src/_fonts.scss', /^@font-face$/).map(r => r.says);
   const plain = name => name.replace(/^['"]|['"]$/g, '');
   const tied = new Map();
@@ -1007,12 +1306,26 @@ test('src/_fonts.scss declares every family of the record as the record says and
       }
     }
     // The range holds every character of the file, or the file would hold glyphs that are never drawn.
+    // A family that is not cut is its package's whole file, which brings a space and the like with
+    // it: outside its range it holds only what draws nothing, or what the site's own text faces
+    // draw before it.
     const pairs = pairsOf(face.range);
-    assert.deepEqual([...codePoints(path.join(FONTS_DIR, face.file))].filter(c => !inPairs(pairs, c)).map(shown), [], `${face.file}: characters outside its family's range`);
+    const outside = [...codePoints(path.join(FONTS_DIR, face.file))].filter(c => !inPairs(pairs, c));
+    if (face.cut) assert.deepEqual(outside.map(shown), [], `${face.file}: characters outside its family's range`);
+    else {
+      assert.deepEqual(outside.filter(c => c > 0x20 && !DRAWS_NOTHING.test(String.fromCodePoint(c)) && !hasGlyph(textFaces, c)).map(shown), [],
+        `${face.file}: characters outside its family's range that no text family of the site draws either`);
+    }
     for (const code of face.languages) {
       assert.equal(plain(tied.get(code)['--script-face']), face.family, `:lang(${code}) { --script-face }`);
       assert.equal(plain(tied.get(code)['--script-name-face']), `${face.family} Bold`, `:lang(${code}) { --script-name-face }`);
+      // How much taller a line of a fitted text is in the language: what the record says ("line"), and nothing where it says nothing.
+      assert.equal(tied.get(code)['--script-line'], face.line, `:lang(${code}) { --script-line }: the "line" of ${face.family} in ${SCRIPT_RECORD}`);
     }
+    // A family that is not cut is of a script that stacks marks over and under its letters, or joins them:
+    // its lines were measured, and the record says what the measure came to.
+    if (!face.cut) assert.match(String(face.line), /^0(\.\d+)?em$/, `${face.family} is not cut: its "line" in ${SCRIPT_RECORD}, in em of the text's own size`);
+    else assert.equal(face.line, undefined, `${face.family} is cut: no "line" in ${SCRIPT_RECORD}`);
   }
   // The font of the languages' names: one rule, for exactly the characters it holds. With a wider
   // range, or none, every page would ask for it: the picker's button names it after two families
@@ -1023,9 +1336,63 @@ test('src/_fonts.scss declares every family of the record as the record says and
   const held = [...codePoints(path.join(FONTS_DIR, record.names.file))].sort((a, b) => a - b);
   const range = pairsOf(names[0]['unicode-range']).flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)).sort((a, b) => a - b);
   assert.deepEqual(range.map(shown), held.map(shown), `${record.names.family}: its unicode-range is the characters of ${record.names.file} (scripts/fonts/language-names.py prints it)`);
-  // Nothing else sets the two properties.
+  // Nothing else sets the two properties, or the line's.
   for (const sheet of files.filter(f => /\.(s?css|html|ts)$/.test(f) && rel(f) !== 'src/_fonts.scss')) {
-    assert.ok(!/--script-(name-)?face\s*:/.test(uncomment(fs.readFileSync(sheet, 'utf8'))), `${rel(sheet)} sets a script's property; only src/_fonts.scss does`);
+    assert.ok(!/--script-(name-)?(face|line)\s*:/.test(uncomment(fs.readFileSync(sheet, 'utf8'))), `${rel(sheet)} sets a script's property; only src/_fonts.scss does`);
+  }
+});
+
+// The lines of a script that stacks marks. A card sets its texts in lines that are as tall as
+// their letters and a pixel, which is right for Latin letters and too tight for a script whose
+// marks stand over and under its letters: a mark of one line then stands in the letters of the
+// next. So the texts of a card that are fitted to their box add `var(--script-line, 0px)` to
+// their line, and `:lang()` says how much that is for a language whose family's record says so.
+// A text that is not fitted to its box (a bird's name, its flavour text) has no room for a taller
+// line, and keeps its own. Without the property a line is what it was: `0px` is what is added.
+const TALLER_LINES = [
+  ['src/app/bird-card/bird-card.component.scss', 'line-height: calc(var(--power-font-size) + 1px + var(--script-line, 0px));', 'a bird\'s power text'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(5.6cqh + 1px + var(--script-line, 0px));', 'a bonus card\'s name'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(var(--description-font-size) + 1px + var(--script-line, 0px));', 'its condition'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(5cqh + 1px + var(--script-line, 0px));', 'a line of its scoring'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(4.2cqh + 1px + var(--script-line, 0px));', 'its explanation'],
+  ['src/app/bonus-card/bonus-card.component.scss', 'line-height: calc(3.4cqh + 1px + var(--script-line, 0px));', 'its share of cards'],
+];
+test('the texts of a card that are fitted to their box add the script\'s line to their own, and nothing where no language sets it', () => {
+  for (const [sheet, declaration, what] of TALLER_LINES) {
+    assert.ok(uncomment(fs.readFileSync(path.join(root, sheet), 'utf8')).includes(declaration), `${sheet}: ${what} is set in "${declaration}"`);
+  }
+  // Every use of the property says what is added where no language sets it: nothing.
+  const uses = files.filter(f => /\.(s?css|html|ts)$/.test(f)).flatMap(f => [...uncomment(fs.readFileSync(f, 'utf8')).matchAll(/var\(--script-line[^)]*\)/g)].map(m => [rel(f), m[0]]));
+  assert.equal(uses.length, TALLER_LINES.length, `the uses of the property under src: ${uses.map(([file]) => file).join(', ')}`);
+  for (const [file, use] of uses) assert.equal(use, 'var(--script-line, 0px)', file);
+});
+
+// The font of the languages' names is made of single characters of each family. A family that is
+// not cut is of a script that puts one glyph in another's place, joins glyphs or sets a mark on
+// its letter by its layout tables: without them a name is drawn as its letters one after the
+// other, which is another word. So the font of the names has the layout tables of every such
+// family that gives it a character, for the script's own tags.
+const NOT_A_SCRIPT_OF_ITS_OWN = ['DFLT', 'latn', 'cyrl', 'grek'];
+test('the font of the names keeps the layout tables of a family that is not cut', (t) => {
+  const record = scriptRecord();
+  const names = path.join(FONTS_DIR, record.names.file);
+  const held = codePoints(names);
+  const whole = record.faces.filter(f => !f.cut);
+  if (!whole.length) t.diagnostic(`no family of ${SCRIPT_RECORD} is whole ("cut": false): nothing is held here until one is`);
+  for (const face of whole) {
+    const pairs = pairsOf(face.range);
+    const gives = [...held].filter(c => inPairs(pairs, c));
+    if (!gives.length) continue;
+    const own = layoutScripts(path.join(FONTS_DIR, face.file));
+    const made = layoutScripts(names);
+    for (const table of ['GSUB', 'GPOS']) {
+      const wanted = (own[table] ?? []).filter(tag => !NOT_A_SCRIPT_OF_ITS_OWN.includes(tag));
+      if (!wanted.length) continue;
+      assert.ok(made[table], `${record.names.file} has no ${table} table, and ${face.family}, which gives it ${gives.length} characters, has one: its names are drawn letter by letter. `
+        + 'Make the file again (scripts/fonts/language-names.py <the packages\' files>).');
+      // A script can have two tags, an older and a newer way of shaping it (deva and dev2): one of them is enough.
+      assert.ok(wanted.some(tag => made[table].includes(tag)), `${record.names.file}: its ${table} table is for ${made[table].join(', ')}, and for none of the scripts of ${face.family} (${wanted.join(', ')})`);
+    }
   }
 });
 
@@ -1038,13 +1405,17 @@ const GENERIC_FAMILIES = new Set(['serif', 'sans-serif', 'monospace', 'cursive',
 const TITLE_FACES = new Set(['cardeniomodernbold', 'amaticscbold']);
 // Left as they are, each for its reason:
 const STACKS_LEFT = [
-  // The part about the bird is English, and says so on its element; its two lists are the pages'
-  // own, one of them held to its families above, and its style sheet is taken in and never changed.
+  // The part about the bird is English, and says so on its element; its style sheet is taken in
+  // and never changed.
   // Not left: the mark of a part whose texts are shown in a language (NOTE_OF_THE_PART). Its box
   // holds the site's own words in the site's language, as the site's two other notes do.
-  /^src\/app\/bird-side\/(?!bird-texts-note\.component\.)/, /^src\/assets\/bird-side\//,
+  // Not left either: the frame's own sheet (FRAME_OF_THE_PART), which gives the part its two lists
+  // of families. The part's fixed words are shown in the page's language where the language has
+  // them, so in a script that has a family of its own they are that family's.
+  /^src\/app\/bird-side\/(?!bird-texts-note\.component\.|bird-side\.component\.scss$)/, /^src\/assets\/bird-side\//,
 ];
 const NOTE_OF_THE_PART = 'src/app/bird-side/bird-texts-note.component.scss';
+const FRAME_OF_THE_PART = 'src/app/bird-side/bird-side.component.scss';
 function stackProblems(text, file) {
   const problems = [];
   uncomment(text).split('\n').forEach((line, at) => {
@@ -1144,6 +1515,11 @@ test('every list of families that ends in a generic family names the script\'s p
   assert.ok(sheets.some(f => rel(f) === NOTE_OF_THE_PART), `${NOTE_OF_THE_PART} is read, though it lies in the part's folder`);
   assert.ok(uncomment(fs.readFileSync(path.join(root, NOTE_OF_THE_PART), 'utf8')).includes('font-family: Jost, var(--script-face, sans-serif), sans-serif;'),
     `${NOTE_OF_THE_PART} sets its box in Jost and, after it, in the script's family`);
+  // The frame of the part, and the two lists it hands the part.
+  assert.ok(sheets.some(f => rel(f) === FRAME_OF_THE_PART), `${FRAME_OF_THE_PART} is read, though it lies in the part's folder`);
+  const frame = uncomment(fs.readFileSync(path.join(root, FRAME_OF_THE_PART), 'utf8'));
+  assert.match(frame, /--text: [^;]*, var\(--script-face, sans-serif\), sans-serif;/, `${FRAME_OF_THE_PART}: the part's list for its texts ends in the script's family`);
+  assert.match(frame, /--head: [^;]*, var\(--script-name-face, sans-serif\), sans-serif;/, `${FRAME_OF_THE_PART}: the part's list for its headings ends in the script's bold family`);
 });
 
 test('the check of the lists of families finds a list without the property, and says what to write', () => {

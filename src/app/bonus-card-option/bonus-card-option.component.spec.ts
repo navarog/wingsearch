@@ -124,6 +124,19 @@ describe('BonusCardOptionComponent', () => {
       // A number that is no text.
       expect(scoringSteps(7).map(whole)).toEqual(['7'])
     })
+
+    it('end a step at the semicolon of a Chinese sentence as at the one of a Latin keyboard', () => {
+      // A Chinese line writes the full-width semicolon and colon: three steps, each with its own number.
+      const line = '3至4分：3[point]；6至8分：4[point]；10分：6[point]'
+      expect(scoringSteps(line).map(whole)).toEqual(['3至4分：3[point]', '6至8分：4[point]', '10分：6[point]'])
+      expect(scoringSteps(line).map(shape)).toEqual([['{3至4分：|3[point]}'], ['{6至8分：|4[point]}'], ['{10分：|6[point]}']])
+      // With spaces around its numbers, as the traditional characters' line has it.
+      expect(scoringSteps('3 至 4 分：3[point]；10 分：6[point]').map(shape)).toEqual([['3 至 4 ', '{分：|3[point]}'], ['10 ', '{分：|6[point]}']])
+      // The two semicolons in one line, and a step that is blank between them.
+      expect(scoringSteps('a: 1[point]；;b: 2[point]; c: 3[point]；').map(whole)).toEqual(['a: 1[point]', 'b: 2[point]', ' c: 3[point]'])
+      // A full-width colon ends no step, and neither does a comma of either kind.
+      expect(scoringSteps('鳥：3[point]，鳥、4[point]').length).toBe(1)
+    })
   })
 
   describe('a row', () => {

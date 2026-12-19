@@ -47,10 +47,12 @@ test('the licence text of every font family is served with the site, as it is in
     assert.equal(row.licenceFile, families.get(family(row)).licenceFile, `${row.file}: one licence text for the family`)
   }
   // Seven families of the site's own text and cards, the three small files of signs that the part about
-  // the bird brings (made from two fonts, each under its own licence text; see the README), and the two
-  // of other scripts: the family of the Japanese texts, and the font of the languages' names, whose text
-  // names every family a glyph of it came from.
-  assert.equal(families.size, 12, `the families the build serves: ${[...families.keys()].join(', ')}`)
+  // the bird brings (made from two fonts, each under its own licence text; see the README), and those
+  // of other scripts: each family of the record (scripts/fonts/script-faces.json), and the font of the
+  // languages' names, whose text names every family a glyph of it came from.
+  const record = JSON.parse(readFileSync(join(root, 'scripts', 'fonts', 'script-faces.json'), 'utf8'))
+  for (const face of record.faces) assert.ok(families.has(face.family), `${face.family}, a family of the record, is served with no licence text of its own`)
+  assert.equal(families.size, 10 + record.faces.length + 1, `the families the build serves: ${[...families.keys()].join(', ')}`)
   for (const [name, row] of families) {
     if (!row.licenceFile) {
       // Creative Commons Attribution asks for the credit and for the licence's text or its address.
