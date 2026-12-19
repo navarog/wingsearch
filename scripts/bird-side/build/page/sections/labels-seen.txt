@@ -594,6 +594,7 @@ A musky smell and a leathery lobe
 A name from its call
 A nation’s bird
 A nest among the crops
+A nest among thorns
 A nest is normally no higher than
 A nest is often nearer to the next one than the bird is long.
 A nest shared by twelve females
@@ -4703,6 +4704,7 @@ The map is filled from one sentence of Wikipedia’s, for the eight lands it nam
 The map is filled from one sentence of Wikipedia’s, for the two states where it places the populations known to remain. Victoria and South Australia, where a line below names places that matter for conserving the bird, are left plain. So is the Northern Territory, which a line below names with them for the range of the past.
 The map is filled from one sentence of Wikipedia’s, the one the first line below rests on, which names New Zealand. Australia and New Guinea are not filled: Wikipedia’s article gives them to the Australian pipit, which many authors count as a species of its own.
 The map is filled from one sentence of Wikipedia’s, the one the first line below rests on. It leaves out British Columbia, in whose south the range begins: Canada is not coloured at all, though the article’s opening speaks of western North America. The mountains named below are not drawn.
+The map is filled from one sentence of Wikipedia’s, which has the bird in El Salvador and in Costa Rica; both lands are filled whole. The range goes on further north than the two filled lands. The first line below tells it from end to end, and its northern end lies in the south-west of Mexico. Mexico is left plain all the same: the sentence behind that line names only its south-west, as an end of the range, and on the map Mexico would stand apart from the two filled lands. Guatemala lies between it and El Salvador, and neither that sentence nor the one the map is filled from names Guatemala. Neither names the lands between El Salvador and Costa Rica, which are plain too.
 The map is filled from one sentence of Wikipedia’s, which names Sumatra, Borneo and the Malay Peninsula; the peninsula is drawn as Malaysia, filled whole. The dense forests near the Pakchan river in Tenasserim, into which a book of 1850–83 has the bird ranging north, are not drawn: they are forests by one river, and the sentence does not name Tenasserim. Siam is not filled, for a hedge: in the book the bird “is said to reach” it, “where it was obtained by the late M. Mouhot”. In that book the bird of Borneo is another species; Borneo is filled for the sentence.
 The map is filled from one sentence of Wikipedia’s, which names eleven lands as the bird’s range; each is filled whole. The first line below says South America: the lands of that continent which the sentence does not name are left plain.
 The map is filled from one sentence of Wikipedia’s, which names five states of India where the owl was observed. India is coloured in these five states only. The reserves and sanctuaries named in the lines below are not drawn.

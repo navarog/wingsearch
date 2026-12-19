@@ -14,6 +14,8 @@
 //   issues with that label are read as pictures.
 // - CONTRIBUTING.md, which links each form and which each form links, and which gives no share and
 //   no count of the birds that have the part: the next batch of pages would make it untrue.
+// - Every guide of the repository, which says that the part stands on some birds' pages only while
+//   a bird of the card data has none.
 // - The guides (CLAUDE.md, e2e/README.md, CONTRIBUTING.md, scripts/README.md): where one speaks of
 //   the forms, every file it names is a file of the repository, and CLAUDE.md says which kind of
 //   source the forms take that the rules of a bird's page do not know.
@@ -385,12 +387,15 @@ test('every string of the two places is a row of every language file', () => {
 
 // ---- the pages written at build time ----
 
-test('the page written at build time has the app\'s link and words for every bird without the part, and nothing for any other card', () => {
+// Pages come in batches, and with the last of them no bird is without the part. The words for such a bird are then held
+// on no card: every other card is still held to saying nothing, and the test then skips itself and says so.
+test('the page written at build time has the app\'s link and words for every bird without the part, and nothing for any other card', t => {
   assert.deepEqual([pages.PAGE_FORMS, pages.PROPOSE_TEMPLATE, pages.PROPOSE_TITLE], [PAGE_FORMS, PROPOSE_TEMPLATE, PROPOSE_TITLE])
   // The words are strings the app's block hands to the translation, letter for letter.
   const app = wordsOf(TEMPLATES[0])
   for (const [name, text] of Object.entries(pages.PROPOSE_WORDS)) assert.ok(app.includes(text), `${name}: the app does not say "${text}"`)
-  assert.ok(withPart.size > 0 && withPart.size < birds.length, 'some birds have the part and some do not')
+  assert.ok(withPart.size > 0 && withPart.size <= birds.length, 'some birds have the part')
+  const without = birds.filter(card => !withPart.has(card['Scientific name'])).length
   for (const card of cards) {
     const { propose } = pages.describeCard(card, undefined, withPart)
     const summary = pages.renderSummary(pages.describeCard(card, undefined, withPart))
@@ -412,6 +417,7 @@ test('the page written at build time has the app\'s link and words for every bir
   }
   // Without the list of the birds that have the part nothing is said, of any card.
   assert.equal(pages.describeCard(birds[0]).propose, null)
+  if (!without) t.skip('not tried: no bird of the card data is without the part "The bird"')
 })
 
 // ---- the guide ----
@@ -431,7 +437,7 @@ test('CONTRIBUTING.md links each form, and each form links its section there', (
 // The guide gives no share and no count of the birds that have the part. Pages come in batches:
 // "Most birds have no such part yet" was true when it was written, with 193 of the 747 birds and
 // hummingbirds having the part, and untrue one batch later, with 392, and no text had changed. What the section does say of the birds, that some have the
-// part and that some have none, is held to the data.
+// part, that some have none or that every bird has it, is held to the data.
 test('CONTRIBUTING.md gives no share and no count of the birds that have a page, and says what it says of them only while that is so', () => {
   const guide = read('CONTRIBUTING.md')
   const start = guide.indexOf('\n## Bird pages\n')
@@ -445,6 +451,56 @@ test('CONTRIBUTING.md gives no share and no count of the birds that have a page,
   const withIt = birds.length - without
   if (/\bsome birds\b/i.test(lead)) assert.ok(withIt > 0, 'CONTRIBUTING.md says that some birds have the part "The bird", and none has')
   if (/\bno such part\b|\bhave none\b/i.test(lead)) assert.ok(without > 0, 'CONTRIBUTING.md says that birds have no part "The bird" yet, and every bird has one')
+  if (/\bevery (?:bird|card)\b/i.test(lead)) assert.equal(without, 0, 'CONTRIBUTING.md says that every bird has the part "The bird", and a bird of the card data has none')
+})
+
+// More guides than that one say where the part stands. "At the end of some birds' pages" was true while pages came
+// in batches, and with the batch that left no bird without the part every guide that said so had to be made true.
+// Two sentences of the guide of `scripts/` were not, because no test read them. So every Markdown file of the
+// repository is read here, but the files of the pages' own build, which come in whole and are changed by no hand,
+// and what a build or a run leaves in the tree:
+// a guide may say that the part stands on some birds' pages only while a bird of the card data has none.
+// The guide of the fonts says so still, in its list of the faces. It is named here until that guide is next
+// changed, and the test fails once it says so no more, so that its name leaves with the sentence.
+const SOME_PAGES = /\bsome\s+birds['\u2019](?:\s+and\s+(?:some\s+)?hummingbirds['\u2019])?\s+pages\b/i
+const SAYS_SOME_PAGES_STILL = ['src/assets/fonts/README.md']
+const NOT_GUIDES = ['dist', 'new_assets', 'node_modules', 'playwright-report', 'test-results',
+  'scripts/bird-side/build', 'scripts/bird-side/map', 'scripts/bird-side/record']
+
+function guides(folder = '') {
+  const found = []
+  for (const entry of readdirSync(join(root, folder), { withFileTypes: true })) {
+    const path = folder ? `${folder}/${entry.name}` : entry.name
+    if (NOT_GUIDES.includes(path) || (entry.name.startsWith('.') && entry.name !== '.github')) continue
+    if (entry.isDirectory()) found.push(...guides(path))
+    else if (entry.isFile() && entry.name.endsWith('.md')) found.push(path)
+  }
+  return found.sort()
+}
+
+test('a guide says that the part "The bird" stands on some birds\' pages only while a bird of the card data has none', () => {
+  // The reading, on sentences of its own: the wording across a line's end and with a typographic apostrophe is
+  // read, and a sentence about one bird's page or about some birds is none.
+  for (const says of ['at the end of some birds\' pages', 'at the end of some birds\'\n  pages', 'Some birds\u2019 pages end with it',
+    'some birds\' and hummingbirds\' pages']) assert.match(says, SOME_PAGES, says)
+  for (const other of ['at the end of a bird\'s page', 'some birds have a plate', 'every bird\'s page', 'only some cards\' pages have']) {
+    assert.doesNotMatch(other, SOME_PAGES, other)
+  }
+  const files = guides()
+  for (const guide of ['CLAUDE.md', 'CONTRIBUTING.md', 'README.md', 'docs/credits.md', 'e2e/README.md', 'i18n/README.md', 'scripts/README.md',
+    'scripts/bird-side/README.md', ...SAYS_SOME_PAGES_STILL]) assert.ok(files.includes(guide), `${guide} is not among the guides that were read`)
+  const without = birds.filter(card => !withPart.has(card['Scientific name'])).length
+  for (const file of files) {
+    const text = read(file)
+    const place = text.search(SOME_PAGES)
+    if (SAYS_SOME_PAGES_STILL.includes(file)) {
+      assert.ok(place >= 0, `${file} no longer says that the part stands on some birds' pages: take it out of SAYS_SOME_PAGES_STILL`)
+      continue
+    }
+    if (place < 0) continue
+    const line = text.slice(0, place).split('\n').length
+    assert.ok(without > 0, `${file}:${line} says that the part "The bird" stands on some birds' pages, and every bird of the card data has it`)
+  }
 })
 
 // Where a guide speaks of the two forms, every file it names is a file of the repository. The

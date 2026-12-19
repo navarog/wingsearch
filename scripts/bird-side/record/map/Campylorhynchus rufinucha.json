@@ -1,0 +1,20 @@
+{
+ "bird": "Campylorhynchus rufinucha",
+ "fills": [
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "El Salvador",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Costa Rica",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

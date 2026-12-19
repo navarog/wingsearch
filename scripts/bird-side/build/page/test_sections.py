@@ -2020,7 +2020,7 @@ class TheTies(unittest.TestCase):
         self.assertEqual(slurp(ties.LIST), ties.text_of(ties.make()), 'tools/in/ties.json is not what tools/ties.py makes of lists/THE-44.tsv and lists/THE-44-ANSWERS.md')
         doc = json.loads(slurp(ties.LIST))
         self.assertEqual(doc['from'], {'lists/THE-44.tsv': sha(ties.THE_44), 'lists/THE-44-ANSWERS.md': sha(ties.ANSWERS)})
-        self.assertEqual(len(doc['birds']), 47)       # the 44, and the three birds held by a name that were answered on 13 December 2026
+        self.assertEqual(len(doc['birds']), 48)       # the 44, the three birds held by a name that were answered on 13 December 2026, and the one that was answered on 17 December 2026
         for name, row in doc['birds'].items():
             self.assertLessEqual(set(row['says']), set(ties.SAYS), name)
         # every fixed word a row can ask for is a line of the generator's, and none of the generator's is asked for by no row

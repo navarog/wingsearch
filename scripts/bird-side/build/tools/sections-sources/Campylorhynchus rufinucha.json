@@ -1,12 +1,26 @@
 {
  "bird": "Campylorhynchus rufinucha",
  "files": {
-  "sections/wikipedia/Veracruz_wren.html": {
-   "url": "https://en.wikipedia.org/wiki/Veracruz_wren",
-   "fetched": "2026-12-07T12:56:30Z",
-   "bytes": 117292,
-   "sha256": "9f579295dcc5a6ae7a3c13858419df89579a77e09570bff98d8a70e91ee1dfaa",
+  "sections/wikipedia/Rufous-backed_wren.html": {
+   "url": "https://en.wikipedia.org/wiki/Rufous-backed_wren",
+   "fetched": "2026-12-17T04:21:07Z",
+   "bytes": 144928,
+   "sha256": "d435d746ac44b7b24c89da4c2a92f53a2a9a7403b31dda33c720337960a1396e",
    "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q12255626.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12255626.json",
+   "fetched": "2026-12-17T04:20:25Z",
+   "bytes": 63464,
+   "sha256": "c76b812ab6d8a667e48f13fca8857ba17fa351945a1b62628e432303956a1780",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q12255626.html": {
+   "url": "https://www.wikidata.org/wiki/Q12255626",
+   "fetched": "2026-12-18T19:19:47Z",
+   "bytes": 259347,
+   "sha256": "3ee2794dafe0675b49e84676a0b87533fb4015645c0c0b2ad47f7d43f7276d3c",
+   "licence": "CC0 1.0"
   },
   "sections/wikidata/Q63911.json": {
    "url": "https://www.wikidata.org/wiki/Special:EntityData/Q63911.json",

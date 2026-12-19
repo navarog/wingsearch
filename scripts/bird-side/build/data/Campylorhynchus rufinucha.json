@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Campylorhynchus rufinucha",
+ "common": "Rufous-Naped Wren",
+ "card": {
+  "id": 672,
+  "common": "Rufous-Naped Wren",
+  "set": "americas",
+  "points": 0.0,
+  "wingspan_cm": 26,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America"
+  ],
+  "fact_line": "As they sing to defend their territory, these wrens fan their tails or puff their chests.",
+  "power": "For each empty slot in your [forest], gain 1 [invertebrate] from the supply. You may cache any or all of them on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Campylorhynchus rufinucha.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 30,
+  "volumes_not_searched": 0,
+  "headings_found": 1,
+  "lines_to_read": 5,
+  "read_by_a_person": "Read on the text layer, 18 Dec 2026, every leaf the look names. The one heading with the species word is a dove’s, Leptoptila rufinucha, in the British Museum’s Catalogue of Birds, vol. 21 (leaf 586): another bird, in a catalogue. The other lines stand in Godman’s Biologia Centrali-Americana, Aves, vol. 1, a volume that the list of held books marks as a catalogue (leaves 19 and 114 to 118): a line of a table of the species, the running heads of two pages, and the entries of other wrens of the genus Campylorhynchus (humilis, jocosus, gularis, brunneicapillus, guttatus, zonatus, pallescens), each with older names, a description in Latin, measures and where it is found. Leaf 114 begins with the last lines of the entry of Campylorhynchus capistratus, whose heading stands on the leaf before. No heading on these leaves carries the card’s name, and no account is taken from a catalogue’s entry."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

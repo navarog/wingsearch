@@ -10,7 +10,7 @@ free. The one exception is `images/index-extra-assets.sh`, which CI runs into a 
 check that it still reproduces the committed `extra-assets.json`. [bird-art/](bird-art/) is
 not run by a build either, but it is covered by the tests, which run it on pictures they draw
 themselves. And [bird-side/](bird-side/)
-has a check that CI runs, in plain Python, to hold a part of some birds' pages to its record.
+has a check that CI runs, in plain Python, to hold the part about the bird of the cards' pages to its record.
 
 [docs/](docs/) is run by a data test as well, on the two guide files, and [ci/](ci/) on the log
 of a run that the test makes up. So is [i18n/](i18n/), which needs Node and nothing else: a data
@@ -389,7 +389,7 @@ against. Regenerating it to make a failing spec pass defeats the point of it.
 
 ## [bird-side/](bird-side/) — the bird itself, at the end of a card's page
 
-The part "The bird" at the end of some birds' pages: the bird itself in ten sections, each statement
+The part "The bird" at the end of a bird's page: the bird itself in ten sections, each statement
 with what it rests on. The pages are made and checked where their pinned sources are (the articles of
 Wikipedia, the items of Wikidata, the scans of old books), which are never in a repository, and come in
 whole by one command: `take-in.py <hand-over>` copies the build, cuts every page into the pieces the

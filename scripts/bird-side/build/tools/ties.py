@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""ties.py: the list of ties. For each of the 44 birds whose Wikidata item is odd, and for the three birds held by a name that
-were answered on 13 December 2026: what its page takes from where.
+"""ties.py: the list of ties. For each of the 44 birds whose Wikidata item is odd, for the three birds held by a name that
+were answered on 13 December 2026, and for the one bird held by a name that was answered on 17 December 2026: what its
+page takes from where.
 
     python3 -I ties.py make                          writes tools/in/ties.json from the two files it is made from
     python3 -I ties.py check                         makes the list again and holds tools/in/ties.json against it
@@ -12,12 +13,15 @@ The list is made from two files that lie in the build, each a copy, byte for byt
 
     lists/THE-44.tsv            one line a bird: what is odd, its kind, the recommendation, the card's own item and the
                                 other item with their revisions, the statements that tie the two, which item gives the
-                                status and which the article. The 44, and after them the lines of cards 22, 297 and 707
+                                status and which the article. The 44, after them the lines of cards 22, 297 and 707,
+                                and after those the line of card 672
     lists/THE-44-ANSWERS.md     the answers of 6 Dec 2026, with the two changes to the lines: the three birds that no
                                 statement ties are taken (the site's own species link is tie enough), and card 99
                                 takes its link as it stands; and one part more, answered on 13 December 2026: cards 22
                                 and 707 are taken as those three are, and card 297 takes its link as it stands, as card
-                                99 does, where the page that the link leads to is the article of the line's other item
+                                99 does, where the page that the link leads to is the article of the line's other item;
+                                and one part after it, answered on 17 December 2026: card 672 is taken as cards 22 and
+                                707 are, and takes its status and its article both from the other item
 
 Nothing in tools/in/ties.json is typed: `make` writes it, and tools/test_ties.py makes it a second time, by its own
 reading of the two files, and compares.
@@ -88,6 +92,7 @@ WAYS = {
     'Use the species\' item, and say that the card names a subspecies.': ('other', None),
 }
 ANSWERED_LATER = 'answered on 13 December 2026'      # the words by which the note's later part is known; a note without them is the note of the 44
+ANSWERED_LAST = 'answered on 17 December 2026'       # the words by which the part after it is known; a note without them is made as the list of 47 birds was
 HELD_BACK = ('No statement on Wikidata ties the card to the item that has what the page needs. Hold the bird back until Wikidata ties them, '
              'unless the owner says that the site\'s own species link is tie enough.')
 NO_ARTICLE = ('No article that may be used: the page rests on the book, Wikidata and the card. A status with a reference is kept, '
@@ -128,7 +133,9 @@ def read_note(text):
                   'The tie itself is never shown as a fact.'):
         if words not in t:
             raise SystemExit('the note does not say: “%s”' % words)
-    out = {'untied': untied, 'as_it_stands': {'card': m.group(1), 'kind': m.group(2)}, 'leads': []}
+    out = {'untied': untied, 'as_it_stands': {'card': m.group(1), 'kind': m.group(2)}, 'leads': [], 'last': []}
+    if ANSWERED_LAST in t and ANSWERED_LATER not in t:
+        raise SystemExit('the note has the part that was answered on 17 December 2026 without the part that was answered on 13 December 2026, after which it stands')
     # the part that was answered on 13 December 2026: two more birds that no statement ties, and one more link taken as it stands
     if ANSWERED_LATER not in t:
         return out
@@ -154,6 +161,19 @@ def read_note(text):
     if not m or m.group(2) != out['as_it_stands']['kind'] or m.group(3) != out['as_it_stands']['card'] or m.group(1) == m.group(3):
         raise SystemExit('the note’s part that was answered on 13 December 2026 does not say which card takes its link as it stands, as card %s does' % out['as_it_stands']['card'])
     out['leads'] = [m.group(1)]
+    # the part that was answered on 17 December 2026: one more bird that no statement ties, taken as the two of the part before
+    if ANSWERED_LAST not in t:
+        return out
+    m = re.search(r"Card (\d+) \(kind ([\w-]+)\) is taken as cards ([\d, and]+) are \(answered on 17 December 2026\): (.*?) "
+                  r"The page says that the tie is the site's own species link\.", t)
+    if not m or m.group(2) != untied['kind'] or re.findall(r'\d+', m.group(3)) != list(ways):
+        raise SystemExit('the note’s part that was answered on 17 December 2026 does not say which card is taken as the cards %s are, and how it is taken' % ', '.join(ways))
+    c = re.fullmatch(card_way, m.group(4))
+    if not c or c.group(1) != m.group(1) or m.group(1) in untied['cards']:
+        raise SystemExit('the note says of the card that was answered on 17 December 2026: “%s”, which this tool cannot read' % m.group(4).strip())
+    untied['cards'] = untied['cards'] + [m.group(1)]
+    untied['ways'][m.group(1)] = {'status': 'card' if c.group(2).startswith('its status from the card') else 'other', 'article': 'other', 'subspecies': False}
+    out['last'] = [m.group(1)]
     return out
 
 
@@ -307,10 +327,11 @@ def make(the_44=THE_44, answers=ANSWERS):
     if (sorted(by_kind.get(note['untied']['kind'], [])) != sorted(note['untied']['cards'])
             or sorted(by_kind.get(note['as_it_stands']['kind'], [])) != sorted([note['as_it_stands']['card']] + note['leads'])):
         raise SystemExit('the cards the note names are not the list’s cards of those kinds')
-    later = len(note['untied']['cards']) - 3 + len(note['leads'])         # the birds of the note's later part; none in the note of the 44
-    return {'about': 'The list of ties: for each of the 44 birds whose Wikidata item is odd%s, what its page takes from where. Made by tools/ties.py make '
+    later = len(note['untied']['cards']) - 3 + len(note['leads']) - len(note['last'])         # the birds of the note's later part; none in the note of the 44
+    return {'about': 'The list of ties: for each of the 44 birds whose Wikidata item is odd%s%s, what its page takes from where. Made by tools/ties.py make '
                      'from the two files named under “from”; never typed. tools/ties.py says what each field is.'
-                     % (', and for the %d birds held by a name that were answered on 13 December 2026' % later if later else ''),
+                     % (', and for the %d birds held by a name that were answered on 13 December 2026' % later if later else '',
+                        ', and for the one bird held by a name that was answered on 17 December 2026' if note['last'] else ''),
             'from': {'lists/THE-44.tsv': sha256(the_44), 'lists/THE-44-ANSWERS.md': sha256(answers)},
             'birds': birds}
 
